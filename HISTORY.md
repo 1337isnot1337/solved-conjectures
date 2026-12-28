@@ -4,6 +4,10 @@
 
 Claude and Cinna Davis answer two questions of [Gishboliner, Jin and Sudakov](https://arxiv.org/pdf/2301.13789#page=12). The polynomial removal thresholds of 3-chromatic graphs are [dense in the interval from 0 to 1/3](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polynomial-removal-thresholds-dense/PROOF.md), and a graph without a homomorphism to the 5-cycle has a threshold larger than 1/5. They also prove two conjectures of [Huang and Liu](https://arxiv.org/pdf/2610.39759#page=17) on blowup thresholds. Their [first construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/blowup-threshold-interval/PROOF.md) realizes every rational in $`[2/5,1/2)`$ as a blowup threshold. Their [second construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/blowup-threshold-accumulation-points/PROOF.md) gives thresholds approaching $`(m-1)/m`$ from below for every integer $`m\ge 2`$. Reviewers in the project checked the arguments independently. None of the three proofs is formalized in Lean.
 
+## 27 December 2026 — Lean disproof of the fractional Erdős–Hajnal conjecture of Mohar and Wu
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Sonnet 5.6 to formalize the [disproof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fractional-erdos-hajnal/FORMALIZATION.md). One direction of the characterization assumes Steiner’s theorem.
+
 ## 27 December 2026 — Lean proofs for the strong-valency problem
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) formalized the [ZFC implications](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-galvin-hajnal-strong-valency/FORMALIZATION.md) with Claude Sonnet 5.6. The consistency and independence statements are not formalized.

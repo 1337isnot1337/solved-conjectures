@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 549 ranked results:** ✅ 276 verified · 🟡🟢 71 partial · ⬜ 202 none
+**Lean proofs of the 549 ranked results:** ✅ 276 verified · 🟡🟢 72 partial · ⬜ 201 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -24,7 +24,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **11.** [Eze–Jajcay’s cage questions and the fixed-degree Moore bounds](results/bermond-bollobas-cages/) | 🟡 | **36.** [Erdős’s minimum-degree problem for four-critical graphs](results/erdos-1032-order/) | ✅ |
 | **12.** [The logarithmic gap in Fourier dimension](results/fourier-sparsity-dimension/) | ✅ | **37.** [Expanding generators for arbitrary permutation groups](results/permutation-group-expanders/) | 🟡 |
 | **13.** [Kostrykin–Makarov–Motovilov subspace perturbation conjectures](results/kmm-subspace-perturbation/) | ✅ | **38.** [Aharoni–Korman’s fish bone conjecture for bounded width](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/aharoni-korman-fish-bone/README.md) | ⬜ |
-| **14.** [Kothari–Vempala–Wein–Xu’s coloring conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kvwx-colorability/README.md) | ✅ | **39.** [Mohar–Wu’s fractional Erdős–Hajnal conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fractional-erdos-hajnal/README.md) | ⬜ |
+| **14.** [Kothari–Vempala–Wein–Xu’s coloring conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kvwx-colorability/README.md) | ✅ | **39.** [Mohar–Wu’s fractional Erdős–Hajnal conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fractional-erdos-hajnal/README.md) | 🟡 |
 | **15.** [Jalan–Moshkovitz’s constant-bias problem](results/jalan-moshkovitz-abelian-bias/) | 🟡 | **40.** [Alon–Bucić–Sudakov’s fixed-power conjecture for locally Ramsey graphs](results/erdos-805-local-ramsey/) | ✅ |
 | **16.** [Erdős’s spanning hypercube problem](results/erdos-1035-spanning-hypercube/) | ✅ | **41.** [Bollobás–Erdős–Tuza conjecture (Erdős 611)](results/erdos-611-clique-transversals/) | ✅ |
 | **17.** [Zhu’s vertex coloring game questions](results/zhu-coloring-game/) | ✅ | **42.** [Grinshpan’s coefficient conjecture (Lyzzaik–Styer inequalities)](results/goodman-multivalent/) | ✅ |
