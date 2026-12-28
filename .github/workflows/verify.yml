@@ -855,6 +855,9 @@ jobs:
       - name: Check the Eulerian lattice counterexample
         if: ${{ !contains(steps.scope.outputs.skip, ',v3347,') }}
         run: python3 -I -B results/eulerian-lattice-upper-bound/check_lattice.py
+      - name: Check the simplex bound for augmented Chow polynomials
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3460,') }}
+        run: python3 -I -B results/augmented-chow-simplex-minimum/check_simplex.py
       - name: Check the examples of non-unimodal level algebras
         if: ${{ !contains(steps.scope.outputs.skip, ',v3211,') }}
         run: python3 -I -B -O results/zanello-level-unimodality/check_types.py
@@ -2614,12 +2617,24 @@ jobs:
       - name: Check finite-field templates and binary slice for Frederickson–Yepremyan Q8.2
         if: ${{ !contains(steps.scope.outputs.skip, ',v3178,') }}
         run: python3 -I -B results/frederickson-yepremyan-odd-affine/verify_question_8_2.py
+      - name: Check Farey tessellation and inequalities for minimal spanning forests and uniqueness
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3538,') }}
+        run: python3 -I -B results/benjamini-schramm-minimal-spanning-forests/check.py
       - name: Check intersecting families with distinct set sizes
         if: ${{ !contains(steps.scope.outputs.skip, ',v3270,') }}
         run: python3 -I -B results/distinct-size-fractional-families/check_construction.py
       - name: Check the matrices for 1-cross intersecting set pair systems
         if: ${{ !contains(steps.scope.outputs.skip, ',v3346,') }}
         run: python3 -I -B results/one-cross-set-pairs/check_matrices.py
+      - name: Check rank identities and sample graphs for the rigidity of random graphs
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3445,') }}
+        run: python3 -I -B results/random-graph-rigidity/check_random.py
+      - name: Check sample graphs for codegree and rigidity
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3467,') }}
+        run: python3 -I -B results/codegree-rigidity/check_codegree.py
+      - name: Check dimension counts and sample graphs for the rigidity of complements
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3433,') }}
+        run: python3 -I -B results/bounded-degree-complement-rigidity/check_rigidity.py
       - name: Check shattered matchings in small maximal intersecting families
         if: ${{ !contains(steps.scope.outputs.skip, ',v3328,') }}
         run: python3 -I -B results/shattered-matchings/check_small.py

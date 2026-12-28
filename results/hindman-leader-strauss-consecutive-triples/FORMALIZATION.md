@@ -1,5 +1,7 @@
 # Lean formalization of the Hindman–Leader–Strauss results
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3525) with Claude Sonnet 5.6.
+
 Source: [HLSConsecutiveTriples.lean](../../lean/Conjectures/HLSConsecutiveTriples.lean), namespace `HLSConsecutiveTriples`. The written proofs are [PROOF.md](PROOF.md) and [DOMINATION.md](DOMINATION.md).
 
 The three answers to the paper of Hindman, Leader and Strauss (Questions 3.5 and 5.10 and Conjecture 5.2), and the sliding theorem of [PROOF.md](PROOF.md), are proved without extra hypotheses. The only axioms used are `propext`, `Classical.choice` and `Quot.sound`.
