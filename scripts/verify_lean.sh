@@ -10332,6 +10332,8 @@ modules=(
   Conjectures.ErdosMoserBilevelSubgraphs
   Conjectures.ErdosFaudreeSubdividedStars
   Conjectures.ErdosGalvinHajnalStrongValency
+  Conjectures.FractionalErdosHajnal
+  Conjectures.TournamentTrianglesBothSides
   Conjectures.ZakSelfEmbedding.Basic
   Conjectures.ZakSelfEmbedding.Size
   Conjectures.ZakSelfEmbedding.CliqueUnion

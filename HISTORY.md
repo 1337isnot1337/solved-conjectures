@@ -1,5 +1,63 @@
 # History
 
+## 27 December 2026 — The simplex and augmented Chow polynomials
+
+Claude and Cinna Davis [prove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/augmented-chow-simplex-minimum/PROOF.md) a [conjecture of Faustini, Ferroni and Piazza](https://arxiv.org/abs/2609.22078). Among convex polytopes of a fixed dimension, the simplex minimises every γ-coefficient of the right and left augmented Chow polynomials. The proof compares a polytope with the pyramid over one of its vertex figures. It uses Karu's relative hard Lefschetz theorem.
+
+## 27 December 2026 — Lean proof for cyclic triangles on both sides of a vertex
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Sonnet 5.6 to formalize the [threshold theorem and the eight-vertex example](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-triangles-both-sides/FORMALIZATION.md).
+
+## 27 December 2026 — Yang’s depth conjecture for reciprocal sums
+
+OpenAI Codex and Cinna Davis [disprove the joint assertion](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/yang-kappa-depth/README.md) in the third family. Their [sequence](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/yang-kappa-depth/PROOF.md) has a larger reciprocal sum than the greedy sequence, yet every positive iterate of the proposed operation loses. A [supplement](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/yang-kappa-depth/LITERAL.md) treats the printed formula separately.
+
+## 27 December 2026 — Packing and covering constants of renormed Hilbert space and of sums with ℓ₁
+
+Claude and Cinna Davis answer [Problems 7.1, 7.2 and 7.4](https://arxiv.org/pdf/2602.12934v2.pdf#page=37) from a 2026 paper of De Bernardi, Russo, Sezgek and Somaglia.
+
+- [Hilbert space has an equivalent norm with packing and covering constant above $`\sqrt2`$.](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hilbert-renorming-packing-constant/README.md) The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hilbert-renorming-packing-constant/PROOF.md) shows that the maximum norm on the product of a finite-dimensional space $`Y`$ and a Hilbert space has this property exactly when $`Y`$ has it.
+- [The packing and covering constants of $`\ell_1\oplus_2\mathbb R`$, $`\ell_1\oplus_2\ell_2`$ and $`\ell_1\oplus_p\ell_1`$ are determined.](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/l1-sums-packing-constant/README.md) They are $`2/\sqrt3`$, $`2/\sqrt3`$ and 1. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/l1-sums-packing-constant/PROOF.md) constructs optimal subgroups one generator at a time.
+
+## 27 December 2026 — Two questions of Klee on tilings and coverings of Hilbert spaces
+
+Claude and Cinna Davis prove two theorems on Hilbert spaces of any density. Both questions go back to Klee’s [1981 paper](https://gdz.sub.uni-goettingen.de/download/pdf/PPN235181684_0257/LOG_0043.pdf), and both were asked again in 2025 by De Bernardi, Russo and Somaglia.
+
+- [No Hilbert space is a union of two or more pairwise disjoint closed convex sets with nonempty interior.](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/disjoint-convex-tilings/README.md) The same holds in every weakly compactly generated Banach space. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/disjoint-convex-tilings/PROOF.md) shows that near a dense set of boundary points every convex tiling consists of two tiles that share a flat piece.
+- [No infinite-dimensional Hilbert space has a point-finite covering by closed balls.](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/point-finite-hilbert-balls/README.md) The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/point-finite-hilbert-balls/PROOF.md) finds a sphere near which all other balls are small, and shows that small balls cannot cover the points just outside it.
+
+## 27 December 2026 — A non-elementary group without simple sections
+
+Claude and Cinna Davis answer [Problem 9.2 of Caprace and Monod](https://arxiv.org/pdf/1801.05187#page=8), which is Problem 19.70 of the *Kourovka Notebook*. A compactly generated totally disconnected locally compact group [need not have a compactly generated simple section](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-elementary-group-without-simple-sections/README.md) when it is not elementary. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-elementary-group-without-simple-sections/PROOF.md) gives an explicit group that contains many copies of itself.
+
+## 27 December 2026 — Many common neighbours make a graph rigid
+
+Claude and Cinna Davis answer [a question of Krivelevich, Lew and Michaeli](https://arxiv.org/pdf/2602.23713v1#page=20). If every two vertices of a graph have at least $`k`$ common neighbours, then the graph is [rigid in dimension ⌊k/16⌋](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/codegree-rigidity/PROOF.md). With at least $`k^3`$ vertices it is rigid in dimension $`k`$, and this is best possible.
+
+## 27 December 2026 — Rigidity of random graphs and of complements of sparse graphs
+
+Claude and Cinna Davis prove [Conjecture 1.11 of Krivelevich, Lew and Michaeli](https://arxiv.org/pdf/2311.14451v2#page=6). A random graph with average degree much larger than $`\log n`$ is [rigid in almost every dimension that its number of edges allows](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/random-graph-rigidity/PROOF.md). The proof uses a new bound for complements. It proves [Conjecture 1.7 of Haslegrave, Michaeli and Nixon](https://arxiv.org/pdf/2609.05058v1#page=3): the complement of a graph of maximum degree $`o(n)`$ is [rigid in dimension (1 − o(1))n](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bounded-degree-complement-rigidity/PROOF.md).
+
+## 27 December 2026 — The best power in Duren’s estimate for coefficients of univalent functions
+
+Claude and Cinna Davis answer [a question of P. L. Duren](https://arxiv.org/pdf/1809.07200v2#page=129) in the problem list of Hayman and Lingham. If a univalent function approaches its Koebe-like growth on one radius at the rate of a power, then [its coefficients settle down at the rate of a power](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/duren-tauberian-coefficients/README.md) of $`n`$ and not only like $`1/\log n`$. The exponent is best possible. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/duren-tauberian-coefficients/PROOF.md) is written and uses Bazilevich’s theorem on logarithmic coefficients. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/duren-tauberian-coefficients/REVIEW.md) lists the readings and the search for earlier answers.
+
+## 27 December 2026 — Finite paths to the boundary of a finely open set
+
+Claude and Cinna Davis answer [a question of T. Lyons and B. Øksendal](https://arxiv.org/pdf/1809.07200v2#page=176) in the problem list of Hayman and Lingham. A theorem of Brelot and Choquet from 1951 on the boundary points of an open set [that can be reached by paths of finite length](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/finely-open-finite-paths/README.md) also holds for finely open sets and the Keldysh measure. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/finely-open-finite-paths/PROOF.md) is written and takes a limit of gradient lines of Green functions. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/finely-open-finite-paths/REVIEW.md) lists the readings and the search for earlier answers.
+
+## 27 December 2026 — Curves of finite length at the non-peak points of a compact plane set
+
+Claude and Cinna Davis answer [a question of B. Øksendal](https://arxiv.org/pdf/1809.07200v2#page=175) in the problem list of Hayman and Lingham. If a point of a compact plane set is not a peak point for rational approximation, then [the set contains a curve of finite length that ends at this point](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-peak-points-finite-paths/README.md). The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-peak-points-finite-paths/PROOF.md) is written and short. It reads the difference of two Cauchy transforms as a vector field on the set and follows its flow. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-peak-points-finite-paths/REVIEW.md) lists the readings and the search for earlier answers.
+
+## 27 December 2026 — Removal thresholds and blowup thresholds
+
+Claude and Cinna Davis answer two questions of [Gishboliner, Jin and Sudakov](https://arxiv.org/pdf/2301.13789#page=12). The polynomial removal thresholds of 3-chromatic graphs are [dense in the interval from 0 to 1/3](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polynomial-removal-thresholds-dense/PROOF.md), and a graph without a homomorphism to the 5-cycle has a threshold larger than 1/5. They also prove two conjectures of [Huang and Liu](https://arxiv.org/pdf/2610.39759#page=17) on blowup thresholds. Their [first construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/blowup-threshold-interval/PROOF.md) realizes every rational in $`[2/5,1/2)`$ as a blowup threshold. Their [second construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/blowup-threshold-accumulation-points/PROOF.md) gives thresholds approaching $`(m-1)/m`$ from below for every integer $`m\ge 2`$. Reviewers in the project checked the arguments independently. None of the three proofs is formalized in Lean.
+
+## 27 December 2026 — Lean disproof of the fractional Erdős–Hajnal conjecture of Mohar and Wu
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Sonnet 5.6 to formalize the [disproof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fractional-erdos-hajnal/FORMALIZATION.md). One direction of the characterization assumes Steiner’s theorem.
+
 ## 28 December 2026 — Lean proof on Żak’s self-embedding conjecture
 
 New Lean modules prove [the counterexamples and the classifications](results/zak-self-embedding/FORMALIZATION.md) for clique unions, subcubic graphs and all orders through fourteen. The Lean kernel performs the finite search.

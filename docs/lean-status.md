@@ -543,6 +543,8 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 | Erdős–Moser on bilevel subgraphs | Partial | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-moser-bilevel-subgraphs/FORMALIZATION.md) |
 | Matching size Ramsey numbers for stars with a subdivided edge | Partial | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-faudree-subdivided-stars/FORMALIZATION.md) |
 | Erdős–Galvin–Hajnal’s strong-valency problem | Partial | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-galvin-hajnal-strong-valency/FORMALIZATION.md) |
+| Mohar–Wu’s fractional Erdős–Hajnal conjecture | Partial | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fractional-erdos-hajnal/FORMALIZATION.md) |
+| Nguyen–Scott–Seymour on cyclic triangles on both sides of a vertex | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-triangles-both-sides/FORMALIZATION.md) |
 | Abdi–Schwarcz test for ideal clutters | Complete | [Scope](../results/abdi-schwarcz-mfmc-test/FORMALIZATION.md) |
 | Kothari–Vempala–Wein–Xu’s coloring conjecture | Complete | [Scope](../results/kvwx-colorability/FORMALIZATION.md) |
 | Nguyen’s splitting question for induced paths | Complete | [Scope](../results/nguyen-splitting/FORMALIZATION.md) |
