@@ -10842,6 +10842,19 @@ modules=(
   Conjectures.OneIntersectionCocliques.Numbers
   Conjectures.OneIntersectionCocliques.Scheme
   Conjectures.OneIntersectionCocliques
+  Conjectures.RothbergerPropertySorgenfrey.Basic
+  Conjectures.RothbergerPropertySorgenfrey.Coding
+  Conjectures.RothbergerPropertySorgenfrey.Martin
+  Conjectures.RothbergerPropertySorgenfrey
+  Conjectures.WeaklyDisjointOperators.Ansari
+  Conjectures.WeaklyDisjointOperators.Basic
+  Conjectures.WeaklyDisjointOperators.Shifts
+  Conjectures.WeaklyDisjointOperators
+  Conjectures.MixingShiftPerturbations.Coefficients
+  Conjectures.MixingShiftPerturbations.Criterion
+  Conjectures.MixingShiftPerturbations.Dynamics
+  Conjectures.MixingShiftPerturbations.Stage
+  Conjectures.MixingShiftPerturbations
   Conjectures.ErdosPurdyIsoscelesTriangles.Arith
   Conjectures.ErdosPurdyIsoscelesTriangles.Assembly
   Conjectures.ErdosPurdyIsoscelesTriangles.Axial

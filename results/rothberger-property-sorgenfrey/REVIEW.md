@@ -22,7 +22,7 @@ The proof uses these facts without proof.
 - R. Laver’s theorem that the Borel conjecture is consistent with ZFC.
 - Cantor’s theorem on countable dense subsets of the line, and elementary facts on continued fractions.
 
-This is an internal mathematical review by AI systems. The proof has not been refereed or formalized.
+This is an internal mathematical review by AI systems. The proof has not been refereed. A [partial Lean proof](FORMALIZATION.md) was added later.
 
 ## Earlier work
 

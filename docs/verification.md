@@ -5700,6 +5700,18 @@ The Lean module [`ThinPartitionsOnOmega.lean`](https://github.com/1337isnot1337/
 
 The Lean module [`OneIntersectionCocliques.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/OneIntersectionCocliques.lean) proves that the largest families of k-subsets of a set of size k² − k + 1 with no intersection of size one are the 2-stars, for every k at least 4. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-intersection-cocliques/FORMALIZATION.md).
 
+## Fremlin’s question on Rothberger’s property and the Sorgenfrey line
+
+The Lean module [`RothbergerPropertySorgenfrey.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/RothbergerPropertySorgenfrey.lean) proves an exact condition for the usual topology and the Sorgenfrey topology of the line to have the same sets with Rothberger’s property. The independence from ZFC is not formalized. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rothberger-property-sorgenfrey/FORMALIZATION.md).
+
+## Li–Liao–Ruan on weakly disjoint operators
+
+The Lean module [`WeaklyDisjointOperators.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/WeaklyDisjointOperators.lean) proves the answers to Questions 3.16 and 4.9 of Li, Liao and Ruan on mildly mixing and weakly disjoint operators. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/weakly-disjoint-operators/FORMALIZATION.md).
+
+## Li–Liao on mixing perturbations of the identity by weighted shifts
+
+The Lean module [`MixingShiftPerturbations.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/MixingShiftPerturbations.lean) proves that the mixing operators are dense among the perturbations of the identity by bilateral weighted shifts with weights in c₀(ℤ). It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mixing-shift-perturbations/FORMALIZATION.md).
+
 ## Erdős–Purdy on isosceles triangles in space
 
 The Lean module [`ErdosPurdyIsoscelesTriangles.lean`](../lean/Conjectures/ErdosPurdyIsoscelesTriangles.lean) proves the exact maximum number of noncollinear isosceles triangles for all large point sets in every fixed dimension at least three. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-purdy-isosceles-triangles/FORMALIZATION.md).

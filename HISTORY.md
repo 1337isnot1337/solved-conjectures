@@ -1,5 +1,17 @@
 # History
 
+## 28 December 2026 — Lean proof on mixing perturbations of the identity
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3737) with Claude Opus 5.6. New Lean modules give the positive answer to [Question 5.9 of Li and Liao](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mixing-shift-perturbations/FORMALIZATION.md). For bilateral weights tending to zero at both ends, an arbitrarily small change of weights makes the identity plus the shift mixing on all the stated spaces at once.
+
+## 28 December 2026 — Lean proof on weakly disjoint operators
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize the [answers to Questions 3.16 and 4.9 of Li, Liao and Ruan](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/weakly-disjoint-operators/FORMALIZATION.md) on mildly mixing operators and weak disjointness.
+
+## 28 December 2026 — Lean proof on Rothberger’s property and the Sorgenfrey line
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize the [exact condition and the implications](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rothberger-property-sorgenfrey/FORMALIZATION.md) behind the answer to Problem 534Z(e) of Fremlin. The consistency results needed to deduce independence from ZFC remain outside the formalization.
+
 ## 28 December 2026 — Lean proof on isosceles triangles in space
 
 New Lean modules prove the [exact eventual maximum number of isosceles triangles](results/erdos-purdy-isosceles-triangles/FORMALIZATION.md) for the question of Erdős and Purdy in every fixed dimension at least three, with the structure of the maximizing sets.
