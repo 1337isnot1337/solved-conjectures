@@ -11279,6 +11279,32 @@ modules=(
   Conjectures.NonPeakPointsFinitePaths.Field
   Conjectures.NonPeakPointsFinitePaths.Transport
   Conjectures.NonPeakPointsFinitePaths
+  Conjectures.DurenTauberianCoefficients.Annulus
+  Conjectures.DurenTauberianCoefficients.Average
+  Conjectures.DurenTauberianCoefficients.Construction
+  Conjectures.DurenTauberianCoefficients.Energy
+  Conjectures.DurenTauberianCoefficients.Example
+  Conjectures.DurenTauberianCoefficients.Exponential
+  Conjectures.DurenTauberianCoefficients.Family
+  Conjectures.DurenTauberianCoefficients.Growth
+  Conjectures.DurenTauberianCoefficients.LowerBound
+  Conjectures.DurenTauberianCoefficients.Milin
+  Conjectures.DurenTauberianCoefficients.Piece
+  Conjectures.DurenTauberianCoefficients.Series
+  Conjectures.DurenTauberianCoefficients.Sharp
+  Conjectures.DurenTauberianCoefficients.Transform
+  Conjectures.DurenTauberianCoefficients.Waves
+  Conjectures.DurenTauberianCoefficients
+  Conjectures.InterleavingConvexCurves.Ackermann
+  Conjectures.InterleavingConvexCurves.Blocks
+  Conjectures.InterleavingConvexCurves.Cauchy
+  Conjectures.InterleavingConvexCurves.Curves
+  Conjectures.InterleavingConvexCurves.MomentCurve
+  Conjectures.InterleavingConvexCurves.SignLemma
+  Conjectures.InterleavingConvexCurves.Stabbing
+  Conjectures.InterleavingConvexCurves.Tverberg
+  Conjectures.InterleavingConvexCurves.WeakNets
+  Conjectures.InterleavingConvexCurves
   Conjectures.CodegreeRigidity.Basic
   Conjectures.CodegreeRigidity.Cone
   Conjectures.CodegreeRigidity.Contraction

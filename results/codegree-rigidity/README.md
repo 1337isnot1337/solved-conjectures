@@ -11,7 +11,7 @@ Krivelevich, Lew and Michaeli showed that the dimension $`\lfloor\frac k{40}\rfl
 - the graph is $`\lfloor\frac k{16}\rfloor`$-rigid,
 - it is even $`k`$-rigid if $`n\ge k^3`$.
 
-The dimension $`k`$ is best possible, because two complete graphs that share $`k`$ vertices can be rotated against each other in dimension $`k+1`$. A condition on $`n`$ is needed for it. The complete graph on 14 vertices without a perfect matching has $`k=10`$, but it has too few edges to be 10-rigid.
+For $`k\ge1`$ and $`n\ge k+4`$, the dimension $`k`$ is best possible. Take two complete graphs that share exactly $`k`$ vertices and each have at least two more vertices. Their union has minimum codegree $`k`$. In dimension $`k+1`$ one can rotate one part about the shared vertices while leaving the other part fixed. A condition on $`n`$ is needed for it. The complete graph on 14 vertices without a perfect matching has $`k=10`$, but it has too few edges to be 10-rigid.
 
 ## Idea of the proof
 
@@ -29,7 +29,7 @@ The best constant $`c`$ is not known. The proof gives $`c\ge\frac1{16}`$, and ra
 
 The [proof](PROOF.md) is written. It uses published theorems of Villányi, of Jordán, Liu and Villányi, and of Krivelevich, Lew and Michaeli.
 
-**Lean status:** full. All theorems are [formalized in Lean](FORMALIZATION.md), and no published theorem is assumed there. A [finite check](check_codegree.py) tests samples of Theorem 1 for $`k\le4`$, the examples and the numerical estimate. It does not prove the theorems. From the repository root, with Python 3.10 or later, run
+**Lean status:** full. The [Lean proofs](FORMALIZATION.md) cover generic infinitesimal rigidity and the global rigidity result. They use no unproved theorems. The equivalence between infinitesimal rigidity and the absence of continuous deformations at generic configurations is outside the formalization. A [finite check](check_codegree.py) tests samples of Theorem 1 for $`k\le4`$, the examples and the numerical estimate. It does not prove the theorems. From the repository root, with Python 3.10 or later, run
 
 ```sh
 python3 -I -B results/codegree-rigidity/check_codegree.py

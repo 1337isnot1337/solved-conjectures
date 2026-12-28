@@ -8,7 +8,7 @@ A *convex curve* here is a continuous injective curve $`\gamma:T\to\mathbb R^d`$
 
 Alon, Kaplan, Nivasch, Sharir and Smorodinsky proved the following with $`j=(d^2+d+2)/2`$ for even $`d`$ and $`j=(d^2+1)/2`$ for odd $`d`$ ([Weak ε-nets and interval chains](https://doi.org/10.1145/1455248.1455252), Lemma 2.2). For every set $`A`$ of $`j`$ points on the moment curve there is a point $`x\in\mathop{\mathrm{conv}}A`$ that lies in $`\mathop{\mathrm{conv}}B`$ for every $`B`$ interleaving with $`A`$ (of size $`j`$ or $`j+1`$, according to the parity of $`d`$). In Section 5 they ask: “does $`j`$ really have to be quadratic in $`d`$ in Lemma 2.2?”
 
-**Theorem 1.** No, $`j=13d+1`$ is enough. Let $`\gamma`$ be a convex curve in $`\mathbb R^d`$ and let $`A`$ be a set of $`13d+1`$ points on it. There is a point $`x\in\mathop{\mathrm{conv}}A`$ that lies in $`\mathop{\mathrm{conv}}B`$ for every set $`B`$ of points on $`\gamma`$ that has a point in each of the $`13d`$ open arcs between consecutive points of $`A`$. In particular this holds for every $`B`$ that is interleaving with $`A`$, whatever its size.
+**Theorem 1.** For every $`d\ge1`$, $`j=13d+1`$ is enough. Let $`\gamma`$ be a convex curve in $`\mathbb R^d`$ and let $`A`$ be a set of $`13d+1`$ points on it. There is a point $`x\in\mathop{\mathrm{conv}}A`$ that lies in $`\mathop{\mathrm{conv}}B`$ for every set $`B`$ of points on $`\gamma`$ that has a point in each of the $`13d`$ open arcs between consecutive points of $`A`$. In particular this holds for every $`B`$ that is interleaving with $`A`$, whatever its size.
 
 **Theorem 2.** Linear order is optimal. For every $`d\ge1`$ there is a set $`A`$ of $`\lfloor 3d/2\rfloor-1`$ points on the moment curve and there are three sets $`B_1,B_2,B_3`$, each with a point in every one of the $`\lfloor 3d/2\rfloor`$ open arcs into which $`A`$ cuts the curve, such that $`\mathop{\mathrm{conv}}B_1\cap\mathop{\mathrm{conv}}B_2\cap\mathop{\mathrm{conv}}B_3=\varnothing`$.
 
@@ -24,7 +24,7 @@ Two consequences are given in Section 4: smaller weak $`\varepsilon`$-nets for p
 
 Let $`c=(c_1,\dots,c_r)`$ have independent standard Cauchy coordinates, with density $`\frac1{\pi(1+s^2)}`$. We use two facts. For $`a\in\mathbb R^r`$ the sum $`\langle c,a\rangle`$ is distributed as $`\|a\|_1c_1`$. For $`\sigma,t>0`$ we have $`P(|\sigma c_1|>t)=\frac2\pi\arctan\frac\sigma t\le\frac{2\sigma}{\pi t}`$.
 
-**Lemma.** Let $`Y`$ be a finite nonempty set of vectors in $`\mathbb R^r`$. Suppose that $`y_1+\dots+y_r=0`$ for each $`y\in Y`$, and that for each $`j\in\{1,\dots,r\}`$ some $`y\in Y`$ has $`y_j>0`$. Let $`E`$ be the event that $`\langle c,y\rangle>0`$ for some $`y\in Y`$ and $`\langle c,y\rangle<0`$ for some $`y\in Y`$. Then
+**Lemma.** Let $`r\ge1`$ and let $`Y`$ be a finite nonempty set of vectors in $`\mathbb R^r`$. Suppose that $`y_1+\dots+y_r=0`$ for each $`y\in Y`$, and that for each $`j\in\{1,\dots,r\}`$ some $`y\in Y`$ has $`y_j>0`$. Let $`E`$ be the event that $`\langle c,y\rangle>0`$ for some $`y\in Y`$ and $`\langle c,y\rangle<0`$ for some $`y\in Y`$. Then
 
 ```math
 P(E)\ge\delta:=\frac1\pi\Bigl(\arctan\frac\pi6-\frac3\pi\ln\Bigl(1+\frac{\pi^2}{36}\Bigr)\Bigr)>0.0798 .
@@ -110,9 +110,9 @@ The construction with three rotated copies of $`\mathop{\mathrm{Re}}(-u+\sqrt{-1
 
 ## 4. Consequences
 
-**Weak nets.** A weak $`\frac1r`$-net for a finite set $`S\subset\mathbb R^d`$ is a set that meets $`\mathop{\mathrm{conv}}S'`$ for every $`S'\subseteq S`$ with $`|S'|\ge|S|/r`$. Let $`\alpha`$ be the inverse Ackermann function. The proof of Theorem 1.2 in the paper of Alon et al. uses the number $`j`$ only through Lemma 2.2. We state what it gives with Theorem 1.
+**Weak nets.** A weak $`\frac1r`$-net for a finite set $`S\subset\mathbb R^d`$ is a set that meets $`\mathop{\mathrm{conv}}S'`$ for every $`S'\subseteq S`$ with $`|S'|\ge|S|/r`$. Let $`\alpha`$ be the inverse Ackermann function. For real $`r\ge1`$ we use $`\alpha(r)=\alpha(\lceil r\rceil)`$. The proof of Theorem 1.2 in the paper of Alon et al. uses the number $`j`$ only through Lemma 2.2. We state what it gives with Theorem 1.
 
-**Corollary 4.** Let $`d\ge2`$ be fixed, let $`J=13d+1`$ and $`s=\lfloor(J-2)/2\rfloor\le\frac{13d}2`$. Every finite set on a convex curve in $`\mathbb R^d`$ has a weak $`\frac1r`$-net of size $`r\cdot2^{O(\alpha(r)^s\log\alpha(r))}`$.
+**Corollary 4.** Let $`d\ge2`$ be fixed, let $`J=13d+1`$ and $`s=\lfloor(J-2)/2\rfloor\le\frac{13d}2`$. For every real $`r\ge1`$, every nonempty finite set on a convex curve in $`\mathbb R^d`$ has a weak $`\frac1r`$-net of size $`r\cdot2^{O(\alpha(r)^s\log\alpha(r))}`$.
 
 The earlier bound has the same form with $`s=\lfloor(j'-2)/2\rfloor`$, where $`j'=(d^2+d)/2`$ for even $`d`$ and $`j'=(d^2+1)/2`$ for odd $`d`$. So its degree in $`\alpha(r)`$ is about $`d^2/4`$. In the other direction, Bukh, Matoušek and Nivasch ([Lower bounds for weak epsilon-nets and stair-convexity](https://arxiv.org/abs/0812.5039), Theorem 1.6 and Lemma 4.1) found for every $`d\ge3`$ finite sets on convex curves in $`\mathbb R^d`$ for which every weak $`\frac1r`$-net has at least $`r\cdot2^{(1-o(1))\alpha(r)^t/t!}`$ points, $`t=\lfloor d/2\rfloor-1`$, with a further factor $`\log_2\alpha(r)`$ in the exponent for odd $`d`$. So the best possible degree in $`\alpha(r)`$ grows linearly with $`d`$.
 
@@ -140,6 +140,6 @@ The order $`dr`$ is right, since $`c_0(d,r)\ge r(d+2)-(d-4)`$ for $`d\ge4`$, $`r
 
 ## 5. Remarks
 
-1. Theorem 3 and its proof hold for curves that meet every hyperplane at most $`q`$ times, with $`13q`$ blocks. Alon et al. treat these curves in a remark after their Lemma 2.3.
+1. Theorem 3 and its proof hold for curves in a finite-dimensional real normed space that meet each hyperplane at most $`q`$ times, where $`q\ge1`$, with $`13q`$ blocks. Alon et al. treat these curves in a remark after their Lemma 2.3.
 2. The constant 13 is not optimal. A later [research note](https://github.com/1337isnot1337/solved-conjectures/blob/fc88389230355e7add5df76360a1fa680a979324/research/interleaving-convex-curves/SIX.md) by OpenAI Codex and Cinna Davis proves Theorem 3 with $`6q`$ blocks and Theorem 1 with $`j=6d+1`$. For $`d\le25`$ the bound of Alon et al. is smaller than $`13d+1`$. Between $`\lfloor3d/2\rfloor`$ and $`6d+1`$ the right number is not known.
 3. The Cauchy distribution fits because $`\langle c,y\rangle`$ then has scale $`\|y\|_1`$, and in a vector with coordinate sum 0 the negative coordinates carry exactly half of this norm, however many there are. With independent signs $`\pm1`$ or Gaussian coordinates the Lemma fails for every fixed $`\delta>0`$. For $`2\le j\le r`$ let $`y^{(j)}`$ have the coordinate 1 at 1, the coordinate $`b=1/\log r`$ at $`j`$, and $`-\frac{1+b}{r-2}`$ at all other places. Then for $`r\to\infty`$ all the numbers $`\langle c,y^{(j)}\rangle`$ have the sign of $`c_1`$ with probability tending to 1.

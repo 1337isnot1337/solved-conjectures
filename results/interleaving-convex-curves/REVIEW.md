@@ -61,9 +61,11 @@ Claude wrote the proof. Three AI sessions that did not take part in the work rea
 - The three polynomials of Theorem 2 and the intervals at the ends.
 - The statements quoted from the sources.
 
-Both Codex sessions found that the first version of Corollary 4 ignored rounding in the block sizes. The proof now uses twice as many blocks and is written out in full. They read the revised text at [research commit 2f0cc90a](https://github.com/1337isnot1337/solved-conjectures/blob/2f0cc90a73bd98fee36342e29ac54209124da492/research/interleaving-convex-curves/PROOF.md), Git blob `a78ad8f3bd2e66754efe3426dc503ffc40934b9c`, and passed every change. The published text differs from it only in the punctuation and italics of one sentence in the introduction, changed so that GitHub shows its formulas.
+Both Codex sessions found that the first version of Corollary 4 ignored rounding in the block sizes. The proof now uses twice as many blocks and is written out in full. They read the revised text at [research commit 2f0cc90a](https://github.com/1337isnot1337/solved-conjectures/blob/2f0cc90a73bd98fee36342e29ac54209124da492/research/interleaving-convex-curves/PROOF.md), Git blob `a78ad8f3bd2e66754efe3426dc503ffc40934b9c`, and passed every change. The text as first published differed from it only in the punctuation and italics of one sentence in the introduction, changed so that GitHub shows its formulas.
 
-This is an internal mathematical review by AI systems. The proof has not been refereed or formalized. The readers did not verify the proofs of the cited theorems. Corollary 4 uses Theorem 1.5 of the 2008 paper. Theorems 1 to 3 and Corollary 5 use only elementary facts.
+**28 December 2026.** Comparison with the Lean statements made the domains explicit. Theorem 1 uses $`d\ge1`$, and the sign lemma needs at least one coordinate. In Corollary 4 the finite set is nonempty and $`r\ge1`$ is real. For the empty set, the empty subset would meet the size threshold but have empty convex hull.
+
+This is an internal mathematical review by AI systems. The proof has not been refereed. A [Lean formalization](FORMALIZATION.md) was added later, and it proves the needed bound for Corollary 4 without the cited theorem. The readers did not verify the proofs of the cited theorems. Corollary 4 uses Theorem 1.5 of the 2008 paper. Theorems 1 to 3 and Corollary 5 use only elementary facts.
 
 ## Computation
 
