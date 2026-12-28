@@ -120,6 +120,10 @@ jobs:
       - name: Check BSC pair, shell and random walk bounds
         if: ${{ !contains(steps.scope.outputs.skip, ',v550,') }}
         run: python3 -I -B results/bsc-reliability/check.py
+      - name: Check gao-gu-tail-obstruction
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3709,') }}
+        run: |
+          python3 -I -B docs/research-results/gao-gu-tail-obstruction/verify_tail.py
       - name: Check Searles flips and comparison walls
         if: ${{ !contains(steps.scope.outputs.skip, ',v558,') }}
         run: |

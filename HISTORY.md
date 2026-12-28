@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Gao–Gu’s valuation formula fails on the proposed tail
+
+Indices 7, 8 and 2055 rule out the proposed 2-adic valuation formula even after discarding indices below seven, for every positive parameter congruent to 93 modulo 32768. [Publication note](docs/research-results/gao-gu-tail-obstruction/README.md).
+
 ## 28 December 2026 — Lean proof on Żak’s self-embedding conjecture
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the counterexamples and the classifications](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-self-embedding/FORMALIZATION.md) for clique unions, subcubic graphs and all orders through fourteen. The Lean kernel performs the finite search.
