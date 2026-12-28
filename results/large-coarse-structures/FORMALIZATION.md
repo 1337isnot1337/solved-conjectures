@@ -1,5 +1,7 @@
 # Lean formalization
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3726) with Claude Opus 5.6.
+
 The Lean development proves Theorem 1 of the [written proof](PROOF.md), the statements about close sets and δ-equivalence in its Section 1, the answers to Problems 6.16 and 2.11, and the final remark. It assumes no published theorem and no set-theoretic hypothesis beyond Lean's standard axioms.
 
 Source: [main module](../../lean/Conjectures/LargeCoarseStructures.lean), [coarse structures](../../lean/Conjectures/LargeCoarseStructures/Coarse.lean), [germs](../../lean/Conjectures/LargeCoarseStructures/Germs.lean), [distributivity](../../lean/Conjectures/LargeCoarseStructures/Scale.lean), [one step of the recursion](../../lean/Conjectures/LargeCoarseStructures/Step.lean), [recursion](../../lean/Conjectures/LargeCoarseStructures/Tower.lean), [first level](../../lean/Conjectures/LargeCoarseStructures/Family.lean), [orbits of ultrafilters](../../lean/Conjectures/LargeCoarseStructures/Orbits.lean). All names below are in the namespace `LargeCoarseStructures`.

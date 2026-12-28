@@ -2,7 +2,123 @@
 
 ## 28 December 2026 — Lean proof on large coarse structures
 
-New Lean modules give the positive answer to [Problem 6.16 of Banakh](results/large-coarse-structures/FORMALIZATION.md) in ZFC, with the largest possible number of structures.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3726) with Claude Opus 5.6. New Lean modules give the positive answer to [Problem 6.16 of Banakh](results/large-coarse-structures/FORMALIZATION.md) in ZFC, with the largest possible number of structures.
+
+## 28 December 2026 — Lean proof on the cycle index of generalised wreath products
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize the [formulas for the orbits on tuples and for the cycle index](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/wreath-cycle-index/FORMALIZATION.md) of a generalised wreath product, which answer a problem of Cameron, Gewurz and Merola.
+
+## 28 December 2026 — Lean proof on suitable sets in Bohr topologies
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3724) with Claude Opus 5.6. New Lean modules give the negative answer to [Problem 5.3 of Tkachenko’s survey](results/bohr-suitable-sets/FORMALIZATION.md) in ZFC. They also prove that Problem 1.2 is equivalent to the continuum hypothesis.
+
+## 28 December 2026 — Lean proof on ω-bounded groups without suitable sets
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3723) with Claude Opus 5.6. New Lean modules answer [Problems 2.3 and 2.4 of Tkachenko’s survey](results/omega-bounded-suitable-sets/FORMALIZATION.md) with one group in ZFC. They also show that having a suitable set does not pass from a closed subgroup and its quotient to the group.
+
+## 28 December 2026 — Lean proof on suitable sets in ordered groups
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3722) with Claude Opus 5.6. New Lean modules give the negative answer to [Tkachenko’s question on linearly orderable groups](results/ordered-group-suitable-sets/FORMALIZATION.md) in ZFC. Shelah’s club guessing theorem is proved in the case that is needed.
+
+## 28 December 2026 — A locally compact group that is not well-founded
+
+Claude and Cinna Davis answer [Question 1.14 of Reid](https://arxiv.org/pdf/2108.02952#page=7). A totally disconnected locally compact second countable group [need not be well-founded](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/group-not-sim-well-founded/README.md) in the sense of Reid’s paper. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/group-not-sim-well-founded/PROOF.md) shows that the group without simple sections is a counterexample.
+
+## 28 December 2026 — Rubel’s light open criterion is not sufficient
+
+Claude and Cinna Davis answer [a question of L. A. Rubel](https://arxiv.org/pdf/1809.07200v2#page=67) in the problem list of Hayman and Lingham. In dimensions three and higher a function can be the first component of a light open mapping and [fail to become harmonic](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-light-open-criterion/README.md) under every homeomorphism, even locally. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-light-open-criterion/PROOF.md) gives an example with at most two preimages per point. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-light-open-criterion/REVIEW.md) lists the readings and the search for earlier answers.
+
+## 27 December 2026 — Sums of periodic functions on abelian groups
+
+Claude and Cinna Davis answer [a question of B. Farkas and Sz. Révész](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/periodic-decomposition-abelian-groups/README.md) of 2013. On the plane a bounded continuous function that satisfies the difference equation for two periods need not be a sum of continuous periodic functions. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/periodic-decomposition-abelian-groups/PROOF.md) also finds all locally compact abelian groups that have the property, for two periods and for any number of periods.
+
+## 27 December 2026 — Periodic decomposition for one-parameter semigroups
+
+Claude and Cinna Davis answer the first two parts of [a problem of B. Farkas and Sz. Révész](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/periodic-decomposition-semigroups/README.md) of 2013. For every bounded strongly continuous semigroup on a Banach space, a vector that is annihilated by the product of the operators $`T(t_j)-I`$ is a sum of vectors with periods $`t_j`$. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/periodic-decomposition-semigroups/PROOF.md) shows that such vectors have relatively compact orbits.
+
+## 28 December 2026 — Lean proof on the covering index of convex bodies
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3721) with Claude Opus 5.6. New Lean modules give the negative answers to [three questions of Bezdek and Khan](results/covering-index-convex-bodies/FORMALIZATION.md), the last one in dimension 26 and higher.
+
+## 28 December 2026 — Lean proof on Parker vectors
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3720) with Claude Opus 5.6. New Lean modules give the positive answer to [Problem 28 on Cameron’s page](results/parker-vectors-wreath/FORMALIZATION.md) on generalised wreath products, and show that the condition on the orders is necessary.
+
+## 28 December 2026 — Lean proof on sublinear rank with distinct labels
+
+[Theo Coates](https://github.com/Theo7c) used Claude Opus 5.6 to formalize [the negative answer](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-rank/FORMALIZATION.md) to Open Problem 16 of Balachandran, Mathew and Mishra, the criterion for how large the distinct integer labels must be, and the lower bound for at most a fixed number of values.
+
+## 28 December 2026 — Lean proof on adjacent gcds in permutations
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize the [counterexample to the adjacent gcd prediction of Erdős, Freud and Hegyvári](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-adjacent-gcd-permutations/FORMALIZATION.md). They also prove the upper bound 13/24, the finite approximations and that the optimum is attained.
+
+## 28 December 2026 — Lean proof on circuit systems of matroids
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [Conjectures 7.4 and 7.5 of Dochtermann, Huang, Mawhinney, Oh and Xu](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/circuit-systems-unique-union/FORMALIZATION.md) on circuit systems, and the description of these systems by a graph.
+
+## 27 December 2026 — Primitive groups that are not well-founded
+
+Claude and Cinna Davis answer [Question 1.13 of Reid](https://arxiv.org/pdf/2108.02952#page=7). A primitive closed permutation group with finite suborbits [need not be well-founded](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/primitive-group-not-well-founded/README.md), even if it is topologically simple and one-ended. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/primitive-group-not-well-founded/PROOF.md) uses a group acting on a square complex, with local actions from an affine plane and from small cancellation theory.
+
+## 27 December 2026 — An infinite sticky subgroup that is not open
+
+Claude and Cinna Davis answer [Question 3 of Barnea, Ershov and Weigel](https://arxiv.org/pdf/0810.2060#page=16). A compact open subgroup of a compactly generated topologically simple group can have an infinite closed subgroup that is [respected by its whole abstract commensurator](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/sticky-subgroups-not-open/README.md) and is not open. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/sticky-subgroups-not-open/PROOF.md) uses almost automorphisms of a tree with infinitely many children at every vertex.
+
+## 27 December 2026 — A simple group whose inner automorphisms are not closed
+
+Claude and Cinna Davis answer [Problem 5.4 of Caprace and Monod](https://arxiv.org/pdf/1801.05187#page=3). There is a non-discrete, compactly generated, topologically simple locally compact group whose inner automorphisms [do not form a closed subgroup](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/inner-automorphisms-not-closed/README.md) of its automorphism group. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/inner-automorphisms-not-closed/PROOF.md) builds it from free pro-p groups, with tools from a preprint of Pezzullo on a neighbouring problem.
+
+## 27 December 2026 — Holleben’s question on unexpected systems of parameters
+
+Claude and Cinna Davis answer [Question 7.2 of Holleben](https://arxiv.org/pdf/2510.10884#page=23) positively. [Acyclic complexes](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unexpected-parameters-acyclic/README.md) with an unexpected system of parameters exist exactly from dimension 2 on. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unexpected-parameters-acyclic/PROOF.md) also shows that the barycentric subdivision of every acyclic Cohen–Macaulay complex of dimension at least 6 has one.
+
+## 27 December 2026 — Yu’s question on generic initial ideals of submaximal minors
+
+Claude and Cinna Davis answer [Question 2 of Yu](https://arxiv.org/pdf/2506.05193#page=28) positively. The ideal of [submaximal minors](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/submaximal-minors-gin/README.md) of a generic square matrix and its diagonal initial ideal have the same generic initial ideal. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/submaximal-minors-gin/PROOF.md) gives this ideal explicitly.
+
+## 27 December 2026 — The size of H in the Planar Graph Product Structure Theorem
+
+Claude and Cinna Davis [disprove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/product-structure-size-of-h/README.md) a [conjecture of Hendrey and Wood](https://arxiv.org/pdf/2502.01927#page=18) on the number of vertices of the first factor in the Planar Graph Product Structure Theorem. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/product-structure-size-of-h/PROOF.md) uses a tree with stars of all dyadic sizes and counts degrees.
+
+## 27 December 2026 — Faithful universal graphs without a complete minor
+
+Claude and Cinna Davis [answer](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/faithful-universal-graphs/README.md) a [question of Bastide, Esperet, Groenland, Hilaire, Rambaud and Wesolek](https://arxiv.org/pdf/2504.19582#page=27). The order of a $`K_t`$-minor-free graph that contains all $`K_t`$-minor-free graphs with $`n`$ vertices is at least $`2^{ctn}`$ for large $`n`$, so no fixed exponential bound works for all $`t`$. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/faithful-universal-graphs/PROOF.md) compares two embeddings of a long chain of cliques with the same ends.
+
+## 27 December 2026 — Depth of flats in the stretched grid
+
+Claude and Cinna Davis [prove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stretched-grid-flats/README.md) a conjecture of Boris Bukh and Gabriel Nivasch from 2012. The depth of a flat in a set of $`n`$ points is the smallest number of points in a closed halfspace that contains the flat. The centerflat conjecture says that some $`k`$-flat in $`\mathbb R^d`$ always has depth about $`\frac{k+1}{k+d+1}n`$ and that no larger fraction is possible. Bukh and Nivasch [showed](https://arxiv.org/abs/1107.3421) the second part for lines, with a grid whose coordinates grow extremely fast, and expected the same grid to work for every $`k`$. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stretched-grid-flats/PROOF.md) confirms this. The first part of the centerflat conjecture stays open for $`1\le k\le d-3`$.
+
+## 28 December 2026 — A consecutive-width skew Schur interlacing counterexample
+
+For the shapes (2,2,1)/(1) and (3,3,2)/(2) over nine letters, both degree-15 Ehrhart numerators have real roots, and those roots fail to alternate. [Publication note](docs/research-results/skew-schur-width-interlacing/README.md).
+
+## 28 December 2026 — Real-rooted parking excedances at half density
+
+For m cars and n spaces with m < n and n ≥ 2m−1, the strict preference excedance polynomial has m simple negative roots. The roots strictly interlace as the number of cars increases with the number of spaces fixed. [Publication note](docs/research-results/parking-half-density/README.md).
+
+## 28 December 2026 — Root and interlacing bounds for ordinary set partitions
+
+The package proves real-rootedness through degree three for size cutoff at least four, gives an additional analytic range of unbounded degree, and supplies interlacing results at large cutoffs. [Publication note](docs/research-results/set-partition-root-ranges/README.md).
+
+## 28 December 2026 — An explicit log-squared growth bound for Shentu’s subset counts
+
+The proof bounds the lower limit of log(a(n)) divided by (log n)² below by (log 2)/16 for OEIS A400093, and gives the adjacent ratio estimate used in the induction. [Publication note](docs/research-results/shentu-explicit-growth-bound/README.md).
+
+## 28 December 2026 — The sharp onset of Morse-link periodicity
+
+The first periodic index modulo each power of three is determined exactly. For exponent r ≥ 3 it is max(1, ceil((r−4)/2)). [Publication note](docs/research-results/morse-link-period-onset/README.md).
+
+## 28 December 2026 — Gao–Gu’s valuation formula fails on the proposed tail
+
+Indices 7, 8 and 2055 rule out the proposed 2-adic valuation formula even after discarding indices below seven, for every positive parameter congruent to 93 modulo 32768. [Publication note](docs/research-results/gao-gu-tail-obstruction/README.md).
+
+## 28 December 2026 — Searles counterexamples in even dimensions
+
+Farzeen Ilyas Zargar’s [construction](results/searles-counterexample/EVEN.md) gives counterexamples to both Fibonacci bounds in every even dimension from eight onward. [Reviewed research submission](https://github.com/1337isnot1337/solved-conjectures/pull/3005).
+
+## 28 December 2026 — Lean proof on Żak’s self-embedding conjecture
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the counterexamples and the classifications](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-self-embedding/FORMALIZATION.md) for clique unions, subcubic graphs and all orders through fourteen. The Lean kernel performs the finite search.
 
 ## 27 December 2026 — Hypercyclic and mixing operators
 
