@@ -18,7 +18,7 @@ Two readers compared the statement with 375Z in the chapter. The readers did not
 
 The proof uses these facts without proof: the representation of $`L^0`$ of a quotient algebra by functions (364C in [Chapter 36](https://www1.essex.ac.uk/maths/people/fremlin/chap36.pdf)), the identification of the regular open algebra of the circle with the sets with the Baire property modulo meager sets, the density of the orbits of an irrational rotation, and Baire’s theorem.
 
-This is an internal mathematical review by AI systems. The proof has not been refereed or formalized.
+This is an internal mathematical review by AI systems. The proof has not been refereed. A [Lean proof](FORMALIZATION.md) was added later.
 
 ## Earlier work
 

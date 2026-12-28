@@ -84,7 +84,8 @@ and [Euler's continued fraction for $`e`$, proved by Cohn](https://arxiv.org/abs
 
 Three other OpenAI Codex sessions supplied written mathematical reviews
 on 27 December. These are internal readings. The proof requires no
-numerical search or computation and has no Lean verification.
+numerical search or computation and had no Lean verification at
+that time. A [Lean proof](FORMALIZATION.md) was added later.
 
 * Readers 02 and 23 each checked the whole subspace estimate and product
   consequence. They checked the uniform rank gap over rational direct

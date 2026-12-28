@@ -1,5 +1,7 @@
 # Lean formalization of the self-embedding results
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3679) with Claude Opus 5.6.
+
 The results concern [Conjecture 3 in Żak's author manuscript](https://home.agh.edu.pl/~zakandrz/Publikacje/size_maxdegree.pdf#page=4). A finite simple graph $`F`$ of order $`n`$ embeds in its complement if some permutation of its vertices sends every edge to a nonedge. The conjecture says that this holds whenever
 
 ```math
@@ -44,6 +46,8 @@ theorem classification (F : SimpleGraph V) [DecidableRel F.Adj] [Fintype F.edgeS
 ```
 
 ## Proof
+
+The [degree bound for self-embeddings](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/ZakSelfEmbedding/Size.lean#L91-L98) applies [`KaulReinigerGraphPacking.packs_of_topSum_lt`](https://github.com/1337isnot1337/solved-conjectures/blob/35a47ceeaf22255f0edfff65b0bf57e66ca925bd/lean/Conjectures/KaulReinigerGraphPacking/Basic.lean#L381) to two copies of the same graph. [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) formalized that packing theorem with Claude Sonnet 5.6 in [the earlier contribution](https://github.com/1337isnot1337/solved-conjectures/pull/3196).
 
 The clique-union theorem follows the written proof. The needed direction of the Gale–Ryser theorem, for equal row and column sums, is proved in the module.
 

@@ -315,6 +315,7 @@ PARTIAL_CATEGORIES = {
     "erdos-1206-sidon-cubes": "Number theory, packing and partitions",
     "green-12-abelian-mobius-ladder": "Graph theory and discrete geometry",
     "erdos-423-hofstadter": "Number theory, packing and partitions",
+    "intersecting-family-degree": "Combinatorics",
     "ordered-star-cliques": "Graph theory and discrete geometry",
     "hou-wang-even-linear-stars": "Graph theory and discrete geometry",
     "hou-wang-shared-neighbors": "Graph theory and discrete geometry",
@@ -379,12 +380,20 @@ SOURCE_TITLES = {
     "HISTORY.md": "Research history",
     "docs/verification.md": "Verification and reproducible checks",
     "docs/lean-status.md": "Lean formalization status",
+    "docs/lean-status-partial.md": "Partial Lean formalizations",
     "docs/lean-status-written.md": "Written results without Lean formalization",
     "docs/formalization.md": "Lean formalization guide",
 }
-# Rows with Lean work live in the first page; `Not formalized` rows live in the second.
+# The pages that may hold a row of each status. The first one is preferred. A `Partial` row
+# in the table of complete proofs stays valid, so branches from before the split still build.
+# The public site also imports this path when testing the catalogue adapter.
 LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
-LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
+LEAN_STATUS_PAGES = ("docs/lean-status.md", "docs/lean-status-partial.md", LEAN_STATUS_WRITTEN)
+LEAN_STATUS_HOMES = {
+    "full": ("docs/lean-status.md",),
+    "partial": ("docs/lean-status-partial.md", "docs/lean-status.md"),
+    "none": (LEAN_STATUS_WRITTEN,),
+}
 STATUS_LABEL_SLUGS = {
     "Wood on the width of tree-partitions for given pathwidth": "tree-partitions-pathwidth",
     "Fremlin’s question on the range of a positive operator": "positive-operator-range-not-order-closed",
@@ -393,18 +402,41 @@ STATUS_LABEL_SLUGS = {
     "Fremlin’s question on invariant measures of homogeneous compact spaces": "homogeneous-compact-two-invariant-measures",
     "Fremlin’s question on permutation-invariant lower densities": "permutation-invariant-lower-density",
     "Fremlin’s question on Hausdorff measures of the plane and the line": "hausdorff-measures-plane-line",
+    "Banakh–Protasov on cellular coarse structures": "cellular-coarse-structures",
+    "Banakh–Protasov on thin partitions for permutation groups": "thin-partitions-on-omega",
+    "Banakh–Protasov on thin subsets of groups of cardinality ℵ₁": "thin-subsets-aleph-one",
+    "Nagel–Petrović on random monomial algebras": "random-monomial-lefschetz",
+    "Cameron–Gewurz–Merola on the cycle index of generalised wreath products": "wreath-cycle-index",
+    "Cameron’s question on Parker vectors of generalised wreath products": "parker-vectors-wreath",
+    "Banakh–Protasov on closeness and metrizability": "closeness-coarse-structures",
+    "Banakh on large coarse structures": "large-coarse-structures",
+    "Unique unions in circuit systems of matroids": "circuit-systems-unique-union",
+    "Favacchio–Migliore on grids and the weak Lefschetz property": "grid-weak-lefschetz",
+    "Holleben’s questions on skeleta of simplicial complexes": "holleben-skeleton-questions",
     "Pommerenke’s questions on the discriminants of compact plane sets": "discriminants-and-capacity",
     "Shapiro’s question on the disc algebra and homeomorphisms of the circle": "disc-algebra-homeomorphisms",
     "An unbranched level curve of infinite length for a bounded analytic function": "unbranched-level-curve",
     "Absolutely convergent Taylor series and the choice of the centre": "taylor-series-centre",
+    "Jünger–Reinelt–Pulleyblank conjecture on connected edge partitions": "connected-edge-partitions",
+    "Okunev–Tkachenko on suitable sets in free groups of compact spaces": "free-groups-suitable-sets",
+    "Dikranjan–Tkachenko–Tkachuk on suitable sets in extensions and countable unions": "suitable-set-extensions",
+    "Dikranjan–Tkachenko–Tkachuk on suitable sets in Bohr topologies and in small groups": "bohr-suitable-sets",
+    "Tkachenko’s question on suitable sets in linearly orderable groups": "ordered-group-suitable-sets",
+    "Tkachenko’s questions on ω-bounded groups without suitable sets": "omega-bounded-suitable-sets",
     "Hendrey–Wood on optimal tree-decompositions for maximum degree four": "optimal-tree-decompositions-degree-four",
     "Duren’s Tauberian estimate for coefficients of univalent functions": "duren-tauberian-coefficients",
     "Paths of finite length to the boundary of a finely open set": "finely-open-finite-paths",
     "Øksendal’s question on curves that end at a non-peak point": "non-peak-points-finite-paths",
     "Liu–Norin–Wood on tree-decompositions of 3-dimensional grids": "tree-treewidth-3d-grids",
+    "Cameron’s question on groups containing all abelian groups of order p^m": "abelian-minimum-covers",
+    "Zanello on the first half of level Hilbert functions": "zanello-level-first-half",
+    "Types forcing unimodality for pure O-sequences and level algebras": "pure-o-type-five",
+    "Beringer’s Conjecture B on subdivisions and paradoxical reference graphs": "beringer-conjecture-b",
+    "Cameron’s question on inverses of cliques in Cayley graphs": "inverse-cliques",
     "Bukh–Matoušek–Nivasch on flats of codimension two that stab many triangles": "stabbing-triangles-flats",
     "Berndtsson’s conjecture on zeros close to the reals": "berndtsson-zeros-near-reals",
     "Dvořák and coauthors on nearest-neighbour graphs in products": "nearest-neighbour-product-structure",
+    "Klee–Tricot’s conjecture on flats in convex tilings (“at most” version)": "klee-tricot-flats",
     "Huynh and coauthors on a least graph containing every planar graph": "least-planar-universal",
     "Huynh and coauthors on universal graphs for list colouring": "list-colour-universal",
     "Huynh and coauthors on acyclic colouring and universal graphs for surfaces": "acyclic-genus-universal",
@@ -414,6 +446,13 @@ STATUS_LABEL_SLUGS = {
     "Murai’s question on deficient values of Hadamard gap series": "hadamard-gap-deficiency",
     "Ransford’s question on power series bounded on their singular set": "ransford-singular-set",
     "The Gnuschke–Pommerenke question on the lower radial growth of Hadamard gap series": "hadamard-gap-lower-growth",
+    "The last case of the Ulam–Zahorski interpolation problem": "ulam-zahorski-d1-d2",
+    "Ciesielski–Jasinski on differentiable maps of a compact set onto its square": "compact-perfect-set-square",
+    "Kroó on the rate of homogeneous approximation on smooth convex bodies": "kroo-rate-smooth-bodies",
+    "Kroó’s logarithmic lower bound for symmetric convex polytopes": "kroo-lower-bound-corners",
+    "Kroó on homogeneous approximation without symmetry": "kroo-nonsymmetric-bodies",
+    "Kroó’s irrational exponent problem for homogeneous approximation": "kroo-l-alpha-spheres",
+    "Kroó’s question on polytopes that are not convex": "kroo-nonconvex-polytopes",
     "Kulesza’s question on metric completions and dimension": "metric-completions-ind",
     "The order of growth of Pach’s selection constant": "pach-selection-constant",
     "Reciprocal sums after a block of powers of two": "erdos-876-reciprocal-threshold",
@@ -431,9 +470,15 @@ STATUS_LABEL_SLUGS = {
     "White’s question on Volterra values of holomorphic operator functions": "volterra-values",
     "Ortel–Schneider on radial limits of power series with bounded coefficients": "radial-limits-small-coefficients",
     "Myroshnychenko–Ryabogin–Saroglou on symmetric projections": "symmetric-projections",
+    "Balka–Elekes on continuous rigid functions of several variables": "rigid-functions",
+    "García-Ramos–Li on independent pairs in minimal systems": "independent-pairs-minimal",
+    "García-Ramos–Li on minimal actions with uniformly positive mean dimension": "minimal-upmd",
+    "Zhang–Zhou on uniformly positive entropy and threefold mixing": "upe-higher-mixing",
     "Kenkireth–Sajith–Sasidharan’s questions on multi-word-representability": "multi-word-representability",
     "Alon and coauthors on interleaving points on convex curves": "interleaving-convex-curves",
     "Lehner’s problem on universal graphs for classes with few balls": "small-class-universal",
+    "Li–Liao–Ruan on weakly disjoint operators": "weakly-disjoint-operators",
+    "Li–Liao on mixing perturbations of the identity by weighted shifts": "mixing-shift-perturbations",
     "Gutev’s question on weak selections": "weak-selections-metrizable",
     "Banerjee–Bringmann–Keith’s q-product positivity conjectures": "bbk-q-product-monotonicity",
     "Distel and coauthors on treewidth-two blowups of minor-closed classes": "apex-forest-blowups",
@@ -448,15 +493,20 @@ STATUS_LABEL_SLUGS = {
     "Distel and coauthors on blowups of graphs of bounded pathwidth": "pathwidth-four-blowups",
     "Diot–Gavoille’s two-path separator question for planar graphs": "two-path-separators",
     "Sivaraman’s question on coloring square-complementary graphs": "squco-chromatic-number",
+    "Dallard and coauthors on the independence degeneracy of fractionally tree-α-fragile classes": "tree-alpha-fragile-independence-degeneracy",
     "Nguyen–Scott–Seymour on cyclic triangles on both sides of a vertex": "tournament-triangles-both-sides",
+    "Colinot–Newman on domination and the fractional dichromatic number of tournaments": "tournament-domination-fractional-dichromatic",
     "Barnea and coauthors on commensurators of free pro-p groups of different ranks": "free-pro-p-commensurator-rank",
     "Barnea, Ershov and Weigel on commensurators of just infinite groups": "just-infinite-commensurator-types",
     "Wesolek on amenable groups that are not elementary": "amenable-non-elementary-group",
     "Wesolek and Caprace on simple sections of non-elementary groups": "non-elementary-group-without-simple-sections",
     "Caprace and Monod on dense normal subgroups of just infinite groups": "just-infinite-dense-normal-subgroup",
+    "Reid and Wesolek on sequences of chief factors": "elementary-self-chief-factor",
+    "Caprace and Monod on uniformly recurrent subgroups": "non-elementary-group-without-urs",
     "Caprace and Monod on topologically simple elementary groups": "simple-elementary-groups-rank",
     "Barnea and coauthors on perfect automorphism groups of free pro-p groups": "free-pro-p-perfect-automorphisms",
     "Zanello’s question on unimodal level Hilbert functions": "zanello-level-unimodality",
+    "Huang–Rao on the largest degrees in intersecting families": "intersecting-family-degree",
     "Chen–Liu–Qi–Yang’s star-colored clique conjecture": "ordered-star-cliques",
     "Gerbner–Tompkins–Zhou on expansions with bounded matching number": "gtz-expansion-matching",
     "Frankl–Katona on sharp size thresholds for intersecting shadows": "intersecting-shadow-threshold",
@@ -536,6 +586,9 @@ STATUS_LABEL_SLUGS = {
     "Erdős–Purdy triangle maxima in even dimensions": "erdos-purdy-triangle-shapes",
     "Matching size Ramsey numbers for stars with a subdivided edge": "erdos-faudree-subdivided-stars",
     "Erdős–Révész on partial coverage and escape in transient dimensions": "erdos-revesz-partial-cube-profiles",
+    "Benjamini–Schramm on minimal spanning forests and uniqueness": "benjamini-schramm-minimal-spanning-forests",
+    "Lyons–Peres on the uniqueness threshold and invariant spanning trees": "uniqueness-threshold-invariant-spanning-trees",
+    "Lyons–Peres–Schramm on one-ended trees in the wired minimal spanning forest": "wired-minimal-spanning-forest-ends",
     "Erdős–Moser on bilevel subgraphs": "erdos-moser-bilevel-subgraphs",
     "Erdős–Purdy on isosceles triangles in space": "erdos-purdy-isosceles-triangles",
     "Erdős and Balog on distinct circumradii": "erdos-balog-distinct-circumradii",
@@ -548,6 +601,7 @@ STATUS_LABEL_SLUGS = {
     "Pointwise normality in arbitrary real bases": "normality-beyond-pisot",
     "Erdős–Révész on the longest wait for a new site": "erdos-revesz-waiting-times",
     "Dvoretzky–Erdős on convergence of random power series": "erdos-random-series-convergence",
+    "Algom’s problem on the rate of equidistribution for self-similar measures": "effective-self-similar-normality",
     "Bugeaud’s irrationality exponent problem for lacunary binary sums": "bugeaud-lacunary-irrationality",
     "Bugeaud’s self-normality question for Cantor parameters": "bugeaud-cantor-self-normal",
     "Queffélec’s question on normal continued fractions and low digit complexity": "queffelec-continued-fraction-normal",
@@ -556,9 +610,11 @@ STATUS_LABEL_SLUGS = {
     "Cameron’s extremal problem related to biplanes": "cameron-biplane-extremal",
     "Recurrent continued fraction patterns in integer multiples": "continued-fraction-patterns-multiples",
     "Erdős on stretched exponential frequencies": "erdos-stretched-exponential-frequencies",
+    "Algom’s question on Rajchman measures in Pisot bases": "pisot-rajchman-normality",
     "Mendès France on uniform distribution in Pisot Cantor sets": "mendes-france-pisot-cantor",
     "Erdős–Révész on the largest visit class": "erdos-revesz-local-time-histogram",
     "Aougab–Souto’s conjecture on the number of curve types": "curve-type-growth",
+    "Bin–Fuladi–de Mesmay–Tinarrage on universal families for pants decompositions": "universal-pants-families",
     "Parlier on the entropy of curves with bounded self-intersection": "geodesic-intersection-entropy",
     "Balogh–Linz–Patkós on intersecting families with bounded chains": "deep-intersecting-shadows",
     "Balachandran and coauthors on intersecting families with distinct set sizes": "distinct-size-fractional-families",
@@ -568,13 +624,17 @@ STATUS_LABEL_SLUGS = {
     "Krivelevich–Lew–Michaeli on the rigidity of random graphs": "random-graph-rigidity",
     "Krivelevich–Lew–Michaeli on codegree and rigidity": "codegree-rigidity",
     "Haslegrave–Michaeli–Nixon on the rigidity of complements": "bounded-degree-complement-rigidity",
+    "Kim–Lew on Leray numbers of complexes with tolerance one": "tolerance-one-leray",
     "Frankl–Pach’s shattered matchings in maximal intersecting families": "shattered-matchings",
     "Balachandran–Mathew–Mishra’s linear rank question": "tournament-rank",
     "Girão–Illingworth–Scott–Wood on the growth of non-homotopic multigraphs": "non-homotopic-multigraph-growth",
+    "Baader–Jörg–Kosanović on dense curve systems": "dense-curve-systems",
+    "Baader–Jörg–Parlier on the crossing number of polynomial curve systems": "polynomial-curve-systems",
     "Baader–Jörg–Kosanović on the growth of sparse curve systems": "sparse-curve-systems",
     "Erdős–Révész on centres of covered cubes": "erdos-revesz-covered-cube-centres",
     "Erdős–Révész on discoveries in short planar windows": "erdos-revesz-planar-short-windows",
     "Erdős’s weighted lemniscate maximum": "erdos-lemniscate-integral-maximum",
+    "Chow and Yu on missing-digit measures in independent bases": "chow-yu-independent-bases",
     "Erdős–Reddy’s reciprocal approximation problem": "erdos-reddy-reciprocal-approximation",
     "Erdős–Rényi’s singular radii question": "erdos-renyi-singular-radii",
     "Burr–Erdős’s perturbation questions": "burr-erdos-perturbed-sequences",
@@ -829,8 +889,12 @@ STATUS_LABEL_SLUGS = {
     "Gishboliner–Jin–Sudakov on the values of polynomial removal thresholds": "polynomial-removal-thresholds-dense",
     "Huang–Liu on an interval of blowup thresholds": "blowup-threshold-interval",
     "Huang–Liu on accumulation points of blowup thresholds": "blowup-threshold-accumulation-points",
+    "Gishboliner–Huang–Liu on homomorphism thresholds of complete tripartite graphs": "homomorphism-threshold-k123",
+    "Gishboliner–Huang–Liu on the homomorphism threshold of the gem": "homomorphism-threshold-gem",
     "Krill’s problem on minors and the κ-Erdős–Pósa property": "krill-minor-class-erdos-posa",
     "Krill’s problems on trees and the κ-Erdős–Pósa property": "krill-tree-erdos-posa",
+    "Soukup’s problem on girth and homomorphisms": "girth-clique-free-targets",
+    "Soukup’s problems on common uncountably chromatic subgraphs": "common-uncountable-chromatic-subgraphs",
     "Soukup’s complementary graph product problem": "soukup-complementary-graph-product",
     "Balan–Jiang factorization constant": "balan-jiang-factorization",
     "Sharp GTZ bound for six equal-norm rows": "gtz-real-submatrices",
@@ -1486,6 +1550,7 @@ class Result:
     scope: str = "result"
     search: str = ""
     checked_scope: str = ""
+    status_page: str = ""
 
 
 class Builder:
@@ -1722,12 +1787,12 @@ class Builder:
                     status = "full" if text.startswith("Complete") else "partial" if text.startswith("Partial") else "none" if text == "Not formalized" else None
                     if status is None:
                         raise ValueError(f"Unknown authoritative Lean status: {label}: {text}")
-                    expected_page = LEAN_STATUS_WRITTEN if status == "none" else LEAN_STATUS_PAGES[0]
-                    if page != expected_page:
-                        raise ValueError(f"Move the {text!r} row for {slug} from {page} to {expected_page}")
+                    if page not in LEAN_STATUS_HOMES[status]:
+                        raise ValueError(f"Move the {text!r} row for {slug} from {page} to {LEAN_STATUS_HOMES[status][0]}")
                     if results[slug].status != status:
                         raise ValueError(f"Stale catalogue status for {slug}: {results[slug].status}; {page} says {status}. Reconcile the source indexes before publishing.")
                     results[slug].checked_scope = clean_text(plain(cells[2][-1]))
+                    results[slug].status_page = page
                     checked.add(slug)
         ranked = {slug for slug, result in results.items() if result.scope == "result"}
         # Unranked work with a Lean claim also needs an authoritative status.
@@ -2136,7 +2201,8 @@ class Builder:
                 "results/pomerance-sarkozy-fluctuations/PROCESS.md",
             }:
                 page_status = "partial"
-            status = f'<p class="article-meta"><span class="status" data-status="{page_status}">{STATUS_LABELS[page_status]}</span><a href="{self.url("docs/lean-status-written/" if result.status == "none" else "docs/lean-status/")}">Exact checked scope</a></p>'
+            scope_page = result.status_page or LEAN_STATUS_HOMES[result.status][0]
+            status = f'<p class="article-meta"><span class="status" data-status="{page_status}">{STATUS_LABELS[page_status]}</span><a href="{self.url(scope_page.removesuffix(".md") + "/")}">Exact checked scope</a></p>'
             if result.checked_scope:
                 status += f'<details class="scope-details"><summary>What Lean checks</summary><p>{escape(result.checked_scope)}</p></details>'
             note = SCOPE_NOTES.get(result.scope)

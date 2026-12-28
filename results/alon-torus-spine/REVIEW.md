@@ -29,7 +29,7 @@ Both readers then checked the changed passages in the current version, Git blob 
 
 A third session, also Claude, had read the first version in full and passed it as well. Its remarks concerned the same passages, and the current version covers them.
 
-The readers took the inequality of Plünnecke and Petridis as given and did not search for earlier work. There is no Lean proof and no external refereeing.
+The readers took the inequality of Plünnecke and Petridis as given and did not search for earlier work. There is no external refereeing. A [Lean proof](FORMALIZATION.md) was added later.
 
 ## Numerical test
 
