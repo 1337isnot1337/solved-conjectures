@@ -199,6 +199,8 @@ def interlacing_summary(intervals):
 
 
 def replay(write_certificate=False):
+    if not __debug__:
+        raise RuntimeError("Run this verifier without Python optimization so its assertions are checked")
     alphabet = 9
     shape = ((2, 2, 1), (1, 0, 0))
     runs = tuple(column_runs(*shape))
@@ -250,7 +252,7 @@ def replay(write_certificate=False):
     if write_certificate:
         CERTIFICATE.write_text(json.dumps(data) + '\n')
         print(f'wrote {CERTIFICATE}')
-    elif CERTIFICATE.exists():
+    else:
         assert json.loads(CERTIFICATE.read_text()) == data
         print(f'{CERTIFICATE.name} matches the isolating intervals above')
 

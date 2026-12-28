@@ -33,4 +33,4 @@ Two independent internal Codex readers checked the complete proof and supplement
 * `PROOF.md` — `a612d296276497bafc763262fbbddfa871ab41ed5dd42b61418ce5bea3a3dd95`
 * `LITERAL.md` — `d1ed23e41f266bbc5903f20788155e70e22ca22116d7cd4ce1ffc9c98e7c1ebf`
 
-All estimates are given in the texts and can be checked by hand. The proof uses no computer search, numerical approximation, Lean formalization or external referee report.
+All estimates are given in the texts and can be checked by hand. The proof uses no computer search, numerical approximation or external referee report. A [Lean proof](FORMALIZATION.md) was added later.

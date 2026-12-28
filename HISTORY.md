@@ -1,5 +1,165 @@
 # History
 
+## 28 December 2026 — A consecutive-width skew Schur interlacing counterexample
+
+For the shapes (2,2,1)/(1) and (3,3,2)/(2) over nine letters, both degree-15 Ehrhart numerators have real roots, and those roots fail to alternate. [Publication note](docs/research-results/skew-schur-width-interlacing/README.md).
+
+## 28 December 2026 — Real-rooted parking excedances at half density
+
+For m cars and n spaces with m < n and n ≥ 2m−1, the strict preference excedance polynomial has m simple negative roots. The roots strictly interlace as the number of cars increases with the number of spaces fixed. [Publication note](docs/research-results/parking-half-density/README.md).
+
+## 28 December 2026 — Root and interlacing bounds for ordinary set partitions
+
+The package proves real-rootedness through degree three for size cutoff at least four, gives an additional analytic range of unbounded degree, and supplies interlacing results at large cutoffs. [Publication note](docs/research-results/set-partition-root-ranges/README.md).
+
+## 28 December 2026 — An explicit log-squared growth bound for Shentu’s subset counts
+
+The proof bounds the lower limit of log(a(n)) divided by (log n)² below by (log 2)/16 for OEIS A400093, and gives the adjacent ratio estimate used in the induction. [Publication note](docs/research-results/shentu-explicit-growth-bound/README.md).
+
+## 28 December 2026 — The sharp onset of Morse-link periodicity
+
+The first periodic index modulo each power of three is determined exactly. For exponent r ≥ 3 it is max(1, ceil((r−4)/2)). [Publication note](docs/research-results/morse-link-period-onset/README.md).
+
+## 28 December 2026 — Gao–Gu’s valuation formula fails on the proposed tail
+
+Indices 7, 8 and 2055 rule out the proposed 2-adic valuation formula even after discarding indices below seven, for every positive parameter congruent to 93 modulo 32768. [Publication note](docs/research-results/gao-gu-tail-obstruction/README.md).
+
+## 28 December 2026 — Searles counterexamples in even dimensions
+
+Farzeen Ilyas Zargar’s [construction](results/searles-counterexample/EVEN.md) gives counterexamples to both Fibonacci bounds in every even dimension from eight onward. [Reviewed research submission](https://github.com/1337isnot1337/solved-conjectures/pull/3005).
+
+## 28 December 2026 — Lean proof on Żak’s self-embedding conjecture
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the counterexamples and the classifications](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-self-embedding/FORMALIZATION.md) for clique unions, subcubic graphs and all orders through fourteen. The Lean kernel performs the finite search.
+
+## 27 December 2026 — Hypercyclic and mixing operators
+
+Claude and Cinna Davis [answer](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/weakly-disjoint-operators/README.md) two questions of [Li, Liao and Ruan](https://arxiv.org/abs/2512.08519v2) on operators whose direct sums are hypercyclic. A mildly mixing operator need not have return sets that meet the differences of every IP-set, unlike a mildly mixing compact system. On the other hand there is a family $`\mathcal F`$ for which $`\mathcal F`$-transitivity is the same as weak disjointness from all $`\mathcal F`$-transitive operators, which is impossible for compact systems. They also [prove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mixing-shift-perturbations/README.md) that every operator $`I+B_w`$ with a bilateral weighted shift and weights tending to zero can be made mixing by an arbitrarily small change of the weights. This answers [Question 5.9](https://arxiv.org/pdf/2609.10957v2#page=30) of Li and Liao.
+
+## 28 December 2026 — Lean proof on Hadamard gap series
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the proof that Hadamard gap series with unbounded characteristic have no finite deficient value](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hadamard-gap-deficiency/FORMALIZATION.md).
+
+## 27 December 2026 — Dense systems of curves on surfaces
+
+Claude and Cinna Davis answer [Question 2 of Baader, Jörg and Kosanović](https://arxiv.org/pdf/2510.14429v1#page=2). For $`\alpha\gt1`$ the logarithm of the largest number of simple closed curves on the surface of genus $`g`$ with average intersection number at most $`g^\alpha`$ [is](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/dense-curve-systems/README.md) $`(3(\alpha-1)+o(1))\,g\log g`$. The fixed genus case answers [Question 3 of Jörg](https://arxiv.org/pdf/2403.05148v1#page=27). The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/dense-curve-systems/PROOF.md) uses a conformal metric that measures crossings by area. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/dense-curve-systems/REVIEW.md) lists the internal checks.
+
+## 27 December 2026 — The constant for polynomial curve systems
+
+Claude and Cinna Davis answer [Question 1 of Baader, Jörg and Parlier](https://arxiv.org/pdf/2601.20588v1#page=8). The least crossing number of $`g^{1+\alpha}`$ pairwise non-isotopic simple closed curves on the surface of genus $`g`$, divided by $`g^{1+2\alpha}(\log g)^2`$, [converges to](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polynomial-curve-systems/README.md) $`\alpha^2/(4\pi^2)`$. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polynomial-curve-systems/PROOF.md) extends the earlier result on sparse curve systems. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polynomial-curve-systems/REVIEW.md) lists the internal checks.
+
+## 28 December 2026 — Lean proof on homogeneous approximation on polytopes that are not convex
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3717) with Claude Opus 5.6. New Lean modules give the negative answer to [Problem 6 in Kroó’s survey](results/kroo-nonconvex-polytopes/FORMALIZATION.md) in every dimension at least two. They also prove the lower bound for the exceptional zero set.
+
+## 28 December 2026 — Lean proof on thin subsets of groups
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3716) with Claude Opus 5.6. New Lean modules give the negative answer to [Problem 6.10 of Banakh and Protasov](results/thin-subsets-aleph-one/FORMALIZATION.md) in ZFC, with one group for all values of n.
+
+## 28 December 2026 — Lean proof on closeness and coarse structures
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3715) with Claude Opus 5.6. New Lean modules answer [Problems 2.11 and 2.14 of Banakh and Protasov](results/closeness-coarse-structures/FORMALIZATION.md) in ZFC. They also cover the related question of Protasov on cellular structures.
+
+## 28 December 2026 — Lean proof for Kroó’s irrational exponent problem
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3714) with Claude Opus 5.6. New Lean modules answer [Problem 5 in Kroó’s survey](results/kroo-l-alpha-spheres/FORMALIZATION.md) on homogeneous approximation, for every real exponent between 0 and 1 and in every dimension.
+
+## 28 December 2026 — Lean proof on girth and homomorphisms
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3713) with Claude Opus 5.6. New Lean modules answer [Problem 10.1 of D. T. Soukup’s list](results/girth-clique-free-targets/FORMALIZATION.md). The statement is true for girth bounds up to 5 and false from 6 on. The theorem on Henson’s graph is covered too.
+
+## 28 December 2026 — Lean proof on common uncountably chromatic subgraphs
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3712) with Claude Opus 5.6. A new Lean module answers [Problems 4.2 and 4.3 of D. T. Soukup’s list](results/common-uncountable-chromatic-subgraphs/FORMALIZATION.md) in ZFC, with one graph for both. It also proves that a Countryman line exists.
+
+## 28 December 2026 — Lean proof of the reciprocal approximation rate
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the exact rate of reciprocal polynomial approximation on the half-line](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-reddy-reciprocal-approximation/FORMALIZATION.md). This answers Problem 2 of Erdős and Reddy. The two readings of their Problem 10 are covered too.
+
+## 28 December 2026 — Lean disproof of Yang’s depth conjecture
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the proof that Yang’s Conjecture 5.1 is false](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/yang-kappa-depth/FORMALIZATION.md), with the sequence of depth 82 in the written proof. They also cover the printed form of the recurrence.
+
+## 28 December 2026 — Lean proof on inverses of cliques in Cayley graphs
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the counterexamples to Cameron’s Problem 20](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/inverse-cliques/FORMALIZATION.md), on square grids and on $`2\times2`$ matrices.
+
+## 28 December 2026 — Lean proof of the last Ulam–Zahorski case
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the last case of the Ulam–Zahorski problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ulam-zahorski-d1-d2/FORMALIZATION.md): every differentiable function agrees with a $`C^2`$ function on a non-empty perfect set. They include Whitney’s extension theorem for $`C^2`$ functions and compact subsets of the line.
+
+## 28 December 2026 — Lean proof of Kroó’s logarithmic lower bound
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [Kroó’s lower bound for homogeneous approximation](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kroo-lower-bound-corners/FORMALIZATION.md) on convex bodies symmetric about the origin with a corner. The error is at least a constant over log n. This answers Problems 3 and 4 of Kroó’s survey.
+
+## 28 December 2026 — Lean proof on domination in tournaments
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the proof that Conjectures 4 and 5 of Colinot and Newman are false](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-domination-fractional-dichromatic/FORMALIZATION.md). The formalization includes the explicit tournaments on 114 and 670 vertices.
+
+## 28 December 2026 — Lean disproof of Beringer’s Conjecture B
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the proof that Beringer’s Conjecture B is false](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/beringer-conjecture-b/FORMALIZATION.md). The formalization includes Zeng’s theorem that his digraph is dangerous.
+
+## 28 December 2026 — Lean proof on the homomorphism threshold of the gem
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the proof that the homomorphism threshold of the gem is 2/5](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/homomorphism-threshold-gem/FORMALIZATION.md), also for graphs of bounded VC-dimension.
+
+## 28 December 2026 — Lean proof on the homomorphism threshold of K(1,2,3)
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the proof that the homomorphism threshold of K(1,2,3) is at least 15/44](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/homomorphism-threshold-k123/FORMALIZATION.md). This refutes Conjecture 1.2 of Gishboliner, Huang and Liu.
+
+## 28 December 2026 — Lean proof on an interval of blowup thresholds
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the proof of Conjecture 4.8 of Huang and Liu](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/blowup-threshold-interval/FORMALIZATION.md). Every rational number in $`[\frac25,\frac12)`$ is a blowup threshold.
+
+## 28 December 2026 — Partial Lean proof on full stars
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the exact answer for full stars with a bounded matching number](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/full-star-matching/FORMALIZATION.md), including the criterion with affine planes. The bound for the number of bit operations is not formalized.
+
+## 28 December 2026 — Lean disproof of the upper bound conjecture for Eulerian lattices
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the proof that Kalai’s generalized upper bound conjecture fails for Eulerian lattices](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/eulerian-lattice-upper-bound/FORMALIZATION.md) for d = 5, d = 7 and all d ≥ 9, and that it holds for d ≤ 4.
+
+## 28 December 2026 — Lean proof on packing constants of sums with ℓ₁
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the packing and covering constants of sums with ℓ₁](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/l1-sums-packing-constant/FORMALIZATION.md), which answer two problems of De Bernardi, Russo, Sezgek and Somaglia.
+
+## 28 December 2026 — Lean proof on intersecting shadows
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the sharp size thresholds in the intersecting shadow inequality](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/intersecting-shadow-threshold/FORMALIZATION.md), which answer Problem 7.4 of Frankl and Katona.
+
+## 28 December 2026 — Lean proof on radial limits of power series
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the theorem on prescribed radial limits with small coefficients](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/radial-limits-small-coefficients/FORMALIZATION.md) and its corollaries.
+
+## 28 December 2026 — Lean proof on Finch's continuous problem
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the integral bound, the counterexample and the integer coincidences](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/finch-continuous-maximum/FORMALIZATION.md).
+
+## 28 December 2026 — Separate page for partial Lean proofs
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to move the 150 rows for partial proofs from the [Lean status page](docs/lean-status.md) to [their own page](docs/lean-status-partial.md), because the page was close to its size limit. No row text or status changed.
+
+## 28 December 2026 — Lean proof on touching graphs of balls
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the blowup theorem for touching graphs of balls](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ball-touching-graph-blowups/FORMALIZATION.md) in every dimension at least two.
+
+## 28 December 2026 — Lean proof on shattered matchings
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the bounds for shattered matchings in maximal intersecting families](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/shattered-matchings/FORMALIZATION.md) and the results of both notes.
+
+## 28 December 2026 — Lean proof on nearest-neighbour graphs in products
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the negative answers to Conjecture 28 and Open Problem 29](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/nearest-neighbour-product-structure/FORMALIZATION.md) in dimension three and higher.
+
+## 28 December 2026 — Lean proof on harmonic overshoots
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the power bound conjectured by Erdős and Graham](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-314-harmonic-overshoots/FORMALIZATION.md), its logarithmic strengthening and the subspace estimate behind them. The formalization also proves the transcendence of e.
+
+## 28 December 2026 — Lean proof on weak diameter colorings
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the quadratic weak diameter bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/treewidth-weak-diameter/FORMALIZATION.md) for graphs of bounded treewidth, with the versions for dominated bags and weighted graphs.
+
 ## 28 December 2026 — Lean proof on the range of a positive operator
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the negative answer to Problem 375Z](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/positive-operator-range-not-order-closed/FORMALIZATION.md) for the regular open algebra of the line, with Fremlin’s definition of the function space.
@@ -59,10 +219,6 @@ Claude and Cinna Davis [show](https://github.com/1337isnot1337/solved-conjecture
 ## 27 December 2026 — Large coarse structures
 
 Claude and Cinna Davis [show](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/large-coarse-structures/README.md) that there are $`2^{\mathfrak c}`$ pairwise non-asymorphic large finitary coarse structures on the natural numbers. [Banakh](https://arxiv.org/abs/2002.08800v7) had asked whether there are infinitely many or continuum many. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/large-coarse-structures/PROOF.md) builds a monoid of injections along the distributivity number and computes its orbits on ultrafilters.
-
-## 28 December 2026 — A consecutive-width skew Schur interlacing counterexample
-
-For the shapes (2,2,1)/(1) and (3,3,2)/(2) over nine letters, both degree-15 Ehrhart numerators have real roots, and those roots fail to alternate. [Publication note](docs/research-results/skew-schur-width-interlacing/README.md).
 
 ## 28 December 2026 — Lean proof on consecutive restricted sumsets
 

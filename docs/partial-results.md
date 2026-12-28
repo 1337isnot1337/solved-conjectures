@@ -307,6 +307,16 @@ These entries have later solutions, pending claims or earlier work that affects 
 
 ## Supplements and corrections
 
+- [Gao–Gu’s valuation formula fails on the proposed tail](../docs/research-results/gao-gu-tail-obstruction/README.md). Indices 7, 8 and 2055 rule out the proposed 2-adic valuation formula even after discarding indices below seven, for every positive parameter congruent to 93 modulo 32768.
+
+- [The sharp onset of Morse-link periodicity](../docs/research-results/morse-link-period-onset/README.md). The first periodic index modulo each power of three is determined exactly. For exponent r ≥ 3 it is max(1, ceil((r−4)/2)).
+
+- [An explicit log-squared growth bound for Shentu’s subset counts](../docs/research-results/shentu-explicit-growth-bound/README.md). The proof bounds the lower limit of log(a(n)) divided by (log n)² below by (log 2)/16 for OEIS A400093, and gives the adjacent ratio estimate used in the induction.
+
+- [Root and interlacing bounds for ordinary set partitions](../docs/research-results/set-partition-root-ranges/README.md). The package proves real-rootedness through degree three for size cutoff at least four, gives an additional analytic range of unbounded degree, and supplies interlacing results at large cutoffs.
+
+- [Real-rooted parking excedances at half density](../docs/research-results/parking-half-density/README.md). For m cars and n spaces with m < n and n ≥ 2m−1, the strict preference excedance polynomial has m simple negative roots. The roots strictly interlace as the number of cars increases with the number of spaces fixed.
+
 - [A consecutive-width skew Schur interlacing counterexample](../docs/research-results/skew-schur-width-interlacing/README.md). For the shapes (2,2,1)/(1) and (3,3,2)/(2) over nine letters, both degree-15 Ehrhart numerators have real roots, and those roots fail to alternate.
 
 - [Two-set permutations, Erdős 197](../results/erdos-197-two-set-permutations/). A full Lean claim posted on 3 December predates this collection’s 12 December argument. The entry is unranked pending review.

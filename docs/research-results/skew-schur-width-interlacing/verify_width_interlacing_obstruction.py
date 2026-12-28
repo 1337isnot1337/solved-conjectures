@@ -24,6 +24,8 @@ def wronskian(left, right, x):
 
 
 def replay():
+    if not __debug__:
+        raise RuntimeError("Run this verifier without Python optimization so its assertions are checked")
     alphabet = 9
     shape = ((2, 2, 1), (1, 0, 0))
     runs = tuple(column_runs(*shape))
