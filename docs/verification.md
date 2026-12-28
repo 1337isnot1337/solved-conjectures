@@ -5233,6 +5233,10 @@ The Lean module [`HszShiftedSums.lean`](https://github.com/1337isnot1337/solved-
 
 The Lean module [`SqucoChromaticNumber.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/SqucoChromaticNumber.lean) proves the written theorems and is part of the `scripts/verify_lean.sh` package gate. Its finite checks for the sixteen small primes are kernel computations in a separate file and take a few minutes. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/squco-chromatic-number/FORMALIZATION.md).
 
+## Ortel–Schneider on radial limits of power series with bounded coefficients
+
+The Lean module [`RadialLimitsSmallCoefficients.lean`](../lean/Conjectures/RadialLimitsSmallCoefficients.lean) proves the theorem, both corollaries and that square summable coefficients are not enough. The remark on the whole sequence of partial sums is not formalized. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/radial-limits-small-coefficients/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

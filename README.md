@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 581 ranked results:** ✅ 283 verified · 🟡🟢 73 partial · ⬜ 225 none
+**Lean proofs of the 581 ranked results:** ✅ 284 verified · 🟡🟢 73 partial · ⬜ 224 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -186,7 +186,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **192.** [Han’s simultaneous spherical-harmonic saturation question](results/han-spherical-harmonic-saturation/) | ✅ | **458.** [Buratti–Galici–Montinaro–Nakić–Wassermann’s cyclic additive (511, 7, 1)-design question](results/cyclic-additive-steiner-511/) | ✅ |
 | **193.** [Steinerberger’s small-average eigenfunction norm question](results/steinerberger-small-average-eigenfunction-norms/) | 🟡 | **459.** [Pula–Song–Wanless conjecture](results/pula-song-wanless/) | 🟡 |
 | **194.** [Berndtsson’s conjecture on zeros close to the reals](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/berndtsson-zeros-near-reals/README.md) | ⬜ | **460.** [de Berg–Sadhukhan–Spieksma’s stable domination threshold](results/de-berg-sadhukhan-spieksma-stable-domination-threshold/) | ✅ |
-| **195.** [Ortel–Schneider on radial limits of power series with bounded coefficients](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/radial-limits-small-coefficients/README.md) | ⬜ | **461.** [Coulangeon–Lazzarini’s two-shell conjecture](results/coulangeon-lazzarini-two-shells/) | ✅ |
+| **195.** [Ortel–Schneider on radial limits of power series with bounded coefficients](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/radial-limits-small-coefficients/README.md) | ✅ | **461.** [Coulangeon–Lazzarini’s two-shell conjecture](results/coulangeon-lazzarini-two-shells/) | ✅ |
 | **196.** [Erdős–Herzog–Piranian on exponents of univalent series](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-herzog-piranian-univalent-series/README.md) | ⬜ | **462.** [Cameron’s question on inverses of cliques in Cayley graphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/inverse-cliques/README.md) | ⬜ |
 | **197.** [Pommerenke’s questions on the discriminants of compact plane sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/discriminants-and-capacity/README.md) | ⬜ | **463.** [Kovalev's conjecture](results/kovalev-hardy-duality/) | ✅ |
 | **198.** [Shapiro’s question on the disc algebra and homeomorphisms of the circle](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/disc-algebra-homeomorphisms/README.md) | ⬜ | **464.** [Kenkireth–Sajith–Sasidharan’s questions on multi-word-representability](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/multi-word-representability/README.md) | ⬜ |

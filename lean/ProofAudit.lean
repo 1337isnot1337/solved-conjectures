@@ -18451,7 +18451,19 @@ run_cmd do
     `SqucoChromaticNumber.chromaticNumber_squco_not_bounded,
     `SqucoChromaticNumber.lemma_one,
     `SqucoChromaticNumber.lemma_four,
-    `SqucoChromaticNumber.inequality_one]
+    `SqucoChromaticNumber.inequality_one,
+    `RadialLimitsSmallCoefficients.theorem1,
+    `RadialLimitsSmallCoefficients.corollary2_complex,
+    `RadialLimitsSmallCoefficients.corollary2_ereal,
+    `RadialLimitsSmallCoefficients.corollary2_ereal_angle,
+    `RadialLimitsSmallCoefficients.corollary3,
+    `RadialLimitsSmallCoefficients.ortel_schneider,
+    `RadialLimitsSmallCoefficients.not_square_summable,
+    `RadialLimitsSmallCoefficients.partial_sums_converge,
+    `RadialLimitsSmallCoefficients.coefficient_growth,
+    `RadialLimitsSmallCoefficients.lemma4,
+    `RadialLimitsSmallCoefficients.lemma5,
+    `RadialLimitsSmallCoefficients.G_eq_log]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

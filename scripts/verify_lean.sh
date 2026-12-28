@@ -10343,6 +10343,15 @@ modules=(
   Conjectures.KomornikFeng
   Conjectures.SqucoChromaticNumber.Tables
   Conjectures.SqucoChromaticNumber
+  Conjectures.RadialLimitsSmallCoefficients.CircleMeasure
+  Conjectures.RadialLimitsSmallCoefficients.HalfPlane
+  Conjectures.RadialLimitsSmallCoefficients.Factor
+  Conjectures.RadialLimitsSmallCoefficients.Product
+  Conjectures.RadialLimitsSmallCoefficients.Step
+  Conjectures.RadialLimitsSmallCoefficients.Construction
+  Conjectures.RadialLimitsSmallCoefficients.Oscillation
+  Conjectures.RadialLimitsSmallCoefficients.Hardy
+  Conjectures.RadialLimitsSmallCoefficients
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
