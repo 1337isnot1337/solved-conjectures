@@ -5750,7 +5750,7 @@ Read the [proof and review](../docs/research-results/set-partition-root-ranges/R
 
 ```sh
 mkdir -p docs/research-results/set-partition-root-ranges/results
-python3 -I -B docs/research-results/set-partition-root-ranges/verify_quadratic.py
+python3 -B docs/research-results/set-partition-root-ranges/verify_quadratic.py
 python3 -B docs/research-results/set-partition-root-ranges/verify_cubic.py
 python3 -B docs/research-results/set-partition-root-ranges/verify_interlacing_strip.py
 ```
