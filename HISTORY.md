@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on the range of a positive operator
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the negative answer to Problem 375Z](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/positive-operator-range-not-order-closed/FORMALIZATION.md) for the regular open algebra of the line, with Fremlin’s definition of the function space.
+
 ## 28 December 2026 — Lean proof on optimal tree-decompositions
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the theorem for maximum degree four](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/optimal-tree-decompositions-degree-four/FORMALIZATION.md). The proof defines tree-decompositions and treewidth and shows that the complete graph on five vertices forces the bound of four.
