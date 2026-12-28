@@ -1,5 +1,7 @@
 # Lean formalization of the Gilboa–Hefetz comparison
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3371) with Claude Sonnet 5.6.
+
 The [Lean source](../../lean/Conjectures/GilboaHefetzDegree.lean), namespace `GilboaHefetzDegree`, formalizes the theorem of the written proof, the two exact thresholds and the strict comparison. The only axioms used are `propext`, `Classical.choice` and `Quot.sound`.
 
 ## Definitions

@@ -87,7 +87,7 @@ Gröchenig’s upper-density result is excluded after a [checked earlier resolut
 
 ## Three written proofs
 
-The [Gilboa–Hefetz comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gilboa-hefetz-degree/README.md) has a [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gilboa-hefetz-degree/PROOF.md) and [independent reviews](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gilboa-hefetz-degree/REVIEW.md). A [Python check](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gilboa-hefetz-degree/check.py) covers the first strict example. It was later [formalized in Lean](../results/gilboa-hefetz-degree/FORMALIZATION.md).
+The [Gilboa–Hefetz comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gilboa-hefetz-degree/README.md) has a [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gilboa-hefetz-degree/PROOF.md) and [independent reviews](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gilboa-hefetz-degree/REVIEW.md). A [Python check](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gilboa-hefetz-degree/check.py) covers the first strict example. It was later [formalized in Lean](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gilboa-hefetz-degree/FORMALIZATION.md).
 
 The [rainbow rectangle classification](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cho-rainbow-rectangles/README.md) has a [written review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cho-rainbow-rectangles/AUDIT.md). The Python checks cover a finite range. No part of the proof has been formalized in Lean.
 
@@ -96,3 +96,57 @@ The [congruence for small covers of Latin squares](https://github.com/1337isnot1
 ## Marble problem
 
 The [marble problem](https://github.com/1337isnot1337/solved-conjectures/tree/main/docs/xkcd-2529) has a targeted Lean build, declaration audit and kernel replay covering 178 modules and 157 required names. The exact count and the two limiting regimes use the uniform law on completed self-avoiding walks. The [extra quantitative estimate](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/Asides/Xkcd2529Conditional.lean) has two explicit hypotheses.
+
+## Repeated pairs
+
+**Erdős–Galvin–Hajnal’s repeated-pair partition problem**
+
+`EGHRepeatedPairPartition.pairRainbow_implies_arrowT6` proves the [positive direction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-galvin-hajnal-repeated-pair-partition/README.md) $`\aleph_1\to(\aleph_1,T_6)^3`$ from the two-bounded pair-rainbow relation, the explicit hypothesis `PairRainbow`. The combinatorics of the new forcing are proved as plain poset theorems with no hypotheses: free amalgamation keeps the canonical property and omits $`T_5`$ and $`T_6`$, the Δ-system lemma, the Knaster and ccc properties on $`\omega_1`$, and the density step. Forcing metatheory, the consistency of the rainbow relation and the independence conclusion are not formalized. [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-galvin-hajnal-repeated-pair-partition/FORMALIZATION.md)
+
+## Block tilings
+
+**Rota’s basis conjecture (flag-block transfer)**
+
+`RotaFlagBlockTilings.prescribed_factor_threshold_iff` proves the [prescribed-block criterion](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rota-flag-block-tilings/PROOF.md). Fix a partition of $`n`$ rows into blocks of size $`s`$ with $`n\gt0`$. Every $`n\times n`$ bipartite graph in which each vertex misses at most $`K`$ opposite vertices admits a factor of complete $`K_{s,s}`$ blocks respecting that partition if and only if $`n\ge2sK`$. `prescribed_factor_budgets_iff` proves the sharp separate-budget criterion $`\min(K_L,m)+\min(K_R,m)\le m`$ with $`m=n/s`$. `flag_transfer` lifts the square Rota statement for each nonunit quotient layer, taken as an explicit hypothesis as in the source, to a Rota transversal decomposition. The irregular-block, multiplicity and repair notes are not formalized. [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rota-flag-block-tilings/FORMALIZATION.md)
+
+## Two turns
+
+**Meyniel’s conjecture (partial)**
+
+`MeynielGuardedTerritory.capture_two_turns` proves the [two-turn staging bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/meyniel-cop-number/PROOF.md) for a robber confined to the territory. If every vertex of each part $`R_i`$ of the robber’s territory is within distance two of a stage vertex $`z_i`$, then $`\sum_i\lfloor\sqrt{2\lvert R_i\rvert}\rfloor`$ additional cops suffice after setup for capture within two cop turns. `capture_two_turns_fractional` proves the fractional version, and `capture_two_turns_radius_two` the radius-two corollary. The guards are modelled by confining the robber to the territory. The horizon extension, the mobile endgames and the obstruction notes are not formalized. [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/meyniel-cop-number/FORMALIZATION.md)
+
+## Order 2396
+
+**Hadamard order-2396 partial results**
+
+The full signed-automorphism group excludes order 479, with both norm proofs checked. The fixed-border common multiplier group is cyclic of order dividing four and every preserving subgroup leaves at least 151 sign orbits. On any finite abelian group with a subgroup of index four, the original four sign rows and raw correlation equations yield an actual bordered Hadamard matrix; normalization, the literal finite border, and all fourteen size-149 baseline patterns are proved. The length-598 order-eleven obstruction is complete. The actual two-row Hadamard construction and quotient transport are checked. For length 1197, the actual common multiplier order is proved to divide 27; exclusion of order 27 and the finite quotient/no-lift certificates remain candidates.
+
+## Cluster profiles
+
+**Erdős–Szekeres convex polygon conjecture (partial)**
+
+`ErdosSzekeresClusterProfiles.OrderedCluster.maxConv_eq`, `maxCap_eq` and `maxCup_eq` prove the exact [gluing formulas](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-szekeres-ordered-cluster-profiles/PROOF.md) with no hypotheses: in an ordered cluster in general position, the maximum convex-position, cap and cup sizes are determined by the representative quotient, the block profiles and the neighbour tests. `conv_exact` and `chain_exact` give upper bounds and show attainment for each feasible index set. `threshold_of_profile_bound` derives the threshold bound, taking the per-block Baek–Balko bound (Theorem 8) as an explicit hypothesis. The recursive profile, quota and arbitrary-slope notes are not formalized. [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-szekeres-ordered-cluster-profiles/FORMALIZATION.md)
+
+## Set systems
+
+**Gyárfás–Sumner for edge-stable graphs and shift subgraphs**
+
+`GyarfasSumnerSetDefined.gyarfas_sumner_set_defined` proves the [theorem for arbitrary set-defined classes](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gyarfas-sumner-set-defined/PROOF.md) with no hypotheses. For every $`d`$ and finite forest $`F`$ there is $`C`$ such that every finite graph whose vertices are distinct $`d`$-tuples, with adjacency decided by a common test of the cross-equality pattern, and with no induced $`F`$, satisfies $`\chi(G)\le C\,\omega(G)^{2^d-1}`$. The directed-test variant is also proved. The edge-stable theorem, the algebraic applications and the comb-or-ladder theorem have no local formalization. [Hodor, Illingworth, Micek and Steiner](https://github.com/RaphaelSteiner21/gyarfas-sumner/blob/403d60e417e1c7c0c7c25b18bb2e7962ab4c2104/Solution.lean#L9-L14) give the general qualitative theorem. [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gyarfas-sumner-set-defined/FORMALIZATION.md)
+
+## Essential components
+
+**Ge–Lê’s polynomial essential-component problem**
+
+`GeLeEssentialComponents.exists_set_density_unchanged_by_fg_semigroup_sums` proves the polynomial theorem in Ge and Lê’s truncated form over every finite field: one set of density $`\alpha`$ keeps density $`\alpha`$ after adding any nonempty subset of bounded sums from any finitely generated monoid. `geLe_F2_not_isEssentialComponent` gives the negative answer to their final Problem in $`\mathbb F_2[t]`$. Prove2Me also verified the [integer one-shift estimate](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ge-le-essential-components/FORMALIZATION.md#one-shift-density-gain) by [@Klebiano](https://prove2.me/submissions/2aa5fa68-4bd8-40c8-92d7-c340c4791b5f). The untruncated variant, error rate, deterministic listing algorithm and vector-space construction remain written. [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ge-le-essential-components/FORMALIZATION.md)
+
+## Inverse switching
+
+**Edel–Pott’s APN switching invariant problem**
+
+`InverseAPNSwitching.inverse_switch_isAPN_iff` proves Theorem 1 over `GaloisField 2 n` for every odd $`n\ge3`$ and $`u\ne0`$: $`I+uf`$ is APN exactly when $`f`$ is a constant plus $`\mathrm{Tr}(Ax+B/x)`$ with $`\mathrm{Tr}(Bu)=0`$. `inverse_switch_finrank` shows that the switches form a subspace of dimension $`2n`$, and `inverse_switch_EA` gives EA equivalence to inversion. Prove2Me verified the [affine orbit criterion](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/inverse-apn-switching/FORMALIZATION.md#affine-orbit-recognition) by [@Klebiano](https://prove2.me/submissions/6c4685a9-358c-448f-a0b3-7000279a84cc). The full graph-symmetry invariant in Theorem 2 remains unproved in Lean. [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/inverse-apn-switching/FORMALIZATION.md)
+
+## Power graphs
+
+**Mihaila–Thornburgh’s APN power exclude-multiplicity problem**
+
+`DobbertinExcludeMultiplicities.apn_power_exclude_multiplicity` proves the [all-powers theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/dobbertin-exclude-multiplicities/ALL-POWERS.md) on $`\mathrm{GF}(2^n)`$, $`n\ge3`$: every APN power graph is a maximal binary Sidon set, every off-graph point has positive exclude multiplicity, and the multiplicity is at least $`2^n/88-1/3`$ when the first coordinate is nonzero. `apn_power_vertical` gives the vertical bound outside nonzero cubes in even dimension, and `apn_power_distance` the distance bound $`\max\{2,\lceil 2^n/88+2/3\rceil\}`$. No character-sum bound enters as a hypothesis. The Dobbertin asymptotic, the effective Dobbertin bounds and the exact vertical count are not formalized. [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/dobbertin-exclude-multiplicities/FORMALIZATION.md)
