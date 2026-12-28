@@ -22,4 +22,6 @@ The [junction argument](https://github.com/1337isnot1337/solved-conjectures/blob
 
 See the [sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/finch-continuous-maximum/AUDIT.md) for the independent written reviews and the distinction from the earlier solution of the discrete maximization problem.
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3685) with Claude Opus 5.6.
+
 **Lean status:** full. The integral bound, the counterexample and the integer coincidences are [proved in Lean](FORMALIZATION.md). The exact supremum stays open.

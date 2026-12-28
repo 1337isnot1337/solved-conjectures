@@ -1,5 +1,7 @@
 # Lean formalization of the continuous Finch problem
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3685) with Claude Opus 5.6.
+
 The Lean development covers the theorems of [PROOF.md](PROOF.md) and [JUNCTIONS.md](JUNCTIONS.md): the integral bound, the counterexample to part (iii), the recursive maximum with Finch's formulas, and the description of the integer coincidences. No published theorem is assumed.
 
 Main file: [FinchContinuousMaximum.lean](../../lean/Conjectures/FinchContinuousMaximum.lean). The other modules are [Bound.lean](../../lean/Conjectures/FinchContinuousMaximum/Bound.lean), [Improvement.lean](../../lean/Conjectures/FinchContinuousMaximum/Improvement.lean), [Recursion.lean](../../lean/Conjectures/FinchContinuousMaximum/Recursion.lean), [Contact.lean](../../lean/Conjectures/FinchContinuousMaximum/Contact.lean), [Discrete.lean](../../lean/Conjectures/FinchContinuousMaximum/Discrete.lean) and [Analytic.lean](../../lean/Conjectures/FinchContinuousMaximum/Analytic.lean). All names below are in the namespace `FinchContinuousMaximum`.
