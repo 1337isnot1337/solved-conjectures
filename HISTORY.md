@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on accumulation points of blowup thresholds
+
+New Lean modules prove [Conjecture 4.7 of Huang and Liu](results/blowup-threshold-accumulation-points/FORMALIZATION.md). For every integer m at least 2, the number (m-1)/m is an accumulation point of the blowup thresholds.
+
 ## 28 December 2026 — Eleven more Lean proofs of mission statements
 
 [Jayden](https://github.com/Jaaaayden) used Claude Opus 5.6 to prove [eleven statements](https://github.com/1337isnot1337/solved-conjectures/pull/3756). The proofs complete the ranked claims about aggregate power sums, finite coloring numbers, univalent series, interpolation lengths and one-sided random intervals. They also cover the two-oval example in odd degrees, two line-crossing inequalities and a fixed-time law for cube centres. The [verification record](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/README.md#reproduce-the-checks) links the source and reports the checks.

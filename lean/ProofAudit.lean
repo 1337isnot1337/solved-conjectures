@@ -19249,7 +19249,14 @@ run_cmd do
     `SplittingRichSets.question_5_8,
     `SplittingRichSets.question_5_9,
     `SplittingRichSets.pprich_iff_exists_mem,
-    `SplittingRichSets.isDifferenceRing_pnat]
+    `SplittingRichSets.isDifferenceRing_pnat,
+    `BlowupThresholdAccumulationPoints.blowupThreshold_H_bounds,
+    `BlowupThresholdAccumulationPoints.huang_liu_conjecture_4_7,
+    `BlowupThresholdAccumulationPoints.accPt_thresholds,
+    `BlowupThresholdAccumulationPoints.tendsto_blowupThreshold_H,
+    `BlowupThresholdAccumulationPoints.exists_injective_seq_chromaticNumber_eq,
+    `BlowupThresholdAccumulationPoints.H_chromaticNumber,
+    `BlowupThresholdAccumulationPoints.H_connected]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

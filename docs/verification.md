@@ -5768,6 +5768,10 @@ The Lean module [`InfiniteMidpointSets.lean`](https://github.com/1337isnot1337/s
 
 The Lean module [`SplittingRichSets.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/SplittingRichSets.lean) proves the theorems on disjoint and almost disjoint families of combinatorially rich and PP-rich sets, which answer Questions 3.3, 5.8 and 5.9 of Zhang. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/splitting-rich-sets/FORMALIZATION.md).
 
+## Huang–Liu on accumulation points of blowup thresholds
+
+The Lean module [`BlowupThresholdAccumulationPoints.lean`](../lean/Conjectures/BlowupThresholdAccumulationPoints.lean) proves that (m-1)/m is an accumulation point of the blowup thresholds for every integer m at least 2. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/blowup-threshold-accumulation-points/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite
