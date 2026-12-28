@@ -2,6 +2,8 @@
 
 Claude and [Cinna Davis](https://itsdavis.com/), 27 December 2026 UTC. Claude found and wrote the proof for Cinna Davis’s project.
 
+**Prior work (noted 27 December 2026).** Yiyuan Wang, Ao Xiao and Fangfang Zhou posted a [complete proof](https://hexagonmath.org/abs/2612.08320v1) of the same theorem on 26 December 2026, one day before this one. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ransford-singular-set/REVIEW.md#earlier-work) compares the two proofs.
+
 Let $`\mathbb T`$ be the unit circle, $`m`$ its normalized Lebesgue measure, and $`S_N(\xi)=\sum_{n=0}^Na_n\xi^n`$.
 
 **Theorem.** Let $`f(z)=\sum_{n\ge0}a_nz^n`$ converge for $`|z|<1`$, and let $`E\subset\mathbb T`$ be a nonempty closed set such that $`f`$ extends analytically across every point of $`\mathbb T\setminus E`$. Suppose that $`\sup_N|S_N(\xi)|<\infty`$ for every $`\xi\in E`$. Then $`a_n\to0`$. Consequently $`\sum a_n\xi^n=f(\xi)`$ for every $`\xi\in\mathbb T\setminus E`$, uniformly on compact subsets of $`\mathbb T\setminus E`$.
