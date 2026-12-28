@@ -46,7 +46,7 @@ Theorem 2 lets each pair of longest length and exact multiplicity have its own o
 
 OpenAI Codex developed and wrote the proof. A separate OpenAI Codex review checked the underlying arguments and source comparisons. The proof has no formal verification or external refereeing.
 
-**Lean status:** none. The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-revesz-longest-head-runs) is a statement with a proof placeholder. The result has a written proof only.
+**Lean status:** none. The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-revesz-longest-head-runs) is a statement with a proof placeholder. The result has a written proof only. Since that was written, an [external Lean proof](#external-lean-proof-of-the-mission-goal) of the test for a fair coin has been added and is recorded below. The shared Lean package does not cover this result.
 
 <details>
 <summary>Citation</summary>
@@ -54,3 +54,7 @@ OpenAI Codex developed and wrote the proof. A separate OpenAI Codex review check
 If you use the test or its proof, please cite OpenAI Codex and Cinna Davis, *How often do the longest head runs tie?* (2026), <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-longest-head-runs/PROOF.md>, and <https://itsdavis.com/>. Please credit Erdős and Révész for the question, Móri for the earlier distribution results and Kiwi S0804 for the monotone test. For author context see <https://github.com/1337isnot1337> and <https://x.com/1337isnot1337>.
 
 </details>
+
+## External Lean proof of the mission goal
+
+[How often do the longest head runs tie?](../../integrations/prove2me/missions/erdos-revesz-longest-head-runs/goal.lean) · [Lean proof](../../integrations/mission-proofs/longest_head_run_ties.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. This proves the test above, which is Theorem 1 of the [written proof](PROOF.md). For independent fair tosses and every deterministic sequence of positive integers $`k_n`$, the probability that $`M_n\ge k_n`$ infinitely often is 0 if the displayed series converges and 1 if it diverges. The sequence need not be monotone, and $`M_n`$ counts a run still growing at toss $`n`$. The two schedules above, the simpler test for nondecreasing thresholds, Theorems 2 and 3, the version of the test in Section 6 for chains with $`p=\Pr(H\mid H)>e^{-1}`$ and the limsup computation in Section 8 are not part of the statement. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).

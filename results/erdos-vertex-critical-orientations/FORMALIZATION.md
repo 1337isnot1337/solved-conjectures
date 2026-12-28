@@ -2,7 +2,7 @@
 
 [Lean source](../../lean/Conjectures/ErdosVertexCriticalOrientations.lean) · [Written proof](README.md)
 
-The theorem of the written proof for a fixed number of colours is formalized, including the statements for two colours and one colour. The [balanced estimate](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-vertex-critical-orientations/README.md#external-lean-proof-of-the-mission-goal) has a separate Lean proof. The [uniform estimates](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-vertex-critical-orientations/PATHS.md) still have a written proof only.
+The theorem of the written proof for a fixed number of colours is formalized, including the statements for two colours and one colour. The [balanced estimate](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-vertex-critical-orientations/README.md#external-lean-proof-of-the-mission-goal) has a separate Lean proof. The [uniform estimates](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-vertex-critical-orientations/PATHS.md) still have a written proof only. Since that was written, an [external Lean proof](README.md#external-lean-proof-of-uniform-bounds) of uniform bounds for $`e-f_d(e,k)`$ has been added. It is not in the shared Lean package. Its statement does not include the bound for path hosts or the lower bound in terms of the order $`N`$ of the host.
 
 ## Definitions
 
