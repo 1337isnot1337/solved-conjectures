@@ -2880,6 +2880,14 @@ Compare [Problem 1.20](https://arxiv.org/pdf/2411.02561v1#page=5) with the [proo
 
 Compare [Problems 1.13 to 1.21](https://arxiv.org/pdf/2411.02561v1#page=3) with the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/krill-tree-erdos-posa/PROOF.md). In Lemma 2.2, check that the greedy choice of children also works at limit stages. In Theorem 5.2, check the case of singular size, where the closures are taken for different cardinals. In Section 7, check that the least moved ordinal is regular and has the stated property. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/krill-tree-erdos-posa/REVIEW.md) gives the digests that were read. The proof uses no computation or Lean formalization.
 
+## Soukup’s problem on girth and homomorphisms
+
+Compare [Problem 10.1](https://danieltsoukup.github.io/academic/norwich_handout.pdf#page=4) with the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/girth-clique-free-targets/PROOF.md). In Section 2, check statement (2.2) and that the levels in case (c) take finitely many values for each fixed label. In Section 3, check that the class of $`X`$ is large enough also for singular cardinals. In Section 4, check that the first vertex in the convex set is determined. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/girth-clique-free-targets/REVIEW.md) gives the digests that were read. The proof uses no computation or Lean formalization.
+
+## Soukup’s problems on common uncountably chromatic subgraphs
+
+Compare [Problems 4.2 and 4.3](https://danieltsoukup.github.io/academic/norwich_handout.pdf#page=2) with the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/common-uncountable-chromatic-subgraphs/PROOF.md). In part (2), check that the two embeddings always land in the same countable interval. In part (3), check the alternating sequence at limit steps. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/common-uncountable-chromatic-subgraphs/REVIEW.md) gives the digests that were read. The proof uses no computation or Lean formalization.
+
 ## Soukup’s complementary graph products
 
 Compare [Problem 1.4](https://arxiv.org/pdf/2610.08027v1#page=2) with the [independence proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/soukup-complementary-graph-product/INDEPENDENCE.md). In Lemma 4, check separately the cuts inherited from the condition in the model and the new cuts, for low and for high pairs. In Lemma 8, check that mixed paths never repeat a vertex. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/soukup-complementary-graph-product/INDEPENDENCE-REVIEW.md) gives the digests that were read. This proof uses no computation or Lean formalization. The commands below check the earlier partial results.

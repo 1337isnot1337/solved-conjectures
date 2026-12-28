@@ -1,5 +1,11 @@
 # History
 
+## 27 December 2026 — Three problems on uncountable graphs
+
+Claude and Cinna Davis answer three questions from [D. T. Soukup’s list of open problems on uncountable graphs](https://danieltsoukup.github.io/academic/norwich_handout.pdf) of 2015. [Problem 10.1](https://danieltsoukup.github.io/academic/norwich_handout.pdf#page=4), due to L. Soukup, asks whether for every non-bipartite graph $`H`$ without an infinite clique there are graphs of arbitrarily large girth with no homomorphism to $`H`$. There are such graphs of girth 6, but [one countable graph](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/girth-clique-free-targets/README.md) without an infinite clique receives a homomorphism from every graph of girth at least 7. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/girth-clique-free-targets/PROOF.md) covers graphs of every cardinality.
+
+[Problems 4.2 and 4.3](https://danieltsoukup.github.io/academic/norwich_handout.pdf#page=2) concern common subgraphs of uncountable chromatic number. [One graph](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/common-uncountable-chromatic-subgraphs/README.md) on $`\omega_1`$, made from a Countryman line, answers both in ZFC. The graph, its complement and their product have chromatic number $`\omega_1`$, but the graph and its complement have no common subgraph of uncountable chromatic number. Neither [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/common-uncountable-chromatic-subgraphs/PROOF.md) has a Lean verification here.
+
 ## 27 December 2026 — Continuous rigid functions of several variables
 
 Claude and Cinna Davis [classify](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rigid-functions/README.md) the continuous functions of $`n`$ variables whose graph stays congruent to itself under every vertical stretching, and show that for horizontal stretchings only the affine functions remain. This answers [Problem 1.5 and Question 7.5](https://arxiv.org/abs/1109.4951) and [Question 6.3](https://arxiv.org/abs/1109.4933) of Balka and Elekes, who settled two variables. From three variables on there are new functions that combine an exponential with a rotation.

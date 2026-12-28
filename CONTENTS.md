@@ -786,6 +786,18 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Gutev’s question on weak selections](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/weak-selections-metrizable/README.md) | [Question 15](https://arxiv.org/abs/2310.19085v2) asks whether a zero-dimensional metrizable space with a continuous weak selection must be strongly zero-dimensional. The answer is no in ZFC. The counterexample is weakly orderable, and it also answers Questions 14 and 16 of the same survey in the negative. The question of Gutev and Nogura on selections for all closed sets stays open. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/weak-selections-metrizable/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/weak-selections-metrizable/REVIEW.md) |
 
+## Does large girth prevent homomorphisms into an infinite graph?
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Soukup’s problem on girth and homomorphisms](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/girth-clique-free-targets/README.md) | For every graph $`H`$ without an infinite clique there is a graph of girth at least 6 with no homomorphism to $`H`$. For girth 7 this fails. One countable graph without an infinite clique receives a homomorphism from every graph of girth at least 7, of any cardinality. Graphs of girth at least 13 map to the countable universal triangle-free graph, and 13 is optimal for triangle-free targets. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/girth-clique-free-targets/PROOF.md) · [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/girth-clique-free-targets/REVIEW.md) |
+
+## Do an uncountably chromatic graph and its complement share an uncountably chromatic subgraph?
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Soukup’s problems on common uncountably chromatic subgraphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/common-uncountable-chromatic-subgraphs/README.md) | Not always, in ZFC. There is a graph $`G`$ on $`\omega_1`$ such that $`G`$, its complement and their categorical product have chromatic number $`\omega_1`$, but every common subgraph of $`G`$ and its complement is countably chromatic. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/common-uncountable-chromatic-subgraphs/PROOF.md) · [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/common-uncountable-chromatic-subgraphs/REVIEW.md) |
+
 ## Must some graph and its complement violate Hedetniemi’s equality on the first uncountable cardinal?
 
 | Result | Scope | Lean status | Evidence |
