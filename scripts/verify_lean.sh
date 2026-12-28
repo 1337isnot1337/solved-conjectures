@@ -11274,6 +11274,18 @@ modules=(
   Conjectures.StabbingTrianglesFlats.Scales
   Conjectures.StabbingTrianglesFlats.Signs
   Conjectures.StabbingTrianglesFlats
+  Conjectures.CodegreeRigidity.Basic
+  Conjectures.CodegreeRigidity.Cone
+  Conjectures.CodegreeRigidity.Contraction
+  Conjectures.CodegreeRigidity.Dense
+  Conjectures.CodegreeRigidity.Derivation
+  Conjectures.CodegreeRigidity.Examples
+  Conjectures.CodegreeRigidity.Extension
+  Conjectures.CodegreeRigidity.Global
+  Conjectures.CodegreeRigidity.Large
+  Conjectures.CodegreeRigidity.Limits
+  Conjectures.CodegreeRigidity.Order
+  Conjectures.CodegreeRigidity
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

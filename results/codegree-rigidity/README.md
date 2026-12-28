@@ -27,7 +27,9 @@ The best constant $`c`$ is not known. The proof gives $`c\ge\frac1{16}`$, and ra
 
 ## Verification
 
-The [proof](PROOF.md) is written. It is not Lean verified. It uses published theorems of Villányi, of Jordán, Liu and Villányi, and of Krivelevich, Lew and Michaeli. A [finite check](check_codegree.py) tests samples of Theorem 1 for $`k\le4`$, the examples and the numerical estimate. It does not prove the theorems. From the repository root, with Python 3.10 or later, run
+The [proof](PROOF.md) is written. It uses published theorems of Villányi, of Jordán, Liu and Villányi, and of Krivelevich, Lew and Michaeli.
+
+**Lean status:** full. All theorems are [formalized in Lean](FORMALIZATION.md), and no published theorem is assumed there. A [finite check](check_codegree.py) tests samples of Theorem 1 for $`k\le4`$, the examples and the numerical estimate. It does not prove the theorems. From the repository root, with Python 3.10 or later, run
 
 ```sh
 python3 -I -B results/codegree-rigidity/check_codegree.py

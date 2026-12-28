@@ -5872,6 +5872,10 @@ The Lean module [`AbelianMinimumCovers.lean`](../lean/Conjectures/AbelianMinimum
 
 The Lean module [`SubmaximalMinorsGin.lean`](../lean/Conjectures/SubmaximalMinorsGin.lean) proves the answer to Question 2, the explicit generic initial ideal and the strong Lefschetz property for submaximal minors. The list for all other sizes assumes Yu’s published results. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/submaximal-minors-gin/FORMALIZATION.md).
 
+## Krivelevich–Lew–Michaeli on codegree and rigidity
+
+The Lean module [`CodegreeRigidity.lean`](../lean/Conjectures/CodegreeRigidity.lean) proves both rigidity theorems, the corollary on global rigidity and the limits for the constant. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/codegree-rigidity/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

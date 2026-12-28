@@ -29,7 +29,7 @@ The readings covered:
 
 One reader also compared the quoted question and the two theorems used in Section 4 with their sources.
 
-These are internal readings. There is no external referee report and no Lean proof. The theorems of Villányi, of Jordán, Liu and Villányi, and of Krivelevich, Lew and Michaeli are used as published. The theorem of Jordán on global rigidity is used only for Corollary 3.
+These are internal readings. There is no external referee report. A [Lean formalization](FORMALIZATION.md) was added later, and it does not assume the published theorems. The theorems of Villányi, of Jordán, Liu and Villányi, and of Krivelevich, Lew and Michaeli are used as published. The theorem of Jordán on global rigidity is used only for Corollary 3.
 
 ## Finite check
 
