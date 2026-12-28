@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on consecutive restricted sumsets
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the counterexample and its range extension](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/griffiths-restricted-sums/FORMALIZATION.md) for Griffiths’s question, with a binomial local limit theorem in place of the Fourier argument.
+
 ## 28 December 2026 — Partial Lean proof on full stars
 
 New Lean modules prove [the exact answer for full stars with a bounded matching number](results/full-star-matching/FORMALIZATION.md), including the criterion with affine planes. The bound for the number of bit operations is not formalized.

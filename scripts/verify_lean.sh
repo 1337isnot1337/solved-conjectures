@@ -10418,6 +10418,22 @@ modules=(
   Conjectures.RamaniPortCost.Examples
   Conjectures.RamaniPortCost.Geometry
   Conjectures.RamaniPortCost
+  Conjectures.GriffithsRestrictedSums.Pairs
+  Conjectures.GriffithsRestrictedSums.Average
+  Conjectures.GriffithsRestrictedSums.Weights
+  Conjectures.GriffithsRestrictedSums.Rank
+  Conjectures.GriffithsRestrictedSums.Tuples
+  Conjectures.GriffithsRestrictedSums.Window
+  Conjectures.GriffithsRestrictedSums.Moments
+  Conjectures.GriffithsRestrictedSums.Binomial
+  Conjectures.GriffithsRestrictedSums.Limit
+  Conjectures.GriffithsRestrictedSums.Core
+  Conjectures.GriffithsRestrictedSums.Law
+  Conjectures.GriffithsRestrictedSums.Scale
+  Conjectures.GriffithsRestrictedSums.Mellin
+  Conjectures.GriffithsRestrictedSums.Alternate
+  Conjectures.GriffithsRestrictedSums.Compare
+  Conjectures.GriffithsRestrictedSums
   Conjectures.FullStarMatching.Affine
   Conjectures.FullStarMatching.Clone
   Conjectures.FullStarMatching.Count
