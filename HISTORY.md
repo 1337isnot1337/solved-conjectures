@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on groups containing all abelian groups of a given order
+
+New Lean modules answer [Cameron’s question](results/abelian-minimum-covers/FORMALIZATION.md) for all powers of two, for primes larger than the exponent, and for odd primes with exponent at most five.
+
 ## 28 December 2026 — Lean proof on unexpected systems of parameters
 
 New Lean modules answer [Holleben’s Question 7.2](results/unexpected-parameters-acyclic/FORMALIZATION.md). Collapsible balls with an unexpected system of parameters exist in every dimension from two on, and acyclic complexes of smaller dimension have none.

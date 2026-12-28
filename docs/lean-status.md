@@ -586,6 +586,7 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 | Dallard and coauthors on the independence degeneracy of fractionally tree-α-fragile classes | Complete | [Scope](../results/tree-alpha-fragile-independence-degeneracy/FORMALIZATION.md) |
 | Erdős on stretched exponential frequencies | Complete | [Scope](../results/erdos-stretched-exponential-frequencies/FORMALIZATION.md) |
 | Holleben’s question on unexpected systems of parameters | Complete | [Scope](../results/unexpected-parameters-acyclic/FORMALIZATION.md) |
+| Cameron’s question on groups containing all abelian groups of order p^m | Complete | [Scope](../results/abelian-minimum-covers/FORMALIZATION.md) |
 
 The full verification receipts are collected in [Lean verification checkpoints, part 1](lean-checkpoints-1.md), [Lean verification checkpoints, part 2](lean-checkpoints-2.md).
 

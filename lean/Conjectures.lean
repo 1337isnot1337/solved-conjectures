@@ -2836,3 +2836,4 @@ import Conjectures.HomomorphismThresholdPositivity
 import Conjectures.TreeAlphaFragileIndependenceDegeneracy
 import Conjectures.ErdosStretchedExponentialFrequencies
 import Conjectures.UnexpectedParametersAcyclic
+import Conjectures.AbelianMinimumCovers

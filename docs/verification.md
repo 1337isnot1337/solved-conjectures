@@ -5844,6 +5844,10 @@ The Lean module [`ErdosStretchedExponentialFrequencies.lean`](../lean/Conjecture
 
 The Lean module [`UnexpectedParametersAcyclic.lean`](../lean/Conjectures/UnexpectedParametersAcyclic.lean) proves Theorems 1, 2 and 3 over every field. The remark that every triangulated ball of dimension 5 satisfies the condition of Theorem 2 is not formalized. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/unexpected-parameters-acyclic/FORMALIZATION.md).
 
+## Cameron’s question on groups containing all abelian groups of order p^m
+
+The Lean module [`AbelianMinimumCovers.lean`](../lean/Conjectures/AbelianMinimumCovers.lean) proves Theorems 1, 2 and 3 and all stated answers. The remark after Theorem 3 on families of rank at most 5 is conditional on the theorem of Konvisser and Jonah. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/abelian-minimum-covers/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

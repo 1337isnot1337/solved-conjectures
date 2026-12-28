@@ -11208,6 +11208,17 @@ modules=(
   Conjectures.UnexpectedParametersAcyclic.TheoremThree
   Conjectures.UnexpectedParametersAcyclic.TheoremTwo
   Conjectures.UnexpectedParametersAcyclic
+  Conjectures.AbelianMinimumCovers.Basic
+  Conjectures.AbelianMinimumCovers.Construction
+  Conjectures.AbelianMinimumCovers.ExampleGroup
+  Conjectures.AbelianMinimumCovers.Families
+  Conjectures.AbelianMinimumCovers.Hall
+  Conjectures.AbelianMinimumCovers.Homocyclic
+  Conjectures.AbelianMinimumCovers.ProductBound
+  Conjectures.AbelianMinimumCovers.ProductExclusion
+  Conjectures.AbelianMinimumCovers.Sequences
+  Conjectures.AbelianMinimumCovers.SmallCases
+  Conjectures.AbelianMinimumCovers
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
