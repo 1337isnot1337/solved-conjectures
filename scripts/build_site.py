@@ -461,6 +461,7 @@ STATUS_LABEL_SLUGS = {
     "Wesolek and Caprace on simple sections of non-elementary groups": "non-elementary-group-without-simple-sections",
     "Caprace and Monod on dense normal subgroups of just infinite groups": "just-infinite-dense-normal-subgroup",
     "Reid and Wesolek on sequences of chief factors": "elementary-self-chief-factor",
+    "Caprace and Monod on uniformly recurrent subgroups": "non-elementary-group-without-urs",
     "Caprace and Monod on topologically simple elementary groups": "simple-elementary-groups-rank",
     "Barnea and coauthors on perfect automorphism groups of free pro-p groups": "free-pro-p-perfect-automorphisms",
     "Zanello’s question on unimodal level Hilbert functions": "zanello-level-unimodality",
