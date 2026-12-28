@@ -4627,6 +4627,8 @@ The Lean module [`BapatGurvitsStability.lean`](../lean/Conjectures/BapatGurvitsS
 
 ## Searles’ Fibonacci conjecture
 
+For the [even-dimensional construction](../results/searles-counterexample/EVEN.md), run `python3 -I -B results/searles-counterexample/verify_even.py`. It checks unit-gap counts through 18 atoms and the constructed walls and flipped orders through 12.
+
 Read the [proof](../results/searles-counterexample/PROOF.md) and [review](../results/searles-counterexample/PUBLICATION-REVIEW.md). Run `python3 -I -B results/searles-counterexample/verify.py` to check the translated adjacencies and 35 flipped orders. Then run `python3 -I -B results/searles-counterexample/check_walls.py` to check 3280 oriented comparisons at each of the 35 wall points. Both scripts require assertions enabled and use the [same witness table](../results/searles-counterexample/witnesses.csv). The facet theorem is proved in [`SearlesFacets.lean`](../lean/Conjectures/SearlesFacets.lean), part of the `scripts/verify_lean.sh` package gate.
 
 ## Saxton–Yu’s permanent conjecture

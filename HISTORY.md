@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Searles counterexamples in even dimensions
+
+Farzeen Ilyas Zargar’s [construction](results/searles-counterexample/EVEN.md) gives counterexamples to both Fibonacci bounds in every even dimension from eight onward. [Reviewed research submission](https://github.com/1337isnot1337/solved-conjectures/pull/3005).
+
 ## 28 December 2026 — Lean proof on eliminating cycles in the torus
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the logarithmic lower bound for vertex spines and the exact order](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-torus-spine/FORMALIZATION.md), with Alon’s upper bound for every side.
