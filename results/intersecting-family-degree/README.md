@@ -14,4 +14,6 @@ Consequently an absolute constant $`M`$ works in $`n\ge 2k+M`$ for **all** ranks
 
 The proof uses the high degrees to show that almost every set in a putative counterexample would contain one point. Each exception then excludes some members of the star at that point. Counting incidences on the other high-degree points gives the contradiction.
 
-[Sources and independent review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/intersecting-family-degree/REVIEW.md) · [Research record](https://github.com/1337isnot1337/solved-conjectures/issues/3494) · Written proof without Lean verification or external refereeing
+[Sources and independent review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/intersecting-family-degree/REVIEW.md) · [Research record](https://github.com/1337isnot1337/solved-conjectures/issues/3494) · No external refereeing
+
+**Lean status:** full. The theorem, the example for $`n=2k+1`$ and the absolute constant for all ranks are [formalized in Lean](FORMALIZATION.md).

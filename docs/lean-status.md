@@ -588,6 +588,8 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 | Holleben’s question on unexpected systems of parameters | Complete | [Scope](../results/unexpected-parameters-acyclic/FORMALIZATION.md) |
 | Nguyen on fractional chromatic number and polynomial χ-boundedness | Complete | [Scope](../results/fractional-chi-boundedness/FORMALIZATION.md) |
 | Caprace and Monod on dense normal subgroups of just infinite groups | Complete | [Scope](../results/just-infinite-dense-normal-subgroup/FORMALIZATION.md) |
+| Huang–Rao on the largest degrees in intersecting families | Complete | [Scope](../results/intersecting-family-degree/FORMALIZATION.md) |
+| Cameron’s question on groups containing all abelian groups of order p^m | Complete | [Scope](../results/abelian-minimum-covers/FORMALIZATION.md) |
 
 The full verification receipts are collected in [Lean verification checkpoints, part 1](lean-checkpoints-1.md), [Lean verification checkpoints, part 2](lean-checkpoints-2.md).
 

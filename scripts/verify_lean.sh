@@ -11219,6 +11219,55 @@ modules=(
   Conjectures.JustInfiniteDenseNormalSubgroup.Monomial
   Conjectures.JustInfiniteDenseNormalSubgroup.Step
   Conjectures.JustInfiniteDenseNormalSubgroup
+  Conjectures.IntersectingFamilyDegree.Deficit
+  Conjectures.IntersectingFamilyDegree.Examples
+  Conjectures.IntersectingFamilyDegree.ExceptionCounts
+  Conjectures.IntersectingFamilyDegree.Exceptions
+  Conjectures.IntersectingFamilyDegree.FixedRank
+  Conjectures.IntersectingFamilyDegree.Hyper
+  Conjectures.IntersectingFamilyDegree.Influence
+  Conjectures.IntersectingFamilyDegree.Large
+  Conjectures.IntersectingFamilyDegree.Layers
+  Conjectures.IntersectingFamilyDegree.Limits
+  Conjectures.IntersectingFamilyDegree.Linear
+  Conjectures.IntersectingFamilyDegree.Numeric
+  Conjectures.IntersectingFamilyDegree.Profile
+  Conjectures.IntersectingFamilyDegree.Shadow
+  Conjectures.IntersectingFamilyDegree.Shift
+  Conjectures.IntersectingFamilyDegree.Slice
+  Conjectures.IntersectingFamilyDegree.Spectral
+  Conjectures.IntersectingFamilyDegree.Stability
+  Conjectures.IntersectingFamilyDegree.Upper
+  Conjectures.IntersectingFamilyDegree
+  Conjectures.AbelianMinimumCovers.Basic
+  Conjectures.AbelianMinimumCovers.Construction
+  Conjectures.AbelianMinimumCovers.ExampleGroup
+  Conjectures.AbelianMinimumCovers.Families
+  Conjectures.AbelianMinimumCovers.Hall
+  Conjectures.AbelianMinimumCovers.Homocyclic
+  Conjectures.AbelianMinimumCovers.ProductBound
+  Conjectures.AbelianMinimumCovers.ProductExclusion
+  Conjectures.AbelianMinimumCovers.Sequences
+  Conjectures.AbelianMinimumCovers.SmallCases
+  Conjectures.AbelianMinimumCovers
+  Conjectures.SubmaximalMinorsGin.Count
+  Conjectures.SubmaximalMinorsGin.Defs
+  Conjectures.SubmaximalMinorsGin.Diagonal
+  Conjectures.SubmaximalMinorsGin.DiagonalOrder
+  Conjectures.SubmaximalMinorsGin.Dimension
+  Conjectures.SubmaximalMinorsGin.Facets
+  Conjectures.SubmaximalMinorsGin.Generic
+  Conjectures.SubmaximalMinorsGin.GinIdeal
+  Conjectures.SubmaximalMinorsGin.InitialIdeal
+  Conjectures.SubmaximalMinorsGin.Lefschetz
+  Conjectures.SubmaximalMinorsGin.Maximal
+  Conjectures.SubmaximalMinorsGin.Open
+  Conjectures.SubmaximalMinorsGin.Paths
+  Conjectures.SubmaximalMinorsGin.Revlex
+  Conjectures.SubmaximalMinorsGin.Slice
+  Conjectures.SubmaximalMinorsGin.Standard
+  Conjectures.SubmaximalMinorsGin.TwoVariables
+  Conjectures.SubmaximalMinorsGin
   Conjectures.StabbingTrianglesFlats.Count
   Conjectures.StabbingTrianglesFlats.Diagonal
   Conjectures.StabbingTrianglesFlats.Minors
