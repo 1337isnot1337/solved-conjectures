@@ -28,7 +28,7 @@ OpenAI Codex developed the direct CH construction and wrote the proof. Separate 
 
 - Proof · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-countable-cliques/PROOF.md>
 - Source comparison and mathematical checks · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-countable-cliques/REVIEW.md>
-**Lean status:** none. The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-hajnal-countable-cliques) is a statement with a proof placeholder. The result has a written proof only.
+**Lean status:** partial. Lean proves the construction under the continuum hypothesis and the sharp monochromatic cutoff. The consistency of the positive answer still relies on the published consistency theorem. [Lean proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-countable-cliques/README.md#external-lean-proof-of-the-mission-goal) · [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-hajnal-countable-cliques)
 
 <details>
 <summary>Citation</summary>
@@ -36,3 +36,7 @@ OpenAI Codex developed the direct CH construction and wrote the proof. Separate 
 If you use the CH construction or its application to Problem IV, please cite OpenAI Codex and Cinna Davis, “Countable cliques in finite edge partitions on $`\omega_1`$” (2026), <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-countable-cliques/PROOF.md>, and <https://itsdavis.com/>. Please credit Erdős and Hajnal for the question, Komjáth for the countable formulation, Erdős and Rado for the endpoint, and Todorčević for the positive consistency theorem. For author context see <https://github.com/1337isnot1337> and <https://x.com/1337isnot1337>.
 
 </details>
+
+## External Lean proof of the mission goal
+
+[The countable Erdős–Hajnal clique assertion and its sharp monochromatic cutoff](../../integrations/prove2me/missions/erdos-hajnal-countable-cliques/goal.lean) · [Lean proof](../../integrations/mission-proofs/ch_universality_and_sharp_cutoff.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. With CH as an explicit hypothesis, this gives a red-blue graph on $`\omega_1`$ without a monochromatic clique of type $`\omega+2`$. Every uncountable set of its vertices contains a clique of each countable order type and an induced copy, with order and colors preserved, of every countable well-ordered red-blue graph omitting monochromatic $`\omega+2`$. Without CH, it proves that a finitely colored graph on $`\omega_1`$ with an edge in every uncountable set has a monochromatic clique of type $`\omega+1`$. The consistency of the positive answer, and hence independence from ZFC, is not part of the statement. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).

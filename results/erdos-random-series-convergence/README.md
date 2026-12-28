@@ -43,7 +43,7 @@ The argument builds on M. Michelen and M. Sawhney's solution of Erdős's 1961 qu
 * The source comparison gives an example outside the 1961 hypothesis, explains the role of earlier work and checks the proof. <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-random-series-convergence/REVIEW.md>
 
 OpenAI Codex developed the argument, wrote the proof and checked the estimates. This is a written proof without Lean verification or external refereeing.
-**Lean status:** none. The [formalization plan](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/dvoretzky-erdos-random-power-series) groups the statements from this paper. Each theorem awaits a proof.
+**Lean status:** partial. Lean proves the sufficient condition for ordered distinct integer frequencies. The deduction for the explicit larger decreasing coefficients remains a written argument. [Lean proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-random-series-convergence/README.md#external-lean-proof-of-a-mission-statement) · [formalization plan](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/dvoretzky-erdos-random-power-series)
 
 <details>
 <summary>Citation</summary>
@@ -51,3 +51,7 @@ OpenAI Codex developed the argument, wrote the proof and checked the estimates. 
 If you use this proof, please cite OpenAI Codex and Cinna Davis, *Sharpness of the Dvoretzky–Erdős criterion for random power series*, 26 December 2026, with <https://itsdavis.com/> and <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-random-series-convergence/PROOF.md>. Please credit Dvoretzky and Erdős for the question and cite the earlier results you use under their original authors. For author context, Cinna Davis is at <https://github.com/1337isnot1337> and <https://x.com/1337isnot1337>.
 
 </details>
+
+## External Lean proof of a mission statement
+
+[Prescribed sums for arbitrary ordered distinct integer frequencies](../../integrations/prove2me/missions/dvoretzky-erdos-random-power-series/random-fourier-series-full-dimensional-fibers.lean) · [Lean proof](../../integrations/mission-proofs/distinct_integer_frequencies.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. This proves the version for distinct integer frequencies $`\lambda_n`$ in any fixed order and complex coefficients $`a_n\to0`$, when $`S_n=\sum_{j\le n}|a_j|^2\to\infty`$ and $`S_n=o(\log(1/|a_n|))`$ along the nonzero terms. Almost surely, for every complex $`w`$ and every open disc centred on the unit circle, the set of points of the circle in that disc at which $`\sum\varepsilon_na_nz^{\lambda_n}`$ converges to $`w`$ has Hausdorff dimension one. The case $`\lambda_n=n`$ includes $`a_n=c_n`$ in the theorem above. The deduction for the larger displayed coefficients, which answers the sharpness question for every $`c_n`$ in the theorem, square summable or not, is not part of the statement. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).

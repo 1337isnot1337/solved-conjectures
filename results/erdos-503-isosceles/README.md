@@ -24,4 +24,8 @@ OpenAI Codex developed the proof for Cinna Davis. Separate Codex reviewers check
 
 [Kevin Russell](https://github.com/techno-optimist/erdos-frontier-atlas/pull/229) had already obtained the odd-dimensional results in our earlier draft. The [correction](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-503-odd/README.md) explains how the two formulations agree after scaling.
 
-**Lean status:** none. The [Prove2Me statements](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-503-isosceles) give formalization goals. Both theorems have written proofs only.
+**Lean status:** partial. Lean proves the two-distance bound under the congruence condition. The reduction to two distances and the three exact maxima still have written proofs only. [Lean proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-503-isosceles/README.md#external-lean-proof-of-a-mission-statement) · [Prove2Me statements](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-503-isosceles)
+
+## External Lean proof of a mission statement
+
+[A bound for two distances in dimensions congruent to two modulo eight](../../integrations/prove2me/missions/erdos-503-isosceles/parity.lean) · [Lean proof](../../integrations/mission-proofs/two_distance_bound.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. This proves the two-distance bound above for finite sets, for every positive integer $`s`$. The values of $`I(26)`$, $`I(34)`$ and $`I(42)`$, the reduction to sets with two distances and the construction with $`B+1`$ points are not part of the statement. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).

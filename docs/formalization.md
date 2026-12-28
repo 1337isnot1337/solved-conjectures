@@ -1,5 +1,7 @@
 # Full formalization campaign
 
+The [nine mission proofs checked on 28 December](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/README.md#reproduce-the-checks) cover results in analysis, graph theory, set theory and geometry. The [partial proof table](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/lean-status-partial.md) records the remaining gaps.
+
 The [GitHub proof review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/mission-statements-20261226.md) compares the checked mission declarations with the claims in this catalogue.
 
 The [ranked scope review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/prove2me-20261226.md) records which claims have Lean proofs on Prove2Me and which still need a proof or a missing step.

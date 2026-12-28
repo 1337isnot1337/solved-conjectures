@@ -95,7 +95,7 @@ At exactly the same edge count $`\binom k2 k^2`$, the [path construction and low
 ## Sources and checks
 
 The [source comparison and proof review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-vertex-critical-orientations/SOURCES.md) discuss the implicit condition on the retained graph, the earlier blow-up and directed-triangle arguments, and the limits of the priority search.
-**Lean status:** partial. The fixed-parameter theorem above is [proved in Lean](FORMALIZATION.md); the estimates for growing parameters are not. The mission files below state the theorems with proof placeholders.
+**Lean status:** partial. Lean covers the fixed-parameter theorem and the estimates for balanced complete multipartite graphs. The uniform estimates for growing parameters remain open in Lean. [Lean proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-vertex-critical-orientations/README.md#external-lean-proof-of-the-mission-goal) · [Fixed-parameter proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-vertex-critical-orientations/FORMALIZATION.md)
 
 [erdos-vertex-critical-orientations](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-vertex-critical-orientations) · [erdos-uniform-dichromatic](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-uniform-dichromatic) · [erdos-balanced-dichromatic](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-balanced-dichromatic)
 
@@ -105,3 +105,7 @@ The [source comparison and proof review](https://github.com/1337isnot1337/solved
 If you use this result, please cite OpenAI Codex and Cinna Davis, *Removing edges from vertex-critical graphs of fixed dichromatic number*, 26 December 2026, <https://itsdavis.com/> and <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-vertex-critical-orientations/README.md>. Please credit the earlier results separately. For author information see <https://github.com/1337isnot1337> and <https://x.com/1337isnot1337>.
 
 </details>
+
+## External Lean proof of the mission goal
+
+[Retaining the dichromatic number in a balanced complete multipartite graph](../../integrations/prove2me/missions/erdos-balanced-dichromatic/goal.lean) · [Lean proof](../../integrations/mission-proofs/balanced.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. This is the goal of the mission erdos-balanced-dichromatic, not the fixed-parameter theorem above. For every sufficiently large $`k`$ it proves that the complete $`k`$-partite graph with $`k`$ vertices per part is vertex-critical at $`k`$. It also proves that every spanning subgraph with the same value $`k`$ has at least $`\binom k2 k\log_2 k`$ edges and that some such subgraph has at most $`Ck^3(\log k)^2/\log\log k`$ edges, with $`C`$ an absolute constant. The consequence for the exponents $`\eta`$, the path construction and the lower bound for arbitrary hosts are not part of the statement. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).
