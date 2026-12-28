@@ -5788,9 +5788,13 @@ The Lean module [`BlowupThresholdAccumulationPoints.lean`](https://github.com/13
 
 The Lean module [`CroftRotation.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/CroftRotation.lean) proves the counterexample in every dimension from three on, and that hulls of compact families of balls centred on a line can always be rotated. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/croft-rotation/FORMALIZATION.md).
 
+## Pairs of Gorenstein Hilbert function entries over every field
+
+The Lean module [`GorensteinHilbertMinima.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/GorensteinHilbertMinima.lean) proves, over every field, the exact interval of values of a later entry in the first half when one earlier entry is given. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gorenstein-hilbert-minima/FORMALIZATION.md).
+
 ## Hendrey–Wood on the size of H in planar product structure
 
-The Lean module [`ProductStructureSizeOfH.lean`](../lean/Conjectures/ProductStructureSizeOfH.lean) disproves Conjecture 27 of Hendrey and Wood, already for trees. Planar graphs are defined by rotation systems of genus zero. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/product-structure-size-of-h/FORMALIZATION.md).
+The Lean module [`ProductStructureSizeOfH.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/ProductStructureSizeOfH.lean) disproves Conjecture 27 of Hendrey and Wood, already for trees. Planar graphs are defined by rotation systems of genus zero. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/product-structure-size-of-h/FORMALIZATION.md).
 
 ## The separable derangement limit
 

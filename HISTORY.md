@@ -2,7 +2,11 @@
 
 ## 28 December 2026 — Lean proof on planar product structure
 
-New Lean modules [disprove Conjecture 27 of Hendrey and Wood](results/product-structure-size-of-h/FORMALIZATION.md) on the size of the first factor in the Planar Graph Product Structure Theorem.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3763) with Claude Opus 5.6. New Lean modules [disprove Conjecture 27 of Hendrey and Wood](results/product-structure-size-of-h/FORMALIZATION.md) on the size of the first factor in the Planar Graph Product Structure Theorem.
+
+## 28 December 2026 — Lean proof on Gorenstein Hilbert functions
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize the [exact range of a later entry of a Gorenstein Hilbert function](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gorenstein-hilbert-minima/FORMALIZATION.md), given one earlier entry in the first half, over every field. This answers Question 12 of Migliore, Nagel and Zanello.
 
 ## 28 December 2026 — Lean proof on Croft's rotation question
 

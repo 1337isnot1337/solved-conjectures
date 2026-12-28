@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 629 ranked results:** ✅ 371 verified · 🟡🟢 83 partial · ⬜ 175 none
+**Lean proofs of the 629 ranked results:** ✅ 372 verified · 🟡🟢 83 partial · ⬜ 174 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -70,7 +70,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **76.** [Yan–Peng’s linear hypergraph conjecture](results/yan-peng-linear-perfection/) | ⬜ | **366.** [Kovalev’s linear Lipschitz clustering questions](results/kovalev-lipschitz-clustering/) | ✅ |
 | **77.** [Bukh’s conjecture on graph eigenvalue multiplicity](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-graph-multiplicity/README.md) | ⬜ | **367.** [Ackelsberg–Richter’s density sumset stability problem](results/ackelsberg-richter-density-stability/) | ⬜ |
 | **78.** [Erdős on stretched exponential frequencies](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-stretched-exponential-frequencies/README.md) | ⬜ | **368.** [Chae–Lee’s vanishing exponent conjecture](results/chae-lee-large-order/) | ✅ |
-| **79.** [Pairs of Gorenstein Hilbert function entries over every field](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gorenstein-hilbert-minima/README.md) | ⬜ | **369.** [Alon–Pham’s all-density question for random sumsets](results/random-sumset-progressions/) | 🟡 |
+| **79.** [Pairs of Gorenstein Hilbert function entries over every field](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gorenstein-hilbert-minima/README.md) | ✅ | **369.** [Alon–Pham’s all-density question for random sumsets](results/random-sumset-progressions/) | 🟡 |
 | **80.** [Alon–Bucić–Sudakov’s fixed-power conjecture for locally Ramsey graphs](results/erdos-805-local-ramsey/) | ✅ | **370.** [Hajdu–Sárközy’s shifted-product total primitivity conjecture](results/hajdu-sarkozy-shifted-products/) | ✅ |
 | **81.** [Algom’s question on Rajchman measures in Pisot bases](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pisot-rajchman-normality/README.md) | ⬜ | **371.** [Hajdu–Sárközy’s shifted-power perturbation conjecture](results/hajdu-sarkozy-shifted-power-perturbations/) | ✅ |
 | **82.** [Mendès France on uniform distribution in Pisot Cantor sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mendes-france-pisot-cantor/README.md) | 🟡 | **372.** [Eriksson’s high-dimensional sparse-ruler conjecture](results/eriksson-high-dimensional-rulers/) | 🟡 |

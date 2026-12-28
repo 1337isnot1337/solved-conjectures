@@ -1,5 +1,7 @@
 # Lean formalization of the lower bound for the size of H
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3763) with Claude Opus 5.6.
+
 The Lean development proves the theorem in [the written proof](PROOF.md), the disproof of Conjecture 27 of Hendrey and Wood, and the consequences for the question that precedes the conjecture. No published theorem is assumed.
 
 - [Main module](../../lean/Conjectures/ProductStructureSizeOfH.lean): the counting argument and the final theorems.
