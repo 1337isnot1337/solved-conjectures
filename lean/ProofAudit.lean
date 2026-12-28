@@ -19114,7 +19114,22 @@ run_cmd do
     `DiscAlgebraHomeomorphisms.exists_extension_notMem,
     `DiscAlgebraHomeomorphisms.rudin_carleson,
     `DiscAlgebraHomeomorphisms.fatou,
-    `DiscAlgebraHomeomorphisms.eq_zero_of_radial_zero]
+    `DiscAlgebraHomeomorphisms.eq_zero_of_radial_zero,
+    `ErdosPurdyIsoscelesTriangles.three_dimensions,
+    `ErdosPurdyIsoscelesTriangles.even_dimensions,
+    `ErdosPurdyIsoscelesTriangles.odd_dimensions,
+    `ErdosPurdyIsoscelesTriangles.three_dimensions_extremizers,
+    `ErdosPurdyIsoscelesTriangles.even_extremizers,
+    `ErdosPurdyIsoscelesTriangles.odd_extremizers,
+    `ErdosPurdyIsoscelesTriangles.three_dimensions_stability,
+    `ErdosPurdyIsoscelesTriangles.even_extremizer_sizes,
+    `ErdosPurdyIsoscelesTriangles.odd_extremizer_sizes,
+    `ErdosPurdyIsoscelesTriangles.even_quasipolynomial,
+    `ErdosPurdyIsoscelesTriangles.odd_quasipolynomial,
+    `ErdosPurdyIsoscelesTriangles.even_limit,
+    `ErdosPurdyIsoscelesTriangles.odd_limit,
+    `ErdosPurdyIsoscelesTriangles.circle_max,
+    `ErdosPurdyIsoscelesTriangles.regular_polygon_count]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

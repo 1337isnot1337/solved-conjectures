@@ -10882,6 +10882,33 @@ modules=(
   Conjectures.DiscAlgebraHomeomorphisms.Uniqueness
   Conjectures.DiscAlgebraHomeomorphisms.Winding
   Conjectures.DiscAlgebraHomeomorphisms
+  Conjectures.ErdosPurdyIsoscelesTriangles.Arith
+  Conjectures.ErdosPurdyIsoscelesTriangles.Assembly
+  Conjectures.ErdosPurdyIsoscelesTriangles.Axial
+  Conjectures.ErdosPurdyIsoscelesTriangles.Build
+  Conjectures.ErdosPurdyIsoscelesTriangles.CircleCenter
+  Conjectures.ErdosPurdyIsoscelesTriangles.CircleCount
+  Conjectures.ErdosPurdyIsoscelesTriangles.Contain
+  Conjectures.ErdosPurdyIsoscelesTriangles.Defs
+  Conjectures.ErdosPurdyIsoscelesTriangles.Embed
+  Conjectures.ErdosPurdyIsoscelesTriangles.Extremal
+  Conjectures.ErdosPurdyIsoscelesTriangles.Index
+  Conjectures.ErdosPurdyIsoscelesTriangles.Leading
+  Conjectures.ErdosPurdyIsoscelesTriangles.LocalCircle
+  Conjectures.ErdosPurdyIsoscelesTriangles.LocalCounts
+  Conjectures.ErdosPurdyIsoscelesTriangles.LocalLine
+  Conjectures.ErdosPurdyIsoscelesTriangles.Loss
+  Conjectures.ErdosPurdyIsoscelesTriangles.Partition
+  Conjectures.ErdosPurdyIsoscelesTriangles.Parts
+  Conjectures.ErdosPurdyIsoscelesTriangles.Planes
+  Conjectures.ErdosPurdyIsoscelesTriangles.Polygon
+  Conjectures.ErdosPurdyIsoscelesTriangles.Quasi
+  Conjectures.ErdosPurdyIsoscelesTriangles.Radii
+  Conjectures.ErdosPurdyIsoscelesTriangles.Recover
+  Conjectures.ErdosPurdyIsoscelesTriangles.Replace
+  Conjectures.ErdosPurdyIsoscelesTriangles.Stability
+  Conjectures.ErdosPurdyIsoscelesTriangles.Weights
+  Conjectures.ErdosPurdyIsoscelesTriangles
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
