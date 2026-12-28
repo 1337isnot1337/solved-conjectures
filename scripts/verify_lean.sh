@@ -11066,6 +11066,16 @@ modules=(
   Conjectures.GorensteinHilbertMinima.TwoPartRing
   Conjectures.GorensteinHilbertMinima.UpperValues
   Conjectures.GorensteinHilbertMinima
+  Conjectures.PureOTypeFive.Bound
+  Conjectures.PureOTypeFive.Five
+  Conjectures.PureOTypeFive.Kernels
+  Conjectures.PureOTypeFive.MonomialAlgebra
+  Conjectures.PureOTypeFive.Points
+  Conjectures.PureOTypeFive.Restriction
+  Conjectures.PureOTypeFive.Sequence
+  Conjectures.PureOTypeFive.Triangle
+  Conjectures.PureOTypeFive.Weiss
+  Conjectures.PureOTypeFive
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

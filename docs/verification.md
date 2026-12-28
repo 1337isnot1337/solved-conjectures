@@ -5792,6 +5792,10 @@ The Lean module [`CroftRotation.lean`](https://github.com/1337isnot1337/solved-c
 
 The Lean module [`GorensteinHilbertMinima.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/GorensteinHilbertMinima.lean) proves, over every field, the exact interval of values of a later entry in the first half when one earlier entry is given. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gorenstein-hilbert-minima/FORMALIZATION.md).
 
+## Types forcing unimodality for pure O-sequences and level algebras
+
+The Lean module [`PureOTypeFive.lean`](../lean/Conjectures/PureOTypeFive.lean) proves that type five forces unimodality for pure O-sequences in three variables, but not for level algebras of codimension three over infinite fields. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/pure-o-type-five/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

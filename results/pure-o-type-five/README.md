@@ -31,4 +31,4 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 
 ## Verification
 
-This is a written proof without Lean verification. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pure-o-type-five/AUDIT.md) records the readings, the search for earlier answers and an exact check of the counting steps on examples.
+**Lean status:** full. The theorem and its corollary are [formalized in Lean](FORMALIZATION.md). The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pure-o-type-five/AUDIT.md) records the readings, the search for earlier answers and an exact check of the counting steps on examples.
