@@ -21,6 +21,10 @@ At eight atoms the prediction is $F_9=34$. This one order disproves
 both Fibonacci formulas. It gives lower bounds on the maxima and does not
 determine whether they agree.
 
+## Every even dimension from eight onward
+
+Farzeen Ilyas Zargar’s [uniform construction](EVEN.md) gives an order on every even $`n\ge8`$ with at least $`F_{n+1}+F_{n-6}`$ representable flips and as many chamber facets. The extension has a written proof and a finite Python replay. The Lean status above applies to the original eight-atom result.
+
 ## Verification
 
 The [proof](PROOF.md) uses a finite integer certificate. The contributor's

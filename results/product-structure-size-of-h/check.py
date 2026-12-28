@@ -1,6 +1,10 @@
 """Exact checks for PROOF.md: sizes and path-partition of the tree, inequality (1),
 the telescoping bound, and the final numbers in the disproof."""
 from fractions import Fraction as F
+
+if not __debug__:
+    raise SystemExit("Run without -O so that the assertions are checked.")
+
 def tree(m):
     b=4**m; edges=[]; layer={}; nid=0; roots=[]
     for i in range(1,m+1):

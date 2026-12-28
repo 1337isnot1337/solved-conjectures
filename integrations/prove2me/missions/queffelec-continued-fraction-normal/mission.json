@@ -1,0 +1,46 @@
+{
+  "name": "Continued fraction normality with sparse digits and linear block complexity",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "number-theory",
+    "dynamical-systems"
+  ],
+  "goal": "Prove2MeSparseNormal.sparse_example",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeSparseNormal",
+      "title": "Continued fraction normality with sparse digits and linear block complexity — definitions",
+      "file": "Definitions/Def_Prove2MeSparseNormal.lean",
+      "natural_language_statement": "Starting from the fractional part, iterate the fractional part of the reciprocal. The successive integer parts of reciprocals are the partial quotients after the integer part. Words start at zero-based indices. The Gauss mass uses the endpoints obtained by composing y ↦ 1/(a+y) for the digits of a word. Complexity counts all distinct base-b blocks of the given length.",
+      "source": "Queffélec, end of Section 4 and Bugeaud, Problem 10.50. Theorem in Section 1 of the construction. https://arxiv.org/pdf/math/0608249#page=9",
+      "tags": [
+        "number-theory",
+        "dynamical-systems",
+        "continued-fractions",
+        "normal-numbers"
+      ],
+      "readback_sha256": "000d2943243f57234c415d8c1bba43c63563a1f707a0e2a7df1ded66ad92a3ab",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "definitions-readback.md"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeSparseNormal.sparse_example",
+      "title": "Continued fraction normality with sparse digits and linear block complexity",
+      "file": "missions/queffelec-continued-fraction-normal/goal.lean",
+      "natural_language_statement": "For b ≥ 2, 2 ≤ θ ≤ 5/2 and a nondecreasing unbounded function A on the natural numbers, there is a continued fraction normal Liouville number in (0,1) using only base-b digits zero and one. The gaps between ones tend to infinity, their count through m is eventually at most A(m), and the subsequential limits of the length-n block count divided by n form exactly [1,θ].\n\n[Original source](https://arxiv.org/pdf/math/0608249#page=9) · [Published result](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/queffelec-continued-fraction-normal/README.md) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/queffelec-continued-fraction-normal/PROOF.md) · [Source and scope](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/queffelec-continued-fraction-normal/REVIEW.md) · [Lower bound](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/queffelec-continued-fraction-normal/LOWER.md) · [Source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/queffelec-continued-fraction-normal/SOURCES.md)",
+      "source": "Queffélec, end of Section 4 and Bugeaud, Problem 10.50. Theorem in Section 1 of the construction. https://arxiv.org/pdf/math/0608249#page=9",
+      "tags": [
+        "number-theory",
+        "dynamical-systems",
+        "continued-fractions",
+        "normal-numbers"
+      ],
+      "readback_sha256": "025a9301b07c9196bcf625617fc1861d25fb8d8a001fed82f2f72e3812b8ffd9",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "goal-readback.md"
+    }
+  ],
+  "description": "description.md"
+}

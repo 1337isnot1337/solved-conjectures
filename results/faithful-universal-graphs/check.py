@@ -5,6 +5,10 @@
 2. The branch sets of Lemma 4 and Lemma 5 for random matrices.
 """
 import itertools, random, sys, math
+
+if not __debug__:
+    raise SystemExit("Run without -O so that the assertions are checked.")
+
 def kpath(u,k):
     E=set(); Z=list(range(k+1))
     for a,b in itertools.combinations(Z,2): E.add((a,b))
