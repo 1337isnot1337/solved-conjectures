@@ -18593,7 +18593,27 @@ run_cmd do
     `AlonTorusSpine.isoperimetry,
     `AlonTorusSpine.isNontrivial_iff_forall,
     `AlonTorusSpine.exists_minimal_spine,
-    `AlonTorusSpine.exists_nontrivial_cycle]
+    `AlonTorusSpine.exists_nontrivial_cycle,
+    `OneCrossSetPairs.exists_rate,
+    `OneCrossSetPairs.maxSize_le_const_mul_exp,
+    `OneCrossSetPairs.maxSize_le_exp,
+    `OneCrossSetPairs.exists_limit,
+    `OneCrossSetPairs.limit_lt_e,
+    `OneCrossSetPairs.maxSize_isGreatest,
+    `OneCrossSetPairs.maxSize_mul_le,
+    `OneCrossSetPairs.two_scales,
+    `OneCrossSetPairs.maxSize_le_exp_of_const,
+    `OneCrossSetPairs.limit_le_of_const,
+    `OneCrossSetPairs.maxSize_le_exp_sqrt,
+    `OptimalTreeDecompositions.exists_optimal_bags_treewidth_le_four,
+    `OptimalTreeDecompositions.four_isLeast,
+    `OptimalTreeDecompositions.four_isLeast_univ,
+    `OptimalTreeDecompositions.TreeDecomposition.Basic.treewidth_bag_le_four,
+    `OptimalTreeDecompositions.TreeDecomposition.adhesion_maxDegree,
+    `OptimalTreeDecompositions.TreeDecomposition.lemma_one_both,
+    `OptimalTreeDecompositions.TreeDecomposition.lemma_two,
+    `OptimalTreeDecompositions.exists_bag_K5,
+    `OptimalTreeDecompositions.treewidth_congr]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
