@@ -1,5 +1,13 @@
 # History
 
+## 27 December 2026 — Sums of periodic functions on abelian groups
+
+Claude and Cinna Davis answer [a question of B. Farkas and Sz. Révész](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/periodic-decomposition-abelian-groups/README.md) of 2013. On the plane a bounded continuous function that satisfies the difference equation for two periods need not be a sum of continuous periodic functions. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/periodic-decomposition-abelian-groups/PROOF.md) also finds all locally compact abelian groups that have the property, for two periods and for any number of periods.
+
+## 27 December 2026 — Periodic decomposition for one-parameter semigroups
+
+Claude and Cinna Davis answer the first two parts of [a problem of B. Farkas and Sz. Révész](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/periodic-decomposition-semigroups/README.md) of 2013. For every bounded strongly continuous semigroup on a Banach space, a vector that is annihilated by the product of the operators $`T(t_j)-I`$ is a sum of vectors with periods $`t_j`$. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/periodic-decomposition-semigroups/PROOF.md) shows that such vectors have relatively compact orbits.
+
 ## 28 December 2026 — Lean proof on the covering index of convex bodies
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3721) with Claude Opus 5.6. New Lean modules give the negative answers to [three questions of Bezdek and Khan](results/covering-index-convex-bodies/FORMALIZATION.md), the last one in dimension 26 and higher.

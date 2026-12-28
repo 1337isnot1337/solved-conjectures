@@ -418,6 +418,8 @@ STATUS_LABEL_SLUGS = {
     "Bastide and coauthors on faithful universal graphs without a complete minor": "faithful-universal-graphs",
     "Yu’s question on generic initial ideals of submaximal minors": "submaximal-minors-gin",
     "Holleben’s question on unexpected systems of parameters": "unexpected-parameters-acyclic",
+    "Farkas–Révész on sums of periodic functions on abelian groups": "periodic-decomposition-abelian-groups",
+    "Farkas–Révész on periodic decomposition for one-parameter semigroups": "periodic-decomposition-semigroups",
     "Pommerenke’s questions on the discriminants of compact plane sets": "discriminants-and-capacity",
     "Shapiro’s question on the disc algebra and homeomorphisms of the circle": "disc-algebra-homeomorphisms",
     "An unbranched level curve of infinite length for a bounded analytic function": "unbranched-level-curve",
