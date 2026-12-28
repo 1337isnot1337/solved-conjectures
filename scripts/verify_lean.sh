@@ -10761,6 +10761,11 @@ modules=(
   Conjectures.OrderedGroupSuitableSets.Remarks
   Conjectures.OrderedGroupSuitableSets.Topology
   Conjectures.OrderedGroupSuitableSets
+  Conjectures.OmegaBoundedSuitableSets.Extension
+  Conjectures.OmegaBoundedSuitableSets.Group
+  Conjectures.OmegaBoundedSuitableSets.Sequence
+  Conjectures.OmegaBoundedSuitableSets.Topology
+  Conjectures.OmegaBoundedSuitableSets
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

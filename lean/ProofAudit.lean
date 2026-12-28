@@ -18976,7 +18976,14 @@ run_cmd do
     `OrderedGroupSuitableSets.exists_closed_subgroup_no_club,
     `OrderedGroupSuitableSets.exists_ordered_group_of_diamond,
     `OrderedGroupSuitableSets.exists_omegaOmegaBase_without_suitable_set,
-    `OrderedGroupSuitableSets.lex_boundingNumber]
+    `OrderedGroupSuitableSets.lex_boundingNumber,
+    `OmegaBoundedSuitableSets.exists_group,
+    `OmegaBoundedSuitableSets.problem_2_3,
+    `OmegaBoundedSuitableSets.problem_2_4,
+    `OmegaBoundedSuitableSets.problem_3_1,
+    `OmegaBoundedSuitableSets.question_5_10,
+    `OmegaBoundedSuitableSets.quotientEquiv,
+    `OmegaBoundedSuitableSets.exists_coherent]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

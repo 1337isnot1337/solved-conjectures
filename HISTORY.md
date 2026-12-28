@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on ω-bounded groups without suitable sets
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3723) with Claude Opus 5.6. New Lean modules answer [Problems 2.3 and 2.4 of Tkachenko’s survey](results/omega-bounded-suitable-sets/FORMALIZATION.md) with one group in ZFC. They also show that having a suitable set does not pass from a closed subgroup and its quotient to the group.
+
 ## 28 December 2026 — Lean proof on suitable sets in ordered groups
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3722) with Claude Opus 5.6. New Lean modules give the negative answer to [Tkachenko’s question on linearly orderable groups](results/ordered-group-suitable-sets/FORMALIZATION.md) in ZFC. Shelah’s club guessing theorem is proved in the case that is needed.

@@ -2789,3 +2789,4 @@ import Conjectures.TournamentRank
 import Conjectures.ParkerVectorsWreath
 import Conjectures.CoveringIndexConvexBodies
 import Conjectures.OrderedGroupSuitableSets
+import Conjectures.OmegaBoundedSuitableSets

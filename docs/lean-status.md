@@ -164,6 +164,7 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 
 | Note | Status | Checked scope and remaining gap |
 | --- | --- | --- |
+| Tkachenko’s questions on ω-bounded groups without suitable sets | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/omega-bounded-suitable-sets/FORMALIZATION.md) |
 | Tkachenko’s question on suitable sets in linearly orderable groups | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ordered-group-suitable-sets/FORMALIZATION.md) |
 | Bezdek and Khan on the covering index of convex bodies | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/covering-index-convex-bodies/FORMALIZATION.md) |
 | Cameron’s question on Parker vectors of generalised wreath products | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/parker-vectors-wreath/FORMALIZATION.md) |
