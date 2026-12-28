@@ -10343,6 +10343,7 @@ modules=(
   Conjectures.KomornikFeng
   Conjectures.SqucoChromaticNumber.Tables
   Conjectures.SqucoChromaticNumber
+  Conjectures.AlonErdosHolzmanKrivelevich
   Conjectures.RadialLimitsSmallCoefficients.CircleMeasure
   Conjectures.RadialLimitsSmallCoefficients.HalfPlane
   Conjectures.RadialLimitsSmallCoefficients.Factor
