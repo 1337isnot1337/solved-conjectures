@@ -12,7 +12,7 @@ Condition (iii) is the convergence condition in one variable. The paper does not
 
 In 2022 Berndtsson wrote in [arXiv:2210.00530](https://arxiv.org/abs/2210.00530) that for the related uniqueness problem “the optimal condition that we were looking for is still not known”.
 
-**Not decided here.** Korevaar’s conjecture on the Müntz–Szász problem in two variables is about points with two integer coordinates. In our example one coordinate is not an integer.
+**Not part of this result.** Korevaar’s conjecture on the Müntz–Szász problem in two variables is about points with two integer coordinates. Our proof does not decide it, and in our example one coordinate is not an integer. A preprint of [Christopher D. Long](https://hexagonmath.org/2612.07128v1), published on 24 December 2026 at 10:08 UTC, gives a proof of the conjecture.
 
 ## Proof review
 
@@ -32,4 +32,6 @@ These are internal mathematical reviews by AI systems. The proof has not been re
 
 ## Earlier work
 
-Searches on 27 December 2026 covered the papers that cite Berndtsson’s paper in OpenAlex, arXiv, Crossref, DataCite and Zenodo, GitHub, public collections of problems solved with AI, the web and this collection. None gave an answer to the conjecture. We did not see the full texts of papers by T. Bloom (1990) and A. Vidras (1999) on related Müntz–Szász problems. This is a bounded search and does not rule out unindexed work.
+Searches on 27 December 2026 covered the papers that cite Berndtsson’s paper in OpenAlex, arXiv, Crossref, DataCite and Zenodo, GitHub, public collections of problems solved with AI, the web and this collection. None gave an answer to Berndtsson’s conjecture. We did not see the full texts of papers by T. Bloom (1990) and A. Vidras (1999) on related Müntz–Szász problems. This is a bounded search and does not rule out unindexed work.
+
+**Correction, 27 December 2026.** The first version of this page and of Section 3 of the proof said that Korevaar’s conjecture was open and that Corollary 2 was closer to it than earlier results. Both statements were wrong. Our search had missed Long’s preprint. His Corollary 2 contains our Corollary 2, because the squares of bounded shell densities can only have a divergent sum if the densities do. His Theorem 1 is about zeros at points with two integer coordinates. We looked through his whole paper for overlaps and compared his statements with ours. It does not contain our Theorem 1, Theorem 2 or Corollary 3. We did not check his proof. The correction changes only the comparison with earlier work and one reference. No theorem and no step of our proof changed. A keyword search of the titles and abstracts on hexagonmath.org on the same day found no other paper on the subject of Berndtsson’s conjecture.
