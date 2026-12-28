@@ -11,7 +11,7 @@ OpenAI Codex and Cinna Davis · 26 December 2026
 
 The proof first finds an edge whose two ends can be deleted at a cost of at most one colour. It uses the result for fuzzy antiprismatic graphs at <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-628-antiprismatic/THICKENINGS.md>. The claw-free reduction is at <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-628-antiprismatic/CLAW-FREE.md> and the deduction of both conclusions is at <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-628-antiprismatic/SIZES.md>.
 
-The unrestricted partition question remains open. Two earlier papers announce double-critical results that would imply both claw-free conclusions. We make no priority claim. For the statements, proof dependencies and limits of verification see <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-628-antiprismatic/CLAW-REVIEW.md>.
+**Conflicting claims for general graphs.** [Obinna Okechukwu’s 28 December paper](https://hexagonmath.org/pdf/2612.10134v1#page=3) proposes counterexamples at $`(2,k-1)`$ for sufficiently large $`k`$. It identifies a conflict with [Dharmarajan and Ramachandran](https://doi.org/10.1142/S1793830922501336). The [author’s verification notes](https://github.com/obinnaokechukwu/math-results/blob/c02957b103095789683111041fe31bdb44a5724b/results/double-critical-conjecture/README.md) distinguish the double-critical construction from the unchecked source for the explicit negation of Erdős 628. We have not resolved the conflict. Two earlier papers announce double-critical results that would imply both claw-free conclusions. We make no priority claim. For the statements, proof dependencies and limits of verification see <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-628-antiprismatic/CLAW-REVIEW.md>.
 
 ## Ordinary antiprismatic graphs
 
@@ -21,7 +21,7 @@ The unrestricted partition question remains open. Two earlier papers announce do
 ```
 there is a partition $`V(G)=S\cup T`$ with $`\chi(G[S])\ge s`$ and $`\chi(G[T])\ge t`$.
 
-This proves the ordinary antiprismatic case of **Erdős problem 628**. The general problem remains open. See <https://www.erdosproblems.com/628> and Erdős, Problem 2, p. 361, <https://www.renyi.hu/~p_erdos/1968-15.pdf#page=1>.
+This proves the ordinary antiprismatic case of **Erdős problem 628**. The unrestricted claims are discussed above. See <https://www.erdosproblems.com/628> and Erdős, Problem 2, p. 361, <https://www.renyi.hu/~p_erdos/1968-15.pdf#page=1>.
 
 Peng and Wu proved the non-orientable case for $`\min(s,t)\ge4`$ and identified the remaining orders two and three in Section 9 of <https://doi.org/10.5281/zenodo.25025160>. The theorem covers those orders and all prescribed pairs in the orientable case.
 

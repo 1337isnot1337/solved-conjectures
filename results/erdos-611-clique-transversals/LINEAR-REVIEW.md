@@ -189,7 +189,14 @@ lower bounds. I checked the following.
   solved list. The [integer reformulation](https://github.com/lefttosolve2/open-math-agents/pull/230979)
   required an outstanding hypothesis.
 
-This bounded search found no earlier resolution of either exact question.
+**Correction on 28 December 2026.** The original search missed
+[Adam Henriksson’s 8 December deposit](https://zenodo.org/records/24988604).
+[Theorem 1 of the companion paper](https://zenodo.org/records/24988604/files/Erdos-611dense-every-density.pdf#page=1)
+and [Theorem 2 of the main paper](https://zenodo.org/records/24988604/files/Erdos-611full-linear-transversals.pdf#page=1)
+state both conclusions. See the [file dates and comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/second-catalogue-review-20261228.md#clique-transversals).
+We have removed this entry from the ranking pending review.
+
+The following limitations apply to the original search.
 Some sources were screened only through indexed text, repository trees
 or metadata. The older Rényi scan and the proposed Ulam PDF were
 inaccessible. Several discovery and citation requests were rate limited,

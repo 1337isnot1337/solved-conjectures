@@ -13,6 +13,7 @@ The [14 December review](verification/prior-art-audit-20261214/README.md) includ
 **Zenodo, figshare and ResearchGate, through DataCite.** This is where most misses were found.
 
 - Search with `https://api.datacite.org/dois?query=<terms>&page%5Bsize%5D=50`. Use the conjecture authors' surnames and the object's name, and also quoted phrases. The Zenodo API may refuse automated requests, but DataCite answers.
+- For numbered problems also search by the bare number and check authors’ lists of deposits. A generic title can hide a full paper. Compare the [file dates](https://zenodo.org/api/records/24988604/files) and [metadata revisions](https://api.datacite.org/dois/10.5281/zenodo.24988604/activities) against the actual theorems. The [Erdős 611 deposit](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/second-catalogue-review-20261228.md#clique-transversals) originally had just the title “611”. Check access and embargo history when available. A creation timestamp alone does not establish the date of public access.
 - Date a record by `attributes.created`. Check `relatedIdentifiers` for later versions, and confirm that the dated version already contains the theorem.
 - Earlier resolutions found here:
   - Kessler (Nuttall)

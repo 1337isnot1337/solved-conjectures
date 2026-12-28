@@ -1,5 +1,7 @@
 # Minimal bases of orders four and five
 
+**Related work.** [Adam Henriksson’s draft](https://zenodo.org/records/24970816/files/Erdos-881-minimal-bases.pdf#page=1) reports minimal bases at consecutive orders starting at each order at least five. The theorem here starts at four and specifies the exact change after every nonempty finite deletion.
+
 **Theorem.** For every integer $`h\ge4`$ and every $`\varepsilon\gt0`$ there exists a set $`A`$ of nonnegative integers containing zero with the following properties.
 
 * $`A`$ has least order $`h`$ and is a minimal asymptotic basis at both orders $`h`$ and $`h+1`$.

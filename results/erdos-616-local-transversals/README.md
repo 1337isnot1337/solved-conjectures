@@ -14,6 +14,8 @@ For the leading coefficient this is a small explicit improvement on
 the upper bound $1/5$ of [Erdős, Hajnal and Tuza](https://doi.org/10.1016/0097-3165%2891%2990074-Q).
 Their lower construction has coefficient $3/16$. The optimum is open.
 
+**Subsequent bounds.** The estimate above dates to 12 December. [Diego Roldan and Nanø Labs](https://github.com/nanolabs-studio/erdos-616-series-and-bound/tree/ce042f2d95b3b8491de7923904319440b61db64e) give $`\lceil40000(r+2)/200001\rceil`$. [Tony Montero Canete](https://github.com/mocca95/erdos-616-local-transversals/blob/bf87b12f115e7ef9b7fd73c0acf55764f4fd7364/output/pdf/paper.pdf) reports $`\lceil5500(r+2)/27501\rceil`$. On 28 December [Juan Camilo Osorio Oviedo](https://github.com/osvo/erdos-616-adaptive-exclusions/tree/790892853f6f9a91509de9512ac6f86b430af9a3) reported $`\lceil3200r/16001\rceil`$ for every $`r\ge3`$. The Lean verification below covers the project’s estimate.
+
 The proof finds three sets of vertices that are nearly contained in
 many edges. Two tests with representative edges keep the error linear
 when comparing these sets. A [symmetry of the possible splits](SPLIT-SYMMETRY.md)

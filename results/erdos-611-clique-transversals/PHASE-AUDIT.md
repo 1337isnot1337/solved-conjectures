@@ -96,8 +96,10 @@ broad problem.
   open-problems-catalog, count-ex-machina, the other Erdős trackers,
   indexed social mentions and the solved-problems list on Wikipedia.
 
-I found no earlier answer to either estimate and no full resolution of
-the older conjecture. This is a bounded search. The main claims were
+**Correction, 28 December.** This search missed the [8 December papers](https://zenodo.org/records/24988604)
+claiming both conclusions. See the [statement comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/second-catalogue-review-20261228.md#clique-transversals).
+
+The main claims were
 checked against the source PDFs above. Some sources could be screened
 only by metadata, repository trees or indexed results. The older Rényi
 scan was inaccessible. OpenAlex listed no citations for the December

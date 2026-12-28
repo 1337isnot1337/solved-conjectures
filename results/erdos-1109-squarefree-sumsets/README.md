@@ -1,5 +1,7 @@
 # Erdős–Sárközy squarefree sumsets
 
+**Related work.** [Adam Henriksson’s draft](https://zenodo.org/records/25366895/files/Erdos-1109-Squarefree-Sums.pdf#page=1) obtains a subpower estimate under an inverse sieve hypothesis modulo prime squares. The energy and size bounds here are unconditional.
+
 **Partial theorem for [Erdős #1109](https://www.erdosproblems.com/1109).** If every pair sum of an integer set $A\subseteq[1,N]$ is squarefree, including the doubles, put $m=|A|$ and let $E(A)$ count ordered equalities of pair sums. For sufficiently large $N$ and some absolute constants $c,c'>0$,
 
 ```math

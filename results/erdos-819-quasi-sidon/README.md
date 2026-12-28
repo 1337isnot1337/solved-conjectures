@@ -1,6 +1,6 @@
 # Erdős–Freud sumsets and quasi-Sidon sets
 
-**Related work.** For [819](https://www.erdosproblems.com/819), [Yu Leon Liu](https://leon2k2k2k.github.io/assets/pdf/erdos/erdos819.pdf) obtained a lower coefficient of about $`0.46895`$. The construction here attains $`1/2`$ in the limit. For [840](https://www.erdosproblems.com/840), [Jamar Johnson](https://doi.org/10.5281/zenodo.24760300) already had the upper inequality. The contribution here is the matching lower construction. The two numbers describe related results in one catalogue entry.
+**Related work.** For [819](https://www.erdosproblems.com/819), [Yu Leon Liu](https://leon2k2k2k.github.io/assets/pdf/erdos/erdos819.pdf) obtained a lower coefficient of about $`0.46895`$. On 2 December [Yi Yu](https://doi.org/10.5281/zenodo.24738285) reported the upper bound $`k^2/2+O(\sqrt{k})`$ for $`k=\lfloor\sqrt N\rfloor`$. The construction here attains the leading coefficient $`1/2`$ from below. The size of the lower-order error remains a separate question. For [840](https://www.erdosproblems.com/840), [Jamar Johnson](https://doi.org/10.5281/zenodo.24760300) already had the upper inequality. The contribution here is the matching lower construction. The two numbers describe related results in one catalogue entry.
 
 The [sharp asymptotic results](sharp/README.md) concern finite sets. We count distinct integer sums of two elements, allowing repeated summands.
 

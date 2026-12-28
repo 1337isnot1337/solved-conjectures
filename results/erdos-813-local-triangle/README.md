@@ -4,7 +4,7 @@
 
 **Lean status:** none.
 
-Let $`h(n)`$ be the minimum clique number over these graphs. The open part of the question asks whether there is an absolute $`\varepsilon>0`$ such that $`h(n)=O(n^{1/2-\varepsilon})`$. The lower bound here still permits such a construction.
+Let $`h(n)`$ be the minimum clique number over these graphs. On 19 December [Erdős Problem a Day](https://erdosproblemaday.com/day/813-seven-vertices-triangle-clique-number-polynomial-saving-lean-rebuilt) reported rebuilding Abhigita Kalaiyarasan’s Lean construction with $`h(n)\le n^{1/2-10^{-14}}`$ for all sufficiently large $`n`$. This gives the fixed power saving on the upper side. The lower bound here dates to 12 December. The optimal exponent remains undetermined.
 
 ## Why the exponent is 8/19
 

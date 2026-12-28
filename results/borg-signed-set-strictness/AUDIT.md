@@ -1,5 +1,9 @@
 # Scope and written audit
 
+## Earlier Lean proof located on 28 December
+
+[Ali Romman’s November Lean proof](https://github.com/aliromman/math/pull/116) predates the paper cited below. The pull request opened on 27 November and merged on 28 November. Its [theorem](https://github.com/aliromman/math/blob/9fd2842284fb09fa85f26a1faf92662e2703ded7/conjectures/BorgSignedSets/Statement.lean#L33-L48) includes both the star bound and the exceptional case for a common alphabet. The withdrawal stands. The comparison with positive domain weights below concerns a separate extension.
+
 ## Priority correction, 14 December 2026
 
 [thriller1982, version 1.0.0](https://github.com/thriller1982/borg-signed-sets-chang-liu-liu-equality/releases/tag/v1.0.0) was released on 10 December at 14:06 UTC and [deposited on Zenodo](https://doi.org/10.5281/zenodo.25055371) at 14:09 UTC. The [project issue](https://github.com/1337isnot1337/solved-conjectures/issues/2278) opened on 14 December at 10:39 UTC. The earlier [theorem and proof](https://github.com/thriller1982/borg-signed-sets-chang-liu-liu-equality/blob/fac5524540503b24a46cf8ed17f02a3d74d998d4/PREPRINT.md#1-statement) already include the exact result of the [later repository argument](https://github.com/1337isnot1337/solved-conjectures/blob/0241d20af6277e6f5f089649d3f0d0a4b7267503/results/borg-signed-set-strictness/PROOF.md).

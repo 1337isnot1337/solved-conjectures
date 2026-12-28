@@ -2,6 +2,8 @@
 
 [Proof](PROOF.md) · [Checks](CHECKS.md) · [Tracking issue 1404](https://github.com/1337isnot1337/solved-conjectures/issues/1404) · [Erdős problem 187](https://www.erdosproblems.com/187)
 
+**Related work.** [Adam Henriksson’s draft](https://zenodo.org/records/24974745/files/Erdos-187-monochromatic-progressions.pdf#page=1) gives matrix tests for admissible length functions and discusses maximal growth rates. The bound here comes from a specific coloring.
+
 **Partial result on the growth problem.** One two-coloring has longest monochromatic progression of step $`d`$ of length at most $`O(\log d/\log\log d)`$ for every sufficiently large $`d`$. This gives a negative answer to the logarithmic guarantee. It leaves open how much further this can be improved.
 
 **Lean status:** full for the bound and the negative answer. [`Erdos187Cohen.lean`](../../lean/Conjectures/Erdos187Cohen.lean) and its submodules prove both with only the standard axioms and no assumed theorem. The count of terms of each color is proved only in writing. See the [formalization scope](FORMALIZATION.md).

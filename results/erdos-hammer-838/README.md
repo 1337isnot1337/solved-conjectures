@@ -15,7 +15,9 @@ The density estimate first lets the number of planar points tend to infinity at 
  \ge\frac{1056250}{4215849}>0.25054 .
 ```
 
-This improves the lower coefficient $`1/4`$ from double counting. The gap to Savova's upper coefficient $`1/2`$ remains open.
+This improves the lower coefficient $`1/4`$ from double counting. Savova’s upper coefficient was $`1/2`$. These are historical bounds.
+
+**Subsequent bounds for the total count.** [Carlos Ibáñez Sánchez](https://doi.org/10.5281/zenodo.25490913) reported $`3267/13000\le c<0.466`$ on 21 December. The [23 December Palomar record by wispiANt](https://data.palomar-registry.org/entries/PALOMAR-2026-12-23-000009-v1.json) gives computability of the limit and $`3/8\le c\le0.45373338733412`$. [Alejandro Perez-Valseca’s 28 December manuscript](https://github.com/alejandroperezvalseca/erdos-838/tree/739277457f26bce308f05867a3c115c7485bfb50/sharper-bounds) reports $`0.393634<c\le0.44326`$. Its lower bound depends on intermediate arguments of Howe and coauthors. The last pair of estimates is unrefereed and separate from the fixed-size density question.
 
 Let $`L=\log_2 N`$. The [chain-count reduction](LOWER.md) compares the minimum number of convex subsets with the minimum product of the numbers of cups and caps over all point sets. Their base-two logarithms differ by $`O(L^{3/2}\sqrt{\log L})`$. Dividing by $`L^2`$ gives the same convergence question for either minimum. [Sources, scope and author checks](LOWER-REVIEW.md) · [Research proof](https://github.com/1337isnot1337/solved-conjectures/blob/2ced98d1201999cb23bfea6cda4767d712fa2ce2/research/erdos-hammer-838/LOWER.md)
 
