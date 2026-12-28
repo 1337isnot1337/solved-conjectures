@@ -12,6 +12,8 @@ By a theorem of Erdős, for every finite graph $`H`$ there are graphs of arbitra
 
 [Proof](PROOF.md) · [Review](REVIEW.md) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3508)
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3713) with Claude Opus 5.6.
+
 **Lean status:** full. The three theorems and the answer to the problem are [proved in Lean](FORMALIZATION.md).
 
 ## How the proof works

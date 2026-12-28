@@ -386,11 +386,13 @@ SOURCE_TITLES = {
 }
 # The pages that may hold a row of each status. The first one is preferred. A `Partial` row
 # in the table of complete proofs stays valid, so branches from before the split still build.
-LEAN_STATUS_PAGES = ("docs/lean-status.md", "docs/lean-status-partial.md", "docs/lean-status-written.md")
+# The public site also imports this path when testing the catalogue adapter.
+LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
+LEAN_STATUS_PAGES = ("docs/lean-status.md", "docs/lean-status-partial.md", LEAN_STATUS_WRITTEN)
 LEAN_STATUS_HOMES = {
     "full": ("docs/lean-status.md",),
     "partial": ("docs/lean-status-partial.md", "docs/lean-status.md"),
-    "none": ("docs/lean-status-written.md",),
+    "none": (LEAN_STATUS_WRITTEN,),
 }
 STATUS_LABEL_SLUGS = {
     "Wood on the width of tree-partitions for given pathwidth": "tree-partitions-pathwidth",

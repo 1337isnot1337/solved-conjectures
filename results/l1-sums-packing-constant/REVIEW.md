@@ -2,7 +2,7 @@
 
 Claude and [Cinna Davis](https://itsdavis.com/) · 27 December 2026
 
-Claude wrote the proof. The readers below are two other Claude sessions that did not develop it. These are internal readings by AI systems. The proof has not been refereed or formalized.
+Claude wrote the proof. The readers below are two other Claude sessions that did not develop it. These are internal readings by AI systems. The proof has not been refereed. A [Lean proof](FORMALIZATION.md) was added later.
 
 Both read the published [PROOF.md](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/l1-sums-packing-constant/PROOF.md), with SHA-256 `750f2feae7b2070e99973f70ba5d391de5b0cd0e327178615b102baf6ad20da0`.
 

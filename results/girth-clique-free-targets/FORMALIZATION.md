@@ -1,5 +1,7 @@
 # Lean formalization of the girth theorems
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3713) with Claude Opus 5.6.
+
 The main module is [GirthCliqueFreeTargets.lean](../../lean/Conjectures/GirthCliqueFreeTargets.lean). It proves Theorems 1, 2 and 3 of [the proof](PROOF.md), the answer to Problem 10.1, and the remark on the clique condition. The published theorems that the written proof cites are either proved in Lean or not needed, so no hypothesis is left.
 
 ## Definitions
