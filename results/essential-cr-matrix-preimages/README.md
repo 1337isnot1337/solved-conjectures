@@ -27,4 +27,8 @@ A rational solution provides a common shift after imposing divisibility on the s
 
 In the opposite direction we build an essential CR set in which the endpoints of certain differences must have prescribed residues up to a small error. A linear relation among the rows of $`A`$ then prevents two inputs at the required distance from both working.
 
-See the [sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/essential-cr-matrix-preimages/AUDIT.md) for the two readings of the preprint question and the independent internal reviews. **Lean status:** full. The criteria and the examples are [formalized in Lean](FORMALIZATION.md).
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3764) with Claude Opus 5.6.
+
+See the [sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/essential-cr-matrix-preimages/AUDIT.md) for the two readings of the preprint question and the independent internal reviews.
+
+**Lean status:** full. The criteria and the examples are [formalized in Lean](FORMALIZATION.md).

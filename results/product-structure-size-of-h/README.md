@@ -26,4 +26,6 @@ vertices. This holds for paths $`P`$ of any length and without a condition on th
 - [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/product-structure-size-of-h/REVIEW.md).
 - [Exact checks of the tree and the constants](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/product-structure-size-of-h/check.py). The proof does not depend on them.
 
-**Lean status.** Not formalized. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3567).
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3763) with Claude Opus 5.6.
+
+**Lean status:** full. The theorem and the disproof of the conjecture are [formalized in Lean](FORMALIZATION.md). See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3567).

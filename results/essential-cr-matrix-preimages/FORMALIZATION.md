@@ -1,5 +1,7 @@
 # Lean formalization of the matrix criterion
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3764) with Claude Opus 5.6.
+
 All theorems of the written proof are verified in Lean 4, with no published theorem left as a hypothesis. The main file is [EssentialCrMatrixPreimages.lean](../../lean/Conjectures/EssentialCrMatrixPreimages.lean) and all names below are in the namespace `EssentialCrMatrixPreimages`.
 
 ## Definitions

@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 629 ranked results:** ✅ 371 verified · 🟡🟢 83 partial · ⬜ 175 none
+**Lean proofs of the 629 ranked results:** ✅ 373 verified · 🟡🟢 83 partial · ⬜ 173 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -70,7 +70,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **76.** [Yan–Peng’s linear hypergraph conjecture](results/yan-peng-linear-perfection/) | ⬜ | **366.** [Kovalev’s linear Lipschitz clustering questions](results/kovalev-lipschitz-clustering/) | ✅ |
 | **77.** [Bukh’s conjecture on graph eigenvalue multiplicity](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-graph-multiplicity/README.md) | ⬜ | **367.** [Ackelsberg–Richter’s density sumset stability problem](results/ackelsberg-richter-density-stability/) | ⬜ |
 | **78.** [Erdős on stretched exponential frequencies](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-stretched-exponential-frequencies/README.md) | ⬜ | **368.** [Chae–Lee’s vanishing exponent conjecture](results/chae-lee-large-order/) | ✅ |
-| **79.** [Pairs of Gorenstein Hilbert function entries over every field](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gorenstein-hilbert-minima/README.md) | ⬜ | **369.** [Alon–Pham’s all-density question for random sumsets](results/random-sumset-progressions/) | 🟡 |
+| **79.** [Pairs of Gorenstein Hilbert function entries over every field](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gorenstein-hilbert-minima/README.md) | ✅ | **369.** [Alon–Pham’s all-density question for random sumsets](results/random-sumset-progressions/) | 🟡 |
 | **80.** [Alon–Bucić–Sudakov’s fixed-power conjecture for locally Ramsey graphs](results/erdos-805-local-ramsey/) | ✅ | **370.** [Hajdu–Sárközy’s shifted-product total primitivity conjecture](results/hajdu-sarkozy-shifted-products/) | ✅ |
 | **81.** [Algom’s question on Rajchman measures in Pisot bases](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pisot-rajchman-normality/README.md) | ⬜ | **371.** [Hajdu–Sárközy’s shifted-power perturbation conjecture](results/hajdu-sarkozy-shifted-power-perturbations/) | ✅ |
 | **82.** [Mendès France on uniform distribution in Pisot Cantor sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mendes-france-pisot-cantor/README.md) | 🟡 | **372.** [Eriksson’s high-dimensional sparse-ruler conjecture](results/eriksson-high-dimensional-rulers/) | 🟡 |
@@ -251,7 +251,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **257.** [Krill’s problem on minors and the κ-Erdős–Pósa property](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/krill-minor-class-erdos-posa/README.md) | ✅ | **547.** [Ferreira–Simon's stochastic-order conjecture](results/ferreira-simon-stochastic/) | ✅ |
 | **258.** [Wood on the width of tree-partitions for given pathwidth](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-partitions-pathwidth/README.md) | ✅ | **548.** [Simon's stable-infimum conjecture](results/simon-stable-infimum/) | ✅ |
 | **259.** [Larsson–Saha–Yokoo’s periodicity and Gurvich–Vyalyi’s semilinearity conjectures](results/planar-subtraction-games/) | ✅ | **549.** [Wang–Yang's Fuss–Narayana conjecture](results/wang-yang-fuss-narayana/) | ✅ |
-| **260.** [Hendrey–Wood on the size of H in planar product structure](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/product-structure-size-of-h/README.md) | ⬜ | **550.** [López Pouso–Segura's conjectures](results/lopez-pouso-segura-bessel/) | 🟡 |
+| **260.** [Hendrey–Wood on the size of H in planar product structure](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/product-structure-size-of-h/README.md) | ✅ | **550.** [López Pouso–Segura's conjectures](results/lopez-pouso-segura-bessel/) | 🟡 |
 | **261.** [Hendrey–Wood on optimal tree-decompositions for maximum degree four](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/optimal-tree-decompositions-degree-four/README.md) | ✅ | **551.** [Ferreira–Simon's Wright log-concavity conjecture](results/ferreira-simon-wright/) | ✅ |
 | **262.** [Soukup’s problems on common uncountably chromatic subgraphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/common-uncountable-chromatic-subgraphs/README.md) | ✅ | **552.** [Simon's Tricomi determinant conjecture](results/simon-tricomi-wronskian/) | ✅ |
 | **263.** [Kim–Lew on Leray numbers of complexes with tolerance one](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tolerance-one-leray/README.md) | ⬜ | **553.** [Ferreira–Simon's conjecture](results/ferreira-simon-beta-prime/) | ✅ |
