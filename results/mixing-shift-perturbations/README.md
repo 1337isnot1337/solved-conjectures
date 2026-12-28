@@ -22,6 +22,8 @@ The weights on the left are now chosen one after another. The time from which st
 
 The proof does not describe which weights give a mixing or a hypercyclic operator. Shkarin asked for such a description in [Problem 13.24](https://arxiv.org/abs/0810.1192v2), and that problem stays open here.
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3737) with Claude Opus 5.6.
+
 **Lean status:** full. The theorem is [proved in Lean](FORMALIZATION.md).
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mixing-shift-perturbations/PROOF.md) is complete and elementary. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mixing-shift-perturbations/REVIEW.md) describes two independent internal readings, and the [sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mixing-shift-perturbations/SOURCES.md) give the exact question and the literature search. See also [issue 3604](https://github.com/1337isnot1337/solved-conjectures/issues/3604).

@@ -1,5 +1,7 @@
 # Lean formalization: mixing operators among the perturbations of the identity by weighted shifts
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3737) with Claude Opus 5.6.
+
 The Lean proof covers the complete [written theorem](PROOF.md): the mixing operators are dense in the family of all $`I+B_w`$ with $`w\in c_0(\mathbb Z)`$, on $`\ell^p(\mathbb Z)`$ for $`1\le p\lt\infty`$ and on $`c_0(\mathbb Z)`$. This answers Question 5.9 of [Li and Liao](https://arxiv.org/pdf/2609.10957v2#page=30), who ask it for $`1\lt p\lt\infty`$. No unproved mathematical result is assumed. The scalars are the real or the complex numbers.
 
 ## Main theorems

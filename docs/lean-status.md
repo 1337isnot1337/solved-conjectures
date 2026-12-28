@@ -164,6 +164,20 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 
 | Note | Status | Checked scope and remaining gap |
 | --- | --- | --- |
+| Li–Liao on mixing perturbations of the identity by weighted shifts | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mixing-shift-perturbations/FORMALIZATION.md) |
+| Li–Liao–Ruan on weakly disjoint operators | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/weakly-disjoint-operators/FORMALIZATION.md) |
+| Aljohani–Bamberg–Cameron on forbidden single-point intersections | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-intersection-cocliques/FORMALIZATION.md) |
+| Kroó on homogeneous approximation without symmetry | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kroo-nonsymmetric-bodies/FORMALIZATION.md) |
+| Favacchio–Migliore on grids and the weak Lefschetz property | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/grid-weak-lefschetz/FORMALIZATION.md) |
+| Ciesielski–Jasinski on differentiable maps of a compact set onto its square | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/compact-perfect-set-square/FORMALIZATION.md) |
+| Jünger–Reinelt–Pulleyblank conjecture on connected edge partitions | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/connected-edge-partitions/FORMALIZATION.md) |
+| García-Ramos–Li on independent pairs in minimal systems | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/independent-pairs-minimal/FORMALIZATION.md) |
+| Banakh on large coarse structures | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/large-coarse-structures/FORMALIZATION.md) |
+| Cameron–Gewurz–Merola on the cycle index of generalised wreath products | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/wreath-cycle-index/FORMALIZATION.md) |
+| Dikranjan–Tkachenko–Tkachuk on suitable sets in Bohr topologies and in small groups | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bohr-suitable-sets/FORMALIZATION.md) |
+| Tkachenko’s questions on ω-bounded groups without suitable sets | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/omega-bounded-suitable-sets/FORMALIZATION.md) |
+| Tkachenko’s question on suitable sets in linearly orderable groups | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ordered-group-suitable-sets/FORMALIZATION.md) |
+| Bezdek and Khan on the covering index of convex bodies | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/covering-index-convex-bodies/FORMALIZATION.md) |
 | Cameron’s question on Parker vectors of generalised wreath products | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/parker-vectors-wreath/FORMALIZATION.md) |
 | Balachandran–Mathew–Mishra’s linear rank question | Complete | The negative answer with distinct integer labels, the height criterion and the lower bound for few values. The constructions showing that the few-value bound is sharp and the extension to linear functions remain written. [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-rank/FORMALIZATION.md) |
 | Erdős–Freud–Hegyvári’s adjacent gcd prediction | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-adjacent-gcd-permutations/FORMALIZATION.md) |
@@ -536,7 +550,6 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 | Frankl–Gehér–Sagdeev–Tóth’s strictly convex coloring conjecture | Complete | `FranklGeherSagdeevTothStrictConvexity.strict_convex_counterexample` proves the [counterexample](../results/frankl-geher-sagdeev-toth-strict-convexity/PROOF.md) in real five-space, with no assumed theorem. The two earlier positive notes are not covered. [Scope](../results/frankl-geher-sagdeev-toth-strict-convexity/FORMALIZATION.md) |
 | Plasma AI’s rainbow seven-cycle questions and exact odd-cycle thresholds | Complete | `RainbowSevenCycle` proves Questions 1–5 and the exact odd-cycle threshold unconditionally with no Szemerédi regularity lemma import: `scarce_walks_lemma` and `walk_to_cycle_cleaning` (Q5), `sharp_seven_cycle_density_curve` (Q1), `unified_linear_stability` and `threshold_*` (Q2–Q4), and `exact_odd_cycle_threshold` with full extremal characterization. [Scope](../results/rainbow-seven-cycle/FORMALIZATION.md) |
 | Hàn–Rödl–Szabó density Folkman conjecture | Complete | `DensityFolkman` proves `densityFolkman_main`, `han_rodl_szabo_conjecture1_disproof`, `uniformHitting_unconditional`, `erdosRogers_uniform`, `coloringLemma_unconditional` and `valiant_brebner_routing_lemma` unconditionally with no assumed theorem. The separate fixed-ratio and regular Bollobás–Erdős–Tuza supplements remain written. [Scope](../results/bollobas-erdos-tuza-maximum-sets/FORMALIZATION.md) |
-| Li–Liao on mixing perturbations of the identity by weighted shifts | Complete | [Scope](../results/mixing-shift-perturbations/FORMALIZATION.md) |
 
 The full verification receipts are collected in [Lean verification checkpoints, part 1](lean-checkpoints-1.md), [Lean verification checkpoints, part 2](lean-checkpoints-2.md).
 
