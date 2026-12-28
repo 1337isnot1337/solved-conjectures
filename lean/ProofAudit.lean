@@ -18914,7 +18914,17 @@ run_cmd do
     `HadamardGapDeficiency.characteristic_formula,
     `HadamardGapDeficiency.zeroCounting_formula,
     `HadamardGapDeficiency.tendsto_characteristic_iff,
-    `HadamardGapDeficiency.exists_example]
+    `HadamardGapDeficiency.exists_example,
+    `WreathCycleIndex.card_orbits_tuples,
+    `WreathCycleIndex.card_orbits_distinct,
+    `WreathCycleIndex.card_fixed_orbits,
+    `WreathCycleIndex.coeff_modifiedCycleIndex,
+    `WreathCycleIndex.cycleIndex_expansion,
+    `WreathCycleIndex.numFixed_eq_deriv,
+    `WreathCycleIndex.cycleIndex_genWreath_congr,
+    `WreathCycleIndex.modifiedCycleIndex_genWreath_congr,
+    `WreathCycleIndex.parker_genWreath,
+    `WreathCycleIndex.parker_eq_card_cycles]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

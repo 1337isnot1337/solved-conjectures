@@ -5578,6 +5578,10 @@ The Lean module [`KrooNonconvexPolytopes.lean`](https://github.com/1337isnot1337
 
 The Lean module [`HadamardGapDeficiency.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/HadamardGapDeficiency.lean) proves both theorems, with a bound for the proximity functions that depends only on the gap ratio. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hadamard-gap-deficiency/FORMALIZATION.md).
 
+## Cameron–Gewurz–Merola on the cycle index of generalised wreath products
+
+The Lean module [`WreathCycleIndex.lean`](../lean/Conjectures/WreathCycleIndex.lean) proves formulas for the number of orbits on tuples and for the cycle index of a generalised wreath product over any finite partially ordered set, for finite and for oligomorphic factors. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/wreath-cycle-index/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite
