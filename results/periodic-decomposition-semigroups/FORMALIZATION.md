@@ -1,6 +1,8 @@
 # Lean formalization of the periodic decomposition for semigroups
 
-The Lean development proves the whole [written proof](PROOF.md): Theorem 1, Lemmas 2 and 3, and the three remarks. No published theorem is assumed.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3750) with Claude Opus 5.6.
+
+Lean proves Theorem 1, Lemmas 2 and 3, and the three remarks in the [written proof](PROOF.md). The averaging argument differs from the written one. No published theorem is assumed.
 
 - [Main file](../../lean/Conjectures/PeriodicDecompositionSemigroups.lean) with the collected statement `theorem_1`
 - [Generalized means and the algebra of the decomposition](../../lean/Conjectures/PeriodicDecompositionSemigroups/Mean.lean)

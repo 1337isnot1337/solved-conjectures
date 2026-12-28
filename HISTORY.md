@@ -1,12 +1,16 @@
 # History
 
+## 28 December 2026 — Lean proof on periodic decomposition for semigroups
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3750) with Claude Opus 5.6. New Lean modules give the positive answers to [parts 1 and 2 of Problem 3.33](results/periodic-decomposition-semigroups/FORMALIZATION.md) of Farkas and Révész on bounded one-parameter semigroups.
+
+## 28 December 2026 — Lean proof on matrices with few distinct entries
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [Bukh’s conjecture on quadratic growth](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-primitive-relations/FORMALIZATION.md) from a primitive linear relation, over every field.
+
 ## 28 December 2026 — Lean proof on tree-partitions and pathwidth
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize the [positive answer to Wood’s open problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-partitions-pathwidth/FORMALIZATION.md) on the width of tree-partitions of graphs with given pathwidth and maximum degree.
-
-## 28 December 2026 — Lean proof on periodic decomposition for semigroups
-
-New Lean modules give the positive answers to [parts 1 and 2 of Problem 3.33](results/periodic-decomposition-semigroups/FORMALIZATION.md) of Farkas and Révész on bounded one-parameter semigroups.
 
 ## 28 December 2026 — Lean proof on suitable sets in extensions
 

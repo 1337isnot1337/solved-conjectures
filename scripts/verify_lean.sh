@@ -10934,6 +10934,15 @@ modules=(
   Conjectures.TreePartitionsPathwidth.Small
   Conjectures.TreePartitionsPathwidth.Star
   Conjectures.TreePartitionsPathwidth
+  Conjectures.BukhPrimitiveRelations.Attain
+  Conjectures.BukhPrimitiveRelations.Cubics
+  Conjectures.BukhPrimitiveRelations.Example
+  Conjectures.BukhPrimitiveRelations.Lower
+  Conjectures.BukhPrimitiveRelations.Main
+  Conjectures.BukhPrimitiveRelations.Seed
+  Conjectures.BukhPrimitiveRelations.Tables
+  Conjectures.BukhPrimitiveRelations.Upper
+  Conjectures.BukhPrimitiveRelations
   Conjectures.PeriodicDecompositionSemigroups.Classes
   Conjectures.PeriodicDecompositionSemigroups.Examples
   Conjectures.PeriodicDecompositionSemigroups.Main
