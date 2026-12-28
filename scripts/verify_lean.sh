@@ -11192,6 +11192,22 @@ modules=(
   Conjectures.ErdosStretchedExponentialFrequencies.Pairs
   Conjectures.ErdosStretchedExponentialFrequencies.Variance
   Conjectures.ErdosStretchedExponentialFrequencies
+  Conjectures.UnexpectedParametersAcyclic.Algebra
+  Conjectures.UnexpectedParametersAcyclic.Balanced
+  Conjectures.UnexpectedParametersAcyclic.Balls
+  Conjectures.UnexpectedParametersAcyclic.CohenMacaulay
+  Conjectures.UnexpectedParametersAcyclic.Cones
+  Conjectures.UnexpectedParametersAcyclic.Counting
+  Conjectures.UnexpectedParametersAcyclic.CrossPolytope
+  Conjectures.UnexpectedParametersAcyclic.CycleCone
+  Conjectures.UnexpectedParametersAcyclic.Defs
+  Conjectures.UnexpectedParametersAcyclic.Homology
+  Conjectures.UnexpectedParametersAcyclic.Stellar
+  Conjectures.UnexpectedParametersAcyclic.Subdivision
+  Conjectures.UnexpectedParametersAcyclic.SubdivisionHomeomorph
+  Conjectures.UnexpectedParametersAcyclic.TheoremThree
+  Conjectures.UnexpectedParametersAcyclic.TheoremTwo
+  Conjectures.UnexpectedParametersAcyclic
   Conjectures.IntersectingFamilyDegree.Deficit
   Conjectures.IntersectingFamilyDegree.Examples
   Conjectures.IntersectingFamilyDegree.ExceptionCounts
