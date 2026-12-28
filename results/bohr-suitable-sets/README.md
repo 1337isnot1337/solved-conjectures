@@ -10,6 +10,10 @@ A *suitable* set in a topological group is a discrete set $`S`$ such that $`S\cu
 **The idea.** The space $`K`$ is $`\omega_1`$ with one more point at infinity. Every limit ordinal $`\delta`$ is the limit of a sequence $`A_\delta`$ of smaller isolated points, and the topology has no other limits below infinity. A suitable set for the topology of pointwise convergence needs for almost all $`\delta`$ an element that is nontrivial at $`\delta`$, and so also at some point $`\xi_\delta\lt\delta`$ of $`A_\delta`$. By Fodor's lemma uncountably many of these points are the same. An argument with elementary submodels shows that a suitable set cannot have uncountably many elements which are nontrivial at one point. The second step is that this topology is the Bohr topology. Since $`A_5`$ is perfect, a homomorphism to a unitary group $`U(n)`$ can only depend on the values at fewer than $`n`$ points of $`K`$.
 
 - [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bohr-suitable-sets/proof.md), two pages.
-- [Sources, prior work and reviews](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bohr-suitable-sets/audit.md). There is no Lean formalization.
+- [Sources, prior work and reviews](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bohr-suitable-sets/audit.md).
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3724) with Claude Opus 5.6.
+
+**Lean status:** full. The results are [proved in Lean](FORMALIZATION.md).
 
 Claude and Cinna Davis. Claude found the proof. The result is tracked in https://github.com/1337isnot1337/solved-conjectures/issues/3562 .

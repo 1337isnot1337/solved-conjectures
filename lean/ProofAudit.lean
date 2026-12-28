@@ -18983,7 +18983,16 @@ run_cmd do
     `OmegaBoundedSuitableSets.problem_3_1,
     `OmegaBoundedSuitableSets.question_5_10,
     `OmegaBoundedSuitableSets.quotientEquiv,
-    `OmegaBoundedSuitableSets.exists_coherent]
+    `OmegaBoundedSuitableSets.exists_coherent,
+    `BohrSuitableSets.theorem_1,
+    `BohrSuitableSets.theorem_2,
+    `BohrSuitableSets.corollary_1,
+    `BohrSuitableSets.problem_5_3_false,
+    `BohrSuitableSets.corollary_2,
+    `BohrSuitableSets.lemma_2,
+    `BohrSuitableSets.exists_finset_unitary,
+    `BohrSuitableSets.finite_closure,
+    `BohrSuitableSets.exists_isSuitable_of_countable]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

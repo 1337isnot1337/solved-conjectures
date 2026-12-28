@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on suitable sets in Bohr topologies
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3724) with Claude Opus 5.6. New Lean modules give the negative answer to [Problem 5.3 of Tkachenko’s survey](results/bohr-suitable-sets/FORMALIZATION.md) in ZFC. They also prove that Problem 1.2 is equivalent to the continuum hypothesis.
+
 ## 28 December 2026 — Lean proof on ω-bounded groups without suitable sets
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3723) with Claude Opus 5.6. New Lean modules answer [Problems 2.3 and 2.4 of Tkachenko’s survey](results/omega-bounded-suitable-sets/FORMALIZATION.md) with one group in ZFC. They also show that having a suitable set does not pass from a closed subgroup and its quotient to the group.

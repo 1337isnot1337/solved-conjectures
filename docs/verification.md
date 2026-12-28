@@ -5660,6 +5660,10 @@ The Lean module [`OrderedGroupSuitableSets.lean`](https://github.com/1337isnot13
 
 The Lean module [`OmegaBoundedSuitableSets.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/OmegaBoundedSuitableSets.lean) proves in ZFC that some ω-bounded group of cardinality continuum has no suitable set in any nonempty power. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/omega-bounded-suitable-sets/FORMALIZATION.md).
 
+## Dikranjan–Tkachenko–Tkachuk on suitable sets in Bohr topologies and in small groups
+
+The Lean module [`BohrSuitableSets.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/BohrSuitableSets.lean) proves in ZFC that some discrete group of cardinality ℵ₁ has no suitable set in its Bohr topology, and that all Hausdorff groups with fewer than continuum many elements have one if and only if the continuum hypothesis holds. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bohr-suitable-sets/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

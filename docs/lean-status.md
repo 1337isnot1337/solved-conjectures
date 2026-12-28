@@ -164,6 +164,7 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 
 | Note | Status | Checked scope and remaining gap |
 | --- | --- | --- |
+| Dikranjan–Tkachenko–Tkachuk on suitable sets in Bohr topologies and in small groups | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bohr-suitable-sets/FORMALIZATION.md) |
 | Tkachenko’s questions on ω-bounded groups without suitable sets | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/omega-bounded-suitable-sets/FORMALIZATION.md) |
 | Tkachenko’s question on suitable sets in linearly orderable groups | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ordered-group-suitable-sets/FORMALIZATION.md) |
 | Bezdek and Khan on the covering index of convex bodies | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/covering-index-convex-bodies/FORMALIZATION.md) |
