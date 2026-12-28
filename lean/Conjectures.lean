@@ -2780,4 +2780,12 @@ import Conjectures.GirthCliqueFreeTargets
 import Conjectures.KrooLAlphaSpheres
 import Conjectures.ClosenessCoarseStructures
 import Conjectures.ThinSubsetsAlephOne
+import Conjectures.KrooNonconvexPolytopes
+import Conjectures.HadamardGapDeficiency
+import Conjectures.ZakSelfEmbedding
+import Conjectures.CircuitSystemsUniqueUnion
+import Conjectures.ErdosAdjacentGcdPermutations
+import Conjectures.TournamentRank
+import Conjectures.ParkerVectorsWreath
+import Conjectures.CoveringIndexConvexBodies
 import Conjectures.OrderedGroupSuitableSets

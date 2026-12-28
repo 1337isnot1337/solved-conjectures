@@ -8,7 +8,10 @@ The group is easy to describe. It consists of integer-valued functions on $`\ome
 
 - [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ordered-group-suitable-sets/proof.md), two pages, including the club guessing lemma.
 - [Sources, prior work and reviews](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ordered-group-suitable-sets/audit.md).
-- **Lean status:** full. The results are [proved in Lean](FORMALIZATION.md).
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3722) with Claude Opus 5.6.
+
+**Lean status:** full. The results are [proved in Lean](FORMALIZATION.md).
 
 The same group answers a question of [Sanchis and Tkachenko](https://doi.org/10.1016/S0022-4049(01)00120-7), whether every subgroup of a product of discrete groups with the linear topology has a suitable set. It also contradicts [Theorem 4.21](https://arxiv.org/pdf/2508.13443v2#page=10) of a 2025 preprint, and the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ordered-group-suitable-sets/proof.md#4-remarks) names the step that fails there. For groups of functions on $`\omega_1`$ the answer is no in some models of set theory, and we do not know whether ZFC decides it.
 

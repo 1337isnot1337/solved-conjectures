@@ -1,5 +1,7 @@
 # Lean formalization
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3722) with Claude Opus 5.6.
+
 The [Lean source](../../lean/Conjectures/OrderedGroupSuitableSets.lean) proves the theorem of the [written proof](proof.md) and Lemma 1, with no extra hypotheses. It also covers the results in the remarks, with the exceptions listed below. The supporting files treat [club guessing](../../lean/Conjectures/OrderedGroupSuitableSets/ClubGuessing.lean), the [group](../../lean/Conjectures/OrderedGroupSuitableSets/Group.lean), the [topology and the main argument](../../lean/Conjectures/OrderedGroupSuitableSets/Topology.lean) and the [remarks](../../lean/Conjectures/OrderedGroupSuitableSets/Remarks.lean). All declarations are in the namespace `OrderedGroupSuitableSets`.
 
 ## Main theorem
