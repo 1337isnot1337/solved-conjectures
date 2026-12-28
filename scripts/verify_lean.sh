@@ -10627,6 +10627,42 @@ modules=(
   Conjectures.BeringerConjectureB
   Conjectures.TournamentDominationDichromatic
   Conjectures.KrooCornerLowerBound
+  Conjectures.UlamZahorskiD1C2.Cantor
+  Conjectures.UlamZahorskiD1C2.Convex
+  Conjectures.UlamZahorskiD1C2.Whitney
+  Conjectures.UlamZahorskiD1C2
+  Conjectures.InverseCliques
+  Conjectures.YangKappaDepth.Basic
+  Conjectures.YangKappaDepth.Counterexample
+  Conjectures.YangKappaDepth.Estimates
+  Conjectures.YangKappaDepth.Literal
+  Conjectures.YangKappaDepth
+  Conjectures.ErdosReddyReciprocal.Comparison
+  Conjectures.ErdosReddyReciprocal.Growth
+  Conjectures.ErdosReddyReciprocal.Homogeneous
+  Conjectures.ErdosReddyReciprocal.Lower
+  Conjectures.ErdosReddyReciprocal.Mixture
+  Conjectures.ErdosReddyReciprocal.Nodes
+  Conjectures.ErdosReddyReciprocal.Potential
+  Conjectures.ErdosReddyReciprocal.Upper
+  Conjectures.ErdosReddyReciprocal
+  Conjectures.CommonUncountableChromatic
+  Conjectures.GirthCliqueFreeTargets.Filtration
+  Conjectures.GirthCliqueFreeTargets.GirthSix
+  Conjectures.GirthCliqueFreeTargets.Henson
+  Conjectures.GirthCliqueFreeTargets.LargeGirth
+  Conjectures.GirthCliqueFreeTargets.TriangleFree
+  Conjectures.GirthCliqueFreeTargets
+  Conjectures.KrooLAlphaSpheres.Basic
+  Conjectures.KrooLAlphaSpheres.Construction
+  Conjectures.KrooLAlphaSpheres.HalfPlane
+  Conjectures.KrooLAlphaSpheres.Peaks
+  Conjectures.KrooLAlphaSpheres.Vanishing
+  Conjectures.KrooLAlphaSpheres
+  Conjectures.ClosenessCoarseStructures.Basic
+  Conjectures.ClosenessCoarseStructures.Cellular
+  Conjectures.ClosenessCoarseStructures.Cuts
+  Conjectures.ClosenessCoarseStructures
   Conjectures.ThinSubsetsAlephOne.Group
   Conjectures.ThinSubsetsAlephOne.Set
   Conjectures.ThinSubsetsAlephOne.Thin

@@ -1,5 +1,7 @@
 # Lean formalization
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3716) with Claude Opus 5.6.
+
 The Lean development proves every statement of [PROOF.md](PROOF.md), without unproved hypotheses. This includes Theorem 1, the lemmas and propositions behind it, and the closing remark about three thin subsets.
 
 - [Main theorems and Section 4](../../lean/Conjectures/ThinSubsetsAlephOne.lean)

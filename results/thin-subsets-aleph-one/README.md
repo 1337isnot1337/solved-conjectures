@@ -18,6 +18,8 @@ A subset $`T`$ of a group is *$`n`$-thin* if for every finite set $`F`$ of group
 
 [Proof](PROOF.md) · [Review](REVIEW.md) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3550)
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3716) with Claude Opus 5.6.
+
 **Lean status:** full. The theorem is [proved in Lean](FORMALIZATION.md).
 
 ## How the proof works
