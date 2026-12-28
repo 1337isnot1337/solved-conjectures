@@ -1,0 +1,46 @@
+{
+  "name": "Finite sums and sliding rows with unit endpoints in one color",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics",
+    "number-theory"
+  ],
+  "goal": "Prove2MeSlidingRows.sliding_rows",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeSlidingRows",
+      "title": "Finite sums and sliding rows with unit endpoints in one color — definitions",
+      "file": "Definitions/Def_Prove2MeSlidingRows.lean",
+      "natural_language_statement": "The start of a row is the first index of its nonzero support. The endpoint condition requires nonempty support with coefficient one at both extrema, which may coincide.",
+      "source": "Hindman, Leader and Strauss, Question 3.5 and Theorem 3.6. Sliding integer coefficients theorem. https://www.combinatorics.org/ojs/index.php/eljc/article/download/v22i2p29/pdf/#page=11",
+      "tags": [
+        "combinatorics",
+        "number-theory",
+        "ramsey-theory",
+        "finite-sums"
+      ],
+      "readback_sha256": "9c651991610d84a9c0a57ab01bd4de3e7ac61cbfc2d40f5c3831d2af054b114f",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "definitions-readback.md"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeSlidingRows.sliding_rows",
+      "title": "Finite sums and sliding rows with unit endpoints in one color",
+      "file": "missions/hindman-leader-strauss-consecutive-triples/goal.lean",
+      "natural_language_statement": "Take any family of nonzero finitely supported integer rows with first and last nonzero coefficients one and only finitely many rows starting at each index. In every finite coloring of the positive integers some strictly increasing positive integer sequence has all nonempty finite subsums and all the row values positive and of one common color.\n\n[Original source](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v22i2p29/pdf/#page=11) · [Published result](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/hindman-leader-strauss-consecutive-triples/README.md) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/hindman-leader-strauss-consecutive-triples/PROOF.md) · [Source and scope](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/hindman-leader-strauss-consecutive-triples/AUDIT.md) · [Necessity for a fixed word](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v22i2p29/pdf/#page=12) · [Image domination](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/hindman-leader-strauss-consecutive-triples/DOMINATION.md)",
+      "source": "Hindman, Leader and Strauss, Question 3.5 and Theorem 3.6. Sliding integer coefficients theorem. https://www.combinatorics.org/ojs/index.php/eljc/article/download/v22i2p29/pdf/#page=11",
+      "tags": [
+        "combinatorics",
+        "number-theory",
+        "ramsey-theory",
+        "finite-sums"
+      ],
+      "readback_sha256": "604e7b94e333f6f5c45dd2f465e6b034a149bbd563972a863253de0bec1bdb89",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "goal-readback.md"
+    }
+  ],
+  "description": "description.md"
+}

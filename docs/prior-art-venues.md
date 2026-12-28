@@ -50,6 +50,12 @@ The [14 December review](verification/prior-art-audit-20261214/README.md) includ
 - Date by GitHub's push records, `gh api repos/aadrianvv/kiwi-math-slopdrop/activity`. An entry can have an earlier draft under another number.
 - Earlier resolutions found here: Problems 7.48, 7.53, 8.19 and 6.19 of Hayman and Lingham (R429, S0156, R264 and the proof above).
 
+**`Infinilux/xiaoti-kuangzuo`.** Written answers to questions from recent arXiv papers, some with Lean proofs.
+
+- Clone the repository and search the full text at the tip of every branch for the source's arXiv number, the proposers' surnames and the objects. The repository had no issues on 27 December 2026, so a search of issues does not find it.
+- Date by GitHub's push records, `gh api repos/Infinilux/xiaoti-kuangzuo/activity`.
+- Earlier resolution found here: Question 3 of [Roldán-Pensado](https://arxiv.org/abs/2612.40327) on alternating Tverberg partitions. The [version with constant 24](https://github.com/Infinilux/xiaoti-kuangzuo/blob/ffd6b5af11c4795eabe5f95abfca265468159486/adjacent-math/alternating-tverberg/paper/UniversalLinearBound.md) also implies the answer to the question of Alon and coauthors on interleaving points.
+
 **Lee Marshall's `ai-math-results`.**
 
 - Check the releases and the `results/` folders.
@@ -100,7 +106,8 @@ The [14 December review](verification/prior-art-audit-20261214/README.md) includ
 
 These have produced partial overlaps or later duplicates, or hold many AI-assisted results.
 
-- **hexagonmath.org.** Search with `https://hexagonmath.org/api/v1/works?q=<terms>&per_page=100`, which returns `createdAt` and `publishedAt`; TeX sources are at `/api/v1/works/<id>/source`. It holds many Erdős-problem papers, including Justin Sun Prize submissions.
+- **hexagonmath.org.** Search with `https://hexagonmath.org/api/v1/works?q=<terms>&per_page=100`, which returns `createdAt` and `publishedAt`; TeX sources are at `/api/v1/works/<id>/source`. It holds many Erdős-problem papers, including Justin Sun Prize submissions. The search reads titles and abstracts. For a full pass, list a subject with `subject=math.CV` and follow `page.next_cursor`. An answer to [Hayman–Lingham 5.72](https://hexagonmath.org/abs/2612.08320v1) appeared here one day before ours, and our search had left this site out.
+- **Dave Goel’s papers.** The site mathpreprints.org and the GitHub account `david44hello` hold several hundred papers from 2026, many on named questions in analysis. One of them answers [Hayman–Lingham 4.24](https://hexagonmath.org/abs/2611.00154v3).
 - **The Palomar registry.** Search with `https://data.palomar-registry.org/api/v1/results?q=<terms>`; it lists Lean-backed claims.
 - **Justin Sun Prize submissions.** These are pull requests on `TheJustinSunPrize/awards`, with catalogue numbers `JSP-…`.
 - **Erdős problems.**
