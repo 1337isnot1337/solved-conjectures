@@ -27,4 +27,6 @@ All cycles of the counterexample lie in one block, where two links form a cycle 
 - [Full proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/even-path-packings/PROOF.md). It uses no computation.
 - [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/even-path-packings/REVIEW.md).
 
-**Lean status.** Not formalized. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3515).
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3673) with Claude Opus 5.6.
+
+**Lean status:** full. Both theorems and the answer to the question about trees are [proved in Lean](FORMALIZATION.md). See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3515).

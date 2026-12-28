@@ -1,5 +1,7 @@
 # Lean formalization of the bound for 1-cross intersecting set pair systems
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3675) with Claude Opus 5.6.
+
 The module [`Conjectures.OneCrossSetPairs`](../../lean/Conjectures/OneCrossSetPairs.lean) proves the results of [the written proof](PROOF.md): Theorem 1 with its consequence for the limit, and Corollary 5. No published theorem is assumed. The proofs use only the axioms `propext`, `Classical.choice` and `Quot.sound`.
 
 ## Main statement
