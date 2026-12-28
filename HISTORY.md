@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on homogeneous approximation on polytopes that are not convex
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3717) with Claude Opus 5.6. New Lean modules give the negative answer to [Problem 6 in Kroó’s survey](results/kroo-nonconvex-polytopes/FORMALIZATION.md) in every dimension at least two. They also prove the lower bound for the exceptional zero set.
+
 ## 28 December 2026 — Lean proof on thin subsets of groups
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3716) with Claude Opus 5.6. New Lean modules give the negative answer to [Problem 6.10 of Banakh and Protasov](results/thin-subsets-aleph-one/FORMALIZATION.md) in ZFC, with one group for all values of n.

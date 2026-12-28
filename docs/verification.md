@@ -5554,6 +5554,10 @@ The Lean module [`ClosenessCoarseStructures.lean`](https://github.com/1337isnot1
 
 The Lean module [`ThinSubsetsAlephOne.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/ThinSubsetsAlephOne.lean) proves that for every n at least 2 some group of cardinality ℵ₁ has an n-thin subset that is not a union of n thin subsets. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/thin-subsets-aleph-one/FORMALIZATION.md).
 
+## Kroó’s question on polytopes that are not convex
+
+The Lean module [`KrooNonconvexPolytopes.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/KrooNonconvexPolytopes.lean) proves that the exceptional zero set of a symmetric star-like polytope need not be the union of its inner facets, and that for a polytope of this kind that is not convex it is not contained in the inner faces of dimension d − 2. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kroo-nonconvex-polytopes/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

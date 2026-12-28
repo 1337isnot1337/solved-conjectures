@@ -10668,6 +10668,13 @@ modules=(
   Conjectures.ThinSubsetsAlephOne.Thin
   Conjectures.ThinSubsetsAlephOne.Words
   Conjectures.ThinSubsetsAlephOne
+  Conjectures.KrooNonconvexPolytopes.Basic
+  Conjectures.KrooNonconvexPolytopes.Dent
+  Conjectures.KrooNonconvexPolytopes.Example
+  Conjectures.KrooNonconvexPolytopes.Existence
+  Conjectures.KrooNonconvexPolytopes.Jensen
+  Conjectures.KrooNonconvexPolytopes.Reentrant
+  Conjectures.KrooNonconvexPolytopes
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
