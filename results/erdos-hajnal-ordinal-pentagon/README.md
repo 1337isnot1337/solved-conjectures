@@ -33,7 +33,7 @@ OpenAI Codex developed the forcing construction and the radius-three argument an
 - Paper · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-ordinal-pentagon/PENTAGON.md>
 - Source comparison and mathematical checks · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-ordinal-pentagon/REVIEW.md>
 
-**Lean status:** none. The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-hajnal-ordinal-pentagon) is a statement with a proof placeholder. The result has a written proof only. The shared Lean package does not cover this result. An [external Lean proof](#external-lean-proof-of-the-mission-goal) of the radius-three theorem and its consequence for odd cycles of length at least seven is recorded below. It does not cover the relative counterexample.
+**Lean status:** partial. Lean proves the radius-three theorem and the consequence for odd cycles of length at least seven. The forcing construction for the pentagon remains a written argument. [Lean proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-ordinal-pentagon/README.md#external-lean-proof-of-the-mission-goal) · [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-hajnal-ordinal-pentagon)
 
 <details>
 <summary>Citation</summary>

@@ -44,7 +44,7 @@ OpenAI Codex constructed the weights and developed the proofs. The source compar
 
 * Proof and appendix — <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-contracted-zeros/PROOF.md>
 * Sources and mathematical review — <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-contracted-zeros/REVIEW.md>
-**Lean status:** none. The [formalization plan](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-contracted-zeros) groups the statements from this paper. Each theorem awaits a proof. The shared Lean package does not cover these statements. External Lean proofs of [a counterexample](#external-lean-proof-of-the-mission-goal) and of [the criterion for monotone tails](#external-lean-proof-of-a-mission-statement) are recorded below.
+**Lean status:** partial. Lean gives a counterexample to the arcsine law and proves the criterion for monotone tails. The semicircle subsequence and the separate example with a point mass at zero remain outside these proofs. [Lean proofs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-contracted-zeros/README.md#external-lean-proof-of-the-mission-goal) · [formalization plan](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-contracted-zeros)
 
 <details>
 <summary>Citation</summary>

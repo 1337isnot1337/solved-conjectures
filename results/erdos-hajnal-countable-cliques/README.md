@@ -28,7 +28,7 @@ OpenAI Codex developed the direct CH construction and wrote the proof. Separate 
 
 - Proof · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-countable-cliques/PROOF.md>
 - Source comparison and mathematical checks · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-countable-cliques/REVIEW.md>
-**Lean status:** none. The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-hajnal-countable-cliques) is a statement with a proof placeholder. The result has a written proof only. The shared Lean package does not cover this result. An [external Lean proof](#external-lean-proof-of-the-mission-goal) of the CH construction and the $`\omega+1`$ bound is recorded below.
+**Lean status:** partial. Lean proves the construction under the continuum hypothesis and the sharp monochromatic cutoff. The consistency of the positive answer still relies on the published consistency theorem. [Lean proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-countable-cliques/README.md#external-lean-proof-of-the-mission-goal) · [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-hajnal-countable-cliques)
 
 <details>
 <summary>Citation</summary>

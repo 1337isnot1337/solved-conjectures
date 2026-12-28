@@ -95,7 +95,7 @@ At exactly the same edge count $`\binom k2 k^2`$, the [path construction and low
 ## Sources and checks
 
 The [source comparison and proof review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-vertex-critical-orientations/SOURCES.md) discuss the implicit condition on the retained graph, the earlier blow-up and directed-triangle arguments, and the limits of the priority search.
-**Lean status:** partial. The fixed-parameter theorem above is [proved in Lean](FORMALIZATION.md); the estimates for growing parameters are not. The mission files below state the theorems with proof placeholders. The shared Lean package does not cover the balanced estimate. An [external Lean proof](#external-lean-proof-of-the-mission-goal) of it is recorded below.
+**Lean status:** partial. Lean covers the fixed-parameter theorem and the estimates for balanced complete multipartite graphs. The uniform estimates for growing parameters remain open in Lean. [Lean proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-vertex-critical-orientations/README.md#external-lean-proof-of-the-mission-goal) · [Fixed-parameter proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-vertex-critical-orientations/FORMALIZATION.md)
 
 [erdos-vertex-critical-orientations](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-vertex-critical-orientations) · [erdos-uniform-dichromatic](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-uniform-dichromatic) · [erdos-balanced-dichromatic](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-balanced-dichromatic)
 

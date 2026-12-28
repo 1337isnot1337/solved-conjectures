@@ -43,7 +43,7 @@ The argument builds on M. Michelen and M. Sawhney's solution of Erdős's 1961 qu
 * The source comparison gives an example outside the 1961 hypothesis, explains the role of earlier work and checks the proof. <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-random-series-convergence/REVIEW.md>
 
 OpenAI Codex developed the argument, wrote the proof and checked the estimates. This is a written proof without Lean verification or external refereeing.
-**Lean status:** none. The [formalization plan](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/dvoretzky-erdos-random-power-series) groups the statements from this paper. Each theorem awaits a proof. The shared Lean package does not cover these statements. An [external Lean proof](#external-lean-proof-of-a-mission-statement) of the statement for distinct integer frequencies is recorded below.
+**Lean status:** partial. Lean proves the sufficient condition for ordered distinct integer frequencies. The deduction for the explicit larger decreasing coefficients remains a written argument. [Lean proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-random-series-convergence/README.md#external-lean-proof-of-a-mission-statement) · [formalization plan](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/dvoretzky-erdos-random-power-series)
 
 <details>
 <summary>Citation</summary>

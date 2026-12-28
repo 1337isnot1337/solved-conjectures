@@ -33,7 +33,7 @@ The order bound 26 is sufficient. We do not claim it is the least possible thres
 * Source checks, mathematical review and limits of the literature search, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-girth-six/REVIEW.md>
 
 OpenAI Codex developed the constructions and the classification, wrote the proof and checked the arguments in separate review passes. The finite cases are given directly. This is a written proof. It uses no computational enumeration.
-**Lean status:** none. The written proofs have separate formalization goals. Each theorem is a statement with a proof placeholder. The shared Lean package does not cover either theorem. [External Lean proofs](#external-lean-proofs-of-mission-goals) of the two goals are recorded below.
+**Lean status:** partial. Lean proves the upper bound under both subgraph conventions, attainment from order 26 under the induced convention and the Heawood exception under the literal convention. The construction at order 24 and the full classification remain outside the check. [Lean proofs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-girth-six/README.md#external-lean-proofs-of-mission-goals)
 
 [erdos-girth-six-induced](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-girth-six-induced) · [erdos-girth-six-literal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-girth-six-literal)
 

@@ -24,7 +24,7 @@ OpenAI Codex developed the proof for Cinna Davis. Separate Codex reviewers check
 
 [Kevin Russell](https://github.com/techno-optimist/erdos-frontier-atlas/pull/229) had already obtained the odd-dimensional results in our earlier draft. The [correction](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-503-odd/README.md) explains how the two formulations agree after scaling.
 
-**Lean status:** none. The [Prove2Me statements](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-503-isosceles) give formalization goals. Both theorems have written proofs only. The shared Lean package does not cover either theorem. An [external Lean proof](#external-lean-proof-of-a-mission-statement) of the two-distance bound is recorded below.
+**Lean status:** partial. Lean proves the two-distance bound under the congruence condition. The reduction to two distances and the three exact maxima still have written proofs only. [Lean proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-503-isosceles/README.md#external-lean-proof-of-a-mission-statement) · [Prove2Me statements](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-503-isosceles)
 
 ## External Lean proof of a mission statement
 

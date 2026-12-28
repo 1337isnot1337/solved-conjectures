@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Nine Lean proofs of mission statements
+
+[Jayden](https://github.com/Jaaaayden) used Claude Opus 5.6 to prove [nine statements](https://github.com/1337isnot1337/solved-conjectures/pull/3747) across seven result pages. Four ranked results gained partial Lean proofs. They concern random power series, contracted zeros of orthogonal polynomials, graphs of girth six and countable cliques. The [verification record](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/README.md#reproduce-the-checks) links the source and explains the checks.
+
 ## 28 December 2026 — Lean proof on splitting rich sets
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize the [splitting theorems for combinatorially rich and PP-rich sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/splitting-rich-sets/FORMALIZATION.md). They answer Questions 3.3, 5.8 and 5.9 of Zhang.
