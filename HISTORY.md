@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof of the last Ulam–Zahorski case
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the last case of the Ulam–Zahorski problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ulam-zahorski-d1-d2/FORMALIZATION.md): every differentiable function agrees with a $`C^2`$ function on a non-empty perfect set. They include Whitney’s extension theorem for $`C^2`$ functions and compact subsets of the line.
+
 ## 28 December 2026 — Lean proof of Kroó’s logarithmic lower bound
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [Kroó’s lower bound for homogeneous approximation](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kroo-lower-bound-corners/FORMALIZATION.md) on convex bodies symmetric about the origin with a corner. The error is at least a constant over log n. This answers Problems 3 and 4 of Kroó’s survey.

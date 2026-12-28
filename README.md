@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 613 ranked results:** ✅ 318 verified · 🟡🟢 75 partial · ⬜ 220 none
+**Lean proofs of the 613 ranked results:** ✅ 319 verified · 🟡🟢 75 partial · ⬜ 219 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -184,7 +184,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **190.** [de Joannis de Verclos’s projective rigidity conjecture](results/de-verclos-projective-rigidity/) | ✅ | **472.** [Distance graphs with three missing differences](results/distance-graph-densities/) | ✅ |
 | **191.** [Erdős on contracted orthogonal zeros](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-contracted-zeros/README.md) | ⬜ | **473.** [Erdős–Gyárfás point-degree spectrum conjecture](results/erdos-gyarfas-point-degree-spectrum/) | ✅ |
 | **192.** [Croft’s question on rotating a body inside a convex set](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/croft-rotation/README.md) | ⬜ | **474.** [Asgarli–Ghioca–Yip blocking-pencil logarithmic order](results/asgarli-ghioca-yip-blocking-pencil/) | ✅ |
-| **193.** [The last case of the Ulam–Zahorski interpolation problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ulam-zahorski-d1-d2/README.md) | ⬜ | **475.** [Natalchenko–Sagdeev nonmixed-gap packing](results/nonmixed-gap-packing/) | ✅ |
+| **193.** [The last case of the Ulam–Zahorski interpolation problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ulam-zahorski-d1-d2/README.md) | ✅ | **475.** [Natalchenko–Sagdeev nonmixed-gap packing](results/nonmixed-gap-packing/) | ✅ |
 | **194.** [Myroshnychenko–Ryabogin–Saroglou on symmetric projections](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/symmetric-projections/README.md) | ⬜ | **476.** [Vishnyakova's conjecture](results/vishnyakova-root-radius/) | ✅ |
 | **195.** [Erdős’s prescribed critical point problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-prescribed-critical-points/README.md) | 🟡 | **477.** [Bardakov–Kozlovskaya’s even-order multivalued-group conjecture](results/bardakov-kozlovskaya-even-coefficients/) | ⬜ |
 | **196.** [Balka–Elekes on continuous rigid functions of several variables](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rigid-functions/README.md) | ⬜ | **478.** [Liu–Zhu packing and Natalchenko–Sagdeev covering](results/symmetric-four-point-density/) | ✅ |

@@ -5518,6 +5518,10 @@ The Lean module [`TournamentDominationDichromatic.lean`](https://github.com/1337
 
 The Lean module [`KrooCornerLowerBound.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/KrooCornerLowerBound.lean) proves the lower bound c/log n for every symmetric convex body with a corner, and from it Problems 3 and 4 of Kroó’s survey. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kroo-lower-bound-corners/FORMALIZATION.md).
 
+## The last case of the Ulam–Zahorski interpolation problem
+
+The Lean module [`UlamZahorskiD1C2.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/UlamZahorskiD1C2.lean) proves that every differentiable function agrees with a C² function on a non-empty perfect set, and Whitney’s extension theorem for C² functions on the line. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ulam-zahorski-d1-d2/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

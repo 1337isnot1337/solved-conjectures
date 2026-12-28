@@ -18821,7 +18821,17 @@ run_cmd do
     `KrooCornerLowerBound.kroo_problem_four,
     `KrooCornerLowerBound.kroo_problem_three,
     `KrooCornerLowerBound.exists_boundary_point_error,
-    `KrooCornerLowerBound.not_hasCorner_of_dim_one]
+    `KrooCornerLowerBound.not_hasCorner_of_dim_one,
+    `UlamZahorskiD1C2.exists_contDiff_eqOn_perfect,
+    `UlamZahorskiD1C2.uz_D1_C2,
+    `UlamZahorskiD1C2.uz_D1_D2,
+    `UlamZahorskiD1C2.exists_twice_differentiable_uncountable,
+    `UlamZahorskiD1C2.whitney_extension,
+    `UlamZahorskiD1C2.exists_whitney_of_convexOn,
+    `UlamZahorskiD1C2.exists_contact,
+    `UlamZahorskiD1C2.exists_contact_pair,
+    `UlamZahorskiD1C2.exists_whitney_of_nowhere,
+    `UlamZahorskiD1C2.exists_contDiff_eqOn_perfect_second_deriv]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

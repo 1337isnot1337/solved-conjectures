@@ -164,6 +164,7 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 
 | Note | Status | Checked scope and remaining gap |
 | --- | --- | --- |
+| The last case of the Ulam–Zahorski interpolation problem | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ulam-zahorski-d1-d2/FORMALIZATION.md) |
 | Kroó’s logarithmic lower bound for symmetric convex polytopes | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kroo-lower-bound-corners/FORMALIZATION.md) |
 | Colinot–Newman on domination and the fractional dichromatic number of tournaments | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-domination-fractional-dichromatic/FORMALIZATION.md) |
 | Beringer’s Conjecture B on subdivisions and paradoxical reference graphs | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/beringer-conjecture-b/FORMALIZATION.md) |
