@@ -5700,6 +5700,10 @@ The Lean module [`ThinPartitionsOnOmega.lean`](https://github.com/1337isnot1337/
 
 The Lean module [`OneIntersectionCocliques.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/OneIntersectionCocliques.lean) proves that the largest families of k-subsets of a set of size k² − k + 1 with no intersection of size one are the 2-stars, for every k at least 4. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-intersection-cocliques/FORMALIZATION.md).
 
+## Erdős–Purdy on isosceles triangles in space
+
+The Lean module [`ErdosPurdyIsoscelesTriangles.lean`](../lean/Conjectures/ErdosPurdyIsoscelesTriangles.lean) proves the exact maximum number of noncollinear isosceles triangles for all large point sets in every fixed dimension at least three. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-purdy-isosceles-triangles/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

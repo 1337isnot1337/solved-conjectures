@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 629 ranked results:** ✅ 346 verified · 🟡🟢 76 partial · ⬜ 207 none
+**Lean proofs of the 629 ranked results:** ✅ 347 verified · 🟡🟢 76 partial · ⬜ 206 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -84,7 +84,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **90.** [Fremlin’s question on Hausdorff measures of the plane and the line](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hausdorff-measures-plane-line/README.md) | ⬜ | **380.** [De Bernardi–Russo–Somaglia on tiling by rotund and smooth balls](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rotund-smooth-ball-tilings/README.md) | ⬜ |
 | **91.** [Fremlin’s question on permutation-invariant lower densities](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/permutation-invariant-lower-density/README.md) | ✅ | **381.** [Arista–Rivero's uniqueness conjecture](results/arista-rivero-uniqueness/) | ✅ |
 | **92.** [Asymptotic degree conjecture for path-pairable graphs](results/path-pairable-degree/) | ✅ | **382.** [Matijasevick’s odd-target conjecture](results/erdos-361/) | ✅ |
-| **93.** [Erdős–Purdy on isosceles triangles in space](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-isosceles-triangles/README.md) | ⬜ | **383.** [Bétermin’s FCC/BCC cold-spot conjecture](results/betermin-fcc-bcc-cold-spots/) | ✅ |
+| **93.** [Erdős–Purdy on isosceles triangles in space](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-isosceles-triangles/README.md) | ✅ | **383.** [Bétermin’s FCC/BCC cold-spot conjecture](results/betermin-fcc-bcc-cold-spots/) | ✅ |
 | **94.** [Erdős on bounded loss of lemniscate components](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-lemniscate-component-deficit/README.md) | ⬜ | **384.** [Blanco–Criado–Santos on cosimple zonotope containment](results/cosimple-zonotope-containment/) | ✅ |
 | **95.** [Ruzsa’s two-sided stability question at the proposed sublogarithmic rate](results/ruzsa-slow-bases/) | ⬜ | **385.** [Chen’s parity-free exact-one-marker conjecture](results/chen-parity-free-exact-one-marker/) | ✅ |
 | **96.** [Proper h-conflict-free coloring conjectures](results/proper-conflict-free-coloring/) | ✅ | **386.** [Colinot–Newman on domination and the fractional dichromatic number of tournaments](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-domination-fractional-dichromatic/README.md) | ✅ |

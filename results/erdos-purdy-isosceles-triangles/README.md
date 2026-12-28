@@ -58,8 +58,9 @@ The early questions leave the treatment of collinear midpoint triples implicit. 
 * The companion proves the formulas for every fixed $`d\ge3`$, including the bounded integer search and the change of counting convention. <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-isosceles-triangles/DIMENSIONS.md>
 * The review traces the earlier constructions and checks the hypotheses, counts and equality arguments. <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-isosceles-triangles/REVIEW.md>
 
-OpenAI Codex developed the written argument and checked its components in separate mathematical and source reviews. No Lean verification or external refereeing is claimed.
-**Lean status:** none. The written proofs have separate formalization goals. Each theorem is a statement with a proof placeholder.
+OpenAI Codex developed the written argument and checked its components in separate mathematical and source reviews. No external refereeing is claimed.
+
+**Lean status:** full. The theorems of both papers are [proved in Lean](FORMALIZATION.md). The separate formalization goals below are statements with proof placeholders.
 
 [erdos-purdy-isosceles-space](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-purdy-isosceles-space) · [erdos-purdy-isosceles-higher-dimensions](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-purdy-isosceles-higher-dimensions)
 

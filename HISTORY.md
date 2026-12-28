@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on isosceles triangles in space
+
+New Lean modules prove the [exact eventual maximum number of isosceles triangles](results/erdos-purdy-isosceles-triangles/FORMALIZATION.md) for the question of Erdős and Purdy in every fixed dimension at least three, with the structure of the maximizing sets.
+
 ## 28 December 2026 — Lean proof on forbidden single-point intersections
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [Conjecture 6.1 of Aljohani, Bamberg and Cameron](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-intersection-cocliques/FORMALIZATION.md) for all set sizes k ≥ 4, corresponding to q = k − 1 in the conjecture.

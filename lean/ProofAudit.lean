@@ -19067,7 +19067,22 @@ run_cmd do
     `OneIntersectionCocliques.adjOp_eigenspace,
     `OneIntersectionCocliques.seven_three_indepNum,
     `OneIntersectionCocliques.isMaximumIndepSet_seven_three_iff,
-    `OneIntersectionCocliques.ncard_maximum_seven_three]
+    `OneIntersectionCocliques.ncard_maximum_seven_three,
+    `ErdosPurdyIsoscelesTriangles.three_dimensions,
+    `ErdosPurdyIsoscelesTriangles.even_dimensions,
+    `ErdosPurdyIsoscelesTriangles.odd_dimensions,
+    `ErdosPurdyIsoscelesTriangles.three_dimensions_extremizers,
+    `ErdosPurdyIsoscelesTriangles.even_extremizers,
+    `ErdosPurdyIsoscelesTriangles.odd_extremizers,
+    `ErdosPurdyIsoscelesTriangles.three_dimensions_stability,
+    `ErdosPurdyIsoscelesTriangles.even_extremizer_sizes,
+    `ErdosPurdyIsoscelesTriangles.odd_extremizer_sizes,
+    `ErdosPurdyIsoscelesTriangles.even_quasipolynomial,
+    `ErdosPurdyIsoscelesTriangles.odd_quasipolynomial,
+    `ErdosPurdyIsoscelesTriangles.even_limit,
+    `ErdosPurdyIsoscelesTriangles.odd_limit,
+    `ErdosPurdyIsoscelesTriangles.circle_max,
+    `ErdosPurdyIsoscelesTriangles.regular_polygon_count]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
