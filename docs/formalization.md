@@ -6,6 +6,8 @@ The [ranked scope review](https://github.com/1337isnot1337/solved-conjectures/bl
 
 [Recent Lean proofs and their scope](../HISTORY.md). The [half-rank test](https://github.com/1337isnot1337/solved-conjectures/pull/3109) for ideal clutters now has a shared Lean proof. Prove2Me accepted the [upper-tail bound for restricted two-stamp bases](https://prove2.me/submissions/b85119d8-92c9-40f3-9301-b7fb91e1d0be) and its three supporting lemmas.
 
+The [28 December scope review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/lean-scope-20261228.md) covers eight partial Lean formalizations. It identifies the hypotheses and remaining gaps in each proof.
+
 ## Balachandran–Mathew–Mishra’s linear rank question
 
 Complete for the ranked question. Lean proves the [negative answer](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-rank/PROOF.md) to Open Problem 16: for every $`\varepsilon>0`$ and all large $`n`$, some $`n`$ distinct positive integer labels admit a symmetric zero-diagonal real matrix with each off-diagonal entry equal to one endpoint label and rank at most $`\varepsilon n`$. It also proves the height criterion, that with labels at most $`A(n)\ge n`$ the minimum rank is $`o(n)`$ exactly when $`A(n)/n\to\infty`$, and the lower bound $`n/G`$ for at most $`G`$ nonzero values. The sharpness of $`1/G`$ and the extension to rational linear functions remain written. [Lean scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-rank/FORMALIZATION.md).

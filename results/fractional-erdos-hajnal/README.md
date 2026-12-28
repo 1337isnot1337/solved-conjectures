@@ -25,4 +25,6 @@ Start instead with a random graph whose vertices lie in parts of rapidly decreas
 - [Full proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fractional-erdos-hajnal/PROOF.md), including the version for complete bipartite graphs and the characterization of $`F`$.
 - [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fractional-erdos-hajnal/REVIEW.md).
 
-[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3332) with Claude Sonnet 5.6. **Lean status:** partial. The disproof and one direction of the characterization are [proved in Lean](FORMALIZATION.md); the other direction assumes Steiner’s theorem. The proof uses no computation. The bound of ten colours is not claimed to be best possible. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3197).
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3332) with Claude Sonnet 5.6.
+
+**Lean status:** partial. The disproof and one direction of the characterization are [proved in Lean](FORMALIZATION.md); the other direction assumes Steiner’s theorem. The proof uses no computation. The bound of ten colours is not claimed to be best possible. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3197).
