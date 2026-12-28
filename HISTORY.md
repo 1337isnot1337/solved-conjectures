@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on Pach’s selection constant
+
+New Lean modules prove [the order of growth of Pach’s selection constant](results/pach-selection-constant/FORMALIZATION.md), with a proof of the known upper bound.
+
 ## 28 December 2026 — Lean proof on interleaving points on convex curves
 
 Farzan Ahmed Hossain and Claude Opus 5.6 formalized [the bound with the constant 13](results/interleaving-convex-curves/FORMALIZATION.md), the lower bound on the moment curve and the corollaries on weak nets and alternating Tverberg partitions. The linear bound was first proved by Infinilux, and the entry stays unranked.

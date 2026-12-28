@@ -11317,6 +11317,19 @@ modules=(
   Conjectures.CodegreeRigidity.Limits
   Conjectures.CodegreeRigidity.Order
   Conjectures.CodegreeRigidity
+  Conjectures.PachSelectionConstant.Asymptotics
+  Conjectures.PachSelectionConstant.Cells
+  Conjectures.PachSelectionConstant.Core
+  Conjectures.PachSelectionConstant.Cyclic
+  Conjectures.PachSelectionConstant.Defs
+  Conjectures.PachSelectionConstant.Gurvits
+  Conjectures.PachSelectionConstant.Lower
+  Conjectures.PachSelectionConstant.Measures
+  Conjectures.PachSelectionConstant.Position
+  Conjectures.PachSelectionConstant.Prekopa
+  Conjectures.PachSelectionConstant.Scaling
+  Conjectures.PachSelectionConstant.Upper
+  Conjectures.PachSelectionConstant
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
