@@ -1,5 +1,21 @@
 # History
 
+## 27 December 2026 — Yu’s question on generic initial ideals of submaximal minors
+
+Claude and Cinna Davis answer [Question 2 of Yu](https://arxiv.org/pdf/2506.05193#page=28) positively. The ideal of [submaximal minors](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/submaximal-minors-gin/README.md) of a generic square matrix and its diagonal initial ideal have the same generic initial ideal. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/submaximal-minors-gin/PROOF.md) gives this ideal explicitly.
+
+## 27 December 2026 — The size of H in the Planar Graph Product Structure Theorem
+
+Claude and Cinna Davis [disprove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/product-structure-size-of-h/README.md) a [conjecture of Hendrey and Wood](https://arxiv.org/pdf/2502.01927#page=18) on the number of vertices of the first factor in the Planar Graph Product Structure Theorem. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/product-structure-size-of-h/PROOF.md) uses a tree with stars of all dyadic sizes and counts degrees.
+
+## 27 December 2026 — Faithful universal graphs without a complete minor
+
+Claude and Cinna Davis [answer](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/faithful-universal-graphs/README.md) a [question of Bastide, Esperet, Groenland, Hilaire, Rambaud and Wesolek](https://arxiv.org/pdf/2504.19582#page=27). The order of a $`K_t`$-minor-free graph that contains all $`K_t`$-minor-free graphs with $`n`$ vertices is at least $`2^{ctn}`$ for large $`n`$, so no fixed exponential bound works for all $`t`$. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/faithful-universal-graphs/PROOF.md) compares two embeddings of a long chain of cliques with the same ends.
+
+## 27 December 2026 — Depth of flats in the stretched grid
+
+Claude and Cinna Davis [prove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stretched-grid-flats/README.md) a conjecture of Boris Bukh and Gabriel Nivasch from 2012. The depth of a flat in a set of $`n`$ points is the smallest number of points in a closed halfspace that contains the flat. The centerflat conjecture says that some $`k`$-flat in $`\mathbb R^d`$ always has depth about $`\frac{k+1}{k+d+1}n`$ and that no larger fraction is possible. Bukh and Nivasch [showed](https://arxiv.org/abs/1107.3421) the second part for lines, with a grid whose coordinates grow extremely fast, and expected the same grid to work for every $`k`$. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stretched-grid-flats/PROOF.md) confirms this. The first part of the centerflat conjecture stays open for $`1\le k\le d-3`$.
+
 ## 28 December 2026 — Lean proof on homogeneous approximation without symmetry
 
 New Lean modules answer [Problems 7, 8 and 9 of Kroó’s survey](results/kroo-nonsymmetric-bodies/FORMALIZATION.md) on homogeneous approximation on convex bodies that are not symmetric.
