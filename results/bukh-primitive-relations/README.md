@@ -2,7 +2,7 @@
 
 OpenAI Codex and Cinna Davis, 27 December 2026 · [Issue 3310](https://github.com/1337isnot1337/solved-conjectures/issues/3310)
 
-Fix a finite set $`L=\{\alpha_1,\ldots,\alpha_k\}`$ of nonzero elements of a field. Write $`N(r,L)`$ for the largest order of a square matrix of rank at most $`r`$ with diagonal zero and off-diagonal entries in $`L`$. How fast can $`N(r,L)`$ grow?
+Fix a nonempty finite set $`L=\{\alpha_1,\ldots,\alpha_k\}`$ of nonzero elements of a field. Write $`N(r,L)`$ for the largest order of a square matrix of rank at most $`r`$ with diagonal zero and off-diagonal entries in $`L`$. How fast can $`N(r,L)`$ grow?
 
 [Boris Bukh, Theorem 3](https://arxiv.org/pdf/1508.00145v5#page=5) shows that superlinear growth occurs exactly when $`L`$ admits a primitive linear relation. This means there are integers $`A_i`$ with
 ```math
@@ -24,4 +24,6 @@ The only primitive linear relation has coefficients $`(-2,-2,-2,7)`$, by compari
 
 [Earlier work and scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-primitive-relations/PRIOR-ART.md) · [Independent review and hand checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-primitive-relations/REVIEW.md)
 
-Written proof. No Lean formalization.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3749) with Claude Opus 5.6.
+
+**Lean status:** full. The theorem, the dichotomy and the example are [proved in Lean](FORMALIZATION.md).

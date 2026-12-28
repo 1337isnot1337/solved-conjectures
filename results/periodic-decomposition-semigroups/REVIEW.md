@@ -27,7 +27,7 @@ Two Claude sessions that took no part in the work each read the whole argument o
 
 One reader compared the quoted problem with the text of the survey on arXiv. Neither checked the theorems of the survey that we only cite.
 
-These are internal mathematical reviews by AI systems. The proof has not been refereed or formalized.
+These are internal mathematical reviews by AI systems. The proof has not been refereed. A [Lean proof](FORMALIZATION.md) was added later.
 
 ## Earlier work
 

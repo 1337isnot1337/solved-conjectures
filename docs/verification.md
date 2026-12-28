@@ -5728,6 +5728,46 @@ The Lean module [`ErdosPurdyIsoscelesTriangles.lean`](https://github.com/1337isn
 
 The Lean module [`BeckerSchwarzianConvergence.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/BeckerSchwarzianConvergence.lean) proves that convergence of the Schwarzian derivatives of normalised univalent functions does not imply convergence of the pre-Schwarzian derivatives. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/becker-schwarzian-convergence/FORMALIZATION.md).
 
+## Rubel’s question on entire functions bounded on a set and bounded away from zero off it
+
+The Lean module [`RubelBoundedEntire.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/RubelBoundedEntire.lean) proves that a closed set can have a bounded and a bounded-away transcendental entire function without one function that does both. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-bounded-entire/FORMALIZATION.md).
+
+## Dikranjan–Tkachenko–Tkachuk on suitable sets in extensions and countable unions
+
+The Lean module [`SuitableSetExtensions.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/SuitableSetExtensions.lean) proves the answers to Problems 1.4 and 3.1 of Tkachenko’s survey on suitable sets in extensions and countable unions. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/suitable-set-extensions/FORMALIZATION.md).
+
+## Wood on the width of tree-partitions for given pathwidth
+
+The Lean module [`TreePartitionsPathwidth.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/TreePartitionsPathwidth.lean) proves the upper and lower bounds that answer Wood’s open problem on tree-partitions of graphs with given pathwidth and maximum degree. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-partitions-pathwidth/FORMALIZATION.md).
+
+## Bukh’s conjecture on quadratic growth for matrices with few distinct entries
+
+The Lean module [`BukhPrimitiveRelations.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/BukhPrimitiveRelations.lean) proves that a primitive linear relation on the allowed entries gives quadratic growth, and that the growth is linear without one. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-primitive-relations/FORMALIZATION.md).
+
+## Farkas–Révész on periodic decomposition for one-parameter semigroups
+
+The Lean module [`PeriodicDecompositionSemigroups.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/PeriodicDecompositionSemigroups.lean) proves the periodic decomposition for all bounded strongly continuous semigroups and groups on Banach spaces, with any number of periods. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/periodic-decomposition-semigroups/FORMALIZATION.md).
+
+## Kroó on the rate of homogeneous approximation on smooth convex bodies
+
+The Lean module [`KrooRateSmoothBodies.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/KrooRateSmoothBodies.lean) proves the rate O(1/n) for the approximation of Lipschitz functions by two homogeneous polynomials on symmetric convex bodies with smooth boundary. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kroo-rate-smooth-bodies/FORMALIZATION.md).
+
+## Rubel’s light open criterion for functions homeomorphic to harmonic functions
+
+The Lean module [`RubelLightOpenCriterion.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/RubelLightOpenCriterion.lean) proves that the light open criterion does not suffice for a function to be harmonic after a homeomorphism, in every dimension from three. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-light-open-criterion/FORMALIZATION.md).
+
+## Klee–Tricot’s conjecture on flats in convex tilings (“at most” version)
+
+The Lean module [`KleeTricotFlats.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/KleeTricotFlats.lean) proves that the “at most” version of the conjecture of Klee and Tricot holds for a positive order bound $`s`$ exactly when $`s=1`$ or the continuous dual has dimension at most $`s`$. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/klee-tricot-flats/FORMALIZATION.md).
+
+## Swanepoel’s conjecture on infinite midpoint sets
+
+The Lean module [`InfiniteMidpointSets.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/InfiniteMidpointSets.lean) proves that a smooth and strictly convex normed space of any dimension from four can have an infinite midpoint set, and that such sets are finite if the unit sphere is positively curved. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/infinite-midpoint-sets/FORMALIZATION.md).
+
+## Splitting combinatorially rich and PP-rich sets
+
+The Lean module [`SplittingRichSets.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/SplittingRichSets.lean) proves the theorems on disjoint and almost disjoint families of combinatorially rich and PP-rich sets, which answer Questions 3.3, 5.8 and 5.9 of Zhang. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/splitting-rich-sets/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

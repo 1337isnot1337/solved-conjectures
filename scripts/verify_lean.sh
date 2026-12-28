@@ -10914,6 +10914,73 @@ modules=(
   Conjectures.BeckerSchwarzianConvergence.Extension
   Conjectures.BeckerSchwarzianConvergence.Quasiconformal
   Conjectures.BeckerSchwarzianConvergence
+  Conjectures.RubelBoundedEntire.Analysis
+  Conjectures.RubelBoundedEntire.NoZeros
+  Conjectures.RubelBoundedEntire.Set
+  Conjectures.RubelBoundedEntire
+  Conjectures.SuitableSetExtensions.Basic
+  Conjectures.SuitableSetExtensions.Compact
+  Conjectures.SuitableSetExtensions.Complete
+  Conjectures.SuitableSetExtensions.Example
+  Conjectures.SuitableSetExtensions.Sparse
+  Conjectures.SuitableSetExtensions
+  Conjectures.TreePartitionsPathwidth.Cells
+  Conjectures.TreePartitionsPathwidth.Cuts
+  Conjectures.TreePartitionsPathwidth.Defs
+  Conjectures.TreePartitionsPathwidth.Exact
+  Conjectures.TreePartitionsPathwidth.Filling
+  Conjectures.TreePartitionsPathwidth.Fold
+  Conjectures.TreePartitionsPathwidth.Lower
+  Conjectures.TreePartitionsPathwidth.Small
+  Conjectures.TreePartitionsPathwidth.Star
+  Conjectures.TreePartitionsPathwidth
+  Conjectures.BukhPrimitiveRelations.Attain
+  Conjectures.BukhPrimitiveRelations.Cubics
+  Conjectures.BukhPrimitiveRelations.Example
+  Conjectures.BukhPrimitiveRelations.Lower
+  Conjectures.BukhPrimitiveRelations.Main
+  Conjectures.BukhPrimitiveRelations.Seed
+  Conjectures.BukhPrimitiveRelations.Tables
+  Conjectures.BukhPrimitiveRelations.Upper
+  Conjectures.BukhPrimitiveRelations
+  Conjectures.PeriodicDecompositionSemigroups.Classes
+  Conjectures.PeriodicDecompositionSemigroups.Examples
+  Conjectures.PeriodicDecompositionSemigroups.Main
+  Conjectures.PeriodicDecompositionSemigroups.Mean
+  Conjectures.PeriodicDecompositionSemigroups.Scalar
+  Conjectures.PeriodicDecompositionSemigroups
+  Conjectures.KrooRateSmoothBodies.Boundary
+  Conjectures.KrooRateSmoothBodies.Chebyshev
+  Conjectures.KrooRateSmoothBodies.Homogeneous
+  Conjectures.KrooRateSmoothBodies.Integral
+  Conjectures.KrooRateSmoothBodies.Kernel
+  Conjectures.KrooRateSmoothBodies.Near
+  Conjectures.KrooRateSmoothBodies.Sharp
+  Conjectures.KrooRateSmoothBodies
+  Conjectures.RubelLightOpenCriterion.Critical
+  Conjectures.RubelLightOpenCriterion.Extension
+  Conjectures.RubelLightOpenCriterion.Flat
+  Conjectures.RubelLightOpenCriterion.Harmonic
+  Conjectures.RubelLightOpenCriterion.HarmonicAnalytic
+  Conjectures.RubelLightOpenCriterion.Mapping
+  Conjectures.RubelLightOpenCriterion.Obstruction
+  Conjectures.RubelLightOpenCriterion.Weierstrass
+  Conjectures.RubelLightOpenCriterion
+  Conjectures.KleeTricotFlats.Basic
+  Conjectures.KleeTricotFlats.Products
+  Conjectures.KleeTricotFlats.Smooth
+  Conjectures.KleeTricotFlats
+  Conjectures.InfiniteMidpointSets.Finite
+  Conjectures.InfiniteMidpointSets.Points
+  Conjectures.InfiniteMidpointSets.SmoothNorm
+  Conjectures.InfiniteMidpointSets
+  Conjectures.SplittingRichSets.Families
+  Conjectures.SplittingRichSets.Finite
+  Conjectures.SplittingRichSets.Optimum
+  Conjectures.SplittingRichSets.Polynomial
+  Conjectures.SplittingRichSets.Rich
+  Conjectures.SplittingRichSets.Sharp
+  Conjectures.SplittingRichSets
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

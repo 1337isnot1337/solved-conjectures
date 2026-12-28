@@ -1,5 +1,45 @@
 # History
 
+## 28 December 2026 — Lean proof on splitting rich sets
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize the [splitting theorems for combinatorially rich and PP-rich sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/splitting-rich-sets/FORMALIZATION.md). They answer Questions 3.3, 5.8 and 5.9 of Zhang.
+
+## 28 December 2026 — Lean proof on infinite midpoint sets
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [Swanepoel’s Conjecture 1](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/infinite-midpoint-sets/FORMALIZATION.md) on infinite midpoint sets in every dimension from four.
+
+## 28 December 2026 — Lean proof on flats in convex tilings
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3753) with Claude Opus 5.6. The proof classifies the [inferred “at most” version](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/klee-tricot-flats/FORMALIZATION.md) of the Klee–Tricot conjecture and treats the printed inequality separately.
+
+## 28 December 2026 — Lean proof on Rubel’s light open criterion
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize that [Rubel’s light open criterion is not sufficient](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-light-open-criterion/FORMALIZATION.md) in any dimension from three.
+
+## 28 December 2026 — Lean proof on the rate of homogeneous approximation
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize the [rate O(1/n) on smooth convex bodies](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kroo-rate-smooth-bodies/FORMALIZATION.md) that Kroó asked for in Problem 2 of the 2023 survey.
+
+## 28 December 2026 — Lean proof on periodic decomposition for semigroups
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3750) with Claude Opus 5.6. New Lean modules give the positive answers to [parts 1 and 2 of Problem 3.33](results/periodic-decomposition-semigroups/FORMALIZATION.md) of Farkas and Révész on bounded one-parameter semigroups.
+
+## 28 December 2026 — Lean proof on matrices with few distinct entries
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [Bukh’s conjecture on quadratic growth](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-primitive-relations/FORMALIZATION.md) from a primitive linear relation, over every field.
+
+## 28 December 2026 — Lean proof on tree-partitions and pathwidth
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize the [positive answer to Wood’s open problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-partitions-pathwidth/FORMALIZATION.md) on the width of tree-partitions of graphs with given pathwidth and maximum degree.
+
+## 28 December 2026 — Lean proof on suitable sets in extensions
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize the [answers to Problems 1.4 and 3.1](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/suitable-set-extensions/FORMALIZATION.md) of Tkachenko’s survey on suitable sets in topological groups.
+
+## 28 December 2026 — Lean proof on Rubel’s question
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize the [negative answer to Problem 2.54](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-bounded-entire/FORMALIZATION.md) of Hayman and Lingham on entire functions that are bounded on a closed set and bounded away from zero off it.
+
 ## 28 December 2026 — Lean proof on Becker’s question
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize the [negative answer to Problem 6.68](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/becker-schwarzian-convergence/FORMALIZATION.md) of Hayman and Lingham on the convergence of Schwarzian and pre-Schwarzian derivatives.
