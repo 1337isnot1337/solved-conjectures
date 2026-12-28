@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on adjacent gcds in permutations
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize the [counterexample to the adjacent gcd prediction of Erdős, Freud and Hegyvári](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-adjacent-gcd-permutations/FORMALIZATION.md). They also prove the upper bound 13/24, the finite approximations and that the optimum is attained.
+
 ## 28 December 2026 — Lean proof on Rothberger’s property and the Sorgenfrey line
 
 New Lean modules prove the [exact condition and the implications](results/rothberger-property-sorgenfrey/FORMALIZATION.md) behind the answer to Problem 534Z(e) of Fremlin. The independence from ZFC itself is not formalized.

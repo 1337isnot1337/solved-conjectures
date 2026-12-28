@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 625 ranked results:** ✅ 331 verified · 🟡🟢 76 partial · ⬜ 218 none
+**Lean proofs of the 625 ranked results:** ✅ 332 verified · 🟡🟢 76 partial · ⬜ 217 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -141,7 +141,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **147.** [Baader–Jörg–Kosanović on dense curve systems](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/dense-curve-systems/README.md) | ⬜ | **435.** [Karp–Vishnyakova–Zhang's gamma-quotient conjecture](results/kvz-gamma-quotient/) | ✅ |
 | **148.** [Baader–Jörg–Parlier on the crossing number of polynomial curve systems](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polynomial-curve-systems/README.md) | ⬜ | **436.** [Bressoud–Goulden’s unimodality conjecture](results/bressoud-goulden-unimodality/) | ✅ |
 | **149.** [Girão–Illingworth–Scott–Wood on the growth of non-homotopic multigraphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-homotopic-multigraph-growth/README.md) | ⬜ | **437.** [Erdős–Loxton’s primorial chain sums](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-loxton-chain-sums/README.md) | 🟡 |
-| **150.** [Frederickson–Yepremyan’s odd-length affine equation question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/frederickson-yepremyan-odd-affine/README.md) | ⬜ | **438.** [Erdős–Freud–Hegyvári’s adjacent gcd prediction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-adjacent-gcd-permutations/README.md) | ⬜ |
+| **150.** [Frederickson–Yepremyan’s odd-length affine equation question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/frederickson-yepremyan-odd-affine/README.md) | ⬜ | **438.** [Erdős–Freud–Hegyvári’s adjacent gcd prediction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-adjacent-gcd-permutations/README.md) | ✅ |
 | **151.** [Erdős–Révész on centres of covered cubes](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-covered-cube-centres/README.md) | ⬜ | **439.** [Shiu’s harmonic denominator counting conjecture](results/shiu-harmonic-denominators/) | 🟡 |
 | **152.** [Erdős on sampling at the vertices of a regular polygon](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-polynomial-sampling/README.md) | ✅ | **440.** [Xu–Zhou’s diameter–Laplacian conjecture](results/xu-zhou-laplacian-diameter/) | ✅ |
 | **153.** [Csáki–Erdős–Révész on ranked excursions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/csaki-erdos-revesz-excursion-coverage/README.md) | ⬜ | **441.** [Gajser–Mohar’s polynomial normal-cover conjecture](results/gajser-mohar-polynomial-normal-cover/) | ✅ |
