@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on touching graphs of balls
+
+New Lean modules prove [the blowup theorem for touching graphs of balls](results/ball-touching-graph-blowups/FORMALIZATION.md) in every dimension at least two.
+
 ## 27 December 2026 — Types forcing unimodality for pure O-sequences and level algebras
 
 Claude and Cinna Davis answer [Question 9.1(b) of Boij, Migliore, Miró-Roig, Nagel and Zanello](https://arxiv.org/pdf/1003.3825#page=74). [Type five forces unimodality for pure O-sequences in three variables](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pure-o-type-five/README.md) but not for level algebras of codimension three. So the largest types that force unimodality are different, as the authors conjectured. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pure-o-type-five/PROOF.md) counts the overlaps of five triangles.

@@ -18451,7 +18451,17 @@ run_cmd do
     `SqucoChromaticNumber.chromaticNumber_squco_not_bounded,
     `SqucoChromaticNumber.lemma_one,
     `SqucoChromaticNumber.lemma_four,
-    `SqucoChromaticNumber.inequality_one]
+    `SqucoChromaticNumber.inequality_one,
+    `BallTouchingBlowups.fat_body_blowup,
+    `BallTouchingBlowups.ball_blowup,
+    `BallTouchingBlowups.touchingGraph_isContained,
+    `BallTouchingBlowups.nearest_neighbour_blowup,
+    `BallTouchingBlowups.HasCuts.exists_treePartition,
+    `BallTouchingBlowups.HasCuts.exists_blowup,
+    `BallTouchingBlowups.hasCuts_fatGraph,
+    `BallTouchingBlowups.grid_le,
+    `BallTouchingBlowups.ApexForest.treewidthLE_two,
+    `BallTouchingBlowups.isContained_strongProduct_iff]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

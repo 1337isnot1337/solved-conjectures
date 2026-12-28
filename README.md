@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 579 ranked results:** ✅ 283 verified · 🟡🟢 73 partial · ⬜ 223 none
+**Lean proofs of the 579 ranked results:** ✅ 284 verified · 🟡🟢 73 partial · ⬜ 222 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -96,7 +96,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **102.** [Duke–Erdős–Rödl’s strong six-cycle problem](results/erdos-584-strong-c6/) | ✅ | **367.** [Lambie-Hanson and Soukup’s maximal triangle-free colourings](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/maximal-triangle-free-colourings/README.md) | ⬜ |
 | **103.** [Alon’s question on eliminating cycles in the torus](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-torus-spine/README.md) | ⬜ | **368.** [Erdős–Galvin–Hajnal’s Shelah-graph avoidance problem](results/erdos-galvin-hajnal-shelah-graph-avoidance/) | 🟡 |
 | **104.** [Bukh–Matoušek–Nivasch on flats of codimension two that stab many triangles](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stabbing-triangles-flats/README.md) | ⬜ | **369.** [Erdős–Galvin–Hajnal’s strong-valency problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-galvin-hajnal-strong-valency/README.md) | 🟡 |
-| **105.** [Dvořák–Wood on blowups for touching graphs of balls](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ball-touching-graph-blowups/README.md) | ⬜ | **370.** [Erdős–Galvin–Hajnal’s link-path partition problem](results/erdos-galvin-hajnal-link-path-partition/) | 🟡 |
+| **105.** [Dvořák–Wood on blowups for touching graphs of balls](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ball-touching-graph-blowups/README.md) | ✅ | **370.** [Erdős–Galvin–Hajnal’s link-path partition problem](results/erdos-galvin-hajnal-link-path-partition/) | 🟡 |
 | **106.** [Bell–Skandera conjecture](results/bell-skandera/) | ✅ | **371.** [Erdős–Galvin–Hajnal’s repeated-pair partition problem](results/erdos-galvin-hajnal-repeated-pair-partition/) | 🟡 |
 | **107.** [Hou–Wang’s even linear stars and expanded trees](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hou-wang-even-linear-stars/README.md) | ⬜ | **372.** [Erdős–Galvin–Hajnal’s four-configuration avoidance problem](results/erdos-galvin-hajnal-four-configuration-avoidance/) | 🟡 |
 | **108.** [Distel and coauthors on blowups of graphs of bounded pathwidth](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pathwidth-four-blowups/README.md) | ⬜ | **373.** [Erdős–Galvin–Hajnal’s rainbow-star girth problem](results/erdos-galvin-hajnal-rainbow-star-girth/) | ✅ |

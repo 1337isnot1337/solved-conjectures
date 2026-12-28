@@ -25,4 +25,4 @@ The proof follows the one for [minor-closed classes](https://github.com/1337isno
 - [Full proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ball-touching-graph-blowups/PROOF.md).
 - [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ball-touching-graph-blowups/REVIEW.md).
 
-**Lean status.** Not formalized. The proof uses no computation. For $`d\ge3`$ it is complete in itself. For $`d=2`$ one counting lemma is taken from the proof for minor-closed classes. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3307).
+**Lean status:** full. Theorems 1 and 2 and the matching lower bound are [proved in Lean](FORMALIZATION.md). The written proof uses no computation. For $`d\ge3`$ it is complete in itself. For $`d=2`$ one counting lemma is taken from the proof for minor-closed classes. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3307).
