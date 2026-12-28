@@ -5398,6 +5398,10 @@ The Lean module [`RamaniPortCost.lean`](https://github.com/1337isnot1337/solved-
 
 The Lean module [`GriffithsRestrictedSums.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/GriffithsRestrictedSums.lean) proves the theorems of both written proofs. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/griffiths-restricted-sums/FORMALIZATION.md).
 
+## Huang–Liu on an interval of blowup thresholds
+
+The Lean module [`BlowupThresholdInterval.lean`](../lean/Conjectures/BlowupThresholdInterval.lean) proves that every rational number from 2/5 up to but not including 1/2 is the blowup threshold of a connected graph with chromatic number 3. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/blowup-threshold-interval/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

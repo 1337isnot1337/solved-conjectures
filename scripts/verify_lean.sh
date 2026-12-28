@@ -10434,6 +10434,14 @@ modules=(
   Conjectures.GriffithsRestrictedSums.Alternate
   Conjectures.GriffithsRestrictedSums.Compare
   Conjectures.GriffithsRestrictedSums
+  Conjectures.BlowupThresholdInterval.Defs
+  Conjectures.BlowupThresholdInterval.Embed
+  Conjectures.BlowupThresholdInterval.Lower
+  Conjectures.BlowupThresholdInterval.Objects
+  Conjectures.BlowupThresholdInterval.Template
+  Conjectures.BlowupThresholdInterval.Triangles
+  Conjectures.BlowupThresholdInterval.Weights
+  Conjectures.BlowupThresholdInterval
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

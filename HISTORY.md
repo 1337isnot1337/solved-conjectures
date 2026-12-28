@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on an interval of blowup thresholds
+
+New Lean modules prove [that every rational number in $`[\frac25,\frac12)`$ is a blowup threshold](results/blowup-threshold-interval/FORMALIZATION.md), which confirms Conjecture 4.8 of Huang and Liu.
+
 ## 27 December 2026 — Closeness in coarse structures
 
 Claude and Cinna Davis [show](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/closeness-coarse-structures/README.md) that the usual metric structure on the natural numbers is not determined by its close pairs of sets. This answers [two problems of Banakh and Protasov](https://arxiv.org/pdf/2004.01979v5#page=7) in ZFC. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/closeness-coarse-structures/PROOF.md) uses an ultrafilter from a minimal subsystem of the shift.

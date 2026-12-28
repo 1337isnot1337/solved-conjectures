@@ -18533,7 +18533,18 @@ run_cmd do
     `GriffithsRestrictedSums.question_fails,
     `GriffithsRestrictedSums.question_fails_linearly,
     `GriffithsRestrictedSums.question_fails_range,
-    `GriffithsRestrictedSums.question_negative]
+    `GriffithsRestrictedSums.question_negative,
+    `BlowupThresholdInterval.blowupThreshold_H_bounds,
+    `BlowupThresholdInterval.blowupThreshold_H_bounds',
+    `BlowupThresholdInterval.blowupThreshold_H_eq,
+    `BlowupThresholdInterval.rational_blowupThreshold,
+    `BlowupThresholdInterval.huang_liu_conjecture_4_8,
+    `BlowupThresholdInterval.parameters_iff,
+    `BlowupThresholdInterval.Icc_subset_closure_thresholds,
+    `BlowupThresholdInterval.maximalFree_iff,
+    `BlowupThresholdInterval.blowupThreshold_mem_Icc,
+    `BlowupThresholdInterval.H_connected,
+    `BlowupThresholdInterval.H_chromaticNumber]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
