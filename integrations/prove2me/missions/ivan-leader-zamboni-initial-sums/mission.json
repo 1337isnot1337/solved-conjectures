@@ -1,0 +1,46 @@
+{
+  "name": "Monochromatic initial sums with independent interior coefficients",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics",
+    "number-theory"
+  ],
+  "goal": "Prove2MeInitialSums.density_initial_sums",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeInitialSums",
+      "title": "Monochromatic initial sums with independent interior coefficients — definitions",
+      "file": "Definitions/Def_Prove2MeInitialSums.lean",
+      "natural_language_statement": "Positive upper Banach density means that one positive real proportion is attained or exceeded on arbitrarily long intervals of positive integers.",
+      "source": "Ivan, Leader and Zamboni, Question 5. Density theorem at the start of the proof. https://arxiv.org/pdf/2010.09081v2#page=17",
+      "tags": [
+        "combinatorics",
+        "number-theory",
+        "ramsey-theory",
+        "upper-banach-density"
+      ],
+      "readback_sha256": "8023bf0f5406b943d1c819ccf09c2adc6dc97fb42bb52890e3e90e6277b8dbe1",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "definitions-readback.md"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeInitialSums.density_initial_sums",
+      "title": "Monochromatic initial sums with independent interior coefficients",
+      "file": "missions/ivan-leader-zamboni-initial-sums/goal.lean",
+      "natural_language_statement": "Fix an integer q ≥ 2. Every set of positive upper Banach density in the positive integers contains all the weighted initial sums of one strictly increasing positive integer sequence, with both end coefficients one and each interior coefficient independently one or q.\n\n[Original source](https://arxiv.org/pdf/2010.09081v2#page=17) · [Published result](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/ivan-leader-zamboni-initial-sums/README.md) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/ivan-leader-zamboni-initial-sums/PROOF.md) · [Source and scope](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/ivan-leader-zamboni-initial-sums/AUDIT.md) · [Ivan, Question 7.1](https://arxiv.org/pdf/2310.18163#page=15)",
+      "source": "Ivan, Leader and Zamboni, Question 5. Density theorem at the start of the proof. https://arxiv.org/pdf/2010.09081v2#page=17",
+      "tags": [
+        "combinatorics",
+        "number-theory",
+        "ramsey-theory",
+        "upper-banach-density"
+      ],
+      "readback_sha256": "c7ea467e73e6a610d0a16d91684bd37b92cac105f95ceabff4849291a5ec4d9f",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "goal-readback.md"
+    }
+  ],
+  "description": "description.md"
+}
