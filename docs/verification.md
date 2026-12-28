@@ -64,6 +64,14 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polynomial-curve-systems/PROOF.md) uses the two estimates from the record on sparse curve systems, which are named with their exact statements. The [written checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polynomial-curve-systems/REVIEW.md) record the digest that was read and what was not checked again. There is no computation and no Lean verification.
 
+## Hendrey–Wood on the size of H in planar product structure
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/product-structure-size-of-h/PROOF.md) is written and self-contained. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/product-structure-size-of-h/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
+
+## Bastide and coauthors on faithful universal graphs without a complete minor
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/faithful-universal-graphs/PROOF.md) is written. It cites the extremal function for complete minors and a separator theorem. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/faithful-universal-graphs/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
+
 ## Pommerenke’s questions on the discriminants of compact plane sets
 
 The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/discriminants-and-capacity/PROOF.md) covers all compact sets in the first part and all connected compact sets in the second part. It uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/discriminants-and-capacity/REVIEW.md) gives the reviewed version, a numerical check and the search for earlier work.
@@ -297,6 +305,10 @@ For words of length three, `verify.py cnf s135.cnf` writes the finite system. Re
 ## The order of growth of Pach’s selection constant
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pach-selection-constant/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pach-selection-constant/REVIEW.md) gives the reviewed versions, the points checked and the search for earlier work.
+
+## Bukh–Nivasch on the depth of flats in the stretched grid
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stretched-grid-flats/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stretched-grid-flats/REVIEW.md) gives the reviewed versions, the points checked and the search for earlier work.
 
 ## Bukh–Matoušek–Nivasch on flats of codimension two that stab many triangles
 
