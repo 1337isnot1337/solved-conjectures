@@ -4,6 +4,14 @@
 
 Indices 7, 8 and 2055 rule out the proposed 2-adic valuation formula even after discarding indices below seven, for every positive parameter congruent to 93 modulo 32768. [Publication note](docs/research-results/gao-gu-tail-obstruction/README.md).
 
+## 28 December 2026 — Lean proof on optimal tree-decompositions
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the theorem for maximum degree four](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/optimal-tree-decompositions-degree-four/FORMALIZATION.md). The proof defines tree-decompositions and treewidth and shows that the complete graph on five vertices forces the bound of four.
+
+## 28 December 2026 — Lean proof on 1-cross intersecting set pair systems
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the bound with growth rate below e](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-cross-set-pairs/FORMALIZATION.md), including the existence of the limit.
+
 ## 28 December 2026 — Lean proof on eliminating cycles in the torus
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the logarithmic lower bound for vertex spines and the exact order](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-torus-spine/FORMALIZATION.md), with Alon’s upper bound for every side.
