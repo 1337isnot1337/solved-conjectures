@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lean proof on distinct pair and triple sums
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Sonnet 5.6 to formalize [the three written results](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/petrov-pair-triple-sums/FORMALIZATION.md).
+
 ## 27 December 2026 — Lean proof of the sharp exponent for higher sumsets
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Sonnet 5.6 to formalize [the written theorems](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ruzsa-higher-sumsets/FORMALIZATION.md).

@@ -553,6 +553,7 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 | Sivaraman’s question on coloring square-complementary graphs | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/squco-chromatic-number/FORMALIZATION.md) |
 | Alon–Erdős–Holzman–Krivelevich clique saturation conjecture | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-erdos-holzman-krivelevich/FORMALIZATION.md) |
 | Ruzsa’s exponent gap for higher sumsets | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ruzsa-higher-sumsets/FORMALIZATION.md) |
+| Petrov’s question on distinct pair and triple sums | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/petrov-pair-triple-sums/FORMALIZATION.md) |
 | Abdi–Schwarcz test for ideal clutters | Complete | [Scope](../results/abdi-schwarcz-mfmc-test/FORMALIZATION.md) |
 | Kothari–Vempala–Wein–Xu’s coloring conjecture | Complete | [Scope](../results/kvwx-colorability/FORMALIZATION.md) |
 | Nguyen’s splitting question for induced paths | Complete | [Scope](../results/nguyen-splitting/FORMALIZATION.md) |

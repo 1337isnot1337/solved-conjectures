@@ -18467,7 +18467,17 @@ run_cmd do
     `RuzsaHigherSumsets.excessValues_eq_int,
     `RuzsaHigherSumsets.exists_card_nsmul_eq,
     `RuzsaHigherSumsets.finite_not_attainable,
-    `RuzsaHigherSumsets.pluennecke]
+    `RuzsaHigherSumsets.pluennecke,
+    `PetrovPairTripleSums.two_le_three,
+    `PetrovPairTripleSums.eq_iff,
+    `PetrovPairTripleSums.two_lt_three,
+    `PetrovPairTripleSums.family_counts,
+    `PetrovPairTripleSums.pair_triple_bound,
+    `PetrovPairTripleSums.tendsto_min_ratio,
+    `PetrovPairTripleSums.min_ratio_error,
+    `PetrovPairTripleSums.uniform_growth,
+    `PetrovPairTripleSums.strict_growth,
+    `PetrovPairTripleSums.limsup_min_ratio_le]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

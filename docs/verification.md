@@ -5269,6 +5269,10 @@ The Lean module [`AlonErdosHolzmanKrivelevich.lean`](https://github.com/1337isno
 
 The Lean module [`RuzsaHigherSumsets.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/RuzsaHigherSumsets.lean) proves the written theorems and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ruzsa-higher-sumsets/FORMALIZATION.md).
 
+## Petrov’s question on distinct pair and triple sums
+
+The Lean module [`PetrovPairTripleSums.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/PetrovPairTripleSums.lean) imports four files that prove the written theorems, and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/petrov-pair-triple-sums/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 588 ranked results:** ✅ 285 verified · 🟡🟢 73 partial · ⬜ 230 none
+**Lean proofs of the 588 ranked results:** ✅ 286 verified · 🟡🟢 73 partial · ⬜ 229 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -261,7 +261,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **267.** [Chae–Lee’s dense sumset conjecture](results/chae-lee-threefold-sumsets/) | 🟡 | **536.** [Yang’s depth conjecture for reciprocal sums](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/yang-kappa-depth/README.md) | ⬜ |
 | **268.** [Griffiths’s question on consecutive restricted sumsets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/griffiths-restricted-sums/README.md) | ⬜ | **537.** [Burstein’s A218225 enumeration conjecture](results/burstein-a218225-enumeration/) | ✅ |
 | **269.** [Two-difference Motzkin density](results/two-difference-motzkin/) | ✅ | **538.** [Burstein’s descent-top shape-Wilf conjecture](results/burstein-descent-top-shape-wilf/) | ✅ |
-| **270.** [Petrov’s question on distinct pair and triple sums](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/petrov-pair-triple-sums/README.md) | ⬜ | **539.** [Eight-speed Loneliness Spectrum Conjecture](results/eight-speed-spectrum/) | 🟢 |
+| **270.** [Petrov’s question on distinct pair and triple sums](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/petrov-pair-triple-sums/README.md) | ✅ | **539.** [Eight-speed Loneliness Spectrum Conjecture](results/eight-speed-spectrum/) | 🟢 |
 | **271.** [Alexandersson’s border-strip conjecture](results/alexandersson-border-strip/) | ⬜ | **540.** [Seven-speed Amended Loneliness Spectrum Conjecture](results/seven-speed-spectrum/) | 🟢 |
 | **272.** [Binary Sidon spaces and cyclic orbit codes at half dimension](results/binary-sidon-spaces/) | ✅ | **541.** [Six-speed Loneliness Spectrum Conjecture](results/six-speed-spectrum/) | 🟢 |
 | **273.** [Sharp Fourier rank for plateaued spectra and the dimension of bent families](results/plateaued-fourier-rank/) | ✅ | **542.** [Five-speed Loneliness Spectrum Conjecture](results/five-speed-spectrum/) | 🟢 |
