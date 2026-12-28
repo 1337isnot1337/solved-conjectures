@@ -16,7 +16,7 @@ Three Claude sessions that took no part in the work each read the whole argument
 
 The author session also checked the univalence and the growth numerically. This is not part of the proof.
 
-These are internal mathematical reviews by AI systems. The proof has not been refereed or formalized.
+These are internal mathematical reviews by AI systems. The proof has not been refereed. It was [formalized in Lean](FORMALIZATION.md) after these reviews.
 
 ## Earlier work
 
