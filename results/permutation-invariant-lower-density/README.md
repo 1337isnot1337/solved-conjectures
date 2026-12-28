@@ -24,4 +24,6 @@ The series for $`W(y)`$ converges only conditionally. This is why the sum over t
 
 The proof uses no computation.
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3669) with Claude Opus 5.6.
+
 **Lean status:** full. The theorem is [proved in Lean](FORMALIZATION.md) for the product measure and for its completion. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3428).

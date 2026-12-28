@@ -1,5 +1,7 @@
 # Lean formalization of the theorem on permutation-invariant lower densities
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3669) with Claude Opus 5.6.
+
 The [Lean module](../../lean/Conjectures/PermutationInvariantLowerDensity.lean) proves the theorem of the [written proof](PROOF.md) in full, with no assumed results. It answers Fremlin's question 346Z(b) (Problem EV) negatively. All names below are in the namespace `PermutationInvariantLowerDensity`.
 
 ## Definitions
