@@ -1,5 +1,7 @@
 # Lean formalization
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3687) with Claude Opus 5.6.
+
 Both theorems of the [written proof](PROOF.md) are formalized without assumptions beyond their hypotheses, and so are the two statements about the characteristic in its Section 4. The answer to Murai's question is `HadamardGapDeficiency.deficiency_eq_zero`. The main file is [HadamardGapDeficiency.lean](../../lean/Conjectures/HadamardGapDeficiency.lean). No published theorem is assumed.
 
 ## Statements

@@ -18,7 +18,13 @@ Equality at one $`r`$ would force $`C_r`$ to be block diagonal with $`r`$ equal 
 
 ## Verification
 
-The [proof](PROOF.md) is written and has passed [independent internal reviews](REVIEW.md). It is not Lean verified. A [finite check](check_matrices.py) tests the matrices and the gain on two scales for known product systems with up to 625 pairs. It does not test the theorem for all systems. From the repository root, with Python 3.10 or later, run
+The [proof](PROOF.md) is written and has passed [independent internal reviews](REVIEW.md).
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3675) with Claude Opus 5.6.
+
+**Lean status:** full. The bound, the limit and the version without a constant are [proved in Lean](FORMALIZATION.md).
+
+ A [finite check](check_matrices.py) tests the matrices and the gain on two scales for known product systems with up to 625 pairs. It does not test the theorem for all systems. From the repository root, with Python 3.10 or later, run
 
 ```sh
 python3 -I -B results/one-cross-set-pairs/check_matrices.py

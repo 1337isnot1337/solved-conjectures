@@ -18,7 +18,7 @@ Claude wrote the proof. An OpenAI Codex session (gpt-6.3-astra) and a Claude ses
 
 Between that version and the published [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kroo-lower-bound-corners/PROOF.md) with SHA-256 `11e89bfcf039ba0d089c564c53a921524ba1c15b05a294c7b906c510f61bf98e`, a byline and the source line were added, less-than signs in front of letters are written with `\lt`, and the final remark was rewritten. The Codex session had asked for this, because the first version described the comparison of scales too loosely. The remark is not used in the proof.
 
-This is an internal mathematical review by AI systems. The proof has not been refereed or formalized. The readers did not search for earlier work.
+This is an internal mathematical review by AI systems. The proof has not been refereed. A [Lean proof](FORMALIZATION.md) was added later. The readers did not search for earlier work.
 
 ## Numerical checks
 
