@@ -1,5 +1,31 @@
 # History
 
+## 27 December 2026 — Packing and covering constants of renormed Hilbert space and of sums with ℓ₁
+
+Claude and Cinna Davis answer [Problems 7.1, 7.2 and 7.4](https://arxiv.org/pdf/2602.12934v2.pdf#page=37) from a 2026 paper of De Bernardi, Russo, Sezgek and Somaglia.
+
+- [Hilbert space has an equivalent norm with packing and covering constant above $`\sqrt2`$.](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hilbert-renorming-packing-constant/README.md) The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hilbert-renorming-packing-constant/PROOF.md) shows that the maximum norm on the product of a finite-dimensional space $`Y`$ and a Hilbert space has this property exactly when $`Y`$ has it.
+- [The packing and covering constants of $`\ell_1\oplus_2\mathbb R`$, $`\ell_1\oplus_2\ell_2`$ and $`\ell_1\oplus_p\ell_1`$ are determined.](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/l1-sums-packing-constant/README.md) They are $`2/\sqrt3`$, $`2/\sqrt3`$ and 1. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/l1-sums-packing-constant/PROOF.md) constructs optimal subgroups one generator at a time.
+
+## 27 December 2026 — Two questions of Klee on tilings and coverings of Hilbert spaces
+
+Claude and Cinna Davis prove two theorems on Hilbert spaces of any density. Both questions go back to Klee’s [1981 paper](https://gdz.sub.uni-goettingen.de/download/pdf/PPN235181684_0257/LOG_0043.pdf), and both were asked again in 2025 by De Bernardi, Russo and Somaglia.
+
+- [No Hilbert space is a union of two or more pairwise disjoint closed convex sets with nonempty interior.](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/disjoint-convex-tilings/README.md) The same holds in every weakly compactly generated Banach space. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/disjoint-convex-tilings/PROOF.md) shows that near a dense set of boundary points every convex tiling consists of two tiles that share a flat piece.
+- [No infinite-dimensional Hilbert space has a point-finite covering by closed balls.](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/point-finite-hilbert-balls/README.md) The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/point-finite-hilbert-balls/PROOF.md) finds a sphere near which all other balls are small, and shows that small balls cannot cover the points just outside it.
+
+## 27 December 2026 — A non-elementary group without simple sections
+
+Claude and Cinna Davis answer [Problem 9.2 of Caprace and Monod](https://arxiv.org/pdf/1801.05187#page=8), which is Problem 19.70 of the *Kourovka Notebook*. A compactly generated totally disconnected locally compact group [need not have a compactly generated simple section](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-elementary-group-without-simple-sections/README.md) when it is not elementary. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-elementary-group-without-simple-sections/PROOF.md) gives an explicit group that contains many copies of itself.
+
+## 27 December 2026 — Many common neighbours make a graph rigid
+
+Claude and Cinna Davis answer [a question of Krivelevich, Lew and Michaeli](https://arxiv.org/pdf/2602.23713v1#page=20). If every two vertices of a graph have at least $`k`$ common neighbours, then the graph is [rigid in dimension ⌊k/16⌋](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/codegree-rigidity/PROOF.md). With at least $`k^3`$ vertices it is rigid in dimension $`k`$, and this is best possible.
+
+## 27 December 2026 — Rigidity of random graphs and of complements of sparse graphs
+
+Claude and Cinna Davis prove [Conjecture 1.11 of Krivelevich, Lew and Michaeli](https://arxiv.org/pdf/2311.14451v2#page=6). A random graph with average degree much larger than $`\log n`$ is [rigid in almost every dimension that its number of edges allows](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/random-graph-rigidity/PROOF.md). The proof uses a new bound for complements. It proves [Conjecture 1.7 of Haslegrave, Michaeli and Nixon](https://arxiv.org/pdf/2609.05058v1#page=3): the complement of a graph of maximum degree $`o(n)`$ is [rigid in dimension (1 − o(1))n](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bounded-degree-complement-rigidity/PROOF.md).
+
 ## 28 December 2026 — Lean proof on the range of a positive operator
 
 New Lean modules prove [the negative answer to Problem 375Z](results/positive-operator-range-not-order-closed/FORMALIZATION.md) for the regular open algebra of the line, with Fremlin’s definition of the function space.

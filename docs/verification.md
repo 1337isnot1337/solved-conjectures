@@ -260,6 +260,36 @@ python3 -I -B results/one-cross-set-pairs/check_matrices.py
 
 It tests the matrices of the proof on known product systems with up to 625 pairs. It does not test the theorem for all systems.
 
+## Krivelevich–Lew–Michaeli on the rigidity of random graphs
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/random-graph-rigidity/PROOF.md) is written. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/random-graph-rigidity/REVIEW.md) records who read it. The following check uses only the Python standard library.
+
+```sh
+python3 -I -B results/random-graph-rigidity/check_random.py
+```
+
+It tests two identities of the proof and six sample graphs with up to 30 vertices. The theorem is asymptotic, and the check does not prove it.
+
+## Krivelevich–Lew–Michaeli on codegree and rigidity
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/codegree-rigidity/PROOF.md) is written. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/codegree-rigidity/REVIEW.md) records who read it. The following check uses only the Python standard library.
+
+```sh
+python3 -I -B results/codegree-rigidity/check_codegree.py
+```
+
+It tests 136 sample graphs with codegree at most 4, the extremal examples and the numerical estimate of the proof. It does not prove the theorems.
+
+## Haslegrave–Michaeli–Nixon on the rigidity of complements
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bounded-degree-complement-rigidity/PROOF.md) is written. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bounded-degree-complement-rigidity/REVIEW.md) records who read it. The following check uses only the Python standard library.
+
+```sh
+python3 -I -B results/bounded-degree-complement-rigidity/check_rigidity.py
+```
+
+It compares the dimension counts for all parameters with $`k\le24`$ and proves independence for 300 sample graphs. It does not prove the theorem.
+
 ## Frankl–Pach’s shattered matchings in maximal intersecting families
 
 The [main proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/shattered-matchings/PROOF.md) and the [proof for sets of size n/2](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/shattered-matchings/SLICE.md) are written. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/shattered-matchings/REVIEW.md) records who read them. The following check uses only the Python standard library.
@@ -332,6 +362,22 @@ Run `python3 -I -B results/polyanskii-banach-tverberg/verify_polyanskii_banach_t
 ## De Bernardi and coauthors on Banach spaces with packing and covering constant 2
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/separable-packing-constant/PROOF.md) and its [lattice version](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/separable-packing-constant/LATTICE.md) are written and use no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/separable-packing-constant/REVIEW.md) gives the reviewed versions and the points checked. The [source page](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/separable-packing-constant/SOURCES.md) lists the published theorems used and the search for earlier work.
+
+## De Bernardi and coauthors on packing constants of renormed Hilbert space
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hilbert-renorming-packing-constant/PROOF.md) is written. The example uses published upper bounds for sphere packing densities, and [check.py](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hilbert-renorming-packing-constant/check.py) verifies the two numerical inequalities for dimension 400 in exact arithmetic. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hilbert-renorming-packing-constant/REVIEW.md) gives the reviewed version, the points checked and the changes made afterwards. The [source page](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hilbert-renorming-packing-constant/SOURCES.md) lists the known results and the search for earlier work.
+
+## De Bernardi and coauthors on packing constants of sums with ℓ₁
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/l1-sums-packing-constant/PROOF.md) is written and self-contained. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/l1-sums-packing-constant/REVIEW.md) gives the reviewed version and the points checked. The [source page](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/l1-sums-packing-constant/SOURCES.md) lists the known results and the search for earlier work. The script [check.py](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/l1-sums-packing-constant/check.py) checks identities and random examples, and the proof does not depend on it.
+
+## Klee’s question on disjoint convex tilings of normed spaces
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/disjoint-convex-tilings/PROOF.md) is written. It relies on the factorization theorem of Davis, Figiel, Johnson and Pełczyński and on Asplund’s theorem that continuous convex functions on reflexive spaces are Fréchet differentiable on a dense set. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/disjoint-convex-tilings/REVIEW.md) gives the reviewed version, the points checked and one correction of credit. The [source page](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/disjoint-convex-tilings/SOURCES.md) lists the known results and the search for earlier work.
+
+## De Bernardi–Russo–Somaglia on point-finite ball coverings of Hilbert spaces
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/point-finite-hilbert-balls/PROOF.md) is written and uses only standard facts: Baire’s theorem, uniform boundedness and weak compactness. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/point-finite-hilbert-balls/REVIEW.md) gives the reviewed version and the changes made afterwards. The [source page](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/point-finite-hilbert-balls/SOURCES.md) lists the known results, an erroneous published claim of the opposite, and the search for earlier work.
 
 ## De Bernardi–Russo–Somaglia on tiling by rotund and smooth balls
 
@@ -452,6 +498,10 @@ Read the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/r
 ## Wesolek on amenable groups that are not elementary
 
 Read the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/amenable-non-elementary-group/PROOF.md). It uses no computation, so there is no program to run. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/amenable-non-elementary-group/AUDIT.md) lists the results it takes from the literature and the independent readings.
+
+## Wesolek and Caprace on simple sections of non-elementary groups
+
+Read the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-elementary-group-without-simple-sections/PROOF.md). It uses no computation, so there is no program to run. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-elementary-group-without-simple-sections/AUDIT.md) lists the results it takes from the literature and the independent readings.
 
 ## Caprace and Monod on dense normal subgroups of just infinite groups
 
