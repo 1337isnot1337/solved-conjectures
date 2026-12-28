@@ -11274,6 +11274,22 @@ modules=(
   Conjectures.StabbingTrianglesFlats.Scales
   Conjectures.StabbingTrianglesFlats.Signs
   Conjectures.StabbingTrianglesFlats
+  Conjectures.DurenTauberianCoefficients.Annulus
+  Conjectures.DurenTauberianCoefficients.Average
+  Conjectures.DurenTauberianCoefficients.Construction
+  Conjectures.DurenTauberianCoefficients.Energy
+  Conjectures.DurenTauberianCoefficients.Example
+  Conjectures.DurenTauberianCoefficients.Exponential
+  Conjectures.DurenTauberianCoefficients.Family
+  Conjectures.DurenTauberianCoefficients.Growth
+  Conjectures.DurenTauberianCoefficients.LowerBound
+  Conjectures.DurenTauberianCoefficients.Milin
+  Conjectures.DurenTauberianCoefficients.Piece
+  Conjectures.DurenTauberianCoefficients.Series
+  Conjectures.DurenTauberianCoefficients.Sharp
+  Conjectures.DurenTauberianCoefficients.Transform
+  Conjectures.DurenTauberianCoefficients.Waves
+  Conjectures.DurenTauberianCoefficients
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

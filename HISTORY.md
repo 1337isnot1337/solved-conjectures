@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on Duren’s Tauberian estimate
+
+New Lean modules prove [a power rate for the coefficients of univalent functions](results/duren-tauberian-coefficients/FORMALIZATION.md) under Duren’s condition, and that the exponent is best possible. This answers Problem 6.31 of Hayman and Lingham.
+
 ## 28 December 2026 — Partial Lean proof on generic initial ideals of submaximal minors
 
 New Lean modules answer [Yu’s Question 2](results/submaximal-minors-gin/FORMALIZATION.md) without assumptions, with the explicit generic initial ideal. The classification of all sizes takes Yu’s published results as a hypothesis.
