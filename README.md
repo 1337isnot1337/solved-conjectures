@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 569 ranked results:** ✅ 280 verified · 🟡🟢 72 partial · ⬜ 217 none
+**Lean proofs of the 569 ranked results:** ✅ 281 verified · 🟡🟢 72 partial · ⬜ 216 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -215,7 +215,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **221.** [Migliore–Nagel–Zanello on unimodal pure O-sequences](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pure-o-unimodality/README.md) | ⬜ | **481.** [Chappelon–Ramírez Alfonsín–Stamate’s leaf-type conjecture](results/chappelon-ramirez-stamate-leaf-type/) | ✅ |
 | **222.** [Conway–Croft–Erdős–Guy’s angle distribution problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/conway-croft-erdos-guy-angle-distribution/README.md) | ✅ | **482.** [Gyárfás’s planar degree-repetition problem](results/gyarfas-planar-degree-repetition/) | ✅ |
 | **223.** [Metsch’s conjecture on lines blocking the planes of PG(5,q)](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/metsch-plane-blockers/README.md) | ⬜ | **483.** [Steinerberger’s quantitative Feldheim-tail conjecture](results/steinerberger-feldheim-tail/) | ✅ |
-| **224.** [Erdős’s arbitrary-cardinal bipartization conjecture](results/erdos-arbitrary-cardinal-bipartization/) | ✅ | **484.** [Achour’s saturation conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/achour-saturation/README.md) | ⬜ |
+| **224.** [Erdős’s arbitrary-cardinal bipartization conjecture](results/erdos-arbitrary-cardinal-bipartization/) | ✅ | **484.** [Achour’s saturation conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/achour-saturation/README.md) | ✅ |
 | **225.** [Krill’s problems on trees and the κ-Erdős–Pósa property](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/krill-tree-erdos-posa/README.md) | ⬜ | **485.** [Mallik–Diwan–Kothari degree-count conjecture](results/mallik-diwan-kothari-degree-count/) | ✅ |
 | **226.** [Krill’s problem on minors and the κ-Erdős–Pósa property](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/krill-minor-class-erdos-posa/README.md) | ⬜ | **486.** [Chandran–Di Stefano–Haritha–Thomas–Tuite monophonic product conjecture](results/monophonic-product-nordhaus-gaddum/) | ✅ |
 | **227.** [Wood on the width of tree-partitions for given pathwidth](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-partitions-pathwidth/README.md) | ⬜ | **487.** [Ferreira–Simon's stochastic-order conjecture](results/ferreira-simon-stochastic/) | ✅ |

@@ -5169,6 +5169,10 @@ The Lean module [`GilboaHefetzDegree.lean`](https://github.com/1337isnot1337/sol
 
 The Lean module [`ChoRainbowRectangles.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/ChoRainbowRectangles.lean) proves the written theorem and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cho-rainbow-rectangles/FORMALIZATION.md).
 
+## Achour’s saturation conjecture
+
+The Lean module [`AchourSaturation.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/AchourSaturation.lean) proves the written theorems and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/achour-saturation/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

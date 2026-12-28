@@ -18421,7 +18421,13 @@ run_cmd do
     `ChoRainbowRectangles.hasRainbow_of_le_three,
     `ChoRainbowRectangles.two_mul_le_colors,
     `ChoRainbowRectangles.five_reserved_cycles,
-    `ChoRainbowRectangles.five_mixed_five_cycles]
+    `ChoRainbowRectangles.five_mixed_five_cycles,
+    `AchourSaturation.achour_conjecture_false,
+    `AchourSaturation.theorem_one,
+    `AchourSaturation.theorem_two,
+    `AchourSaturation.theorem_three,
+    `AchourSaturation.achour_dichotomy,
+    `AchourSaturation.cDelta_bounds]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
