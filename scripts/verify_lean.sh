@@ -10332,6 +10332,19 @@ modules=(
   Conjectures.ErdosMoserBilevelSubgraphs
   Conjectures.ErdosFaudreeSubdividedStars
   Conjectures.ErdosGalvinHajnalStrongValency
+  Conjectures.PolynomialJSets.Basic
+  Conjectures.PolynomialJSets.Sparse
+  Conjectures.PolynomialJSets.Defs
+  Conjectures.PolynomialJSets.Forms
+  Conjectures.PolynomialJSets.Coloring
+  Conjectures.PolynomialJSets.Splitting
+  Conjectures.PolynomialJSets.VanDerWaerden
+  Conjectures.PolynomialJSets.Countable
+  Conjectures.PolynomialJSets.Critical
+  Conjectures.PolynomialJSets.Match
+  Conjectures.PolynomialJSets.Forbidden
+  Conjectures.PolynomialJSets.Uncountable
+  Conjectures.PolynomialJSets
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

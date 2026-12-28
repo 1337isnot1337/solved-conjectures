@@ -18387,7 +18387,15 @@ run_cmd do
     `ErdosGalvinHajnalStrongValency.not_strongValencyAssertion_of_nonstationary_dense,
     `ErdosGalvinHajnalStrongValency.countably_colorable_of_transversal,
     `ErdosGalvinHajnalStrongValency.exists_coloring_of_noUncountableDisjoint,
-    `ErdosGalvinHajnalStrongValency.exists_club_link_tail_coloring]
+    `ErdosGalvinHajnalStrongValency.exists_club_link_tail_coloring,
+    `PolynomialJSets.exists_jp_split,
+    `PolynomialJSets.not_strongly_partition_regular,
+    `PolynomialJSets.countable_splitting,
+    `PolynomialJSets.nat_splitting,
+    `PolynomialJSets.uncountable_counterexample,
+    `PolynomialJSets.exists_disjoint_subsets,
+    `PolynomialJSets.exists_jp_cell,
+    `PolynomialJSets.exists_jp_meets_slices]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
