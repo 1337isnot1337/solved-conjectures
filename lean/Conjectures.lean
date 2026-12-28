@@ -2843,4 +2843,7 @@ import Conjectures.AbelianMinimumCovers
 import Conjectures.SubmaximalMinorsGin
 import Conjectures.StabbingTrianglesFlats
 import Conjectures.NonPeakPointsFinitePaths
+import Conjectures.DurenTauberianCoefficients
+import Conjectures.InterleavingConvexCurves
+import Conjectures.CodegreeRigidity
 import Conjectures.PachSelectionConstant

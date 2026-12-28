@@ -1,6 +1,8 @@
 # Lean formalization of the bounds for Pach's selection constant
 
-The [Lean module](../../lean/Conjectures/PachSelectionConstant.lean) proves Theorem 1, Corollary 2, Lemma 3, Corollary 4, Claims 5 and 6, and Remarks 1 and 2 of the written proof. No published theorem is assumed. The theorems of Forster and Gurvits, the Prékopa–Leindler inequality and the upper bound for the constant are proved in Lean as well. All names below are in the namespace `PachSelectionConstant`.
+[Farzan Ahmed Hossain](https://github.com/1337isnot1337/solved-conjectures/pull/3790) contributed the Lean formalization with Claude Opus 5.6.
+
+The [Lean module](../../lean/Conjectures/PachSelectionConstant.lean) proves Theorem 1, Corollary 2, Lemma 3, Corollary 4, Claims 5 and 6, Remark 1 and the diagonal scaling bounds of Remark 2 under the determinant hypothesis of Lemma 3. No published theorem is assumed. The theorems of Forster and Gurvits, the Prékopa–Leindler inequality and the upper bound for the constant are proved in Lean as well. All names below are in the namespace `PachSelectionConstant`.
 
 ## Definitions
 
@@ -41,11 +43,11 @@ c_d^{\sup}\ \le\ e^{6d}\left(\frac{\pi\ln(d+1)}{d}\right)^{d/2}.
 - Corollary 4 uses the radius $`3/(5L)`$ in place of $`\ln(11/6)/L`$.
 - Forster's theorem is used in an equivalent form without the linear map. For more than $`D`$ vectors in general position there are positive weights for which all leverage scores are equal (`exists_position`). It is proved by minimizing a determinant. The lower bound for mixed discriminants comes from the existing module [BapatGurvitsStability](../../lean/Conjectures/BapatGurvitsStability.lean).
 - General position is reached along segments to points on the moment curve.
-- The upper bound has a new proof. All colour classes are the same grid in the unit cube. If $`p`$ is a common point, then the $`d+1`$ cones of vectors $`y`$ with $`\langle y,v-p\rangle\le0`$ for all $`v\in Y_i`$ cover the space, so one of them has Gaussian measure at least $`1/(d+1)`$. The Prékopa–Leindler inequality (`prekopa_leindler`) then bounds the size of $`Y_i`$.
+- The upper bound follows from an argument with Gaussian measure. All colour classes are the same grid in the unit cube. If $`p`$ is a common point, then the $`d+1`$ cones of vectors $`y`$ with $`\langle y,v-p\rangle\le0`$ for all $`v\in Y_i`$ cover the space, so one of them has Gaussian measure at least $`1/(d+1)`$. The Prékopa–Leindler inequality (`prekopa_leindler`) then bounds the size of $`Y_i`$.
 - The measure version approximates each measure by grid points with multiplicities and takes limits along an ultrafilter.
 
 ## Not covered
 
 The structured singular value is not defined in Lean. Remark 2 is stated with the determinant condition of Lemma 3.
 
-The historical statements in the written proof are not formalized. These are the earlier lower bound of Fox, Pach and Suk, the attribution to Megretski in Remark 2, and Remark 3 on exchange cycles. The factor in front of $`d\ln d`$ remains open.
+The historical statements in the written proof are not formalized. These are the earlier lower bound of Fox, Pach and Suk, the attribution to Megretski in Remark 2, and Remark 3 on exchange cycles. Convergence of $`\ln(1/c_d^{\sup})/(d\ln d)`$ and the value of a possible limit remain open.

@@ -15,7 +15,7 @@ Two estimates were known.
 c_d^{\sup}\ \ge\ \frac{e^{-D}}{8D^2}\,(1+40D^2)^{-D}\ =\ e^{-(2+o(1))\,d\ln d}.
 ```
 
-So $`\ln(1/c_d^{\sup})=\Theta(d\ln d)`$. The factor in front of $`d\ln d`$ lies between $`\frac12`$ and $`2`$. Its value is open.
+So $`\ln(1/c_d^{\sup})=\Theta(d\ln d)`$. Every limit point of $`\ln(1/c_d^{\sup})/(d\ln d)`$ as $`d\to\infty`$ lies in $`[1/2,2]`$. Whether the ratio converges and what its limit would be remain open.
 
 The same bound holds for $`d+1`$ probability measures on $`\mathbb R^d`$ in place of finite sets.
 
@@ -35,4 +35,4 @@ The number of cells gives the factor of order $`D^{-2D}`$. The proof of Fox, Pac
 - [Full proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pach-selection-constant/PROOF.md).
 - [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pach-selection-constant/REVIEW.md).
 
-**Lean status:** full. Theorem 1, Corollary 2, the lemmas and Remarks 1 and 2 are [formalized in Lean](FORMALIZATION.md), and no published theorem is assumed there. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3305).
+**Lean status:** full. Theorem 1, Corollary 2, the lemmas, Remark 1 and the diagonal scaling bounds of Remark 2 under the determinant hypothesis are [formalized in Lean](FORMALIZATION.md), and no published theorem is assumed there. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3305).
