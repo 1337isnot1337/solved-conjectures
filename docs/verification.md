@@ -5740,6 +5740,10 @@ The Lean module [`SuitableSetExtensions.lean`](https://github.com/1337isnot1337/
 
 The Lean module [`TreePartitionsPathwidth.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/TreePartitionsPathwidth.lean) proves the upper and lower bounds that answer Wood’s open problem on tree-partitions of graphs with given pathwidth and maximum degree. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-partitions-pathwidth/FORMALIZATION.md).
 
+## Kroó on the rate of homogeneous approximation on smooth convex bodies
+
+The Lean module [`KrooRateSmoothBodies.lean`](../lean/Conjectures/KrooRateSmoothBodies.lean) proves the rate O(1/n) for the approximation of Lipschitz functions by two homogeneous polynomials on symmetric convex bodies with smooth boundary. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/kroo-rate-smooth-bodies/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

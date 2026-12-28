@@ -19170,7 +19170,14 @@ run_cmd do
     `TreePartitionsPathwidth.treePartitionWidth_le_two,
     `TreePartitionsPathwidth.treePartitionWidth_le_of_isTreePartition,
     `TreePartitionsPathwidth.no_lower_bound_two,
-    `TreePartitionsPathwidth.pathwidth_top]
+    `TreePartitionsPathwidth.pathwidth_top,
+    `KrooRateSmoothBodies.homogeneous_approximation_rate_supNorm,
+    `KrooRateSmoothBodies.homogeneous_approximation_rate,
+    `KrooRateSmoothBodies.kroo_problem_two,
+    `KrooRateSmoothBodies.rate_optimal,
+    `KrooRateSmoothBodies.HasC2Boundary.hasC11Boundary,
+    `KrooRateSmoothBodies.lipschitzOnWith_lipConst,
+    `KrooRateSmoothBodies.not_hasC11Boundary_square]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

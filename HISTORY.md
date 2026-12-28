@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on the rate of homogeneous approximation
+
+New Lean modules prove the [rate O(1/n) on smooth convex bodies](results/kroo-rate-smooth-bodies/FORMALIZATION.md) that Kroó asked for in Problem 2 of the 2023 survey.
+
 ## 28 December 2026 — Lean proof on tree-partitions and pathwidth
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize the [positive answer to Wood’s open problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-partitions-pathwidth/FORMALIZATION.md) on the width of tree-partitions of graphs with given pathwidth and maximum degree.
