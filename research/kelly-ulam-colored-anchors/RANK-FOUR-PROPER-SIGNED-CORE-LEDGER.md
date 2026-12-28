@@ -45,7 +45,7 @@ Each representative is a zero-based increasing list of retained row indices, e.g
 | 6k | F6:123567 | 6 | 4 | 2 | open |
 | 7a | F4:0123456 | 8 | 4 | 1 | open |
 | 7b | F4:0123467 | 20 | 3 | 2 | [reconstructed](RANK-FOUR-F4-MISSING-MIXED-RECONSTRUCTION.md) |
-| 7c | F4:0124567 | 2 | 3 | 2 | open |
+| 7c | F4:0124567 | 2 | 3 | 2 | [scalar reconstructed; nonscalar 12 sites, disjoint spectra, six-site card cycles](RANK-FOUR-F4-MISSING-H-REDUCTION.md) |
 | 7d | F5:0123567 | 1 | 4 | 1 | [excluded](RANK-FOUR-F5-MISSING-H-RECONSTRUCTION.md) |
 | 7e | F5:0234567 | 2 | 4 | 1 | [reconstructed](RANK-FOUR-F5-MISSING-K-RECONSTRUCTION.md) |
 | 7f | F6:0123567 | 18 | 3 | 2 | open |
