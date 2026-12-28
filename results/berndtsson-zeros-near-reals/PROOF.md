@@ -340,9 +340,9 @@ Now $`\mu(rU)=r^{2n-1}\mu_r(U)`$ for Borel sets $`U`$. With $`r=2^k`$ and $`\tau
 
 *Proof.* Let $`F\not\equiv0`$ be bounded, $`|F|\le1`$, with zeros at all points of $`E`$. Let $`h'=\min(h/2,1)`$. The balls $`B(a,h')`$ are disjoint, and by Lelong’s theorem the zero set has area at least $`ch'^{2n-2}`$ in each of them that lies in $`T(K)`$. So $`2^{-kn}e_k\le C(s_{k-1}+s_k+s_{k+1})`$ for large $`k`$, where $`s_k`$ belongs to $`t\equiv1`$ and to a slightly larger cone $`K''`$. By Theorem 2 the sum of the squares is finite. The second statement follows from the set $`E`$ in Section 1 with a sequence $`\kappa_j`$ in $`\ell^2`$ that is not in $`\ell^p`$ for any $`p\lt2`$. The points for a given $`j`$ lie in a bounded number of shells. ∎
 
-Before, it was known that $`\limsup2^{-kn}e_k>0`$ is sufficient [KH, R]. Berndtsson wrote in 2022 that the optimal condition for which he had looked was still not known [B2]. Corollary 1 gives a condition for separated sets with the best possible exponent.
+Before, it was known that $`\limsup2^{-kn}e_k>0`$ is sufficient [KH, R]. Berndtsson wrote in 2022 that the optimal condition for which he had looked was still not known [B2]. Corollary 1 gives a condition for separated sets with the best possible exponent. For $`n=2`$ and points with two positive integer coordinates in an angle, an earlier preprint of Long states more: already $`\sum4^{-k}e_k=\infty`$ is sufficient [L, Theorem 1].
 
-**The Müntz–Szász problem in two variables.** Let $`Q=[0,1]^2`$ and let $`C_0`$ be the space of all continuous functions on $`Q`$ that vanish for $`xy=0`$. Korevaar conjectured that the monomials $`x^py^q`$, $`(p,q)\in\Omega`$, span $`L^2(Q)`$ and $`C_0`$ if $`\Omega`$ is a set of points with positive integer coordinates in an angle $`\epsilon p\le q\le p/\epsilon`$ and $`\sum_\Omega1/(pq)=\infty`$ [HL, Problem 7.19].
+**The Müntz–Szász problem in two variables.** Let $`Q=[0,1]^2`$ and let $`C_0`$ be the space of all continuous functions on $`Q`$ that vanish for $`xy=0`$. Korevaar conjectured that the monomials $`x^py^q`$, $`(p,q)\in\Omega`$, span $`L^2(Q)`$ and $`C_0`$ if $`\Omega`$ is a set of points with positive integer coordinates in an angle $`\epsilon p\le q\le p/\epsilon`$ and $`\sum_\Omega1/(pq)=\infty`$ [HL, Problem 7.19]. Long gave a proof of this conjecture in a preprint of 24 December 2026 [L, Corollary 2]. The next corollary is a special case of his result. Indeed $`1/(pq)`$ is comparable to $`4^{-k}`$ in the $`k`$-th shell, and the numbers $`4^{-k}e_k`$ are bounded for points with integer coordinates. So $`\sum_k(4^{-k}e_k)^2=\infty`$ implies $`\sum_\Omega1/(pq)=\infty`$. We include it because it follows from Theorem 2 by another method. We compared the statements and did not check the proof in [L].
 
 **Corollary 2.** *Let $`e_k`$ be the number of points $`(p,q)`$ of $`\Omega`$ with $`2^k\le|(p,q)|\lt2^{k+1}`$. If $`\sum_k(4^{-k}e_k)^2=\infty`$, then these monomials span $`L^2(Q)`$ and $`C_0`$.*
 
@@ -350,7 +350,7 @@ Before, it was known that $`\limsup2^{-kn}e_k>0`$ is sufficient [KH, R]. Berndts
 
 *Proof.* Let $`\nu`$ be a finite measure on $`(0,1]^2`$, or $`\nu=f\,dxdy`$ with $`f\in L^2(Q)`$. If all integrals $`\int x^py^qd\nu`$, $`(p,q)\in\Omega`$, vanish, then the bounded analytic function $`F(z_1,z_2)=\int x^{z_1}y^{z_2}d\nu`$ vanishes on $`\Omega`$. Under the condition of Corollary 2 it is $`0`$, and so $`\nu=0`$. This proves Corollary 2 by duality. Conversely, let $`F`$ be the function of Section 1 for $`n=2`$. With $`x=e^{-\theta^2-d_j}`$, $`y=e^{-2(2-\theta)}`$ in the $`j`$-th term we see that $`F(z)=\int x^{z_1}y^{z_2}d\nu`$ with a finite measure $`\nu\ne0`$ on a compact subset of $`(0,1)^2`$. The integral of $`x^py^q`$ with respect to $`\nu`$ is $`0`$ for all $`(p,q)`$ in the set $`E`$ of Section 1. This settles the case of $`C_0`$. For $`L^2(Q)`$ let $`f(x,y)=\int_{\{a\ge x,\,b\ge y\}}(ab)^{-1}d\nu(a,b)`$, a bounded function on $`Q`$. By Fubini’s theorem $`\int_Qf\,x^{z_1}y^{z_2}dxdy=F(z)(1+z_1)^{-1}(1+z_2)^{-1}`$. So $`f\ne0`$ in $`L^2(Q)`$, and $`f`$ is orthogonal to $`x^py^q`$ for all $`(p,q)\in E`$. ∎
 
-Korevaar’s conjecture itself, for points with two integer coordinates, is not decided here. Corollary 2 comes closer to it than the earlier results, and Corollary 3 shows that a proof has to use that both exponents are integers.
+Our method does not give Korevaar’s conjecture for points with two integer coordinates. Corollary 3 shows that a proof of it has to use that both exponents are integers.
 
 ## References
 
@@ -358,4 +358,5 @@ Korevaar’s conjecture itself, for points with two integer coordinates, is not 
 - [B2] B. Berndtsson, [Plurisubharmonic functions and real submanifolds of ℂⁿ](https://arxiv.org/abs/2210.00530), Indag. Math. 34 (2023).
 - [HL] W. K. Hayman and E. F. Lingham, [Research Problems in Function Theory](https://arxiv.org/pdf/1809.07200), Problem 7.19.
 - [KH] J. Korevaar and S. Hellerstein, Discrete sets of uniqueness for bounded holomorphic functions $f(z,w)$, Proc. Sympos. Pure Math. 11 (1968), 273–284.
+- [L] C. D. Long, [Korevaar’s conjecture on the two-dimensional Müntz–Szász problem for lattice points](https://hexagonmath.org/2612.07128v1), preprint, 24 December 2026.
 - [R] L. I. Ronkin, Some questions of completeness and uniqueness for functions of several variables, Funct. Anal. Appl. 7 (1973), 37–45.

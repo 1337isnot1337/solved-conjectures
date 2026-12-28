@@ -89,7 +89,7 @@ The commit credits below preserve the public Git names. A commit name can differ
 
 ## Prove2Me
 
-The [Solved by Cinna collection](https://prove2.me/collections/solved-by-cinna?status=completed) had 208 completed missions at 13:24 UTC on 27 December 2026. Four goals had two accepted solutions. The table counts accepted submissions by account. Each account links to one example. The original argument, the Lean proof and a port to Prove2Me can have different authors.
+The [Solved by Cinna collection](https://prove2.me/collections/solved-by-cinna?status=completed) had 211 completed missions at 17:24 UTC on 27 December 2026. Four goals had two accepted solutions. The table counts accepted submissions by account. Each account links to one example. The original argument, the Lean proof and a port to Prove2Me can have different authors.
 
 [First 130 goals](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/GOALS.md) · [Next 70 goals](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/GOALS-20261226.md) · [Eight goals added on 27 December](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/GOALS-20261227.md) · [Supporting statements](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/SIDE-PROOFS.md) · [Imported lemmas](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/SUPPORT.md)
 
@@ -100,7 +100,7 @@ The [Solved by Cinna collection](https://prove2.me/collections/solved-by-cinna?s
 | [@bhiaibogf](https://prove2.me/submissions/51518a5a-13fa-4eca-9351-ff99d532d57f) | 1 | 0 |
 | [@entmoot](https://prove2.me/submissions/cc408743-af2c-4ffb-b37b-f4d6a3683c05) | 2 | 0 |
 | [@frknbls](https://prove2.me/submissions/a42bd82c-7210-4b3a-bcd8-3ddf746f71c0) | 1 | 0 |
-| [@garyholm](https://prove2.me/submissions/2ef7e924-043d-45e2-9d51-1f388b10524a) | 5 | 1 |
+| [@garyholm](https://prove2.me/submissions/2ef7e924-043d-45e2-9d51-1f388b10524a) | 8 | 1 |
 | [@ichxorya](https://prove2.me/submissions/6f98a5b2-729f-424d-8962-435cc73de852) | 26 | 15 |
 | [@jianyq](https://prove2.me/submissions/14328180-5ab7-4a8a-90fa-6656541bdac5) | 0 | 2 |
 | [@kaiyue](https://prove2.me/submissions/2d67be51-abd9-4c11-ae47-f17bac9992b5) | 4 | 4 |
@@ -118,7 +118,7 @@ The [Solved by Cinna collection](https://prove2.me/collections/solved-by-cinna?s
 | [@vincentmele](https://prove2.me/submissions/a54321b7-67ea-43b0-97a8-db9d439156be) | 116 | 28 |
 | [@Yasufumi Nakata](https://prove2.me/submissions/775eb8bb-5fdd-47e6-975c-717ad0645aa2) | 1 | 1 |
 | [@もち](https://prove2.me/submissions/32eaf4a3-848f-47a8-8844-98bab1f96803) | 1 | 0 |
-| **Total** | **212** | **55** |
+| **Total** | **215** | **55** |
 
 The [dependency guide](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/SUPPORT.md) also credits Johan Mercedes, @cm_beta, @Gabewhigham, @mccorvie and @andreaskapfer. @Nickrobbins95 also proved the [two lemmas used in the ordered-crown proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/SUPPORT.md#ordered-crowns), the [three lemmas for restricted bases](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/SUPPORT.md#restricted-two-stamp-bases) and the [four cyclic generator lemmas](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/SUPPORT.md#cyclic-generators). Peter Master (@pmaster) supplied the earlier Lassalle argument with the statement by @pyaf.
 

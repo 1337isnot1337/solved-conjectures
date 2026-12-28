@@ -1,0 +1,66 @@
+{
+  "name": "Prescribing radial limits with small Taylor coefficients",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "analysis",
+    "harmonic-analysis"
+  ],
+  "goal": "Prove2MeRadialPrescription.extended_real_data",
+  "additional_goals": [
+    "Prove2MeRadialPrescription.complex_data"
+  ],
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeRadialPrescription",
+      "title": "Prescribing radial limits with small Taylor coefficients — definitions",
+      "file": "Definitions/Def_Prove2MeRadialPrescription.lean",
+      "natural_language_statement": "Angles parametrize the unit circle by the complex exponential. A gauge is positive and nondecreasing on the positive half-line with zero right limit at zero. The majorant is positive, nondecreasing and unbounded on [0,1). Control requires holomorphy, the radial bound and a summable weighted square sequence. A zero coefficient contributes zero regardless of ω(0).",
+      "source": "Ortel and Schneider, Mathematica Scandinavica 56 (1985), p. 291. Hayman–Lingham Problem 5.78. Corollary 2 of the written proof. https://arxiv.org/pdf/1809.07200",
+      "tags": [
+        "analysis",
+        "harmonic-analysis",
+        "power-series",
+        "radial-limits"
+      ],
+      "readback_sha256": "e6c0e6ef32d2a441ef03de6b25859c398463ffad9b38cf813abba89fcf9c78c5",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "definitions-readback.md"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeRadialPrescription.extended_real_data",
+      "title": "Prescribing radial limits with small Taylor coefficients",
+      "file": "missions/radial-limits-small-coefficients/goal.lean",
+      "natural_language_statement": "For every Borel extended-real boundary function, every positive nondecreasing gauge ω tending to zero at zero, and every unbounded positive nondecreasing radial majorant M, there is an analytic function f with |f(z)| ≤ M(|z|) whose radial limits agree with the data almost everywhere. Its coefficients satisfy ∑ |aₙ|²ω(|aₙ|) < ∞ over nonzero coefficients.\n\n[Original source](https://arxiv.org/pdf/1809.07200) · [Published result](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/radial-limits-small-coefficients/README.md) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/radial-limits-small-coefficients/PROOF.md) · [Source and scope](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/radial-limits-small-coefficients/REVIEW.md)",
+      "source": "Ortel and Schneider, Mathematica Scandinavica 56 (1985), p. 291. Hayman–Lingham Problem 5.78. Corollary 2 of the written proof. https://arxiv.org/pdf/1809.07200",
+      "tags": [
+        "analysis",
+        "harmonic-analysis",
+        "power-series",
+        "radial-limits"
+      ],
+      "readback_sha256": "cf709021e66eca7dcc23b7cae087f1e1841fb24b225043203767b3227c6c96f0",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "goal-readback.md"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeRadialPrescription.complex_data",
+      "title": "Complex boundary data under the same coefficient and growth controls",
+      "file": "missions/radial-limits-small-coefficients/goal2.lean",
+      "natural_language_statement": "Under the same gauge and majorant conditions any Borel complex boundary data can be prescribed almost everywhere by radial limits with the same growth and weighted coefficient bounds.\n\n[Original source](https://arxiv.org/pdf/1809.07200) · [Published result](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/radial-limits-small-coefficients/README.md) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/radial-limits-small-coefficients/PROOF.md) · [Source and scope](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/radial-limits-small-coefficients/REVIEW.md)",
+      "source": "Ortel and Schneider, Mathematica Scandinavica 56 (1985), p. 291. Hayman–Lingham Problem 5.78. Corollary 2 of the written proof. https://arxiv.org/pdf/1809.07200",
+      "tags": [
+        "analysis",
+        "harmonic-analysis",
+        "power-series",
+        "radial-limits"
+      ],
+      "readback_sha256": "7575d35f50a4d7077cdced84ef42fcb84a957f9b412a65f2df0600edd68e9584",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "goal2-readback.md"
+    }
+  ],
+  "description": "description.md"
+}
