@@ -6,6 +6,8 @@
 
 [Gökhan Mergen, *Exact Initial Slope and Suboptimality of Compress-and-Forward for the Symmetric Binary Primitive Relay Channel*](https://doi.org/10.5281/zenodo.25173659), Section VIII, question 2, asks whether the initial slope is strictly below one throughout the weaker-relay binary regime and whether time-shared single-letter compress-and-forward is optimal there. Formula (2) settles the first question affirmatively. We leave scheme optimality aside. The [author’s research notes](https://www.gokhanmergen.com/agentic-information-theory/problems/primitive-relay-channel-bsc.html) include asymmetric achievable-rate improvements. The equal-crossover case of unit slope is Mergen’s Theorem 2. Section VII.B discusses a possible extension to identical symmetric channels. The new criterion treats distinct marginal channels as well and permits arbitrary input correlation across time.
 
+**Later source status.** [Zenodo](https://zenodo.org/records/25173659) records the owner’s withdrawal of that version on 18 December 2026. The section numbers refer to the version read on 15 December. [Mergen’s updated page](https://www.gokhanmergen.com/agentic-information-theory/papers/primitive-bsc-relay-disproof.html) reports the same loss of unit slope for a noisier relay in remarks outside the formalization. We cannot infer precedence for those remarks from the date of the withdrawn version.
+
 ## Closest results checked on 14 December 2026
 
 * [Liu and Özgür](https://arxiv.org/abs/1811.11303), especially Corollary 9, use reverse hypercontractivity for identical marginals. Our strict bound compares conditional divergences one coordinate at a time and charges the cost of conditioning to the entropy of the message given the input.

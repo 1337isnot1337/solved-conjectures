@@ -248,6 +248,8 @@ The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/mai
 
 ## Rubel’s question on entire functions bounded on a set and bounded away from zero off it
 
+This is an unranked supplement to [Sakari Toppila, Theorem 2 (1983)](https://www.acadsci.fi/mathematica/Vol08/vol08pp369-370.pdf#page=1). The Lean proof covers the alternative example in this repository.
+
 The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-bounded-entire/PROOF.md) uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-bounded-entire/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
 
 ## White’s question on Volterra values of holomorphic operator functions
@@ -5646,6 +5648,8 @@ The Lean module [`ZakSelfEmbedding.lean`](https://github.com/1337isnot1337/solve
 
 ## Unique unions in circuit systems of matroids
 
+This unranked entry has an [earlier written proof claim](https://github.com/kolinhuang0427/open-math-results/blob/5697c5af6a422ea6ded896ee2808414308178443/targets/dochtermann-2609.13361-conj7.5/PROOF.md#L7-L19). The statements below describe the project’s formalization.
+
 The Lean module [`CircuitSystemsUniqueUnion.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/CircuitSystemsUniqueUnion.lean) proves Conjectures 7.4 and 7.5 on circuit systems of matroids, the description by a graph, and the negative answer to Question 7.6. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/circuit-systems-unique-union/FORMALIZATION.md).
 
 ## Erdős–Freud–Hegyvári’s adjacent gcd prediction
@@ -5741,6 +5745,8 @@ The Lean module [`ErdosPurdyIsoscelesTriangles.lean`](https://github.com/1337isn
 The Lean module [`BeckerSchwarzianConvergence.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/BeckerSchwarzianConvergence.lean) proves that convergence of the Schwarzian derivatives of normalised univalent functions does not imply convergence of the pre-Schwarzian derivatives. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/becker-schwarzian-convergence/FORMALIZATION.md).
 
 ## Rubel’s question on entire functions bounded on a set and bounded away from zero off it
+
+The checked set is a sector with shrinking discs. [Toppila’s earlier example](https://www.acadsci.fi/mathematica/Vol08/vol08pp369-370.pdf#page=1) uses unit discs and a ray.
 
 The Lean module [`RubelBoundedEntire.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/RubelBoundedEntire.lean) proves that a closed set can have a bounded and a bounded-away transcendental entire function without one function that does both. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-bounded-entire/FORMALIZATION.md).
 

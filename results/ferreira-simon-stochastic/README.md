@@ -8,7 +8,9 @@ For the standard positive stable variable $`Z_\alpha`$ with Laplace transform $`
 
 decreases in the usual stochastic order. The proof constructs one coupling that is almost surely strictly decreasing for every pair of real parameters in the interval.
 
-This proves Remark 7(b) of Ferreira and Simon, [*Mittag-Leffler functions and convex ordering*, arXiv:2512.04940v1](https://arxiv.org/pdf/2512.04940), printed page 18. The same stochastic assertion was proposed earlier in Simon's 2014 paper, Remark 9; those formulations count as one conjecture.
+This proves Remark 7(b) of Ferreira and Simon, [*Mittag-Leffler functions and convex ordering*, arXiv:2512.04940v1](https://arxiv.org/pdf/2512.04940v1#page=18), printed page 18. The same stochastic assertion was proposed earlier in Simon's 2014 paper, Remark 9; those formulations count as one conjecture.
+
+**Later treatment.** The paper acquired a third author and a new title. [Castillo, Ferreira and Simon, version 2, Remark 3(b)](https://arxiv.org/pdf/2512.04940v2#page=10), now prove the stochastic ordering. Their gamma-subordinator representation uses the same arrival times as the coupling here.
 
 The construction uses the arrival times of a rate-one Poisson process. The normalized variable is the reciprocal of a sequence norm with exponent $`1/\alpha`$. The strict norm inequality gives the comparison for all parameters on one probability-one event. The proof also obtains the exponential and zero endpoint limits and the source's Mittag–Leffler bounds.
 
