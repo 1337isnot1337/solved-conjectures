@@ -37,7 +37,7 @@ A Claude session that took no part in the work read the whole [research version]
 
 It did not compare the statement with Janzer’s wording. The published text differs from the reviewed version only in link targets and in the typesetting of the interior operator.
 
-These are internal mathematical reviews by AI systems. The proofs have not been refereed or formalized.
+These are internal mathematical reviews by AI systems. The proofs have not been refereed. A [Lean formalization](FORMALIZATION.md) of both was added later.
 
 ## Computation
 

@@ -19286,7 +19286,17 @@ run_cmd do
     `BlowupThresholdAccumulationPoints.tendsto_blowupThreshold_H,
     `BlowupThresholdAccumulationPoints.exists_injective_seq_chromaticNumber_eq,
     `BlowupThresholdAccumulationPoints.H_chromaticNumber,
-    `BlowupThresholdAccumulationPoints.H_connected]
+    `BlowupThresholdAccumulationPoints.H_connected,
+    `CroftRotation.croft_counterexample,
+    `CroftRotation.exists_not_rotationProperty,
+    `CroftRotation.rotationProperty_ballHull,
+    `CroftRotation.ballHull_iff,
+    `CroftRotation.rotationProperty_segment,
+    `CroftRotation.rotationProperty_two_balls,
+    `CroftRotation.rotationProperty_closedBall,
+    `CroftRotation.rotationProperty_ellipsoid,
+    `CroftRotation.exists_rotationProperty,
+    `CroftRotation.RotationProperty.canRotate_of_isCompact]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

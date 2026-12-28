@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on Croft's rotation question
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize the [answer to Croft's question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/croft-rotation/FORMALIZATION.md) on rotating a body inside a convex set. They cover the counterexample in every dimension from three on and the positive result for hulls of balls centred on a line.
+
 ## 28 December 2026 — Lean proof on accumulation points of blowup thresholds
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [Conjecture 4.7 of Huang and Liu](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/blowup-threshold-accumulation-points/FORMALIZATION.md). For every integer m at least 2, the number (m-1)/m is an accumulation point of the blowup thresholds.
