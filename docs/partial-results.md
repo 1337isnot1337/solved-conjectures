@@ -307,6 +307,8 @@ These entries have later solutions, pending claims or earlier work that affects 
 
 ## Supplements and corrections
 
+- [Gao–Gu’s valuation formula fails on the proposed tail](../docs/research-results/gao-gu-tail-obstruction/README.md). Indices 7, 8 and 2055 rule out the proposed 2-adic valuation formula even after discarding indices below seven, for every positive parameter congruent to 93 modulo 32768.
+
 - [Two-set permutations, Erdős 197](../results/erdos-197-two-set-permutations/). A full Lean claim posted on 3 December predates this collection’s 12 December argument. The entry is unranked pending review.
 
 - [Signed sets with heterogeneous and biased labels](../results/borg-signed-set-strictness/). [thriller1982’s 10 December theorem](https://github.com/thriller1982/borg-signed-sets-chang-liu-liu-equality/blob/fac5524540503b24a46cf8ed17f02a3d74d998d4/PREPRINT.md#1-statement) proves the common-alphabet strictness criterion and classifies equality. The supplements treat coordinate-specific alphabets, biased labels and a restricted higher-intersection template.
