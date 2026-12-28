@@ -18860,7 +18860,14 @@ run_cmd do
     `ErdosReddyReciprocal.rate_half,
     `ErdosReddyReciprocal.error_exp_root_limit,
     `ErdosReddyReciprocal.error_lt_of_order_lt,
-    `ErdosReddyReciprocal.problem_ten_fails_without_signs]
+    `ErdosReddyReciprocal.problem_ten_fails_without_signs,
+    `CommonUncountableChromatic.exists_graph,
+    `CommonUncountableChromatic.problem_4_2,
+    `CommonUncountableChromatic.problem_4_3,
+    `CommonUncountableChromatic.exists_countryman_order,
+    `CommonUncountableChromatic.theorem_of_countryman,
+    `CommonUncountableChromatic.aronszajn_graph,
+    `CommonUncountableChromatic.sierpinski_graph]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

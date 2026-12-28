@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 613 ranked results:** ✅ 322 verified · 🟡🟢 75 partial · ⬜ 216 none
+**Lean proofs of the 613 ranked results:** ✅ 323 verified · 🟡🟢 75 partial · ⬜ 215 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -244,7 +244,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **250.** [Wood on the width of tree-partitions for given pathwidth](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-partitions-pathwidth/README.md) | ⬜ | **532.** [Simon's stable-infimum conjecture](results/simon-stable-infimum/) | ✅ |
 | **251.** [Larsson–Saha–Yokoo’s periodicity and Gurvich–Vyalyi’s semilinearity conjectures](results/planar-subtraction-games/) | ✅ | **533.** [Wang–Yang's Fuss–Narayana conjecture](results/wang-yang-fuss-narayana/) | ✅ |
 | **252.** [Hendrey–Wood on optimal tree-decompositions for maximum degree four](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/optimal-tree-decompositions-degree-four/README.md) | ✅ | **534.** [López Pouso–Segura's conjectures](results/lopez-pouso-segura-bessel/) | 🟡 |
-| **253.** [Soukup’s problems on common uncountably chromatic subgraphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/common-uncountable-chromatic-subgraphs/README.md) | ⬜ | **535.** [Ferreira–Simon's Wright log-concavity conjecture](results/ferreira-simon-wright/) | ✅ |
+| **253.** [Soukup’s problems on common uncountably chromatic subgraphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/common-uncountable-chromatic-subgraphs/README.md) | ✅ | **535.** [Ferreira–Simon's Wright log-concavity conjecture](results/ferreira-simon-wright/) | ✅ |
 | **254.** [Kim–Lew on Leray numbers of complexes with tolerance one](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tolerance-one-leray/README.md) | ⬜ | **536.** [Simon's Tricomi determinant conjecture](results/simon-tricomi-wronskian/) | ✅ |
 | **255.** [Polyanskii’s Banach-space no-dimensional Tverberg problems](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polyanskii-banach-tverberg/README.md) | ⬜ | **537.** [Ferreira–Simon's conjecture](results/ferreira-simon-beta-prime/) | ✅ |
 | **256.** [De Bernardi and coauthors on Banach spaces with packing and covering constant 2](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/separable-packing-constant/README.md) | ⬜ | **538.** [Csordas–Vishnyakova conjecture](results/csordas-vishnyakova/) | ✅ |
