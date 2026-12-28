@@ -18497,7 +18497,12 @@ run_cmd do
     `SmallClassUniversal.host_iff_exponential,
     `SmallClassUniversal.exists_class_without_hosts,
     `SmallClassUniversal.exists_class_without_weak_hosts,
-    `SmallClassUniversal.exponential_at_infinitely_many_radii_not_enough]
+    `SmallClassUniversal.exponential_at_infinitely_many_radii_not_enough,
+    `KrillMinorClass.exists_graphs,
+    `KrillMinorClass.exists_graph_no_epp,
+    `KrillMinorClass.krill_problem_1_20,
+    `KrillMinorClass.hasKappaEPP_of_card_lt,
+    `KrillMinorClass.exists_uncountable_hasKappaEPP]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

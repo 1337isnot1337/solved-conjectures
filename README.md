@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 599 ranked results:** ✅ 289 verified · 🟡🟢 73 partial · ⬜ 237 none
+**Lean proofs of the 599 ranked results:** ✅ 290 verified · 🟡🟢 73 partial · ⬜ 236 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -232,7 +232,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **238.** [Metsch’s conjecture on lines blocking the planes of PG(5,q)](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/metsch-plane-blockers/README.md) | ⬜ | **513.** [Steinerberger’s quantitative Feldheim-tail conjecture](results/steinerberger-feldheim-tail/) | ✅ |
 | **239.** [Erdős’s arbitrary-cardinal bipartization conjecture](results/erdos-arbitrary-cardinal-bipartization/) | ✅ | **514.** [Achour’s saturation conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/achour-saturation/README.md) | ✅ |
 | **240.** [Krill’s problems on trees and the κ-Erdős–Pósa property](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/krill-tree-erdos-posa/README.md) | ⬜ | **515.** [Mallik–Diwan–Kothari degree-count conjecture](results/mallik-diwan-kothari-degree-count/) | ✅ |
-| **241.** [Krill’s problem on minors and the κ-Erdős–Pósa property](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/krill-minor-class-erdos-posa/README.md) | ⬜ | **516.** [Chandran–Di Stefano–Haritha–Thomas–Tuite monophonic product conjecture](results/monophonic-product-nordhaus-gaddum/) | ✅ |
+| **241.** [Krill’s problem on minors and the κ-Erdős–Pósa property](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/krill-minor-class-erdos-posa/README.md) | ✅ | **516.** [Chandran–Di Stefano–Haritha–Thomas–Tuite monophonic product conjecture](results/monophonic-product-nordhaus-gaddum/) | ✅ |
 | **242.** [Wood on the width of tree-partitions for given pathwidth](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-partitions-pathwidth/README.md) | ⬜ | **517.** [Ferreira–Simon's stochastic-order conjecture](results/ferreira-simon-stochastic/) | ✅ |
 | **243.** [Larsson–Saha–Yokoo’s periodicity and Gurvich–Vyalyi’s semilinearity conjectures](results/planar-subtraction-games/) | ✅ | **518.** [Simon's stable-infimum conjecture](results/simon-stable-infimum/) | ✅ |
 | **244.** [Hendrey–Wood on optimal tree-decompositions for maximum degree four](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/optimal-tree-decompositions-degree-four/README.md) | ⬜ | **519.** [Wang–Yang's Fuss–Narayana conjecture](results/wang-yang-fuss-narayana/) | ✅ |

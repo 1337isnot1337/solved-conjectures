@@ -5319,6 +5319,10 @@ The Lean module [`SimplifiedDeBruijn.lean`](https://github.com/1337isnot1337/sol
 
 The Lean module [`SmallClassUniversal.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/SmallClassUniversal.lean) proves both written theorems, the corollary and the answer to Problem 35.3. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/small-class-universal/FORMALIZATION.md).
 
+## Krill’s problem on minors and the κ-Erdős–Pósa property
+
+The Lean module [`KrillMinorClass.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/KrillMinorClass.lean) proves the written theorem and its corollary for every infinite cardinal. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/krill-minor-class-erdos-posa/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite
