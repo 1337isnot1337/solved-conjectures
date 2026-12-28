@@ -10504,6 +10504,17 @@ modules=(
   Conjectures.NearestNeighbourProducts.Placement
   Conjectures.NearestNeighbourProducts.Positive
   Conjectures.NearestNeighbourProducts
+  Conjectures.ShatteredMatchings.Basic
+  Conjectures.ShatteredMatchings.Prob
+  Conjectures.ShatteredMatchings.Selection
+  Conjectures.ShatteredMatchings.Columns
+  Conjectures.ShatteredMatchings.Upper
+  Conjectures.ShatteredMatchings.Asymptotic
+  Conjectures.ShatteredMatchings.SliceColumns
+  Conjectures.ShatteredMatchings.SliceCross
+  Conjectures.ShatteredMatchings.SliceAsymptotic
+  Conjectures.ShatteredMatchings.Separable
+  Conjectures.ShatteredMatchings
   Conjectures.YangKappaDepth.Basic
   Conjectures.YangKappaDepth.Counterexample
   Conjectures.YangKappaDepth.Estimates

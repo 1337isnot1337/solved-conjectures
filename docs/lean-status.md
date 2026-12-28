@@ -554,6 +554,7 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 | Pilipczuk on weak diameter colorings of bounded treewidth graphs | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/treewidth-weak-diameter/FORMALIZATION.md) |
 | Erdős–Graham’s optimal power for harmonic overshoots | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-314-harmonic-overshoots/FORMALIZATION.md) |
 | Dvořák and coauthors on nearest-neighbour graphs in products | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/nearest-neighbour-product-structure/FORMALIZATION.md) |
+| Frankl–Pach’s shattered matchings in maximal intersecting families | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/shattered-matchings/FORMALIZATION.md) |
 | Guo–Kang–Zwaneveld on vertex-transitive Seymour orientations | Complete | [Scope](../results/transitive-spheres/FORMALIZATION.md) |
 | Hajnal’s singular ordinal threshold | Partial | Theorems 1 and 2. Independence is not formalized. [Scope](../results/hajnal-singular-cardinal-threshold/FORMALIZATION.md) |
 | Bollobás–Erdős on a fixed irrational parameter | Complete | [Scope](../results/bollobas-erdos-fixed-irrational/FORMALIZATION.md) |
