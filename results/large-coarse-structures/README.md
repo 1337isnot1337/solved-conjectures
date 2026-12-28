@@ -14,7 +14,7 @@ A *finitary coarse structure* on $`\omega`$ is a family of relations closed unde
 
 [Proof](PROOF.md) · [Review](REVIEW.md) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3527)
 
-**Lean status.** Not formalized.
+**Lean status:** full. The theorem is [proved in Lean](FORMALIZATION.md).
 
 ## How the proof works
 

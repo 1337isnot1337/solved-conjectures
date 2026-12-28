@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 617 ranked results:** ✅ 329 verified · 🟡🟢 75 partial · ⬜ 213 none
+**Lean proofs of the 617 ranked results:** ✅ 330 verified · 🟡🟢 75 partial · ⬜ 212 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -111,7 +111,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **117.** [Erdős–Hajnal–Szemerédi independence-ratio problem](results/erdos-hajnal-szemeredi-independence/) | 🟡 | **401.** [Erdős–Galvin–Hajnal’s rainbow-star girth problem](results/erdos-galvin-hajnal-rainbow-star-girth/) | ✅ |
 | **118.** [Erdős–Révész on partial coverage and escape in transient dimensions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-partial-cube-profiles/README.md) | ⬜ | **402.** [Erdős–Galvin–Hajnal’s continuum rainbow-star problem](results/erdos-galvin-hajnal-continuum-rainbow-star/) | ✅ |
 | **119.** [Ulam decompositions of triple systems](results/ulam-triple-decompositions/) | ✅ | **403.** [Erdős–Galvin–Hajnal’s half-overlap hypergraph problem](results/erdos-galvin-hajnal-half-overlap-hypergraphs/) | ✅ |
-| **120.** [Ulam decompositions of two odd-uniform hypergraphs](results/ulam-odd-decompositions/) | ✅ | **404.** [Banakh on large coarse structures](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/large-coarse-structures/README.md) | ⬜ |
+| **120.** [Ulam decompositions of two odd-uniform hypergraphs](results/ulam-odd-decompositions/) | ✅ | **404.** [Banakh on large coarse structures](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/large-coarse-structures/README.md) | ✅ |
 | **121.** [Chung–Erdős–Graham on common graph decompositions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/chung-erdos-graham-ulam-decompositions/README.md) | ⬜ | **405.** [Lambie-Hanson–Uhrik’s regressive Hajnal–Máté problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/regressive-hajnal-mate/README.md) | ⬜ |
 | **122.** [Bukh’s algebraically independent distance conjecture](results/bukh-independent-distances/) | ✅ | **406.** [Volkmann’s small Davenport conjecture (independent disproofs)](results/extraspecial-davenport/) | 🟡 |
 | **123.** [Pach–Raz–Solymosi’s rigidity conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pach-raz-solymosi-rigidity/README.md) | ✅ | **407.** [Beringer’s Conjecture B on subdivisions and paradoxical reference graphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/beringer-conjecture-b/README.md) | ✅ |

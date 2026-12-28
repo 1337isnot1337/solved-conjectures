@@ -5578,6 +5578,10 @@ The Lean module [`KrooNonconvexPolytopes.lean`](https://github.com/1337isnot1337
 
 The Lean module [`HadamardGapDeficiency.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/HadamardGapDeficiency.lean) proves both theorems, with a bound for the proximity functions that depends only on the gap ratio. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hadamard-gap-deficiency/FORMALIZATION.md).
 
+## Banakh on large coarse structures
+
+The Lean module [`LargeCoarseStructures.lean`](../lean/Conjectures/LargeCoarseStructures.lean) proves in ZFC that there are exactly 2^𝔠 pairwise non-asymorphic large finitary coarse structures on the natural numbers. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/large-coarse-structures/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

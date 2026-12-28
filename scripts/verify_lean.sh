@@ -10685,6 +10685,14 @@ modules=(
   Conjectures.HadamardGapDeficiency.Limit
   Conjectures.HadamardGapDeficiency.Period
   Conjectures.HadamardGapDeficiency
+  Conjectures.LargeCoarseStructures.Coarse
+  Conjectures.LargeCoarseStructures.Family
+  Conjectures.LargeCoarseStructures.Germs
+  Conjectures.LargeCoarseStructures.Orbits
+  Conjectures.LargeCoarseStructures.Scale
+  Conjectures.LargeCoarseStructures.Step
+  Conjectures.LargeCoarseStructures.Tower
+  Conjectures.LargeCoarseStructures
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
