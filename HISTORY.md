@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on shattered matchings
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the bounds for shattered matchings in maximal intersecting families](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/shattered-matchings/FORMALIZATION.md) and the results of both notes.
+
 ## 28 December 2026 — Lean proof on nearest-neighbour graphs in products
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the negative answers to Conjecture 28 and Open Problem 29](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/nearest-neighbour-product-structure/FORMALIZATION.md) in dimension three and higher.

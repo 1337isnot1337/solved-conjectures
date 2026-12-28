@@ -18654,7 +18654,20 @@ run_cmd do
     `NearestNeighbourProducts.conjecture28_iff,
     `NearestNeighbourProducts.not_openProblem29,
     `NearestNeighbourProducts.not_openProblem29_self,
-    `NearestNeighbourProducts.exists_nnGraph_not_isContained_general]
+    `NearestNeighbourProducts.exists_nnGraph_not_isContained_general,
+    `ShatteredMatchings.kstar_bounds,
+    `ShatteredMatchings.tendsto_kstar_div,
+    `ShatteredMatchings.kstar_two_isBigO,
+    `ShatteredMatchings.kSlice_bounds,
+    `ShatteredMatchings.kSlice_eventually_le,
+    `ShatteredMatchings.kSlice_eventually_le_improved,
+    `ShatteredMatchings.kSlice_two_bounds,
+    `ShatteredMatchings.div_four_le_kSlice_two,
+    `ShatteredMatchings.kSlice_two_two,
+    `ShatteredMatchings.sepNum_formula,
+    `ShatteredMatchings.repNum_formula,
+    `ShatteredMatchings.isGreatest_kstar,
+    `ShatteredMatchings.isGreatest_kSlice]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
