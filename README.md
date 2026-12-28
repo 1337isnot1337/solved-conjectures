@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 621 ranked results:** ✅ 330 verified · 🟡🟢 75 partial · ⬜ 216 none
+**Lean proofs of the 621 ranked results:** ✅ 330 verified · 🟡🟢 76 partial · ⬜ 215 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -126,7 +126,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **132.** [Ackelsberg–Richter’s Freiman theorem for density](results/ackelsberg-richter-density-freiman/) | 🟡 | **418.** [Dall’Ara–Dumitrescu’s higher-dimensional cube covering question](results/dallara-dumitrescu-cube-covering/) | ✅ |
 | **133.** [Yan–Peng’s sparse hypergraph conjecture](results/yan-peng-sparse-perfection/) | ✅ | **419.** [Gyárfás–Sárközy on equal matchings under condition A](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gyarfas-sarkozy-equal-matchings/README.md) | ✅ |
 | **134.** [Distel and coauthors on the logarithmic factor for blowups of fans](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/planar-fan-blowups/README.md) | ⬜ | **420.** [Zhang’s uncountable triple rainbow problem](results/zhang-uncountable-triple-rainbow/) | ✅ |
-| **135.** [Gishboliner–Huang–Liu on positive homomorphism thresholds](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/homomorphism-threshold-positivity/README.md) | ⬜ | **421.** [Banakh–Protasov on thin partitions for permutation groups](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/thin-partitions-on-omega/README.md) | ⬜ |
+| **135.** [Gishboliner–Huang–Liu on positive homomorphism thresholds](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/homomorphism-threshold-positivity/README.md) | ⬜ | **421.** [Banakh–Protasov on thin partitions for permutation groups](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/thin-partitions-on-omega/README.md) | 🟡 |
 | **136.** [Huang–Liu on an interval of blowup thresholds](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/blowup-threshold-interval/README.md) | ✅ | **422.** [Banakh–Protasov on closeness and metrizability](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/closeness-coarse-structures/README.md) | ✅ |
 | **137.** [Huang–Liu on accumulation points of blowup thresholds](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/blowup-threshold-accumulation-points/README.md) | ⬜ | **423.** [Braun–Bruegge’s minimum facet conjecture](results/braun-bruegge-minimum-facets/) | ✅ |
 | **138.** [Erdős–Szemerédi’s weak Δ-system question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-szemeredi-weak-delta-systems/README.md) | ✅ | **424.** [Abreu–Brondani–de Lima–Oliveira’s adjacency Nordhaus–Gaddum conjecture](results/abreu-brondani-adjacency-nordhaus-gaddum/) | ✅ |

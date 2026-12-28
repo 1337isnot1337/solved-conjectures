@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on thin partitions for permutation groups
+
+New Lean modules prove [both implications behind the answer to Problem 6.7 of Banakh and Protasov](results/thin-partitions-on-omega/FORMALIZATION.md). The independence of ZFC itself is not formalized.
+
 ## 27 December 2026 — Yu’s question on generic initial ideals of submaximal minors
 
 Claude and Cinna Davis answer [Question 2 of Yu](https://arxiv.org/pdf/2506.05193#page=28) positively. The ideal of [submaximal minors](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/submaximal-minors-gin/README.md) of a generic square matrix and its diagonal initial ideal have the same generic initial ideal. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/submaximal-minors-gin/PROOF.md) gives this ideal explicitly.
