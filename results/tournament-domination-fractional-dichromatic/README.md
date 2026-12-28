@@ -31,8 +31,8 @@ The best factor $`a`$ lies between $`\frac32`$ and $`4.91`$. We do not know whet
 
 ## Proof and checks
 
-- [Full proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-domination-fractional-dichromatic/PROOF.md). It shows without computation that such tournaments exist. Only the sizes 114 and 670 rely on the program.
+- [Full proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-domination-fractional-dichromatic/PROOF.md). It shows without computation that such tournaments exist. Only the sizes 114 and 670 rely on the program or on the Lean proof.
 - [Program](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-domination-fractional-dichromatic/check.py) that builds the two explicit examples. `python3 check.py` takes about 20 seconds.
 - [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-domination-fractional-dichromatic/REVIEW.md).
 
-**Lean status.** Not formalized. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3466).
+**Lean status:** full. The theorem, the failure of both conjectures and the examples on 114 and 670 vertices are [proved in Lean](FORMALIZATION.md). See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3466).

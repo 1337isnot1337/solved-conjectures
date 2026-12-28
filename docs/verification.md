@@ -5418,6 +5418,10 @@ The Lean module [`PermutationInvariantLowerDensity.lean`](https://github.com/133
 
 The Lean module [`CentralSetsHierarchy.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/CentralSetsHierarchy.lean) proves the implications and the three separations of both written proofs. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/central-sets-strict-hierarchy/FORMALIZATION.md).
 
+## Colinot–Newman on domination and the fractional dichromatic number of tournaments
+
+The Lean module [`TournamentDominationDichromatic.lean`](../lean/Conjectures/TournamentDominationDichromatic.lean) proves that both conjectures are false and that any bound a·χ + b needs a ≥ 3/2. The Lean kernel checks the property of squares modulo 19 and 67 that the two explicit examples need. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/tournament-domination-fractional-dichromatic/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 611 ranked results:** ✅ 296 verified · 🟡🟢 74 partial · ⬜ 241 none
+**Lean proofs of the 611 ranked results:** ✅ 297 verified · 🟡🟢 74 partial · ⬜ 240 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -80,7 +80,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **86.** [Wesolek and Caprace on simple sections of non-elementary groups](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-elementary-group-without-simple-sections/README.md) | ⬜ | **367.** [Bétermin’s FCC/BCC cold-spot conjecture](results/betermin-fcc-bcc-cold-spots/) | ✅ |
 | **87.** [Kulesza’s question on metric completions and dimension](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/metric-completions-ind/README.md) | ⬜ | **368.** [Blanco–Criado–Santos on cosimple zonotope containment](results/cosimple-zonotope-containment/) | ✅ |
 | **88.** [Fremlin’s question on liftings that respect coordinates](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/liftings-respect-coordinates/README.md) | ⬜ | **369.** [Chen’s parity-free exact-one-marker conjecture](results/chen-parity-free-exact-one-marker/) | ✅ |
-| **89.** [Fremlin’s question on invariant measures of homogeneous compact spaces](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/homogeneous-compact-two-invariant-measures/README.md) | ⬜ | **370.** [Colinot–Newman on domination and the fractional dichromatic number of tournaments](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-domination-fractional-dichromatic/README.md) | ⬜ |
+| **89.** [Fremlin’s question on invariant measures of homogeneous compact spaces](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/homogeneous-compact-two-invariant-measures/README.md) | ⬜ | **370.** [Colinot–Newman on domination and the fractional dichromatic number of tournaments](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-domination-fractional-dichromatic/README.md) | ✅ |
 | **90.** [Fremlin’s question on Hausdorff measures of the plane and the line](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hausdorff-measures-plane-line/README.md) | ⬜ | **371.** [Nguyen–Scott–Seymour on cyclic triangles on both sides of a vertex](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-triangles-both-sides/README.md) | ✅ |
 | **91.** [Fremlin’s question on permutation-invariant lower densities](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/permutation-invariant-lower-density/README.md) | ✅ | **372.** [Ramani’s optimal cost problem for graph-constrained port arrays](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ramani-port-cost/README.md) | 🟡 |
 | **92.** [Asymptotic degree conjecture for path-pairable graphs](results/path-pairable-degree/) | ✅ | **373.** [Dallard and coauthors on the independence degeneracy of fractionally tree-α-fragile classes](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-alpha-fragile-independence-degeneracy/README.md) | ⬜ |

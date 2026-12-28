@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on domination in tournaments
+
+A new Lean module proves [that Conjectures 4 and 5 of Colinot and Newman are false](results/tournament-domination-fractional-dichromatic/FORMALIZATION.md). It includes the explicit tournaments on 114 and 670 vertices.
+
 ## 28 December 2026 — Lean proof on the conclusions of the central sets theorem
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the strict hierarchy of the four conclusions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/central-sets-strict-hierarchy/FORMALIZATION.md) on the positive integers and the integers, in linear and polynomial versions.
