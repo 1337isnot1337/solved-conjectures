@@ -36,4 +36,4 @@ Nguyen's aim was to reduce polynomial χ-boundedness to χ-boundedness together 
 - [Full proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fractional-chi-boundedness/PROOF.md). It uses no computation.
 - [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fractional-chi-boundedness/REVIEW.md).
 
-**Lean status.** Not formalized. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3438).
+**Lean status:** full. Theorem 1, both corollaries and the answers to both questions are [formalized in Lean](FORMALIZATION.md). The Lean proof uses other graphs than the written proof and needs no topology. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3438).
