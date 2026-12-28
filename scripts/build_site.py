@@ -380,12 +380,20 @@ SOURCE_TITLES = {
     "HISTORY.md": "Research history",
     "docs/verification.md": "Verification and reproducible checks",
     "docs/lean-status.md": "Lean formalization status",
+    "docs/lean-status-partial.md": "Partial Lean formalizations",
     "docs/lean-status-written.md": "Written results without Lean formalization",
     "docs/formalization.md": "Lean formalization guide",
 }
-# Rows with Lean work live in the first page; `Not formalized` rows live in the second.
+# The pages that may hold a row of each status. The first one is preferred. A `Partial` row
+# in the table of complete proofs stays valid, so branches from before the split still build.
+# The public site also imports this path when testing the catalogue adapter.
 LEAN_STATUS_WRITTEN = "docs/lean-status-written.md"
-LEAN_STATUS_PAGES = ("docs/lean-status.md", LEAN_STATUS_WRITTEN)
+LEAN_STATUS_PAGES = ("docs/lean-status.md", "docs/lean-status-partial.md", LEAN_STATUS_WRITTEN)
+LEAN_STATUS_HOMES = {
+    "full": ("docs/lean-status.md",),
+    "partial": ("docs/lean-status-partial.md", "docs/lean-status.md"),
+    "none": (LEAN_STATUS_WRITTEN,),
+}
 STATUS_LABEL_SLUGS = {
     "Wood on the width of tree-partitions for given pathwidth": "tree-partitions-pathwidth",
     "Fremlin’s question on the range of a positive operator": "positive-operator-range-not-order-closed",
@@ -1538,6 +1546,7 @@ class Result:
     scope: str = "result"
     search: str = ""
     checked_scope: str = ""
+    status_page: str = ""
 
 
 class Builder:
@@ -1774,12 +1783,12 @@ class Builder:
                     status = "full" if text.startswith("Complete") else "partial" if text.startswith("Partial") else "none" if text == "Not formalized" else None
                     if status is None:
                         raise ValueError(f"Unknown authoritative Lean status: {label}: {text}")
-                    expected_page = LEAN_STATUS_WRITTEN if status == "none" else LEAN_STATUS_PAGES[0]
-                    if page != expected_page:
-                        raise ValueError(f"Move the {text!r} row for {slug} from {page} to {expected_page}")
+                    if page not in LEAN_STATUS_HOMES[status]:
+                        raise ValueError(f"Move the {text!r} row for {slug} from {page} to {LEAN_STATUS_HOMES[status][0]}")
                     if results[slug].status != status:
                         raise ValueError(f"Stale catalogue status for {slug}: {results[slug].status}; {page} says {status}. Reconcile the source indexes before publishing.")
                     results[slug].checked_scope = clean_text(plain(cells[2][-1]))
+                    results[slug].status_page = page
                     checked.add(slug)
         ranked = {slug for slug, result in results.items() if result.scope == "result"}
         # Unranked work with a Lean claim also needs an authoritative status.
@@ -2188,7 +2197,8 @@ class Builder:
                 "results/pomerance-sarkozy-fluctuations/PROCESS.md",
             }:
                 page_status = "partial"
-            status = f'<p class="article-meta"><span class="status" data-status="{page_status}">{STATUS_LABELS[page_status]}</span><a href="{self.url("docs/lean-status-written/" if result.status == "none" else "docs/lean-status/")}">Exact checked scope</a></p>'
+            scope_page = result.status_page or LEAN_STATUS_HOMES[result.status][0]
+            status = f'<p class="article-meta"><span class="status" data-status="{page_status}">{STATUS_LABELS[page_status]}</span><a href="{self.url(scope_page.removesuffix(".md") + "/")}">Exact checked scope</a></p>'
             if result.checked_scope:
                 status += f'<details class="scope-details"><summary>What Lean checks</summary><p>{escape(result.checked_scope)}</p></details>'
             note = SCOPE_NOTES.get(result.scope)

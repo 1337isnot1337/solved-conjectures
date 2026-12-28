@@ -1,5 +1,7 @@
 # Lean formalization of the counterexamples to Cameron's Problem 20
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3705) with Claude Opus 5.6.
+
 The [Lean source](../../lean/Conjectures/InverseCliques.lean) proves both parts of the theorem in the [written proof](PROOF.md), and the additional statement there about products. It uses no `sorry`, no custom axioms and no unproved hypotheses. The only axioms are `propext`, `Classical.choice` and `Quot.sound`. All names below are in the namespace `InverseCliques`.
 
 ## The question
