@@ -26,7 +26,7 @@ One reader wrote a separate program. It tested the size of the sets $`S_v`$, ine
 
 The text here differs from that version in two places. The line with authors and date is new, and the bound in the Theorem is part of the sentence instead of a separate formula.
 
-There is no Lean proof and no external refereeing.
+There is no external refereeing. A [Lean formalization](FORMALIZATION.md) was added later.
 
 ## Computation
 

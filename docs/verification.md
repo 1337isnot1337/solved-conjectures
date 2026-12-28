@@ -5820,6 +5820,10 @@ The Lean module [`UnavoidableEquationsJSets.lean`](https://github.com/1337isnot1
 
 The Lean module [`ListColourUniversal.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/ListColourUniversal.lean) proves that a universal graph exists exactly for lists of size at most 2. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/list-colour-universal/FORMALIZATION.md).
 
+## Dallard and coauthors on the independence degeneracy of fractionally tree-α-fragile classes
+
+The Lean module [`TreeAlphaFragileIndependenceDegeneracy.lean`](../lean/Conjectures/TreeAlphaFragileIndependenceDegeneracy.lean) proves the conjecture with an explicit bound, and the bounds for map graphs. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/tree-alpha-fragile-independence-degeneracy/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite
