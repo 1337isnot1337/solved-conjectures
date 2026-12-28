@@ -1,0 +1,41 @@
+{
+  "name": "Two incompatible bounds on transcendental entire functions",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "analysis"
+  ],
+  "goal": "Prove2MeRubelEntire.incompatible_bounds",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeRubelEntire",
+      "title": "Two incompatible bounds on transcendental entire functions — definitions",
+      "file": "Definitions/Def_Prove2MeRubelEntire.lean",
+      "natural_language_statement": "The exceptional set is the closed sector and the specified sequence of closed discs. Transcendental entire means holomorphic on the plane without a polynomial representation. The two bounds control the norm from above on the set and from below by a positive constant off it.",
+      "source": "Rubel, Hayman–Lingham Problem 2.54. Theorem and Section 1 of the proof. https://arxiv.org/pdf/1809.07200",
+      "tags": [
+        "analysis",
+        "entire-functions"
+      ],
+      "readback_sha256": "148bf7240cc740a82fed3dca84a4918ac55ef76671d10194cebb00890bd9e1ef",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "definitions-readback.md"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeRubelEntire.incompatible_bounds",
+      "title": "Two incompatible bounds on transcendental entire functions",
+      "file": "missions/rubel-bounded-entire/goal.lean",
+      "natural_language_statement": "Take the closed sector of angle π/2 about the negative real ray, together with the closed discs centered at 4ⁿ of radii exp(−4^(n²)) for n ≥ 1. This set is closed. Some transcendental entire function is bounded on it and some transcendental entire function is bounded away from zero outside it. Every entire function satisfying both restrictions is constant.\n\n[Original source](https://arxiv.org/pdf/1809.07200) · [Published result](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/rubel-bounded-entire/README.md) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/rubel-bounded-entire/PROOF.md) · [Source and scope](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/rubel-bounded-entire/REVIEW.md)",
+      "source": "Rubel, Hayman–Lingham Problem 2.54. Theorem and Section 1 of the proof. https://arxiv.org/pdf/1809.07200",
+      "tags": [
+        "analysis",
+        "entire-functions"
+      ],
+      "readback_sha256": "6592a7f3ebcca9c7f805a35de6a63e9adaa1400fc5917d254f7600b6d043bd25",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "goal-readback.md"
+    }
+  ],
+  "description": "description.md"
+}

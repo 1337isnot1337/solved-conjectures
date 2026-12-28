@@ -1,0 +1,46 @@
+{
+  "name": "All extremizers for expanded trees with shared minimum-degree neighbors",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "extremal-graph-theory",
+    "combinatorics"
+  ],
+  "goal": "Prove2MeSharedNeighbourTrees.extremizers",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeSharedNeighbourTrees",
+      "title": "All extremizers for expanded trees with shared minimum-degree neighbors — definitions",
+      "file": "Definitions/Def_Prove2MeSharedNeighbourTrees.lean",
+      "natural_language_statement": "Shared neighbors touch at least two minimum-degree vertices of A. Free families contain no injective expanded copy. For Family 1 the core graph starts with K(d,d) for d = k−1. Replace d/2 independent edges by paths through one new vertex. Family 2 uses two disjoint k-cliques. Off W the nonempty core trace must have no isolated vertex. Family 1 includes all r-sets meeting W. Family 2 excludes only sets missing the core whose two vertices in W form a nonedge of J.",
+      "source": "Hou and Wang, Problem 4.1(b) and Construction A. Classification theorem on the result page. https://arxiv.org/pdf/2610.15447v1#page=26",
+      "tags": [
+        "extremal-graph-theory",
+        "combinatorics",
+        "hypergraphs",
+        "tree-expansions"
+      ],
+      "readback_sha256": "58bea384b60b70407a9ad06dab5c6d47b0e0ce1baad82f7ee6d0acdb5743381b",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "definitions-readback.md"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeSharedNeighbourTrees.extremizers",
+      "title": "All extremizers for expanded trees with shared minimum-degree neighbors",
+      "file": "missions/hou-wang-shared-neighbors/goal.lean",
+      "natural_language_statement": "Fix r ≥ 4 and a bipartition of a tree whose smaller side A has odd minimum degree k ≥ 3. Suppose two degree-k vertices of A share a neighbor. Let b+2 be the minimum degree of such a neighbor, q = |A|−1 and c = binom(q,2)−⌊q(b−1)/2⌋ for b ≥ 1. For all sufficiently large orders the maximum r-uniform families avoiding the expansion are exactly Family 2 if b ≥ 1 and c < (k−1)/2, and exactly Family 1 otherwise.\n\n[Original source](https://arxiv.org/pdf/2610.15447v1#page=26) · [Published result](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/hou-wang-shared-neighbors/README.md) · [Proof 1](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/hou-wang-shared-neighbors/PROOF.md) · [Proof 2](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/hou-wang-shared-neighbors/PAIRS.md) · [Source and scope](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/hou-wang-shared-neighbors/AUDIT.md) · [Core construction](https://arxiv.org/pdf/2610.15447v1#page=3) · [Earlier bound](https://arxiv.org/pdf/2610.15447v1#page=6)",
+      "source": "Hou and Wang, Problem 4.1(b) and Construction A. Classification theorem on the result page. https://arxiv.org/pdf/2610.15447v1#page=26",
+      "tags": [
+        "extremal-graph-theory",
+        "combinatorics",
+        "hypergraphs",
+        "tree-expansions"
+      ],
+      "readback_sha256": "3488e34fb81831586aa2b9ac1c54db388510272092f9693835d191bbe6cb3f4f",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "goal-readback.md"
+    }
+  ],
+  "description": "description.md"
+}
