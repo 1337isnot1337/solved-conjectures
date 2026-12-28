@@ -1,5 +1,7 @@
 # Lean formalization of the adjacent gcd counterexample
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3719) with Claude Opus 5.6.
+
 The formalization proves the main theorem, the universal upper bound of Appendix A and the finite approximation and attainment results of Appendix B. No published theorem is assumed. The namespace is `ErdosAdjacentGcdPermutations`.
 
 ## Definitions

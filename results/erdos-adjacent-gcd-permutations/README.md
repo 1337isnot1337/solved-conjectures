@@ -27,6 +27,8 @@ Chengshuang Ji reported a universal upper bound of $`13/20`$ in 2011, <https://w
 
 The source comparison and checks are at <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-adjacent-gcd-permutations/REVIEW.md>. OpenAI Codex developed the constructions and bounds, wrote the proof and checked the arguments in separate reviews. There was no external refereeing.
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3719) with Claude Opus 5.6.
+
 **Lean status:** full. The main theorem and both appendices are [proved in Lean](FORMALIZATION.md). The theorem `exact_liminf` proves the statement of the [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-adjacent-gcd-liminf).
 
 <details>
