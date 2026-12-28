@@ -28,7 +28,7 @@ In the second proof the family of patterns is closed under translation and nonem
 | `PROOF.md` | `36428532c00f56bb365879fd0186aa8ebfe7a7b530a0e9669cfa4ea2ab362f4f` | One Codex reader and one Claude reader checked all four sections and compared the questions with the primary sources. |
 | `PATTERNS.md` | `d429adf701548ba36538ad79d2fc4becba0986dab5dbf8df88710094898d2c8c` | The first Codex reader and another Codex reader checked all four sections. The second used the realization theorem from the first proof as an input. |
 
-The readers used the finite unions theorem and the cited ultrafilter results. One reader had access to indexed text for the definition but limited direct access to the PDF. These were static internal readings. There is no Lean proof or external referee report.
+The readers used the finite unions theorem and the cited ultrafilter results. One reader had access to indexed text for the definition but limited direct access to the PDF. These were static internal readings. The theorems are [formalized in Lean](FORMALIZATION.md). There is no external referee report.
 
 ## Literature search
 

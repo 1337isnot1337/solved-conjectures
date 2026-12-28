@@ -2748,4 +2748,5 @@ import Conjectures.GriffithsRestrictedSums
 import Conjectures.CampbellPrimitiveUnivalent
 import Conjectures.PermutationInvariantLowerDensity
 import Conjectures.CentralSetsHierarchy
+import Conjectures.JSetsPrescribedDifferences
 import Conjectures.TournamentDominationDichromatic
