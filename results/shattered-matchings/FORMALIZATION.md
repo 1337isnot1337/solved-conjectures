@@ -1,5 +1,7 @@
 # Lean formalization of the shattered matchings results
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3683) with Claude Opus 5.6.
+
 The Lean development proves every numbered theorem, corollary and proposition of the [main proof](PROOF.md), the [note on sets of half the size](SLICE.md) and the [note on two counting questions](SEPARABLE.md). No published theorem is assumed. The statements are in [ShatteredMatchings.lean](../../lean/Conjectures/ShatteredMatchings.lean).
 
 ## Definitions
