@@ -19470,7 +19470,13 @@ run_cmd do
     `FractionalChiBoundedness.exists_graph,
     `FractionalChiBoundedness.exists_class_with_bounding_function,
     `FractionalChiBoundedness.Theorem1Graph.le_chif,
-    `FractionalChiBoundedness.exists_prime_two_mul_three_mul]
+    `FractionalChiBoundedness.exists_prime_two_mul_three_mul,
+    `JustInfiniteDenseNormalSubgroup.exists_hereditarilyJustInfinite_dense_normal,
+    `JustInfiniteDenseNormalSubgroup.exists_hereditarilyJustInfinite_dense_normal_core,
+    `JustInfiniteDenseNormalSubgroup.exists_hereditarilyJustInfinite_strong,
+    `JustInfiniteDenseNormalSubgroup.JustInfinite.exists_finite_dense,
+    `JustInfiniteDenseNormalSubgroup.JustInfinite.eq_bot_of_le_dense,
+    `JustInfiniteDenseNormalSubgroup.padicInt_example]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

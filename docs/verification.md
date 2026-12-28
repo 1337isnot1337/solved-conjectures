@@ -5840,6 +5840,10 @@ The Lean module [`TreeAlphaFragileIndependenceDegeneracy.lean`](../lean/Conjectu
 
 The Lean module [`ErdosStretchedExponentialFrequencies.lean`](../lean/Conjectures/ErdosStretchedExponentialFrequencies.lean) proves the Gaussian limit for every base above one and every positive exponent, with the variance normalization. The stronger 1962 counting problem remains separate. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-stretched-exponential-frequencies/FORMALIZATION.md).
 
+## Caprace and Monod on dense normal subgroups of just infinite groups
+
+The Lean module [`JustInfiniteDenseNormalSubgroup.lean`](../lean/Conjectures/JustInfiniteDenseNormalSubgroup.lean) constructs a hereditarily just infinite profinite group that is not virtually abelian and has a proper dense normal subgroup. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/just-infinite-dense-normal-subgroup/FORMALIZATION.md).
+
 ## Nguyen on fractional chromatic number and polynomial χ-boundedness
 
 The Lean module [`FractionalChiBoundedness.lean`](../lean/Conjectures/FractionalChiBoundedness.lean) proves the negative answers to both questions. The graphs are shift graphs with levels, and Ramsey’s theorem takes the place of the topological argument. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/fractional-chi-boundedness/FORMALIZATION.md).
