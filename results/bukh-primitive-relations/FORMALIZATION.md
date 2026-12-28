@@ -1,5 +1,7 @@
 # Lean formalization of quadratic growth from a primitive linear relation
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3749) with Claude Opus 5.6.
+
 The Lean development proves the theorem of the [written proof](PROOF.md), the dichotomy on the [landing page](README.md) and the sharp example given there. It has no unproved hypotheses. In particular the linear bound from Bukh's Theorem 3 is proved, not assumed.
 
 [Lean source](../../lean/Conjectures/BukhPrimitiveRelations.lean), with the proofs in the files [Attain](../../lean/Conjectures/BukhPrimitiveRelations/Attain.lean), [Cubics](../../lean/Conjectures/BukhPrimitiveRelations/Cubics.lean), [Seed](../../lean/Conjectures/BukhPrimitiveRelations/Seed.lean), [Tables](../../lean/Conjectures/BukhPrimitiveRelations/Tables.lean), [Lower](../../lean/Conjectures/BukhPrimitiveRelations/Lower.lean), [Upper](../../lean/Conjectures/BukhPrimitiveRelations/Upper.lean), [Main](../../lean/Conjectures/BukhPrimitiveRelations/Main.lean) and [Example](../../lean/Conjectures/BukhPrimitiveRelations/Example.lean). All names below are in the namespace `BukhPrimitiveRelations`.

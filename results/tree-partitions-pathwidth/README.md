@@ -24,4 +24,6 @@ A tree-partition sorts the vertices of a graph into bags that are arranged along
 - [Full proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-partitions-pathwidth/PROOF.md).
 - [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-partitions-pathwidth/REVIEW.md).
 
-**Lean status.** Not formalized. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3442).
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3748) with Claude Opus 5.6.
+
+**Lean status:** full. Both theorems are [proved in Lean](FORMALIZATION.md). See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3442).

@@ -10924,6 +10924,16 @@ modules=(
   Conjectures.SuitableSetExtensions.Example
   Conjectures.SuitableSetExtensions.Sparse
   Conjectures.SuitableSetExtensions
+  Conjectures.TreePartitionsPathwidth.Cells
+  Conjectures.TreePartitionsPathwidth.Cuts
+  Conjectures.TreePartitionsPathwidth.Defs
+  Conjectures.TreePartitionsPathwidth.Exact
+  Conjectures.TreePartitionsPathwidth.Filling
+  Conjectures.TreePartitionsPathwidth.Fold
+  Conjectures.TreePartitionsPathwidth.Lower
+  Conjectures.TreePartitionsPathwidth.Small
+  Conjectures.TreePartitionsPathwidth.Star
+  Conjectures.TreePartitionsPathwidth
   Conjectures.BukhPrimitiveRelations.Attain
   Conjectures.BukhPrimitiveRelations.Cubics
   Conjectures.BukhPrimitiveRelations.Example
