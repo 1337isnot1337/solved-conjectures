@@ -1,8 +1,8 @@
 # History
 
-## 28 December 2026 — Searles counterexamples in even dimensions
+## 28 December 2026 — Lean proof on the range of a positive operator
 
-Farzeen Ilyas Zargar’s [construction](results/searles-counterexample/EVEN.md) gives counterexamples to both Fibonacci bounds in every even dimension from eight onward. [Reviewed research submission](https://github.com/1337isnot1337/solved-conjectures/pull/3005).
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the negative answer to Problem 375Z](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/positive-operator-range-not-order-closed/FORMALIZATION.md) for the regular open algebra of the line, with Fremlin’s definition of the function space.
 
 ## 28 December 2026 — Lean proof on optimal tree-decompositions
 
@@ -11,6 +11,10 @@ Farzeen Ilyas Zargar’s [construction](results/searles-counterexample/EVEN.md) 
 ## 28 December 2026 — Lean proof on 1-cross intersecting set pair systems
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the bound with growth rate below e](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-cross-set-pairs/FORMALIZATION.md), including the existence of the limit.
+
+## 28 December 2026 — Searles counterexamples in even dimensions
+
+Farzeen Ilyas Zargar’s [construction](results/searles-counterexample/EVEN.md) gives counterexamples to both Fibonacci bounds in every even dimension from eight onward. [Reviewed research submission](https://github.com/1337isnot1337/solved-conjectures/pull/3005).
 
 ## 28 December 2026 — Lean proof on eliminating cycles in the torus
 
