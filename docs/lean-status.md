@@ -539,6 +539,7 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 | Krill’s problem on minors and the κ-Erdős–Pósa property | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/krill-minor-class-erdos-posa/FORMALIZATION.md) |
 | Balachandran and coauthors on intersecting families with distinct set sizes | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/distinct-size-fractional-families/FORMALIZATION.md) |
 | Partitions of polynomial J-sets | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polynomial-j-sets/FORMALIZATION.md) |
+| Ramani’s optimal cost problem for graph-constrained port arrays | Partial | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ramani-port-cost/FORMALIZATION.md) |
 | Guo–Kang–Zwaneveld on vertex-transitive Seymour orientations | Complete | [Scope](../results/transitive-spheres/FORMALIZATION.md) |
 | Hajnal’s singular ordinal threshold | Partial | Theorems 1 and 2. Independence is not formalized. [Scope](../results/hajnal-singular-cardinal-threshold/FORMALIZATION.md) |
 | Bollobás–Erdős on a fixed irrational parameter | Complete | [Scope](../results/bollobas-erdos-fixed-irrational/FORMALIZATION.md) |

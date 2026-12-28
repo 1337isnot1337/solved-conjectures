@@ -5362,6 +5362,10 @@ The Lean module [`DistinctSizeFractionalFamilies.lean`](https://github.com/1337i
 
 The Lean module [`PolynomialJSets.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/PolynomialJSets.lean) proves the theorems of both written proofs. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polynomial-j-sets/FORMALIZATION.md).
 
+## Ramani’s optimal cost problem for graph-constrained port arrays
+
+The Lean module [`RamaniPortCost.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/RamaniPortCost.lean) proves the statements for all row counts. The statements for large row counts of arbitrary graphs have the published partite decomposition theorem of Glock, Joos, Kim, Kühn and Osthus as an explicit hypothesis. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ramani-port-cost/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

@@ -18517,7 +18517,17 @@ run_cmd do
     `PolynomialJSets.uncountable_counterexample,
     `PolynomialJSets.exists_disjoint_subsets,
     `PolynomialJSets.exists_jp_cell,
-    `PolynomialJSets.exists_jp_meets_slices]
+    `PolynomialJSets.exists_jp_meets_slices,
+    `RamaniPortCost.portCost_eq_of_bipartite_core,
+    `RamaniPortCost.productCost_eq,
+    `RamaniPortCost.productCost_asymptotic,
+    `RamaniPortCost.portCost_eq_aux,
+    `RamaniPortCost.four_row_criterion,
+    `RamaniPortCost.exists_equitable_optimal,
+    `RamaniPortCost.crownOrder_isLeast,
+    `RamaniPortCost.portCost_eq_of_decompositionTheorem,
+    `RamaniPortCost.portCost_asymptotic,
+    `RamaniPortCost.maxCrownEdges_asymptotic]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
