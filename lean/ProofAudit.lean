@@ -18477,7 +18477,15 @@ run_cmd do
     `PetrovPairTripleSums.min_ratio_error,
     `PetrovPairTripleSums.uniform_growth,
     `PetrovPairTripleSums.strict_growth,
-    `PetrovPairTripleSums.limsup_min_ratio_le]
+    `PetrovPairTripleSums.limsup_min_ratio_le,
+    `HLSConsecutiveTriples.sliding_central,
+    `HLSConsecutiveTriples.sliding_colouring,
+    `HLSConsecutiveTriples.question_3_5,
+    `HLSConsecutiveTriples.ipr_central,
+    `HLSConsecutiveTriples.question_5_10,
+    `HLSConsecutiveTriples.conjecture_5_2,
+    `HLSConsecutiveTriples.conjecture_5_2_new_rows,
+    `HLSConsecutiveTriples.exists_enumeration]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

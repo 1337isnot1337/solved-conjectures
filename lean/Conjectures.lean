@@ -2737,3 +2737,4 @@ import Conjectures.SqucoChromaticNumber
 import Conjectures.AlonErdosHolzmanKrivelevich
 import Conjectures.RuzsaHigherSumsets
 import Conjectures.PetrovPairTripleSums
+import Conjectures.HLSConsecutiveTriples

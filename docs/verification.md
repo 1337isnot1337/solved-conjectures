@@ -5283,6 +5283,10 @@ The Lean module [`RuzsaHigherSumsets.lean`](https://github.com/1337isnot1337/sol
 
 The Lean module [`PetrovPairTripleSums.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/PetrovPairTripleSums.lean) imports four files that prove the written theorems, and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/petrov-pair-triple-sums/FORMALIZATION.md).
 
+## Hindman–Leader–Strauss on finite sums and image maximality
+
+The Lean module [`HLSConsecutiveTriples.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/HLSConsecutiveTriples.lean) proves the written results and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-leader-strauss-consecutive-triples/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 589 ranked results:** ✅ 286 verified · 🟡🟢 73 partial · ⬜ 230 none
+**Lean proofs of the 589 ranked results:** ✅ 287 verified · 🟡🟢 73 partial · ⬜ 229 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -51,7 +51,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **57.** [Queffélec’s question on normal continued fractions and low digit complexity](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/queffelec-continued-fraction-normal/README.md) | ⬜ | **327.** [Dospolova–Germanskov–Zaporozhets's conjecture](results/dospolova-germanskov-zaporozhets/) | 🟡 |
 | **58.** [Recurrent continued fraction patterns in integer multiples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/continued-fraction-patterns-multiples/README.md) | ⬜ | **328.** [Rivero's tail-equivalence conjecture](results/rivero-tail-equivalence/) | ✅ |
 | **59.** [Zhu’s vertex coloring game questions](results/zhu-coloring-game/) | ✅ | **329.** [McNamara–Steingrímsson’s interval rank-unimodality conjecture](results/mcnamara-steingrimsson-rank-unimodality/) | ✅ |
-| **60.** [Hindman–Leader–Strauss on finite sums and image maximality](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-leader-strauss-consecutive-triples/README.md) | ⬜ | **330.** [Pereira–Plosker's trumping conjecture at a boundary zero](results/pereira-plosker-trumping/) | 🟡 |
+| **60.** [Hindman–Leader–Strauss on finite sums and image maximality](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-leader-strauss-consecutive-triples/README.md) | ✅ | **330.** [Pereira–Plosker's trumping conjecture at a boundary zero](results/pereira-plosker-trumping/) | 🟡 |
 | **61.** [Ivan–Leader–Zamboni on monochromatic initial sums](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ivan-leader-zamboni-initial-sums/README.md) | ⬜ | **331.** [Johnson's conjecture](results/johnson-pfaffian/) | ✅ |
 | **62.** [Erdős’s nine-color critical graph conjecture](results/erdos-917-critical-graphs/) | ✅ | **332.** [Roos–Seiringer's conjecture](results/roos-seiringer-kernel/) | 🟢 |
 | **63.** [Erdős’s edge-deletion question at fixed dichromatic number](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-vertex-critical-orientations/README.md) | 🟡 | **333.** [Jeffries’s hypertournament conjecture](results/jeffries-hypertournaments/) | ✅ |
