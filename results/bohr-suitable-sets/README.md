@@ -11,6 +11,9 @@ A *suitable* set in a topological group is a discrete set $`S`$ such that $`S\cu
 
 - [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bohr-suitable-sets/proof.md), two pages.
 - [Sources, prior work and reviews](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bohr-suitable-sets/audit.md).
-- **Lean status:** full. The results are [proved in Lean](FORMALIZATION.md).
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3724) with Claude Opus 5.6.
+
+**Lean status:** full. The results are [proved in Lean](FORMALIZATION.md).
 
 Claude and Cinna Davis. Claude found the proof. The result is tracked in https://github.com/1337isnot1337/solved-conjectures/issues/3562 .

@@ -1,5 +1,7 @@
 # Lean formalization
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3724) with Claude Opus 5.6.
+
 The Lean files prove all theorems of the [written proof](proof.md): Theorem 1, Theorem 2, Corollary 1, Corollary 2 and the two lemmas. The negative answer to Problem 5.3 and the equivalence of Problem 1.2 with the continuum hypothesis are therefore formalized without assumptions. No published theorem appears as a hypothesis. The proofs use only the axioms `propext`, `Classical.choice` and `Quot.sound`.
 
 ## Definitions
@@ -63,4 +65,4 @@ The remarks in Section 4 of the paper on earlier results and on $`\sigma`$-compa
 - [The compact space](../../lean/Conjectures/BohrSuitableSets/Space.lean)
 - [Lemma 1 and Theorem 1](../../lean/Conjectures/BohrSuitableSets/Functions.lean)
 
-The files also use the basic facts on $`\omega_1`$ from [an earlier module](../../lean/Conjectures/EGHShelahGraphAvoidance.lean).
+The files also use the basic facts on $`\omega_1`$ from [an earlier module](../../lean/Conjectures/EGHShelahGraphAvoidance.lean), which [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed with Claude Opus 5.5 in [the Shelah-graph formalization](https://github.com/1337isnot1337/solved-conjectures/pull/2661).
