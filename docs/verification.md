@@ -5743,3 +5743,11 @@ python3 -O analyst/certify_G3_D_full_iv.py --part all --workers 4
 ```
 
 For the optional floating-point comparison, run `python3 -O results/bardakov-kozlovskaya-even-coefficients/analyst/verify_G3_empirical_corners.py` from the repository root.
+
+## Gao–Gu’s valuation formula fails on the proposed tail
+
+Read the [proof and review](../docs/research-results/gao-gu-tail-obstruction/README.md). From the repository root
+
+```sh
+python3 -I -B docs/research-results/gao-gu-tail-obstruction/verify_tail.py
+```
