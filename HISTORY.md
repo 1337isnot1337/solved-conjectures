@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof for Kroó’s irrational exponent problem
+
+New Lean modules answer [Problem 5 in Kroó’s survey](results/kroo-l-alpha-spheres/FORMALIZATION.md) on homogeneous approximation, for every real exponent between 0 and 1 and in every dimension.
+
 ## 28 December 2026 — Lean proof on radial limits of power series
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the theorem on prescribed radial limits with small coefficients](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/radial-limits-small-coefficients/FORMALIZATION.md) and its corollaries.

@@ -5478,6 +5478,10 @@ The Lean module [`FinchContinuousMaximum.lean`](https://github.com/1337isnot1337
 
 The Lean module [`RadialLimitsSmallCoefficients.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/RadialLimitsSmallCoefficients.lean) proves the theorem, both corollaries and that square summable coefficients are not enough. The remark on the whole sequence of partial sums is not formalized. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/radial-limits-small-coefficients/FORMALIZATION.md).
 
+## Kroó’s irrational exponent problem for homogeneous approximation
+
+The Lean module [`KrooLAlphaSpheres.lean`](../lean/Conjectures/KrooLAlphaSpheres.lean) proves that the uniform limits are exactly the continuous functions that vanish at the points with a zero coordinate, for every real exponent between 0 and 1. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/kroo-l-alpha-spheres/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

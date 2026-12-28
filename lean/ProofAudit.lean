@@ -18701,7 +18701,15 @@ run_cmd do
     `RadialLimitsSmallCoefficients.coefficient_growth,
     `RadialLimitsSmallCoefficients.lemma4,
     `RadialLimitsSmallCoefficients.lemma5,
-    `RadialLimitsSmallCoefficients.G_eq_log]
+    `RadialLimitsSmallCoefficients.G_eq_log,
+    `KrooLAlphaSpheres.commonZeros_lpSphere,
+    `KrooLAlphaSpheres.kroo_problem_five,
+    `KrooLAlphaSpheres.pullback_mem_limitClass,
+    `KrooLAlphaSpheres.mem_commonZeros_of_coord_eq_zero,
+    `KrooLAlphaSpheres.mem_limitClass_iff_of_isCompact,
+    `KrooLAlphaSpheres.mem_limitClass_lpSphere_iff,
+    `KrooLAlphaSpheres.eq_commonZeros_of_forall_iff,
+    `KrooLAlphaSpheres.commonZeros_lpSphere_two]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
