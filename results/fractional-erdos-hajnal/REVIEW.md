@@ -21,7 +21,7 @@ An OpenAI Codex session that took no part in the work read the whole [research v
 
 The same session then read the [proof page](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fractional-erdos-hajnal/PROOF.md) as Git blob `2fc6907142e247f4001357527bc2b7ea3e688c32`, which adds the version for complete bipartite graphs and the characterization of avoidable graphs. It passed that extension as well. At its suggestion, one sentence in the proof of Theorem 2 now says that $`H[Y]`$ has an acyclic *orientation*. That sentence was changed after the review. The construction and the three lemmas did not change. The other edits are the title lines and the attribution before Lemma 3, also suggested by the reviewer.
 
-These are internal mathematical reviews by AI systems. The proof has not been refereed or formalized.
+These are internal mathematical reviews by AI systems. The proof has not been refereed. A [partial Lean formalization](FORMALIZATION.md) was added later.
 
 ## Earlier work
 
