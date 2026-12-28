@@ -1,5 +1,7 @@
 # Lean formalization of the Pisot Cantor set counterexample
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3758) with Claude Opus 5.6.
+
 The written result is in [the proof](PROOF.md) with its companion notes [STATE.md](STATE.md), [ANGLES.md](ANGLES.md) and [CYCLES.md](CYCLES.md). It refutes [Bugeaud, Problem 10.61, p. 222](https://staff.dc.uba.ar/becher/aa/Bugeaud2012.pdf#page=240). The Lean development is in namespace `MendesFrancePisotCantor`:
 
 * [main module](../../lean/Conjectures/MendesFrancePisotCantor.lean)
@@ -13,7 +15,7 @@ The written result is in [the proof](PROOF.md) with its companion notes [STATE.m
 
 ## Definitions
 
-`CubicPisot`, `TwoDigit` and `UniformPowers` are copied verbatim from the definitions of the Prove2Me goal for this result.
+`CubicPisot`, `TwoDigit` and `UniformPowers` agree with the [mission definitions](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/prove2me/Definitions/Def_Prove2MePisotCantor.lean#L10-L21) up to spacing.
 
 * `CubicPisot α`: $`\alpha>1`$ is integral over $`\mathbb Z`$, its minimal polynomial over $`\mathbb Q`$ has degree 3, and every other complex root of that polynomial has modulus $`\lt 1`$.
 * `TwoDigit α x`: $`x=(\alpha-1)\sum_{i\ge0}e_i\alpha^{-(i+1)}`$ with $`e_i\in\{0,1\}`$.
@@ -27,7 +29,7 @@ G_n=\sum_{i\ge0}(wB^i\mathbf e)\,d_{n-i}+\sum_{i\ge1}s_i\,d_{n+i}
 
 is `Gobs α t r d n`. This is $`wZ_n+\sum_i s_id_{n+i}`$ for the bounded state $`Z_n=\sum_iB^i\mathbf e\,d_{n-i}`$. The point $`\xi=(\alpha-1)\sum_{i\ge1}(d_i+1/2)\alpha^{-i}`$ is `xiOf α d`.
 
-* `Ttr α t r i` is $`T_i=\mathop{\mathrm{Tr}}(\alpha^{1-i}-\alpha^{-i})`$. It is written as $`\alpha^{-j}+v_j/r^j`$ with $`v_j=\beta^j+\overline\beta^j`$. The lemma `traceInv_eq_re` identifies $`v_j/r^j`$ with $`2\,\mathrm{Re}\,\beta^{-j}`$. `Admissible.betaC_root` shows that this $`\beta`$ is a nonreal root of the cubic.
+* For $`i\ge1`$, `Ttr α t r i` is the [difference of two traces](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/MendesFrancePisotCantor/Angles.lean#L33-L43) $`T_i=\mathop{\mathrm{Tr}}(\alpha^{1-i})-\mathop{\mathrm{Tr}}(\alpha^{-i})`$. Each term has the form $`\mathop{\mathrm{Tr}}(\alpha^{-j})=\alpha^{-j}+v_j/r^j`$ with $`v_j=\beta^j+\overline\beta^j`$. The lemma `traceInv_eq_re` identifies $`v_j/r^j`$ with $`2\,\mathrm{Re}\,\beta^{-j}`$. `Admissible.betaC_root` shows that this $`\beta`$ is a nonreal root of the cubic.
 
 ## Theorems proved without hypotheses
 
@@ -76,7 +78,7 @@ theorem unbounded_bases_of
     (B : ℝ) : ∃ α x : ℝ, 2 < α ∧ B < α ∧ CubicPisot α ∧ TwoDigit α x ∧ UniformPowers α x
 ```
 
-The conclusion of `unbounded_bases_of` is the Prove2Me goal statement. The written proof supplies its hypothesis, for $`1-r_0`$ small, $`H`$ large and all large primes $`p`$, but this is not formalized.
+The conclusion of `unbounded_bases_of` matches the [mission goal](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/prove2me/missions/mendes-france-pisot-cantor/goal.lean#L5-L6). Lean assumes that for some admissible $`r_0,H`$ and arbitrarily large $`p`$, a choice of letters makes $`G_n`$ uniformly distributed modulo one. The written argument supplies this step for $`1-r_0`$ sufficiently small, $`H`$ sufficiently large and all sufficiently large primes $`p`$.
 
 ## Not covered
 

@@ -1,12 +1,16 @@
 # History
 
+## 28 December 2026 — Partial Lean proof on Pisot Cantor sets
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize the [arithmetic of the cubic bases and the reduction to one observable](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mendes-france-pisot-cantor/FORMALIZATION.md) in the counterexample to Mendès France's conjecture. The construction of the uniformly distributed sequence is not formalized.
+
+## 28 December 2026 — Lean proof on tilings by rotund and smooth balls
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize that [some rotund and smooth normed space is tiled by disjoint closed unit balls](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rotund-smooth-ball-tilings/FORMALIZATION.md). This answers Problem 6.5 of De Bernardi, Russo and Somaglia for normed spaces.
+
 ## 28 December 2026 — Eleven more Lean proofs of mission statements
 
 [Jayden](https://github.com/Jaaaayden) used Claude Opus 5.6 to prove [eleven statements](https://github.com/1337isnot1337/solved-conjectures/pull/3756). The proofs complete the ranked claims about aggregate power sums, finite coloring numbers, univalent series, interpolation lengths and one-sided random intervals. They also cover the two-oval example in odd degrees, two line-crossing inequalities and a fixed-time law for cube centres. The [verification record](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/README.md#reproduce-the-checks) links the source and reports the checks.
-
-## 28 December 2026 — Partial Lean proof on Pisot Cantor sets
-
-New Lean modules prove the [arithmetic of the cubic bases and the reduction to one observable](results/mendes-france-pisot-cantor/FORMALIZATION.md) in the counterexample to Mendès France's conjecture. The construction of the uniformly distributed sequence is not formalized.
 
 ## 28 December 2026 — Nine Lean proofs of mission statements
 
