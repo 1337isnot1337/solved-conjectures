@@ -4,6 +4,7 @@ These results have a Lean proof of part of the stated claim, or a proof that ass
 
 | Note | Status | Checked scope and remaining gap |
 | --- | --- | --- |
+| Chen–Liu–Qi–Yang on full stars with bounded matching number | Partial | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/full-star-matching/FORMALIZATION.md) |
 | Regular-simplex sphere covering conjecture | Partial | Strict improvements in every dimension at least five. Dimension four and stability remain. [Rank 21](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/mission-statements-20261226.md#rank-21). |
 | Alon–Pham’s all-density question for random sumsets | Partial | Uniform thresholds for each fixed length at least four. Growing lengths remain. [Rank 133](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/mission-statements-20261226.md#rank-133). |
 | Steinerberger’s small-average eigenfunction norm question | Partial | Optimal cumulative bounds on both spheres. Individual-mode estimates remain. [Rank 179](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/mission-statements-20261226.md#rank-179). |

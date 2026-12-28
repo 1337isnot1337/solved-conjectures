@@ -1,10 +1,12 @@
 # Lean formalization
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3712) with Claude Opus 5.6.
+
 The [Lean module](../../lean/Conjectures/CommonUncountableChromatic.lean) proves the Theorem of [PROOF.md](PROOF.md) in full, together with its Lemma and the answers to Problems 4.2 and 4.3. No published theorem is assumed. The existence of a Countryman line, which the written proof cites from Shelah, is proved in the module. All names below are in the namespace `CommonUncountableChromatic`.
 
 ## Definitions
 
-* `Omega1` is Mathlib's canonical well-ordered type of order type $`\omega_1`$. It and some basic facts about it come from the module [EGHShelahGraphAvoidance](../../lean/Conjectures/EGHShelahGraphAvoidance.lean).
+* `Omega1` is Mathlib's canonical well-ordered type of order type $`\omega_1`$. It and some basic facts about it come from the module [EGHShelahGraphAvoidance](../../lean/Conjectures/EGHShelahGraphAvoidance.lean), which [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed with Claude Opus 5.5 in [the Shelah-graph formalization](https://github.com/1337isnot1337/solved-conjectures/pull/2661).
 * `chromaticCardinal G` is the least cardinality of a set of colours that admits a proper colouring of `G`. Mathlib's own chromatic number does not distinguish infinite cardinals. `chromaticCardinal_le_aleph0_iff` shows that this number is countable if and only if there is a proper colouring by natural numbers.
 * `product G H` is the graph on pairs in which both coordinates have to be adjacent. The complement `Gᶜ` is Mathlib's.
 * `F ⊑ G` is Mathlib's `SimpleGraph.IsContained`. It says that there is an injective homomorphism from `F` to `G`, so `F` is isomorphic to a subgraph of `G`, which need not be induced. A common subgraph of `G` and `Gᶜ` is a graph `F` with `F ⊑ G` and `F ⊑ Gᶜ`.

@@ -164,6 +164,21 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 
 | Note | Status | Checked scope and remaining gap |
 | --- | --- | --- |
+| Soukup’s problems on common uncountably chromatic subgraphs | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/common-uncountable-chromatic-subgraphs/FORMALIZATION.md) |
+| Erdős–Reddy’s reciprocal approximation problem | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-reddy-reciprocal-approximation/FORMALIZATION.md) |
+| Yang’s depth conjecture for reciprocal sums | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/yang-kappa-depth/FORMALIZATION.md) |
+| Cameron’s question on inverses of cliques in Cayley graphs | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/inverse-cliques/FORMALIZATION.md) |
+| The last case of the Ulam–Zahorski interpolation problem | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ulam-zahorski-d1-d2/FORMALIZATION.md) |
+| Kroó’s logarithmic lower bound for symmetric convex polytopes | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kroo-lower-bound-corners/FORMALIZATION.md) |
+| Colinot–Newman on domination and the fractional dichromatic number of tournaments | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-domination-fractional-dichromatic/FORMALIZATION.md) |
+| Beringer’s Conjecture B on subdivisions and paradoxical reference graphs | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/beringer-conjecture-b/FORMALIZATION.md) |
+| Gishboliner–Huang–Liu on the homomorphism threshold of the gem | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/homomorphism-threshold-gem/FORMALIZATION.md) |
+| Gishboliner–Huang–Liu on homomorphism thresholds of complete tripartite graphs | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/homomorphism-threshold-k123/FORMALIZATION.md) |
+| Huang–Liu on an interval of blowup thresholds | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/blowup-threshold-interval/FORMALIZATION.md) |
+| Kalai’s generalized upper bound conjecture for Eulerian lattices | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/eulerian-lattice-upper-bound/FORMALIZATION.md) |
+| De Bernardi and coauthors on packing constants of sums with ℓ₁ | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/l1-sums-packing-constant/FORMALIZATION.md) |
+| Frankl–Katona on sharp size thresholds for intersecting shadows | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/intersecting-shadow-threshold/FORMALIZATION.md) |
+| Ortel–Schneider on radial limits of power series with bounded coefficients | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/radial-limits-small-coefficients/FORMALIZATION.md) |
 | Finch’s continuous convex maximization problem | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/finch-continuous-maximum/FORMALIZATION.md) |
 | Tyomkyn–Uzzell’s twin threshold in strong Turán stability | Complete | Sharp twin-free deficit through a linear error for every fixed forbidden clique size. [Rank 89](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/mission-statements-20261226.md#rank-89). |
 | Akbari–Ghandehari–Hadian–Mohammadian’s commuting-graph conjecture | Complete | Recognition for every finite field and all matrix sizes at least two. [Rank 105](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/mission-statements-20261226.md#rank-105). |
@@ -510,7 +525,6 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 | Frankl–Gehér–Sagdeev–Tóth’s strictly convex coloring conjecture | Complete | `FranklGeherSagdeevTothStrictConvexity.strict_convex_counterexample` proves the [counterexample](../results/frankl-geher-sagdeev-toth-strict-convexity/PROOF.md) in real five-space, with no assumed theorem. The two earlier positive notes are not covered. [Scope](../results/frankl-geher-sagdeev-toth-strict-convexity/FORMALIZATION.md) |
 | Plasma AI’s rainbow seven-cycle questions and exact odd-cycle thresholds | Complete | `RainbowSevenCycle` proves Questions 1–5 and the exact odd-cycle threshold unconditionally with no Szemerédi regularity lemma import: `scarce_walks_lemma` and `walk_to_cycle_cleaning` (Q5), `sharp_seven_cycle_density_curve` (Q1), `unified_linear_stability` and `threshold_*` (Q2–Q4), and `exact_odd_cycle_threshold` with full extremal characterization. [Scope](../results/rainbow-seven-cycle/FORMALIZATION.md) |
 | Hàn–Rödl–Szabó density Folkman conjecture | Complete | `DensityFolkman` proves `densityFolkman_main`, `han_rodl_szabo_conjecture1_disproof`, `uniformHitting_unconditional`, `erdosRogers_uniform`, `coloringLemma_unconditional` and `valiant_brebner_routing_lemma` unconditionally with no assumed theorem. The separate fixed-ratio and regular Bollobás–Erdős–Tuza supplements remain written. [Scope](../results/bollobas-erdos-tuza-maximum-sets/FORMALIZATION.md) |
-| Soukup’s problems on common uncountably chromatic subgraphs | Complete | [Scope](../results/common-uncountable-chromatic-subgraphs/FORMALIZATION.md) |
 
 The full verification receipts are collected in [Lean verification checkpoints, part 1](lean-checkpoints-1.md), [Lean verification checkpoints, part 2](lean-checkpoints-2.md).
 
