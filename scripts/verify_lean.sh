@@ -11274,6 +11274,16 @@ modules=(
   Conjectures.StabbingTrianglesFlats.Scales
   Conjectures.StabbingTrianglesFlats.Signs
   Conjectures.StabbingTrianglesFlats
+  Conjectures.InterleavingConvexCurves.Ackermann
+  Conjectures.InterleavingConvexCurves.Blocks
+  Conjectures.InterleavingConvexCurves.Cauchy
+  Conjectures.InterleavingConvexCurves.Curves
+  Conjectures.InterleavingConvexCurves.MomentCurve
+  Conjectures.InterleavingConvexCurves.SignLemma
+  Conjectures.InterleavingConvexCurves.Stabbing
+  Conjectures.InterleavingConvexCurves.Tverberg
+  Conjectures.InterleavingConvexCurves.WeakNets
+  Conjectures.InterleavingConvexCurves
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

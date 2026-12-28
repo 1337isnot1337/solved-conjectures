@@ -5872,6 +5872,10 @@ The Lean module [`AbelianMinimumCovers.lean`](../lean/Conjectures/AbelianMinimum
 
 The Lean module [`SubmaximalMinorsGin.lean`](../lean/Conjectures/SubmaximalMinorsGin.lean) proves the answer to Question 2, the explicit generic initial ideal and the strong Lefschetz property for submaximal minors. The list for all other sizes assumes Yu’s published results. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/submaximal-minors-gin/FORMALIZATION.md).
 
+## Alon and coauthors on interleaving points on convex curves
+
+The Lean module [`InterleavingConvexCurves.lean`](../lean/Conjectures/InterleavingConvexCurves.lean) proves that 13d+1 points are enough on every convex curve, the lower bound on the moment curve and both corollaries. The linear bound is due to Infinilux, who also has an earlier Lean proof of the theorem on blocks with the constant 32. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/interleaving-convex-curves/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

@@ -32,4 +32,4 @@ The constant 13 is not optimal. A later [research note](https://github.com/1337i
 - [Full proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/interleaving-convex-curves/PROOF.md).
 - [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/interleaving-convex-curves/REVIEW.md).
 
-**Lean status.** Not formalized. The proof is written and does not rely on computation. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3267).
+**Lean status:** full. All numbered results of our written proof are [formalized in Lean](FORMALIZATION.md), with the constant 13. Infinilux published an earlier [Lean proof](https://github.com/Infinilux/xiaoti-kuangzuo/blob/91cba26b4065aa9e30a14266a05f8ec37e453b7a/adjacent-math/alternating-tverberg/lean/Tverberg32.lean) of the theorem on blocks with the constant 32. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3267).

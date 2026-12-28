@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on interleaving points on convex curves
+
+New Lean modules prove [the later proof with the constant 13](results/interleaving-convex-curves/FORMALIZATION.md), the lower bound on the moment curve and the corollaries on weak nets and alternating Tverberg partitions. The linear bound was first proved by Infinilux, and the entry stays unranked.
+
 ## 28 December 2026 — Third catalogue review
 
 [Yan’s Theorem 1.1](https://www.researchgate.net/publication/418987456_The_exact_value_of_Grekos%27_S_function) states the exact value of Grekos’s typical order. The upload date precedes both project proofs. We removed the [asymptotic result](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/grekos-order-growth/README.md) and [the value at three](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/grekos-typical-order/README.md) from ranks 159 and 331 pending review. The separate deletion bounds and Lean proofs remain available. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/third-catalogue-review-20261228.md) records the other changes, including earlier results for Erdős 892 and 1011, later estimates for 301 and 609 and the source of the Lean arguments for 66 and 1035.
