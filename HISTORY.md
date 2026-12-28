@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on the first half of level Hilbert functions
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize that [level Hilbert functions of codimension at most three](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-first-half/FORMALIZATION.md) are flawless and that their first differences through the middle form an O-sequence, for every type and over every field.
+
 ## 28 December 2026 — Lean proof on universal graphs for list colouring
 
 New Lean modules prove that [the class of countable d-list-colourable graphs has a universal graph](results/list-colour-universal/FORMALIZATION.md) exactly for d at most 2. This answers a question of Huynh, Mohar, Šámal, Thomassen and Wood.
