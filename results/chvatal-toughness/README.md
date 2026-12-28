@@ -1,8 +1,8 @@
 # Chvátal’s toughness conjecture
 
-**Outside results.** [Chen, Folz and Shan](https://arxiv.org/abs/2612.22466v3) report a proof of Chvátal’s conjecture for general graphs with sufficiently high toughness. The results here give tests and sufficient conditions in specific constructions. They were developed before this claim.
+**Outside results.** [Chen, Folz and Shan](https://arxiv.org/abs/2612.22466v3) report a proof of Chvátal’s conjecture for general graphs with sufficiently high toughness. The results here give tests and sufficient conditions in specific constructions. The [first preprint](https://arxiv.org/abs/2612.22466v1) predates some [later project extensions](https://github.com/1337isnot1337/solved-conjectures/pull/2534).
 
-**Status:** Earlier partial result.
+**Status:** Project partial results.
 
 **Lean status:** none.
 

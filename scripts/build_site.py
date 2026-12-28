@@ -168,13 +168,13 @@ SCOPE_LABELS = {
     "partial": "Partial result on an open problem",
     "supplement": "Unranked supplement",
     "priority": "Unranked pending priority review",
-    "earlier": "Earlier partial result",
+    "earlier": "Partial result with related outside work",
 }
 SCOPE_NOTES = {
     "partial": "This entry is a partial result on an open problem. It does not claim a solution of the general conjecture.",
     "supplement": "Unranked supplement to a theorem established in the literature.",
     "priority": "Unranked pending review of an earlier public proof claim.",
-    "earlier": "Earlier partial result. See the result page for later work on the general question.",
+    "earlier": "This entry records a partial result. See the result page for outside work on the general question.",
 }
 
 
