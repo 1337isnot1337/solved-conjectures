@@ -472,6 +472,7 @@ STATUS_LABEL_SLUGS = {
     "Bukh’s matrix realization problem in every fixed degree": "symmetric-powers-fixed-degree",
     "Banerjee–Bringmann–Keith’s conjecture on nonnegative numerators": "bbk-nonnegative-numerators",
     "Hayman–Lingham 6.19 on univalent series with a boundary curve of positive area": "univalent-positive-area-boundary",
+    "Rubel’s light open criterion for functions homeomorphic to harmonic functions": "rubel-light-open-criterion",
     "Rubel’s question on ranges and bounded univalent perturbations": "rubel-range-univalent-perturbation",
     "Rubel’s question on entire functions bounded on a set and bounded away from zero off it": "rubel-bounded-entire",
     "White’s question on Volterra values of holomorphic operator functions": "volterra-values",

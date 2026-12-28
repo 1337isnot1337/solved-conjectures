@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Rubel’s light open criterion is not sufficient
+
+Claude and Cinna Davis answer [a question of L. A. Rubel](https://arxiv.org/pdf/1809.07200v2#page=67) in the problem list of Hayman and Lingham. In dimensions three and higher a function can be the first component of a light open mapping and [fail to become harmonic](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-light-open-criterion/README.md) under every homeomorphism, even locally. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-light-open-criterion/PROOF.md) gives an example with at most two preimages per point. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-light-open-criterion/REVIEW.md) lists the readings and the search for earlier answers.
+
 ## 27 December 2026 — Sums of periodic functions on abelian groups
 
 Claude and Cinna Davis answer [a question of B. Farkas and Sz. Révész](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/periodic-decomposition-abelian-groups/README.md) of 2013. On the plane a bounded continuous function that satisfies the difference equation for two periods need not be a sum of continuous periodic functions. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/periodic-decomposition-abelian-groups/PROOF.md) also finds all locally compact abelian groups that have the property, for two periods and for any number of periods.
