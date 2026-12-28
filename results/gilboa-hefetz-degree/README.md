@@ -14,4 +14,6 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 
 The [source record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gilboa-hefetz-degree/SOURCES.md) distinguishes this result from the earlier ternary construction and the palette questions. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gilboa-hefetz-degree/REVIEW.md) covers the written argument and a [Python check of the first example](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gilboa-hefetz-degree/check.py). The proof is independent of that calculation.
 
-[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3371) with Claude Sonnet 5.6. **Lean status:** full. The written results are [proved in Lean](FORMALIZATION.md).
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3371) with Claude Sonnet 5.6.
+
+**Lean status:** full. The written results are [proved in Lean](FORMALIZATION.md).
