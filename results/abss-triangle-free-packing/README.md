@@ -1,5 +1,7 @@
 # Allen–Böttcher–Skokan–Sudakov’s triangle-free packing question
 
+**Related work.** [Kang, Kim and Zhang, Theorem 1.3](https://arxiv.org/pdf/2612.33206#page=2), submitted 20 December, give a more general packing theorem for graphs whose neighborhoods have bounded fractional chromatic number. Taking $`r=2`$ recovers the order of the 12 December bound here because every neighborhood in a triangle-free graph is independent.
+
 **Yes, with a logarithmic gain at every order.** Let $`F,H`$ be graphs on $n$ vertices with respective maximum degrees $`D,d\ge1`$. If $F$ is triangle-free, it embeds in the complement of $H$ whenever
 
 ```math

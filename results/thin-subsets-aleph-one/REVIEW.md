@@ -1,5 +1,7 @@
 # Review of the proof
 
+**28 December comparison.** A [separate December argument by Infinilux](https://github.com/Infinilux/xiaoti-kuangzuo/blob/a4cbb1e03f41e2f576befcc6c93e6b2a329a2589/problems/thin-group-partitions/paper/ThinGroupSharpCH.md) gives an upper bound of $`2n-1`$ pieces in ZFC and shows sharpness under CH. Our negative answer to the proposed $`n`$-piece bound uses ZFC alone. These claims are compatible. We draw no priority conclusion from the same-day dates.
+
 27 December 2026. This record covers [PROOF.md](PROOF.md). All checks were internal to the project. There is no external referee report. A [Lean proof](FORMALIZATION.md) was added later.
 
 ## Who checked what

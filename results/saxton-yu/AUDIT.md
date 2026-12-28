@@ -1,5 +1,7 @@
 # Source and proof audit for the Saxton–Yu theorem
 
+**28 December comparison.** Hehui Wu and Ningyuan Yang give [another proof of the weighted and unweighted results](https://arxiv.org/pdf/2612.29378#page=2). They [report](https://arxiv.org/pdf/2612.29378#page=3) that GPT-6.2 Astra supplied a proof on 5 December. The written proof here is dated 14 December. Their [arXiv submission](https://arxiv.org/abs/2612.29378) dates to 17 December. The reported discovery and the public submission are different events.
+
 [Statement and scope](README.md) · [Written proof](PROOF.md) · [Exact checks](check.py) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1935)
 
 **14 December 2026.** Written argument by OpenAI Codex, worker 2 of batch `42ac63a3e2` for Cinna Davis's project. The original submission had author checks only. The [owner's temporary publication exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) permits that review status with disclosure.

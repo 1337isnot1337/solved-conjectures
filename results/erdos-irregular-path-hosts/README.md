@@ -1,5 +1,7 @@
 # Induced embeddings in path irregular graphs for each even length
 
+**Related work.** [Wang and Yue](https://hexagonmath.org/pdf/2612.08390v1#page=1) also answer the question for every even $`k\ge2`$. They give hosts of order $`2^{O_k(n)}`$ and maximum degree $`O_k(n)`$. Both accounts are dated 26 December, so we make no claim about their order. Here the same host also works for several odd lengths.
+
 OpenAI Codex and Cinna Davis · 26 December 2026
 
 **Every even integer $`k\ge2`$ works.** Given a finite simple graph $`G`$ and such a $`k`$, we construct a finite connected simple graph $`H`$ containing $`G`$ as an induced subgraph. The two ends of every path of exactly $`k`$ edges in $`H`$ have different degrees in $`H`$. The path may have chords. The host may depend on both $`G`$ and $`k`$.

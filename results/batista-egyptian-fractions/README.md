@@ -1,4 +1,6 @@
-# Batista's Egyptian fractions
+# Uniqueness of the maximizing triple in Batista’s problem
+
+**Related work.** The Omega Institute’s [10 September pull request](https://github.com/the-omega-institute/trureturing/pull/6765) contains a [Lean proof](https://github.com/the-omega-institute/trureturing/blob/c929024ff5cf3bc0625316f54fae1b0191b0815a/D5/S3/Arith/Congruence/EgyptianFiveFirstMaximum.lean#L629-L641) of Batista’s original congruence. For $`k\not\equiv1\pmod 5`$, no solution has a larger third denominator than the lexicographically first one. The [18 November argument](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/batista-egyptian-fractions/PROOF.md) adds **uniqueness**. It rules out a second triple tying that maximum. The earlier statement allows a tie.
 
 [Collection](../../README.md) · [Catalogue](../../CONTENTS.md) · [Verification](../../docs/verification.md) · [Lean status](../../docs/lean-status.md)
 

@@ -1,5 +1,7 @@
 # Athanasiadis–Chapoton’s polar preorder duality conjecture
 
+**Related work.** Alongside [Luo’s preprint](https://arxiv.org/abs/2609.28507), see [Principia Math In Progress, Problem 374964](https://github.com/PrincipiaMathOrg/math-solutions/blob/a1b33719539381f690f2658716ce496d796bd7c9/site-backup/mathdb-374964/mathdb-374964-solution.tex#L65-L80). Its treatment of ordinal sums in Conjecture 6.3 uses the same explicit gauge. The reversal statement in Conjecture 6.2 is distinct.
+
 **Proved.** A lattice-preserving transfer gives the same Ehrhart series for opposite polar preorder polytopes, with convex mutations and a finite numerator model.
 
 - [Lean formalization](FORMALIZATION.md)

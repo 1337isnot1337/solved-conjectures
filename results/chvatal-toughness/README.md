@@ -1,10 +1,12 @@
 # Chvátal’s toughness conjecture
 
-**Status:** Partial result on an open problem.
+**Outside results.** [Chen, Folz and Shan](https://arxiv.org/abs/2612.22466v3) report a proof of Chvátal’s conjecture for general graphs with sufficiently high toughness. The results here give tests and sufficient conditions in specific constructions. They were developed before this claim.
+
+**Status:** Earlier partial result.
 
 **Lean status:** none.
 
-**Unranked partial result; the conjecture remains open.** For the stated composition of rooted graphs, weighted cuts in the assembly graph exactly characterize toughness. Independently, Euler degrees constrained by terminal path covers exactly characterize Hamiltonicity. The criteria yield a local sufficient condition for non-Hamiltonian examples, but the proof does not produce examples of unbounded toughness.
+For the stated composition of rooted graphs, weighted cuts in the assembly graph exactly characterize toughness. Independently, Euler degrees constrained by terminal path covers exactly characterize Hamiltonicity. The criteria yield a local sufficient condition for non-Hamiltonian examples, but the proof does not produce examples of unbounded toughness.
 
 [Proof, prior-art receipt and scope](PROOF.md) · [Replay](check_port_substitution.py) · [Tracking issue #390](https://github.com/1337isnot1337/solved-conjectures/issues/390)
 
@@ -60,9 +62,9 @@ Written self-audit, 645 exact cut comparisons and 5,921 residual-degree comparis
 
 [Recursive complete-interface stitching](RECURSIVE-CLIQUE-SEPARATOR-SHORES.md) gives Hamiltonicity at toughness two for graphs of order at least three in the recursive class, at any finite decomposition depth. It uses the same cited chordal and induced-2K2-free inputs and does not assert such separators in arbitrary tough graphs.
 
-[Incomplete root interfaces](INCOMPLETE-MIXED-SHORE-INTERFACES.md): toughness 2+d suffices when each shore vertex misses at most d vertices of its own root boundary, with the stated local path-cover charge. The unrestricted conjecture remains open.
+[Incomplete root interfaces](INCOMPLETE-MIXED-SHORE-INTERFACES.md): toughness 2+d suffices when each shore vertex misses at most d vertices of its own root boundary, with the stated local path-cover charge.
 
-[Incomplete interfaces at every level](INCOMPLETE-INTERFACES-BRANCHING-RANK.md): for positive branching rank r, toughness 3d+3+(2d+1)(r−1) suffices in the stated recursive class. Depth alone imposes no penalty. The [internal review](ENDPOINT-TRANSFERS-AUDIT.md#review-and-order-restriction) covers these five endpoint and stitching arguments. The full conjecture remains open.
+[Incomplete interfaces at every level](INCOMPLETE-INTERFACES-BRANCHING-RANK.md): for positive branching rank r, toughness 3d+3+(2d+1)(r−1) suffices in the stated recursive class. Depth alone imposes no penalty. The [internal review](ENDPOINT-TRANSFERS-AUDIT.md#review-and-order-restriction) covers these five endpoint and stitching arguments.
 
 [Leaf sponsorship](LEAF-SUPPORTED-INCOMPLETE-INTERFACES.md) removes depth and branching-rank dependence under explicit conditions. [Nonclique sponsored separators](LEAF-SPONSORED-NONCLIQUE-SEPARATORS.md) also allow missing edges within the separator, with a matching-preserving closure and a branch-proportional missing-degree corollary. Written partial results only, not independently reviewed.
 

@@ -1,5 +1,7 @@
 # Sagan–Wilson’s plactic centralizer conjecture
 
+**Related work.** The November argument gives eventual stabilization. [Schubr’s 9 December paper](https://research.luminaryoddities.org/LO-2026-0488/v/1) gives the sharp general cutoff $`\max(1,r-1)`$ for a word with $`r`$ distinct letters.
+
 **Proved.** Proves eventual stability of all plactic centralizers of powers, with an alphabet-only cutoff independent of word length. The stable centralizer is the union of the centralizers over all positive powers.
 
 - [Complete proof](PROOF.md)

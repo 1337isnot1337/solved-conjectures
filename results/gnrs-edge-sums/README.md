@@ -1,12 +1,14 @@
 # Edge sums of graphs that become bounded-genus after one vertex deletion
 
+**Outside results.** [Andrew Kim](https://hexagonmath.org/pdf/2612.09501v2#page=2) reports a proof of the full GNRS conjecture. Kim credits GPT-6.3 Astra and cites the prescribed-height formulation, edge-sum result and constructions in this project. His [Lean proof record](https://github.com/akim330/gnrs/blob/2bb463a7ee2e48b2731ad334bca5ea28e739f700/README.md#L3-L7) is external. The result here treats a restricted graph class.
+
 [GNRS campaign, issue 2449](https://github.com/1337isnot1337/solved-conjectures/issues/2449) · [ProofAtlas 299](https://www.proofatlas.ai/open-problems/#problem-gnrs-conjecture) · 14 December 2026
 
 **Lean status:** none. Written partial theorem on GNRS.
 
 **Theorem.** Fix $`g\ge 0`$. Consider any finite tree of graph pieces. Each piece admits deletion of at most one vertex after which each component embeds on an orientable surface of genus at most $`g`$. Join the pieces by identifying vertices or edges, with optional deletion of joining edges. Every connected graph so obtained, with arbitrary positive edge lengths, has a shortest-path metric admitting an embedding into real $`L_1`$ with distortion bounded solely in terms of $`g`$. Equivalently the nonuniform fractional multicommodity flow-cut gap is bounded on this class.
 
-There is no bound on the number of pieces, their sizes or their treewidth. Different pieces can use different exceptional vertices. The result answers a case of the Lee–Sidiropoulos graph-sum question. GNRS for all proper minor-closed families remains open here. For example the argument does not handle an arbitrary number of exceptional vertices per piece bounded by a family parameter, or unrestricted clique sums.
+There is no bound on the number of pieces, their sizes or their treewidth. Different pieces can use different exceptional vertices. The result answers a case of the Lee–Sidiropoulos graph-sum question. The edge-sum theorem alone does not give GNRS for all proper minor-closed families. For example the argument does not handle an arbitrary number of exceptional vertices per piece bounded by a family parameter, or unrestricted clique sums.
 
 ## Argument
 

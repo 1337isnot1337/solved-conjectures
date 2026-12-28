@@ -1,5 +1,7 @@
 # The Tutte growth rate of regular graphs of large girth
 
+**Related work.** Bencs, Borbényi and Csikvári [submitted their paper](https://arxiv.org/abs/2612.19358) on 11 December. [Theorem 1.1](https://arxiv.org/pdf/2612.19358#page=4) covers $`q,w>0`$ and [Corollaries 1.4–1.5](https://arxiv.org/pdf/2612.19358#page=5) treat the connected-subgraph boundary. This overlaps the Tutte region $`x\ge1,\ y>1`$, since $`q=(x-1)(y-1)`$ and $`w=y-1`$. The [12 December project record](https://github.com/1337isnot1337/solved-conjectures/issues/1786#issuecomment-7657483454) and the [full Tutte result](https://github.com/1337isnot1337/solved-conjectures/issues/1786#issuecomment-7717091045) should be read with this overlap in mind. The latter also treats signed parameters and the coordinate axes, including the bridge condition. Submission times alone do not settle public priority.
+
 **Theorem.** Fix an integer $d\ge2$. Let $G$ range along any sequence of simple $d$-regular graphs of orders $n\to\infty$ with $o(n)$ cycles of length at most $L$ for every fixed $L$. For all fixed $x,y>0$ the limit
 
 ```math

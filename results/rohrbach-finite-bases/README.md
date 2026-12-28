@@ -1,5 +1,7 @@
 # The asymptotic range of finite additive 2-bases
 
+**Related work.** The [earlier Discovery Lab result](https://github.com/yukari-C-byte/restricted-additive-2-bases/blob/7e6d7095bf8c2e5163e844cbd27347dd651d3528/README.md) gives convergence under a restriction on the largest denomination and a lower bound in the ordinary case. The result here gives convergence in the **ordinary** case. [Moenius](https://github.com/doubleMcyber/erdos-791/blob/f7804398dc6cea3d546606fc0556192863b0ccbf/README.md#L51-L58) subsequently reported $`0.809210721082052<\beta<0.8299`$. Divide those endpoints by two to compare with the range constant below.
+
 **Estimate in [Erdős Problem 791](https://www.erdosproblems.com/791).** Let $`g(N)`$ be the minimum size of $`A\subseteq\{0,\ldots,N\}`$ such that $`A+A`$ contains every integer from zero through $`N`$. Let $`n(k)`$ be the largest $`N`$ for which $`k`$ nonnegative integers suffice. Repeated summands are allowed.
 
 Define the continuous constant
