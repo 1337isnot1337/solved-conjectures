@@ -19199,7 +19199,21 @@ run_cmd do
     `KrooRateSmoothBodies.rate_optimal,
     `KrooRateSmoothBodies.HasC2Boundary.hasC11Boundary,
     `KrooRateSmoothBodies.lipschitzOnWith_lipConst,
-    `KrooRateSmoothBodies.not_hasC11Boundary_square]
+    `KrooRateSmoothBodies.not_hasC11Boundary_square,
+    `KleeTricotFlats.atMostConjecture_iff,
+    `KleeTricotFlats.exists_counterexample,
+    `KleeTricotFlats.theorem_one_b,
+    `KleeTricotFlats.not_atMostConjecture_euclidean,
+    `KleeTricotFlats.not_atMostConjecture_banach,
+    `KleeTricotFlats.atMostConjecture_one,
+    `KleeTricotFlats.atMostConjecture_of_functionalDim_le,
+    `KleeTricotFlats.exists_tiling_bounded_tile,
+    `KleeTricotFlats.simplest_example,
+    `KleeTricotFlats.printed_version_trivial,
+    `KleeTricotFlats.hasOrderAtMost_iff_frontier,
+    `KleeTricotFlats.triangular_mem_lineFreeDims,
+    `KleeTricotFlats.isGreatest_lineFreeDims_one,
+    `KleeTricotFlats.codim_of_containsTranslate_disc_piece]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

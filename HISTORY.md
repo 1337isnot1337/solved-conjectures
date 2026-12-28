@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on flats in convex tilings
+
+New Lean modules decide the [“at most” version of the conjecture of Klee and Tricot](results/klee-tricot-flats/FORMALIZATION.md) on flats in countable convex tilings.
+
 ## 28 December 2026 — Lean proof on the rate of homogeneous approximation
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize the [rate O(1/n) on smooth convex bodies](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kroo-rate-smooth-bodies/FORMALIZATION.md) that Kroó asked for in Problem 2 of the 2023 survey.

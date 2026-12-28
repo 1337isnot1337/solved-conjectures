@@ -10957,6 +10957,10 @@ modules=(
   Conjectures.KrooRateSmoothBodies.Near
   Conjectures.KrooRateSmoothBodies.Sharp
   Conjectures.KrooRateSmoothBodies
+  Conjectures.KleeTricotFlats.Basic
+  Conjectures.KleeTricotFlats.Products
+  Conjectures.KleeTricotFlats.Smooth
+  Conjectures.KleeTricotFlats
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

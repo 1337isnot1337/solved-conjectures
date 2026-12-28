@@ -5752,6 +5752,10 @@ The Lean module [`PeriodicDecompositionSemigroups.lean`](https://github.com/1337
 
 The Lean module [`KrooRateSmoothBodies.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/KrooRateSmoothBodies.lean) proves the rate O(1/n) for the approximation of Lipschitz functions by two homogeneous polynomials on symmetric convex bodies with smooth boundary. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kroo-rate-smooth-bodies/FORMALIZATION.md).
 
+## Klee–Tricot’s conjecture on flats in convex tilings (“at most” version)
+
+The Lean module [`KleeTricotFlats.lean`](../lean/Conjectures/KleeTricotFlats.lean) proves that the “at most” version of the conjecture of Klee and Tricot holds exactly when the order is one or the space has few continuous linear functionals. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/klee-tricot-flats/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite
