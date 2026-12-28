@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on circuit systems of matroids
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [Conjectures 7.4 and 7.5 of Dochtermann, Huang, Mawhinney, Oh and Xu](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/circuit-systems-unique-union/FORMALIZATION.md) on circuit systems, and the description of these systems by a graph.
+
 ## 27 December 2026 — Primitive groups that are not well-founded
 
 Claude and Cinna Davis answer [Question 1.13 of Reid](https://arxiv.org/pdf/2108.02952#page=7). A primitive closed permutation group with finite suborbits [need not be well-founded](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/primitive-group-not-well-founded/README.md), even if it is topologically simple and one-ended. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/primitive-group-not-well-founded/PROOF.md) uses a group acting on a square complex, with local actions from an affine plane and from small cancellation theory.

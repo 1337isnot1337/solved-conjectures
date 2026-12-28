@@ -18922,7 +18922,14 @@ run_cmd do
     `ZakSelfEmbedding.selfPacks_of_card_le_ten,
     `ZakSelfEmbedding.isLeast_counterexample_order,
     `ZakSelfEmbedding.selfPacks_of_subcubic,
-    `ZakSelfEmbedding.selfPacks_iff_exists_hom]
+    `ZakSelfEmbedding.selfPacks_iff_exists_hom,
+    `CircuitSystemsUniqueUnion.card_indices_le_two,
+    `CircuitSystemsUniqueUnion.conjecture_7_5,
+    `CircuitSystemsUniqueUnion.existsUnique_uniqueUnion_eq,
+    `CircuitSystemsUniqueUnion.isCographic,
+    `CircuitSystemsUniqueUnion.isCographic_delete_coloops,
+    `CircuitSystemsUniqueUnion.question_7_6,
+    `CircuitSystemsUniqueUnion.not_injective_uniqueUnion_example]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
