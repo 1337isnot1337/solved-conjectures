@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on Holleben's skeleton questions
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize the [answers to Questions 8.1, 8.3 and 8.4 of Holleben](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/holleben-skeleton-questions/FORMALIZATION.md) on skeleta of simplicial complexes.
+
 ## 28 December 2026 — Lean proof on matrices and essential combinatorial richness
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize the [criteria for matrices that preserve essential combinatorial richness](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/essential-cr-matrix-preimages/FORMALIZATION.md) and answer Question 1.9 of Debnath in the negative.
