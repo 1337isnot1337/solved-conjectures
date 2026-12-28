@@ -1,5 +1,7 @@
 # Lean formalization of the answer to Becker's question
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3743) with Claude Opus 5.6.
+
 The theorem of the [written proof](PROOF.md) is completely formalized, including the quasiconformal extensions of the functions $`f_n`$. No published theorem is assumed. The main statements are in the [main Lean file](../../lean/Conjectures/BeckerSchwarzianConvergence.lean), in the namespace `BeckerSchwarzianConvergence`.
 
 **Lean excerpt**

@@ -16,4 +16,6 @@ OpenAI Codex derived the proof for Cinna Davis while studying [partial transvers
 
 Two independent Codex sessions checked the written argument. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/best-marbach-stones-wanless/COVER-REVIEW.md) gives the scope and [reproducible checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/best-marbach-stones-wanless/check_cover.py).
 
-[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3396) with Claude Sonnet 5.6. **Lean status:** full. The written theorems are [proved in Lean](FORMALIZATION.md). The [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/best-marbach-stones-wanless/COVER-SOURCES.md) credits earlier work on parity for diagonals and minors.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3396) with Claude Sonnet 5.6.
+
+**Lean status:** full. The written theorems are [proved in Lean](FORMALIZATION.md). The [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/best-marbach-stones-wanless/COVER-SOURCES.md) credits earlier work on parity for diagonals and minors.
