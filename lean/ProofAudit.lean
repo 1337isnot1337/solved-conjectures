@@ -19447,7 +19447,19 @@ run_cmd do
     `ErdosStretchedExponentialFrequencies.floor_cosine_sine_mean_square,
     `ErdosStretchedExponentialFrequencies.pair_bound,
     `ErdosStretchedExponentialFrequencies.dyadic_growth,
-    `ErdosStretchedExponentialFrequencies.signed_relations_littleO]
+    `ErdosStretchedExponentialFrequencies.signed_relations_littleO,
+    `FractionalChiBoundedness.theorem_1,
+    `FractionalChiBoundedness.corollary_2,
+    `FractionalChiBoundedness.exists_class_question1,
+    `FractionalChiBoundedness.not_question1,
+    `FractionalChiBoundedness.corollary_3,
+    `FractionalChiBoundedness.exists_class_question2,
+    `FractionalChiBoundedness.not_question2,
+    `FractionalChiBoundedness.not_question2_poly,
+    `FractionalChiBoundedness.exists_graph,
+    `FractionalChiBoundedness.exists_class_with_bounding_function,
+    `FractionalChiBoundedness.Theorem1Graph.le_chif,
+    `FractionalChiBoundedness.exists_prime_two_mul_three_mul]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

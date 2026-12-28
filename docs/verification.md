@@ -5840,6 +5840,10 @@ The Lean module [`TreeAlphaFragileIndependenceDegeneracy.lean`](../lean/Conjectu
 
 The Lean module [`ErdosStretchedExponentialFrequencies.lean`](../lean/Conjectures/ErdosStretchedExponentialFrequencies.lean) proves the Gaussian limit for every base above one and every positive exponent, with the variance normalization. The stronger 1962 counting problem remains separate. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-stretched-exponential-frequencies/FORMALIZATION.md).
 
+## Nguyen on fractional chromatic number and polynomial χ-boundedness
+
+The Lean module [`FractionalChiBoundedness.lean`](../lean/Conjectures/FractionalChiBoundedness.lean) proves the negative answers to both questions. The graphs are shift graphs with levels, and Ramsey’s theorem takes the place of the topological argument. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/fractional-chi-boundedness/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite
