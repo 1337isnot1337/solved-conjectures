@@ -1,5 +1,17 @@
 # History
 
+## 27 December 2026 — Primitive groups that are not well-founded
+
+Claude and Cinna Davis answer [Question 1.13 of Reid](https://arxiv.org/pdf/2108.02952#page=7). A primitive closed permutation group with finite suborbits [need not be well-founded](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/primitive-group-not-well-founded/README.md), even if it is topologically simple and one-ended. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/primitive-group-not-well-founded/PROOF.md) uses a group acting on a square complex, with local actions from an affine plane and from small cancellation theory.
+
+## 27 December 2026 — An infinite sticky subgroup that is not open
+
+Claude and Cinna Davis answer [Question 3 of Barnea, Ershov and Weigel](https://arxiv.org/pdf/0810.2060#page=16). A compact open subgroup of a compactly generated topologically simple group can have an infinite closed subgroup that is [respected by its whole abstract commensurator](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/sticky-subgroups-not-open/README.md) and is not open. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/sticky-subgroups-not-open/PROOF.md) uses almost automorphisms of a tree with infinitely many children at every vertex.
+
+## 27 December 2026 — A simple group whose inner automorphisms are not closed
+
+Claude and Cinna Davis answer [Problem 5.4 of Caprace and Monod](https://arxiv.org/pdf/1801.05187#page=3). There is a non-discrete, compactly generated, topologically simple locally compact group whose inner automorphisms [do not form a closed subgroup](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/inner-automorphisms-not-closed/README.md) of its automorphism group. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/inner-automorphisms-not-closed/PROOF.md) builds it from free pro-p groups, with tools from a preprint of Pezzullo on a neighbouring problem.
+
 ## 27 December 2026 — Holleben’s question on unexpected systems of parameters
 
 Claude and Cinna Davis answer [Question 7.2 of Holleben](https://arxiv.org/pdf/2510.10884#page=23) positively. [Acyclic complexes](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unexpected-parameters-acyclic/README.md) with an unexpected system of parameters exist exactly from dimension 2 on. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unexpected-parameters-acyclic/PROOF.md) also shows that the barycentric subdivision of every acyclic Cohen–Macaulay complex of dimension at least 6 has one.
