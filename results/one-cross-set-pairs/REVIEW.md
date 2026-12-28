@@ -27,7 +27,7 @@ The readings covered:
 - the position of the intervals, the convexity of $`g`$ and the count of scales in Section 4,
 - the product construction and the limit in Section 5.
 
-These are internal readings. There is no external referee report and no Lean proof.
+These are internal readings. There is no external referee report. A [Lean proof](FORMALIZATION.md) was added later.
 
 ## Finite check
 
