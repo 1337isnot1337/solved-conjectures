@@ -5434,6 +5434,10 @@ The Lean module [`JSetsPrescribedDifferences.lean`](https://github.com/1337isnot
 
 The Lean module [`EvenPathPackings.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/EvenPathPackings.lean) proves the counterexamples for k ≥ 6, the conjecture for k ≤ 4 and the negative answer on trees. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/even-path-packings/FORMALIZATION.md).
 
+## Alon’s question on eliminating cycles in the torus
+
+The Lean module [`AlonTorusSpine.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/AlonTorusSpine.lean) proves the lower bound, the exact order and Alon’s upper bound for every side at least 3. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-torus-spine/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

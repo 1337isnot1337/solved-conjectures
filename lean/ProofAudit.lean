@@ -18581,7 +18581,19 @@ run_cmd do
     `EvenPathPackings.exists_maximalPacking,
     `EvenPathPackings.pathGraph_treePackingStatement_false,
     `EvenPathPackings.tree_question_negative,
-    `EvenPathPackings.degenerateLE_iff_induced]
+    `EvenPathPackings.degenerateLE_iff_induced,
+    `AlonTorusSpine.theorem_one,
+    `AlonTorusSpine.theorem_one_large_side,
+    `AlonTorusSpine.corollary_two_lower,
+    `AlonTorusSpine.corollary_two_order,
+    `AlonTorusSpine.spineNumber_upper,
+    `AlonTorusSpine.exceeds_every_constant,
+    `AlonTorusSpine.alon_question,
+    `AlonTorusSpine.pow_le_spineNumber,
+    `AlonTorusSpine.isoperimetry,
+    `AlonTorusSpine.isNontrivial_iff_forall,
+    `AlonTorusSpine.exists_minimal_spine,
+    `AlonTorusSpine.exists_nontrivial_cycle]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

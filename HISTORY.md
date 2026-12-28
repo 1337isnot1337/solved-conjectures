@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on eliminating cycles in the torus
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the logarithmic lower bound for vertex spines and the exact order](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-torus-spine/FORMALIZATION.md), with Alon’s upper bound for every side.
+
 ## 28 December 2026 — Lean proof on packings of even paths
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the counterexamples for k ≥ 6 and the conjecture for k ≤ 4](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/even-path-packings/FORMALIZATION.md), including the case k = 1.
