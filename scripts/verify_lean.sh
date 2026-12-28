@@ -10481,6 +10481,21 @@ modules=(
   Conjectures.PositiveOperatorRange.RegularOpen
   Conjectures.PositiveOperatorRange
   Conjectures.TreewidthWeakDiameter
+  Conjectures.HarmonicOvershoots.Wronskian
+  Conjectures.HarmonicOvershoots.Transcendence
+  Conjectures.HarmonicOvershoots.Selection
+  Conjectures.HarmonicOvershoots.Jets
+  Conjectures.HarmonicOvershoots.Siegel
+  Conjectures.HarmonicOvershoots.Rank
+  Conjectures.HarmonicOvershoots.Core
+  Conjectures.HarmonicOvershoots.Box
+  Conjectures.HarmonicOvershoots.Product
+  Conjectures.HarmonicOvershoots.Obstruction
+  Conjectures.HarmonicOvershoots.Harmonic
+  Conjectures.HarmonicOvershoots.EulerFraction
+  Conjectures.HarmonicOvershoots.EulerExpansion
+  Conjectures.HarmonicOvershoots.Logarithmic
+  Conjectures.HarmonicOvershoots
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

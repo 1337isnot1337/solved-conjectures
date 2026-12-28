@@ -18632,7 +18632,18 @@ run_cmd do
     `TreewidthWeakDiameter.lower_bound,
     `TreewidthWeakDiameter.optimalBound_bounds,
     `TreewidthWeakDiameter.weighted_cover,
-    `TreewidthWeakDiameter.treewidth_le_iff]
+    `TreewidthWeakDiameter.treewidth_le_iff,
+    `HarmonicOvershoots.erdos_graham_power_bound,
+    `HarmonicOvershoots.logarithmic_bound,
+    `HarmonicOvershoots.tendsto_rpow_mul_blockDist,
+    `HarmonicOvershoots.tendsto_rpow_mul_overshoot,
+    `HarmonicOvershoots.tendsto_log_mul_blockDist,
+    `HarmonicOvershoots.exists_blockDist_eq,
+    `HarmonicOvershoots.box_theorem,
+    `HarmonicOvershoots.product_theorem,
+    `HarmonicOvershoots.no_second_term,
+    `HarmonicOvershoots.transcendental_exp_one,
+    `HarmonicOvershoots.eventually_forall_lt_abs]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

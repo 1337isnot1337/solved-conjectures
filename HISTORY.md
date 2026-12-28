@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on harmonic overshoots
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the power bound conjectured by Erdős and Graham](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-314-harmonic-overshoots/FORMALIZATION.md), its logarithmic strengthening and the subspace estimate behind them. The formalization also proves the transcendence of e.
+
 ## 28 December 2026 — Lean proof on weak diameter colorings
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the quadratic weak diameter bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/treewidth-weak-diameter/FORMALIZATION.md) for graphs of bounded treewidth, with the versions for dominated bags and weighted graphs.
