@@ -23,7 +23,7 @@ Claude wrote the proof. An OpenAI Codex session and a second Claude session that
 
 The text here differs from that version in two places. The line with authors and date is new, and the proof of Lemma 2 writes "dist" with another TeX command so that GitHub renders it. The argument is unchanged. The readers did not check the remark on all χ-bounding functions in Section 5.
 
-There is no Lean proof and no external refereeing.
+There is no external refereeing. A [Lean proof](FORMALIZATION.md) with a different construction was added later.
 
 ## Numerical tests
 

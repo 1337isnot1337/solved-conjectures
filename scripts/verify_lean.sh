@@ -11208,6 +11208,17 @@ modules=(
   Conjectures.UnexpectedParametersAcyclic.TheoremThree
   Conjectures.UnexpectedParametersAcyclic.TheoremTwo
   Conjectures.UnexpectedParametersAcyclic
+  Conjectures.FractionalChiBoundedness.Basic
+  Conjectures.FractionalChiBoundedness.Graded
+  Conjectures.FractionalChiBoundedness.Primes
+  Conjectures.FractionalChiBoundedness.Shift
+  Conjectures.FractionalChiBoundedness
+  Conjectures.JustInfiniteDenseNormalSubgroup.Count
+  Conjectures.JustInfiniteDenseNormalSubgroup.Layers
+  Conjectures.JustInfiniteDenseNormalSubgroup.Limit
+  Conjectures.JustInfiniteDenseNormalSubgroup.Monomial
+  Conjectures.JustInfiniteDenseNormalSubgroup.Step
+  Conjectures.JustInfiniteDenseNormalSubgroup
   Conjectures.IntersectingFamilyDegree.Deficit
   Conjectures.IntersectingFamilyDegree.Examples
   Conjectures.IntersectingFamilyDegree.ExceptionCounts

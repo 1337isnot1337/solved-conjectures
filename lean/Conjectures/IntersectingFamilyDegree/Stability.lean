@@ -558,7 +558,7 @@ theorem stability (c : ℕ) {ε : ℝ} (hε : 0 < ε) : ∃ k₀ : ℕ, ∀ {α 
       obtain ⟨z, -, hz⟩ := exists_max_image univ (exc F k) hne
       have hd := hdef (by omega) (by omega) hnc hce
       obtain ⟨T', hT'⟩ : ∃ T' : Finset α, ∀ j, j ∈ T' ↔
-          (Fintype.card α - 2).choose (k - 2) < degree F j := 
+          (Fintype.card α - 2).choose (k - 2) < degree F j :=
         ⟨univ.filter fun j => (Fintype.card α - 2).choose (k - 2) < degree F j, fun j => by simp⟩
       have hTT : T ⊆ T' := fun j hj => (hT' j).2 (hce.large j hj)
       have hTk : k ≤ #T' := by

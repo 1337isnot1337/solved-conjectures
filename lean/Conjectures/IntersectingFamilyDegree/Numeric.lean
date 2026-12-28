@@ -111,7 +111,7 @@ lemma two_pow_le_choose (w r : ℕ) (h : r ≤ w) : 2 ^ r ≤ (w + r).choose w :
     rw [Nat.choose_symm_add] at h1
     rw [Nat.choose_symm_add, ← add_assoc]
     have h3 : 2 * (r + 1) ≤ w + r + 1 := by omega
-    
+
     have h4 : 2 * (r + 1) * (w + r).choose r ≤ (w + r + 1).choose (r + 1) * (r + 1) := by
       rw [← h2]; exact Nat.mul_le_mul_right _ h3
     rw [pow_succ]
