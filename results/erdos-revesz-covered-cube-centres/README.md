@@ -42,8 +42,8 @@ Their 1991 Theorem 1* gives the logarithmic radius exponent for balls and hence 
 * The review checks the tie rules and the record times, and gives a second route to the distributional laws using elementary estimates. <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-covered-cube-centres/REVIEW.md>
 * A companion proof treats coverage by a prescribed deadline and the largest cube covered within a time window. <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-covered-cube-centres/DEADLINE.md>
 
-OpenAI Codex developed the written arguments and checked them in separate review passes. These results have no Lean verification or external referee report.
-**Lean status:** none. The written proofs have separate formalization goals. Each theorem is a statement with a proof placeholder. The shared Lean package does not cover these statements. An [external Lean proof](#external-lean-proof-of-a-mission-statement) of the joint limit law at a fixed time is recorded below.
+OpenAI Codex developed the written arguments and checked them in separate review passes. There is no external referee report.
+**Lean status:** none. The escape rate, record times and cost of covering by a deadline still rely on written proofs. A separate Lean proof gives the joint limit law at a fixed time for a uniformly selected centre. [Fixed-time law](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-covered-cube-centres/README.md#external-lean-proof-of-a-mission-statement)
 
 [erdos-revesz-cube-centres-records](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-revesz-cube-centres-records) · [erdos-revesz-cube-deadlines](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-revesz-cube-deadlines)
 

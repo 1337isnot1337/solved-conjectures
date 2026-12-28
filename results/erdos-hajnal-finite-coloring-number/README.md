@@ -32,12 +32,12 @@ The proof also gives an order witnessing $`2k-2`$ directly. Put all shared verti
 
 The countable graph and the use of overlapping copies come from Erdős and Hajnal, Lemmas 10.4–10.5, <https://users.renyi.hu/~p_erdos/1966-07.pdf#page=26> and <https://users.renyi.hu/~p_erdos/1966-07.pdf#page=28>. Sections 4–5 give the edges and verify the orders. The set-theoretic input is Magidor and Shelah’s §1, Theorem 4, <https://shelah.logic.at/files/95399/204.pdf#page=5> and <https://shelah.logic.at/files/95399/204.pdf#page=6>. Their Corollary 5 and proof of Theorem 1 use products and pressing down. S. Shelah’s Theorem 3.10 gives a general precedent for the ordering of smaller families, <https://shelah.logic.at/files/95824/161.pdf#page=22> and <https://shelah.logic.at/files/95824/161.pdf#page=23>.
 
-OpenAI Codex wrote the proof and the comparison with earlier work. Separate OpenAI Codex readings checked the underlying construction and source statements. This is a written proof without Lean verification or external refereeing. The source comparison makes no priority claim.
+OpenAI Codex wrote the proof and the comparison with earlier work. Separate OpenAI Codex readings checked the underlying construction and source statements. The reviews concern the written proof. There is no external referee report. The source comparison makes no priority claim.
 
 - Proof · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-finite-coloring-number/PROOF.md>
 - Source comparison and mathematical checks · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-finite-coloring-number/REVIEW.md>
 
-**Lean status:** none. The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-hajnal-finite-coloring-number) is a statement with a proof placeholder. The result has a written proof only. The shared Lean package does not cover this result. An [external Lean proof](#external-lean-proof-of-the-mission-goal) that graphs attaining $`2k-2`$ exist is recorded below. It does not cover the universal upper bound.
+**Lean status:** full. For every finite k ≥ 2 the construction attains coloring number 2k − 2, bounds smaller subgraphs by k and attains k on a finite induced subgraph. The universal upper bound is a separate theorem of Erdős and Hajnal. [Proof and scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-finite-coloring-number/README.md#external-lean-proof-of-the-mission-goal)
 
 <details>
 <summary>Citation</summary>

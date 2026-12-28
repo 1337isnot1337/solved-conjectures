@@ -35,7 +35,7 @@ Erdős and Vértesi credited G. Halász for help with their exceptional-set theo
 * Sources, checks and limitations, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-interpolation-length/REVIEW.md>
 
 OpenAI Codex developed the estimates and examples, wrote the proof and checked the arguments in separate passes. The written argument uses no finite enumeration.
-**Lean status:** none. The [formalization plan](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-lebesgue-all-orders) groups the statements from this paper. Each theorem awaits a proof. The shared Lean package does not cover these statements. External Lean proofs of all four statements are recorded below, for [the mission goal](#external-lean-proof-of-the-mission-goal) and for [the other three](#external-lean-proofs-of-mission-statements).
+**Lean status:** full. Lean proves the optimal guarantee at every size, the sharp limit on the full interval, an eventual bound and the strict comparison with the Chebyshev roots at each interior level. Other measurable sets and the explicit cutoff remain outside these proofs. [Proofs and scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-interpolation-length/README.md#external-lean-proof-of-the-mission-goal)
 
 <details>
 <summary>Citation</summary>

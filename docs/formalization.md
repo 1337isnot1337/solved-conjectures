@@ -1,5 +1,7 @@
 # Full formalization campaign
 
+The [eleven proofs checked on 28 December](https://github.com/1337isnot1337/solved-conjectures/pull/3756) complete five ranked claims. The [two-oval example](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-lemniscate-component-deficit/README.md#external-lean-proof-of-the-mission-goal) covers odd degrees. The [joint limit law](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-covered-cube-centres/README.md#external-lean-proof-of-a-mission-statement) concerns a fixed time. The question about record times remains separate.
+
 The [nine mission proofs checked on 28 December](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/README.md#reproduce-the-checks) cover results in analysis, graph theory, set theory and geometry. The [partial proof table](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/lean-status-partial.md) records the remaining gaps.
 
 The [GitHub proof review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/mission-statements-20261226.md) compares the checked mission declarations with the claims in this catalogue.

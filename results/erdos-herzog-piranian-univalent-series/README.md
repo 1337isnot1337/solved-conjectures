@@ -31,11 +31,11 @@ An interval following $`g`$ empty ones receives weight at most $`2^{15-g}`$. Sec
 
 At $`d_E=0`$ every univalent series satisfies $`\sum_{n\ge1}n^s|a_n|\lt\infty`$ for $`0\le s\lt1/2`$. Section 4 constructs an example with divergence at $`s=1/2`$ and an injective continuous extension to the closed disk. For small positive densities the loss in the guaranteed exponent has linear order in $`d_E`$.
 
-OpenAI Codex developed the argument and wrote the proof. Separate OpenAI Codex reviews checked the underlying estimates, examples and source question. The proof is written mathematics without Lean verification or external refereeing. The literature review leaves historical priority unsettled.
+OpenAI Codex developed the argument and wrote the proof. Separate OpenAI Codex reviews checked the underlying estimates, examples and source question. There is no external referee report. The literature review leaves historical priority unsettled.
 
 - Proof · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-herzog-piranian-univalent-series/PROOF.md>
 - Mathematical review and earlier results · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-herzog-piranian-univalent-series/REVIEW.md>
-**Lean status:** none. The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-herzog-piranian-univalent-series) is a statement with a proof placeholder. The result has a written proof only. The shared Lean package does not cover this result. An [external Lean proof](#external-lean-proof-of-the-mission-goal) of the bound $`d_E>1/16`$, the divergence of the weighted sum and a set with growing gaps and $`d_E=0`$ is recorded below.
+**Lean status:** full. For bounded univalent series Lean proves the density bound above 1/16, the weighted divergence condition and the obstruction for a set with growing gaps. The sharper constant, the example of separation at density one and the extension to unbounded functions remain outside this proof. [Proof and scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-herzog-piranian-univalent-series/README.md#external-lean-proof-of-the-mission-goal)
 
 <details>
 <summary>Citation</summary>

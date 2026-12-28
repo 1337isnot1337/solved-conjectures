@@ -51,12 +51,12 @@ The proof includes the splitting argument of Alon and Perles and derives the nee
 
 ## Proof and checks
 
-OpenAI Codex developed the inequalities and wrote the proof. Separate OpenAI Codex readings checked the underlying degree estimates and integer rounding. The proof is written mathematics without Lean verification. The comparison with prior work makes no priority claim.
+OpenAI Codex developed the inequalities and wrote the proof. Separate OpenAI Codex readings checked the underlying degree estimates and integer rounding. The comparison with prior work makes no priority claim.
 
 - Proof · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-lovasz-simmons-straus-line-crossings/PROOF.md>
 - Sources and mathematical checks · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-lovasz-simmons-straus-line-crossings/REVIEW.md>
 
-**Lean status:** none. The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-lovasz-simmons-straus-line-crossings) is a statement with a proof placeholder. The result has a written proof only. The shared Lean package does not cover this result. An [external Lean proof](#external-lean-proof-of-the-mission-goal) of Theorem 1 is recorded below.
+**Lean status:** partial. Lean proves the two rounded inequalities of Theorem 1. The further crossing bounds still rely on the written arguments. [Proof and scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-lovasz-simmons-straus-line-crossings/README.md#external-lean-proof-of-the-mission-goal)
 
 <details>
 <summary>Citation</summary>

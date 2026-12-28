@@ -47,13 +47,13 @@ The weaker loss $`o(n)`$ for compact sets of capacity one follows from Jaime Nis
 
 ## Proof and review
 
-OpenAI Codex developed the arguments and wrote the manuscript. Separate OpenAI Codex readings examined the mathematical inputs and earlier sources. This is a written proof without a formal proof or external referee report here.
+OpenAI Codex developed the arguments and wrote the manuscript. Separate OpenAI Codex readings examined the mathematical inputs and earlier sources. There is no external referee report.
 
 - Two ovals and the general obstruction, Theorems 1–2 · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-lemniscate-component-deficit/PROOF.md>
 - The estimate in every degree, Theorem 3 · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-lemniscate-component-deficit/ARITHMETIC.md>
 - Source comparison and checks · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-lemniscate-component-deficit/REVIEW.md>
 
-**Lean status:** none. The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-lemniscate-component-deficit) is a statement with a proof placeholder. The result has a written proof only. The shared Lean package does not cover this result. An [external Lean proof](#external-lean-proof-of-the-mission-goal) of the bounds for closed components in odd degrees is recorded below.
+**Lean status:** partial. Lean proves both bounds for the closed lemniscate on the two specified ovals in odd degrees. The general estimate for all degrees and the open lemniscate remain outside the proof. [Proof and scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-lemniscate-component-deficit/README.md#external-lean-proof-of-the-mission-goal)
 
 <details>
 <summary>Citation</summary>

@@ -52,11 +52,11 @@ For example, let $`p=1,q=1/2`$ and start with white only at powers of two. Every
 
 The proof uses the early growth argument of Erdős and Ney, the asymmetric compact percolation description of Essam and Tanlakishani, and a finite-set extinction argument adapted from Sun, Swart and Yu. The review explains the earlier special cases and the fixed-gap analogue of Asmussen, Ivanovs and Nielsen.
 
-OpenAI Codex developed the comparison with independent waiting times and wrote the proof. Separate OpenAI Codex readings checked the underlying mathematics and prior work. This is a written proof without Lean verification or external refereeing. It concerns one-sided interval crossings. Section 5 gives the precise comparison with distinct arrivals of the corresponding alternating boundaries. The finite total's distribution and other particle models are outside the result.
+OpenAI Codex developed the comparison with independent waiting times and wrote the proof. Separate OpenAI Codex readings checked the underlying mathematics and prior work. The reviews concern the written proof. There is no external referee report. The result concerns one-sided interval crossings. Section 5 gives the precise comparison with distinct arrivals of the corresponding alternating boundaries. The finite total's distribution and other particle models are outside the result.
 
 - Proof · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-ney-random-intervals/PROOF.md>
 - Source comparison and mathematical checks · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-ney-random-intervals/REVIEW.md>
-**Lean status:** none. The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-ney-random-intervals) is a statement with a proof placeholder. The result has a written proof only. The shared Lean package does not cover this result. An [external Lean proof](#external-lean-proof-of-the-mission-goal) of the general test and of the threshold for the critical profile is recorded below.
+**Lean status:** full. For every independent initial profile Lean proves the criterion for infinitely many changes, the asymptotic count in the divergent case and the threshold for the stated logarithmic profiles. The dependent examples remain outside the proof. [Proof and scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-ney-random-intervals/README.md#external-lean-proof-of-the-mission-goal)
 
 <details>
 <summary>Citation</summary>
