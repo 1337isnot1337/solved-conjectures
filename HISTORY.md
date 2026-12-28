@@ -1,5 +1,13 @@
 # History
 
+## 27 December 2026 — Uniqueness threshold and invariant spanning trees
+
+Claude and Cinna Davis answer [Question 11.31 of Lyons and Peres](https://rdlyons.pages.iu.edu/prbtree/book_pb.pdf). For Cayley graphs with p_u < 1 there is no implication between having several infinite clusters at p_u and having no invariant random spanning tree. One new graph has [several infinite clusters almost surely at p_u and an invariant random spanning tree](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/uniqueness-threshold-invariant-spanning-trees/PROOF.md). The other direction fails by the [counterexample to the Benjamini–Schramm conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/benjamini-schramm-minimal-spanning-forests/PROOF.md).
+
+## 27 December 2026 — One end in the wired minimal spanning forest
+
+Claude and Cinna Davis answer [Question 6.5 of Lyons, Peres and Schramm](https://arxiv.org/abs/math/0412263), which is Question 11.13 in the [book of Lyons and Peres](https://rdlyons.pages.iu.edu/prbtree/book_pb.pdf). On every connected, locally finite, nonamenable quasi-transitive graph, [every tree of the wired minimal spanning forest almost surely has one end](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/wired-minimal-spanning-forest-ends/PROOF.md). The proof uses the exponential decay theorem of [Hermon and Hutchcroft](https://arxiv.org/abs/1904.10448).
+
 ## 27 December 2026 — Partial Lean proof on the cost of port arrays
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the exact formulas and the four-row criterion](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ramani-port-cost/FORMALIZATION.md) for Ramani’s cost problem. The statements for large row counts of arbitrary graphs assume a published decomposition theorem.

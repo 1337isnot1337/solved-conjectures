@@ -572,6 +572,8 @@ STATUS_LABEL_SLUGS = {
     "Matching size Ramsey numbers for stars with a subdivided edge": "erdos-faudree-subdivided-stars",
     "Erdős–Révész on partial coverage and escape in transient dimensions": "erdos-revesz-partial-cube-profiles",
     "Benjamini–Schramm on minimal spanning forests and uniqueness": "benjamini-schramm-minimal-spanning-forests",
+    "Lyons–Peres on the uniqueness threshold and invariant spanning trees": "uniqueness-threshold-invariant-spanning-trees",
+    "Lyons–Peres–Schramm on one-ended trees in the wired minimal spanning forest": "wired-minimal-spanning-forest-ends",
     "Erdős–Moser on bilevel subgraphs": "erdos-moser-bilevel-subgraphs",
     "Erdős–Purdy on isosceles triangles in space": "erdos-purdy-isosceles-triangles",
     "Erdős and Balog on distinct circumradii": "erdos-balog-distinct-circumradii",
