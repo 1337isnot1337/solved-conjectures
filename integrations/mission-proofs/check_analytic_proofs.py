@@ -1,5 +1,6 @@
 """Check the two analytic supplements on the pinned mission toolchain."""
 
+import argparse
 from pathlib import Path
 import subprocess
 import tempfile
@@ -15,10 +16,21 @@ RESULTS = ("monomial_admissible", "monomial_integral", "degree_one_integral",
            "improves", "half_shift", "quarter_shift")
 
 
-def audit_source():
-    # Check both exact mission types. The challenge files themselves are never imported.
-    lines = ["import explicit_majorant", "import lemniscate_shift",
-             f"open Filter Topology {SERIES}"]
+def audit_source(series=True, area=True):
+    lines = []
+    if area:
+        lines.append("import lemniscate_shift")
+    if series:
+        lines.extend(["import explicit_majorant", f"open Filter Topology {SERIES}"])
+        lines.extend(series_goals())
+    if area:
+        lines.extend(f"#print axioms {AREA}.Counterexample.{name}" for name in RESULTS)
+    return "\n".join(lines) + "\n"
+
+
+def series_goals():
+    # Check the exact types without importing the challenge files.
+    lines = []
     for slug, name in [(FREQUENCIES, "distinct_integer_frequencies"), ("goal", "explicit_majorant")]:
         path = ROOT / "missions" / "dvoretzky-erdos-random-power-series" / f"{slug}.lean"
         theorem = f"{SERIES}.{name}"
@@ -28,35 +40,41 @@ def audit_source():
         binders, conclusion = body.rstrip().removesuffix(":= by sorry").split(":\n", 1)
         lines.append(f"example : ∀ {binders.strip()},\n{conclusion} := @{theorem}")
         lines.append(f"#print axioms {theorem}")
-    lines.extend(f"#print axioms {AREA}.Counterexample.{name}" for name in RESULTS)
-    return "\n".join(lines) + "\n"
+    return lines
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("target", nargs="?", choices=("series", "area", "both"), default="both")
+    target = parser.parse_args().target
+    series, area = target != "area", target != "series"
     print("Checking Mathlib", compatibility()[0], flush=True)
     with tempfile.TemporaryDirectory(prefix="analytic-proofs-") as tmp:
         build = Path(tmp)
         (build / "Definitions").mkdir()
         env = lean_env(build)
-        modules = [f"Definitions.Def_{SERIES}", f"Definitions.Def_{AREA}",
-                   "distinct_integer_frequencies", "explicit_majorant", "lemniscate_shift"]
+        modules = []
+        if series:
+            modules.extend([f"Definitions.Def_{SERIES}", "distinct_integer_frequencies", "explicit_majorant"])
+        if area:
+            modules.extend([f"Definitions.Def_{AREA}", "lemniscate_shift"])
         for name in modules:
             rel = Path(*name.split(".")).with_suffix(".lean")
             source = (ROOT if rel.parent.name == "Definitions" else PROOFS) / rel
             target = build / rel
             target.write_bytes(source.read_bytes())
-            flags = ["-DwarningAsError=true"] if name in modules[-2:] else []
+            flags = ["-DwarningAsError=true"] if name in ("explicit_majorant", "lemniscate_shift") else []
             print("Compiling", name, flush=True)
             compile_lean(build, env, target, *flags, "-o", str(target.with_suffix(".olean")))
         audit = build / "Audit.lean"
-        audit.write_text(audit_source(), encoding="utf-8")
+        audit.write_text(audit_source(series, area), encoding="utf-8")
         try:
             result = compile_lean(build, env, audit, capture_output=True)
         except subprocess.CalledProcessError as error:
             print(error.stdout)
             raise
         reports = [line for line in result.stdout.splitlines() if "axioms" in line]
-        if len(reports) != 2 + len(RESULTS):
+        if len(reports) != 2 * series + len(RESULTS) * area:
             raise ValueError(result.stdout)
         for report in reports:
             check_axioms(report, report.split()[0])

@@ -9,6 +9,10 @@ concurrency:
   cancel-in-progress: true
 jobs:
   analytic-proofs:
+    strategy:
+      fail-fast: false
+      matrix:
+        target: [series, area]
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     steps:
@@ -24,4 +28,4 @@ jobs:
           use-mathlib-cache: 'true'
       - name: Check theorem types and axioms and replay the kernel
         working-directory: integrations/prove2me
-        run: python3 ../mission-proofs/check_analytic_proofs.py
+        run: python3 ../mission-proofs/check_analytic_proofs.py ${{ matrix.target }}
