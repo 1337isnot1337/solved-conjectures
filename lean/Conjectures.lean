@@ -2792,3 +2792,4 @@ import Conjectures.OrderedGroupSuitableSets
 import Conjectures.OmegaBoundedSuitableSets
 import Conjectures.BohrSuitableSets
 import Conjectures.WreathCycleIndex
+import Conjectures.LargeCoarseStructures

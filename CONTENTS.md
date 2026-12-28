@@ -868,7 +868,7 @@ These entries have later solutions, pending claims or earlier work that affects 
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Banakh on large coarse structures](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/large-coarse-structures/README.md) | Problem 6.16 of [Banakh](https://arxiv.org/abs/2002.08800v7) has a positive answer in ZFC. There are $`2^{\mathfrak c}`$ pairwise non-asymorphic large finitary coarse structures on $`\omega`$. This was known for two structures under the hypothesis $`\mathfrak b=\mathfrak d`$. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/large-coarse-structures/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/large-coarse-structures/REVIEW.md) |
+| [Banakh on large coarse structures](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/large-coarse-structures/README.md) | Problem 6.16 of [Banakh](https://arxiv.org/abs/2002.08800v7) has a positive answer in ZFC. There are $`2^{\mathfrak c}`$ pairwise non-asymorphic large finitary coarse structures on $`\omega`$. This was known for two structures under the hypothesis $`\mathfrak b=\mathfrak d`$. | ✅ Complete | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/large-coarse-structures/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/large-coarse-structures/REVIEW.md) · [Lean scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/large-coarse-structures/FORMALIZATION.md) |
 
 ## Closeness and metrizability of coarse structures
 

@@ -164,6 +164,7 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 
 | Note | Status | Checked scope and remaining gap |
 | --- | --- | --- |
+| Banakh on large coarse structures | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/large-coarse-structures/FORMALIZATION.md) |
 | Cameron–Gewurz–Merola on the cycle index of generalised wreath products | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/wreath-cycle-index/FORMALIZATION.md) |
 | Dikranjan–Tkachenko–Tkachuk on suitable sets in Bohr topologies and in small groups | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bohr-suitable-sets/FORMALIZATION.md) |
 | Tkachenko’s questions on ω-bounded groups without suitable sets | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/omega-bounded-suitable-sets/FORMALIZATION.md) |

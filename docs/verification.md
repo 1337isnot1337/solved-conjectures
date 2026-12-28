@@ -5668,6 +5668,10 @@ The Lean module [`BohrSuitableSets.lean`](https://github.com/1337isnot1337/solve
 
 The Lean module [`WreathCycleIndex.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/WreathCycleIndex.lean) proves formulas for the number of orbits on tuples and for the cycle index of a generalised wreath product over any finite partially ordered set, for finite and for oligomorphic factors. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/wreath-cycle-index/FORMALIZATION.md).
 
+## Banakh on large coarse structures
+
+The Lean module [`LargeCoarseStructures.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/LargeCoarseStructures.lean) proves in ZFC that there are exactly 2^𝔠 pairwise non-asymorphic large finitary coarse structures on the natural numbers. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/large-coarse-structures/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

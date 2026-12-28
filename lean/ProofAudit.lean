@@ -19002,7 +19002,15 @@ run_cmd do
     `WreathCycleIndex.cycleIndex_genWreath_congr,
     `WreathCycleIndex.modifiedCycleIndex_genWreath_congr,
     `WreathCycleIndex.parker_genWreath,
-    `WreathCycleIndex.parker_eq_card_cycles]
+    `WreathCycleIndex.parker_eq_card_cycles,
+    `LargeCoarseStructures.exists_nonasymorphic,
+    `LargeCoarseStructures.mk_nonasymorphic_le,
+    `LargeCoarseStructures.problem_6_16,
+    `LargeCoarseStructures.problem_2_11,
+    `LargeCoarseStructures.exists_independent_involutions,
+    `LargeCoarseStructures.exists_family_monoid,
+    `LargeCoarseStructures.exists_range_almost_subset,
+    `LargeCoarseStructures.exists_large_not_allFinitary]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

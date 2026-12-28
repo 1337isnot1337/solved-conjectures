@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on large coarse structures
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3726) with Claude Opus 5.6. New Lean modules give the positive answer to [Problem 6.16 of Banakh](results/large-coarse-structures/FORMALIZATION.md) in ZFC, with the largest possible number of structures.
+
 ## 28 December 2026 — Lean proof on the cycle index of generalised wreath products
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize the [formulas for the orbits on tuples and for the cycle index](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/wreath-cycle-index/FORMALIZATION.md) of a generalised wreath product, which answer a problem of Cameron, Gewurz and Merola.
