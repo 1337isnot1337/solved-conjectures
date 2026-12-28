@@ -39,7 +39,7 @@ The readings covered:
 
 An earlier version of the main argument had a gap. One order can be bad for a matching in combination with every other order, so a plain union bound over pairs of orders fails. The set $`Z_M`$ in Section 5 handles this case.
 
-These are internal readings. There is no external referee report and no Lean proof.
+These are internal readings. There is no external referee report. A [Lean proof](FORMALIZATION.md) was added later.
 
 ## Finite check
 

@@ -1,5 +1,7 @@
 # Lean formalization
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3691) with Claude Opus 5.6.
+
 The module [FullStarMatching.lean](../../lean/Conjectures/FullStarMatching.lean) proves Theorems 1 to 4 of the [written proof](PROOF.md) and all of Theorem 5 except the bound for the number of bit operations. No published theorem is assumed as a hypothesis. The supporting files are in [the FullStarMatching folder](../../lean/Conjectures/FullStarMatching).
 
 ## Definitions

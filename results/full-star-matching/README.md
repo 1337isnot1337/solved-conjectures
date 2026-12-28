@@ -26,4 +26,6 @@ For $`t=3`$ the linear term vanishes. Once $`m\ge100s^3`$, the difference from $
 
 The proof has internal mathematical review. There is no external referee report.
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3691) with Claude Opus 5.6.
+
 **Lean status:** partial. Theorems 1 to 4 and the quantitative statements of Theorem 5 are [proved in Lean](FORMALIZATION.md). The bound for the number of bit operations is not formalized.
