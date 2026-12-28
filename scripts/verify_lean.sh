@@ -10332,6 +10332,7 @@ modules=(
   Conjectures.ErdosMoserBilevelSubgraphs
   Conjectures.ErdosFaudreeSubdividedStars
   Conjectures.ErdosGalvinHajnalStrongValency
+  Conjectures.FractionalErdosHajnal
   Conjectures.OneCrossSetPairs.Projection
   Conjectures.OneCrossSetPairs.ZeroOne
   Conjectures.OneCrossSetPairs.TwoScales

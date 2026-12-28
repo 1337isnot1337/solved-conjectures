@@ -48,6 +48,18 @@ The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/mai
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/optimal-tree-decompositions-degree-four/PROOF.md) is written and self-contained. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/optimal-tree-decompositions-degree-four/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
 
+## Duren’s Tauberian estimate for coefficients of univalent functions
+
+The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/duren-tauberian-coefficients/PROOF.md) gives the estimate and examples that show that its exponent is best possible. It uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/duren-tauberian-coefficients/REVIEW.md) gives the reviewed version, a small numerical check and the search for earlier work.
+
+## Paths of finite length to the boundary of a finely open set
+
+The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/finely-open-finite-paths/PROOF.md) covers every finely open set with a complement that is not polar, in every dimension from 2 on. It uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/finely-open-finite-paths/REVIEW.md) gives the reviewed version and the search for earlier work.
+
+## Øksendal’s question on curves that end at a non-peak point
+
+The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-peak-points-finite-paths/PROOF.md) covers every compact plane set and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-peak-points-finite-paths/REVIEW.md) gives the reviewed version and the search for earlier work.
+
 ## Liu–Norin–Wood on tree-decompositions of 3-dimensional grids
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-treewidth-3d-grids/PROOF.md) is written and self-contained, apart from the remark on maximum degree $`7`$. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-treewidth-3d-grids/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
@@ -2738,6 +2750,18 @@ Compare [Conjecture 4.9 and Question 4.10](https://arxiv.org/pdf/2105.09194#page
 
 Compare [Problem 8.1](https://arxiv.org/pdf/2608.24623#page=28) with the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/homomorphism-threshold-positivity/PROOF.md). In Lemma 4, check that every colouring of the hypergraph has an edge with all colours equal or all different, and that the template has no short odd cycle. With Python 3.12 and numpy, `python3 results/homomorphism-threshold-positivity/check_host.py` computes the shortest odd cycle of the dense graphs in three small cases. The proof does not depend on it. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/homomorphism-threshold-positivity/REVIEW.md) gives the digest that was read.
 
+## Gishboliner–Jin–Sudakov on the values of polynomial removal thresholds
+
+Compare the [two questions](https://arxiv.org/pdf/2301.13789#page=12) with the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polynomial-removal-thresholds-dense/PROOF.md). In Section 3, check that every copy of $`H`$ uses a shortest directed cycle of the sparse graph. In Section 4, check the rule for lifts of arcs and the two cases for the walk. Section 2 uses Tardif’s theorem on products and Theorem 1.4 of the source. With Python 3.10 or later, `python3 results/polynomial-removal-thresholds-dense/check_small.py` tests the rule for arcs and small circular colourings. The proof does not depend on it. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polynomial-removal-thresholds-dense/REVIEW.md) gives the digest that was read.
+
+## Huang–Liu on an interval of blowup thresholds
+
+Compare [Conjecture 4.8](https://arxiv.org/pdf/2610.39759#page=17) with the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/blowup-threshold-interval/PROOF.md). In the upper bound, check the weighted count in Lemma 3 and the choice of the sets that give the copy of $`H`$. In the lower bound, check the degrees and that the graph contains no $`J`$. With python-sat, `python3 results/blowup-threshold-interval/check_graphs.py` tests small graphs. The proof does not depend on it. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/blowup-threshold-interval/REVIEW.md) gives the digest that was read.
+
+## Huang–Liu on accumulation points of blowup thresholds
+
+Compare [Conjecture 4.7](https://arxiv.org/pdf/2610.39759#page=17) with the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/blowup-threshold-accumulation-points/PROOF.md). In Step 2, check the expectation of the random sets and the count of objects. In the lower bound, check the degrees and that the graph contains no $`J`$. With python-sat, `python3 results/blowup-threshold-accumulation-points/check_graphs.py` tests small graphs. The proof does not depend on it. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/blowup-threshold-accumulation-points/REVIEW.md) gives the digest that was read.
+
 ## Krill’s problem on minors and the κ-Erdős–Pósa property
 
 Compare [Problem 1.20](https://arxiv.org/pdf/2411.02561v1#page=5) with the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/krill-minor-class-erdos-posa/PROOF.md). In Claim 1, check that a label can only be found as a minor in a copy of itself, also when a branch set is infinite and leaves the copy. In Section 4, check that at most $`\kappa`$ branch sets meet the special vertices, so that most of the others lie in one copy. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/krill-minor-class-erdos-posa/REVIEW.md) gives the digests that were read. The proof uses no computation or Lean formalization.
@@ -5038,6 +5062,10 @@ The Lean module [`ErdosFaudreeSubdividedStars.lean`](https://github.com/1337isno
 ## Erdős–Galvin–Hajnal’s strong-valency problem
 
 The Lean module [`ErdosGalvinHajnalStrongValency.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/ErdosGalvinHajnalStrongValency.lean) proves the ZFC theorems and implications of the written account and is part of the `scripts/verify_lean.sh` package gate. It proves no consistency statement. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-galvin-hajnal-strong-valency/FORMALIZATION.md).
+
+## Mohar–Wu’s fractional Erdős–Hajnal conjecture
+
+The Lean module [`FractionalErdosHajnal.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/FractionalErdosHajnal.lean) proves the disproof for every girth at least five and is part of the `scripts/verify_lean.sh` package gate. One direction of the characterization takes Steiner’s theorem as a hypothesis. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fractional-erdos-hajnal/FORMALIZATION.md).
 
 ## King–Van Magnan–Palmer on 1-cross intersecting set pair systems
 

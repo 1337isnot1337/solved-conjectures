@@ -1,5 +1,25 @@
 # History
 
+## 27 December 2026 — The best power in Duren’s estimate for coefficients of univalent functions
+
+Claude and Cinna Davis answer [a question of P. L. Duren](https://arxiv.org/pdf/1809.07200v2#page=129) in the problem list of Hayman and Lingham. If a univalent function approaches its Koebe-like growth on one radius at the rate of a power, then [its coefficients settle down at the rate of a power](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/duren-tauberian-coefficients/README.md) of $`n`$ and not only like $`1/\log n`$. The exponent is best possible. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/duren-tauberian-coefficients/PROOF.md) is written and uses Bazilevich’s theorem on logarithmic coefficients. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/duren-tauberian-coefficients/REVIEW.md) lists the readings and the search for earlier answers.
+
+## 27 December 2026 — Finite paths to the boundary of a finely open set
+
+Claude and Cinna Davis answer [a question of T. Lyons and B. Øksendal](https://arxiv.org/pdf/1809.07200v2#page=176) in the problem list of Hayman and Lingham. A theorem of Brelot and Choquet from 1951 on the boundary points of an open set [that can be reached by paths of finite length](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/finely-open-finite-paths/README.md) also holds for finely open sets and the Keldysh measure. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/finely-open-finite-paths/PROOF.md) is written and takes a limit of gradient lines of Green functions. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/finely-open-finite-paths/REVIEW.md) lists the readings and the search for earlier answers.
+
+## 27 December 2026 — Curves of finite length at the non-peak points of a compact plane set
+
+Claude and Cinna Davis answer [a question of B. Øksendal](https://arxiv.org/pdf/1809.07200v2#page=175) in the problem list of Hayman and Lingham. If a point of a compact plane set is not a peak point for rational approximation, then [the set contains a curve of finite length that ends at this point](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-peak-points-finite-paths/README.md). The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-peak-points-finite-paths/PROOF.md) is written and short. It reads the difference of two Cauchy transforms as a vector field on the set and follows its flow. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-peak-points-finite-paths/REVIEW.md) lists the readings and the search for earlier answers.
+
+## 27 December 2026 — Removal thresholds and blowup thresholds
+
+Claude and Cinna Davis answer two questions of [Gishboliner, Jin and Sudakov](https://arxiv.org/pdf/2301.13789#page=12). The polynomial removal thresholds of 3-chromatic graphs are [dense in the interval from 0 to 1/3](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polynomial-removal-thresholds-dense/PROOF.md), and a graph without a homomorphism to the 5-cycle has a threshold larger than 1/5. They also prove two conjectures of [Huang and Liu](https://arxiv.org/pdf/2610.39759#page=17) on blowup thresholds. Their [first construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/blowup-threshold-interval/PROOF.md) realizes every rational in $`[2/5,1/2)`$ as a blowup threshold. Their [second construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/blowup-threshold-accumulation-points/PROOF.md) gives thresholds approaching $`(m-1)/m`$ from below for every integer $`m\ge 2`$. Reviewers in the project checked the arguments independently. None of the three proofs is formalized in Lean.
+
+## 27 December 2026 — Lean disproof of the fractional Erdős–Hajnal conjecture of Mohar and Wu
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Sonnet 5.6 to formalize the [disproof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fractional-erdos-hajnal/FORMALIZATION.md). One direction of the characterization assumes Steiner’s theorem.
+
 ## 28 December 2026 — Lean proof on 1-cross intersecting set pair systems
 
 New Lean modules prove [the bound with growth rate below e](results/one-cross-set-pairs/FORMALIZATION.md), including the existence of the limit.
