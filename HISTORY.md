@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on Rubel’s light open criterion
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize that [Rubel’s light open criterion is not sufficient](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-light-open-criterion/FORMALIZATION.md) in any dimension from three.
+
 ## 28 December 2026 — Lean proof on infinite midpoint sets
 
 New Lean modules prove [Swanepoel’s Conjecture 1](results/infinite-midpoint-sets/FORMALIZATION.md) on infinite midpoint sets in every dimension from four.
