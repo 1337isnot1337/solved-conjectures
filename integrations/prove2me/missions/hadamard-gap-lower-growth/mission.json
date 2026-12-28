@@ -1,0 +1,46 @@
+{
+  "name": "Almost everywhere cancellation in Hadamard gap series",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "analysis",
+    "harmonic-analysis"
+  ],
+  "goal": "Prove2MeGapLowerGrowth.arbitrarily_small",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeGapLowerGrowth",
+      "title": "Almost everywhere cancellation in Hadamard gap series — definitions",
+      "file": "Definitions/Def_Prove2MeGapLowerGrowth.lean",
+      "natural_language_statement": "The positive exponents grow by a factor of at least q at every step. The series with those exponents sums to f throughout the open unit disc. Angles are in radians. The largest term is the supremum of the individual moduli at radius r.",
+      "source": "Gnuschke and Pommerenke, Hayman–Lingham Problem 5.67. Main theorem of the proof. https://arxiv.org/pdf/1809.07200v2#page=110",
+      "tags": [
+        "analysis",
+        "harmonic-analysis",
+        "lacunary-series",
+        "radial-limits"
+      ],
+      "readback_sha256": "845c05ee8b0f06e19a2cec3f478cd6c0632f180b29fca7ffb62532bd652e81b7",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "definitions-readback.md"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeGapLowerGrowth.arbitrarily_small",
+      "title": "Almost everywhere cancellation in Hadamard gap series",
+      "file": "missions/hadamard-gap-lower-growth/goal.lean",
+      "natural_language_statement": "Suppose a series on the disc has Hadamard gaps with ratio at least q > 1 and the modulus of its largest term tends to infinity as the radius tends to one. On almost every ray the modulus of the sum divided by that largest term has lower limit zero.\n\n[Original source](https://arxiv.org/pdf/1809.07200v2#page=110) · [Published result](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/hadamard-gap-lower-growth/README.md) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/hadamard-gap-lower-growth/PROOF.md) · [Source and scope](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/hadamard-gap-lower-growth/REVIEW.md)",
+      "source": "Gnuschke and Pommerenke, Hayman–Lingham Problem 5.67. Main theorem of the proof. https://arxiv.org/pdf/1809.07200v2#page=110",
+      "tags": [
+        "analysis",
+        "harmonic-analysis",
+        "lacunary-series",
+        "radial-limits"
+      ],
+      "readback_sha256": "a30d9d9572af8a657f0e1a47df8e43c7bdfb80df91857f9b7d3000af081cc8eb",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "goal-readback.md"
+    }
+  ],
+  "description": "description.md"
+}
