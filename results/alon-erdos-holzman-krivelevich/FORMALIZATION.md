@@ -1,5 +1,7 @@
 # Lean formalization: clique saturation under a maximum degree bound
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3463) with Claude Sonnet 5.6.
+
 The [Lean source](../../lean/Conjectures/AlonErdosHolzmanKrivelevich.lean) covers the theorem of `saturation.md` (Conjecture 1 of Alon, Erdős, Holzman and Krivelevich, and the edge asymptotic) and the theorem of `uniform.md` (estimates when the clique size varies). All names below are in the namespace `AlonErdosHolzmanKrivelevich`.
 
 ## Definitions

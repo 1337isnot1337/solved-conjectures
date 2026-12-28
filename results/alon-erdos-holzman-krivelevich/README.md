@@ -28,6 +28,8 @@ a second such gain, yet let any prescribed vertex witness the first one.
 * [Sources and review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-erdos-holzman-krivelevich/REVIEW.md) describes the independent readings and the scope of the [finite checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-erdos-holzman-krivelevich/check_saturation.py).
 * [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3116) records the discovery and publication.
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3463) with Claude Sonnet 5.6.
+
 **Lean status:** full. The written theorems are [proved in Lean](FORMALIZATION.md); the finite Python checks are not reproduced. We do not determine the best
 threshold for each size, the finite endpoint at $`c=2/3`$ for every size, or the
 sharp constant for the minimum maximum degree.
