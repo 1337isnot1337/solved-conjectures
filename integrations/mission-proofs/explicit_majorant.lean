@@ -184,7 +184,7 @@ theorem majorant_bounds (c : ℕ → ℝ) (hp : ∀ k, 0 < c k) (hm : Antitone c
     apply Real.sqrt_lt_sqrt (add_nonneg (sq_nonneg _) (weight_pos j).le)
     exact add_lt_add_of_le_of_lt (pow_le_pow_left₀ (hp j).le (hm hij.le) 2) (weight_anti hij)
   refine ⟨hgt, hanti, ?_, ?_, ?_⟩
-  · simpa only [zero_pow (by decide : (2 : ℕ) ≠ 0), add_zero, Real.sqrt_zero] using
+  · simpa only [zero_pow (by decide : (2 : ℕ) ≠ 0), add_zero, Real.sqrt_zero] using!
       ((hz.pow 2).add weight_zero).sqrt
   · refine tendsto_atTop_mono (fun k => ?_) weight_div
     rw [energy_eq]
@@ -210,7 +210,7 @@ lemma power_fibers (b : ℕ → ℝ) (hp : ∀ k, 0 < b k)
     funext k
     rw [Complex.norm_real, Real.norm_eq_abs, abs_of_pos (hp k)]
   apply distinct_integer_frequencies _ _ hinj
-  · simpa only [Complex.ofReal_zero] using (Complex.continuous_ofReal.tendsto 0).comp hz
+  · simpa only [Complex.ofReal_zero] using! (Complex.continuous_ofReal.tendsto 0).comp hz
   · rwa [hnorm]
   · rwa [hnorm]
 

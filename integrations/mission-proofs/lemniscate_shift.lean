@@ -49,7 +49,7 @@ lemma weightedArea_translate (P : Polynomial ℂ) (c : ℂ) :
   refine Eq.trans ?_ (integral_add_right_eq_self _ c)
   apply integral_congr_ae
   filter_upwards with z
-  simp only [Set.indicator, lemniscate, Set.mem_ofPred_eq, eval_comp, eval_add, eval_X, eval_C]
+  by_cases h : ‖P.eval (z + c)‖ ≤ 1 <;> simp [Set.indicator, lemniscate, h]
 
 /-- In degree one, every monic polynomial attains the same value. -/
 lemma degree_one_integral (P : Polynomial ℂ) (hP : P.Monic) (hn : P.natDegree = 1) :
