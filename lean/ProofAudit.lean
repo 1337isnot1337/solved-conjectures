@@ -18787,7 +18787,15 @@ run_cmd do
     `GemHomThreshold.lemma_one_components,
     `GemHomThreshold.lemma_one_edges,
     `GemHomThreshold.lemma_one_odd_walk,
-    `GemHomThreshold.graphVCDim_le_iff]
+    `GemHomThreshold.graphVCDim_le_iff,
+    `ClosenessCoarseStructures.exists_nonmetrizable_deltaEquiv_usual,
+    `ClosenessCoarseStructures.problem_2_14,
+    `ClosenessCoarseStructures.problem_2_11,
+    `ClosenessCoarseStructures.metrizable_not_deltaRigid,
+    `ClosenessCoarseStructures.isCellular_of_deltaEquiv,
+    `ClosenessCoarseStructures.mk_smaller,
+    `ClosenessCoarseStructures.mk_finitary_deltaEquiv_usual,
+    `ClosenessCoarseStructures.eq_of_deltaEquiv_of_isMetrizable]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

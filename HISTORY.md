@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on closeness and coarse structures
+
+New Lean modules answer [Problems 2.11 and 2.14 of Banakh and Protasov](results/closeness-coarse-structures/FORMALIZATION.md) in ZFC. They also cover the related question of Protasov on cellular structures.
+
 ## 28 December 2026 — Lean proof on the homomorphism threshold of the gem
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the proof that the homomorphism threshold of the gem is 2/5](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/homomorphism-threshold-gem/FORMALIZATION.md), also for graphs of bounded VC-dimension.
