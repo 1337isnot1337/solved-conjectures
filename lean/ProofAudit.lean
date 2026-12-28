@@ -19551,7 +19551,22 @@ run_cmd do
     `InterleavingConvexCurves.alternating_tverberg,
     `InterleavingConvexCurves.tverbergNumber_le,
     `InterleavingConvexCurves.tverbergNumber_zero_le,
-    `InterleavingConvexCurves.momentCurve_isConvexCurve]
+    `InterleavingConvexCurves.momentCurve_isConvexCurve,
+    `CodegreeRigidity.rigid_of_large,
+    `CodegreeRigidity.rigid_div_sixteen,
+    `CodegreeRigidity.exists_constant,
+    `CodegreeRigidity.globallyRigid_of_large,
+    `CodegreeRigidity.exists_sharp,
+    `CodegreeRigidity.k14_spec,
+    `CodegreeRigidity.const_le,
+    `CodegreeRigidity.density_optimal,
+    `CodegreeRigidity.exists_large_not_isRigid,
+    `CodegreeRigidity.villanyi,
+    `CodegreeRigidity.isRigid_of_quotient,
+    `CodegreeRigidity.IsRigid.globallyRigid,
+    `CodegreeRigidity.isRigid_of_dense,
+    `CodegreeRigidity.isRigid_iff_exists,
+    `CodegreeRigidity.isRigid_one_iff]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

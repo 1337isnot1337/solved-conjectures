@@ -593,6 +593,7 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 | Øksendal’s question on curves that end at a non-peak point | Complete | [Scope](../results/non-peak-points-finite-paths/FORMALIZATION.md) |
 | Duren’s Tauberian estimate for coefficients of univalent functions | Complete | [Scope](../results/duren-tauberian-coefficients/FORMALIZATION.md) |
 | Alon and coauthors on interleaving points on convex curves | Complete | [Scope](../results/interleaving-convex-curves/FORMALIZATION.md) |
+| Krivelevich–Lew–Michaeli on codegree and rigidity | Complete | [Scope](../results/codegree-rigidity/FORMALIZATION.md) |
 
 The full verification receipts are collected in [Lean verification checkpoints, part 1](lean-checkpoints-1.md), [Lean verification checkpoints, part 2](lean-checkpoints-2.md).
 

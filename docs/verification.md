@@ -422,6 +422,8 @@ python3 -I -B results/codegree-rigidity/check_codegree.py
 
 It tests 136 sample graphs with codegree at most 4, the extremal examples and the numerical estimate of the proof. It does not prove the theorems.
 
+The Lean module [`CodegreeRigidity.lean`](../lean/Conjectures/CodegreeRigidity.lean) proves both generic infinitesimal rigidity bounds, the global rigidity corollary and the limits for the constant. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/codegree-rigidity/FORMALIZATION.md).
+
 ## Haslegrave–Michaeli–Nixon on the rigidity of complements
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bounded-degree-complement-rigidity/PROOF.md) is written. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bounded-degree-complement-rigidity/REVIEW.md) records who read it. The following check uses only the Python standard library.
