@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on radial limits of power series
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the theorem on prescribed radial limits with small coefficients](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/radial-limits-small-coefficients/FORMALIZATION.md) and its corollaries.
+
 ## 28 December 2026 — Lean proof on Finch's continuous problem
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the integral bound, the counterexample and the integer coincidences](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/finch-continuous-maximum/FORMALIZATION.md).

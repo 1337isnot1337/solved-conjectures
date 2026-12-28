@@ -18689,7 +18689,19 @@ run_cmd do
     `FinchContinuousMaximum.finch_infinite_coincidences,
     `FinchContinuousMaximum.finch_junctions,
     `FinchContinuousMaximum.finch_eq_discrete_of_not_analyticAt,
-    `FinchContinuousMaximum.finch_at_245395]
+    `FinchContinuousMaximum.finch_at_245395,
+    `RadialLimitsSmallCoefficients.theorem1,
+    `RadialLimitsSmallCoefficients.corollary2_complex,
+    `RadialLimitsSmallCoefficients.corollary2_ereal,
+    `RadialLimitsSmallCoefficients.corollary2_ereal_angle,
+    `RadialLimitsSmallCoefficients.corollary3,
+    `RadialLimitsSmallCoefficients.ortel_schneider,
+    `RadialLimitsSmallCoefficients.not_square_summable,
+    `RadialLimitsSmallCoefficients.partial_sums_converge,
+    `RadialLimitsSmallCoefficients.coefficient_growth,
+    `RadialLimitsSmallCoefficients.lemma4,
+    `RadialLimitsSmallCoefficients.lemma5,
+    `RadialLimitsSmallCoefficients.G_eq_log]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

@@ -21,4 +21,6 @@ The function is a sum of blocks. Each block uses a polynomial that is 1 at the c
 - [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/radial-limits-small-coefficients/PROOF.md).
 - [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/radial-limits-small-coefficients/REVIEW.md).
 
-**Lean status.** Not formalized. No computation is used. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3301).
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3686) with Claude Opus 5.6.
+
+**Lean status:** full. Theorem 1, both corollaries and the sharpness statement are [proved in Lean](FORMALIZATION.md). One cited remark, on the whole sequence of partial sums, is not formalized. No computation is used. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3301).

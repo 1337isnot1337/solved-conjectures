@@ -164,6 +164,7 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 
 | Note | Status | Checked scope and remaining gap |
 | --- | --- | --- |
+| Ortel–Schneider on radial limits of power series with bounded coefficients | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/radial-limits-small-coefficients/FORMALIZATION.md) |
 | Finch’s continuous convex maximization problem | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/finch-continuous-maximum/FORMALIZATION.md) |
 | Tyomkyn–Uzzell’s twin threshold in strong Turán stability | Complete | Sharp twin-free deficit through a linear error for every fixed forbidden clique size. [Rank 89](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/mission-statements-20261226.md#rank-89). |
 | Akbari–Ghandehari–Hadian–Mohammadian’s commuting-graph conjecture | Complete | Recognition for every finite field and all matrix sizes at least two. [Rank 105](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/mission-statements-20261226.md#rank-105). |

@@ -2760,3 +2760,4 @@ import Conjectures.NearestNeighbourProducts
 import Conjectures.ShatteredMatchings
 import Conjectures.BallTouchingBlowups
 import Conjectures.FinchContinuousMaximum
+import Conjectures.RadialLimitsSmallCoefficients
