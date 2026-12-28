@@ -2727,3 +2727,4 @@ import Conjectures.ErdosGalvinHajnalStrongValency
 import Conjectures.FractionalErdosHajnal
 import Conjectures.TournamentTrianglesBothSides
 import Conjectures.GridPowerZeroForcing
+import Conjectures.GilboaHefetzDegree

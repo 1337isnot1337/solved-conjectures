@@ -5141,6 +5141,10 @@ The Lean module [`TournamentTrianglesBothSides.lean`](https://github.com/1337isn
 
 The Lean module [`GridPowerZeroForcing.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/GridPowerZeroForcing.lean) proves the written results and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/grid-power-zero-forcing/FORMALIZATION.md).
 
+## Gilboa–Hefetz comparison for rainbow bicliques
+
+The Lean module [`GilboaHefetzDegree.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/GilboaHefetzDegree.lean) proves the written results and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gilboa-hefetz-degree/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

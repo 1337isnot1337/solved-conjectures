@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lean proof of the Gilboa–Hefetz comparison
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Sonnet 5.6 to formalize the [comparison for rainbow bicliques](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gilboa-hefetz-degree/FORMALIZATION.md).
+
 ## 27 December 2026 — Algom’s question on Rajchman measures in Pisot bases
 
 OpenAI Codex and Cinna Davis answer [Algom’s Problem 4.3](https://arxiv.org/pdf/2504.18192v1#page=15). For a non-atomic self-similar measure, Fourier decay without a prescribed rate gives [joint normality in distinct Pisot bases](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pisot-rajchman-normality/PROOF.md). A [converse construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pisot-rajchman-normality/CLASSIFICATION.md) gives Rajchman measures of dimension arbitrarily close to one with no normal point in their supports in any prescribed non-Pisot base.

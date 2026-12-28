@@ -18409,7 +18409,13 @@ run_cmd do
     `GridPowerZeroForcing.printed_conjecture_false,
     `GridPowerZeroForcing.minRank_grid_power,
     `GridPowerZeroForcing.range_best_possible,
-    `GridPowerZeroForcing.one_variable_obstruction]
+    `GridPowerZeroForcing.one_variable_obstruction,
+    `GilboaHefetzDegree.exists_rainbow_of_card,
+    `GilboaHefetzDegree.comparison,
+    `GilboaHefetzDegree.isLeast_localForcing,
+    `GilboaHefetzDegree.isLeast_balancedForcing,
+    `GilboaHefetzDegree.infinite_strict,
+    `GilboaHefetzDegree.example_K24]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
