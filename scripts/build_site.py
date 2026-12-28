@@ -2194,6 +2194,7 @@ class Builder:
                 "results/green-12-abelian-mobius-ladder/VARIANCE-CHECKS.md",
                 "results/moore-fixed-radius/diameter-three/SEQUENCES-AUDIT.md",
                 "results/moore-fixed-radius/diameter-three/SEQUENCES.md",
+                "results/searles-counterexample/EVEN.md",
             }:
                 page_status = "none"
             if document.source in {

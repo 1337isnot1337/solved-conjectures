@@ -4,6 +4,10 @@
 
 Indices 7, 8 and 2055 rule out the proposed 2-adic valuation formula even after discarding indices below seven, for every positive parameter congruent to 93 modulo 32768. [Publication note](docs/research-results/gao-gu-tail-obstruction/README.md).
 
+## 28 December 2026 — Searles counterexamples in even dimensions
+
+Farzeen Ilyas Zargar’s [construction](results/searles-counterexample/EVEN.md) gives counterexamples to both Fibonacci bounds in every even dimension from eight onward. [Reviewed research submission](https://github.com/1337isnot1337/solved-conjectures/pull/3005).
+
 ## 28 December 2026 — Lean proof on Żak’s self-embedding conjecture
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the counterexamples and the classifications](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-self-embedding/FORMALIZATION.md) for clique unions, subcubic graphs and all orders through fourteen. The Lean kernel performs the finite search.
