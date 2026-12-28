@@ -19566,7 +19566,23 @@ run_cmd do
     `CodegreeRigidity.IsRigid.globallyRigid,
     `CodegreeRigidity.isRigid_of_dense,
     `CodegreeRigidity.isRigid_iff_exists,
-    `CodegreeRigidity.isRigid_one_iff]
+    `CodegreeRigidity.isRigid_one_iff,
+    `PachSelectionConstant.theorem_one,
+    `PachSelectionConstant.theorem_one_asymptotic,
+    `PachSelectionConstant.tendsto_lowerBound,
+    `PachSelectionConstant.isGreatest_pachConstant,
+    `PachSelectionConstant.pachConstant_le,
+    `PachSelectionConstant.karasev_upper_bound,
+    `PachSelectionConstant.corollary_two,
+    `PachSelectionConstant.corollary_two_limit_points,
+    `PachSelectionConstant.cyclic_product_le,
+    `PachSelectionConstant.cyclic_product_le_of_minors,
+    `PachSelectionConstant.claim_five,
+    `PachSelectionConstant.exists_potential,
+    `PachSelectionConstant.exists_selection_of_measures,
+    `PachSelectionConstant.exists_diagonal_scaling,
+    `PachSelectionConstant.exists_diagonal_scaling_norm,
+    `PachSelectionConstant.isPachConstant_iff]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
