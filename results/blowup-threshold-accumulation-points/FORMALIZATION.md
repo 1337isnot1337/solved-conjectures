@@ -1,5 +1,7 @@
 # Lean formalization of the accumulation points of blowup thresholds
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3760) with Claude Opus 5.6.
+
 Theorem 1 and Corollary 2 of the [written proof](PROOF.md) are fully proved in Lean, with no assumed theorem. Corollary 2 is Conjecture 4.7 of Huang and Liu. The main file is [BlowupThresholdAccumulationPoints.lean](../../lean/Conjectures/BlowupThresholdAccumulationPoints.lean), and all names below are in the namespace `BlowupThresholdAccumulationPoints` unless another one is given.
 
 ## Definitions

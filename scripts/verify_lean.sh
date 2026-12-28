@@ -10985,6 +10985,43 @@ modules=(
   Conjectures.RotundSmoothBallTilings.Stage
   Conjectures.RotundSmoothBallTilings.Step
   Conjectures.RotundSmoothBallTilings
+  Conjectures.MendesFrancePisotCantor.Angles
+  Conjectures.MendesFrancePisotCantor.Coeff
+  Conjectures.MendesFrancePisotCantor.Cubic
+  Conjectures.MendesFrancePisotCantor.Reduction
+  Conjectures.MendesFrancePisotCantor.Transfer
+  Conjectures.MendesFrancePisotCantor
+  Conjectures.ZanelloLevelInterval.AddVariable
+  Conjectures.ZanelloLevelInterval.BaseChange
+  Conjectures.ZanelloLevelInterval.Blocks
+  Conjectures.ZanelloLevelInterval.Chain
+  Conjectures.ZanelloLevelInterval.ChangeVars
+  Conjectures.ZanelloLevelInterval.Connect
+  Conjectures.ZanelloLevelInterval.Construct
+  Conjectures.ZanelloLevelInterval.Contraction
+  Conjectures.ZanelloLevelInterval.Counting
+  Conjectures.ZanelloLevelInterval.Cubics
+  Conjectures.ZanelloLevelInterval.Defs
+  Conjectures.ZanelloLevelInterval.Descend
+  Conjectures.ZanelloLevelInterval.Failure
+  Conjectures.ZanelloLevelInterval.Generic
+  Conjectures.ZanelloLevelInterval.Higher
+  Conjectures.ZanelloLevelInterval.Initial
+  Conjectures.ZanelloLevelInterval.InverseSystem
+  Conjectures.ZanelloLevelInterval.Monomial
+  Conjectures.ZanelloLevelInterval.MonomialLevel
+  Conjectures.ZanelloLevelInterval.Necessity
+  Conjectures.ZanelloLevelInterval.Points
+  Conjectures.ZanelloLevelInterval.Positive
+  Conjectures.ZanelloLevelInterval.Quartic
+  Conjectures.ZanelloLevelInterval.Restrict
+  Conjectures.ZanelloLevelInterval.Select
+  Conjectures.ZanelloLevelInterval.Small
+  Conjectures.ZanelloLevelInterval.Steps
+  Conjectures.ZanelloLevelInterval.Structure
+  Conjectures.ZanelloLevelInterval.Types
+  Conjectures.ZanelloLevelInterval.Vary
+  Conjectures.ZanelloLevelInterval
   Conjectures.BlowupThresholdAccumulationPoints.Defs
   Conjectures.BlowupThresholdAccumulationPoints.Embed
   Conjectures.BlowupThresholdAccumulationPoints.Lower

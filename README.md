@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 629 ranked results:** ✅ 368 verified · 🟡🟢 82 partial · ⬜ 179 none
+**Lean proofs of the 629 ranked results:** ✅ 369 verified · 🟡🟢 83 partial · ⬜ 177 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -73,7 +73,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **79.** [Pairs of Gorenstein Hilbert function entries over every field](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gorenstein-hilbert-minima/README.md) | ⬜ | **369.** [Alon–Pham’s all-density question for random sumsets](results/random-sumset-progressions/) | 🟡 |
 | **80.** [Alon–Bucić–Sudakov’s fixed-power conjecture for locally Ramsey graphs](results/erdos-805-local-ramsey/) | ✅ | **370.** [Hajdu–Sárközy’s shifted-product total primitivity conjecture](results/hajdu-sarkozy-shifted-products/) | ✅ |
 | **81.** [Algom’s question on Rajchman measures in Pisot bases](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pisot-rajchman-normality/README.md) | ⬜ | **371.** [Hajdu–Sárközy’s shifted-power perturbation conjecture](results/hajdu-sarkozy-shifted-power-perturbations/) | ✅ |
-| **82.** [Mendès France on uniform distribution in Pisot Cantor sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mendes-france-pisot-cantor/README.md) | ⬜ | **372.** [Eriksson’s high-dimensional sparse-ruler conjecture](results/eriksson-high-dimensional-rulers/) | 🟡 |
+| **82.** [Mendès France on uniform distribution in Pisot Cantor sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mendes-france-pisot-cantor/README.md) | 🟡 | **372.** [Eriksson’s high-dimensional sparse-ruler conjecture](results/eriksson-high-dimensional-rulers/) | 🟡 |
 | **83.** [Erdős–Hajnal on finite coloring numbers](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-finite-coloring-number/README.md) | ✅ | **373.** [Erdős–Nathanson on squarefree partitions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-nathanson-squarefree-partitions/README.md) | ✅ |
 | **84.** [Erdős’s one-third pinned-distance conjecture](results/erdos-general-position-pinned-distances/) | ✅ | **374.** [Johnson’s question on blocks in nearly Sidon sumsets](results/johnson-nearly-sidon-blocks/) | 🟡 |
 | **85.** [Aharoni–Korman’s fish bone conjecture for bounded width](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/aharoni-korman-fish-bone/README.md) | ⬜ | **375.** [Edel–Pott’s APN switching invariant problem](results/inverse-apn-switching/) | 🟡 |
@@ -235,7 +235,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **241.** [Billey–Konvalinka–Swanson’s tableau local limit conjecture](results/bks-tableau-local-limit/) | ✅ | **531.** [Chandran–Di Stefano–Haritha–Thomas–Tuite general-position conjecture](results/general-position-nordhaus-gaddum/) | ✅ |
 | **242.** [Zanello on the first half of level Hilbert functions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-first-half/README.md) | ⬜ | **532.** [The lower oriented general position NP-hardness conjecture](results/lower-oriented-general-position-np-hardness/) | 🟡 |
 | **243.** [Zanello’s question on unimodal level Hilbert functions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-unimodality/README.md) | ⬜ | **533.** [Fernandes et al.’s two-token chromatic conjecture](results/fernandes-two-token-chromatic/) | ✅ |
-| **244.** [Zanello’s Interval Conjecture for level algebras](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-interval/README.md) | ⬜ | **534.** [Bonfioli’s double-angle tiling conjecture](results/erdos-634-double-angle/) | ✅ |
+| **244.** [Zanello’s Interval Conjecture for level algebras](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-interval/README.md) | ✅ | **534.** [Bonfioli’s double-angle tiling conjecture](results/erdos-634-double-angle/) | ✅ |
 | **245.** [Zanello’s Gorenstein Interval Conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-gorenstein-interval/README.md) | ⬜ | **535.** [Permutation digraph general position conjecture](results/permutation-digraph-general-position/) | ✅ |
 | **246.** [Migliore–Nagel–Zanello on unimodal pure O-sequences](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pure-o-unimodality/README.md) | ⬜ | **536.** [General position number of oriented trees](results/general-position-oriented-trees/) | ✅ |
 | **247.** [Conway–Croft–Erdős–Guy’s angle distribution problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/conway-croft-erdos-guy-angle-distribution/README.md) | ✅ | **537.** [Oriented general position spectrum nonconstancy conjecture](results/oriented-general-position-spectrum-nonconstancy/) | ✅ |

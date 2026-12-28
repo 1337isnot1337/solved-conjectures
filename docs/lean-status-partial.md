@@ -4,6 +4,7 @@ These results have a Lean proof of part of the stated claim, or a proof that ass
 
 | Note | Status | Checked scope and remaining gap |
 | --- | --- | --- |
+| Mendès France on uniform distribution in Pisot Cantor sets | Partial | Lean verifies the cubic Pisot bases, two arithmetic bounds and [the reduction to a sequence of signs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mendes-france-pisot-cantor/FORMALIZATION.md). The existence of signs giving uniform distribution still relies on the written proof. |
 | Chen–Liu–Qi–Yang on full stars with bounded matching number | Partial | Lean proves Theorems 1 to 4 and the [bound on the number of formulas](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/full-star-matching/FORMALIZATION.md) in Theorem 5. The bound on bit operations for the written algorithm remains outside the Lean proof. |
 | Regular-simplex sphere covering conjecture | Partial | Strict improvements in every dimension at least five. Dimension four and stability remain. [Rank 21](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/mission-statements-20261226.md#rank-21). |
 | Alon–Pham’s all-density question for random sumsets | Partial | Uniform thresholds for each fixed length at least four. Growing lengths remain. [Rank 133](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/mission-statements-20261226.md#rank-133). |
