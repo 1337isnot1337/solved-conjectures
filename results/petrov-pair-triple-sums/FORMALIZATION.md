@@ -1,5 +1,7 @@
 # Lean formalization: distinct pair sums and triple sums
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3498) with Claude Sonnet 5.6.
+
 This covers the theorems of the written proof (`PROOF.md`), of the sharp asymptotic ratio (`ASYMPTOTIC.md`) and of the estimate for higher orders (`UNIFORM.md`). Everything is in the namespace `PetrovPairTripleSums`.
 
 ## Definitions

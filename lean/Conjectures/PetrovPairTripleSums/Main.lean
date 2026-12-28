@@ -2418,4 +2418,3 @@ theorem two_lt_three (A : Finset ℤ) (hA : 7 ≤ A.card) : W 2 A < W 3 A := by
   omega
 
 end PetrovPairTripleSums
-
