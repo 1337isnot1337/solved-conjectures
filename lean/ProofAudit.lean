@@ -19566,7 +19566,18 @@ run_cmd do
     `CodegreeRigidity.IsRigid.globallyRigid,
     `CodegreeRigidity.isRigid_of_dense,
     `CodegreeRigidity.isRigid_iff_exists,
-    `CodegreeRigidity.isRigid_one_iff]
+    `CodegreeRigidity.isRigid_one_iff,
+    `SmoothIsosystolic.positive_on_closure,
+    `SmoothIsosystolic.no_conjugate_time,
+    `SmoothIsosystolic.support_obstruction,
+    `SmoothIsosystolic.conformal_gain,
+    `SmoothIsosystolic.projected_length_four,
+    `SmoothIsosystolic.cutoff_corner,
+    `SmoothIsosystolic.cutoff_edge,
+    `NormalityBeyondPisot.branch_of_continuous_tests,
+    `NormalityBeyondPisot.conditional_tail,
+    `NormalityBeyondPisot.branch_atomless,
+    `HindmanStraussDensityJ.jset_counterexample]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

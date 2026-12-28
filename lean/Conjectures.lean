@@ -2846,3 +2846,6 @@ import Conjectures.NonPeakPointsFinitePaths
 import Conjectures.DurenTauberianCoefficients
 import Conjectures.InterleavingConvexCurves
 import Conjectures.CodegreeRigidity
+import Conjectures.SmoothIsosystolic
+import Conjectures.NormalityBeyondPisot
+import Conjectures.HindmanStraussDensityJ
