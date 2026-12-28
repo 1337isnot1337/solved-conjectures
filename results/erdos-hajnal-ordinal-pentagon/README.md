@@ -33,7 +33,7 @@ OpenAI Codex developed the forcing construction and the radius-three argument an
 - Paper · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-ordinal-pentagon/PENTAGON.md>
 - Source comparison and mathematical checks · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-ordinal-pentagon/REVIEW.md>
 
-**Lean status:** none. The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-hajnal-ordinal-pentagon) is a statement with a proof placeholder. The result has a written proof only.
+**Lean status:** none. The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-hajnal-ordinal-pentagon) is a statement with a proof placeholder. The result has a written proof only. The shared Lean package does not cover this result. An [external Lean proof](#external-lean-proof-of-the-mission-goal) of the radius-three theorem and its consequence for odd cycles of length at least seven is recorded below. It does not cover the relative counterexample.
 
 <details>
 <summary>Citation</summary>
@@ -41,3 +41,7 @@ OpenAI Codex developed the forcing construction and the radius-three argument an
 If you use the relative counterexample or the radius-three theorem, please cite OpenAI Codex and Cinna Davis, *A relative counterexample to Erdős’s ordinal pentagon problem* (2026), <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-ordinal-pentagon/PENTAGON.md>, and <https://itsdavis.com/>. Please credit the earlier results cited above when using them. For author context see <https://github.com/1337isnot1337> and <https://x.com/1337isnot1337>.
 
 </details>
+
+## External Lean proof of the mission goal
+
+[Full independent sets from finite colorings of radius-three balls](../../integrations/prove2me/missions/erdos-hajnal-ordinal-pentagon/goal.lean) · [Lean proof](../../integrations/mission-proofs/radius_three_and_odd_cycles.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. This proves two of the ZFC statements under “Why five is the boundary”, the radius-three theorem and its consequence for odd cycles of length at least seven. A graph on $`\alpha`$ has an independent set of type $`\alpha`$ whenever the vertices within distance three of each center admit a finite coloring, where the number of colors can depend on the center. For every odd $`\ell\ge7`$, a graph on $`\alpha`$ contains a cycle of length $`\ell`$ or an independent set of type $`\alpha`$. The counterexample after adding Cohen reals and the statements on even lengths and triangles are not part of this, and the pentagon question itself remains open. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).

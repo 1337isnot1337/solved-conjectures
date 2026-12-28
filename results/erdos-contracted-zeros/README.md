@@ -44,7 +44,7 @@ OpenAI Codex constructed the weights and developed the proofs. The source compar
 
 * Proof and appendix — <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-contracted-zeros/PROOF.md>
 * Sources and mathematical review — <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-contracted-zeros/REVIEW.md>
-**Lean status:** none. The [formalization plan](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-contracted-zeros) groups the statements from this paper. Each theorem awaits a proof.
+**Lean status:** none. The [formalization plan](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-contracted-zeros) groups the statements from this paper. Each theorem awaits a proof. The shared Lean package does not cover these statements. External Lean proofs of [a counterexample](#external-lean-proof-of-the-mission-goal) and of [the criterion for monotone tails](#external-lean-proof-of-a-mission-statement) are recorded below.
 
 <details>
 <summary>Citation</summary>
@@ -52,3 +52,11 @@ OpenAI Codex constructed the weights and developed the proofs. The source compar
 If you use these results, please credit OpenAI Codex and Cinna Davis, *Contracted zeros of orthogonal polynomials with rapidly decaying weights* (2026). Cite <https://itsdavis.com/> and the part of the proof you use at <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-contracted-zeros/PROOF.md>. Please cite Erdős for the question and the original authors for earlier results you use. For author background, Cinna Davis’s profiles are <https://github.com/1337isnot1337> and <https://x.com/1337isnot1337>.
 
 </details>
+
+## External Lean proof of the mission goal
+
+[A rapidly decaying weight whose contracted zeros violate the arcsine law](../../integrations/prove2me/missions/erdos-contracted-zeros/goal.lean) · [Lean proof](../../integrations/mission-proofs/decay_counterexample.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. This gives an even $`Q`$ that extends to an entire function, with $`Q''\ge2`$ on the real line and $`Q'(x)/x`$ nondecreasing for $`x>0`$, such that $`w=e^{-Q}`$ satisfies the standing assumptions and the displayed decay condition. Each monic orthogonal polynomial of degree $`n`$ has $`n`$ distinct real zeros, and the fraction of the contracted zeros with angle in $`(\pi/3,2\pi/3)`$ does not tend to $`1/3`$, so the conjecture fails for this weight. The semicircle limit, the degrees $`n_j`$, the limiting fraction $`1/3+\sqrt3/(2\pi)`$ and the example with limit $`\delta_0`$ are not part of the statement. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).
+
+## External Lean proof of a mission statement
+
+[Characterizing the angular law by the widths of the weight levels](../../integrations/prove2me/missions/erdos-contracted-zeros/erdos-contracted-zeros-monotone.lean) · [Lean proof](../../integrations/mission-proofs/monotone_tails_criterion.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. Under the standing assumptions on $`w`$, with $`w(x)`$ and $`w(-x)`$ nonincreasing for $`x\ge X>0`$, this proves that the three conditions above are equivalent. Condition 1 is stated as uniform distribution of the angles on $`[0,\pi]`$. The relation $`D_n\sim W(n)`$, the estimates for the two extremes, the form of the criterion for even weights and the remark on weights without symmetry are not part of the statement. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).

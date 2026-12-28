@@ -94,6 +94,15 @@ MISSIONS = [
     "pantone-bona-second-smallest-terminal/goal",
     "pantone-bona-second-largest-terminal/all-pattern-lengths",
     "pantone-bona-second-largest-terminal/goal",
+    "dvoretzky-erdos-random-power-series/random-fourier-series-full-dimensional-fibers",
+    "erdos-503-isosceles/parity",
+    "erdos-balanced-dichromatic/goal",
+    "erdos-contracted-zeros/goal",
+    "erdos-contracted-zeros/erdos-contracted-zeros-monotone",
+    "erdos-girth-six-induced/goal",
+    "erdos-girth-six-literal/goal",
+    "erdos-hajnal-ordinal-pentagon/goal",
+    "erdos-hajnal-countable-cliques/goal",
 ]
 
 
@@ -114,7 +123,7 @@ def main():
         modules = []
         for mission in MISSIONS:
             goal = (ROOT / "missions" / f"{mission}.lean").read_text(encoding="utf-8")
-            theorem = re.search(r"^theorem (\S+) ", goal, re.MULTILINE)[1]
+            theorem = re.search(r"^theorem (\S+)\s", goal, re.MULTILINE)[1]
             module = proof_module(theorem, modules)
             source = (PROOFS / f"{module}.lean").read_text(encoding="utf-8")
             print(f"Checking {theorem}", flush=True)
@@ -130,7 +139,7 @@ def main():
             compile_lean(build, env, path, "-o", str(path.with_suffix(".olean")))
             # Re-elaborate the original goal outside the proof file. Check the
             # exported constant directly, including every implicit parameter.
-            header, statement = goal.split(f"theorem {theorem} ", 1)
+            header, statement = re.split(rf"theorem {re.escape(theorem)}\s", goal, maxsplit=1)
             # The statement's colon ends a line, or stands on a one-line statement.
             binders, conclusion = re.split(r":\n|^: |(?<=\)) : ", statement, maxsplit=1)
             body = conclusion.rstrip().removesuffix(":= by sorry")

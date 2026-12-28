@@ -2,7 +2,7 @@
 
 [Lean source](../../lean/Conjectures/ErdosVertexCriticalOrientations.lean) · [Written proof](README.md)
 
-The theorem of the written proof for a fixed number of colours is formalized, including the statements for two colours and one colour. The estimates in [PATHS.md](PATHS.md) and [BALANCED.md](BALANCED.md) are not formalized.
+The theorem of the written proof for a fixed number of colours is formalized, including the statements for two colours and one colour. The estimates in [PATHS.md](PATHS.md) and [BALANCED.md](BALANCED.md) are not formalized. This describes the shared Lean package. An [external Lean proof](README.md#external-lean-proof-of-the-mission-goal) of the balanced estimate is recorded separately.
 
 ## Definitions
 
