@@ -18787,7 +18787,14 @@ run_cmd do
     `GemHomThreshold.lemma_one_components,
     `GemHomThreshold.lemma_one_edges,
     `GemHomThreshold.lemma_one_odd_walk,
-    `GemHomThreshold.graphVCDim_le_iff]
+    `GemHomThreshold.graphVCDim_le_iff,
+    `CircuitSystemsUniqueUnion.card_indices_le_two,
+    `CircuitSystemsUniqueUnion.conjecture_7_5,
+    `CircuitSystemsUniqueUnion.existsUnique_uniqueUnion_eq,
+    `CircuitSystemsUniqueUnion.isCographic,
+    `CircuitSystemsUniqueUnion.isCographic_delete_coloops,
+    `CircuitSystemsUniqueUnion.question_7_6,
+    `CircuitSystemsUniqueUnion.not_injective_uniqueUnion_example]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

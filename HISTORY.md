@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on circuit systems of matroids
+
+A new Lean module proves [Conjectures 7.4 and 7.5 of Dochtermann, Huang, Mawhinney, Oh and Xu](results/circuit-systems-unique-union/FORMALIZATION.md) on circuit systems, and the description of these systems by a graph.
+
 ## 28 December 2026 — Lean proof on the homomorphism threshold of the gem
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the proof that the homomorphism threshold of the gem is 2/5](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/homomorphism-threshold-gem/FORMALIZATION.md), also for graphs of bounded VC-dimension.
