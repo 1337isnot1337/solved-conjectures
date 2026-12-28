@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on the first half of level Hilbert functions
+
+New Lean modules prove that [level Hilbert functions of codimension at most three](results/zanello-level-first-half/FORMALIZATION.md) are flawless and that their first differences through the middle form an O-sequence, for every type and over every field.
+
 ## 28 December 2026 — Lean proof on pure O-sequences of type five
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize that [every pure O-sequence of type five in three variables is unimodal](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pure-o-type-five/FORMALIZATION.md). With non-unimodal level algebras of type five, this answers Question 9.1(b) of Boij, Migliore, Miró-Roig, Nagel and Zanello.
