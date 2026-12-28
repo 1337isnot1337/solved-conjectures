@@ -11268,6 +11268,12 @@ modules=(
   Conjectures.SubmaximalMinorsGin.Standard
   Conjectures.SubmaximalMinorsGin.TwoVariables
   Conjectures.SubmaximalMinorsGin
+  Conjectures.StabbingTrianglesFlats.Count
+  Conjectures.StabbingTrianglesFlats.Diagonal
+  Conjectures.StabbingTrianglesFlats.Minors
+  Conjectures.StabbingTrianglesFlats.Scales
+  Conjectures.StabbingTrianglesFlats.Signs
+  Conjectures.StabbingTrianglesFlats
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

@@ -12,6 +12,10 @@ New Lean modules answer [Cameron’s question](results/abelian-minimum-covers/FO
 
 New Lean modules construct [a hereditarily just infinite profinite group with a proper dense normal subgroup](results/just-infinite-dense-normal-subgroup/FORMALIZATION.md) that is not virtually abelian. This answers a problem of Caprace and Monod.
 
+## 28 December 2026 — Partial Lean proof on stabbing triangles by flats
+
+New Lean modules prove [the sharp upper bound for flats of codimension two that stab triangles](results/stabbing-triangles-flats/FORMALIZATION.md) in every dimension. The published lower bound of Bukh, Matoušek and Nivasch is a hypothesis of the equality.
+
 ## 28 December 2026 — Lean proof on fractional chromatic number and χ-boundedness
 
 New Lean modules give [negative answers to both questions of Nguyen](results/fractional-chi-boundedness/FORMALIZATION.md), with a construction from shift graphs that replaces the digraph on a sphere.
