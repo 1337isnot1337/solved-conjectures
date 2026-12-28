@@ -1,0 +1,43 @@
+{
+  "name": "Optimal tree decompositions with bag treewidth at most four",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "graph-theory"
+  ],
+  "goal": "Prove2MeOptimalTreeBags.optimal_bags",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeOptimalTreeBags",
+      "title": "Optimal tree decompositions with bag treewidth at most four — definitions",
+      "file": "Definitions/Def_Prove2MeOptimalTreeBags.lean",
+      "natural_language_statement": "A tree decomposition covers every edge in a bag. The tree nodes carrying any one vertex induce a nonempty connected graph. A width bound k permits at most k + 1 vertices per bag.",
+      "source": "Hendrey and Wood, Problem 1. https://arxiv.org/pdf/2511.22196#page=23",
+      "tags": [
+        "graph-theory",
+        "treewidth",
+        "graph-decompositions"
+      ],
+      "readback_sha256": "c140f76572f8a3c6b025506f1aa82c86fc340be2e8e486138230f4c688231f99",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "definitions-readback.md"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeOptimalTreeBags.optimal_bags",
+      "title": "Optimal tree decompositions with bag treewidth at most four",
+      "file": "missions/optimal-tree-decompositions-degree-four/goal.lean",
+      "natural_language_statement": "Every finite simple graph of maximum degree at most four has a minimum-width tree decomposition in which the graph induced by each bag has treewidth at most four.\n\n[Original source](https://arxiv.org/pdf/2511.22196#page=23) · [Published result](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/optimal-tree-decompositions-degree-four/README.md) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/optimal-tree-decompositions-degree-four/PROOF.md) · [Source and scope](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/optimal-tree-decompositions-degree-four/REVIEW.md)",
+      "source": "Hendrey and Wood, Problem 1. https://arxiv.org/pdf/2511.22196#page=23",
+      "tags": [
+        "graph-theory",
+        "treewidth",
+        "graph-decompositions"
+      ],
+      "readback_sha256": "7bc7c2aee600249a7e4a8125306a05ee6881be99675db035bb6fed35572b0779",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "goal-readback.md"
+    }
+  ],
+  "description": "description.md"
+}

@@ -1,0 +1,46 @@
+{
+  "name": "Splitting a polynomial J-set into two ordinary J-sets",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics",
+    "number-theory"
+  ],
+  "goal": "Prove2MePolynomialJSplit.partition_counterexample",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MePolynomialJSplit",
+      "title": "Splitting a polynomial J-set into two ordinary J-sets — definitions",
+      "file": "Definitions/Def_Prove2MePolynomialJSplit.lean",
+      "natural_language_statement": "An ordinary J-set simultaneously translates finite sums of any finite list of positive sequences along the same nonempty finite index set. The polynomial version additionally applies each chosen integer polynomial vanishing at zero to each sum. Avoidance excludes every indicated triple.",
+      "source": "Goswami, Luperi Baglini and Patra, Question 17. Two-color theorem and forbidden pattern (2). https://www.combinatorics.org/ojs/index.php/eljc/article/download/v30i4p36/pdf#page=10",
+      "tags": [
+        "combinatorics",
+        "number-theory",
+        "j-sets",
+        "ramsey-theory"
+      ],
+      "readback_sha256": "eaa37bc4ca61b20d94ab396266ffae946991eea78cd8f2339fbc22e814f56eb5",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "definitions-readback.md"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MePolynomialJSplit.partition_counterexample",
+      "title": "Splitting a polynomial J-set into two ordinary J-sets",
+      "file": "missions/polynomial-j-sets/goal.lean",
+      "natural_language_statement": "There are disjoint ordinary J-sets B and C of positive integers whose union is a polynomial J-set even for integer coefficients. Neither cell contains b, b+t, b+t² for positive b and any nonempty finite subsum t of the sequence 2^((j+1)!) indexed by j ≥ 1.\n\n[Original source](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v30i4p36/pdf#page=10) · [Published result](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/polynomial-j-sets/README.md) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/polynomial-j-sets/PROOF.md) · [Source and scope](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/polynomial-j-sets/AUDIT.md) · [Zhang, Question 5.10](https://arxiv.org/pdf/2501.11334#page=16) · [Further splitting results](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/polynomial-j-sets/SPLITTING.md)",
+      "source": "Goswami, Luperi Baglini and Patra, Question 17. Two-color theorem and forbidden pattern (2). https://www.combinatorics.org/ojs/index.php/eljc/article/download/v30i4p36/pdf#page=10",
+      "tags": [
+        "combinatorics",
+        "number-theory",
+        "j-sets",
+        "ramsey-theory"
+      ],
+      "readback_sha256": "ca9fb796f4fadb55ecdbbb051c4e2c47d72145814920c9156ec18fa807c55aa6",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "goal-readback.md"
+    }
+  ],
+  "description": "description.md"
+}

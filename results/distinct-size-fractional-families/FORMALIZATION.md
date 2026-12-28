@@ -1,5 +1,7 @@
 # Lean formalization of the exact order for distinct set sizes
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3664) with Claude Opus 5.6.
+
 Theorems 1 and 2 of the [written proof](PROOF.md) are proved in Lean, with no assumed results. The final statements are in [DistinctSizeFractionalFamilies.lean](../../lean/Conjectures/DistinctSizeFractionalFamilies.lean), in the namespace `DistinctSizeFractionalFamilies`.
 
 ## Definitions

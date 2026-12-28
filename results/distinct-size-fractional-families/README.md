@@ -25,6 +25,8 @@ The constants are not optimised. The exact maxima in the paper's Problems 4.1 to
 
 **Lean status:** full.
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3664) with Claude Opus 5.6.
+
 The [proof](PROOF.md) is written and has passed [independent internal reviews](REVIEW.md). Theorems 1 and 2 are [proved in Lean](FORMALIZATION.md). A [finite check](check_construction.py) builds complete examples with up to 513 sets, tests all pairs and triples, and tests the lemmas of the upper bound on them. The proof does not use it. From the repository root, with Python 3.10 or later, run
 
 ```sh
