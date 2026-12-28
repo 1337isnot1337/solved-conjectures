@@ -19414,7 +19414,19 @@ run_cmd do
     `RigidFunctions.waveOne_rigid_not_listed,
     `RigidFunctions.wave_not_rigid,
     `RigidFunctions.graphIsometric_iff_ambient,
-    `RigidFunctions.vertically_rigid_ne_zero_iff]
+    `RigidFunctions.vertically_rigid_ne_zero_iff,
+    `HomomorphismThresholdPositivity.theorem_one,
+    `HomomorphismThresholdPositivity.theorem_two,
+    `HomomorphismThresholdPositivity.theorem_three,
+    `HomomorphismThresholdPositivity.lemma_four,
+    `HomomorphismThresholdPositivity.proposition_five,
+    `HomomorphismThresholdPositivity.vcHomThreshold_pos,
+    `HomomorphismThresholdPositivity.family_pos,
+    `HomomorphismThresholdPositivity.all_odd_cycles_eq_zero,
+    `HomomorphismThresholdPositivity.exists_target,
+    `HomomorphismThresholdPositivity.oddCycles_le_homThreshold,
+    `HomomorphismThresholdPositivity.vcHomThreshold_le,
+    `HomomorphismThresholdPositivity.homThreshold_oddCycle_pos]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

@@ -582,6 +582,7 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 | Hàn–Rödl–Szabó density Folkman conjecture | Complete | `DensityFolkman` proves `densityFolkman_main`, `han_rodl_szabo_conjecture1_disproof`, `uniformHitting_unconditional`, `erdosRogers_uniform`, `coloringLemma_unconditional` and `valiant_brebner_routing_lemma` unconditionally with no assumed theorem. The separate fixed-ratio and regular Bollobás–Erdős–Tuza supplements remain written. [Scope](../results/bollobas-erdos-tuza-maximum-sets/FORMALIZATION.md) |
 | Zanello’s question on unimodal level Hilbert functions | Complete | [Scope](../results/zanello-level-unimodality/FORMALIZATION.md) |
 | Balka–Elekes on continuous rigid functions of several variables | Complete | [Scope](../results/rigid-functions/FORMALIZATION.md) |
+| Gishboliner–Huang–Liu on positive homomorphism thresholds | Complete | [Scope](../results/homomorphism-threshold-positivity/FORMALIZATION.md) |
 
 The full verification receipts are collected in [Lean verification checkpoints, part 1](lean-checkpoints-1.md), [Lean verification checkpoints, part 2](lean-checkpoints-2.md).
 

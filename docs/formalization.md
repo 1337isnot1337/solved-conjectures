@@ -1,6 +1,6 @@
 # Full formalization campaign
 
-Farzan Ahmed Hossain and Claude formalized Zanello’s threshold and both rigid function theorems.
+Farzan Ahmed Hossain and Claude formalized Zanello's bound, rigid functions and homomorphism thresholds.
 
 On 28 December [eleven proofs](https://github.com/1337isnot1337/solved-conjectures/pull/3756) completed five ranked claims. They also cover the two ovals in odd degrees, two line-crossing bounds and the law for cube centres at a fixed time. The record-time law remains separate.
 

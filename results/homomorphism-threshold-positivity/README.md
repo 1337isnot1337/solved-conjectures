@@ -15,7 +15,7 @@ The *homomorphism threshold* $`\delta_{\hom}(H)`$ is the smallest number with th
 
 [Review](REVIEW.md) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3360)
 
-**Lean status.** Not formalized.
+**Lean status:** full. All three theorems are [formalized in Lean](FORMALIZATION.md).
 
 ## How the proof works
 
