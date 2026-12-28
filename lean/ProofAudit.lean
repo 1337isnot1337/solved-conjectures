@@ -19010,7 +19010,13 @@ run_cmd do
     `LargeCoarseStructures.exists_independent_involutions,
     `LargeCoarseStructures.exists_family_monoid,
     `LargeCoarseStructures.exists_range_almost_subset,
-    `LargeCoarseStructures.exists_large_not_allFinitary]
+    `LargeCoarseStructures.exists_large_not_allFinitary,
+    `IndependentPairsMinimal.exists_minimal_subshift,
+    `IndependentPairsMinimal.question_4_38_false_IT,
+    `IndependentPairsMinimal.question_4_38_false_IE,
+    `IndependentPairsMinimal.question_4_38_false_IN,
+    `IndependentPairsMinimal.card_independenceSet_le,
+    `IndependentPairsMinimal.card_independenceSet_le_sixteen]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

@@ -10791,6 +10791,10 @@ modules=(
   Conjectures.LargeCoarseStructures.Step
   Conjectures.LargeCoarseStructures.Tower
   Conjectures.LargeCoarseStructures
+  Conjectures.IndependentPairsMinimal.Defs
+  Conjectures.IndependentPairsMinimal.Valuation
+  Conjectures.IndependentPairsMinimal.Words
+  Conjectures.IndependentPairsMinimal
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

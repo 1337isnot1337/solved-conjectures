@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 629 ranked results:** ✅ 340 verified · 🟡🟢 75 partial · ⬜ 214 none
+**Lean proofs of the 629 ranked results:** ✅ 341 verified · 🟡🟢 75 partial · ⬜ 213 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -262,7 +262,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **268.** [De Bernardi and coauthors on packing constants of renormed Hilbert space](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hilbert-renorming-packing-constant/README.md) | ⬜ | **558.** [Bernardi–Morales's delta-process conjecture](results/bernardi-morales-delta/) | ✅ |
 | **269.** [De Bernardi and coauthors on packing constants of sums with ℓ₁](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/l1-sums-packing-constant/README.md) | ✅ | **559.** [Gilmore's crossing–nesting conjecture](results/gilmore-crossing-nesting/) | ✅ |
 | **270.** [Klee–Tricot’s conjecture on flats in convex tilings (“at most” version)](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/klee-tricot-flats/README.md) | ⬜ | **560.** [Zeng’s unscaled interlacing question](results/zeng-unscaled-interlacing/) | ✅ |
-| **271.** [García-Ramos–Li on independent pairs in minimal systems](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/independent-pairs-minimal/README.md) | ⬜ | **561.** [Sagan–Wilson’s plactic centralizer conjecture](results/sagan-wilson-plactic/) | ✅ |
+| **271.** [García-Ramos–Li on independent pairs in minimal systems](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/independent-pairs-minimal/README.md) | ✅ | **561.** [Sagan–Wilson’s plactic centralizer conjecture](results/sagan-wilson-plactic/) | ✅ |
 | **272.** [Guo–Kang–Zwaneveld on vertex-transitive Seymour orientations](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/transitive-spheres/README.md) | ✅ | **562.** [Chern–Fu–Lin’s joint Eulerian equidistribution conjecture](results/chern-fu-lin-joint-eulerian/) | ✅ |
 | **273.** [Parashar’s regular constituent conjecture](results/parashar-gln-regular-principal-series/) | 🟡 | **563.** [Defant–Engen–Miller’s Lassalle refinement conjecture](results/defant-engen-miller-lassalle/) | ✅ |
 | **274.** [Anil Kumar–Prajapati on noncommuting sets in unitriangular groups](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unitriangular-cliques/README.md) | ⬜ | **564.** [Chern–Fu–Lin’s three-statistic equidistribution conjecture](results/chern-fu-lin-three-statistic/) | ✅ |

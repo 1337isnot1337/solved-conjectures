@@ -2793,3 +2793,4 @@ import Conjectures.OmegaBoundedSuitableSets
 import Conjectures.BohrSuitableSets
 import Conjectures.WreathCycleIndex
 import Conjectures.LargeCoarseStructures
+import Conjectures.IndependentPairsMinimal

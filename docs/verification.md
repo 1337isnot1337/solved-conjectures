@@ -5672,6 +5672,10 @@ The Lean module [`WreathCycleIndex.lean`](https://github.com/1337isnot1337/solve
 
 The Lean module [`LargeCoarseStructures.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/LargeCoarseStructures.lean) proves in ZFC that there are exactly 2^𝔠 pairwise non-asymorphic large finitary coarse structures on the natural numbers. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/large-coarse-structures/FORMALIZATION.md).
 
+## García-Ramos–Li on independent pairs in minimal systems
+
+The Lean module [`IndependentPairsMinimal.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/IndependentPairsMinimal.lean) proves that for every k at least 3 some minimal subshift has k points of which any k − 1 are independent together, while all k are not. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/independent-pairs-minimal/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

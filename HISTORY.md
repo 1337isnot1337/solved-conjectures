@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on independent pairs in minimal systems
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3727) with Claude Opus 5.6. New Lean modules give the negative answer to [Question 4.38 of García-Ramos and Li](results/independent-pairs-minimal/FORMALIZATION.md) for IT-tuples, IE-tuples and IN-tuples.
+
 ## 28 December 2026 — Lean proof on large coarse structures
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3726) with Claude Opus 5.6. New Lean modules give the positive answer to [Problem 6.16 of Banakh](results/large-coarse-structures/FORMALIZATION.md) in ZFC, with the largest possible number of structures.
