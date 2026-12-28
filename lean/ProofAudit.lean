@@ -18848,7 +18848,19 @@ run_cmd do
     `YangKappaDepth.greedy_not_maximal,
     `YangKappaDepth.A_six,
     `YangKappaDepth.literal_reading,
-    `YangKappaDepth.not_depthConjecture_literal]
+    `YangKappaDepth.not_depthConjecture_literal,
+    `ErdosReddyReciprocal.error_root_limit,
+    `ErdosReddyReciprocal.complexError_root_limit,
+    `ErdosReddyReciprocal.sInf_error_root_limit,
+    `ErdosReddyReciprocal.erdos_reddy_problem_two,
+    `ErdosReddyReciprocal.perfectlyRegular_iff,
+    `ErdosReddyReciprocal.existsUnique_isBetaMedian,
+    `ErdosReddyReciprocal.isBetaMedian_one,
+    `ErdosReddyReciprocal.isBetaMedian_half,
+    `ErdosReddyReciprocal.rate_half,
+    `ErdosReddyReciprocal.error_exp_root_limit,
+    `ErdosReddyReciprocal.error_lt_of_order_lt,
+    `ErdosReddyReciprocal.problem_ten_fails_without_signs]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

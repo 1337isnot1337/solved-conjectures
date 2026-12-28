@@ -557,7 +557,7 @@ These entries have later solutions, pending claims or earlier work that affects 
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Erdős–Reddy’s reciprocal approximation problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-reddy-reciprocal-approximation/README.md) | The $`n`$th root of the least uniform error in approximating $`1/f`$ by $`1/P`$ tends to $`(1-\sqrt{1-u})/(1+\sqrt{1-u})`$, where $`u`$ is the median of the beta distribution with parameters $`\rho,1/2`$. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-reddy-reciprocal-approximation/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-reddy-reciprocal-approximation/REVIEW.md) |
+| [Erdős–Reddy’s reciprocal approximation problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-reddy-reciprocal-approximation/README.md) | The $`n`$th root of the least uniform error in approximating $`1/f`$ by $`1/P`$ tends to $`(1-\sqrt{1-u})/(1+\sqrt{1-u})`$, where $`u`$ is the median of the beta distribution with parameters $`\rho,1/2`$. | ✅ Complete | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-reddy-reciprocal-approximation/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-reddy-reciprocal-approximation/REVIEW.md) · [Lean scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-reddy-reciprocal-approximation/FORMALIZATION.md) |
 
 ## Exceptional directions of gap series
 

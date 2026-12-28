@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof of the reciprocal approximation rate
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the exact rate of reciprocal polynomial approximation on the half-line](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-reddy-reciprocal-approximation/FORMALIZATION.md). This answers Problem 2 of Erdős and Reddy. The two readings of their Problem 10 are covered too.
+
 ## 28 December 2026 — Lean disproof of Yang’s depth conjecture
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the proof that Yang’s Conjecture 5.1 is false](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/yang-kappa-depth/FORMALIZATION.md), with the sequence of depth 82 in the written proof. They also cover the printed form of the recurrence.

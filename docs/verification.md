@@ -5530,6 +5530,10 @@ The Lean module [`InverseCliques.lean`](https://github.com/1337isnot1337/solved-
 
 The Lean module [`YangKappaDepth.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/YangKappaDepth.lean) proves that a non-enlargeable sequence of depth 82 exists in the third of Yang’s classes, so the joint conjecture is false. It also covers the printed form of the recurrence. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/yang-kappa-depth/FORMALIZATION.md).
 
+## Erdős–Reddy’s reciprocal approximation problem
+
+The Lean module [`ErdosReddyReciprocal.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/ErdosReddyReciprocal.lean) proves the exact limit of the nth root of the error, which answers Problem 2 of Erdős and Reddy, and both readings of their Problem 10. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-reddy-reciprocal-approximation/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

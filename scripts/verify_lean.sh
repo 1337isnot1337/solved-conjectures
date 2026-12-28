@@ -10637,6 +10637,15 @@ modules=(
   Conjectures.YangKappaDepth.Estimates
   Conjectures.YangKappaDepth.Literal
   Conjectures.YangKappaDepth
+  Conjectures.ErdosReddyReciprocal.Comparison
+  Conjectures.ErdosReddyReciprocal.Growth
+  Conjectures.ErdosReddyReciprocal.Homogeneous
+  Conjectures.ErdosReddyReciprocal.Lower
+  Conjectures.ErdosReddyReciprocal.Mixture
+  Conjectures.ErdosReddyReciprocal.Nodes
+  Conjectures.ErdosReddyReciprocal.Potential
+  Conjectures.ErdosReddyReciprocal.Upper
+  Conjectures.ErdosReddyReciprocal
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
