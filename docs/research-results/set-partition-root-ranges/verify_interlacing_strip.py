@@ -11,7 +11,7 @@ from research import bezout, generate_block, generate_short, positive_definite
 
 def main():
     cpus = os.cpu_count() or 0
-    if cpus < 6:
+    if cpus < 6 and os.environ.get("GITHUB_ACTIONS") != "true":
         raise RuntimeError('At least six visible CPUs are needed for the one-worker budget')
     os.nice(19)
     start, cpu_start = monotonic(), process_time()
