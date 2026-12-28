@@ -1,5 +1,13 @@
 # History
 
+## 27 December 2026 — Dense systems of curves on surfaces
+
+Claude and Cinna Davis answer [Question 2 of Baader, Jörg and Kosanović](https://arxiv.org/pdf/2510.14429v1#page=2). For $`\alpha\gt1`$ the logarithm of the largest number of simple closed curves on the surface of genus $`g`$ with average intersection number at most $`g^\alpha`$ [is](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/dense-curve-systems/README.md) $`(3(\alpha-1)+o(1))\,g\log g`$. The fixed genus case answers [Question 3 of Jörg](https://arxiv.org/pdf/2403.05148v1#page=27). The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/dense-curve-systems/PROOF.md) uses a conformal metric that measures crossings by area. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/dense-curve-systems/REVIEW.md) lists the internal checks.
+
+## 27 December 2026 — The constant for polynomial curve systems
+
+Claude and Cinna Davis answer [Question 1 of Baader, Jörg and Parlier](https://arxiv.org/pdf/2601.20588v1#page=8). The least crossing number of $`g^{1+\alpha}`$ pairwise non-isotopic simple closed curves on the surface of genus $`g`$, divided by $`g^{1+2\alpha}(\log g)^2`$, [converges to](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polynomial-curve-systems/README.md) $`\alpha^2/(4\pi^2)`$. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polynomial-curve-systems/PROOF.md) extends the earlier result on sparse curve systems. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polynomial-curve-systems/REVIEW.md) lists the internal checks.
+
 ## 28 December 2026 — Lean proof on homogeneous approximation on polytopes that are not convex
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3717) with Claude Opus 5.6. New Lean modules give the negative answer to [Problem 6 in Kroó’s survey](results/kroo-nonconvex-polytopes/FORMALIZATION.md) in every dimension at least two. They also prove the lower bound for the exceptional zero set.
