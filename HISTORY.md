@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on grids and the weak Lefschetz property
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [Conjecture 8.1 of Favacchio and Migliore](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/grid-weak-lefschetz/FORMALIZATION.md) and decide the weak Lefschetz property for all grids on a smooth quadric.
+
 ## 28 December 2026 — Lean proof on compact sets and their squares
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize that [no nonempty compact perfect subset of the line has a differentiable map onto its square](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/compact-perfect-set-square/FORMALIZATION.md), which answers a question of Ciesielski and Jasinski.

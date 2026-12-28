@@ -2796,3 +2796,4 @@ import Conjectures.LargeCoarseStructures
 import Conjectures.IndependentPairsMinimal
 import Conjectures.ConnectedEdgePartitions
 import Conjectures.CompactPerfectSetSquare
+import Conjectures.GridWeakLefschetz

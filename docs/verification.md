@@ -5684,6 +5684,10 @@ The Lean module [`ConnectedEdgePartitions.lean`](https://github.com/1337isnot133
 
 The Lean module [`CompactPerfectSetSquare.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/CompactPerfectSetSquare.lean) proves that a compact set with at least two points in a finite-dimensional space has no pointwise Lipschitz map onto its square. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/compact-perfect-set-square/FORMALIZATION.md).
 
+## Favacchio–Migliore on grids and the weak Lefschetz property
+
+The Lean module [`GridWeakLefschetz.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/GridWeakLefschetz.lean) proves that powers of the linear forms dual to a nonsquare grid define an algebra without the weak Lefschetz property, and decides the property for all grids. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/grid-weak-lefschetz/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

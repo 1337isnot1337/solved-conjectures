@@ -164,6 +164,7 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 
 | Note | Status | Checked scope and remaining gap |
 | --- | --- | --- |
+| Favacchio–Migliore on grids and the weak Lefschetz property | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/grid-weak-lefschetz/FORMALIZATION.md) |
 | Ciesielski–Jasinski on differentiable maps of a compact set onto its square | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/compact-perfect-set-square/FORMALIZATION.md) |
 | Jünger–Reinelt–Pulleyblank conjecture on connected edge partitions | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/connected-edge-partitions/FORMALIZATION.md) |
 | García-Ramos–Li on independent pairs in minimal systems | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/independent-pairs-minimal/FORMALIZATION.md) |

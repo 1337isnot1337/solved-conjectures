@@ -10805,6 +10805,23 @@ modules=(
   Conjectures.CompactPerfectSetSquare.SelfConsistent
   Conjectures.CompactPerfectSetSquare.SmoothFixedPoint
   Conjectures.CompactPerfectSetSquare
+  Conjectures.GridWeakLefschetz.Cone
+  Conjectures.GridWeakLefschetz.Core
+  Conjectures.GridWeakLefschetz.Defs
+  Conjectures.GridWeakLefschetz.Dimension
+  Conjectures.GridWeakLefschetz.Duality
+  Conjectures.GridWeakLefschetz.Example
+  Conjectures.GridWeakLefschetz.Generic
+  Conjectures.GridWeakLefschetz.Geometry
+  Conjectures.GridWeakLefschetz.Matching
+  Conjectures.GridWeakLefschetz.NormalForm
+  Conjectures.GridWeakLefschetz.Numerics
+  Conjectures.GridWeakLefschetz.Restrict
+  Conjectures.GridWeakLefschetz.Shift
+  Conjectures.GridWeakLefschetz.Square
+  Conjectures.GridWeakLefschetz.Transport
+  Conjectures.GridWeakLefschetz.Upper
+  Conjectures.GridWeakLefschetz
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

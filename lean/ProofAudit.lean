@@ -19030,7 +19030,17 @@ run_cmd do
     `CompactPerfectSetSquare.no_compact_perfect_square,
     `CompactPerfectSetSquare.cantorSet_continuous_square,
     `CompactPerfectSetSquare.exists_continuous_range_eq_prod,
-    `CompactPerfectSetSquare.exists_fixedPoint_probSimplex]
+    `CompactPerfectSetSquare.exists_fixedPoint_probSimplex,
+    `GridWeakLefschetz.not_hasWLP_of_lt,
+    `GridWeakLefschetz.not_isLefschetz_of_lt,
+    `GridWeakLefschetz.hasWLP_iff,
+    `GridWeakLefschetz.exists_isLefschetz_iff,
+    `GridWeakLefschetz.sum_finrank_ker_ge,
+    `GridWeakLefschetz.sum_finrank_ker_add_finrank,
+    `GridWeakLefschetz.sum_finrank_ker_eq_square,
+    `GridWeakLefschetz.forcedValue_square,
+    `GridWeakLefschetz.exists_matching,
+    `GridWeakLefschetz.isGrid_gridPt]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
