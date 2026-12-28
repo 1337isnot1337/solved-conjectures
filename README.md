@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 629 ranked results:** ✅ 370 verified · 🟡🟢 83 partial · ⬜ 176 none
+**Lean proofs of the 629 ranked results:** ✅ 371 verified · 🟡🟢 83 partial · ⬜ 175 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -175,7 +175,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **181.** [Chung–Erdős–Graham’s covering product problem](results/ceg-covering-extrema/) | ✅ | **471.** [Dukes’s parity conjectures for signed involutions](results/dukes-signed-involutions/) | ✅ |
 | **182.** [Haralambis’s three-difference conjecture](results/haralambis-three-differences/) | ✅ | **472.** [Best–Marbach–Stones–Wanless on small covers of Latin squares](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/best-marbach-stones-wanless/README.md) | ✅ |
 | **183.** [En Gad–Yaakobi–Jiang–Bruck constant-weight strong WOM coding problem](results/constant-weight-strong-wom/) | ⬜ | **473.** [Billey–Konvalinka–Swanson on rectangular tableaux](results/bks-rectangular-tableaux/) | ⬜ |
-| **184.** [Matrices preserving essential combinatorial richness](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/essential-cr-matrix-preimages/README.md) | ⬜ | **474.** [Cameron’s question on groups containing all abelian groups of order p^m](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/abelian-minimum-covers/README.md) | ⬜ |
+| **184.** [Matrices preserving essential combinatorial richness](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/essential-cr-matrix-preimages/README.md) | ✅ | **474.** [Cameron’s question on groups containing all abelian groups of order p^m](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/abelian-minimum-covers/README.md) | ⬜ |
 | **185.** [Fan–Tringali’s power-monoid length-set conjecture](results/fan-tringali-power-monoid-lengths/) | ✅ | **475.** [Lê–Qiu’s order ratio for cyclic groups](results/le-qiu-order-ratio/) | ✅ |
 | **186.** [Prescribed differences of J-sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/j-sets-prescribed-differences/README.md) | ✅ | **476.** [Bogo–Li’s partial Hasse self-reciprocity conjecture](results/bogo-li-pi17-partial-hasse/) | 🟡 |
 | **187.** [Plasma AI’s rainbow seven-cycle questions and exact odd-cycle thresholds](results/rainbow-seven-cycle/) | ✅ | **477.** [Filipin–Fujita–Jurasić’s triangular D(n)-quadruple conjecture](results/filipin-fujita-jurasic-triangular-dn-quadruples/) | ✅ |

@@ -19296,7 +19296,19 @@ run_cmd do
     `CroftRotation.rotationProperty_closedBall,
     `CroftRotation.rotationProperty_ellipsoid,
     `CroftRotation.exists_rotationProperty,
-    `CroftRotation.RotationProperty.canRotate_of_isCompact]
+    `CroftRotation.RotationProperty.canRotate_of_isCompact,
+    `EssentialCrMatrixPreimages.tfae_pnat,
+    `EssentialCrMatrixPreimages.tfae_int,
+    `EssentialCrMatrixPreimages.isCR_solInt_iff,
+    `EssentialCrMatrixPreimages.schur_counterexample,
+    `EssentialCrMatrixPreimages.debnath_question,
+    `EssentialCrMatrixPreimages.exists_two_column_failure_pnat,
+    `EssentialCrMatrixPreimages.exists_two_column_failure_int,
+    `EssentialCrMatrixPreimages.exists_localized,
+    `EssentialCrMatrixPreimages.isCSet_solPNat,
+    `EssentialCrMatrixPreimages.imagePartitionRegular_schur,
+    `EssentialCrMatrixPreimages.double_example,
+    `EssentialCrMatrixPreimages.solPNat_double_odd]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

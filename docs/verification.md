@@ -5788,6 +5788,10 @@ The Lean module [`BlowupThresholdAccumulationPoints.lean`](https://github.com/13
 
 The Lean module [`CroftRotation.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/CroftRotation.lean) proves the counterexample in every dimension from three on, and that hulls of compact families of balls centred on a line can always be rotated. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/croft-rotation/FORMALIZATION.md).
 
+## Matrices preserving essential combinatorial richness
+
+The Lean module [`EssentialCrMatrixPreimages.lean`](../lean/Conjectures/EssentialCrMatrixPreimages.lean) proves which rational matrices pull essential combinatorially rich sets back to combinatorially rich sets, over the positive integers and over the integers. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/essential-cr-matrix-preimages/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite
