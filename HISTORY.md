@@ -6,7 +6,7 @@
 
 ## 28 December 2026 — Lean proof on an interval of blowup thresholds
 
-New Lean modules prove [that every rational number in $`[\frac25,\frac12)`$ is a blowup threshold](results/blowup-threshold-interval/FORMALIZATION.md), which confirms Conjecture 4.8 of Huang and Liu.
+New Lean modules prove [Conjecture 4.8 of Huang and Liu](results/blowup-threshold-interval/FORMALIZATION.md): every rational number in $`[\frac25,\frac12)`$ is a blowup threshold.
 
 ## 27 December 2026 — Closeness in coarse structures
 
