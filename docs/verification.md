@@ -5776,6 +5776,14 @@ The Lean module [`RotundSmoothBallTilings.lean`](https://github.com/1337isnot133
 
 The Lean module [`MendesFrancePisotCantor.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/MendesFrancePisotCantor.lean) proves the Pisot property of the cubic bases and the reduction to one observable. The existence of a letter sequence that makes it uniformly distributed is a hypothesis. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mendes-france-pisot-cantor/FORMALIZATION.md).
 
+## Zanello’s Interval Conjecture for level algebras
+
+The Lean module [`ZanelloLevelInterval.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/ZanelloLevelInterval.lean) disproves the conjecture over every field in every socle degree from four on, and proves it in characteristic zero through socle degree three. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-interval/FORMALIZATION.md).
+
+## Huang–Liu on accumulation points of blowup thresholds
+
+The Lean module [`BlowupThresholdAccumulationPoints.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/BlowupThresholdAccumulationPoints.lean) proves that (m-1)/m is an accumulation point of the blowup thresholds for every integer m at least 2. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/blowup-threshold-accumulation-points/FORMALIZATION.md).
+
 ## Pairs of Gorenstein Hilbert function entries over every field
 
 The Lean module [`GorensteinHilbertMinima.lean`](../lean/Conjectures/GorensteinHilbertMinima.lean) proves, over every field, the exact interval of values of a later entry in the first half when one earlier entry is given. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/gorenstein-hilbert-minima/FORMALIZATION.md).
