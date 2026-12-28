@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on shattered matchings
+
+New Lean modules prove [the bounds for shattered matchings in maximal intersecting families](results/shattered-matchings/FORMALIZATION.md) and the results of both notes.
+
 ## 27 December 2026 — Zanello on the first half of level Hilbert functions
 
 OpenAI Codex, Claude and Cinna Davis answer two parts of [Zanello’s Question 6](https://arxiv.org/pdf/2210.09447#page=7). [Every level Hilbert function in three variables](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-first-half/README.md) satisfies $`h_i\le h_j`$ for $`i\le j\le e-i`$, and its first differences through the middle count a set of monomials closed under divisors. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-first-half/PROOF.md) covers all types and all fields. It does not use the Lefschetz properties, from which these statements were known to follow.

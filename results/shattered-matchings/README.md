@@ -29,7 +29,9 @@ A [separate note](SEPARABLE.md) settles two counting questions.
 
 ## Verification
 
-The [main proof](PROOF.md), the [proof for n/2-element sets](SLICE.md) and the [note](SEPARABLE.md) are written and have passed [independent internal reviews](REVIEW.md). They are not Lean verified. A [finite check](check_small.py) tests the shattering criterion and the lower bound on every maximal intersecting family for $`n=2`$ through $`6`$, and the formulas of the note on all families for $`n=2`$ through $`4`$. It does not test the asymptotic upper bounds, which concern large $`n`$. From the repository root, with Python 3.10 or later, run
+**Lean status:** full. The numbered results of the proof and both notes are [proved in Lean](FORMALIZATION.md). The gap for $`n/2`$-element sets stays open.
+
+The [main proof](PROOF.md), the [proof for n/2-element sets](SLICE.md) and the [note](SEPARABLE.md) are written and have passed [independent internal reviews](REVIEW.md). A [finite check](check_small.py) tests the shattering criterion and the lower bound on every maximal intersecting family for $`n=2`$ through $`6`$, and the formulas of the note on all families for $`n=2`$ through $`4`$. It does not test the asymptotic upper bounds, which concern large $`n`$. From the repository root, with Python 3.10 or later, run
 
 ```sh
 python3 -I -B results/shattered-matchings/check_small.py

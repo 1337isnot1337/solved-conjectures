@@ -18432,7 +18432,20 @@ run_cmd do
     `BestMarbachStonesWanless.card_covers_congruence,
     `BestMarbachStonesWanless.latinHypercube_covers_congruence,
     `BestMarbachStonesWanless.card_covers_eq_card_transversals,
-    `BestMarbachStonesWanless.isLatinSquare_add]
+    `BestMarbachStonesWanless.isLatinSquare_add,
+    `ShatteredMatchings.kstar_bounds,
+    `ShatteredMatchings.tendsto_kstar_div,
+    `ShatteredMatchings.kstar_two_isBigO,
+    `ShatteredMatchings.kSlice_bounds,
+    `ShatteredMatchings.kSlice_eventually_le,
+    `ShatteredMatchings.kSlice_eventually_le_improved,
+    `ShatteredMatchings.kSlice_two_bounds,
+    `ShatteredMatchings.div_four_le_kSlice_two,
+    `ShatteredMatchings.kSlice_two_two,
+    `ShatteredMatchings.sepNum_formula,
+    `ShatteredMatchings.repNum_formula,
+    `ShatteredMatchings.isGreatest_kstar,
+    `ShatteredMatchings.isGreatest_kSlice]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

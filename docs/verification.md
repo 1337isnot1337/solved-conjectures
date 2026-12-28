@@ -5193,6 +5193,10 @@ The Lean module [`AchourSaturation.lean`](https://github.com/1337isnot1337/solve
 
 The Lean module [`BestMarbachStonesWanless.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/BestMarbachStonesWanless.lean) proves the written theorems and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/best-marbach-stones-wanless/FORMALIZATION.md).
 
+## Frankl–Pach’s shattered matchings in maximal intersecting families
+
+The Lean module [`ShatteredMatchings.lean`](../lean/Conjectures/ShatteredMatchings.lean) proves the bounds for all $`r\ge2`$, the better upper bound for $`n/2`$-element sets and the results on both counting questions. The gap for $`n/2`$-element sets stays open. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/shattered-matchings/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite
