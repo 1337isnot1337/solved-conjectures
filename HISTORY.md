@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on primitives of univalent functions
+
+A new Lean module proves [the negative answer to Campbell’s question](results/campbell-primitive-univalent/FORMALIZATION.md), also for functions without zeros and for the class $`S`$.
+
 ## 27 December 2026 — Lean proofs for the strong-valency problem
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) formalized the [ZFC implications](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-galvin-hajnal-strong-valency/FORMALIZATION.md) with Claude Sonnet 5.6. The consistency and independence statements are not formalized.
