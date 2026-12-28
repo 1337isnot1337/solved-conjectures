@@ -414,6 +414,8 @@ STATUS_LABEL_SLUGS = {
     "Favacchio–Migliore on grids and the weak Lefschetz property": "grid-weak-lefschetz",
     "Holleben’s questions on skeleta of simplicial complexes": "holleben-skeleton-questions",
     "Bukh–Nivasch on the depth of flats in the stretched grid": "stretched-grid-flats",
+    "Hendrey–Wood on the size of H in planar product structure": "product-structure-size-of-h",
+    "Bastide and coauthors on faithful universal graphs without a complete minor": "faithful-universal-graphs",
     "Pommerenke’s questions on the discriminants of compact plane sets": "discriminants-and-capacity",
     "Shapiro’s question on the disc algebra and homeomorphisms of the circle": "disc-algebra-homeomorphisms",
     "An unbranched level curve of infinite length for a bounded analytic function": "unbranched-level-curve",
