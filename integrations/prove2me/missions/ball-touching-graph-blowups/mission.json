@@ -1,0 +1,46 @@
+{
+  "name": "Apex-forest blowups for intersection graphs of fat convex bodies",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "discrete-geometry",
+    "graph-theory"
+  ],
+  "goal": "Prove2MeFatBodyIntersections.fat_body_blowup",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeFatBodyIntersections",
+      "title": "Apex-forest blowups for intersection graphs of fat convex bodies — definitions",
+      "file": "Definitions/Def_Prove2MeFatBodyIntersections.lean",
+      "natural_language_statement": "Deleting some vertex of an apex-forest leaves an acyclic graph. A fat convex body is compact and convex with nonempty interior and contains a closed ball of radius its diameter divided by the shape parameter.",
+      "source": "Dvořák and Wood, Open Problem 6, ball touching case. Theorem 1 of the linked proof. https://arxiv.org/pdf/2208.10074#page=22",
+      "tags": [
+        "discrete-geometry",
+        "graph-theory",
+        "convex-bodies",
+        "intersection-graphs"
+      ],
+      "readback_sha256": "b22c08413f53ca9bf1181b920036f3879422b65e6f7f48bce66d046fb0e657e8",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "definitions-readback.md"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeFatBodyIntersections.fat_body_blowup",
+      "title": "Apex-forest blowups for intersection graphs of fat convex bodies",
+      "file": "missions/ball-touching-graph-blowups/goal.lean",
+      "natural_language_statement": "For each d ≥ 2, α ≥ 2 and integer k ≥ 1, a constant C suffices for every family of n α-fat convex bodies in Euclidean d-space of interior ply at most k. Their intersection graph embeds in a blowup of an apex-forest with part size at most C n^(1 − 1/d).\n\n[Original source](https://arxiv.org/pdf/2208.10074#page=22) · [Published result](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/ball-touching-graph-blowups/README.md) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/ball-touching-graph-blowups/PROOF.md) · [Source and scope](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/ball-touching-graph-blowups/REVIEW.md)",
+      "source": "Dvořák and Wood, Open Problem 6, ball touching case. Theorem 1 of the linked proof. https://arxiv.org/pdf/2208.10074#page=22",
+      "tags": [
+        "discrete-geometry",
+        "graph-theory",
+        "convex-bodies",
+        "intersection-graphs"
+      ],
+      "readback_sha256": "244a695db94d70915a6485b772902901c2fa8c71b2d21fc2a3b7b3c1abd13580",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "goal-readback.md"
+    }
+  ],
+  "description": "description.md"
+}
