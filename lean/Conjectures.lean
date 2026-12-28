@@ -2724,4 +2724,5 @@ import Conjectures.ErdosKleitmanMaximalUnions
 import Conjectures.ErdosMoserBilevelSubgraphs
 import Conjectures.ErdosFaudreeSubdividedStars
 import Conjectures.ErdosGalvinHajnalStrongValency
+import Conjectures.FractionalErdosHajnal
 import Conjectures.OptimalTreeDecompositions

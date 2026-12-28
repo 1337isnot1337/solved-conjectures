@@ -10332,6 +10332,7 @@ modules=(
   Conjectures.ErdosMoserBilevelSubgraphs
   Conjectures.ErdosFaudreeSubdividedStars
   Conjectures.ErdosGalvinHajnalStrongValency
+  Conjectures.FractionalErdosHajnal
   Conjectures.OptimalTreeDecompositions
 )
 # Build proof modules one at a time so independent certificate reductions do
