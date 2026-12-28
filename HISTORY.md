@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Holleben’s question on unexpected systems of parameters
+
+Claude and Cinna Davis answer [Question 7.2 of Holleben](https://arxiv.org/pdf/2510.10884#page=23) positively. [Acyclic complexes](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unexpected-parameters-acyclic/README.md) with an unexpected system of parameters exist exactly from dimension 2 on. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unexpected-parameters-acyclic/PROOF.md) also shows that the barycentric subdivision of every acyclic Cohen–Macaulay complex of dimension at least 6 has one.
+
 ## 27 December 2026 — Yu’s question on generic initial ideals of submaximal minors
 
 Claude and Cinna Davis answer [Question 2 of Yu](https://arxiv.org/pdf/2506.05193#page=28) positively. The ideal of [submaximal minors](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/submaximal-minors-gin/README.md) of a generic square matrix and its diagonal initial ideal have the same generic initial ideal. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/submaximal-minors-gin/PROOF.md) gives this ideal explicitly.
