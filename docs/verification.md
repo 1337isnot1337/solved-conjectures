@@ -666,6 +666,18 @@ Read the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/r
 
 Read the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-elementary-group-without-simple-sections/PROOF.md). It uses no computation, so there is no program to run. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-elementary-group-without-simple-sections/AUDIT.md) lists the results it takes from the literature and the independent readings.
 
+## Caprace and Monod on closed groups of inner automorphisms
+
+Read the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/inner-automorphisms-not-closed/PROOF.md). It uses no computation, so there is no program to run. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/inner-automorphisms-not-closed/AUDIT.md) lists the results it takes from the literature and the independent readings.
+
+## Barnea, Ershov and Weigel on infinite sticky subgroups
+
+Read the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/sticky-subgroups-not-open/PROOF.md). It uses no computation, so there is no program to run. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/sticky-subgroups-not-open/AUDIT.md) lists the results it takes from the literature and the independent readings.
+
+## Reid on primitive groups with finite suborbits
+
+Read the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/primitive-group-not-well-founded/PROOF.md). It uses no computation, so there is no program to run. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/primitive-group-not-well-founded/AUDIT.md) lists the results it takes from the literature and the independent readings.
+
 ## Caprace and Monod on dense normal subgroups of just infinite groups
 
 Read the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/just-infinite-dense-normal-subgroup/PROOF.md). It uses no computation, so there is no program to run. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/just-infinite-dense-normal-subgroup/AUDIT.md) lists the results it takes from the literature and the independent readings.
@@ -729,6 +741,10 @@ Run `python3 -I -B results/holleben-skeleton-questions/check.py 12 1` from the r
 ## Yu’s question on generic initial ideals of submaximal minors
 
 Run `python3 -I -B results/submaximal-minors-gin/check.py` from the repository root. It takes about seven seconds. The [program](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/submaximal-minors-gin/check.py) checks the specialization in the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/submaximal-minors-gin/PROOF.md) for matrices with up to seven rows and both Lefschetz properties for five small cases with random linear forms. With `--control` it tests a wrong exponent and must exit with status 1. The proof does not depend on it. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/submaximal-minors-gin/AUDIT.md) lists the independent readings.
+
+## Holleben’s question on unexpected systems of parameters
+
+Run `python3 -I -B results/unexpected-parameters-acyclic/check.py` from the repository root. It takes about 35 seconds. The [program](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unexpected-parameters-acyclic/check.py) tests the definition for the small examples of the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unexpected-parameters-acyclic/PROOF.md) by linear algebra, all trees with at most five vertices, and the count of chains for barycentric subdivisions. With `--control` it tests a complex that violates the definition and must exit with status 1. The proof does not depend on it. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unexpected-parameters-acyclic/AUDIT.md) lists the independent readings.
 
 ## Migliore–Nagel–Zanello on unimodal pure O-sequences
 
