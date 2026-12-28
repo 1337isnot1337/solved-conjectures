@@ -2746,4 +2746,5 @@ import Conjectures.PolynomialJSets
 import Conjectures.RamaniPortCost
 import Conjectures.GriffithsRestrictedSums
 import Conjectures.CampbellPrimitiveUnivalent
+import Conjectures.PermutationInvariantLowerDensity
 import Conjectures.K123HomThreshold

@@ -10435,6 +10435,7 @@ modules=(
   Conjectures.GriffithsRestrictedSums.Compare
   Conjectures.GriffithsRestrictedSums
   Conjectures.CampbellPrimitiveUnivalent
+  Conjectures.PermutationInvariantLowerDensity
   Conjectures.K123HomThreshold
 )
 # Build proof modules one at a time so independent certificate reductions do
