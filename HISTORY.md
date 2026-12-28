@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Yang’s depth conjecture for reciprocal sums
+
+OpenAI Codex and Cinna Davis [disprove the joint assertion](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/yang-kappa-depth/README.md) in the third family. Their [sequence](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/yang-kappa-depth/PROOF.md) has a larger reciprocal sum than the greedy sequence, yet every positive iterate of the proposed operation loses. A [supplement](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/yang-kappa-depth/LITERAL.md) treats the printed formula separately.
+
 ## 27 December 2026 — Packing and covering constants of renormed Hilbert space and of sums with ℓ₁
 
 Claude and Cinna Davis answer [Problems 7.1, 7.2 and 7.4](https://arxiv.org/pdf/2602.12934v2.pdf#page=37) from a 2026 paper of De Bernardi, Russo, Sezgek and Somaglia.
