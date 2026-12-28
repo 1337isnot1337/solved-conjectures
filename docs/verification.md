@@ -5808,6 +5808,10 @@ The Lean module [`HollebenSkeletonQuestions.lean`](https://github.com/1337isnot1
 
 The Lean module [`PureOTypeFive.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/PureOTypeFive.lean) proves that type five forces unimodality for pure O-sequences in three variables, but not for level algebras of codimension three over infinite fields. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pure-o-type-five/FORMALIZATION.md).
 
+## Huynh and coauthors on universal graphs for list colouring
+
+The Lean module [`ListColourUniversal.lean`](../lean/Conjectures/ListColourUniversal.lean) proves that a universal graph exists exactly for lists of size at most 2. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/list-colour-universal/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

@@ -19358,7 +19358,15 @@ run_cmd do
     `PureOTypeFive.exists_type_five,
     `PureOTypeFive.exists_level,
     `PureOTypeFive.outsideIdeal_isLevelAlgebra,
-    `PureOTypeFive.fall_rise_bound]
+    `PureOTypeFive.fall_rise_bound,
+    `ListColourUniversal.hasUniversalGraph_iff,
+    `ListColourUniversal.not_contains_bounded_degree,
+    `ListColourUniversal.exists_larger_lists,
+    `ListColourUniversal.exists_larger_lists_lt,
+    `ListColourUniversal.lt_of_contains_choosable,
+    `ListColourUniversal.exists_degenerate_larger_lists,
+    `ListColourUniversal.alon_choice_number,
+    `ListColourUniversal.IsUniversal.contains]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

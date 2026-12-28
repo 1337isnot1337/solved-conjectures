@@ -11097,6 +11097,17 @@ modules=(
   Conjectures.PureOTypeFive.Triangle
   Conjectures.PureOTypeFive.Weiss
   Conjectures.PureOTypeFive
+  Conjectures.ListColourUniversal.Attached
+  Conjectures.ListColourUniversal.Basic
+  Conjectures.ListColourUniversal.Excess
+  Conjectures.ListColourUniversal.Gadgets
+  Conjectures.ListColourUniversal.Groupings
+  Conjectures.ListColourUniversal.Larger
+  Conjectures.ListColourUniversal.Negative
+  Conjectures.ListColourUniversal.Rounds
+  Conjectures.ListColourUniversal.Sparse
+  Conjectures.ListColourUniversal.Two
+  Conjectures.ListColourUniversal
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

@@ -23,7 +23,7 @@ The reviewer asked for a clearer choice of the subgraph $`F`$ in Section 4. That
 
 The same session then compared the [revised version](https://github.com/1337isnot1337/solved-conjectures/blob/63762f7865d666a73aa309e47cc20888d469f981/research/list-colour-universal/PROOF.md) (Git blob `c04a7f19601cec061c13ff6f801718e24df3b7d2`) with the first one and confirmed that only these places changed and that they are correct. This is the published text.
 
-These are internal mathematical reviews by AI systems. The proof has not been refereed or formalized.
+These are internal mathematical reviews by AI systems. The proof has not been refereed. A [Lean formalization](FORMALIZATION.md) was added later.
 
 ## Earlier work
 
