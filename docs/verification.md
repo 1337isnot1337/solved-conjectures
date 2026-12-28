@@ -5067,6 +5067,10 @@ The Lean module [`ErdosGalvinHajnalStrongValency.lean`](https://github.com/1337i
 
 The Lean module [`FractionalErdosHajnal.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/FractionalErdosHajnal.lean) proves the disproof for every girth at least five and is part of the `scripts/verify_lean.sh` package gate. One direction of the characterization takes Steiner’s theorem as a hypothesis. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fractional-erdos-hajnal/FORMALIZATION.md).
 
+## Fremlin’s question on the range of a positive operator
+
+The Lean module [`PositiveOperatorRange.lean`](../lean/Conjectures/PositiveOperatorRange.lean) proves that the range of a positive operator need not be order-closed, with Fremlin’s definitions. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/positive-operator-range-not-order-closed/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 552 ranked results:** ✅ 276 verified · 🟡🟢 72 partial · ⬜ 204 none
+**Lean proofs of the 552 ranked results:** ✅ 277 verified · 🟡🟢 72 partial · ⬜ 203 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -65,7 +65,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **71.** [Fremlin’s question on invariant measures of homogeneous compact spaces](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/homogeneous-compact-two-invariant-measures/README.md) | ⬜ | **322.** [Hajnal’s singular ordinal threshold](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hajnal-singular-cardinal-threshold/README.md) | 🟡 |
 | **72.** [Fremlin’s question on Hausdorff measures of the plane and the line](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hausdorff-measures-plane-line/README.md) | ⬜ | **323.** [Fremlin’s question on Rothberger’s property and the Sorgenfrey line](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rothberger-property-sorgenfrey/README.md) | ⬜ |
 | **73.** [Fremlin’s question on permutation-invariant lower densities](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/permutation-invariant-lower-density/README.md) | ⬜ | **324.** [Gutev’s question on weak selections](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/weak-selections-metrizable/README.md) | ⬜ |
-| **74.** [Erdős–Purdy on isosceles triangles in space](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-isosceles-triangles/README.md) | ⬜ | **325.** [Fremlin’s question on the range of a positive operator](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/positive-operator-range-not-order-closed/README.md) | ⬜ |
+| **74.** [Erdős–Purdy on isosceles triangles in space](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-isosceles-triangles/README.md) | ⬜ | **325.** [Fremlin’s question on the range of a positive operator](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/positive-operator-range-not-order-closed/README.md) | ✅ |
 | **75.** [Erdős on bounded loss of lemniscate components](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-lemniscate-component-deficit/README.md) | ⬜ | **326.** [Lambie-Hanson and Soukup’s maximal triangle-free colourings](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/maximal-triangle-free-colourings/README.md) | ⬜ |
 | **76.** [Ruzsa’s two-sided stability question at the proposed sublogarithmic rate](results/ruzsa-slow-bases/) | ⬜ | **327.** [Erdős–Galvin–Hajnal’s Shelah-graph avoidance problem](results/erdos-galvin-hajnal-shelah-graph-avoidance/) | 🟡 |
 | **77.** [Ruzsa’s exponent gap for higher sumsets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ruzsa-higher-sumsets/README.md) | ⬜ | **328.** [Erdős–Galvin–Hajnal’s strong-valency problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-galvin-hajnal-strong-valency/README.md) | 🟡 |
