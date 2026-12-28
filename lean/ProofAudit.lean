@@ -19129,7 +19129,15 @@ run_cmd do
     `ErdosPurdyIsoscelesTriangles.even_limit,
     `ErdosPurdyIsoscelesTriangles.odd_limit,
     `ErdosPurdyIsoscelesTriangles.circle_max,
-    `ErdosPurdyIsoscelesTriangles.regular_polygon_count]
+    `ErdosPurdyIsoscelesTriangles.regular_polygon_count,
+    `BeckerSchwarzianConvergence.becker_counterexample,
+    `BeckerSchwarzianConvergence.becker_question_negative,
+    `BeckerSchwarzianConvergence.limitMap_image,
+    `BeckerSchwarzianConvergence.limitMap_no_quasiconformal_extension_plane,
+    `BeckerSchwarzianConvergence.limitMap_no_quasiconformal_extension_sphere,
+    `BeckerSchwarzianConvergence.limitMap_laurent_zero,
+    `BeckerSchwarzianConvergence.approximant_laurent_zero,
+    `BeckerSchwarzianConvergence.tendsto_weighted_preSchwarzian_testPoint]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

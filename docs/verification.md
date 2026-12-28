@@ -5724,6 +5724,10 @@ The Lean module [`DiscAlgebraHomeomorphisms.lean`](https://github.com/1337isnot1
 
 The Lean module [`ErdosPurdyIsoscelesTriangles.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/ErdosPurdyIsoscelesTriangles.lean) proves the exact maximum number of noncollinear isosceles triangles for all large point sets in every fixed dimension at least three. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-isosceles-triangles/FORMALIZATION.md).
 
+## Becker’s question on Schwarzian and pre-Schwarzian convergence
+
+The Lean module [`BeckerSchwarzianConvergence.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/BeckerSchwarzianConvergence.lean) proves that convergence of the Schwarzian derivatives of normalised univalent functions does not imply convergence of the pre-Schwarzian derivatives. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/becker-schwarzian-convergence/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

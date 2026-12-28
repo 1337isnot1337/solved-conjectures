@@ -10909,6 +10909,11 @@ modules=(
   Conjectures.ErdosPurdyIsoscelesTriangles.Stability
   Conjectures.ErdosPurdyIsoscelesTriangles.Weights
   Conjectures.ErdosPurdyIsoscelesTriangles
+  Conjectures.BeckerSchwarzianConvergence.Basic
+  Conjectures.BeckerSchwarzianConvergence.Distances
+  Conjectures.BeckerSchwarzianConvergence.Extension
+  Conjectures.BeckerSchwarzianConvergence.Quasiconformal
+  Conjectures.BeckerSchwarzianConvergence
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

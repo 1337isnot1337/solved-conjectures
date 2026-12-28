@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 629 ranked results:** ✅ 350 verified · 🟡🟢 78 partial · ⬜ 201 none
+**Lean proofs of the 629 ranked results:** ✅ 351 verified · 🟡🟢 78 partial · ⬜ 200 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -222,7 +222,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **228.** [Erdős–Révész on ties among the longest head runs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-longest-head-runs/README.md) | ⬜ | **518.** [Alexandersson’s transportation polytope conjecture](results/alexandersson-transportation/) | ✅ |
 | **229.** [Rubel’s question on entire functions bounded on a set and bounded away from zero off it](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-bounded-entire/README.md) | ⬜ | **519.** [Alexandersson’s graphical dist conjecture](results/alexandersson-graphical-dist/) | ✅ |
 | **230.** [Erdős–Révész on discoveries in short planar windows](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-planar-short-windows/README.md) | ⬜ | **520.** [Merlini–Sala–Sala conjecture](results/merlini-sala-sala/) | ✅ |
-| **231.** [Becker’s question on Schwarzian and pre-Schwarzian convergence](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/becker-schwarzian-convergence/README.md) | ⬜ | **521.** [Chaudhary–Khmiri–Mazhouda conjecture](results/chaudhary-khmiri-mazhouda/) | ⬜ |
+| **231.** [Becker’s question on Schwarzian and pre-Schwarzian convergence](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/becker-schwarzian-convergence/README.md) | ✅ | **521.** [Chaudhary–Khmiri–Mazhouda conjecture](results/chaudhary-khmiri-mazhouda/) | ⬜ |
 | **232.** [Campbell’s question on primitives of univalent functions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/campbell-primitive-univalent/README.md) | ✅ | **522.** [Welton–Khudairi–Tuite terminal-set conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/welton-khudairi-tuite-terminal-set/README.md) | ⬜ |
 | **233.** [Kroó on the rate of homogeneous approximation on smooth convex bodies](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kroo-rate-smooth-bodies/README.md) | ⬜ | **523.** [Zero forcing in powers of grids](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/grid-power-zero-forcing/README.md) | ✅ |
 | **234.** [Kroó’s logarithmic lower bound for symmetric convex polytopes](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kroo-lower-bound-corners/README.md) | ✅ | **524.** [Fractional general position conjecture for square grids](results/fractional-general-position-square-grids/) | ✅ |
