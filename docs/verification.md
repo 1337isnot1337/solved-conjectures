@@ -5820,6 +5820,10 @@ The Lean module [`UnavoidableEquationsJSets.lean`](https://github.com/1337isnot1
 
 The Lean module [`ListColourUniversal.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/ListColourUniversal.lean) proves that a universal graph exists exactly for lists of size at most 2. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/list-colour-universal/FORMALIZATION.md).
 
+## Balka–Elekes on continuous rigid functions of several variables
+
+The Lean module [`RigidFunctions.lean`](../lean/Conjectures/RigidFunctions.lean) proves both classifications for every number of variables. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/rigid-functions/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

@@ -19389,7 +19389,21 @@ run_cmd do
     `ListColourUniversal.lt_of_contains_choosable,
     `ListColourUniversal.exists_degenerate_larger_lists,
     `ListColourUniversal.alon_choice_number,
-    `ListColourUniversal.IsUniversal.contains]
+    `ListColourUniversal.IsUniversal.contains,
+    `RigidFunctions.vertically_rigid_iff,
+    `RigidFunctions.listed_vertically_rigid,
+    `RigidFunctions.horizontally_rigid_iff,
+    `RigidFunctions.affine_horizontally_rigid,
+    `RigidFunctions.vertically_rigid_all_iff,
+    `RigidFunctions.horizontally_rigid_all_iff,
+    `RigidFunctions.vertically_rigid_iff_of_le_two,
+    `RigidFunctions.vertically_rigid_three_iff,
+    `RigidFunctions.screw_vertically_rigid,
+    `RigidFunctions.screw_not_flat,
+    `RigidFunctions.waveOne_rigid_not_listed,
+    `RigidFunctions.wave_not_rigid,
+    `RigidFunctions.graphIsometric_iff_ambient,
+    `RigidFunctions.vertically_rigid_ne_zero_iff]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

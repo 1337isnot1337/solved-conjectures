@@ -11131,6 +11131,21 @@ modules=(
   Conjectures.ListColourUniversal.Sparse
   Conjectures.ListColourUniversal.Two
   Conjectures.ListColourUniversal
+  Conjectures.RigidFunctions.Basic
+  Conjectures.RigidFunctions.Classification
+  Conjectures.RigidFunctions.Cone
+  Conjectures.RigidFunctions.Coordinates
+  Conjectures.RigidFunctions.Direction
+  Conjectures.RigidFunctions.Examples
+  Conjectures.RigidFunctions.Flow
+  Conjectures.RigidFunctions.Graph
+  Conjectures.RigidFunctions.Horizontal
+  Conjectures.RigidFunctions.OneParameter
+  Conjectures.RigidFunctions.Reduction
+  Conjectures.RigidFunctions.Split
+  Conjectures.RigidFunctions.Sufficiency
+  Conjectures.RigidFunctions.Vertical
+  Conjectures.RigidFunctions
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
