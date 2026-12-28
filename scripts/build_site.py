@@ -557,6 +557,7 @@ STATUS_LABEL_SLUGS = {
     "Cameron’s extremal problem related to biplanes": "cameron-biplane-extremal",
     "Recurrent continued fraction patterns in integer multiples": "continued-fraction-patterns-multiples",
     "Erdős on stretched exponential frequencies": "erdos-stretched-exponential-frequencies",
+    "Algom’s question on Rajchman measures in Pisot bases": "pisot-rajchman-normality",
     "Mendès France on uniform distribution in Pisot Cantor sets": "mendes-france-pisot-cantor",
     "Erdős–Révész on the largest visit class": "erdos-revesz-local-time-histogram",
     "Aougab–Souto’s conjecture on the number of curve types": "curve-type-growth",
