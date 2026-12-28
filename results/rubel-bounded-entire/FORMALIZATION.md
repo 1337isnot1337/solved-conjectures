@@ -1,5 +1,7 @@
 # Lean formalization of the answer to Rubel’s question
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3745) with Claude Opus 5.6.
+
 The [written theorem](PROOF.md) is proved in Lean 4 with Mathlib without extra hypotheses. The main statement is `RubelBoundedEntire.rubel_counterexample`. The negative answer to the question itself is `RubelBoundedEntire.rubel_question_false`.
 
 ## Statements
