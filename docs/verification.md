@@ -5824,6 +5824,14 @@ The Lean module [`ListColourUniversal.lean`](https://github.com/1337isnot1337/so
 
 The Lean module [`ZanelloLevelUnimodality.lean`](../lean/Conjectures/ZanelloLevelUnimodality.lean) proves that type at most four forces unimodality in codimension three over every field, with non-unimodal examples over every infinite field for larger types and for codimension four from type two on. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/zanello-level-unimodality/FORMALIZATION.md).
 
+## Balka–Elekes on continuous rigid functions of several variables
+
+The Lean module [`RigidFunctions.lean`](../lean/Conjectures/RigidFunctions.lean) proves both classifications for every number of variables. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/rigid-functions/FORMALIZATION.md).
+
+## Gishboliner–Huang–Liu on positive homomorphism thresholds
+
+The Lean module [`HomomorphismThresholdPositivity.lean`](../lean/Conjectures/HomomorphismThresholdPositivity.lean) proves that the homomorphism threshold of every non-bipartite graph is positive, also if only graphs of VC-dimension at most 4 are considered. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/homomorphism-threshold-positivity/FORMALIZATION.md).
+
 ## Dallard and coauthors on the independence degeneracy of fractionally tree-α-fragile classes
 
 The Lean module [`TreeAlphaFragileIndependenceDegeneracy.lean`](../lean/Conjectures/TreeAlphaFragileIndependenceDegeneracy.lean) proves the conjecture with an explicit bound, and the bounds for map graphs. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/tree-alpha-fragile-independence-degeneracy/FORMALIZATION.md).

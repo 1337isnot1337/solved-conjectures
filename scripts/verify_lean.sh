@@ -11146,6 +11146,29 @@ modules=(
   Conjectures.ZanelloLevelUnimodality.Split
   Conjectures.ZanelloLevelUnimodality.Three
   Conjectures.ZanelloLevelUnimodality
+  Conjectures.RigidFunctions.Basic
+  Conjectures.RigidFunctions.Classification
+  Conjectures.RigidFunctions.Cone
+  Conjectures.RigidFunctions.Coordinates
+  Conjectures.RigidFunctions.Direction
+  Conjectures.RigidFunctions.Examples
+  Conjectures.RigidFunctions.Flow
+  Conjectures.RigidFunctions.Graph
+  Conjectures.RigidFunctions.Horizontal
+  Conjectures.RigidFunctions.OneParameter
+  Conjectures.RigidFunctions.Reduction
+  Conjectures.RigidFunctions.Split
+  Conjectures.RigidFunctions.Sufficiency
+  Conjectures.RigidFunctions.Vertical
+  Conjectures.RigidFunctions
+  Conjectures.HomomorphismThresholdPositivity.Basic
+  Conjectures.HomomorphismThresholdPositivity.Dense
+  Conjectures.HomomorphismThresholdPositivity.Ramsey
+  Conjectures.HomomorphismThresholdPositivity.Shift
+  Conjectures.HomomorphismThresholdPositivity.Sparse
+  Conjectures.HomomorphismThresholdPositivity.Template
+  Conjectures.HomomorphismThresholdPositivity.Upper
+  Conjectures.HomomorphismThresholdPositivity
   Conjectures.TreeAlphaFragileIndependenceDegeneracy.Complete
   Conjectures.TreeAlphaFragileIndependenceDegeneracy.Construct
   Conjectures.TreeAlphaFragileIndependenceDegeneracy.Counting

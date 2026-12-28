@@ -1,5 +1,13 @@
 # History
 
+## 28 December 2026 — Lean proof on positive homomorphism thresholds
+
+New Lean modules prove that [the homomorphism threshold of every non-bipartite graph is positive](results/homomorphism-threshold-positivity/FORMALIZATION.md), also with VC-dimension at most 4. This answers a problem of Gishboliner, Huang and Liu.
+
+## 28 December 2026 — Lean proof on continuous rigid functions
+
+New Lean modules prove [the classification of the continuous rigid functions](results/rigid-functions/FORMALIZATION.md) of any number of variables, which Balka and Elekes asked for.
+
 ## 28 December 2026 — Lean proof on unimodal level Hilbert functions
 
 New Lean modules answer [Zanello’s Question 6](results/zanello-level-unimodality/FORMALIZATION.md). In codimension three, type at most four forces a level Hilbert function to be unimodal, and over infinite fields every larger type has non-unimodal examples.

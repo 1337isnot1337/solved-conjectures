@@ -42,6 +42,8 @@ theorem conjecture_1_4 {𝒢 : ∀ V : Type u, SimpleGraph V → Prop}
 - [MapGraph](../../lean/Conjectures/TreeAlphaFragileIndependenceDegeneracy/MapGraph.lean): `IsMapGraph g G` asks for a bipartite graph of Euler genus at most $`g`$ whose first part is the vertex set of $`G`$ and whose second part is finite, such that two distinct vertices of $`G`$ are adjacent if and only if they have a common neighbor.
 - [Separator](../../lean/Conjectures/TreeAlphaFragileIndependenceDegeneracy/Separator.lean): `IsCliqueSeparator` asks for a finite family of pairwise disjoint cliques such that every component of the graph without their union has at most two thirds of all vertices.
 
+Lean uses the flag description of a cellular embedding as its definition. The correspondence with drawings on topological surfaces lies outside this proof.
+
 ## Differences from the written proof
 
 - The upper bound in Proposition 3 does not use the auxiliary graph $`F`$. The Lean proof takes a minimal set of vertices in the second part that still gives all adjacencies, and counts faces with weights at their corners.
