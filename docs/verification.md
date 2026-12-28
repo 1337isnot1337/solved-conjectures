@@ -5688,6 +5688,10 @@ The Lean module [`CompactPerfectSetSquare.lean`](https://github.com/1337isnot133
 
 The Lean module [`GridWeakLefschetz.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/GridWeakLefschetz.lean) proves that powers of the linear forms dual to a nonsquare grid define an algebra without the weak Lefschetz property, and decides the property for all grids. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/grid-weak-lefschetz/FORMALIZATION.md).
 
+## Kroó on homogeneous approximation without symmetry
+
+The Lean module [`KrooNonsymmetricBodies.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/KrooNonsymmetricBodies.lean) proves that a unit ball has the homogeneous approximation property exactly when the origin is not on its boundary, and that nonsymmetric polytopes around the origin never have it. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kroo-nonsymmetric-bodies/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

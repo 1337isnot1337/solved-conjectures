@@ -19040,7 +19040,17 @@ run_cmd do
     `GridWeakLefschetz.sum_finrank_ker_eq_square,
     `GridWeakLefschetz.forcedValue_square,
     `GridWeakLefschetz.exists_matching,
-    `GridWeakLefschetz.isGrid_gridPt]
+    `GridWeakLefschetz.isGrid_gridPt,
+    `KrooNonsymmetricBodies.unitBall_hasHomogeneousApproximation_iff,
+    `KrooNonsymmetricBodies.polytope_not_hasHomogeneousApproximation,
+    `KrooNonsymmetricBodies.polytope_not_isPairLimit_one,
+    `KrooNonsymmetricBodies.isSmoothHypersurfaceNear,
+    `KrooNonsymmetricBodies.proposition_four,
+    `KrooNonsymmetricBodies.ellipsoid_hasHomogeneousApproximation_iff,
+    `KrooNonsymmetricBodies.exists_halfBall_not_isSmoothHypersurfaceNear,
+    `KrooNonsymmetricBodies.kroo_problem_seven,
+    `KrooNonsymmetricBodies.kroo_problem_eight,
+    `KrooNonsymmetricBodies.kroo_problem_nine]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
