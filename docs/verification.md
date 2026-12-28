@@ -5810,7 +5810,7 @@ The Lean module [`PureOTypeFive.lean`](https://github.com/1337isnot1337/solved-c
 
 ## Zanello on the first half of level Hilbert functions
 
-The Lean module [`ZanelloLevelFirstHalf.lean`](../lean/Conjectures/ZanelloLevelFirstHalf.lean) proves that level Hilbert functions of codimension at most three are flawless with a differentiable first half, for every type and over every field. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/zanello-level-first-half/FORMALIZATION.md).
+The Lean module [`ZanelloLevelFirstHalf.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/ZanelloLevelFirstHalf.lean) proves that level Hilbert functions of codimension at most three are flawless with a differentiable first half, for every type and over every field. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-first-half/FORMALIZATION.md).
 
 ## The separable derangement limit
 

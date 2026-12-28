@@ -1,5 +1,7 @@
 # Lean formalization of the first half of a level Hilbert function
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3769) with Claude Opus 5.6.
+
 The [Lean source](../../lean/Conjectures/ZanelloLevelFirstHalf.lean) proves both theorems of the [written proof](PROOF.md), its Lemma 1 and the example on the [result page](README.md). All statements hold for every type, and Theorems 1 and 2 hold over every field. No published theorem is assumed. All names below are in the namespace `ZanelloLevelFirstHalf`.
 
 ## Definitions

@@ -1,5 +1,7 @@
 # Rectangle partition asymptotics when both sides grow
 
+**Related work.** [Gajdzica, Visser, Zakarczemny and Żmija](https://arxiv.org/abs/2611.37813), submitted 27 November, also study rectangle asymptotics for fixed power growth and higher-dimensional box regimes. The 18 November estimate here is uniform for all widths $`w\ge h`$ as $`h`$ grows.
+
 [Collection](../../README.md) · [Catalogue](../../CONTENTS.md) · [Verification](../../docs/verification.md) · [Lean status](../../docs/lean-status.md)
 
 ## Result

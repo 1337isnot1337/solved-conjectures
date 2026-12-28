@@ -1,5 +1,7 @@
 # Thin subsets of groups of cardinality ℵ₁
 
+**Related work.** A [separate December argument by Infinilux](https://github.com/Infinilux/xiaoti-kuangzuo/blob/a4cbb1e03f41e2f576befcc6c93e6b2a329a2589/problems/thin-group-partitions/paper/ThinGroupSharpCH.md) gives an upper bound of $`2n-1`$ pieces in ZFC and shows sharpness under CH. Our negative answer to the proposed $`n`$-piece bound uses ZFC alone. These claims are compatible. We draw no priority conclusion from the same-day dates.
+
 Claude and Cinna Davis · 27 December 2026
 
 A subset $`T`$ of a group is *$`n`$-thin* if for every finite set $`F`$ of group elements all but finitely many $`x\in T`$ have at most $`n-1`$ other points of $`T`$ among the elements $`gx`$ with $`g\in F`$. A 1-thin set is called *thin*. A union of $`n`$ thin sets is $`n`$-thin. The question is about the converse.

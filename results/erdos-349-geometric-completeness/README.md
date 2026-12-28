@@ -1,5 +1,7 @@
 # Erdős–Graham 349 on complete sequences of geometric floors
 
+**Related work.** Adrián Vázquez Velasco’s Kiwi R228 gives almost-everywhere strong completeness below $`1.543689\ldots`$, fixing one parameter at a time. The result here has different quantifiers, including a deterministic criterion for algebraic bases below the plastic constant. See the [archived source identifiers](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/catalogue-review-20261228.md#kiwi-sources).
+
 **Partial theorem.** Let $`\rho`$ be the plastic constant, the positive root of $`x^3=x+1`$. Fix any algebraic $`1\lt\alpha\lt\rho`$ and any real $`t>0`$. Every sufficiently large integer is a sum of distinct terms of $`(\lfloor t\alpha^n\rfloor)_{n\ge1}`$ if and only if one finite prefix represents all residues modulo an explicit integer depending only on the minimal polynomial of $`\alpha`$. The prefix length has no prescribed bound.
 
 For a reduced rational base $`p/q`$, the modulus is $`\mathop{\mathrm{lcm}}(1,\ldots,p-1)`$. For example, at $`5/4`$ it is 12. For arbitrary real bases in this interval the modulus 6 suffices outside a countable set of pairs. With either parameter fixed, an odd term suffices outside a countable set of values of the other parameter.

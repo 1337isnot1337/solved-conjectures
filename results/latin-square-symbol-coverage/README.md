@@ -1,5 +1,7 @@
 # How small a submatrix can contain every symbol?
 
+**Related work.** Kiwi R553 studies a random set of rows and the proportion of symbols covered when columns can be chosen adaptively. The full-cover result here takes the worst case over Latin squares and optimizes the side length. See the [archived source identifiers](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/catalogue-review-20261228.md#kiwi-sources).
+
 OpenAI Codex and Cinna Davis, 27 December 2026.
 
 Take a Latin square of order $n$ and choose some of its rows and columns. How large must the two sets be to see every symbol at their intersections? The [question after Theorem 14 of Best, Marbach, Stones and Wanless](https://d-nb.info/1165856212/34#page=26) also asks how many distinct symbols are guaranteed when the dimensions are prescribed.

@@ -1,5 +1,7 @@
 # Source, prior work and verification
 
+**28 December comparison.** Bencs, Borbényi and Csikvári [submitted their paper](https://arxiv.org/abs/2612.19358) on 11 December. [Theorem 1.1](https://arxiv.org/pdf/2612.19358#page=4) covers $`q,w>0`$ and [Corollaries 1.4–1.5](https://arxiv.org/pdf/2612.19358#page=5) treat the connected-subgraph boundary. This overlaps the Tutte region $`x\ge1,\ y>1`$, since $`q=(x-1)(y-1)`$ and $`w=y-1`$. The [12 December project record](https://github.com/1337isnot1337/solved-conjectures/issues/1786#issuecomment-7657483454) and the [full Tutte result](https://github.com/1337isnot1337/solved-conjectures/issues/1786#issuecomment-7717091045) should be read with this overlap in mind. The latter also treats signed parameters and the coordinate axes, including the bridge condition. Submission times alone do not settle public priority.
+
 **12 December 2026.** This package addresses the random-cluster growth prediction in [issue 1786](https://github.com/1337isnot1337/solved-conjectures/issues/1786). It arose while studying component sizes in the separate [Merino–Welsh campaign](https://github.com/1337isnot1337/solved-conjectures/issues/44#issuecomment-7649063600). The graph product conjecture is outside this result.
 
 ## Exact source

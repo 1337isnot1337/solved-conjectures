@@ -1,6 +1,8 @@
 # Kusner’s conjecture in Manhattan space
 
-**Partial results on an open problem.** For arbitrary equilateral sets in $`\ell_1^d`$ we prove the upper bound $`(d/\pi)\log d+O(d\sqrt{\log d})`$. Under either of two symmetry hypotheses we obtain the sharp bound of $2d$ points and determine every case of equality. The general $2d$ bound remains open. [Research issue #1401](https://github.com/1337isnot1337/solved-conjectures/issues/1401)
+**Outside results.** [Chalmers and Ziegler](https://arxiv.org/abs/2612.20038) report equilateral sets of size arbitrarily large relative to the dimension. This contradicts the proposed $`2d`$ bound in general. The upper estimate and the results under symmetry hypotheses here remain separate.
+
+**Earlier partial results.** For arbitrary equilateral sets in $`\ell_1^d`$ we prove the upper bound $`(d/\pi)\log d+O(d\sqrt{\log d})`$. Under either of two symmetry hypotheses we obtain the sharp bound of $2d$ points and determine every case of equality. [Research issue #1401](https://github.com/1337isnot1337/solved-conjectures/issues/1401)
 
 An equilateral set has the same positive distance between every pair of distinct points. In Manhattan space the distance is the sum of the absolute coordinate differences. Here we scale the common distance to one.
 

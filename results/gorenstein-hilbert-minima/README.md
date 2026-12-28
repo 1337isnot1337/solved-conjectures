@@ -1,5 +1,7 @@
 # Pairs of Gorenstein Hilbert function entries over every field
 
+**Related work.** The characteristic restriction in Kiwi R401 was checked against an archived copy. Its public GitHub link was unavailable at this review. See the [archived source identifiers](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/catalogue-review-20261228.md#kiwi-sources).
+
 OpenAI Codex and [Cinna Davis](https://itsdavis.com/), 27 December 2026 · [Issue 3260](https://github.com/1337isnot1337/solved-conjectures/issues/3260)
 
 Which numbers can occur as the second entry $`h_2`$ of a standard graded Artinian Gorenstein Hilbert function of given codimension $`h_1`$ and socle degree $`e`$? [Migliore, Nagel and Zanello, Question 12](https://arxiv.org/pdf/math/0609414v3#page=7) ask when their lower bound is sharp.

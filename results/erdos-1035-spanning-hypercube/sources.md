@@ -1,5 +1,7 @@
 # Source, scope and prior work
 
+**28 December comparison.** [Kang, Kim and Zhang](https://arxiv.org/pdf/2612.33206#page=2) give a packing theorem for graphs of bounded fractional chromatic number. Applied to the $`d`$-cube and the complement of the host, its degree-product condition allows a missing fraction on the scale of $`(\log d)/d`$. Erdős 1035 asks for a **fixed** positive fraction independent of $`d`$.
+
 ## Statement
 
 Paul Erdős, [Some of my favorite solved and unsolved problems in graph theory](https://doi.org/10.1080/16073606.1993.9631741), *Quaestiones Mathematicae* 16 (1993), 333–350. [Erdős Problems 1035](https://www.erdosproblems.com/1035) places the question on page 345. I checked the publisher's bibliographic entry and the [problem-list record](https://www.erdosproblems.com/lists). The publisher PDF returned HTTP 403. My statement check used the tracker, its [discussion](https://www.erdosproblems.com/forum/thread/1035), the [formal-conjectures statement](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1035.lean) and the [Open Proof Network record](https://openproofnetwork.org/problems/erdos-1035/). I did not inspect a facsimile of page 345.

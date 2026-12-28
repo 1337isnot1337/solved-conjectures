@@ -2,7 +2,7 @@
 
 ## 28 December 2026 — Lean proof on the first half of level Hilbert functions
 
-New Lean modules prove that [level Hilbert functions of codimension at most three](results/zanello-level-first-half/FORMALIZATION.md) are flawless and that their first differences through the middle form an O-sequence, for every type and over every field.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize that [level Hilbert functions of codimension at most three](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-first-half/FORMALIZATION.md) are flawless and that their first differences through the middle form an O-sequence, for every type and over every field.
 
 ## 28 December 2026 — Lean proof on pure O-sequences of type five
 
@@ -11,6 +11,10 @@ New Lean modules prove that [level Hilbert functions of codimension at most thre
 ## 28 December 2026 — Lean proof on Holleben's skeleton questions
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize the [answers to Questions 8.1, 8.3 and 8.4 of Holleben](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/holleben-skeleton-questions/FORMALIZATION.md) on skeleta of simplicial complexes.
+
+## 28 December 2026 — Catalogue credit and status review
+
+The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/catalogue-review-20261228.md) distinguishes Batista’s original congruence from uniqueness of the maximizing triple, documents the overlap on the Tutte limit and updates the status of partial results when outside authors have claimed a general answer. The Tutte entry moves from 28 to 31 and uniqueness in Batista’s problem from 619 to 623. The two circular-index entries now distinguish a single deletion from multiple deletions. All ranked results retain their Lean coverage.
 
 ## 28 December 2026 — Earlier work on Erdős 66, 104 and 158
 

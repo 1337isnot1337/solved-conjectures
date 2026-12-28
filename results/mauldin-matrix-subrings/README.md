@@ -1,5 +1,7 @@
 # Mauldin’s problem on dimensions of matrix rings
 
+**Related work.** Kiwi S0348 cites the two-by-two theorem here as an input to a partial classification of the high-dimensional spectrum for analytic subrings in matrix sizes at least eight. See the [archived source identifiers](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/catalogue-review-20261228.md#kiwi-sources).
+
 The possible Hausdorff dimensions of Borel subrings of $`M_2(\mathbb R)`$ are exactly
 
 ```math
