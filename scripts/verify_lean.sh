@@ -10532,6 +10532,12 @@ modules=(
   Conjectures.BallTouchingBlowups.Treewidth
   Conjectures.BallTouchingBlowups.Grid
   Conjectures.BallTouchingBlowups
+  Conjectures.GirthCliqueFreeTargets.Filtration
+  Conjectures.GirthCliqueFreeTargets.GirthSix
+  Conjectures.GirthCliqueFreeTargets.Henson
+  Conjectures.GirthCliqueFreeTargets.LargeGirth
+  Conjectures.GirthCliqueFreeTargets.TriangleFree
+  Conjectures.GirthCliqueFreeTargets
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

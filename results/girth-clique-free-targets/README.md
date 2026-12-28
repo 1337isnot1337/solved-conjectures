@@ -12,7 +12,7 @@ By a theorem of Erdős, for every finite graph $`H`$ there are graphs of arbitra
 
 [Proof](PROOF.md) · [Review](REVIEW.md) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3508)
 
-**Lean status.** Not formalized.
+**Lean status:** full. The three theorems and the answer to the problem are [proved in Lean](FORMALIZATION.md).
 
 ## How the proof works
 

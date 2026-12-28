@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on girth and homomorphisms
+
+New Lean modules answer [Problem 10.1 of D. T. Soukup’s list](results/girth-clique-free-targets/FORMALIZATION.md). The statement is true for girth bounds up to 5 and false from 6 on. The theorem on Henson’s graph is covered too.
+
 ## 28 December 2026 — Separate page for partial Lean proofs
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to move the 150 rows for partial proofs from the [Lean status page](docs/lean-status.md) to [their own page](docs/lean-status-partial.md), because the page was close to its size limit. No row text or status changed.

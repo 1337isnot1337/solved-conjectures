@@ -18677,7 +18677,15 @@ run_cmd do
     `BallTouchingBlowups.hasCuts_fatGraph,
     `BallTouchingBlowups.grid_le,
     `BallTouchingBlowups.ApexForest.treewidthLE_two,
-    `BallTouchingBlowups.isContained_strongProduct_iff]
+    `BallTouchingBlowups.isContained_strongProduct_iff,
+    `GirthCliqueFreeTargets.problem_10_1,
+    `GirthCliqueFreeTargets.theorem_1,
+    `GirthCliqueFreeTargets.theorem_2,
+    `GirthCliqueFreeTargets.theorem_3,
+    `GirthCliqueFreeTargets.target_not_isBipartite,
+    `GirthCliqueFreeTargets.target_counterexample,
+    `GirthCliqueFreeTargets.exists_girth_eq_six,
+    `GirthCliqueFreeTargets.clique_condition_necessary]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
