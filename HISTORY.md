@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on prescribed differences of J-sets
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the realization theorems and the idempotent criterion](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/j-sets-prescribed-differences/FORMALIZATION.md), including a J-set that is not combinatorially rich.
+
 ## 27 December 2026 — Favacchio–Migliore on grids and the weak Lefschetz property
 
 Claude and Cinna Davis prove [Conjecture 8.1 of Favacchio and Migliore](https://arxiv.org/pdf/2406.09571#page=13). The $`d`$-th powers of the linear forms dual to an [$`a\times b`$ grid](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/grid-weak-lefschetz/README.md) with $`b>a\ge2`$ and $`d\ge a`$ define an algebra that fails the weak Lefschetz property. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/grid-weak-lefschetz/PROOF.md) compares the value of the Hilbert function forced by the property with an upper bound from the quadric.

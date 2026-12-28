@@ -10442,6 +10442,13 @@ modules=(
   Conjectures.CentralSetsHierarchy.Countable
   Conjectures.CentralSetsHierarchy.Blocks
   Conjectures.CentralSetsHierarchy
+  Conjectures.JSetsPrescribedDifferences.Defs
+  Conjectures.JSetsPrescribedDifferences.Ultra
+  Conjectures.JSetsPrescribedDifferences.Large
+  Conjectures.JSetsPrescribedDifferences.Build
+  Conjectures.JSetsPrescribedDifferences.Patterns
+  Conjectures.JSetsPrescribedDifferences.Examples
+  Conjectures.JSetsPrescribedDifferences
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
