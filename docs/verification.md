@@ -5506,6 +5506,14 @@ The Lean module [`K123HomThreshold.lean`](https://github.com/1337isnot1337/solve
 
 The Lean module [`GemHomThreshold.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/GemHomThreshold.lean) proves that the homomorphism threshold of the gem is 2/5, also for graphs of bounded VC-dimension. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/homomorphism-threshold-gem/FORMALIZATION.md).
 
+## Beringer’s Conjecture B on subdivisions and paradoxical reference graphs
+
+The Lean module [`BeringerConjectureB.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/BeringerConjectureB.lean) proves that Zeng’s digraph is dangerous although every subdigraph of every subdivision of it has a kernel. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/beringer-conjecture-b/FORMALIZATION.md).
+
+## Colinot–Newman on domination and the fractional dichromatic number of tournaments
+
+The Lean module [`TournamentDominationDichromatic.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/TournamentDominationDichromatic.lean) proves that both conjectures are false and that any bound a·χ + b needs a ≥ 3/2. The Lean kernel checks the property of squares modulo 19 and 67 that the two explicit examples need. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-domination-fractional-dichromatic/FORMALIZATION.md).
+
 ## Banakh–Protasov on closeness and metrizability
 
 The Lean module [`ClosenessCoarseStructures.lean`](../lean/Conjectures/ClosenessCoarseStructures.lean) proves the negative answers to Problems 2.11 and 2.14 of Banakh and Protasov, counts the structures with the same close pairs as the usual metric, and settles the question of Protasov on cellular structures. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/closeness-coarse-structures/FORMALIZATION.md).

@@ -10624,6 +10624,8 @@ modules=(
   Conjectures.GemHomThreshold.Upper
   Conjectures.GemHomThreshold.VC
   Conjectures.GemHomThreshold
+  Conjectures.BeringerConjectureB
+  Conjectures.TournamentDominationDichromatic
   Conjectures.ClosenessCoarseStructures.Basic
   Conjectures.ClosenessCoarseStructures.Cellular
   Conjectures.ClosenessCoarseStructures.Cuts
