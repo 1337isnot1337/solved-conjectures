@@ -1,5 +1,13 @@
 # History
 
+## 28 December 2026 — Lean proof on packings of even paths
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the counterexamples for k ≥ 6 and the conjecture for k ≤ 4](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/even-path-packings/FORMALIZATION.md), including the case k = 1.
+
+## 27 December 2026 — Holleben’s questions on skeleta of simplicial complexes
+
+Claude and Cinna Davis answer [Questions 8.1, 8.3 and 8.4 of Holleben](https://arxiv.org/pdf/2404.12471#page=20) on [skeleta of simplicial complexes](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/holleben-skeleton-questions/README.md). Two answers are positive, for all bipartite graphs and for all pure quasi-forests. The third is negative, and the join of the boundaries of two tetrahedra is a counterexample. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/holleben-skeleton-questions/PROOF.md) treats the three questions separately.
+
 ## 28 December 2026 — Lean proof of Kroó’s logarithmic lower bound
 
 A new Lean module proves [Kroó’s lower bound for homogeneous approximation](results/kroo-lower-bound-corners/FORMALIZATION.md) on symmetric convex bodies with a corner. The error is at least a constant over log n. This answers Problems 3 and 4 of Kroó’s survey.

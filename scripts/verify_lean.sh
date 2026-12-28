@@ -10449,6 +10449,16 @@ modules=(
   Conjectures.JSetsPrescribedDifferences.Patterns
   Conjectures.JSetsPrescribedDifferences.Examples
   Conjectures.JSetsPrescribedDifferences
+  Conjectures.EvenPathPackings.Basic
+  Conjectures.EvenPathPackings.Levels
+  Conjectures.EvenPathPackings.Counter
+  Conjectures.EvenPathPackings.Tree
+  Conjectures.EvenPathPackings.Stages
+  Conjectures.EvenPathPackings.Extract
+  Conjectures.EvenPathPackings.Pattern
+  Conjectures.EvenPathPackings.Links
+  Conjectures.EvenPathPackings.Positive
+  Conjectures.EvenPathPackings
   Conjectures.KrooCornerLowerBound
 )
 # Build proof modules one at a time so independent certificate reductions do
