@@ -139,6 +139,10 @@ jobs:
           python3 -B docs/research-results/set-partition-root-ranges/verify_quadratic.py
           python3 -B docs/research-results/set-partition-root-ranges/verify_cubic.py
           python3 -B docs/research-results/set-partition-root-ranges/verify_interlacing_strip.py
+      - name: Check parking-half-density
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3714,') }}
+        run: |
+          python3 -I -B docs/research-results/parking-half-density/verify_half_density.py
       - name: Check Searles flips and comparison walls
         if: ${{ !contains(steps.scope.outputs.skip, ',v558,') }}
         run: |

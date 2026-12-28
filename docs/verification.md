@@ -5924,3 +5924,11 @@ python3 -B docs/research-results/set-partition-root-ranges/verify_quadratic.py
 python3 -B docs/research-results/set-partition-root-ranges/verify_cubic.py
 python3 -B docs/research-results/set-partition-root-ranges/verify_interlacing_strip.py
 ```
+
+## Real-rooted parking excedances at half density
+
+Read the [proof and review](../docs/research-results/parking-half-density/README.md). From the repository root
+
+```sh
+python3 -I -B docs/research-results/parking-half-density/verify_half_density.py
+```

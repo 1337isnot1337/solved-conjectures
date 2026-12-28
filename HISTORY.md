@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Real-rooted parking excedances at half density
+
+For m cars and n spaces with m < n and n ≥ 2m−1, the strict preference excedance polynomial has m simple negative roots. The roots strictly interlace as the number of cars increases with the number of spaces fixed. [Publication note](docs/research-results/parking-half-density/README.md).
+
 ## 28 December 2026 — Root and interlacing bounds for ordinary set partitions
 
 The package proves real-rootedness through degree three for size cutoff at least four, gives an additional analytic range of unbounded degree, and supplies interlacing results at large cutoffs. [Publication note](docs/research-results/set-partition-root-ranges/README.md).
