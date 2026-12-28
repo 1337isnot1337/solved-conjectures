@@ -10647,6 +10647,18 @@ modules=(
   Conjectures.ErdosReddyReciprocal.Upper
   Conjectures.ErdosReddyReciprocal
   Conjectures.CommonUncountableChromatic
+  Conjectures.GirthCliqueFreeTargets.Filtration
+  Conjectures.GirthCliqueFreeTargets.GirthSix
+  Conjectures.GirthCliqueFreeTargets.Henson
+  Conjectures.GirthCliqueFreeTargets.LargeGirth
+  Conjectures.GirthCliqueFreeTargets.TriangleFree
+  Conjectures.GirthCliqueFreeTargets
+  Conjectures.KrooLAlphaSpheres.Basic
+  Conjectures.KrooLAlphaSpheres.Construction
+  Conjectures.KrooLAlphaSpheres.HalfPlane
+  Conjectures.KrooLAlphaSpheres.Peaks
+  Conjectures.KrooLAlphaSpheres.Vanishing
+  Conjectures.KrooLAlphaSpheres
   Conjectures.CoveringIndexConvexBodies.BallBound
   Conjectures.CoveringIndexConvexBodies.Basic
   Conjectures.CoveringIndexConvexBodies.Bodies

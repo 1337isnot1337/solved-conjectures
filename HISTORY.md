@@ -1,5 +1,13 @@
 # History
 
+## 28 December 2026 — Lean proof for Kroó’s irrational exponent problem
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3714) with Claude Opus 5.6. New Lean modules answer [Problem 5 in Kroó’s survey](results/kroo-l-alpha-spheres/FORMALIZATION.md) on homogeneous approximation, for every real exponent between 0 and 1 and in every dimension.
+
+## 28 December 2026 — Lean proof on girth and homomorphisms
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3713) with Claude Opus 5.6. New Lean modules answer [Problem 10.1 of D. T. Soukup’s list](results/girth-clique-free-targets/FORMALIZATION.md). The statement is true for girth bounds up to 5 and false from 6 on. The theorem on Henson’s graph is covered too.
+
 ## 28 December 2026 — Lean proof on the covering index of convex bodies
 
 New Lean modules give the negative answers to [three questions of Bezdek and Khan](results/covering-index-convex-bodies/FORMALIZATION.md), the last one in dimension 26 and higher.
