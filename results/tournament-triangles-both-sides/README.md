@@ -27,4 +27,4 @@ The hypothesis cannot be weakened. The proof gives a tournament on eight vertice
 - [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-triangles-both-sides/REVIEW.md).
 - [Checker](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-triangles-both-sides/check.py) for the eight-vertex example and for the three parts on random tournaments.
 
-**Lean status.** Not formalized. The proof is written and does not rely on computation. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3248).
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3343) with Claude Sonnet 5.6. **Lean status:** full. The written results are [proved in Lean](FORMALIZATION.md). The proof does not rely on computation. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3248).

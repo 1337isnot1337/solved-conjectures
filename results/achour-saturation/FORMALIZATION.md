@@ -1,5 +1,7 @@
 # Lean formalization of the disproof of Achour's saturation conjecture
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3388) with Claude Sonnet 5.6.
+
 The target is Conjecture 1 in Achour's note ([DOI 10.5281/zenodo.21801900](https://doi.org/10.5281/zenodo.21801900)): every connected graph $`G`$ with at least two vertices and maximum degree $`\Delta`$ satisfies $`s(G)\le\lceil\Delta\, i(G)/2\rceil`$. Lean proves that this is false, and formalizes Theorems 1 to 3, the lobe lemma and the bounds on $`c_\Delta`$ from the [written proof](PROOF.md).
 
 [Lean source](../../lean/Conjectures/AchourSaturation.lean). All names below are in the namespace `AchourSaturation`.
