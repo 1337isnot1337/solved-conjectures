@@ -1,0 +1,62 @@
+{
+  "name": "The centers of absolute Taylor convergence in the unit disc",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "analysis"
+  ],
+  "goal": "Prove2MeTaylorCentres.finite_exceptions",
+  "additional_goals": [
+    "Prove2MeTaylorCentres.univalent_example"
+  ],
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeTaylorCentres",
+      "title": "The centers of absolute Taylor convergence in the unit disc — definitions",
+      "file": "Definitions/Def_Prove2MeTaylorCentres.lean",
+      "natural_language_statement": "A center w has a power series for the composition with z ↦ (z−w)/(1−conj(w)z) throughout the disc, with summable coefficient norms.",
+      "source": "Hayman–Lingham, Problem 5.21. Theorems 1 and 2 of the linked proof. https://arxiv.org/pdf/1809.07200v2#page=93",
+      "tags": [
+        "analysis",
+        "taylor-series",
+        "univalent-functions"
+      ],
+      "readback_sha256": "810fbda2f1ef795570a33d92038e2a0eeb41391fbeb6ea5c57be4c4e4650acf4",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "definitions-readback.md"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeTaylorCentres.finite_exceptions",
+      "title": "The centers of absolute Taylor convergence in the unit disc",
+      "file": "missions/taylor-series-centre/goal.lean",
+      "natural_language_statement": "Given any nonempty finite subset E of the open unit disc there exists a holomorphic function for which the centers of absolute Taylor convergence form exactly the complement of E in the disc.\n\n[Original source](https://arxiv.org/pdf/1809.07200v2#page=93) · [Published result](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/taylor-series-centre/README.md) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/taylor-series-centre/PROOF.md) · [Source and scope](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/taylor-series-centre/REVIEW.md)",
+      "source": "Hayman–Lingham, Problem 5.21. Theorems 1 and 2 of the linked proof. https://arxiv.org/pdf/1809.07200v2#page=93",
+      "tags": [
+        "analysis",
+        "taylor-series",
+        "univalent-functions"
+      ],
+      "readback_sha256": "ac38b5d86e473d4347deb885c44988381ebd006cd59270eea7e0a48f6653b908",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "goal-readback.md"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeTaylorCentres.univalent_example",
+      "title": "A bounded univalent example with a null set of good centers",
+      "file": "missions/taylor-series-centre/goal2.lean",
+      "natural_language_statement": "There is a bounded injective holomorphic function on the disc with absolute Taylor convergence at center zero whose set of all such centers has planar measure zero.\n\n[Original source](https://arxiv.org/pdf/1809.07200v2#page=93) · [Published result](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/taylor-series-centre/README.md) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/taylor-series-centre/PROOF.md) · [Source and scope](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/taylor-series-centre/REVIEW.md)",
+      "source": "Hayman–Lingham, Problem 5.21. Theorems 1 and 2 of the linked proof. https://arxiv.org/pdf/1809.07200v2#page=93",
+      "tags": [
+        "analysis",
+        "taylor-series",
+        "univalent-functions"
+      ],
+      "readback_sha256": "6f5ae900b863de379932cbcc7b881cd38c8cbce663dd4a09ca04f6fec8b8febc",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "goal2-readback.md"
+    }
+  ],
+  "description": "description.md"
+}

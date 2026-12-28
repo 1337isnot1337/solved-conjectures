@@ -2716,3 +2716,17 @@ import Conjectures.KVWXColorability
 import Conjectures.AbdiSchwarczMfmcTest
 import Conjectures.AharoniBergerCyclePacking
 import Conjectures.Erdos1011Mycielskian
+import Conjectures.TransitiveSpheres
+import Conjectures.HajnalSingularCardinalThreshold
+import Conjectures.BollobasErdosFixedIrrational
+import Conjectures.KaulReinigerGraphPacking
+import Conjectures.ErdosKleitmanMaximalUnions
+import Conjectures.ErdosMoserBilevelSubgraphs
+import Conjectures.ErdosFaudreeSubdividedStars
+import Conjectures.ErdosGalvinHajnalStrongValency
+import Conjectures.FractionalErdosHajnal
+import Conjectures.TournamentTrianglesBothSides
+import Conjectures.GridPowerZeroForcing
+import Conjectures.GilboaHefetzDegree
+import Conjectures.ChoRainbowRectangles
+import Conjectures.AchourSaturation

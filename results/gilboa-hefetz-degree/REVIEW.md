@@ -9,7 +9,7 @@ Two other Codex sessions independently checked the entire written argument on 27
 * The first reader checked the component list, arbitrary palette reduction, signs and mate pairs. In the lower bound for $`W`$, a pair of perfect matchings with no four-cycle has at least ten vertices on long cycles. Eight alone would leave the wrong residue modulo six. The reader verified the six-cycle from a reversed triple, coincidence of the extra vertex in the two-triple case and the bound of $`5D`$ distinct reverse records.
 * The second reader checked the diagonal cases, including exclusion of order seven, the double count at opposite vertex pairs, the distinct vertices on the displayed six-cycle and the complete bipartite pattern forced by two reversed triples. Both readers checked the numerical contradiction already at order ten and the ternary example in both kinds of host.
 
-Neither reader found a gap. They reviewed the proof itself. Neither ran the code or independently audited priority. The prior-work search is documented separately. The general theorem has a written proof and no Lean formalization.
+Neither reader found a gap. They reviewed the proof itself. Neither ran the code or independently audited priority. The prior-work search is documented separately. The general theorem had a written proof and no Lean formalization at the time of this review. It was later [formalized in Lean](FORMALIZATION.md).
 
 ## A direct check at order ten
 
