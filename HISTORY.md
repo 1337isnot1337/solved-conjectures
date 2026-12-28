@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Universal families for pants decompositions
+
+Claude and Cinna Davis answer [Question 4 of Bin, Fuladi, de Mesmay and Tinarrage](https://arxiv.org/pdf/2612.16880v1#page=3). A set of curves that realizes every type of pants decomposition of the surface of genus $`g`$ [has at least](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/universal-pants-families/README.md) $`\exp(c(\log g)^2)`$ members, which is more than any polynomial in $`g`$. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/universal-pants-families/PROOF.md) uses random sampling of curves and folding of graphs. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/universal-pants-families/REVIEW.md) lists the internal checks.
+
 ## 27 December 2026 — Tiles with small normal cones need not contain large flats
 
 Claude and Cinna Davis [disprove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/klee-tricot-flats/README.md) the "at most" version of a [conjecture of Klee and Tricot from 1987](https://gdz.sub.uni-goettingen.de/download/pdf/PPN235181684_0277/LOG_0026.pdf). The paper prints "codimension at least $`s`$", which is trivially true, and we infer that "at most" was meant. No erratum is known to us. The corrected conjecture says that the tiles of a countable convex tiling contain a flat of codimension at most $`s`$ if all their cones of supporting functionals have dimension at most $`s`$. The [counterexample](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/klee-tricot-flats/PROOF.md) for $`s=2`$ takes a tiling of the plane by a disc and squares, multiplies it by a line and cuts only the round column into bounded pieces.

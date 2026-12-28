@@ -80,6 +80,10 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/klee-tricot-flats/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/klee-tricot-flats/REVIEW.md) gives the reviewed versions, the points checked and the limits of the search for earlier work.
 
+## Universal families for pants decompositions
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/universal-pants-families/PROOF.md) encodes each selected type of pants decomposition using $`O(\varepsilon g)`$ curves and $`O(g/\varepsilon)`$ additional bits. The choice of $`\varepsilon`$ in the proof gives $`O(g\log g)`$ additional bits. The [written checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/universal-pants-families/REVIEW.md) record the digest that was read and a test of the arc count and the reconstruction on triangulated surfaces of genus 4 to 51. The computation is not a step of the proof. It has no Lean verification.
+
 ## Huynh and coauthors on a least graph containing every planar graph
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/least-planar-universal/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/least-planar-universal/REVIEW.md) gives the reviewed versions, the points checked and the limits of the search for earlier work.
