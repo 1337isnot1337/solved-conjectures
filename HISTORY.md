@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on Finch's continuous problem
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the integral bound, the counterexample and the integer coincidences](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/finch-continuous-maximum/FORMALIZATION.md).
+
 ## 28 December 2026 — Separate page for partial Lean proofs
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to move the 150 rows for partial proofs from the [Lean status page](docs/lean-status.md) to [their own page](docs/lean-status-partial.md), because the page was close to its size limit. No row text or status changed.

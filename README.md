@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 613 ranked results:** ✅ 307 verified · 🟡🟢 74 partial · ⬜ 232 none
+**Lean proofs of the 613 ranked results:** ✅ 308 verified · 🟡🟢 74 partial · ⬜ 231 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -157,7 +157,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **163.** [Duke–Erdős–Rödl’s ten-cycle threshold](results/duke-erdos-rodl-ten-cycles/) | ✅ | **445.** [Erdős’s reciprocal growth question for consecutive sums](results/erdos-consecutive-reciprocal-growth/) | ✅ |
 | **164.** [Shumyatsky’s conjugate prime-spectrum conjecture](results/shumyatsky-conjugate-prime-spectrum/) | 🟡 | **446.** [Erdős–Weiss’s rearranged dot products](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-weiss-dot-product-rearrangements/README.md) | ✅ |
 | **165.** [Erdős–Fowler–Sós–Wilson on finite linear spaces](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-fowler-sos-wilson-lines/README.md) | ✅ | **447.** [Ćurgus–Mascioni’s Fréchet root-matching extremizer question](results/curgus-mascioni-frechet/) | ✅ |
-| **166.** [Malen’s five-colour sphere question](results/malen-five-sphere/) | ✅ | **448.** [Finch’s continuous convex maximization problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/finch-continuous-maximum/README.md) | ⬜ |
+| **166.** [Malen’s five-colour sphere question](results/malen-five-sphere/) | ✅ | **448.** [Finch’s continuous convex maximization problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/finch-continuous-maximum/README.md) | ✅ |
 | **167.** [Gyárfás–Sumner for edge-stable graphs and shift subgraphs](results/gyarfas-sumner-set-defined/) | 🟡 | **449.** [Jin–Nebel’s unimodality conjecture](results/jin-nebel-unimodality/) | ✅ |
 | **168.** [Huynh and coauthors on a least graph containing every planar graph](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/least-planar-universal/README.md) | ⬜ | **450.** [Heinig’s Andrásfai bipartification conjecture](results/heinig-andrasfai-bipartification/) | ✅ |
 | **169.** [Huynh and coauthors on universal graphs for list colouring](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/list-colour-universal/README.md) | ⬜ | **451.** [Dougherty-Bliss–Galván–Polley–Shuster’s separable derangement conjecture](results/separable-derangements-limit/) | 🟡 |
