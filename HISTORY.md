@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Partial Lean proof on full stars
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the exact answer for full stars with a bounded matching number](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/full-star-matching/FORMALIZATION.md), including the criterion with affine planes. The bound for the number of bit operations is not formalized.
+
 ## 28 December 2026 — Lean disproof of the upper bound conjecture for Eulerian lattices
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the proof that Kalai’s generalized upper bound conjecture fails for Eulerian lattices](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/eulerian-lattice-upper-bound/FORMALIZATION.md) for d = 5, d = 7 and all d ≥ 9, and that it holds for d ≤ 4.

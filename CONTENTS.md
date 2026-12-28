@@ -1443,7 +1443,7 @@ For the separate open question on maximum independent sets see the [fixed-ratio 
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Chen–Liu–Qi–Yang on full stars with bounded matching number](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/full-star-matching/README.md) | For the [full stars of Section 7](https://arxiv.org/pdf/2511.17000v1#page=14), a finite list of quadratic formulas gives the exact maximum and constructions. Affine planes characterize sharpness of the linear bound at two parameter values. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/full-star-matching/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/full-star-matching/REVIEW.md) |
+| [Chen–Liu–Qi–Yang on full stars with bounded matching number](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/full-star-matching/README.md) | For the [full stars of Section 7](https://arxiv.org/pdf/2511.17000v1#page=14), a finite list of quadratic formulas gives the exact maximum and constructions. Affine planes characterize sharpness of the linear bound at two parameter values. | 🟡 Partial | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/full-star-matching/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/full-star-matching/REVIEW.md) · [Lean scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/full-star-matching/FORMALIZATION.md) |
 
 ## Lagrangian and Turán densities of linear hypergraphs
 

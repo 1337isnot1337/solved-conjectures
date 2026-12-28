@@ -10580,6 +10580,35 @@ modules=(
   Conjectures.EulerianLatticeUpperBound.SmallRank
   Conjectures.EulerianLatticeUpperBound.Surface
   Conjectures.EulerianLatticeUpperBound
+  Conjectures.FullStarMatching.Affine
+  Conjectures.FullStarMatching.Clone
+  Conjectures.FullStarMatching.Count
+  Conjectures.FullStarMatching.Cover
+  Conjectures.FullStarMatching.Defs
+  Conjectures.FullStarMatching.Degree
+  Conjectures.FullStarMatching.Direction
+  Conjectures.FullStarMatching.Estimate
+  Conjectures.FullStarMatching.Exact
+  Conjectures.FullStarMatching.Extremizers
+  Conjectures.FullStarMatching.Label
+  Conjectures.FullStarMatching.Linear
+  Conjectures.FullStarMatching.Period
+  Conjectures.FullStarMatching.Plane
+  Conjectures.FullStarMatching.PlaneCount
+  Conjectures.FullStarMatching.Pull
+  Conjectures.FullStarMatching.Punctured
+  Conjectures.FullStarMatching.Rays
+  Conjectures.FullStarMatching.Sys
+  Conjectures.FullStarMatching.Template
+  Conjectures.FullStarMatching.Templates
+  Conjectures.FullStarMatching.ThreeA
+  Conjectures.FullStarMatching.ThreeB
+  Conjectures.FullStarMatching.ThreeLeaves
+  Conjectures.FullStarMatching.Tight
+  Conjectures.FullStarMatching.Upper
+  Conjectures.FullStarMatching.Vertex
+  Conjectures.FullStarMatching.WordSys
+  Conjectures.FullStarMatching
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

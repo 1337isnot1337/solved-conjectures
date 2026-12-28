@@ -18737,7 +18737,24 @@ run_cmd do
     `EulerianLatticeUpperBound.lemma_5,
     `EulerianLatticeUpperBound.lemma_7,
     `EulerianLatticeUpperBound.facets5,
-    `EulerianLatticeUpperBound.cyclicF_eq]
+    `EulerianLatticeUpperBound.cyclicF_eq,
+    `FullStarMatching.theorem_one_list,
+    `FullStarMatching.entries_attained,
+    `FullStarMatching.theorem_one_formula,
+    `FullStarMatching.theorem_two_slope,
+    `FullStarMatching.theorem_two_bounds,
+    `FullStarMatching.theorem_three_bounds,
+    `FullStarMatching.theorem_three_iff,
+    `FullStarMatching.theorem_three_plane,
+    `FullStarMatching.theorem_three_punctured,
+    `FullStarMatching.slope_of_isPrimePow,
+    `FullStarMatching.four_four,
+    `FullStarMatching.theorem_four,
+    `FullStarMatching.theorem_four_bounds,
+    `FullStarMatching.theorem_five_estimate,
+    `FullStarMatching.theorem_five_links,
+    `FullStarMatching.theorem_five_template,
+    `FullStarMatching.theorem_five_sizes_partial]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
