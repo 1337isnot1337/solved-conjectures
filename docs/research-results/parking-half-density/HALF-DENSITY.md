@@ -1,4 +1,4 @@
-# Real-rooted parking excedances at half density
+# Proof of the half-density parking determinant and interlacing theorem
 
 Let $`E_{m,n}(t)`$ count parking functions of $`m`$ cars in $`n`$ spaces, with weight $`t`$ for each strict preference excedance $`w_i>i`$.
 
