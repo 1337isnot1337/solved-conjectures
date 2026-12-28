@@ -18387,7 +18387,21 @@ run_cmd do
     `ErdosGalvinHajnalStrongValency.not_strongValencyAssertion_of_nonstationary_dense,
     `ErdosGalvinHajnalStrongValency.countably_colorable_of_transversal,
     `ErdosGalvinHajnalStrongValency.exists_coloring_of_noUncountableDisjoint,
-    `ErdosGalvinHajnalStrongValency.exists_club_link_tail_coloring]
+    `ErdosGalvinHajnalStrongValency.exists_club_link_tail_coloring,
+    `JSetsPrescribedDifferences.exists_isJSet_diff_eq_iff,
+    `JSetsPrescribedDifferences.exists_isCR_diff_eq_iff,
+    `JSetsPrescribedDifferences.exists_isJSet_diff_eq,
+    `JSetsPrescribedDifferences.exists_isCR_diff_eq,
+    `JSetsPrescribedDifferences.exists_isCSet_diff_eq,
+    `JSetsPrescribedDifferences.exists_isCSet_not_cr,
+    `JSetsPrescribedDifferences.exists_isJSet_not_isCR,
+    `JSetsPrescribedDifferences.exists_isCSet_diff_subset_iff,
+    `JSetsPrescribedDifferences.exists_isEssentialCR_diff_subset_iff,
+    `JSetsPrescribedDifferences.exists_thick_iprStar_two,
+    `JSetsPrescribedDifferences.exists_isCR_no_translate,
+    `JSetsPrescribedDifferences.isCSet_iff_pnat,
+    `JSetsPrescribedDifferences.isEssentialCR_iff_pnat,
+    `JSetsPrescribedDifferences.exists_mul_isJSet_not_isCR]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

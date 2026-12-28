@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on prescribed differences of J-sets
+
+New Lean modules prove [the realization theorems and the idempotent criterion](results/j-sets-prescribed-differences/FORMALIZATION.md), including a J-set that is not combinatorially rich.
+
 ## 27 December 2026 — Lean proofs for the strong-valency problem
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) formalized the [ZFC implications](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-galvin-hajnal-strong-valency/FORMALIZATION.md) with Claude Sonnet 5.6. The consistency and independence statements are not formalized.

@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 546 ranked results:** ✅ 276 verified · 🟡🟢 71 partial · ⬜ 199 none
+**Lean proofs of the 546 ranked results:** ✅ 277 verified · 🟡🟢 71 partial · ⬜ 198 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -134,7 +134,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **140.** [Chung–Erdős–Graham’s covering product problem](results/ceg-covering-extrema/) | ✅ | **388.** [Babson–Steingrímsson’s higher-degree integrality question](results/babson-steingrimsson-integrality/) | ✅ |
 | **141.** [Haralambis’s three-difference conjecture](results/haralambis-three-differences/) | ✅ | **389.** [Gravgaard–Lee’s mixed Lüroth sumset conjecture](results/gravgaard-lee-mixed-luroth/) | ✅ |
 | **142.** [Matrices preserving essential combinatorial richness](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/essential-cr-matrix-preimages/README.md) | ⬜ | **390.** [Gravgaard–Lee’s mixed upper/lower Lüroth conjecture](results/gravgaard-lee-upper-lower-luroth/) | ✅ |
-| **143.** [Prescribed differences of J-sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/j-sets-prescribed-differences/README.md) | ⬜ | **391.** [Gravgaard–Lee’s large-digit Lüroth sumset conjecture](results/gravgaard-lee-large-luroth/) | ✅ |
+| **143.** [Prescribed differences of J-sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/j-sets-prescribed-differences/README.md) | ✅ | **391.** [Gravgaard–Lee’s large-digit Lüroth sumset conjecture](results/gravgaard-lee-large-luroth/) | ✅ |
 | **144.** [Plasma AI’s rainbow seven-cycle questions and exact odd-cycle thresholds](results/rainbow-seven-cycle/) | ✅ | **392.** [Gravgaard–Lee’s Lüroth diameter question](results/gravgaard-lee-diameter-condition/) | ✅ |
 | **145.** [Erdős–Szemerédi’s weak Δ-system question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-szemeredi-weak-delta-systems/README.md) | ✅ | **393.** [En Gad–Yaakobi–Jiang–Bruck constant-weight strong WOM coding problem](results/constant-weight-strong-wom/) | ⬜ |
 | **146.** [Balogh–Linz–Patkós on intersecting families with bounded chains](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/deep-intersecting-shadows/README.md) | ⬜ | **394.** [Frankl–Gehér–Sagdeev–Tóth’s strictly convex coloring conjecture](results/frankl-geher-sagdeev-toth-strict-convexity/) | ✅ |
