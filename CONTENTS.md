@@ -832,6 +832,12 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Erdős on lemniscate area and transfinite diameter](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-continuum-lemniscate-area/README.md) | If all roots of a monic polynomial lie in a continuum of transfinite diameter $`1-c`$, the area of its closed unit lemniscate is at least a constant times $`c^2`$. Roots on a segment give area at most $`16\pi c^2`$ for a suitable degree, for each $`0\lt c\lt1`$. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-continuum-lemniscate-area/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-continuum-lemniscate-area/REVIEW.md) |
 
+## Do kernels of all subdivisions rule out paradoxes?
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Beringer’s Conjecture B on subdivisions and paradoxical reference graphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/beringer-conjecture-b/README.md) | [Conjecture 2.8.8 of Beringer](https://edoc.ub.uni-muenchen.de/35655/) is false. A countable digraph without directed cycles, due to [Zeng](https://arxiv.org/abs/2612.14981), has a Boolean network without a fixed point, although every subdigraph of every subdivision has a kernel. This answers Question (2) of Zeng’s paper. Whether every countable digraph without directed cycles and without a kernel has a finitary Yablo minor remains open. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/beringer-conjecture-b/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/beringer-conjecture-b/REVIEW.md) · [Program](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/beringer-conjecture-b/check_reduction.py) |
+
 ## Common isomorphic pieces for two graphs and for whole families
 
 | Result | Scope | Lean status | Evidence |

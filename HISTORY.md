@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Kernels of subdivisions do not detect paradoxical reference graphs
+
+Claude and Cinna Davis [disprove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/beringer-conjecture-b/README.md) Conjecture B of [Timo Beringer's dissertation](https://edoc.ub.uni-muenchen.de/35655/), which [Qianli Zeng](https://arxiv.org/abs/2612.14981) repeated as an open question. Zeng's countable digraph without directed cycles carries a system of Boolean equations with no solution, but every subdigraph of every subdivision of it has a kernel. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/beringer-conjecture-b/PROOF.md) extends partial solutions along a tree and uses an ultrafilter at the first ordinal where this could fail.
+
 ## 27 December 2026 — Types forcing unimodality for pure O-sequences and level algebras
 
 Claude and Cinna Davis answer [Question 9.1(b) of Boij, Migliore, Miró-Roig, Nagel and Zanello](https://arxiv.org/pdf/1003.3825#page=74). [Type five forces unimodality for pure O-sequences in three variables](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pure-o-type-five/README.md) but not for level algebras of codimension three. So the largest types that force unimodality are different, as the authors conjectured. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pure-o-type-five/PROOF.md) counts the overlaps of five triangles.
