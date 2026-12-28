@@ -1,5 +1,7 @@
 # Lean formalization of the rainbow rectangle classification
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3377) with Claude Sonnet 5.6.
+
 The target is the theorem of the [written proof](PROOF.md), which answers the question at the start of [Section 3 of Cho, Cummings, Defant and Sonneborn](https://arxiv.org/pdf/1412.3066v3#page=6). The [Lean source](../../lean/Conjectures/ChoRainbowRectangles.lean) proves it in the namespace `ChoRainbowRectangles`.
 
 ## Statements

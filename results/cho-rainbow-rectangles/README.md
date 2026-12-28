@@ -16,4 +16,4 @@ Think of a color as an entry of an $m$ by $2m$ array. A rainbow copy uses either
 
 
 
-**Lean status:** full. The written theorem is [proved in Lean](FORMALIZATION.md). It concerns proper colorings of a particular family of bipartite hosts. The [balanced complete-graph problem](https://www.erdosproblems.com/811) is separate.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3377) with Claude Sonnet 5.6. **Lean status:** full. The written theorem is [proved in Lean](FORMALIZATION.md). It concerns proper colorings of a particular family of bipartite hosts. The [balanced complete-graph problem](https://www.erdosproblems.com/811) is separate.
