@@ -38,4 +38,6 @@ Level algebras embed in sums of Gorenstein algebras. A linear form with noncommu
 
 ## Verification
 
-This is a written proof without Lean verification. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-first-half/AUDIT.md) records the readings, the search for earlier answers and a computer check on examples. The proof does not use the computation.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3769) with Claude Opus 5.6.
+
+**Lean status:** full. Both theorems, the lemma and the example are [formalized in Lean](FORMALIZATION.md). The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-first-half/AUDIT.md) records the readings, the search for earlier answers and a computer check on examples. The proof does not use the computation.

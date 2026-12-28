@@ -11097,6 +11097,21 @@ modules=(
   Conjectures.PureOTypeFive.Triangle
   Conjectures.PureOTypeFive.Weiss
   Conjectures.PureOTypeFive
+  Conjectures.ZanelloLevelFirstHalf.Codimension
+  Conjectures.ZanelloLevelFirstHalf.CommonFactor
+  Conjectures.ZanelloLevelFirstHalf.Coordinates
+  Conjectures.ZanelloLevelFirstHalf.Count
+  Conjectures.ZanelloLevelFirstHalf.Differences
+  Conjectures.ZanelloLevelFirstHalf.Expansion
+  Conjectures.ZanelloLevelFirstHalf.Extremal
+  Conjectures.ZanelloLevelFirstHalf.Forms
+  Conjectures.ZanelloLevelFirstHalf.Gauss
+  Conjectures.ZanelloLevelFirstHalf.Generators
+  Conjectures.ZanelloLevelFirstHalf.Gorenstein
+  Conjectures.ZanelloLevelFirstHalf.Level
+  Conjectures.ZanelloLevelFirstHalf.Pairing
+  Conjectures.ZanelloLevelFirstHalf.Quotient
+  Conjectures.ZanelloLevelFirstHalf
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

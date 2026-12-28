@@ -5808,6 +5808,10 @@ The Lean module [`HollebenSkeletonQuestions.lean`](https://github.com/1337isnot1
 
 The Lean module [`PureOTypeFive.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/PureOTypeFive.lean) proves that type five forces unimodality for pure O-sequences in three variables, but not for level algebras of codimension three over infinite fields. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pure-o-type-five/FORMALIZATION.md).
 
+## Zanello on the first half of level Hilbert functions
+
+The Lean module [`ZanelloLevelFirstHalf.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/ZanelloLevelFirstHalf.lean) proves that level Hilbert functions of codimension at most three are flawless with a differentiable first half, for every type and over every field. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-first-half/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

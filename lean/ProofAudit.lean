@@ -19358,7 +19358,16 @@ run_cmd do
     `PureOTypeFive.exists_type_five,
     `PureOTypeFive.exists_level,
     `PureOTypeFive.outsideIdeal_isLevelAlgebra,
-    `PureOTypeFive.fall_rise_bound]
+    `PureOTypeFive.fall_rise_bound,
+    `ZanelloLevelFirstHalf.finrank_le_finrank_gradedPiece_mul,
+    `ZanelloLevelFirstHalf.IsLevelHilbert.le_of_add_le,
+    `ZanelloLevelFirstHalf.IsLevelHilbert.flawless,
+    `ZanelloLevelFirstHalf.IsLevelHilbert.isOSequence_firstDiff,
+    `ZanelloLevelFirstHalf.IsLevelHilbert.firstDiff_le_growth,
+    `ZanelloLevelFirstHalf.exists_common_factor_of_growth,
+    `ZanelloLevelFirstHalf.not_isLevelHilbert_example,
+    `ZanelloLevelFirstHalf.isLevelAlgebra_of_multiples,
+    `ZanelloLevelFirstHalf.IsLevelHilbert.zero]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
