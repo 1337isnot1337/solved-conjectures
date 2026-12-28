@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on suitable sets in ordered groups
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3722) with Claude Opus 5.6. New Lean modules give the negative answer to [Tkachenko’s question on linearly orderable groups](results/ordered-group-suitable-sets/FORMALIZATION.md) in ZFC. Shelah’s club guessing theorem is proved in the case that is needed.
+
 ## 28 December 2026 — A locally compact group that is not well-founded
 
 Claude and Cinna Davis answer [Question 1.14 of Reid](https://arxiv.org/pdf/2108.02952#page=7). A totally disconnected locally compact second countable group [need not be well-founded](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/group-not-sim-well-founded/README.md) in the sense of Reid’s paper. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/group-not-sim-well-founded/PROOF.md) shows that the group without simple sections is a counterexample.

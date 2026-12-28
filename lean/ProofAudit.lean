@@ -18967,7 +18967,16 @@ run_cmd do
     `CoveringIndexConvexBodies.coin_discPow_prod_interval,
     `CoveringIndexConvexBodies.ball_not_maximizer,
     `CoveringIndexConvexBodies.quotient_growth_even,
-    `CoveringIndexConvexBodies.quotient_growth_odd]
+    `CoveringIndexConvexBodies.quotient_growth_odd,
+    `OrderedGroupSuitableSets.exists_ordered_group_without_suitable_set,
+    `OrderedGroupSuitableSets.tkachenko_question_false,
+    `OrderedGroupSuitableSets.club_guessing_omega_two,
+    `OrderedGroupSuitableSets.exists_ordered_group_of_isRegular,
+    `OrderedGroupSuitableSets.exists_subgroup_linearProduct,
+    `OrderedGroupSuitableSets.exists_closed_subgroup_no_club,
+    `OrderedGroupSuitableSets.exists_ordered_group_of_diamond,
+    `OrderedGroupSuitableSets.exists_omegaOmegaBase_without_suitable_set,
+    `OrderedGroupSuitableSets.lex_boundingNumber]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

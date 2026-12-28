@@ -10756,6 +10756,11 @@ modules=(
   Conjectures.CoveringIndexConvexBodies.SphereCover
   Conjectures.CoveringIndexConvexBodies.TheoremOne
   Conjectures.CoveringIndexConvexBodies
+  Conjectures.OrderedGroupSuitableSets.ClubGuessing
+  Conjectures.OrderedGroupSuitableSets.Group
+  Conjectures.OrderedGroupSuitableSets.Remarks
+  Conjectures.OrderedGroupSuitableSets.Topology
+  Conjectures.OrderedGroupSuitableSets
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

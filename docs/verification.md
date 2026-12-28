@@ -5652,6 +5652,10 @@ The Lean module [`ParkerVectorsWreath.lean`](https://github.com/1337isnot1337/so
 
 The Lean module [`CoveringIndexConvexBodies.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/CoveringIndexConvexBodies.lean) proves that the covering index of convex bodies is not upper semicontinuous, that it can decrease under Minkowski sums, and that the ball does not have the largest index in dimension 26 or higher. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/covering-index-convex-bodies/FORMALIZATION.md).
 
+## Tkachenko’s question on suitable sets in linearly orderable groups
+
+The Lean module [`OrderedGroupSuitableSets.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/OrderedGroupSuitableSets.lean) proves in ZFC that some linearly ordered abelian group has no suitable set in its order topology, including the club guessing theorem that the construction needs. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ordered-group-suitable-sets/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite
