@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on tilings by rotund and smooth balls
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize that [some rotund and smooth normed space is tiled by disjoint closed unit balls](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rotund-smooth-ball-tilings/FORMALIZATION.md). This answers Problem 6.5 of De Bernardi, Russo and Somaglia for normed spaces.
+
 ## 28 December 2026 — Lean proof on accumulation points of blowup thresholds
 
 New Lean modules prove [Conjecture 4.7 of Huang and Liu](results/blowup-threshold-accumulation-points/FORMALIZATION.md). For every integer m at least 2, the number (m-1)/m is an accumulation point of the blowup thresholds.

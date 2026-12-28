@@ -10981,6 +10981,10 @@ modules=(
   Conjectures.SplittingRichSets.Rich
   Conjectures.SplittingRichSets.Sharp
   Conjectures.SplittingRichSets
+  Conjectures.RotundSmoothBallTilings.Renorm
+  Conjectures.RotundSmoothBallTilings.Stage
+  Conjectures.RotundSmoothBallTilings.Step
+  Conjectures.RotundSmoothBallTilings
   Conjectures.BlowupThresholdAccumulationPoints.Defs
   Conjectures.BlowupThresholdAccumulationPoints.Embed
   Conjectures.BlowupThresholdAccumulationPoints.Lower
