@@ -18502,7 +18502,14 @@ run_cmd do
     `KrillMinorClass.exists_graph_no_epp,
     `KrillMinorClass.krill_problem_1_20,
     `KrillMinorClass.hasKappaEPP_of_card_lt,
-    `KrillMinorClass.exists_uncountable_hasKappaEPP]
+    `KrillMinorClass.exists_uncountable_hasKappaEPP,
+    `DistinctSizeFractionalFamilies.maxFamily_bounds,
+    `DistinctSizeFractionalFamilies.exists_family_closed_for_all,
+    `DistinctSizeFractionalFamilies.maxFamily_isTheta,
+    `DistinctSizeFractionalFamilies.not_isBigO_sqrt,
+    `DistinctSizeFractionalFamilies.isLittleO_id,
+    `DistinctSizeFractionalFamilies.exceptional_card_le,
+    `DistinctSizeFractionalFamilies.card_le_of_tor_eq_empty]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

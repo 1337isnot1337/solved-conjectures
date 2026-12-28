@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 601 ranked results:** ✅ 290 verified · 🟡🟢 73 partial · ⬜ 238 none
+**Lean proofs of the 601 ranked results:** ✅ 291 verified · 🟡🟢 73 partial · ⬜ 237 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -275,7 +275,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **281.** [Chen–Liu–Qi–Yang on full stars with bounded matching number](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/full-star-matching/README.md) | ⬜ | **557.** [Heim–Neuhauser–Tröger’s plane-partition polynomial Turán conjecture](results/heim-neuhauser-troeger-plane-partition-turan/) | ✅ |
 | **282.** [Haslegrave–Michaeli–Nixon on the rigidity of complements](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bounded-degree-complement-rigidity/README.md) | ⬜ | **558.** [Heim–Neuhauser’s plane-partition polynomization conjecture](results/heim-neuhauser-plane-partition-polynomization/) | ✅ |
 | **283.** [Krivelevich–Lew–Michaeli on codegree and rigidity](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/codegree-rigidity/README.md) | ⬜ | **559.** [Charlton et al.’s distinct D’Arcais zeros question](results/darcais-distinct-right-half-plane-zeros/) | ✅ |
-| **284.** [Balachandran and coauthors on intersecting families with distinct set sizes](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/distinct-size-fractional-families/README.md) | ⬜ | **560.** [Rossi’s permutohedron characteristic-polynomial conjecture](results/rossi-permutohedron-roots/) | ✅ |
+| **284.** [Balachandran and coauthors on intersecting families with distinct set sizes](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/distinct-size-fractional-families/README.md) | ✅ | **560.** [Rossi’s permutohedron characteristic-polynomial conjecture](results/rossi-permutohedron-roots/) | ✅ |
 | **285.** [Pikhurko–Yang–Zhu’s augmented pentagon problem](results/turan-augmented-pentagon/) | ✅ | **561.** [Ferroni–Higashitani’s first-three interior Ehrhart question](results/ferroni-higashitani-early-interior-ehrhart/) | ✅ |
 | **286.** [Kneser’s theorem for rectangular lower density](results/rectangular-kneser/) | ✅ | **562.** [Ferroni–Morales–Panova’s cylindric Ehrhart-positivity conjecture](results/fmp-cylindric/) | 🟡 |
 | **287.** [Frankl–Pach’s shattered matchings in maximal intersecting families](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/shattered-matchings/README.md) | ⬜ | **563.** [Meylender–Thalmaier’s truncated-square conjecture](results/meylender-thalmaier-truncated-square/) | 🟡 |

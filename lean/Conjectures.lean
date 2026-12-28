@@ -2741,3 +2741,4 @@ import Conjectures.HLSConsecutiveTriples
 import Conjectures.SimplifiedDeBruijn
 import Conjectures.SmallClassUniversal
 import Conjectures.KrillMinorClass
+import Conjectures.DistinctSizeFractionalFamilies

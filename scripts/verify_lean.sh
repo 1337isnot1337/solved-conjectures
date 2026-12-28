@@ -10374,6 +10374,18 @@ modules=(
   Conjectures.KrillMinorClass.Core
   Conjectures.KrillMinorClass.Small
   Conjectures.KrillMinorClass
+  Conjectures.DistinctSizeFractionalFamilies.Basic
+  Conjectures.DistinctSizeFractionalFamilies.Exceptional
+  Conjectures.DistinctSizeFractionalFamilies.Petals
+  Conjectures.DistinctSizeFractionalFamilies.Growth
+  Conjectures.DistinctSizeFractionalFamilies.UpperBound
+  Conjectures.DistinctSizeFractionalFamilies.Tower
+  Conjectures.DistinctSizeFractionalFamilies.Realize
+  Conjectures.DistinctSizeFractionalFamilies.Sizes
+  Conjectures.DistinctSizeFractionalFamilies.Block
+  Conjectures.DistinctSizeFractionalFamilies.Blocks
+  Conjectures.DistinctSizeFractionalFamilies.LowerBound
+  Conjectures.DistinctSizeFractionalFamilies
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

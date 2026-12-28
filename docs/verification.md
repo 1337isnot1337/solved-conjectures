@@ -5331,6 +5331,10 @@ The Lean module [`SmallClassUniversal.lean`](https://github.com/1337isnot1337/so
 
 The Lean module [`KrillMinorClass.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/KrillMinorClass.lean) proves the written theorem and its corollary for every infinite cardinal. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/krill-minor-class-erdos-posa/FORMALIZATION.md).
 
+## Balachandran and coauthors on intersecting families with distinct set sizes
+
+The Lean module [`DistinctSizeFractionalFamilies.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/DistinctSizeFractionalFamilies.lean) proves both written theorems and the answers to the two questions. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/distinct-size-fractional-families/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

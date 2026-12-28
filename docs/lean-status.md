@@ -537,6 +537,7 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 | Huang–Kitaev–Pyatkin’s de Bruijn graph question | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simplified-de-bruijn/FORMALIZATION.md) |
 | Lehner’s problem on universal graphs for classes with few balls | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/small-class-universal/FORMALIZATION.md) |
 | Krill’s problem on minors and the κ-Erdős–Pósa property | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/krill-minor-class-erdos-posa/FORMALIZATION.md) |
+| Balachandran and coauthors on intersecting families with distinct set sizes | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/distinct-size-fractional-families/FORMALIZATION.md) |
 | Guo–Kang–Zwaneveld on vertex-transitive Seymour orientations | Complete | [Scope](../results/transitive-spheres/FORMALIZATION.md) |
 | Hajnal’s singular ordinal threshold | Partial | Theorems 1 and 2. Independence is not formalized. [Scope](../results/hajnal-singular-cardinal-threshold/FORMALIZATION.md) |
 | Bollobás–Erdős on a fixed irrational parameter | Complete | [Scope](../results/bollobas-erdos-fixed-irrational/FORMALIZATION.md) |
