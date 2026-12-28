@@ -1,5 +1,21 @@
 # History
 
+## 28 December 2026 — Lean proof on the conclusions of the central sets theorem
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the strict hierarchy of the four conclusions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/central-sets-strict-hierarchy/FORMALIZATION.md) on the positive integers and the integers, in linear and polynomial versions.
+
+## 27 December 2026 — Chow and Yu on missing-digit measures in independent bases
+
+OpenAI Codex and Cinna Davis prove the extension proposed in [Chow and Yu, §1.4.1](https://arxiv.org/pdf/2610.28839v2#page=5) and answer their questions about monotonicity and fluctuations in §§1.4.3 and 1.4.4. The [estimates](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/chow-yu-independent-bases/PROOF.md) apply even when the two independent bases have the same prime divisors. For example, with independent digits 0 and 17 in base 18, one can [count close returns to integers at odd powers of 12](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/chow-yu-independent-bases/README.md).
+
+## 28 December 2026 — Lean proof on permutation-invariant lower densities
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the negative answer to Fremlin’s Problem 346Z(b)](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/permutation-invariant-lower-density/FORMALIZATION.md) for all infinite products, before and after completion.
+
+## 27 December 2026 — Unique unions in circuit systems of matroids
+
+Claude and Cinna Davis prove [Conjectures 7.4 and 7.5 of Dochtermann, Huang, Mawhinney, Oh and Xu](https://arxiv.org/pdf/2609.13361#page=22). In a [circuit system of a matroid](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/circuit-systems-unique-union/README.md) every circuit is the unique union of exactly one subfamily. If the unique union of the whole system is a circuit, then the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/circuit-systems-unique-union/PROOF.md) shows that the system comes from the vertices of a graph.
+
 ## 28 December 2026 — Lean proof on the homomorphism threshold of the gem
 
 New Lean modules prove [that the homomorphism threshold of the gem is 2/5](results/homomorphism-threshold-gem/FORMALIZATION.md), also for graphs of bounded VC-dimension.

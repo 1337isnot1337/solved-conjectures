@@ -10435,6 +10435,13 @@ modules=(
   Conjectures.GriffithsRestrictedSums.Compare
   Conjectures.GriffithsRestrictedSums
   Conjectures.CampbellPrimitiveUnivalent
+  Conjectures.PermutationInvariantLowerDensity
+  Conjectures.CentralSetsHierarchy.Defs
+  Conjectures.CentralSetsHierarchy.Tree
+  Conjectures.CentralSetsHierarchy.Finite
+  Conjectures.CentralSetsHierarchy.Countable
+  Conjectures.CentralSetsHierarchy.Blocks
+  Conjectures.CentralSetsHierarchy
   Conjectures.GemHomThreshold.Basic
   Conjectures.GemHomThreshold.Colour
   Conjectures.GemHomThreshold.Host
