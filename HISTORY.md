@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Partial Lean proof on full stars
+
+New Lean modules prove [the exact answer for full stars with a bounded matching number](results/full-star-matching/FORMALIZATION.md), including the criterion with affine planes. The bound for the number of bit operations is not formalized.
+
 ## 27 December 2026 — Uniqueness threshold and invariant spanning trees
 
 Claude and Cinna Davis answer [Question 11.31 of Lyons and Peres](https://rdlyons.pages.iu.edu/prbtree/book_pb.pdf). For Cayley graphs with p_u < 1 there is no implication between having several infinite clusters at p_u and having no invariant random spanning tree. One new graph has [several infinite clusters almost surely at p_u and an invariant random spanning tree](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/uniqueness-threshold-invariant-spanning-trees/PROOF.md). The other direction fails by the [counterexample to the Benjamini–Schramm conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/benjamini-schramm-minimal-spanning-forests/PROOF.md).

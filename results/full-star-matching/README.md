@@ -24,4 +24,6 @@ For $`t=3`$ the linear term vanishes. Once $`m\ge100s^3`$, the difference from $
 
 [Sources and independent readings](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/full-star-matching/REVIEW.md) · [Research issue](https://github.com/1337isnot1337/solved-conjectures/issues/3329)
 
-The proof has internal mathematical review. There is no Lean formalization or external referee report.
+The proof has internal mathematical review. There is no external referee report.
+
+**Lean status:** partial. Theorems 1 to 4 and the quantitative statements of Theorem 5 are [proved in Lean](FORMALIZATION.md). The bound for the number of bit operations is not formalized.
