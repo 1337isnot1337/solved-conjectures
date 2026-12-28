@@ -17,7 +17,7 @@ For $`0\le w\le k-t-1`$, the exponent $`s=k-t-w-1`$ is nonnegative. The proof gi
 
 ## Independent readings
 
-Two AI sessions independent of the author checked the argument by hand on 27 December 2026. This was internal mathematical review. There is no external referee report or Lean formalization.
+Two AI sessions independent of the author checked the argument by hand on 27 December 2026. This was internal mathematical review. There is no external referee report. A [Lean proof](FORMALIZATION.md) was added later.
 
 1. An OpenAI Codex reader compared [Sections 1–6](https://github.com/1337isnot1337/solved-conjectures/blob/611bb2fcb569155c2d5222b26cbff20e3a43a689/research/intersecting-shadow-threshold/PROOF.md), SHA-256 `b8a029566f94001132c624d745529b5b85246f6aea33244433fac2edcfad1dc0`, against the journal question and equation (2.7). The reading covered the width gap after joint shifting, both constructions, the different numbers of available outside points, the common intersection lemma including equal first tail elements, and the uniform bound in the small case. The reader checked the strict saving in (13) down to $`m=4`$ and the nesting of the colex shadows for each trace including rank zero.
 2. The same reader checked the [completed proof](https://github.com/1337isnot1337/solved-conjectures/blob/596aa3bae40a8e66d43eb55cd0d09b917a1f141c/research/intersecting-shadow-threshold/PROOF.md), SHA-256 `32c6043ec9521ab3804449888938bfb7934ac42f05a31c642eb52a7ac4f0b0a1`. The first six sections are unchanged. For Section 7 the reader checked the seven excluded sets, the missing shadow, the two Lovász bounds, the nine extensions of each five-set, both real-variable estimates and the last case with one seven-set. No gap was reported.

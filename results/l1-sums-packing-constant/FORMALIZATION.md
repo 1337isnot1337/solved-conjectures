@@ -1,5 +1,7 @@
 # Lean formalization of the packing constants of sums with ℓ₁
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3689) with Claude Opus 5.6.
+
 All three theorems of the written proof are proved in Lean 4 with Mathlib. No published theorem is assumed. The proofs use only the axioms `propext`, `Classical.choice` and `Quot.sound`.
 
 ## Definitions
