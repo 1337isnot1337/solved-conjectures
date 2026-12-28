@@ -19023,7 +19023,14 @@ run_cmd do
     `ConnectedEdgePartitions.exists_cubic_graph_without_exact_partition,
     `ConnectedEdgePartitions.IsSPartition.exact,
     `ConnectedEdgePartitions.Horton.no_hamiltonian,
-    `ConnectedEdgePartitions.five_exceptions]
+    `ConnectedEdgePartitions.five_exceptions,
+    `CompactPerfectSetSquare.not_prod_subset_range,
+    `CompactPerfectSetSquare.not_prod_subset_range_of_eventually,
+    `CompactPerfectSetSquare.not_prod_subset_image_of_differentiableOn,
+    `CompactPerfectSetSquare.no_compact_perfect_square,
+    `CompactPerfectSetSquare.cantorSet_continuous_square,
+    `CompactPerfectSetSquare.exists_continuous_range_eq_prod,
+    `CompactPerfectSetSquare.exists_fixedPoint_probSimplex]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

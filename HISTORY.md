@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on compact sets and their squares
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize that [no nonempty compact perfect subset of the line has a differentiable map onto its square](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/compact-perfect-set-square/FORMALIZATION.md), which answers a question of Ciesielski and Jasinski.
+
 ## 28 December 2026 — Lean proof on connected edge partitions
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize the [counterexamples to the Jünger–Reinelt–Pulleyblank conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/connected-edge-partitions/FORMALIZATION.md) for every s from 53868 on.

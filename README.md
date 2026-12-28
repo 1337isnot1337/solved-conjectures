@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 629 ranked results:** ✅ 342 verified · 🟡🟢 75 partial · ⬜ 212 none
+**Lean proofs of the 629 ranked results:** ✅ 343 verified · 🟡🟢 75 partial · ⬜ 211 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -196,7 +196,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **202.** [Han’s simultaneous spherical-harmonic saturation question](results/han-spherical-harmonic-saturation/) | ✅ | **492.** [Vishnyakova's conjecture](results/vishnyakova-root-radius/) | ✅ |
 | **203.** [Steinerberger’s small-average eigenfunction norm question](results/steinerberger-small-average-eigenfunction-norms/) | 🟡 | **493.** [Bardakov–Kozlovskaya’s even-order multivalued-group conjecture](results/bardakov-kozlovskaya-even-coefficients/) | ⬜ |
 | **204.** [Berndtsson’s conjecture on zeros close to the reals](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/berndtsson-zeros-near-reals/README.md) | ⬜ | **494.** [Liu–Zhu packing and Natalchenko–Sagdeev covering](results/symmetric-four-point-density/) | ✅ |
-| **205.** [Ciesielski–Jasinski on differentiable maps of a compact set onto its square](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/compact-perfect-set-square/README.md) | ⬜ | **495.** [Sonntag–Teichert conjecture](results/sonntag-teichert/) | ✅ |
+| **205.** [Ciesielski–Jasinski on differentiable maps of a compact set onto its square](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/compact-perfect-set-square/README.md) | ✅ | **495.** [Sonntag–Teichert conjecture](results/sonntag-teichert/) | ✅ |
 | **206.** [Ortel–Schneider on radial limits of power series with bounded coefficients](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/radial-limits-small-coefficients/README.md) | ✅ | **496.** [Erdős–Faudree–Gyárfás–Schelp girth-six question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-girth-six/README.md) | ⬜ |
 | **207.** [Erdős–Herzog–Piranian on exponents of univalent series](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-herzog-piranian-univalent-series/README.md) | ⬜ | **497.** [Horňák–Woźniak conjecture](results/hornak-wozniak/) | ✅ |
 | **208.** [Pommerenke’s questions on the discriminants of compact plane sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/discriminants-and-capacity/README.md) | ⬜ | **498.** [Alavi and coauthors on path irregular hosts](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-irregular-path-hosts/README.md) | ✅ |

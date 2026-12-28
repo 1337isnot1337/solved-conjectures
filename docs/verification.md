@@ -5680,6 +5680,10 @@ The Lean module [`IndependentPairsMinimal.lean`](https://github.com/1337isnot133
 
 The Lean module [`ConnectedEdgePartitions.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/ConnectedEdgePartitions.lean) proves that for every s from 53868 on some 3-connected cubic graph with 267s edges cannot be divided into connected pieces with s edges. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/connected-edge-partitions/FORMALIZATION.md).
 
+## Ciesielski–Jasinski on differentiable maps of a compact set onto its square
+
+The Lean module [`CompactPerfectSetSquare.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/CompactPerfectSetSquare.lean) proves that a compact set with at least two points in a finite-dimensional space has no pointwise Lipschitz map onto its square. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/compact-perfect-set-square/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

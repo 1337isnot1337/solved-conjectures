@@ -2795,3 +2795,4 @@ import Conjectures.WreathCycleIndex
 import Conjectures.LargeCoarseStructures
 import Conjectures.IndependentPairsMinimal
 import Conjectures.ConnectedEdgePartitions
+import Conjectures.CompactPerfectSetSquare
