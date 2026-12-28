@@ -5756,6 +5756,10 @@ The Lean module [`KrooRateSmoothBodies.lean`](https://github.com/1337isnot1337/s
 
 The Lean module [`RubelLightOpenCriterion.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/RubelLightOpenCriterion.lean) proves that the light open criterion does not suffice for a function to be harmonic after a homeomorphism, in every dimension from three. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-light-open-criterion/FORMALIZATION.md).
 
+## Klee–Tricot’s conjecture on flats in convex tilings (“at most” version)
+
+The Lean module [`KleeTricotFlats.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/KleeTricotFlats.lean) proves that the “at most” version of the conjecture of Klee and Tricot holds for a positive order bound $`s`$ exactly when $`s=1`$ or the continuous dual has dimension at most $`s`$. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/klee-tricot-flats/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

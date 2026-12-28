@@ -164,6 +164,7 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 
 | Note | Status | Checked scope and remaining gap |
 | --- | --- | --- |
+| Klee–Tricot’s conjecture on flats in convex tilings (“at most” version) | Complete | Lean classifies the inferred [“at most” version](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/klee-tricot-flats/FORMALIZATION.md) and proves the printed “at least” version using a single point. |
 | Rubel’s light open criterion for functions homeomorphic to harmonic functions | Complete | In every dimension at least three, a [smooth light open surjection](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-light-open-criterion/FORMALIZATION.md) disproves sufficiency. The proof leaves necessity for nonconstant functions unresolved. |
 | Kroó on the rate of homogeneous approximation on smooth convex bodies | Complete | The [1/n approximation rate](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kroo-rate-smooth-bodies/FORMALIZATION.md) for Lipschitz functions on smooth, origin-symmetric convex bodies is sharp even on the sphere. |
 | Farkas–Révész on periodic decomposition for one-parameter semigroups | Complete | Lean proves [periodic decomposition](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/periodic-decomposition-semigroups/FORMALIZATION.md) for bounded strongly continuous semigroups and groups on real or complex Banach spaces. The proof leaves the general question about weaker topologies unresolved. |
