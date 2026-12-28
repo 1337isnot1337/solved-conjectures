@@ -475,3 +475,297 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/595f307e78a
 The independent reader recovered the strict inequality, the constant 10⁻¹² and one threshold for all finite vertex sets and edge families. Labeling the vertices from zero to v − 1 preserves all colorings. Requiring two differently colored vertices in every edge expresses exactly the proper coloring condition in inequality (1). The Lean goal asks for the written lower bound. The order of growth suggested by Erdős and Lovász remains open. The proof placeholder supplies no Lean verification.
 
 Mission <https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/prove2me/missions/erdos-901-property-b/mission.json> · Proof <https://github.com/1337isnot1337/solved-conjectures/blob/0b445174afdbe076f46cc546207b28c0e59e7453/research/erdos-901-property-b/CAPPED.md> · Review <https://github.com/1337isnot1337/solved-conjectures/blob/0b445174afdbe076f46cc546207b28c0e59e7453/research/erdos-901-property-b/CAPPED-AUDIT.md>
+
+## December 2026 additions to Solved by Cinna
+
+These 48 Missions cover 46 ranked results and two partial results. Independent readers saw only the Lean declarations and their definitions. The comparisons below record the scope of the 58 goals. Each manifest points to the read-backs for its own statements and definitions.
+
+The 46 definition files and 58 theorem statements elaborated with Lean 4.33.1 and the pinned Mathlib revision. The goals end with the platform’s proof placeholder. Only the classification of vertex-transitive Seymour orientations links to a completed repository formalization. The other 47 Missions have written proofs.
+
+### A logarithmic lower bound for vertex spines of discrete tori
+
+The side length here is m. Alon also uses even sides written as 2m. A lifted step changes one integer coordinate by one in either direction. Its projection closes up on the torus while a nonzero net displacement in the lift records winding. Only the final vertex repeats in the projected cycle. The logarithm is natural.
+
+[Mission](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/prove2me/missions/alon-torus-spine/mission.json) · [Question](https://web.math.princeton.edu/~nalon/PDFS/torusone1.pdf) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/alon-torus-spine/PROOF.md) · [Source review](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/alon-torus-spine/REVIEW.md)
+
+### Square-root blowups of apex-forests for proper minor-closed classes
+
+The excluded clique formulation covers every proper minor-closed class, since the complete graph on the vertices of any excluded graph contains that graph. The constant may depend on the excluded order. Extra edges in the host are allowed. Deleting some vertex of an apex-forest leaves an acyclic graph.
+
+[Mission](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/prove2me/missions/apex-forest-blowups/mission.json) · [Question](https://arxiv.org/pdf/2212.08739#page=14) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/apex-forest-blowups/PROOF.md) · [Source review](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/apex-forest-blowups/REVIEW.md)
+
+### Apex-forest blowups for intersection graphs of fat convex bodies
+
+The ply condition counts interiors. A contact on the boundary still counts as an intersection for adjacency. A positive-radius closed ball has fatness parameter two. The vertex map may merge intersecting bodies into one part and every part is subject to the same size bound.
+
+[Mission](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/prove2me/missions/ball-touching-graph-blowups/mission.json) · [Question](https://arxiv.org/pdf/2208.10074#page=22) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/ball-touching-graph-blowups/PROOF.md) · [Source review](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/ball-touching-graph-blowups/REVIEW.md)
+
+### Schwarzian convergence without pre-Schwarzian convergence
+
+Normalization means that f(z)−z tends to a finite constant at infinity. For a holomorphic exterior map this is the stated Laurent normalization. The lower bound is expressed by point witnesses for every positive tolerance. The separate assertion about quasiconformal extensions of the approximants is outside the goal.
+
+[Mission](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/prove2me/missions/becker-schwarzian-convergence/mission.json) · [Question](https://arxiv.org/pdf/1809.07200) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/becker-schwarzian-convergence/PROOF.md) · [Source review](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/becker-schwarzian-convergence/REVIEW.md)
+
+### Separated real zeros in products of right half-planes
+
+This goal selects the separated real zeros constructed for the orthant. The first coordinate and the third through last coordinates are integers there. Values in the second coordinate are selected at least one apart for a fixed first coordinate. The finite product carries the maximum norm, equivalent to the Euclidean norm for convergence. The more general estimates on Riesz measures are outside this goal.
+
+[Mission](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/prove2me/missions/berndtsson-zeros-near-reals/mission.json) · [Question](https://doi.org/10.1007/BF02385999) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/berndtsson-zeros-near-reals/PROOF.md) · [Source review](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/berndtsson-zeros-near-reals/REVIEW.md)
+
+### Almost every Cantor parameter gives a self-normal base
+
+The uniform variable on [0,1) supplies independent fair binary digits. Replacing those digits by zero and two in base three samples the Cantor distribution. Genericity is convergence of averages against every continuous real test function. The invariant probability is supported on [0,1] and absolutely continuous with respect to Lebesgue measure.
+
+[Mission](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/prove2me/missions/bugeaud-cantor-self-normal/mission.json) · [Question](https://staff.dc.uba.ar/becher/aa/Bugeaud2012.pdf#page=240) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/bugeaud-cantor-self-normal/PROOF.md) · [Source review](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/bugeaud-cantor-self-normal/REVIEW.md)
+
+### Prescribed digit frequencies among badly approximable numbers
+
+The digit extraction uses the terminating expansion at base-b rationals. The entropy vanishes at a single supported digit, and zero probabilities contribute zero. The task is the exact dimension with a point-dependent constant. Uniform constants are studied separately in the linked estimate.
+
+[Mission](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/prove2me/missions/bugeaud-digit-frequencies/mission.json) · [Question](https://staff.dc.uba.ar/becher/aa/Bugeaud2012.pdf#page=238) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/bugeaud-digit-frequencies/PROOF.md) · [Source review](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/bugeaud-digit-frequencies/REVIEW.md)
+
+### A finite-window formula for the irrationality exponent of lacunary binary sums
+
+The goal states equality by comparing all strict thresholds above two. This allows infinite exponents. At each scale, signed shifts use at most H positions with repetition. Group contributions retain multiplicity even when several pairs hit the same position. A surviving group starting at or before m never counts. The version with varying H and the recurrence applications are outside this goal.
+
+[Mission](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/prove2me/missions/bugeaud-lacunary-irrationality/mission.json) · [Question](https://staff.dc.uba.ar/becher/aa/Bugeaud2012.pdf#page=238) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/bugeaud-lacunary-irrationality/PROOF.md) · [Source review](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/bugeaud-lacunary-irrationality/REVIEW.md)
+
+### A univalent derivative with a nonnormal primitive
+
+The two powers are principal complex powers. Their base has positive real part throughout the half-plane, so there is no branch ambiguity. The primitive is normalized at zero. The goal states the unboundedness criterion directly and uses the derivative of the explicit primitive.
+
+[Mission](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/prove2me/missions/campbell-primitive-univalent/mission.json) · [Question](https://arxiv.org/pdf/1809.07200) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/campbell-primitive-univalent/PROOF.md) · [Source review](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/campbell-primitive-univalent/REVIEW.md)
+
+### Unequal polynomial and algebraic approximation exponents in the Cantor set
+
+The exponents are least upper bounds over real parameters with infinitely many qualifying polynomials or real numbers. A primitive irreducible integer polynomial determines the height of a real root up to sign. The task selects the quantitative example from the paper. The more general simultaneous prescription results are linked for context.
+
+[Mission](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/prove2me/missions/cantor-mahler-koksma/mission.json) · [Question](https://staff.dc.uba.ar/becher/aa/Bugeaud2012.pdf#page=238) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/cantor-mahler-koksma/PROOF.md) · [Source review](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/cantor-mahler-koksma/REVIEW.md)
+
+### Finding every continued fraction pattern in a bounded list of multiples
+
+The bounded list and the scale window are uniform in both α and X. For a fixed α, taking separated scales and reusing a multiplier gives the recurrence originally asked for. This does not prescribe one multiplier for all words.
+
+[Mission](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/prove2me/missions/continued-fraction-patterns-multiples/mission.json) · [Question](https://people.math.ethz.ch/~einsiedl/EFS6.pdf#page=17) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/continued-fraction-patterns-multiples/PROOF.md) · [Source review](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/continued-fraction-patterns-multiples/REVIEW.md)
+
+### Agreement on large closed sets after reparametrizing the circle
+
+A strictly increasing continuous lift that advances by one full turn over each period describes an orientation-preserving circle homeomorphism. Arc length is ordinary Lebesgue measure of angles over one period. The goals cover the interpolation question and its endpoint, leaving the separate topological characterization outside the task.
+
+[Mission](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/prove2me/missions/disc-algebra-homeomorphisms/mission.json) · [Question](https://arxiv.org/pdf/1809.07200v2#page=193) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/disc-algebra-homeomorphisms/PROOF.md) · [Source review](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/disc-algebra-homeomorphisms/REVIEW.md)
+
+### Capacity bounds for discriminants of compact plane sets
+
+The lower bound covers arbitrary compact sets, including sets of zero capacity. Only the second goal assumes connectedness. The definitions use the transfinite diameter formula for logarithmic capacity. Closed discs attain the lower bound. The upper bound does not assert optimality of 16.
+
+[Mission](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/prove2me/missions/discriminants-and-capacity/mission.json) · [Question](https://doi.org/10.1007/BF01112141) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/discriminants-and-capacity/PROOF.md) · [Source review](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/discriminants-and-capacity/REVIEW.md)
+
+### Distinct sizes in hierarchically closed intersecting families
+
+The first upper estimate only needs pairs and triples. The lower estimate uses one family for all closure orders at once. The second goal has no triple restriction and gives the explicit bound for families of exceptional sets.
+
+[Mission](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/prove2me/missions/distinct-size-fractional-families/mission.json) · [Question](https://arxiv.org/pdf/2211.02540v3#page=17) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/distinct-size-fractional-families/PROOF.md) · [Source review](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/distinct-size-fractional-families/REVIEW.md)
+
+### A uniform lower bound for the error of consecutive harmonic sums
+
+The threshold in n is independent of the final denominator m. The uniform bound is equivalent to divergence of the scaled minimum in the proof. The exponential estimate used there has a separate linked verification. The optimal logarithmic correction remains open.
+
+[Mission](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/prove2me/missions/erdos-314-harmonic-overshoots/mission.json) · [Question](https://mathweb.ucsd.edu/~ronspubs/80_11_number_theory.pdf#page=37) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/erdos-314-harmonic-overshoots/REDUCTION.md) · [Source review](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/erdos-314-harmonic-overshoots/AUDIT.md)
+
+### A sharp asymptotic expansion for reciprocal tails after powers of two
+
+This partial result treats fixed d and a growing lower threshold. It leaves Yang’s threshold for unrestricted sequences and the full supremum open. Finite sets suffice to compute the supremum since reciprocal terms are nonnegative. The empty sum is permitted in the exclusion.
+
+[Mission](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/prove2me/missions/erdos-876-reciprocal-threshold/mission.json) · [Question](https://www.erdosproblems.com/876) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/erdos-876-reciprocal-threshold/SHARP.md) · [Source review](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/erdos-876-reciprocal-threshold/AUDIT.md)
+
+### A five-fourths bound for Rosen’s greedy pair count
+
+This is a partial result for Erdős problem 954. Strict growth from zero gives aᵢ ≥ i, so counting indices through n captures every pair of sum at most n. The estimate leaves open convergence of R(n)/n to one and the proposed error term.
+
+[Mission](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/prove2me/missions/erdos-954-rosen-sequence/mission.json) · [Question](https://www.erdosproblems.com/954) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/erdos-954-rosen-sequence/PROOF.md) · [Source review](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/erdos-954-rosen-sequence/AUDIT.md)
+
+### The eventual exact form for triples avoiding full stars and large matchings
+
+The maximum has to be attained. The linear coefficient is common to every residue class. Only the constant term varies. This goal selects the eventual formula and leaves out the cost of computing the finite list for small orders.
+
+[Mission](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/prove2me/missions/full-star-matching/mission.json) · [Question](https://arxiv.org/pdf/2511.17000v1#page=14) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/full-star-matching/PROOF.md) · [Source review](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/full-star-matching/REVIEW.md)
+
+### A range of counterexamples for consecutive restricted sums
+
+The set may depend on the order j. The proof groups the integers in pairs, counts how many pairs supply a single element and uses the parity change between adjacent layers. Shrinking δ below 1/2 keeps j positive for large n.
+
+[Mission](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/prove2me/missions/griffiths-restricted-sums/mission.json) · [Question](https://math.colgate.edu/~integers/m55/m55.pdf#page=2) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/griffiths-restricted-sums/PROOF.md) · [Source review](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/griffiths-restricted-sums/REVIEW.md)
+
+### Uniform proximity bounds for Hadamard gap series
+
+The characteristic is the circular mean of the positive logarithm of the modulus. The proximity inequality uses every positive cutoff δ in the distance. As δ decreases to zero the integrands increase to the desired extended nonnegative function, including infinity at a zero. Monotone convergence makes this the same bound. The threshold for r may depend on the series and is independent of both w and δ.
+
+[Mission](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/prove2me/missions/hadamard-gap-deficiency/mission.json) · [Question](https://arxiv.org/pdf/1809.07200v2#page=112) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/hadamard-gap-deficiency/PROOF.md) · [Source review](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/hadamard-gap-deficiency/REVIEW.md)
+
+### Almost everywhere cancellation in Hadamard gap series
+
+For each positive tolerance there must be arbitrarily late radii with the strict smallness inequality. Since the largest term is eventually positive, this is equivalent to the zero lower limit in the source. There is no doubling assumption and the exceptional set may be nonempty.
+
+[Mission](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/prove2me/missions/hadamard-gap-lower-growth/mission.json) · [Question](https://arxiv.org/pdf/1809.07200v2#page=110) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/hadamard-gap-lower-growth/PROOF.md) · [Source review](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/hadamard-gap-lower-growth/REVIEW.md)
+
+### Finite sums and sliding rows with unit endpoints in one color
+
+The rows and sequence use indices starting at zero. The coloring is extended to zero but every value being colored is positive. This target selects the general coloring theorem. The additional results on central sets and image domination have separate hypotheses.
+
+[Mission](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/prove2me/missions/hindman-leader-strauss-consecutive-triples/mission.json) · [Question](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v22i2p29/pdf/#page=11) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/hindman-leader-strauss-consecutive-triples/PROOF.md) · [Source review](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/hindman-leader-strauss-consecutive-triples/AUDIT.md)
+
+### All extremizers for expanded trees with shared minimum-degree neighbors
+
+The goal classifies the maximizing families, so counting any one of them gives the extremal number. A tree edge is indexed by its two endpoints in increasing order. Separate injections supply original vertices and private edge vertices, with disjoint images. The core of Family 1 is a modified complete bipartite graph. The core of Family 2 consists of two cliques. Every permitted center graph J is included.
+
+[Mission](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/prove2me/missions/hou-wang-shared-neighbors/mission.json) · [Question](https://arxiv.org/pdf/2610.15447v1#page=26) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/hou-wang-shared-neighbors/PROOF.md) · [Source review](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/hou-wang-shared-neighbors/AUDIT.md)
+
+### Failure of purity for shifted sums in every degree at least five
+
+Monomials are exponent vectors ordered coordinatewise. Purity requires divisor closure and a degree-e member above every element, with no degree larger than e. The coefficients and first differences are integers, so decreasing parts are compared with their signs. Stanley’s matroid conjecture remains open.
+
+[Mission](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/prove2me/missions/hsz-shifted-sums/mission.json) · [Question](https://arxiv.org/pdf/1006.0325v2#page=5) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/hsz-shifted-sums/PROOF.md) · [Source review](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/hsz-shifted-sums/AUDIT.md)
+
+### Sharp thresholds for the Frankl–Katona shadow inequality
+
+The ratio uses the binomial arguments from equation (2.7), as in the source review. The second goal handles degree zero by the equivalent finite cutoff 2Ck. Fewer than 2C sets of size k use fewer than 2Ck points, so the eventual maximum already occurs there. The special case j = t is outside both goals.
+
+[Mission](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/prove2me/missions/intersecting-shadow-threshold/mission.json) · [Question](https://real.mtak.hu/221015/1/1-s2.0-S0097316521001096-main.pdf#page=20) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/intersecting-shadow-threshold/PROOF.md) · [Source review](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/intersecting-shadow-threshold/REVIEW.md)
+
+### Monochromatic initial sums with independent interior coefficients
+
+The indexing starts at zero, so k = 0 gives the single first term. The density assumption concerns arbitrarily long intervals with a fixed positive proportion, and all sums use the first term. No freedom to omit intermediate terms is assumed.
+
+[Mission](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/prove2me/missions/ivan-leader-zamboni-initial-sums/mission.json) · [Question](https://arxiv.org/pdf/2010.09081v2#page=17) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/ivan-leader-zamboni-initial-sums/PROOF.md) · [Source review](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/ivan-leader-zamboni-initial-sums/AUDIT.md)
+
+### Uniformly distributed powers from two-digit Cantor sets in cubic Pisot bases
+
+The goal asks for unboundedly many cubic bases and does not specify the prime parameter in the construction. Irreducibility and degree are encoded by the rational minimal polynomial. The source review records an earlier public announcement with private manuscripts, and the authors make no priority claim.
+
+[Mission](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/prove2me/missions/mendes-france-pisot-cantor/mission.json) · [Question](https://staff.dc.uba.ar/becher/aa/Bugeaud2012.pdf#page=240) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/mendes-france-pisot-cantor/PROOF.md) · [Source review](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/mendes-france-pisot-cantor/REVIEW.md)
+
+### Nearest-neighbour graphs beyond products with a bounded-treewidth factor
+
+Every point chooses k distinct other points, resolving equal distances arbitrarily. One endpoint choosing the other is sufficient for an edge. The embedding must be injective. In each path coordinate adjacent images may agree or differ by one. The separate result about clique sums of ball graphs is outside this goal.
+
+[Mission](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/prove2me/missions/nearest-neighbour-product-structure/mission.json) · [Question](https://arxiv.org/pdf/2001.08860#page=14) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/nearest-neighbour-product-structure/PROOF.md) · [Source review](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/nearest-neighbour-product-structure/REVIEW.md)
+
+### The exponential rate of one-cross set pairs is below e
+
+The gap is uniform in both size bounds. All points in the finite union of the sets can be numbered, so the size of the ground set is a free parameter. This target asks for existence of a positive gap and leaves the optimal rate open.
+
+[Mission](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/prove2me/missions/one-cross-set-pairs/mission.json) · [Question](https://arxiv.org/pdf/2609.23891v1#page=5) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/one-cross-set-pairs/PROOF.md) · [Source review](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/one-cross-set-pairs/REVIEW.md)
+
+### Optimal tree decompositions with bag treewidth at most four
+
+The same decomposition must attain the minimum and satisfy the induced-bag bound. The bound on each induced graph concerns its own treewidth. The bags in the original decomposition can be large. The parameter k is the least nonnegative width, which also gives the harmless value zero for the empty graph.
+
+[Mission](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/prove2me/missions/optimal-tree-decompositions-degree-four/mission.json) · [Question](https://arxiv.org/pdf/2511.22196#page=23) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/optimal-tree-decompositions-degree-four/PROOF.md) · [Source review](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/optimal-tree-decompositions-degree-four/REVIEW.md)
+
+### Square-root blowups of graphs of pathwidth four
+
+The excluded clique formulation covers every proper minor-closed class, since the complete graph on the vertices of any excluded graph contains that graph. The constant may depend on the excluded order. Extra edges in the host are allowed. A path decomposition is a nonempty finite sequence of bags that covers every vertex and edge. The indices carrying a vertex form an interval. A bound k on pathwidth permits bags of at most k + 1 vertices.
+
+[Mission](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/prove2me/missions/pathwidth-four-blowups/mission.json) · [Question](https://arxiv.org/pdf/2212.08739#page=15) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/pathwidth-four-blowups/PROOF.md) · [Source review](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/pathwidth-four-blowups/REVIEW.md)
+
+### Distinct pair and triple sums, equality and sharp growth
+
+The equality case includes the six-point family reported by ho boon suan. The asymptotic target uses two eventual inequalities to express convergence of the minimum. The uniform estimate concerns every order from one upward and does not claim monotonicity for all small sets at higher orders.
+
+[Mission](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/prove2me/missions/petrov-pair-triple-sums/mission.json) · [Question](https://mathoverflow.net/questions/454590/is-number-of-different-sums-monotone/454618#comment1176994_454618) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/petrov-pair-triple-sums/PROOF.md) · [Source review](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/petrov-pair-triple-sums/REVIEW.md)
+
+### Fan blowups of square-root order cannot cover all planar graphs
+
+The center is represented by zero. The positive labels lie on a path. Since the image is finite, the labels always fit in a finite fan, and a fiber bound gives the required room inside each replacement clique. This leaves the more general question with an arbitrary outerplanar host open.
+
+[Mission](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/prove2me/missions/planar-fan-blowups/mission.json) · [Question](https://arxiv.org/pdf/2407.05936#page=3) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/planar-fan-blowups/PROOF.md) · [Source review](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/planar-fan-blowups/REVIEW.md)
+
+### Splitting a polynomial J-set into two ordinary J-sets
+
+The tests use positive sequences with zero-based indices. The witness sequence therefore has exponent (i+2)! at index i. The zero polynomial is included among the tests of the union. This statement concerns a coloring of a particular polynomial J-set, with no assertion about coloring all positive integers.
+
+[Mission](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/prove2me/missions/polynomial-j-sets/mission.json) · [Question](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v30i4p36/pdf#page=10) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/polynomial-j-sets/PROOF.md) · [Source review](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/polynomial-j-sets/AUDIT.md)
+
+### Continued fraction normality with sparse digits and linear block complexity
+
+The count includes blocks beginning arbitrarily far into the expansion. A continued fraction cylinder is the inverse image of the unit interval under the indicated sequence of branches. Its Gauss mass is the absolute logarithmic difference of one plus the endpoints divided by log 2. The goal selects existence of one example and omits the cardinality and computability refinements.
+
+[Mission](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/prove2me/missions/queffelec-continued-fraction-normal/mission.json) · [Question](https://arxiv.org/pdf/math/0608249#page=9) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/queffelec-continued-fraction-normal/PROOF.md) · [Source review](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/queffelec-continued-fraction-normal/REVIEW.md)
+
+### Prescribing radial limits with small Taylor coefficients
+
+The angle parametrization is one half-open interval of length 2π. An infinite target prescribes the extended real limit of the real part as well as a zero limit for the imaginary part. The second goal uses ordinary complex convergence for arbitrary complex data. Each goal allows an independent choice of analytic function.
+
+[Mission](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/prove2me/missions/radial-limits-small-coefficients/mission.json) · [Question](https://arxiv.org/pdf/1809.07200) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/radial-limits-small-coefficients/PROOF.md) · [Source review](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/radial-limits-small-coefficients/REVIEW.md)
+
+### Two incompatible bounds on transcendental entire functions
+
+The sector condition is |Im z| ≤ −Re z. The discs have positive radii and include their boundaries. The two existence claims need separate witnesses. The rigidity statement applies to all entire functions and rules out even nonconstant polynomials.
+
+[Mission](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/prove2me/missions/rubel-bounded-entire/mission.json) · [Question](https://arxiv.org/pdf/1809.07200) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/rubel-bounded-entire/PROOF.md) · [Source review](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/rubel-bounded-entire/REVIEW.md)
+
+### A surjective disc function that loses infinite area under bounded perturbations
+
+Local univalence is expressed through the nonvanishing derivative. The source states positive omitted area in its theorem. Its second closing remark obtains infinite area by using disjoint regions with a common positive lower bound for their omitted areas. The goal selects this stronger conclusion.
+
+[Mission](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/prove2me/missions/rubel-range-univalent-perturbation/mission.json) · [Question](https://arxiv.org/pdf/1809.07200) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/rubel-range-univalent-perturbation/PROOF.md) · [Source review](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/rubel-range-univalent-perturbation/REVIEW.md)
+
+### Sharp growth of higher sumsets at a prescribed first increase
+
+The stated goals use integer sets. The proof shows that these give the same maximum as nontrivial torsion-free abelian groups. Repetitions among summands from B are allowed. The general estimate concerns attainable positive excesses, with constants depending only on the two orders.
+
+[Mission](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/prove2me/missions/ruzsa-higher-sumsets/mission.json) · [Question](https://doi.org/10.1007/978-3-7643-8962-8_10) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/ruzsa-higher-sumsets/PROOF.md) · [Source review](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/ruzsa-higher-sumsets/REVIEW.md)
+
+### How many disjoint blocks must a maximal intersecting family shatter?
+
+The lower and upper statements quantify over different families. A transversal is contained in the union of the blocks and meets each exactly once. The witnessing member may also contain points outside that union. Maximality is with respect to inclusion.
+
+[Mission](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/prove2me/missions/shattered-matchings/mission.json) · [Question](https://arxiv.org/pdf/2005.04880v1#page=10) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/shattered-matchings/PROOF.md) · [Source review](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/shattered-matchings/REVIEW.md)
+
+### The centers of absolute Taylor convergence in the unit disc
+
+The automorphism takes zero to −w, following the sign convention in the question. Equality to the series is required throughout the open disc. Absolute summability refers to the coefficients themselves. The two conclusions use different functions.
+
+[Mission](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/prove2me/missions/taylor-series-centre/mission.json) · [Question](https://arxiv.org/pdf/1809.07200v2#page=93) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/taylor-series-centre/PROOF.md) · [Source review](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/taylor-series-centre/REVIEW.md)
+
+### Classification of vertex-transitive Seymour orientations
+
+The cycle factors take steps 1 through k on a cycle of length strictly greater than 2k. The second sphere excludes both the starting vertex and all direct successors. The goal uses the weak inequality in the original question. The repository proof derives equality for the classified family. The unrestricted directed girth conjecture remains open.
+
+[Mission](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/prove2me/missions/transitive-spheres/mission.json) · [Question](https://arxiv.org/pdf/2603.29626v1#page=22) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/transitive-spheres/PROOF.md) · [Source review](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/transitive-spheres/REVIEW.md) · [Lean proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/lean/Conjectures/TransitiveSpheres.lean)
+
+### Tree partitions of optimal order for bounded pathwidth and degree
+
+The first goal takes the zero auxiliary parameter in the published upper bound. Empty parts are permitted. Every edge either stays inside a part or joins adjacent tree nodes. The lower bound is uniform in k and d and allows every tree, regardless of its pathwidth.
+
+[Mission](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/prove2me/missions/tree-partitions-pathwidth/mission.json) · [Question](https://arxiv.org/pdf/2605.27780#page=8) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/tree-partitions-pathwidth/PROOF.md) · [Source review](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/tree-partitions-pathwidth/REVIEW.md)
+
+### A large-treewidth bag in every decomposition of a triangulated three-dimensional grid
+
+The goal takes the three path factors in Theorem 1. Each unit square has at least one diagonal. Extra edges are harmless because a decomposition restricts to every spanning subgraph and treewidth cannot increase on deleting edges. The natural-number inequality avoids rounding a half-integral lower bound.
+
+[Mission](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/prove2me/missions/tree-treewidth-3d-grids/mission.json) · [Question](https://arxiv.org/pdf/2410.20333#page=39) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/tree-treewidth-3d-grids/PROOF.md) · [Source review](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/tree-treewidth-3d-grids/REVIEW.md)
+
+### A quadratic weak diameter bound for two colors
+
+The coloring need not be proper or use both colors. Connectivity is tested inside one induced color class. Distance is then measured in the original graph. Reachability in the class guarantees that the endpoints are connected there as well.
+
+[Mission](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/prove2me/missions/treewidth-weak-diameter/mission.json) · [Question](https://web.math.princeton.edu/~pds/barbados26/problems2.pdf) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/treewidth-weak-diameter/PROOF.md) · [Source review](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/treewidth-weak-diameter/REVIEW.md)
+
+### Two shortest paths need not balance a planar graph
+
+A shortest path may have zero edges. Minimal length among walks forces the used prefix to be simple. Finding a connected vertex subset above the threshold is equivalent to finding a component above it, since the subset lies within one surviving component.
+
+[Mission](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/prove2me/missions/two-path-separators/mission.json) · [Question](https://web.math.princeton.edu/~pds/barbados26/problems2.pdf) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/two-path-separators/PROOF.md) · [Source review](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/two-path-separators/REVIEW.md)
+
+### A polynomial curve criterion for unavoidable equations in J-sets
+
+The parameter d is finite and the test polynomials have nonnegative integer coefficients. Repeated entries in a solution are allowed, but at least one entry differs from the base point. Substitution into R gives a polynomial identity over the rationals.
+
+[Mission](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/prove2me/missions/unavoidable-equations-j-sets/mission.json) · [Question](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v30i4p36/pdf#page=11) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/unavoidable-equations-j-sets/PROOF.md) · [Source review](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/unavoidable-equations-j-sets/AUDIT.md)
+
+### A regular level curve of infinite length in the disc
+
+Regularity is required on the entire level. The image of the parametrization must equal the component. Infinite length is expressed by polygonal sums along increasing finite lists of parameters with no common upper bound.
+
+[Mission](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/prove2me/missions/unbranched-level-curve/mission.json) · [Question](https://doi.org/10.1090/S0002-9939-1982-0660605-9) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/unbranched-level-curve/PROOF.md) · [Source review](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/unbranched-level-curve/REVIEW.md)

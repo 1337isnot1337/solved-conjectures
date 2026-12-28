@@ -72,7 +72,7 @@ Next we count the partitions of $`B`$ into cliques of size $`d`$. By the choice 
 
 Finally, given $`B`$, the map $`a\circ x^{-1}`$ and the partition, the pair $`(x,a)`$ is determined by the numbering of the $`r`$ cliques and of the vertices in each clique. There are $`r!\,(d!)^r\le r!\,d^m`$ ways. So the lemma holds with $`C=2^{C_1}D(1+C_1)(D+1)d`$. ∎
 
-## 3. No universal graph for $`d\ge3`$
+## 3. No universal graph for d ≥ 3
 
 Let $`d\ge3`$, and let $`U`$ be a countable $`d`$-choosable graph. We show that $`U`$ does not contain all graphs $`G_y`$. Let $`C`$ be the constant from Lemma 3. Since $`m!\ge(m/e)^m`$ and $`r!\le m^{m/d}`$, we can choose $`r`$ such that $`m=rd`$ satisfies
 
@@ -86,7 +86,7 @@ This holds for $`t=0`$. Let $`t\ge1`$, let $`y_1,\dots,y_{t-1}`$ be given, and l
 
 If $`G_y`$ has an embedding in $`U`$ that extends $`\psi`$, then $`N_t\ge1`$ for all $`t`$. The event that $`N_t\ge1`$ for all $`t`$ is measurable, and it has probability at most $`2^{-t}`$ for every $`t`$, hence probability 0. There are only countably many maps $`\psi`$. So outside a set of probability 0 the graph $`G_y`$ is not contained in $`U`$. By Lemma 1, $`G_y`$ is $`d`$-choosable. So $`U`$ is not universal. ∎
 
-## 4. Universal graphs for $`d\le2`$
+## 4. Universal graphs for d ≤ 2
 
 A graph is 1-choosable if and only if it has no edges. So the graph with countably many vertices and no edges is universal for $`d=1`$.
 
