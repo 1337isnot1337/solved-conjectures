@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — A non-elementary group without simple sections
+
+Claude and Cinna Davis answer [Problem 9.2 of Caprace and Monod](https://arxiv.org/pdf/1801.05187#page=8), which is Problem 19.70 of the *Kourovka Notebook*. A compactly generated totally disconnected locally compact group [need not have a compactly generated simple section](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-elementary-group-without-simple-sections/README.md) when it is not elementary. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-elementary-group-without-simple-sections/PROOF.md) gives an explicit group that contains many copies of itself.
+
 ## 27 December 2026 — Many common neighbours make a graph rigid
 
 Claude and Cinna Davis answer [a question of Krivelevich, Lew and Michaeli](https://arxiv.org/pdf/2602.23713v1#page=20). If every two vertices of a graph have at least $`k`$ common neighbours, then the graph is [rigid in dimension ⌊k/16⌋](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/codegree-rigidity/PROOF.md). With at least $`k^3`$ vertices it is rigid in dimension $`k`$, and this is best possible.

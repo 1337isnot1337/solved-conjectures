@@ -1170,6 +1170,12 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Wesolek on amenable groups that are not elementary](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/amenable-non-elementary-group/README.md) | Answers [Problem 9.6](https://arxiv.org/pdf/1801.05187#page=8) of the list by Caprace and Monod and [Problem 19.107](https://arxiv.org/abs/1401.0300) of the *Kourovka Notebook*. An amenable totally disconnected locally compact second countable group need not be elementary. For every prime $`p`$ there is a compactly generated example with an open pro-$`p`$ subgroup. The proof shows that it exists and does not describe it. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/amenable-non-elementary-group/PROOF.md) · [Audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/amenable-non-elementary-group/AUDIT.md) |
 
+## Elementary locally compact groups
+
+| Problem | Result | Formalization | Evidence |
+| --- | --- | --- | --- |
+| [Wesolek and Caprace on simple sections of non-elementary groups](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-elementary-group-without-simple-sections/README.md) | Answers [Problem 9.2](https://arxiv.org/pdf/1801.05187#page=8) of the list by Caprace and Monod, which is also [Problem 19.70](https://arxiv.org/abs/1401.0300) of the *Kourovka Notebook*. A totally disconnected locally compact second countable group that is not elementary need not have a non-discrete, compactly generated, topologically simple quotient of a closed subgroup. The example is compactly generated and explicit. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-elementary-group-without-simple-sections/PROOF.md) · [Audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-elementary-group-without-simple-sections/AUDIT.md) |
+
 ## Just infinite profinite groups
 
 | Problem | Result | Formalization | Evidence |
