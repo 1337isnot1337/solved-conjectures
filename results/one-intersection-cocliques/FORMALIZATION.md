@@ -1,5 +1,7 @@
 # Lean formalization: families with no intersection of size one
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3734) with Claude Opus 5.6.
+
 The Lean development proves every theorem of the written result, with no unproved hypothesis. This includes the size bound, uniqueness, the chromatic number bound and the classification in the excluded case. The published facts that the written proof quotes about the Johnson scheme and about 2-intersecting families are proved or replaced, not assumed.
 
 ## Definitions
