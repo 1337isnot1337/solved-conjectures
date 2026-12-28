@@ -8,6 +8,8 @@ Write the Alexander polynomial of a nonsplit alternating link in consecutive deg
 ```
 for two classes of diagrams described below. The inequalities imply that the coefficients rise strictly to one central plateau and then fall strictly, allowing a constant sequence. These are cases of [Stoimenow’s and Fox’s conjectures](https://arxiv.org/pdf/2612.39215#page=2). The [general problem](https://github.com/1337isnot1337/solved-conjectures/issues/3039) remains open here.
 
+[Werner Alois Stanggassinger’s paper](https://zenodo.org/records/25679032/files/paper.pdf#page=1) gives the trapezoidal shape for all alternating closed three-braids. Our two cases below use conditions on the checkerboard graph and prove the stronger coefficient inequalities within those cases. The diagram hypotheses matter when comparing the results.
+
 ## Where the result applies
 
 Take the checkerboard graph and its dual in [Boninger’s convention](https://arxiv.org/pdf/2608.28484). Keep the positive primal arrows on one side and the negative dual arrows on the other. Each side is balanced. In the block determinant for Boninger’s polynomial, their grounded Laplacians interact through a rectangular matrix $C$ obtained from the primal and dual incidences.

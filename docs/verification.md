@@ -2032,9 +2032,13 @@ The first checks the approximation of boxes, convexity and weighted matching est
 
 ## Grekos’s typical order problem
 
+The entry is unranked pending review of [Yan’s earlier claim](https://www.researchgate.net/publication/418987456_The_exact_value_of_Grekos%27_S_function) covering the value at three. The Lean record below describes the project’s proof.
+
 The Lean module [`GrekosTypicalOrder.lean`](../lean/Conjectures/GrekosTypicalOrder.lean) proves the upper bound $`S(3)\le 5`$, and the modules in `lean/Conjectures/GrekosTypicalOrder/` prove the lower-bound construction and `GrekosTypicalOrder.S_three_eq_five` for subsets of $`\mathbb N`$ with no hypothesis. They are part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/grekos-typical-order/FORMALIZATION.md). Run `python3 -I -B results/grekos-typical-order/check.py`. It checks finite examples of the auxiliary construction at moduli 7, 11, 13 and 25, including repeated terms, the marked pair condition and replacement sums. The [upper bound](../results/grekos-typical-order/upper.md) and [lower construction](../results/grekos-typical-order/lower.md) are written arguments independent of these tests. See [sources and review](../results/grekos-typical-order/REVIEW.md) for the tested cases and proof checks. Self-review only for the written proof; the statement for subsets of $`\mathbb N`$ is formalized in Lean.
 
 ## Plagne’s asymptotic typical order problem
+
+The entry is unranked pending review of [Yan’s earlier claim](https://www.researchgate.net/publication/418987456_The_exact_value_of_Grekos%27_S_function) covering the limit. The Lean record below describes the project’s proof.
 
 The [construction](../lean/Conjectures/GrekosGrowthEstimate.lean) prescribes the order after every subset of the marks is deleted. The two bounds imply that S(h)/h tends to 2. The [uniform bound](../lean/Conjectures/GrekosUniformBound.lean) controls exceptional deletions independently of the basis. The shared check runs through `scripts/verify_lean.sh`. See the [formalization scope](../results/grekos-order-growth/FORMALIZATION.md). Run `python3 -I -B results/grekos-order-growth/check.py`. It checks the coefficient vectors, lifts across digit blocks, residue choices, and the condition that forces an entire row of terms. The [written proof](../results/grekos-order-growth/) gives the infinite construction and the [array proof](../results/grekos-order-growth/upper.md) of the upper bound. Neither argument relies on the script. The [review record](../results/grekos-order-growth/REVIEW.md) distinguishes the self-reviewed modular proof from the concurrent external digit-block proof and its reported Lean checks.
 

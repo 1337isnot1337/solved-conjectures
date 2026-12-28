@@ -4,7 +4,7 @@
 
 [Yi Yu’s 3 December criterion](https://doi.org/10.5281/zenodo.24766677) concerns the chromatic number of induced type graphs, extending [the Specker case](https://doi.org/10.5281/zenodo.24733797). The criterion does not estimate independent sets in finite subgraphs.
 
-[Adam Henriksson’s 9 December draft](https://zenodo.org/records/25021901/files/Erdos_075.pdf#page=1) gives an independent set of size at least $`n/(2(1+\lfloor\log_2 n\rfloor))`$ and a weighted version. [The Open Math Agents proof](https://github.com/lefttosolve2/open-math-agents/blob/6f4821596c99a2d13fe9a782681ad4d7bd0c7bec/proofs/Erdos75.erdos_75.lean#L274-L300) treats the near-linear question using the Specker graph. In both bounds the guaranteed fraction can tend to zero. The 1982 question asks for a single positive lower bound valid at every size.
+[Adam Henriksson’s 9 December draft](https://zenodo.org/records/25021901/files/Erdos_075.pdf#page=1) gives an independent set of size at least $`n/(2(1+\lfloor\log_2 n\rfloor))`$ and a weighted version. [The Open Math Agents proof](https://github.com/lefttosolve2/open-math-agents/blob/6f4821596c99a2d13fe9a782681ad4d7bd0c7bec/proofs/Erdos75.erdos_75.lean#L274-L297) treats the near-linear question using the Specker graph. In both bounds the guaranteed fraction can tend to zero. The 1982 question asks for a single positive lower bound valid at every size.
 
 **Lean status:** partial. The [continuum tree graph and its consequence under CH](FORMALIZATION.md) are proved in Lean with the standard axioms, with CH as an explicit hypothesis; the forcing direction is not formalized.
 

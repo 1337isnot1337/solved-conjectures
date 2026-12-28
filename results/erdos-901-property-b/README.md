@@ -18,6 +18,8 @@ For small uniformities, [Adam Henriksson’s draft](https://zenodo.org/records/2
 
 ## Lower bound on the number of edges
 
+[Harsha Antham’s 27 December release](https://github.com/SoloSquader/property-b-square-root-bound-lean/blob/13e08f0252f7b81f0dcc238bdbc473a329ab3f15/README.md) reports the same order of lower bound by a different argument. The [Lean statement](https://github.com/SoloSquader/property-b-square-root-bound-lean/blob/13e08f0252f7b81f0dcc238bdbc473a329ab3f15/Asymptotic/Flagship.lean#L27-L40) uses a common positive constant for Property B and the bipartite list-coloring problem for all $`k\ge\lceil e^{200}\rceil`$. Antham [reports](https://github.com/1337isnot1337/solved-conjectures/issues/1607#issuecomment-8109560762) completing the work on 19 December. That date is self-reported. The external formalization covers Antham’s argument. Our proof by adaptive rounds remains written.
+
 The [square-root bound](ROUNDS.md) removes the iterated logarithm from the [previous estimate](CAPPED.md). For all sufficiently large uniformities it gives
 
 ```math

@@ -2,6 +2,8 @@
 
 The typical order after deleting one element from an additive basis of order at most $`h`$ is **exactly $`2h-1`$ in every infinite abelian group**. Over all translatable semigroups it is within one of this value. This answers the [asymptotic question of Bienvenu, Girard and Lê, Section 1.4, p. 9](https://ems.press/content/serial-article-files/37164?nt=1#page=9) and gives the sharp bound in the group setting of [Lambert, Lê and Plagne, Theorem 7](https://arxiv.org/pdf/1508.02662#page=5).
 
+For comparison, [Xiao-Hui Yan, Theorem 1.1](https://www.researchgate.net/publication/418987456_The_exact_value_of_Grekos%27_S_function) states the exact value $`2h-1`$ for integer bases. The infinite-group conclusion here ranges over other ambient groups as well. The bounds for general translatable semigroups leave a gap of one for $`h\ge4`$.
+
 ## Statement
 
 An infinite cancellative abelian semigroup $`T`$ is translatable if $`T\setminus(x+T)`$ is finite for every $`x\in T`$. The order of $`A\subseteq T`$ is the least positive $`h`$ such that $`hA`$ is cofinite in $`T`$, or infinity if none exists. Sums use exactly the indicated number of terms and allow repetitions. The number $`S_T(h)`$ is the least bound on the orders after all but finitely many singleton deletions, valid for every basis of order at most $`h`$.
