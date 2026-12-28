@@ -10659,6 +10659,15 @@ modules=(
   Conjectures.KrooLAlphaSpheres.Peaks
   Conjectures.KrooLAlphaSpheres.Vanishing
   Conjectures.KrooLAlphaSpheres
+  Conjectures.ClosenessCoarseStructures.Basic
+  Conjectures.ClosenessCoarseStructures.Cellular
+  Conjectures.ClosenessCoarseStructures.Cuts
+  Conjectures.ClosenessCoarseStructures
+  Conjectures.ThinSubsetsAlephOne.Group
+  Conjectures.ThinSubsetsAlephOne.Set
+  Conjectures.ThinSubsetsAlephOne.Thin
+  Conjectures.ThinSubsetsAlephOne.Words
+  Conjectures.ThinSubsetsAlephOne
   Conjectures.OrderedGroupSuitableSets.ClubGuessing
   Conjectures.OrderedGroupSuitableSets.Group
   Conjectures.OrderedGroupSuitableSets.Remarks
