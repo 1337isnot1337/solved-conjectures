@@ -5780,6 +5780,10 @@ The Lean module [`MendesFrancePisotCantor.lean`](https://github.com/1337isnot133
 
 The Lean module [`ZanelloLevelInterval.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/ZanelloLevelInterval.lean) disproves the conjecture over every field in every socle degree from four on, and proves it in characteristic zero through socle degree three. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-interval/FORMALIZATION.md).
 
+## Huang–Liu on accumulation points of blowup thresholds
+
+The Lean module [`BlowupThresholdAccumulationPoints.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/BlowupThresholdAccumulationPoints.lean) proves that (m-1)/m is an accumulation point of the blowup thresholds for every integer m at least 2. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/blowup-threshold-accumulation-points/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

@@ -19279,7 +19279,14 @@ run_cmd do
     `ZanelloLevelInterval.isLevelHilbert_one_iff,
     `ZanelloLevelInterval.isLevelHilbert_two_iff,
     `ZanelloLevelInterval.intervalProperty_three,
-    `ZanelloLevelInterval.intervalProperty_iff]
+    `ZanelloLevelInterval.intervalProperty_iff,
+    `BlowupThresholdAccumulationPoints.blowupThreshold_H_bounds,
+    `BlowupThresholdAccumulationPoints.huang_liu_conjecture_4_7,
+    `BlowupThresholdAccumulationPoints.accPt_thresholds,
+    `BlowupThresholdAccumulationPoints.tendsto_blowupThreshold_H,
+    `BlowupThresholdAccumulationPoints.exists_injective_seq_chromaticNumber_eq,
+    `BlowupThresholdAccumulationPoints.H_chromaticNumber,
+    `BlowupThresholdAccumulationPoints.H_connected]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

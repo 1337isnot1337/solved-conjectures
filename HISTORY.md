@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on accumulation points of blowup thresholds
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [Conjecture 4.7 of Huang and Liu](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/blowup-threshold-accumulation-points/FORMALIZATION.md). For every integer m at least 2, the number (m-1)/m is an accumulation point of the blowup thresholds.
+
 ## 28 December 2026 — Lean proof on Zanello's Interval Conjecture
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3759) with Claude Opus 5.6. New Lean modules [disprove the Interval Conjecture for level algebras](results/zanello-level-interval/FORMALIZATION.md) over every field. In characteristic zero they prove that it holds exactly through socle degree three.

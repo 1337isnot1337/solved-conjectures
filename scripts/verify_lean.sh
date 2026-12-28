@@ -11022,6 +11022,14 @@ modules=(
   Conjectures.ZanelloLevelInterval.Types
   Conjectures.ZanelloLevelInterval.Vary
   Conjectures.ZanelloLevelInterval
+  Conjectures.BlowupThresholdAccumulationPoints.Defs
+  Conjectures.BlowupThresholdAccumulationPoints.Embed
+  Conjectures.BlowupThresholdAccumulationPoints.Lower
+  Conjectures.BlowupThresholdAccumulationPoints.Objects
+  Conjectures.BlowupThresholdAccumulationPoints.Partition
+  Conjectures.BlowupThresholdAccumulationPoints.Stability
+  Conjectures.BlowupThresholdAccumulationPoints.Template
+  Conjectures.BlowupThresholdAccumulationPoints
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
