@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on adjacent gcds in permutations
+
+New Lean modules prove the [counterexample to the adjacent gcd prediction of Erdős, Freud and Hegyvári](results/erdos-adjacent-gcd-permutations/FORMALIZATION.md). They also prove the upper bound 13/24, the finite approximations and that the optimum is attained.
+
 ## 28 December 2026 — Lean proof on inverses of cliques in Cayley graphs
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the counterexamples to Cameron’s Problem 20](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/inverse-cliques/FORMALIZATION.md), on square grids and on $`2\times2`$ matrices.

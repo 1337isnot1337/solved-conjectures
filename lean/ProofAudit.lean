@@ -18841,7 +18841,17 @@ run_cmd do
     `InverseCliques.Twist.inv_not_clique,
     `InverseCliques.translations_regular_comm,
     `InverseCliques.inv_isClique_of_other_multiplications,
-    `InverseCliques.IsCounterexample.not_comm]
+    `InverseCliques.IsCounterexample.not_comm,
+    `ErdosAdjacentGcdPermutations.counterexamples,
+    `ErdosAdjacentGcdPermutations.exact_liminf,
+    `ErdosAdjacentGcdPermutations.eventually_gcd_gt,
+    `ErdosAdjacentGcdPermutations.not_forall_le_half,
+    `ErdosAdjacentGcdPermutations.gam_bounds,
+    `ErdosAdjacentGcdPermutations.finite_inequality,
+    `ErdosAdjacentGcdPermutations.L_le_upper,
+    `ErdosAdjacentGcdPermutations.finite_approximation,
+    `ErdosAdjacentGcdPermutations.realize_lists,
+    `ErdosAdjacentGcdPermutations.exists_L_eq_gam]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

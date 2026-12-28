@@ -25,8 +25,9 @@ Sections 1–3 give the first counterexample. Section 4 gives the second. <https
 
 Chengshuang Ji reported a universal upper bound of $`13/20`$ in 2011, <https://www.oalib.com/research/5141837>. Appendix A proves $`13/24`$. Appendix B gives finite approximations to the supremum with an error bound and proves that some permutation attains it. We do not identify a closed form for the supremum.
 
-The source comparison and checks are at <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-adjacent-gcd-permutations/REVIEW.md>. OpenAI Codex developed the constructions and bounds, wrote the proof and checked the arguments in separate reviews. This is a written proof without Lean verification or external refereeing.
-**Lean status:** none. The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-adjacent-gcd-liminf) is a statement with a proof placeholder. The result has a written proof only.
+The source comparison and checks are at <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-adjacent-gcd-permutations/REVIEW.md>. OpenAI Codex developed the constructions and bounds, wrote the proof and checked the arguments in separate reviews. There was no external refereeing.
+
+**Lean status:** full. The main theorem and both appendices are [proved in Lean](FORMALIZATION.md). The theorem `exact_liminf` proves the statement of the [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-adjacent-gcd-liminf).
 
 <details>
 <summary>Citation</summary>

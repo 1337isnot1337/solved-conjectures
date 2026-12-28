@@ -527,7 +527,7 @@ These entries have later solutions, pending claims or earlier work that affects 
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Erdős–Freud–Hegyvári’s adjacent gcd prediction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-adjacent-gcd-permutations/README.md) | A permutation of all positive integers has $`\liminf_{i\to\infty}\gcd(a_i,a_{i+1})/i=125/248>1/2`$. A separate argument gives the universal upper bound $`13/24`$ and proves attainment of the optimum. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-adjacent-gcd-permutations/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-adjacent-gcd-permutations/REVIEW.md) |
+| [Erdős–Freud–Hegyvári’s adjacent gcd prediction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-adjacent-gcd-permutations/README.md) | A permutation of all positive integers has $`\liminf_{i\to\infty}\gcd(a_i,a_{i+1})/i=125/248>1/2`$. A separate argument gives the universal upper bound $`13/24`$ and proves attainment of the optimum. | ✅ Complete | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-adjacent-gcd-permutations/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-adjacent-gcd-permutations/REVIEW.md) · [Lean scope](results/erdos-adjacent-gcd-permutations/FORMALIZATION.md) |
 
 ## Limits of signed Cesàro means
 

@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 613 ranked results:** ✅ 320 verified · 🟡🟢 75 partial · ⬜ 218 none
+**Lean proofs of the 613 ranked results:** ✅ 321 verified · 🟡🟢 75 partial · ⬜ 217 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -135,7 +135,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **141.** [Gyárfás’s nearly bipartite graph conjecture](results/gyarfas-nearly-bipartite/) | ⬜ | **423.** [Karp–Vishnyakova–Zhang's gamma-quotient conjecture](results/kvz-gamma-quotient/) | ✅ |
 | **142.** [Aougab–Souto’s conjecture on the number of curve types](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/curve-type-growth/README.md) | ⬜ | **424.** [Bressoud–Goulden’s unimodality conjecture](results/bressoud-goulden-unimodality/) | ✅ |
 | **143.** [Parlier on the entropy of curves with bounded self-intersection](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/geodesic-intersection-entropy/README.md) | ⬜ | **425.** [Erdős–Loxton’s primorial chain sums](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-loxton-chain-sums/README.md) | 🟡 |
-| **144.** [Bin–Fuladi–de Mesmay–Tinarrage on universal families for pants decompositions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/universal-pants-families/README.md) | ⬜ | **426.** [Erdős–Freud–Hegyvári’s adjacent gcd prediction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-adjacent-gcd-permutations/README.md) | ⬜ |
+| **144.** [Bin–Fuladi–de Mesmay–Tinarrage on universal families for pants decompositions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/universal-pants-families/README.md) | ⬜ | **426.** [Erdős–Freud–Hegyvári’s adjacent gcd prediction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-adjacent-gcd-permutations/README.md) | ✅ |
 | **145.** [Baader–Jörg–Kosanović on the growth of sparse curve systems](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/sparse-curve-systems/README.md) | ⬜ | **427.** [Shiu’s harmonic denominator counting conjecture](results/shiu-harmonic-denominators/) | 🟡 |
 | **146.** [Girão–Illingworth–Scott–Wood on the growth of non-homotopic multigraphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-homotopic-multigraph-growth/README.md) | ⬜ | **428.** [Xu–Zhou’s diameter–Laplacian conjecture](results/xu-zhou-laplacian-diameter/) | ✅ |
 | **147.** [Frederickson–Yepremyan’s odd-length affine equation question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/frederickson-yepremyan-odd-affine/README.md) | ⬜ | **429.** [Gajser–Mohar’s polynomial normal-cover conjecture](results/gajser-mohar-polynomial-normal-cover/) | ✅ |
