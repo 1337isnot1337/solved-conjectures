@@ -15,7 +15,7 @@ The proof studies the field elements missing from the ratios of the nonzero vect
 
 This also rules out an unbounded family of binary spaces at the critical dimension as a route to [Erdős 44](https://www.erdosproblems.com/44). That integer extension problem remains open.
 
-For the integer question, Adam Henriksson’s 9 December drafts address [Sidon triples of growing span](https://zenodo.org/records/25023011/files/Erdos-44-Growing-Sidon-Triples.pdf#page=1) and, assuming the generalized Riemann hypothesis for Dedekind zeta functions, [the prefix $`\{0,1,3,11\}`$](https://zenodo.org/records/25022936/files/Erdos-44-Four-Point-Sidon-Prefix.pdf#page=1). They concern embeddings in Bose–Chowla sets. The nonexistence result here concerns binary vector spaces only.
+For the integer question, Adam Henriksson’s 9 December drafts address [Sidon triples of growing span](https://zenodo.org/records/25023011/files/Erdos-44-Growing-Sidon-Triples.pdf#page=1) and, assuming the generalized Riemann hypothesis for Dedekind zeta functions, [the four-point prefix](https://zenodo.org/records/25022936/files/Erdos-44-Four-Point-Sidon-Prefix.pdf#page=1) $`\{0,1,3,11\}`$. They concern embeddings in Bose–Chowla sets. The nonexistence result here concerns binary vector spaces only.
 
 **Verification.** Written proof with exact algebraic and small-field cross-checks. No independent referee. The proof of nonexistence does not depend on the script.
 
