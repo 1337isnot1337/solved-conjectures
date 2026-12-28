@@ -68,7 +68,7 @@ SHA-256 digests of the files consulted on 26 December 2026. The relations in (6)
 * <https://arxiv.org/pdf/1803.10073> — `c19bc7c1557b3b97ab93307aa1834946f6aef630ad9884dfa8b2765d4e10c93a`
 * <https://arxiv.org/pdf/2612.02738> — `fc296f8c4b91eac49b377967b61a7e39aa4d1b719bc2f0cd5a6276c809ffa9ec`
 
-OpenAI Codex carried out separate mathematical reviews of the two permutations and the additional bounds. These were internal reviews of written arguments. There was no Lean verification or external refereeing.
+OpenAI Codex carried out separate mathematical reviews of the two permutations and the additional bounds. These were internal reviews of written arguments. There was no external refereeing. A [Lean proof](FORMALIZATION.md) was added later.
 
 ## Check on Appendix A
 

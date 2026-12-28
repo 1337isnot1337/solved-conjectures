@@ -8,7 +8,7 @@ The [ranked scope review](https://github.com/1337isnot1337/solved-conjectures/bl
 
 ## Balachandran–Mathew–Mishra’s linear rank question
 
-Complete for the ranked question. Lean proves the [negative answer](../results/tournament-rank/PROOF.md) to Open Problem 16: for every $`\varepsilon>0`$ and all large $`n`$, some $`n`$ distinct positive integer labels admit a symmetric zero-diagonal real matrix with each off-diagonal entry equal to one endpoint label and rank at most $`\varepsilon n`$. It also proves the height criterion, that with labels at most $`A(n)\ge n`$ the minimum rank is $`o(n)`$ exactly when $`A(n)/n\to\infty`$, and the lower bound $`n/G`$ for at most $`G`$ nonzero values. The sharpness of $`1/G`$ and the extension to rational linear functions remain written. [Lean scope](../results/tournament-rank/FORMALIZATION.md).
+Complete for the ranked question. Lean proves the [negative answer](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-rank/PROOF.md) to Open Problem 16: for every $`\varepsilon>0`$ and all large $`n`$, some $`n`$ distinct positive integer labels admit a symmetric zero-diagonal real matrix with each off-diagonal entry equal to one endpoint label and rank at most $`\varepsilon n`$. It also proves the height criterion, that with labels at most $`A(n)\ge n`$ the minimum rank is $`o(n)`$ exactly when $`A(n)/n\to\infty`$, and the lower bound $`n/G`$ for at most $`G`$ nonzero values. The sharpness of $`1/G`$ and the extension to rational linear functions remain written. [Lean scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-rank/FORMALIZATION.md).
 
 ## Order-three symmetry in quadratic 3-to-1 functions
 

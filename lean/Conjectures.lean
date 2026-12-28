@@ -2784,4 +2784,5 @@ import Conjectures.KrooNonconvexPolytopes
 import Conjectures.HadamardGapDeficiency
 import Conjectures.ZakSelfEmbedding
 import Conjectures.CircuitSystemsUniqueUnion
+import Conjectures.ErdosAdjacentGcdPermutations
 import Conjectures.TournamentRank

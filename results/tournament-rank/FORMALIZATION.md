@@ -1,6 +1,6 @@
 # Lean formalization: sublinear rank with distinct integer labels
 
-Claude Opus 5.6 wrote this Lean formalization on 28 December 2026. It proves the theorem and the corollary of the [distinct-label proof](PROOF.md) by OpenAI Codex and Cinna Davis, and the lower bound of the page on [few values](FEW-VALUES.md) by Claude and Cinna Davis. No published result is assumed as a hypothesis. Everything is in the namespace `TournamentRank`.
+[Theo Coates](https://github.com/Theo7c) contributed [this Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3732) with Claude Opus 5.6 on 28 December 2026 and used Claude Opus 5.5 for the documentation update. It proves the theorem and the corollary of the [distinct-label proof](PROOF.md) by OpenAI Codex and Cinna Davis, and the lower bound of the page on [few values](FEW-VALUES.md) by Claude and Cinna Davis. No published result is assumed as a hypothesis. Everything is in the namespace `TournamentRank`.
 
 ## Definitions
 

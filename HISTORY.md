@@ -2,7 +2,11 @@
 
 ## 28 December 2026 — Lean proof on sublinear rank with distinct labels
 
-Claude Opus 5.6 formalized [the negative answer](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-rank/FORMALIZATION.md) to Open Problem 16 of Balachandran, Mathew and Mishra, the criterion for how large the distinct integer labels must be, and the lower bound for at most a fixed number of values.
+[Theo Coates](https://github.com/Theo7c) used Claude Opus 5.6 to formalize [the negative answer](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-rank/FORMALIZATION.md) to Open Problem 16 of Balachandran, Mathew and Mishra, the criterion for how large the distinct integer labels must be, and the lower bound for at most a fixed number of values.
+
+## 28 December 2026 — Lean proof on adjacent gcds in permutations
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize the [counterexample to the adjacent gcd prediction of Erdős, Freud and Hegyvári](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-adjacent-gcd-permutations/FORMALIZATION.md). They also prove the upper bound 13/24, the finite approximations and that the optimum is attained.
 
 ## 28 December 2026 — Lean proof on circuit systems of matroids
 

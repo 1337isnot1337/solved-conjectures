@@ -10723,6 +10723,21 @@ modules=(
   Conjectures.ZakSelfEmbedding.Levels
   Conjectures.ZakSelfEmbedding
   Conjectures.CircuitSystemsUniqueUnion
+  Conjectures.ErdosAdjacentGcdPermutations.Attain
+  Conjectures.ErdosAdjacentGcdPermutations.Basic
+  Conjectures.ErdosAdjacentGcdPermutations.Density
+  Conjectures.ErdosAdjacentGcdPermutations.Examples
+  Conjectures.ErdosAdjacentGcdPermutations.Family
+  Conjectures.ErdosAdjacentGcdPermutations.Finite
+  Conjectures.ErdosAdjacentGcdPermutations.Glue
+  Conjectures.ErdosAdjacentGcdPermutations.Join
+  Conjectures.ErdosAdjacentGcdPermutations.ListIneq
+  Conjectures.ErdosAdjacentGcdPermutations.Lower
+  Conjectures.ErdosAdjacentGcdPermutations.Scale
+  Conjectures.ErdosAdjacentGcdPermutations.Upper
+  Conjectures.ErdosAdjacentGcdPermutations.UpperFinite
+  Conjectures.ErdosAdjacentGcdPermutations.Weights
+  Conjectures.ErdosAdjacentGcdPermutations
   Conjectures.TournamentRank.Basic
   Conjectures.TournamentRank.Integers
   Conjectures.TournamentRank.Construction
