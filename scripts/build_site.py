@@ -607,6 +607,7 @@ STATUS_LABEL_SLUGS = {
     "Krivelevich–Lew–Michaeli on the rigidity of random graphs": "random-graph-rigidity",
     "Krivelevich–Lew–Michaeli on codegree and rigidity": "codegree-rigidity",
     "Haslegrave–Michaeli–Nixon on the rigidity of complements": "bounded-degree-complement-rigidity",
+    "Kim–Lew on Leray numbers of complexes with tolerance one": "tolerance-one-leray",
     "Frankl–Pach’s shattered matchings in maximal intersecting families": "shattered-matchings",
     "Balachandran–Mathew–Mishra’s linear rank question": "tournament-rank",
     "Girão–Illingworth–Scott–Wood on the growth of non-homotopic multigraphs": "non-homotopic-multigraph-growth",

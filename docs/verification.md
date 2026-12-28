@@ -382,6 +382,17 @@ python3 -I -B results/bounded-degree-complement-rigidity/check_rigidity.py
 
 It compares the dimension counts for all parameters with $`k\le24`$ and proves independence for 300 sample graphs. It does not prove the theorem.
 
+## Kim–Lew on Leray numbers of complexes with tolerance one
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tolerance-one-leray/PROOF.md) and the [proof for collapsibility](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tolerance-one-leray/COLLAPSE.md) are written. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tolerance-one-leray/REVIEW.md) records who read them. The following checks use only the Python standard library.
+
+```sh
+python3 -I -B results/tolerance-one-leray/check_leray.py
+python3 -I -B results/tolerance-one-leray/check_collapse.py
+```
+
+The first computes Leray numbers of random complexes with at most seven points and of the extremal examples for $`d\le3`$. The second carries out the collapses on random examples. They do not prove the theorems.
+
 ## Frankl–Pach’s shattered matchings in maximal intersecting families
 
 The [main proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/shattered-matchings/PROOF.md) and the [proof for sets of size n/2](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/shattered-matchings/SLICE.md) are written. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/shattered-matchings/REVIEW.md) records who read them. The following check uses only the Python standard library.
