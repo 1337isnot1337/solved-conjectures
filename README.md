@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 613 ranked results:** ✅ 305 verified · 🟡🟢 74 partial · ⬜ 234 none
+**Lean proofs of the 613 ranked results:** ✅ 307 verified · 🟡🟢 74 partial · ⬜ 232 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -100,7 +100,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **106.** [Duke–Erdős–Rödl’s strong six-cycle problem](results/erdos-584-strong-c6/) | ✅ | **388.** [Tkachenko’s question on suitable sets in linearly orderable groups](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ordered-group-suitable-sets/README.md) | ⬜ |
 | **107.** [Alon’s question on eliminating cycles in the torus](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-torus-spine/README.md) | ✅ | **389.** [Tkachenko’s questions on ω-bounded groups without suitable sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/omega-bounded-suitable-sets/README.md) | ⬜ |
 | **108.** [Bukh–Matoušek–Nivasch on flats of codimension two that stab many triangles](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stabbing-triangles-flats/README.md) | ⬜ | **390.** [Lambie-Hanson and Soukup’s maximal triangle-free colourings](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/maximal-triangle-free-colourings/README.md) | ⬜ |
-| **109.** [Dvořák–Wood on blowups for touching graphs of balls](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ball-touching-graph-blowups/README.md) | ⬜ | **391.** [Banakh–Protasov on cellular coarse structures](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cellular-coarse-structures/README.md) | ⬜ |
+| **109.** [Dvořák–Wood on blowups for touching graphs of balls](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ball-touching-graph-blowups/README.md) | ✅ | **391.** [Banakh–Protasov on cellular coarse structures](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cellular-coarse-structures/README.md) | ⬜ |
 | **110.** [Bell–Skandera conjecture](results/bell-skandera/) | ✅ | **392.** [Erdős–Galvin–Hajnal’s Shelah-graph avoidance problem](results/erdos-galvin-hajnal-shelah-graph-avoidance/) | 🟡 |
 | **111.** [Hou–Wang’s even linear stars and expanded trees](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hou-wang-even-linear-stars/README.md) | ⬜ | **393.** [Erdős–Galvin–Hajnal’s strong-valency problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-galvin-hajnal-strong-valency/README.md) | 🟡 |
 | **112.** [Distel and coauthors on blowups of graphs of bounded pathwidth](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pathwidth-four-blowups/README.md) | ⬜ | **394.** [Erdős–Galvin–Hajnal’s link-path partition problem](results/erdos-galvin-hajnal-link-path-partition/) | 🟡 |
@@ -288,7 +288,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **294.** [Balachandran and coauthors on intersecting families with distinct set sizes](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/distinct-size-fractional-families/README.md) | ✅ | **576.** [Braun–Bruegge’s bicyclic facet conjectures](results/braun-bruegge-bicyclic-facets/) | ✅ |
 | **295.** [Pikhurko–Yang–Zhu’s augmented pentagon problem](results/turan-augmented-pentagon/) | ✅ | **577.** [Cyrusian–Kaplan’s ordinarization quasipolynomial question](results/cyrusian-kaplan-ordinarization/) | ✅ |
 | **296.** [Kneser’s theorem for rectangular lower density](results/rectangular-kneser/) | ✅ | **578.** [Tom–Vailaya’s weighted trace conjecture](results/tom-vailaya-weighted-trace/) | 🟡 |
-| **297.** [Frankl–Pach’s shattered matchings in maximal intersecting families](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/shattered-matchings/README.md) | ⬜ | **579.** [Kotesovec’s line-size asymptotic (OEIS A401948)](results/erdos-607-line-sizes/) | ✅ |
+| **297.** [Frankl–Pach’s shattered matchings in maximal intersecting families](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/shattered-matchings/README.md) | ✅ | **579.** [Kotesovec’s line-size asymptotic (OEIS A401948)](results/erdos-607-line-sizes/) | ✅ |
 | **298.** [Yan–Peng’s disjoint-union conjecture](results/yan-peng-disjoint-unions/) | ✅ | **580.** [Pantone–Bóna’s asymptotic conjecture](results/pantone-bona-asymptotic/) | ✅ |
 | **299.** [Féray’s conjugate-power word-measure conjectures](results/feray-conjugate-power-word/) | ✅ | **581.** [Pantone–Bóna’s second-largest-terminal asymptotic conjecture](results/pantone-bona-second-largest-terminal/) | ✅ |
 | **300.** [Draganić and Girão’s linear chord question](results/linear-chord-fraction/) | ✅ | **582.** [Pantone–Bóna’s third-largest-terminal asymptotic conjecture](results/pantone-bona-third-largest-terminal/) | ✅ |
