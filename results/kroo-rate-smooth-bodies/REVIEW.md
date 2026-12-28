@@ -16,7 +16,7 @@ Claude wrote the proof. An OpenAI Codex session (gpt-6.3-astra) and a Claude ses
 
 Between that version and the published [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kroo-rate-smooth-bodies/PROOF.md) with SHA-256 `d4f927dd4e4e538fe2790429a5e4d5f19a8c5bcc61c914243fcc3aae41774382`, a byline and the source line were added, and the name Lip is written with a command that GitHub displays. Two passages follow suggestions of the Codex session. The introduction now says that the integral operator is for even functions, and the last paragraph explains the reduction to Bernstein’s theorem of 1914. The proof itself is unchanged.
 
-This is an internal mathematical review by AI systems. The proof has not been refereed or formalized. The readers did not search for earlier work.
+This is an internal mathematical review by AI systems. The proof has not been refereed. A [Lean proof](FORMALIZATION.md) was added later. The readers did not search for earlier work.
 
 ## Numerical checks
 
