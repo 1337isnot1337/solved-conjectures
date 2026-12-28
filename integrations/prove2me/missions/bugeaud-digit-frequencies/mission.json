@@ -1,0 +1,46 @@
+{
+  "name": "Prescribed digit frequencies among badly approximable numbers",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "number-theory",
+    "dynamical-systems"
+  ],
+  "goal": "Prove2MeBadDigitFrequencies.dimension",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeBadDigitFrequencies",
+      "title": "Prescribed digit frequencies among badly approximable numbers — definitions",
+      "file": "Definitions/Def_Prove2MeBadDigitFrequencies.lean",
+      "natural_language_statement": "The digit at zero-based position i is the integer part of b times the fractional part of bⁱx. Relative counts converge separately for each digit. Bad approximation with constant c requires q|qx−a| ≥ c for every positive integer q and integer a.",
+      "source": "Bugeaud, Problem 10.41. Theorem 1 in the short proof. https://staff.dc.uba.ar/becher/aa/Bugeaud2012.pdf#page=238",
+      "tags": [
+        "number-theory",
+        "dynamical-systems",
+        "hausdorff-dimension",
+        "diophantine-approximation"
+      ],
+      "readback_sha256": "2c0cd18ae793cf71904008ec854df4b3c437a04c31a2d2ba449471ea8bd81000",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "definitions-readback.md"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeBadDigitFrequencies.dimension",
+      "title": "Prescribed digit frequencies among badly approximable numbers",
+      "file": "missions/bugeaud-digit-frequencies/goal.lean",
+      "natural_language_statement": "In each integer base b ≥ 2 and for every probability vector p on its digits, the Hausdorff dimension of the badly approximable points in [0,1) with digit frequencies p equals the entropy of p divided by log b.\n\n[Original source](https://staff.dc.uba.ar/becher/aa/Bugeaud2012.pdf#page=238) · [Published result](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/bugeaud-digit-frequencies/README.md) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/bugeaud-digit-frequencies/PROOF.md) · [Source and scope](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/bugeaud-digit-frequencies/REVIEW.md) · [Uniform estimates](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/bugeaud-digit-frequencies/DIMENSIONS.md) · [Sources](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/bugeaud-digit-frequencies/SOURCES.md)",
+      "source": "Bugeaud, Problem 10.41. Theorem 1 in the short proof. https://staff.dc.uba.ar/becher/aa/Bugeaud2012.pdf#page=238",
+      "tags": [
+        "number-theory",
+        "dynamical-systems",
+        "hausdorff-dimension",
+        "diophantine-approximation"
+      ],
+      "readback_sha256": "3d751ad95d78ed9e0d8715594724650dead710e913b5641b6bc12bec11fe1e6e",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "goal-readback.md"
+    }
+  ],
+  "description": "description.md"
+}

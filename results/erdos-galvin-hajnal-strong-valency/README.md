@@ -16,8 +16,8 @@ The original paper already credits Máté with the conditional counterexample. T
 * [Sources, comparisons and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-galvin-hajnal-strong-valency/SOURCES.md)
 * [Earlier reduction to colorings of vertex links](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-galvin-hajnal-strong-valency/LOCAL-COLORINGS.md)
 
-The proposed Lean statement covers the transversal implication and awaits proof. Independent mathematical reviews checked both directions of the relative consistency argument.
-**Lean status:** none. The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-galvin-hajnal-strong-valency) is a statement with a proof placeholder. The result has a written proof only.
+Independent mathematical reviews checked both directions of the relative consistency argument.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3316) with Claude Sonnet 5.6. The [Lean proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-galvin-hajnal-strong-valency/FORMALIZATION.md) includes the implications from the transversal, Kurepa tree and dense ideal hypotheses. It covers the [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-galvin-hajnal-strong-valency). No consistency or independence statement is formalized.
 
 <details>
 <summary>Citation</summary>
