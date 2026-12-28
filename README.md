@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 625 ranked results:** ✅ 333 verified · 🟡🟢 75 partial · ⬜ 217 none
+**Lean proofs of the 625 ranked results:** ✅ 334 verified · 🟡🟢 75 partial · ⬜ 216 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -211,7 +211,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **217.** [Rubel’s question on ranges and bounded univalent perturbations](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-range-univalent-perturbation/README.md) | ⬜ | **505.** [Cameron’s question on inverses of cliques in Cayley graphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/inverse-cliques/README.md) | ✅ |
 | **218.** [White’s question on Volterra values of holomorphic operator functions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/volterra-values/README.md) | ⬜ | **506.** [Kovalev's conjecture](results/kovalev-hardy-duality/) | ✅ |
 | **219.** [Bollobás–Erdős on a fixed irrational parameter](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bollobas-erdos-fixed-irrational/README.md) | ✅ | **507.** [Kenkireth–Sajith–Sasidharan’s questions on multi-word-representability](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/multi-word-representability/README.md) | ⬜ |
-| **220.** [Erdős–Rényi’s singular radii question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-renyi-singular-radii/README.md) | ✅ | **508.** [Cameron’s question on Parker vectors of generalised wreath products](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/parker-vectors-wreath/README.md) | ⬜ |
+| **220.** [Erdős–Rényi’s singular radii question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-renyi-singular-radii/README.md) | ✅ | **508.** [Cameron’s question on Parker vectors of generalised wreath products](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/parker-vectors-wreath/README.md) | ✅ |
 | **221.** [Constantinescu’s question on the stability of hyperbolic sewings](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/constantinescu-sewing-stability/README.md) | ⬜ | **509.** [Cameron–Clow’s 2K₂-free path-perfect conjecture](results/cameron-clow-twok2-free-path-perfect/) | ✅ |
 | **222.** [García-Ramos–Li on minimal actions with uniformly positive mean dimension](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/minimal-upmd/README.md) | ⬜ | **510.** [Cameron–Clow’s co-diamond path-perfect conjecture](results/cameron-clow-co-diamond-path-perfect/) | ✅ |
 | **223.** [Zhang–Zhou on uniformly positive entropy and threefold mixing](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/upe-higher-mixing/README.md) | ⬜ | **511.** [Cameron–Clow’s claw-free path-perfect conjecture](results/cameron-clow-claw-free-path-perfect/) | ✅ |

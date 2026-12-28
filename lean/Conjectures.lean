@@ -2786,3 +2786,4 @@ import Conjectures.ZakSelfEmbedding
 import Conjectures.CircuitSystemsUniqueUnion
 import Conjectures.ErdosAdjacentGcdPermutations
 import Conjectures.TournamentRank
+import Conjectures.ParkerVectorsWreath

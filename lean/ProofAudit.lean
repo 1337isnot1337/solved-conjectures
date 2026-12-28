@@ -18948,7 +18948,16 @@ run_cmd do
     `TournamentRank.minRank_isLittleO_iff,
     `TournamentRank.exists_rank_le_of_height,
     `TournamentRank.card_le_of_labels_le,
-    `TournamentRank.card_le_mul_rank]
+    `TournamentRank.card_le_mul_rank,
+    `ParkerVectorsWreath.parker_genWreath,
+    `ParkerVectorsWreath.parker_eq_productFormula_iff,
+    `ParkerVectorsWreath.parker_independent_of_order,
+    `ParkerVectorsWreath.parker_independent_iff,
+    `ParkerVectorsWreath.parker_genWreath_congr,
+    `ParkerVectorsWreath.card_mul_parker,
+    `ParkerVectorsWreath.card_cycleProduct,
+    `ParkerVectorsWreath.parker_C2_wreath_C2,
+    `ParkerVectorsWreath.parker_C2_prod_C2]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

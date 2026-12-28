@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on Parker vectors
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3720) with Claude Opus 5.6. New Lean modules give the positive answer to [Problem 28 on Cameron’s page](results/parker-vectors-wreath/FORMALIZATION.md) on generalised wreath products, and show that the condition on the orders is necessary.
+
 ## 28 December 2026 — Lean proof on sublinear rank with distinct labels
 
 [Theo Coates](https://github.com/Theo7c) used Claude Opus 5.6 to formalize [the negative answer](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-rank/FORMALIZATION.md) to Open Problem 16 of Balachandran, Mathew and Mishra, the criterion for how large the distinct integer labels must be, and the lower bound for at most a fixed number of values.

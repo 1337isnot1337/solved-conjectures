@@ -5628,6 +5628,10 @@ The Lean module [`ErdosAdjacentGcdPermutations.lean`](https://github.com/1337isn
 
 The Lean module [`TournamentRank.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/TournamentRank.lean) proves the counterexample with distinct integer labels, the height criterion and the lower bound for few values. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-rank/FORMALIZATION.md).
 
+## Cameron’s question on Parker vectors of generalised wreath products
+
+The Lean module [`ParkerVectorsWreath.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/ParkerVectorsWreath.lean) proves the formula for the Parker vector of a generalised wreath product, and that this vector is the same for all partial orders if and only if the factors have pairwise coprime orders. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/parker-vectors-wreath/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite
