@@ -2749,4 +2749,6 @@ import Conjectures.CampbellPrimitiveUnivalent
 import Conjectures.PermutationInvariantLowerDensity
 import Conjectures.CentralSetsHierarchy
 import Conjectures.JSetsPrescribedDifferences
+import Conjectures.EvenPathPackings
+import Conjectures.AlonTorusSpine
 import Conjectures.UlamZahorskiD1C2

@@ -10449,6 +10449,25 @@ modules=(
   Conjectures.JSetsPrescribedDifferences.Patterns
   Conjectures.JSetsPrescribedDifferences.Examples
   Conjectures.JSetsPrescribedDifferences
+  Conjectures.EvenPathPackings.Basic
+  Conjectures.EvenPathPackings.Levels
+  Conjectures.EvenPathPackings.Counter
+  Conjectures.EvenPathPackings.Tree
+  Conjectures.EvenPathPackings.Stages
+  Conjectures.EvenPathPackings.Extract
+  Conjectures.EvenPathPackings.Pattern
+  Conjectures.EvenPathPackings.Links
+  Conjectures.EvenPathPackings.Positive
+  Conjectures.EvenPathPackings
+  Conjectures.AlonTorusSpine.Defs
+  Conjectures.AlonTorusSpine.Lift
+  Conjectures.AlonTorusSpine.Isoperimetry
+  Conjectures.AlonTorusSpine.Level
+  Conjectures.AlonTorusSpine.Kernel
+  Conjectures.AlonTorusSpine.Lower
+  Conjectures.AlonTorusSpine.Upper
+  Conjectures.AlonTorusSpine.Slice
+  Conjectures.AlonTorusSpine
   Conjectures.UlamZahorskiD1C2.Cantor
   Conjectures.UlamZahorskiD1C2.Convex
   Conjectures.UlamZahorskiD1C2.Whitney
