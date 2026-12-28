@@ -5848,6 +5848,10 @@ The Lean module [`FractionalChiBoundedness.lean`](../lean/Conjectures/Fractional
 
 The Lean module [`UnexpectedParametersAcyclic.lean`](../lean/Conjectures/UnexpectedParametersAcyclic.lean) proves Theorems 1, 2 and 3 over every field. The remark that every triangulated ball of dimension 5 satisfies the condition of Theorem 2 is not formalized. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/unexpected-parameters-acyclic/FORMALIZATION.md).
 
+## Bukh–Matoušek–Nivasch on flats of codimension two that stab many triangles
+
+The Lean module [`StabbingTrianglesFlats.lean`](../lean/Conjectures/StabbingTrianglesFlats.lean) proves the upper bound for every dimension and the bound on halfspaces. The equality assumes the published lower bound of Bukh, Matoušek and Nivasch. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/stabbing-triangles-flats/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

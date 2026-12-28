@@ -19470,7 +19470,15 @@ run_cmd do
     `FractionalChiBoundedness.exists_graph,
     `FractionalChiBoundedness.exists_class_with_bounding_function,
     `FractionalChiBoundedness.Theorem1Graph.le_chif,
-    `FractionalChiBoundedness.exists_prime_two_mul_three_mul]
+    `FractionalChiBoundedness.exists_prime_two_mul_three_mul,
+    `StabbingTrianglesFlats.exists_points,
+    `StabbingTrianglesFlats.admissible_le,
+    `StabbingTrianglesFlats.stabbingConstant_le,
+    `StabbingTrianglesFlats.isLUB_stabbingConstant,
+    `StabbingTrianglesFlats.isGreatest_admissible,
+    `StabbingTrianglesFlats.stabbingConstant_eq,
+    `StabbingTrianglesFlats.stabbingConstant_eq_of_admissible,
+    `StabbingTrianglesFlats.lowerBound_of_quadratic_error]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

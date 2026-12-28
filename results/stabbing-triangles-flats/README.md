@@ -44,4 +44,4 @@ The points lie on a *stretched diagonal*. All coordinates of all points are of t
 
 The analogous constants for $`k`$-flats with $`1\le k\le d-3`$ stay open.
 
-**Lean status.** Not formalized. The proof is written and uses no computation. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3392).
+**Lean status:** partial. The new upper bound and the bound on halfspaces are [proved in Lean](FORMALIZATION.md) without assumptions. The equality for $`c_{d,d-2}`$ takes the published lower bound of Bukh, Matoušek and Nivasch as a hypothesis. The proof uses no computation. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3392).

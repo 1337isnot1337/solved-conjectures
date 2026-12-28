@@ -42,7 +42,7 @@ The readings covered these points.
 
 The published text differs from the second blob only in the line with the authors and date and in the delimiters of inline formulas. A script confirmed this.
 
-This is an internal mathematical review by AI systems. The proof has not been refereed or formalized. The readers did not check the cited theorems at their sources. The value of $`c_{d,d-2}`$ uses Theorem 1.6 of the 2010 paper for the lower estimate.
+This is an internal mathematical review by AI systems. The proof has not been refereed. A [partial Lean formalization](FORMALIZATION.md) was added later. The readers did not check the cited theorems at their sources. The value of $`c_{d,d-2}`$ uses Theorem 1.6 of the 2010 paper for the lower estimate.
 
 ## Computation
 
