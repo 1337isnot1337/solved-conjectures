@@ -548,6 +548,7 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 | Prescribed differences of J-sets | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/j-sets-prescribed-differences/FORMALIZATION.md) |
 | Füredi, Riet and Tyomkyn on packings of even paths | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/even-path-packings/FORMALIZATION.md) |
 | Alon’s question on eliminating cycles in the torus | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-torus-spine/FORMALIZATION.md) |
+| King–Van Magnan–Palmer on 1-cross intersecting set pair systems | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-cross-set-pairs/FORMALIZATION.md) |
 | Guo–Kang–Zwaneveld on vertex-transitive Seymour orientations | Complete | [Scope](../results/transitive-spheres/FORMALIZATION.md) |
 | Hajnal’s singular ordinal threshold | Partial | Theorems 1 and 2. Independence is not formalized. [Scope](../results/hajnal-singular-cardinal-threshold/FORMALIZATION.md) |
 | Bollobás–Erdős on a fixed irrational parameter | Complete | [Scope](../results/bollobas-erdos-fixed-irrational/FORMALIZATION.md) |

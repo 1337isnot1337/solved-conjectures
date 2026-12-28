@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on 1-cross intersecting set pair systems
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the bound with growth rate below e](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-cross-set-pairs/FORMALIZATION.md), including the existence of the limit.
+
 ## 28 December 2026 — Lean proof on inverses of cliques in Cayley graphs
 
 A new Lean module proves [the counterexamples to Cameron’s Problem 20](results/inverse-cliques/FORMALIZATION.md), on square grids and on $`2\times2`$ matrices.
