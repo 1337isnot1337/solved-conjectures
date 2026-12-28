@@ -1,0 +1,66 @@
+{
+  "name": "Sharp growth of higher sumsets at a prescribed first increase",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "number-theory",
+    "combinatorics"
+  ],
+  "goal": "Prove2MeRuzsaExcess.second_increase",
+  "additional_goals": [
+    "Prove2MeRuzsaExcess.arbitrary_orders"
+  ],
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeRuzsaExcess",
+      "title": "Sharp growth of higher sumsets at a prescribed first increase — definitions",
+      "file": "Definitions/Def_Prove2MeRuzsaExcess.lean",
+      "natural_language_statement": "The n-fold sumset permits repetitions and the zero-fold sumset contains only zero. The excess records the possible increases from order r to order h when the starting size m and increase D at order r are prescribed. The comparison scale changes at D = m.",
+      "source": "Ruzsa, Cardinality inequalities, Section 1.10 after (1.10.5). Theorems 1 and 2 of the linked proofs. https://doi.org/10.1007/978-3-7643-8962-8_10",
+      "tags": [
+        "number-theory",
+        "combinatorics",
+        "sumsets",
+        "additive-combinatorics"
+      ],
+      "readback_sha256": "8962ec42b6dcdd3846ecfdce2646460bd559701b38c79d2c74f719d3633d84aa",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "definitions-readback.md"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeRuzsaExcess.second_increase",
+      "title": "Sharp growth of higher sumsets at a prescribed first increase",
+      "file": "missions/ruzsa-higher-sumsets/goal.lean",
+      "natural_language_statement": "For 1 ≤ D ≤ m, maximize |A+2B| − |A+B| over nonempty finite integer sets with |A| = m and |A+B| = m+D. The maximum lies between D^(3/2)/24 and D√((1+2D+D²/m)/2).\n\n[Original source](https://doi.org/10.1007/978-3-7643-8962-8_10) · [Published result](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/ruzsa-higher-sumsets/README.md) · [Proof 1](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/ruzsa-higher-sumsets/PROOF.md) · [Proof 2](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/ruzsa-higher-sumsets/EXACT.md) · [Source and scope](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/ruzsa-higher-sumsets/REVIEW.md) · [Source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/ruzsa-higher-sumsets/SCREEN.md)",
+      "source": "Ruzsa, Cardinality inequalities, Section 1.10 after (1.10.5). Theorems 1 and 2 of the linked proofs. https://doi.org/10.1007/978-3-7643-8962-8_10",
+      "tags": [
+        "number-theory",
+        "combinatorics",
+        "sumsets",
+        "additive-combinatorics"
+      ],
+      "readback_sha256": "17b2f5a34e752fb32b686855966cf42fd005293634b32dbb9684be93a11725ee",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "goal-readback.md"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeRuzsaExcess.arbitrary_orders",
+      "title": "Two-sided order of growth for arbitrary fixed orders",
+      "file": "missions/ruzsa-higher-sumsets/goal2.lean",
+      "natural_language_statement": "Fix 1 ≤ r < h. For each attainable pair m,D with D > 0, the maximum growth from A+rB to A+hB is within positive constant factors of D^(2−r/h) when D ≤ m, and m^(2−r/h)(D/m)^(h/r) otherwise.\n\n[Original source](https://doi.org/10.1007/978-3-7643-8962-8_10) · [Published result](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/ruzsa-higher-sumsets/README.md) · [Proof 1](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/ruzsa-higher-sumsets/PROOF.md) · [Proof 2](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/ruzsa-higher-sumsets/EXACT.md) · [Source and scope](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/ruzsa-higher-sumsets/REVIEW.md) · [Source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/ruzsa-higher-sumsets/SCREEN.md)",
+      "source": "Ruzsa, Cardinality inequalities, Section 1.10 after (1.10.5). Theorems 1 and 2 of the linked proofs. https://doi.org/10.1007/978-3-7643-8962-8_10",
+      "tags": [
+        "number-theory",
+        "combinatorics",
+        "sumsets",
+        "additive-combinatorics"
+      ],
+      "readback_sha256": "e93b7b2255209798a7c08d53581b2b3741d2f4bf3e3c35462331b883feba0de5",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "goal2-readback.md"
+    }
+  ],
+  "description": "description.md"
+}

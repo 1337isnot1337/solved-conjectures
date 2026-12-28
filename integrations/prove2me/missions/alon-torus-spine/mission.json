@@ -1,0 +1,46 @@
+{
+  "name": "A logarithmic lower bound for vertex spines of discrete tori",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics",
+    "graph-theory"
+  ],
+  "goal": "Prove2MeTorusSpine.spine_lower_bound",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeTorusSpine",
+      "title": "A logarithmic lower bound for vertex spines of discrete tori — definitions",
+      "file": "Definitions/Def_Prove2MeTorusSpine.lean",
+      "natural_language_statement": "Project integer vectors coordinatewise modulo m. A spine meets every projected simple cycle of length at least three made of unit coordinate steps whose lifted endpoints are different.",
+      "source": "Alon (2009), question on spines of the discrete torus. Theorem 1 in the linked proof. https://web.math.princeton.edu/~nalon/PDFS/torusone1.pdf",
+      "tags": [
+        "combinatorics",
+        "graph-theory",
+        "discrete-torus",
+        "cycles"
+      ],
+      "readback_sha256": "94a6d8e5add00c45de99192e13840a6f963185a7f70733197aa52562a296ed03",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "definitions-readback.md"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeTorusSpine.spine_lower_bound",
+      "title": "A logarithmic lower bound for vertex spines of discrete tori",
+      "file": "missions/alon-torus-spine/goal.lean",
+      "natural_language_statement": "On the d-dimensional discrete torus of side m ≥ 3, with d ≥ 1, every vertex set meeting all nontrivial cycles has size at least m^(d − 1) times log(2d + 1) divided by 4 + (10d + 2)log(2d + 1)/m.\n\n[Original source](https://web.math.princeton.edu/~nalon/PDFS/torusone1.pdf) · [Published result](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/alon-torus-spine/README.md) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/alon-torus-spine/PROOF.md) · [Source and scope](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/alon-torus-spine/REVIEW.md) · [Original problem](https://www.cs.cmu.edu/~odonnell/papers/eliminating-cycles.pdf) · [Alon and Klartag](https://arxiv.org/abs/0809.3169)",
+      "source": "Alon (2009), question on spines of the discrete torus. Theorem 1 in the linked proof. https://web.math.princeton.edu/~nalon/PDFS/torusone1.pdf",
+      "tags": [
+        "combinatorics",
+        "graph-theory",
+        "discrete-torus",
+        "cycles"
+      ],
+      "readback_sha256": "2a2798998cbbaacb10475ac6e447584dff03a10a1efdc106b69e47ddee669f97",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "goal-readback.md"
+    }
+  ],
+  "description": "description.md"
+}

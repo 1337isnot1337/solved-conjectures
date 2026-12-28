@@ -1,5 +1,7 @@
 # Lean formalization: universal graphs for classes with few balls
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3662) with Claude Opus 5.6.
+
 The Lean development proves Theorem 1, Theorem 2 and the Corollary of the written proof, the answer to Lehner's Problem 35.3, and the remarks on several hosts and on weaker maps. No published theorem is assumed. The main module is [SmallClassUniversal.lean](../../lean/Conjectures/SmallClassUniversal.lean), and its parts are in [lean/Conjectures/SmallClassUniversal](../../lean/Conjectures/SmallClassUniversal/Basic.lean). All names below are in the namespace `SmallClassUniversal`.
 
 ## Definitions
