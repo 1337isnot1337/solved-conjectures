@@ -243,7 +243,7 @@ theorem fix_right [Nonempty X] (E : X → Y → Prop) (δ : Y → ℕ) {r A cap 
     simp only [s, d] at h1 h2
     omega
   let av : (Σ y, Fin (s y)) → Finset X := fun k => univ.filter fun x => E x (u k) ∧ ¬E x (v k)
-  have hav : ∀ k, A ≤ (av k).card := fun k => 
+  have hav : ∀ k, A ≤ (av k).card := fun k =>
     (hA _ _ (huv k k)).trans_eq (degR_eq _ _)
   have hK : Fintype.card (Σ y, Fin (s y)) ≤ Fintype.card Y * r := by
     rw [Fintype.card_sigma]

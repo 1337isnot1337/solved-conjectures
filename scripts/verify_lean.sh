@@ -10332,6 +10332,73 @@ modules=(
   Conjectures.ErdosMoserBilevelSubgraphs
   Conjectures.ErdosFaudreeSubdividedStars
   Conjectures.ErdosGalvinHajnalStrongValency
+  Conjectures.FractionalErdosHajnal
+  Conjectures.TournamentTrianglesBothSides
+  Conjectures.GridPowerZeroForcing
+  Conjectures.GilboaHefetzDegree
+  Conjectures.ChoRainbowRectangles
+  Conjectures.AchourSaturation
+  Conjectures.BestMarbachStonesWanless
+  Conjectures.HszShiftedSums
+  Conjectures.KomornikFeng
+  Conjectures.SqucoChromaticNumber.Tables
+  Conjectures.SqucoChromaticNumber
+  Conjectures.AlonErdosHolzmanKrivelevich
+  Conjectures.RuzsaHigherSumsets
+  Conjectures.PetrovPairTripleSums.Main
+  Conjectures.PetrovPairTripleSums.Asymptotic
+  Conjectures.PetrovPairTripleSums.Uniform
+  Conjectures.PetrovPairTripleSums.Examples
+  Conjectures.PetrovPairTripleSums
+  Conjectures.HLSConsecutiveTriples
+  Conjectures.SimplifiedDeBruijn.Checker
+  Conjectures.SimplifiedDeBruijn.Data
+  Conjectures.SimplifiedDeBruijn.Cert
+  Conjectures.SimplifiedDeBruijn
+  Conjectures.SmallClassUniversal.Basic
+  Conjectures.SmallClassUniversal.Finiteness
+  Conjectures.SmallClassUniversal.Labels
+  Conjectures.SmallClassUniversal.Codes
+  Conjectures.SmallClassUniversal.Host
+  Conjectures.SmallClassUniversal.Rows
+  Conjectures.SmallClassUniversal.Chain
+  Conjectures.SmallClassUniversal.Local
+  Conjectures.SmallClassUniversal.Neighbors
+  Conjectures.SmallClassUniversal.BallCount
+  Conjectures.SmallClassUniversal.Packing
+  Conjectures.SmallClassUniversal.NoHost
+  Conjectures.SmallClassUniversal
+  Conjectures.KrillMinorClass.Basic
+  Conjectures.KrillMinorClass.Stationary
+  Conjectures.KrillMinorClass.Labels
+  Conjectures.KrillMinorClass.Core
+  Conjectures.KrillMinorClass.Small
+  Conjectures.KrillMinorClass
+  Conjectures.DistinctSizeFractionalFamilies.Basic
+  Conjectures.DistinctSizeFractionalFamilies.Exceptional
+  Conjectures.DistinctSizeFractionalFamilies.Petals
+  Conjectures.DistinctSizeFractionalFamilies.Growth
+  Conjectures.DistinctSizeFractionalFamilies.UpperBound
+  Conjectures.DistinctSizeFractionalFamilies.Tower
+  Conjectures.DistinctSizeFractionalFamilies.Realize
+  Conjectures.DistinctSizeFractionalFamilies.Sizes
+  Conjectures.DistinctSizeFractionalFamilies.Block
+  Conjectures.DistinctSizeFractionalFamilies.Blocks
+  Conjectures.DistinctSizeFractionalFamilies.LowerBound
+  Conjectures.DistinctSizeFractionalFamilies
+  Conjectures.PolynomialJSets.Basic
+  Conjectures.PolynomialJSets.Sparse
+  Conjectures.PolynomialJSets.Defs
+  Conjectures.PolynomialJSets.Forms
+  Conjectures.PolynomialJSets.Coloring
+  Conjectures.PolynomialJSets.Splitting
+  Conjectures.PolynomialJSets.VanDerWaerden
+  Conjectures.PolynomialJSets.Countable
+  Conjectures.PolynomialJSets.Critical
+  Conjectures.PolynomialJSets.Match
+  Conjectures.PolynomialJSets.Forbidden
+  Conjectures.PolynomialJSets.Uncountable
+  Conjectures.PolynomialJSets
   Conjectures.RamaniPortCost.Basic
   Conjectures.RamaniPortCost.Auxiliary
   Conjectures.RamaniPortCost.Minima

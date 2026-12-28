@@ -1,5 +1,7 @@
 # Lean formalization of the port array cost
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3666) with Claude Opus 5.6.
+
 The definitions model [Definition 3.2 of Ramani](https://arxiv.org/pdf/2608.16035v1#page=4) and Section 1 of the [written proof](PROOF.md). `J` is a simple graph on a finite type `V`, and `IsPortArray J N a ψ` says that the columns `ψ i : Fin N → Fin (a i)` separate all pairs of rows along every edge. `portCost J w N` is the least cost $`P_N`$ of such an array, and `productCost J w N` is $`L_N`$. Costs are positive real numbers. Both minima are attained (`portCost_isLeast`, `productCost_isLeast`).
 
 **The formalization is partial.** The assertions about large $`N`$ for arbitrary graphs use a published theorem of [Glock, Joos, Kim, Kühn and Osthus](https://ems.press/content/serial-article-files/32568?nt=1#page=9) (Theorem 3.6, deduced there from work of Keevash). It has not been formalized. For a fixed graph `J` it is stated as the proposition `PartiteDecompositionTheorem J`, in the case where each vertex of `J` has its own class, and it appears as an explicit hypothesis of every theorem that needs it. All names below are in the namespace `RamaniPortCost`.
