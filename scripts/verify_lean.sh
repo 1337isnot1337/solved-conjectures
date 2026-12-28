@@ -10685,6 +10685,43 @@ modules=(
   Conjectures.HadamardGapDeficiency.Limit
   Conjectures.HadamardGapDeficiency.Period
   Conjectures.HadamardGapDeficiency
+  Conjectures.ZakSelfEmbedding.Basic
+  Conjectures.ZakSelfEmbedding.Size
+  Conjectures.ZakSelfEmbedding.CliqueUnion
+  Conjectures.ZakSelfEmbedding.Checker
+  Conjectures.ZakSelfEmbedding.Search
+  Conjectures.ZakSelfEmbedding.Enumerate
+  Conjectures.ZakSelfEmbedding.Descend
+  Conjectures.ZakSelfEmbedding.Degrees
+  Conjectures.ZakSelfEmbedding.Lists
+  Conjectures.ZakSelfEmbedding.Cert01
+  Conjectures.ZakSelfEmbedding.Cert02
+  Conjectures.ZakSelfEmbedding.Cert03
+  Conjectures.ZakSelfEmbedding.Cert04
+  Conjectures.ZakSelfEmbedding.Cert05
+  Conjectures.ZakSelfEmbedding.Cert06
+  Conjectures.ZakSelfEmbedding.Cert07
+  Conjectures.ZakSelfEmbedding.Cert08
+  Conjectures.ZakSelfEmbedding.Cert09
+  Conjectures.ZakSelfEmbedding.Cert10
+  Conjectures.ZakSelfEmbedding.Cert11
+  Conjectures.ZakSelfEmbedding.Cert12
+  Conjectures.ZakSelfEmbedding.Cert13
+  Conjectures.ZakSelfEmbedding.Cert14
+  Conjectures.ZakSelfEmbedding.Cert15
+  Conjectures.ZakSelfEmbedding.Cert16
+  Conjectures.ZakSelfEmbedding.Cert17
+  Conjectures.ZakSelfEmbedding.Cert18
+  Conjectures.ZakSelfEmbedding.Cert19
+  Conjectures.ZakSelfEmbedding.Cert20
+  Conjectures.ZakSelfEmbedding.Cert21
+  Conjectures.ZakSelfEmbedding.Cert22
+  Conjectures.ZakSelfEmbedding.Cert23
+  Conjectures.ZakSelfEmbedding.Cert24
+  Conjectures.ZakSelfEmbedding.Certs
+  Conjectures.ZakSelfEmbedding.Subcubic
+  Conjectures.ZakSelfEmbedding.Levels
+  Conjectures.ZakSelfEmbedding
   Conjectures.ConnectedEdgePartitions.Blocks
   Conjectures.ConnectedEdgePartitions.EdgeGraph
   Conjectures.ConnectedEdgePartitions.Graph

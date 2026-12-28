@@ -164,6 +164,7 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 
 | Note | Status | Checked scope and remaining gap |
 | --- | --- | --- |
+| Żak’s self-embedding conjecture | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-self-embedding/FORMALIZATION.md) |
 | Murai’s question on deficient values of Hadamard gap series | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hadamard-gap-deficiency/FORMALIZATION.md) |
 | Kroó’s question on polytopes that are not convex | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kroo-nonconvex-polytopes/FORMALIZATION.md) |
 | Banakh–Protasov on thin subsets of groups of cardinality ℵ₁ | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/thin-subsets-aleph-one/FORMALIZATION.md) |

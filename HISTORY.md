@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on Żak’s self-embedding conjecture
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the counterexamples and the classifications](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-self-embedding/FORMALIZATION.md) for clique unions, subcubic graphs and all orders through fourteen. The Lean kernel performs the finite search.
+
 ## 28 December 2026 — Lean proof on connected edge partitions
 
 New Lean modules prove the [counterexamples to the Jünger–Reinelt–Pulleyblank conjecture](results/connected-edge-partitions/FORMALIZATION.md) for every s from 53868 on.

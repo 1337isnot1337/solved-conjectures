@@ -2782,4 +2782,5 @@ import Conjectures.ClosenessCoarseStructures
 import Conjectures.ThinSubsetsAlephOne
 import Conjectures.KrooNonconvexPolytopes
 import Conjectures.HadamardGapDeficiency
+import Conjectures.ZakSelfEmbedding
 import Conjectures.ConnectedEdgePartitions
