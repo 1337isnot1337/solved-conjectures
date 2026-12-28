@@ -25,13 +25,3 @@ For any sufficiently large cutoff, let $`Q=I-P`$, $`u=Qe_0/3`$, and $`U=TQ/3`$. 
 (U^2)^8u=(U^2)^2u\bmod27.
 ```
 The dots with $`u`$ at $`n=3,5,7`$ are all 9 modulo 27. The state recurrence propagates the period six at every subsequent index. Thus $`v_3(L_n-S_n)=2n+4`$, with leading digit 1.
-
-On the branches $`n\equiv0,1\pmod3`$, the valuation formula for $`S_n-1`$ transfers to $`L_n-1`$ for every odd $`n\ge3`$. On the third branch it transfers whenever $`d=v_3(n-\alpha)<2n`$. At the boundary $`d=2n`$, the linear coefficient of $`F`$ gives the stronger comparison
-```math
-(S_n-1)/3^{d+4}\equiv (n-\alpha)/3^d\pmod3.
-```
-Indeed, the divided difference of $`F`$ is $`2`$ modulo three and $`n-\alpha=6(k-\beta)`$. The leading digit 1 in the error therefore preserves the valuation at the boundary when the leading digit of $`n-\alpha`$ is 1 and raises it when that digit is 2. For $`d>2n`$ finite, the smaller error valuation gives $`v_3(L_n-1)=2n+4`$.
-
-Every valuation in the 96-level search is below its comparison precision. Consequently the observed variations also force the root of the stable function into the reported residue class. At odd $`n\ge49`$ below $`3^{96}`$, every $`n`$ other than the representative itself differs from $`\alpha`$ modulo $`3^{96}`$. The representative occurs among the matrix probes and satisfies the comparison directly. The finitely many smaller odd indices on the third branch satisfy $`d<2n`$ from the known digits. The formula for the original sequence therefore holds for **every odd $`3\le n<3^{96}`$**, with $`3^{96}=6362685441135942358474828762538534230890216321`$.
-
-For any proposed root other than $`\alpha`$, choose two sufficiently large odd integers in distinct valuation shells about $`\alpha`$ inside the first residue class separating the two roots. By taking the indices large enough for the comparison, their valuations differ, although their distances and leading digits relative to the other proposed root agree. Hence only $`\alpha`$ can satisfy the full conjecture. For finite $`d`$, the remaining obstruction is exactly an odd index with $`d>2n`$, or $`d=2n`$ with leading digit 2. Each would disagree with sufficiently large odd indices in its same shell and leading-digit class. A possible positive odd integer root itself must also be addressed because its first nonzero digit is undefined. The digit search has yet to settle these all-index cases.

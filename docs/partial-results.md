@@ -307,6 +307,8 @@ These entries have later solutions, pending claims or earlier work that affects 
 
 ## Supplements and corrections
 
+- [Gao–Gu’s valuation formula fails on the proposed tail](../docs/research-results/gao-gu-tail-obstruction/README.md). Indices 7, 8 and 2055 rule out the proposed 2-adic valuation formula even after discarding indices below seven, for every positive parameter congruent to 93 modulo 32768.
+
 - [The sharp onset of Morse-link periodicity](../docs/research-results/morse-link-period-onset/README.md). The first periodic index modulo each power of three is determined exactly. For exponent r ≥ 3 it is max(1, ceil((r−4)/2)).
 
 - [Two-set permutations, Erdős 197](../results/erdos-197-two-set-permutations/). A full Lean claim posted on 3 December predates this collection’s 12 December argument. The entry is unranked pending review.

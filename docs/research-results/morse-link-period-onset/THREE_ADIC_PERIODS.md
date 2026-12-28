@@ -64,7 +64,7 @@ These period results concern the same sequence and explain exactly when reductio
 
 ## Reproduction
 
-Run the exact verifier from the repository root. The original finite Lean certificates are linked in the source repository.
+Run the exact verifier from the repository root. The author’s external Lean files cover the [finite differences](https://github.com/farilyaz/MathProofs/blob/07600ed6035d86ac04d043bdd81d83029eed8ea0/conjectures/morse-link-valuations/ThreeAdicCertificate.lean), the [transient cycle](https://github.com/farilyaz/MathProofs/blob/07600ed6035d86ac04d043bdd81d83029eed8ea0/conjectures/morse-link-valuations/ThreeAdicTransient.lean) and the [pure-period witness](https://github.com/farilyaz/MathProofs/blob/07600ed6035d86ac04d043bdd81d83029eed8ea0/conjectures/morse-link-valuations/PurePeriodCounterexample.lean). The workflow here runs the Python verifier. The formula for the first index at every precision has a written proof.
 
 ~~~sh
 PYTHONDONTWRITEBYTECODE=1 python3 docs/research-results/morse-link-period-onset/verify_periods.py
@@ -74,4 +74,4 @@ The Python verifier independently scans the original modular path counts through
 
 ## Contribution and review
 
-Adapted from [MathProofs](https://github.com/farilyaz/MathProofs/tree/07600ed6035d86ac04d043bdd81d83029eed8ea0/conjectures/morse-link-valuations) by Farzeen Ilyas Zargar (@farilyaz) with AI assistance. See the [MIT license](LICENSE). Vidvuds already proved the least eventual period and exhibited failure of pure periodicity. This package contributes the exact onset. See the included priority comparison.
+Adapted from [MathProofs](https://github.com/farilyaz/MathProofs/tree/07600ed6035d86ac04d043bdd81d83029eed8ea0/conjectures/morse-link-valuations) by Farzeen Ilyas Zargar (@farilyaz) with AI assistance. See the [MIT license](LICENSE). Vidvuds already proved the least eventual period and exhibited failure of pure periodicity. This package contributes the exact onset. See the [priority comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/research-results/morse-link-period-onset/PRIOR_ART.md).

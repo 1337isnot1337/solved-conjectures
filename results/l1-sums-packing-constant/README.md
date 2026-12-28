@@ -35,4 +35,6 @@ The value $`2/\sqrt3`$ is also the constant of the Euclidean plane, where the he
 
 The upper bound for $`Y\oplus_2H`$ is proved for $`Y=\ell_1(\kappa)`$ only, and the density of $`H`$ must not exceed $`\kappa`$. For other spaces $`Y`$ the constant can be larger than $`2/\sqrt3`$.
 
-**Lean status.** Not formalized. The theorems have a written, self-contained proof. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3456).
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3689) with Claude Opus 5.6.
+
+**Lean status:** full. All three theorems and the value for the Euclidean plane are [proved in Lean](FORMALIZATION.md). See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3456).
