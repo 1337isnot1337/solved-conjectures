@@ -4,7 +4,7 @@
 
 **Status:** Partial result.
 
-**Lean status:** partial. [`BermondThomassenDigons.lean`](../../lean/Conjectures/BermondThomassenDigons.lean) proves the [main theorem](PROOF.md), its sharpness construction and the triangle-rescue range with no hypotheses and only the standard axioms. The companion notes are not formalized. See the [formalization scope](FORMALIZATION.md).
+**Lean status:** partial. [`BermondThomassenDigons.lean`](../../lean/Conjectures/BermondThomassenDigons.lean) proves the [main theorem](PROOF.md), its sharpness construction and the triangle-rescue range under their stated graph and parameter restrictions. It uses only the standard axioms. The companion notes are not formalized. See the [formalization scope](FORMALIZATION.md).
 
 The exact minimum out-degree threshold gives a sharp digon-only conclusion when the order is near its minimum. A larger order range still gives the desired cycle packing using at most one directed triangle.
 

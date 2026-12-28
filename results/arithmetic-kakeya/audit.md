@@ -16,6 +16,12 @@ The size and height of that set are unspecified. In particular the proof does no
 - The [initial draft](https://github.com/1337isnot1337/solved-conjectures/blob/c83534864e4762e0b826645873c5ab3699a5e9ea/research/arithmetic-kakeya/strict.md) invoked Tao and Vu's asymmetric Balog–Szemerédi–Gowers corollary. The present version proves the required graph lemma by counting four-step walks and includes the [Petridis growth argument](https://arxiv.org/abs/1101.3507). These established tools are credited as such.
 - The application to self-powers is a direct consequence of [Xiyu Hu, version 2, Theorem 2.4](https://arxiv.org/pdf/2609.05652v2#page=5). Hu's output is the second coordinate, exactly the direction in the proof. His theorem uses torsion-free lifts, so no deduction about arbitrary finite fields is needed.
 
+## Later exponents
+
+For [Watson’s 24 December result](https://zenodo.org/records/25591969/files/KAKEYA.pdf#page=1), take $`(x,y)=(a+d,a)`$ for the line $`a+td`$. The difference is $`d`$ and projection $`(j,1-j)`$ is evaluation at $`j`$. Clearing denominators handles rational coefficients. For vectors, a rational linear functional separating the finitely many distinct directions preserves their number and can only reduce the number of observed positions. This gives the same comparison in every finite dimension.
+
+[Masumoto’s 28 December preprint](https://hexagonmath.org/pdf/2612.09846v1#page=2) passes from an entropy inequality to a finite-set bound by taking a uniform law. An affine change of the time variable takes the finite rational observation set to nonnegative integers. The [record](https://hexagonmath.org/abs/2612.09846) limits its Lean check to selected calculations. This review compares statements and attribution. The written proof in this directory and the verification status recorded above are unchanged.
+
 ## Mathematical audit
 
 I rederived the cuts and followed the restrictions through the proof, checking the following potential failure points.

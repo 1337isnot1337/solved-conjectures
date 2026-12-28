@@ -1785,11 +1785,11 @@ For the separate open question on maximum independent sets see the [fixed-ratio 
 | --- | --- | --- | --- |
 | [Asymptotic degree conjecture for path-pairable graphs](results/path-pairable-degree/) | The minimum possible maximum degree is $`(1+o(1))\log n/\log\log n`$ for all even orders tending to infinity. The same graph serves every pairing, including pairs of internal network vertices. | Complete | [Lean proof](lean/Conjectures/PathPairResult.lean) · [Proof](results/path-pairable-degree/PROOF.md) · [Sources and audit](results/path-pairable-degree/REVIEW.md) · [Finite checks](results/path-pairable-degree/verify.py) |
 
-## Kneser’s theorem for rectangular lower density
+## Rectangular sumsets beyond density-zero errors
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Kneser’s theorem for rectangular lower density](results/rectangular-kneser/) | A diagonal strip construction disproves both conclusions of Ackelsberg and Richter’s Question 16.4. For a single set of lattice points the lower density of its sumset falls strictly below twice its lower density, while the sumset has upper density one. | Complete | [Proof](results/rectangular-kneser/PROOF.md) · [Audit](results/rectangular-kneser/REVIEW.md) · [Checks](results/rectangular-kneser/check.py) · [Lean scope](docs/verification/shared-lean-20261218.md#rectangularkneser) |
+| [Rectangular sumsets beyond density-zero errors](results/rectangular-kneser/) | Open Math had already refuted the finite-exception claim in Question 16.4. Here a sumset has a strict lower-density gap and upper density one, so even errors of upper rectangular density zero cannot restore periodicity. | Complete | [Proof](results/rectangular-kneser/PROOF.md) · [Audit](results/rectangular-kneser/REVIEW.md) · [Checks](results/rectangular-kneser/check.py) · [Lean scope](docs/verification/shared-lean-20261218.md#rectangularkneser) |
 
 ## Fixed-term representations in the Erdős–Graham equation
 

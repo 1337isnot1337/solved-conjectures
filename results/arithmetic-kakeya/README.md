@@ -18,6 +18,8 @@ Let $`\alpha=1.6751308705\ldots`$ be the largest root of $`x^3-4x+2=0`$. There e
 
 [Katz and Tao](https://arxiv.org/abs/math/0102135) obtained exponents approaching $`\alpha`$. The new gap is very small. It establishes a strict inequality without giving an explicit set of observation times. It does not reach exponent $`1.675`$.
 
+**Later bounds.** [Mark Watson, Theorem 1](https://zenodo.org/records/25591969/files/KAKEYA.pdf#page=1), gives exponent $`4772/2849<1.675`$ and [credits Davis](https://zenodo.org/records/25591969/files/KAKEYA.pdf#page=2) for the use of near equality and the decoding by leading coefficients. [Yu Masumoto, Theorem 1](https://hexagonmath.org/pdf/2612.09846v1#page=1), reports an exponent below $`1.672168464505154135`$ and [compares it directly with this result](https://hexagonmath.org/pdf/2612.09846v1#page=2). These are stronger bounds in the finite-slope problem. The conjecture asks for infimum one.
+
 ## How the proof works
 
 The proof follows what happens when the two entropy inequalities for three intersecting lines are nearly equalities. It finds a large family on which several sums of projected positions have small cardinality at once. For six different observation times the estimates allow a counting argument. Five chosen lines determine a polynomial of degree at most five. Its values at the six times recover the five lines, but the estimates leave too few possible values.

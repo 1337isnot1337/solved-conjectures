@@ -13,6 +13,8 @@ Let $Q$ be the set of nonnegative integer squares. For **every** pair of sets $A
 
 The symmetric difference counts missing squares and added nonsquares together. Taking $A=Q$ and $`B=\{0,1\}`$ attains 1. When both summands are infinite, an additional conclusion holds. Along any sequence of cutoffs with only $`O(\sqrt X)`$ distinct sums through $X$, just $`o(\sqrt X)`$ of them are squares.
 
+**Extension to polynomial images.** [Boyang Hu and Chi Hoi Yip, Theorem 1.1](https://arxiv.org/html/2612.34858v1#S1.Thmtheorem1), give the sharp lower limit for finite unions of nontrivial sumsets and images of integer polynomials of degree at least two with positive leading coefficient. One sumset and the square polynomial recover the main bound. The sparse-subsequence estimate above is a separate assertion.
+
 This proves the [1965 question of Erdős, recorded by Sárközy and Szemerédi on p. 76](https://real-j.mtak.hu/9363/1/MTA_MatematikaiLapok_1965.pdf#page=78). Changing $`o(\sqrt X)`$ elements leaves a totally primitive set, meaning no nontrivial sumset agrees with it outside finitely many exceptions. [Yip’s Conjecture 1.1](https://arxiv.org/html/2501.16620v3#S1) uses the equivalent convention for this question of omitting zero.
 
 The [proof](PROOF.md) starts with a finite inequality valid in every abelian group. For each chosen sum, mark one cell in the addition table. The square roots of the row and column counts give weights whose differences can be controlled using the marked sums. The result bounds the number of marked cells in terms of the size of the whole sumset and the maximum multiplicity of a nonzero difference. Section 2 already gives the full original conjecture. Sections 3 and 4 prove the sharp constant.

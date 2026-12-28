@@ -2,6 +2,8 @@
 
 **Related work.** The Open Problems in Numerical Linear Algebra catalogue records the project’s 12 December proposal and Ezzeri Esa’s 15 December Lean proofs for [the half-gap threshold](https://github.com/ajt60gaibb/OpenProblemsInNLA/tree/340d261da9607b99d0bdf60c9ffa1289cd3c5f52/eigenvalues-and-inverse-problems/SP-01) and [the off-diagonal threshold](https://github.com/ajt60gaibb/OpenProblemsInNLA/tree/340d261da9607b99d0bdf60c9ffa1289cd3c5f52/eigenvalues-and-inverse-problems/SP-02). Esa also gives a uniform angle bound in the off-diagonal case.
 
+**Pointwise bound for the general case.** In a [20 December manuscript](https://github.com/budleigh/qmath/commit/b15fc5e71f65b64072b1fdd36ca8d5e1811c3750), Gemini Neon [credits the Davis and Esa threshold results](https://github.com/budleigh/qmath/blob/ae1d096e186a6b66dcd4eb1e4dee204a2cd7527c/papers/001-nonlinear-bohr-favard/README.md#L24-L28). Theorem 1.4 reports the sharp bound $`\lVert P-Q\rVert\le\sin(\pi\lVert V\rVert/(2d))<1/\sqrt{2}`$ for $`\lVert V\rVert<d/2`$. Its [reported Lean scope](https://github.com/budleigh/qmath/blob/ae1d096e186a6b66dcd4eb1e4dee204a2cd7527c/papers/001-nonlinear-bohr-favard/README.md#L54-L58) for this theorem covers the finite-dimensional upper bound. The paper’s off-diagonal corollary uses a smaller perturbation range than the one here.
+
 **Both sharp thresholds, verified in Lean.** Let $`A`$ be self-adjoint,
 possibly unbounded, with spectrum split into two nonempty closed sets
 $`\sigma`$ and $`\Sigma`$ at distance $`d>0`$. Put $`P=E_A(\sigma)`$
@@ -22,9 +24,9 @@ multiplicity, or on the rank of the perturbation.
 
 Thus in both problems the sharp condition keeping the two spectral
 parts apart also keeps the maximal angle between the corresponding
-subspaces strictly below a right angle. Two-dimensional examples give
-sharpness. The optimal pointwise bound on the angle is a separate
-question.
+subspaces strictly below a right angle. Two-dimensional examples establish
+sharpness of the thresholds. The pointwise estimate cited above
+concerns the size of the angle below the threshold.
 
 [Theorem and common proof](proof.md) · [General case](generic.md)
 · [Off-diagonal case](local.md) · [Sources and audit](REVIEW.md)

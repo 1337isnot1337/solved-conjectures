@@ -1693,7 +1693,7 @@ The Lean module [`WeetmanLocalFinite.lean`](../lean/Conjectures/WeetmanLocalFini
 
 Run `python3 -I -B results/eventual-additive-complements/checks.py`. It enumerates finite prefixes and tests the reflected triple count. The [audit](../results/eventual-additive-complements/REVIEW.md) explains the finite scope. The [proof](../results/eventual-additive-complements/PROOF.md) does not require the script.
 
-## Kneser’s theorem for rectangular lower density
+## Rectangular sumsets beyond density-zero errors
 
 Run from the repository root.
 
