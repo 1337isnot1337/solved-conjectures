@@ -10626,6 +10626,7 @@ modules=(
   Conjectures.GemHomThreshold
   Conjectures.BeringerConjectureB
   Conjectures.TournamentDominationDichromatic
+  Conjectures.KrooCornerLowerBound
   Conjectures.ThinSubsetsAlephOne.Group
   Conjectures.ThinSubsetsAlephOne.Set
   Conjectures.ThinSubsetsAlephOne.Thin
