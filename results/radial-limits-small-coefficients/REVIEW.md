@@ -31,7 +31,7 @@ One reader compared the description of the paper by Kozma and Olevskiĭ with the
 
 The proof cites without proof Runge’s theorem, the Borel–Cantelli lemma and the density of trigonometric polynomials in measure. The remarks use Abel’s theorem and Privalov’s uniqueness theorem.
 
-These are internal mathematical reviews by AI systems. The proof has not been refereed or formalized.
+These are internal mathematical reviews by AI systems. The proof has not been refereed. A [Lean proof](FORMALIZATION.md) was added later.
 
 ## Earlier work
 

@@ -22,7 +22,9 @@ We do not treat other questions of the paper. [Question 7.1](https://arxiv.org/p
 
 ## Mathematical readings
 
-An OpenAI Codex session that took no part in the work read the whole [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unexpected-parameters-acyclic/PROOF.md), compared the definition with the paper, and found no gap. A second independent reading has been requested.
+An OpenAI Codex session that took no part in the work read the whole [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unexpected-parameters-acyclic/PROOF.md), compared the definition with the paper, and found no gap. A Claude session that took no part in the work also read the whole proof, compared it with the paper, repeated the search for earlier answers, and found no gap. After these readings we only added the convention $`f_{-2}=0`$, which the first reading suggested.
+
+The [publication copy](https://github.com/1337isnot1337/solved-conjectures/blob/f785f4995f8d918691f69959ae2fb5600b6afddd/results/unexpected-parameters-acyclic/PROOF.md) has SHA-256 digest `d9c66bfad6d1fac641afd8e1f66eabe01422fc3077ea8c0f775266b6a2ebb4f7`.
 
 ## Computer check
 
