@@ -1,0 +1,46 @@
+{
+  "name": "Uniform proximity bounds for Hadamard gap series",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "analysis",
+    "harmonic-analysis"
+  ],
+  "goal": "Prove2MeGapDeficiency.uniform_proximity",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeGapDeficiency",
+      "title": "Uniform proximity bounds for Hadamard gap series — definitions",
+      "file": "Definitions/Def_Prove2MeGapDeficiency.lean",
+      "natural_language_statement": "The positive exponents grow by a factor of at least q at every step. The series with those exponents sums to f throughout the open unit disc. Angles are in radians. The characteristic averages log max(1,|f|) over the circle. Proximity averages log max(1,1/max(δ,|f−w|)).",
+      "source": "Murai, Hayman–Lingham Problem 5.71. Theorem 2 of the proof. https://arxiv.org/pdf/1809.07200v2#page=112",
+      "tags": [
+        "analysis",
+        "harmonic-analysis",
+        "lacunary-series",
+        "nevanlinna-theory"
+      ],
+      "readback_sha256": "33c776972ee0e1bb30a7d1ebae70f70dfa631cdad6ef130aad39d33b7a8ff8ab",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "definitions-readback.md"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeGapDeficiency.uniform_proximity",
+      "title": "Uniform proximity bounds for Hadamard gap series",
+      "file": "missions/hadamard-gap-deficiency/goal.lean",
+      "natural_language_statement": "For q > 1 there is a positive bound B depending only on q. If a Hadamard gap series on the disc has ratio at least q and characteristic tending to infinity, its circular means of the positive logarithm of the reciprocal distance to any complex value are eventually at most B, uniformly in the value.\n\n[Original source](https://arxiv.org/pdf/1809.07200v2#page=112) · [Published result](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/hadamard-gap-deficiency/README.md) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/hadamard-gap-deficiency/PROOF.md) · [Source and scope](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/hadamard-gap-deficiency/REVIEW.md) · [Tsuboi (2017)](https://doi.org/10.3836/tjm/1502179223)",
+      "source": "Murai, Hayman–Lingham Problem 5.71. Theorem 2 of the proof. https://arxiv.org/pdf/1809.07200v2#page=112",
+      "tags": [
+        "analysis",
+        "harmonic-analysis",
+        "lacunary-series",
+        "nevanlinna-theory"
+      ],
+      "readback_sha256": "ffd7c05ac25dd4fc6cd597a38be7d9e888682897f9072657e3ed6f1f219e1d83",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "goal-readback.md"
+    }
+  ],
+  "description": "description.md"
+}

@@ -16,7 +16,7 @@ After the review two sentences of Section 4 changed. The link to the checker poi
 
 The checker was also changed after that reading. Failed conditions now raise explicit errors, so they are not skipped when Python runs with `-O`, and the program itself lists the prime powers that the table must contain. The tests and the table are the same. Altered copies with a bad half for $`q=43`$, with a missing row and with an extra row were all rejected, with and without `-O`.
 
-There is no Lean proof and no external refereeing.
+There was no Lean proof at the time of these reviews; one was [added later](FORMALIZATION.md). There is no external refereeing.
 
 ## Computation
 

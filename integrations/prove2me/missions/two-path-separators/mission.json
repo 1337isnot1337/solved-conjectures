@@ -1,0 +1,45 @@
+{
+  "name": "Two shortest paths need not balance a planar graph",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "graph-theory"
+  ],
+  "goal": "Prove2MePlanarSeparators.no_balanced_pair",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MePlanarSeparators",
+      "title": "Two shortest paths need not balance a planar graph — definitions",
+      "file": "Definitions/Def_Prove2MePlanarSeparators.lean",
+      "natural_language_statement": "Planarity is expressed by Wagner’s criterion, excluding K₅ and K₃,₃ as minors via pairwise disjoint nonempty connected branch sets. A shortest path uses the vertices of a walk avoiding the deleted set and having least length among walks with its two endpoints.",
+      "source": "Barbados Graph Theory Workshop 2026, Problem 31. Theorem 1, including the sequential version. https://web.math.princeton.edu/~pds/barbados26/problems2.pdf",
+      "tags": [
+        "graph-theory",
+        "planarity",
+        "shortest-paths",
+        "separators"
+      ],
+      "readback_sha256": "27ade0c896ca686a1ffff20bee4415c1cac1a612a1314e1da6b3db8aff5e4f99",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "definitions-readback.md"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MePlanarSeparators.no_balanced_pair",
+      "title": "Two shortest paths need not balance a planar graph",
+      "file": "missions/two-path-separators/goal.lean",
+      "natural_language_statement": "There is a constant c > 0 such that for every sufficiently large n a planar n-vertex graph defeats every pair of shortest paths. The first is shortest in the original graph. The second may be shortest either there or after deleting the first. Some component after both deletions has more than (1/2+c)n vertices.\n\n[Original source](https://web.math.princeton.edu/~pds/barbados26/problems2.pdf) · [Published result](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/two-path-separators/README.md) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/two-path-separators/PROOF.md) · [Source and scope](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/two-path-separators/REVIEW.md)",
+      "source": "Barbados Graph Theory Workshop 2026, Problem 31. Theorem 1, including the sequential version. https://web.math.princeton.edu/~pds/barbados26/problems2.pdf",
+      "tags": [
+        "graph-theory",
+        "planarity",
+        "shortest-paths",
+        "separators"
+      ],
+      "readback_sha256": "df3ca4ada79d0a990efd93a15213462dbfee02310252a8e00509fdcb49307c7f",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "goal-readback.md"
+    }
+  ],
+  "description": "description.md"
+}

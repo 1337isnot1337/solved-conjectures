@@ -37,7 +37,7 @@ An independent Codex reader then checked the entire companion proof, SHA-256 `54
 
 The publication copy of the companion proof, SHA-256 `39b247a5db7ed58a23f73f27f88fc71e213016c413054a8b4d903e9075afce18`, moves the words “of $`D`$” outside one hyperlink. The [GitHub rendering check](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52082486041/job/161042283451) identified a missing formula when the link ended in a mathematical expression. Restoring the old link boundary recovers the exact reviewed version.
 
-Neither proof uses a computational certificate. These are internal written checks. There is no external referee report or Lean verification.
+Neither proof uses a computational certificate. These are internal written checks. There is no external referee report. A Lean proof was [added later](FORMALIZATION.md).
 
 ## Search for previous answers
 

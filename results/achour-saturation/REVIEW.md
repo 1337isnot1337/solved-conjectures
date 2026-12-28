@@ -25,7 +25,7 @@ An OpenAI Codex session that took no part in the work read the whole [research v
 
 That reading was static. It did not cover priority or run the program. After it, the theorem was split into three numbered theorems so that GitHub shows the displayed formulas. At the suggestion of another session, $`c_\Delta`$ is now defined as an infimum instead of a least constant. The bounds and the rest of the proof did not change.
 
-These are internal mathematical reviews by AI systems. The proof has not been refereed or formalized.
+These are internal mathematical reviews by AI systems. The proof has not been refereed. It was later [formalized in Lean](FORMALIZATION.md).
 
 ## Computation
 

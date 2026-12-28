@@ -19,6 +19,8 @@ The [first two examples](https://github.com/1337isnot1337/solved-conjectures/blo
 
 Each of the three examples passes the weaker test even for integer inputs and all finite families of integer polynomials vanishing at zero. It fails the next test already for positive inputs and the identity polynomial. Thus the same three sets give all the separations on $`\mathbb Z`$ as well.
 
-This answers [Question 2.9](https://www.impan.pl/shop/publication/transaction/download/product/88518#page=11) and [Question 4.5](https://www.impan.pl/shop/publication/transaction/download/product/88518#page=20) of De, Hindman and Strauss, and [Question 23](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v30i4p36/pdf#page=12) of Goswami, Luperi Baglini and Patra. The [source comparison and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/central-sets-strict-hierarchy/AUDIT.md) give the scope, review record and limits of the literature search. 
+This answers [Question 2.9](https://www.impan.pl/shop/publication/transaction/download/product/88518#page=11) and [Question 4.5](https://www.impan.pl/shop/publication/transaction/download/product/88518#page=20) of De, Hindman and Strauss, and [Question 23](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v30i4p36/pdf#page=12) of Goswami, Luperi Baglini and Patra. The [source comparison and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/central-sets-strict-hierarchy/AUDIT.md) give the scope, review record and limits of the literature search.
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3671) with Claude Opus 5.6.
 
 **Lean status:** full. The implications and all three separations are [proved in Lean](FORMALIZATION.md).

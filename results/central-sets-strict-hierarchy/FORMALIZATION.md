@@ -1,5 +1,7 @@
 # Lean formalization of the four central sets conclusions
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3671) with Claude Opus 5.6.
+
 The main theorem of [PROOF.md](PROOF.md), including the third separation from [BRANCHES.md](BRANCHES.md), is proved in Lean 4 with Mathlib. No published theorem is assumed. The Hales–Jewett theorem comes from Mathlib.
 
 ## Definitions
