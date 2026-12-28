@@ -8,7 +8,10 @@ A *suitable* set in a topological group is a discrete set $`S`$ such that $`S\cu
 
 - [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/omega-bounded-suitable-sets/proof.md), three pages.
 - [Sources, prior work and reviews](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/omega-bounded-suitable-sets/audit.md).
-- **Lean status:** full. The results are [proved in Lean](FORMALIZATION.md).
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3723) with Claude Opus 5.6.
+
+**Lean status:** full. The results are [proved in Lean](FORMALIZATION.md).
 
 The group $`G`$ also has a closed subgroup $`N`$ such that $`N`$ and $`G/N`$ have suitable sets. For extensions in general see [Suitable sets in extensions and countable unions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/suitable-set-extensions/README.md).
 
