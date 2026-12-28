@@ -19531,7 +19531,12 @@ run_cmd do
     `NonPeakPointsFinitePaths.exists_common_measures,
     `NonPeakPointsFinitePaths.gleasonRel_equivalence,
     `NonPeakPointsFinitePaths.IsGleasonPart.measurableSet,
-    `NonPeakPointsFinitePaths.measurable_lengthIn]
+    `NonPeakPointsFinitePaths.measurable_lengthIn,
+    `DurenTauberianCoefficients.theorem1,
+    `DurenTauberianCoefficients.theorem2,
+    `DurenTauberianCoefficients.exponent_best_possible,
+    `DurenTauberianCoefficients.isS_koebe,
+    `DurenTauberianCoefficients.radialRate_koebe]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
