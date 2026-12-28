@@ -2,6 +2,8 @@
 
 Claude and Cinna Davis · 27 December 2026
 
+**Prior work.** This answer was not the first. The Kiwi collection by Adrián Vázquez Velasco and contributors posted a [complete proof](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/04b212e504d03e8a8639e892fe431fcc6d25dd0b/research/opus-research/univalent-wiener-osgood/PROOF.md) on 25 December 2026, two days before ours. Cite that text for the result. This page keeps our later proof, which we found independently. It is unranked and is not counted as a new resolution. [Details](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/univalent-positive-area-boundary/REVIEW.md#earlier-work)
+
 Let $`f(z)=\sum a_nz^n`$ be a univalent function in the unit disc with $`\sum|a_n|\lt\infty`$. Then $`f`$ extends continuously to the closed disc and maps the unit circle onto a closed curve. Can this curve have positive area? Is it possible at least if $`f'`$ has no zeros? This is Problem 6.19 in [*Research Problems in Function Theory*](https://arxiv.org/pdf/1809.07200) by Hayman and Lingham.
 
 **The answer is yes, already for univalent functions.** There is a univalent $`f`$ with $`\sum|a_n|\lt\infty`$ such that $`f`$ maps the unit circle onto a set of positive area. The area of the image of the disc can be made as small as we like compared with the area of this curve.
