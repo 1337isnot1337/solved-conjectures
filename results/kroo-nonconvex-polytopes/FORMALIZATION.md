@@ -1,5 +1,7 @@
 # Lean formalization of the result on polytopes that are not convex
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3717) with Claude Opus 5.6.
+
 The module proves both theorems and both lemmas of the [written proof](PROOF.md), and the two remarks about reentrant points, without unproved hypotheses. All names below are in the namespace `KrooNonconvexPolytopes`.
 
 Lean source: [main file](../../lean/Conjectures/KrooNonconvexPolytopes.lean), [definitions and gauge](../../lean/Conjectures/KrooNonconvexPolytopes/Basic.lean), [Lemma 4](../../lean/Conjectures/KrooNonconvexPolytopes/Jensen.lean), [Theorem 2](../../lean/Conjectures/KrooNonconvexPolytopes/Reentrant.lean), [the box with a dent](../../lean/Conjectures/KrooNonconvexPolytopes/Dent.lean), [Lemma 3 and Theorem 1](../../lean/Conjectures/KrooNonconvexPolytopes/Example.lean), [existence of reentrant points](../../lean/Conjectures/KrooNonconvexPolytopes/Existence.lean)

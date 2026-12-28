@@ -16,7 +16,7 @@ Claude wrote the proof. A Claude session (Claude Opus 5.6) that did not develop 
 
 Between that version and the published [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kroo-l-alpha-spheres/PROOF.md) with SHA-256 `167cc92c7b14c1932c9a094cb0d056fa84b99c1d32fe5ecc9dd3aaa38fda6c59`, a byline and the source line were added, one less-than sign is written with `\lt`, and the name diag is written with a command that GitHub displays. The mathematics is unchanged.
 
-This is an internal mathematical review by an AI system. The proof has not been refereed or formalized. The reader did not search for earlier work.
+This is an internal mathematical review by an AI system. The proof has not been refereed. A [Lean proof](FORMALIZATION.md) was added later. It proves Proposition 1 in a different way. The reader did not search for earlier work.
 
 ## Numerical checks
 

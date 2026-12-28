@@ -36,4 +36,6 @@ Problem 1 of the same survey, density on every symmetric convex body, was solved
 
 The proof does not depend on any computation. It was read by an independent AI session and has not been refereed.
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3717) with Claude Opus 5.6.
+
 **Lean status:** full. Both theorems are [proved in Lean](FORMALIZATION.md). See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3510).
