@@ -5836,6 +5836,10 @@ The Lean module [`HomomorphismThresholdPositivity.lean`](../lean/Conjectures/Hom
 
 The Lean module [`TreeAlphaFragileIndependenceDegeneracy.lean`](../lean/Conjectures/TreeAlphaFragileIndependenceDegeneracy.lean) proves the conjecture with an explicit bound, and the bounds for map graphs. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/tree-alpha-fragile-independence-degeneracy/FORMALIZATION.md).
 
+## Erdős on stretched exponential frequencies
+
+The Lean module [`ErdosStretchedExponentialFrequencies.lean`](../lean/Conjectures/ErdosStretchedExponentialFrequencies.lean) proves the Gaussian limit for every base above one and every positive exponent, with the variance normalization. The stronger 1962 counting problem remains separate. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-stretched-exponential-frequencies/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

@@ -11181,6 +11181,17 @@ modules=(
   Conjectures.TreeAlphaFragileIndependenceDegeneracy.Subgraph
   Conjectures.TreeAlphaFragileIndependenceDegeneracy.Surface
   Conjectures.TreeAlphaFragileIndependenceDegeneracy
+  Conjectures.ErdosStretchedExponentialFrequencies.Blocks
+  Conjectures.ErdosStretchedExponentialFrequencies.Cell
+  Conjectures.ErdosStretchedExponentialFrequencies.Cells
+  Conjectures.ErdosStretchedExponentialFrequencies.Counts
+  Conjectures.ErdosStretchedExponentialFrequencies.Curves
+  Conjectures.ErdosStretchedExponentialFrequencies.Determinant
+  Conjectures.ErdosStretchedExponentialFrequencies.Limit
+  Conjectures.ErdosStretchedExponentialFrequencies.Moments
+  Conjectures.ErdosStretchedExponentialFrequencies.Pairs
+  Conjectures.ErdosStretchedExponentialFrequencies.Variance
+  Conjectures.ErdosStretchedExponentialFrequencies
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
