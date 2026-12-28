@@ -5624,6 +5624,10 @@ The Lean module [`CircuitSystemsUniqueUnion.lean`](https://github.com/1337isnot1
 
 The Lean module [`ErdosAdjacentGcdPermutations.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/ErdosAdjacentGcdPermutations.lean) proves that some permutation of the positive integers has adjacent gcd liminf 125/248, that 13/24 is a universal upper bound, and that the optimal value is attained. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-adjacent-gcd-permutations/FORMALIZATION.md).
 
+## Li–Liao–Ruan on weakly disjoint operators
+
+The Lean module [`WeaklyDisjointOperators.lean`](../lean/Conjectures/WeaklyDisjointOperators.lean) proves the answers to Questions 3.16 and 4.9 of Li, Liao and Ruan on mildly mixing and weakly disjoint operators. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/weakly-disjoint-operators/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

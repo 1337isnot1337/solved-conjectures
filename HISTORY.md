@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on weakly disjoint operators
+
+New Lean modules prove the [answers to Questions 3.16 and 4.9 of Li, Liao and Ruan](results/weakly-disjoint-operators/FORMALIZATION.md) on mildly mixing operators and weak disjointness.
+
 ## 28 December 2026 — Lean proof on adjacent gcds in permutations
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize the [counterexample to the adjacent gcd prediction of Erdős, Freud and Hegyvári](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-adjacent-gcd-permutations/FORMALIZATION.md). They also prove the upper bound 13/24, the finite approximations and that the optimum is attained.

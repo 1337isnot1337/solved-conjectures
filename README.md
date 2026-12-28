@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 625 ranked results:** ✅ 332 verified · 🟡🟢 75 partial · ⬜ 218 none
+**Lean proofs of the 625 ranked results:** ✅ 333 verified · 🟡🟢 75 partial · ⬜ 217 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -103,7 +103,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **109.** [Bukh–Nivasch on the depth of flats in the stretched grid](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stretched-grid-flats/README.md) | ⬜ | **397.** [Dikranjan–Tkachenko–Tkachuk on suitable sets in Bohr topologies and in small groups](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bohr-suitable-sets/README.md) | ⬜ |
 | **110.** [Dvořák–Wood on blowups for touching graphs of balls](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ball-touching-graph-blowups/README.md) | ✅ | **398.** [Tkachenko’s question on suitable sets in linearly orderable groups](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ordered-group-suitable-sets/README.md) | ⬜ |
 | **111.** [Bell–Skandera conjecture](results/bell-skandera/) | ✅ | **399.** [Tkachenko’s questions on ω-bounded groups without suitable sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/omega-bounded-suitable-sets/README.md) | ⬜ |
-| **112.** [Hou–Wang’s even linear stars and expanded trees](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hou-wang-even-linear-stars/README.md) | ⬜ | **400.** [Li–Liao–Ruan on weakly disjoint operators](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/weakly-disjoint-operators/README.md) | ⬜ |
+| **112.** [Hou–Wang’s even linear stars and expanded trees](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hou-wang-even-linear-stars/README.md) | ⬜ | **400.** [Li–Liao–Ruan on weakly disjoint operators](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/weakly-disjoint-operators/README.md) | ✅ |
 | **113.** [Distel and coauthors on blowups of graphs of bounded pathwidth](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pathwidth-four-blowups/README.md) | ⬜ | **401.** [Li–Liao on mixing perturbations of the identity by weighted shifts](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mixing-shift-perturbations/README.md) | ⬜ |
 | **114.** [Diot–Gavoille’s two-path separator question for planar graphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/two-path-separators/README.md) | ⬜ | **402.** [Lambie-Hanson and Soukup’s maximal triangle-free colourings](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/maximal-triangle-free-colourings/README.md) | ⬜ |
 | **115.** [Liu–Song–Yuan on triple expansions of edge-critical trees](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/edge-critical-tree-triples/README.md) | ⬜ | **403.** [Banakh–Protasov on cellular coarse structures](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cellular-coarse-structures/README.md) | ⬜ |

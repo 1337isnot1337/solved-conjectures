@@ -18939,7 +18939,16 @@ run_cmd do
     `ErdosAdjacentGcdPermutations.L_le_upper,
     `ErdosAdjacentGcdPermutations.finite_approximation,
     `ErdosAdjacentGcdPermutations.realize_lists,
-    `ErdosAdjacentGcdPermutations.exists_L_eq_gam]
+    `ErdosAdjacentGcdPermutations.exists_L_eq_gam,
+    `WeaklyDisjointOperators.question_3_16_negative,
+    `WeaklyDisjointOperators.question_3_16_czero,
+    `WeaklyDisjointOperators.question_3_16_lp,
+    `WeaklyDisjointOperators.question_4_9_affirmative,
+    `WeaklyDisjointOperators.fTransitive_iff_weaklyDisjoint,
+    `WeaklyDisjointOperators.exists_isMaximalShiftInvariantFilter,
+    `WeaklyDisjointOperators.progressions_pow,
+    `WeaklyDisjointOperators.mildlyMixing_shiftCzero_pow,
+    `WeaklyDisjointOperators.ansari]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
