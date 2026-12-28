@@ -1,5 +1,7 @@
 # Lean formalization of the disc algebra up to homeomorphisms
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3741) with Claude Opus 5.6.
+
 **Status: partial.** Theorem 1, the Proposition on Shapiro's function and the necessity part of Theorem 2 are proved in full. The sufficiency part of Theorem 2 is proved from one explicit hypothesis, the published factorisation of Stoïlow. That theorem is not proved in Lean here.
 
 The statements are in the [main module](../../lean/Conjectures/DiscAlgebraHomeomorphisms.lean), in the namespace `DiscAlgebraHomeomorphisms`. The proofs are in the [submodules](../../lean/Conjectures/DiscAlgebraHomeomorphisms). All theorems use only the axioms `propext`, `Classical.choice` and `Quot.sound`.

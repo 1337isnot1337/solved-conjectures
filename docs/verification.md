@@ -5700,9 +5700,25 @@ The Lean module [`ThinPartitionsOnOmega.lean`](https://github.com/1337isnot1337/
 
 The Lean module [`OneIntersectionCocliques.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/OneIntersectionCocliques.lean) proves that the largest families of k-subsets of a set of size k² − k + 1 with no intersection of size one are the 2-stars, for every k at least 4. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-intersection-cocliques/FORMALIZATION.md).
 
+## Fremlin’s question on Rothberger’s property and the Sorgenfrey line
+
+The Lean module [`RothbergerPropertySorgenfrey.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/RothbergerPropertySorgenfrey.lean) proves an exact condition for the usual topology and the Sorgenfrey topology of the line to have the same sets with Rothberger’s property. The independence from ZFC is not formalized. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rothberger-property-sorgenfrey/FORMALIZATION.md).
+
+## Li–Liao–Ruan on weakly disjoint operators
+
+The Lean module [`WeaklyDisjointOperators.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/WeaklyDisjointOperators.lean) proves the answers to Questions 3.16 and 4.9 of Li, Liao and Ruan on mildly mixing and weakly disjoint operators. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/weakly-disjoint-operators/FORMALIZATION.md).
+
+## Li–Liao on mixing perturbations of the identity by weighted shifts
+
+The Lean module [`MixingShiftPerturbations.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/MixingShiftPerturbations.lean) proves that the mixing operators are dense among the perturbations of the identity by bilateral weighted shifts with weights in c₀(ℤ). It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mixing-shift-perturbations/FORMALIZATION.md).
+
+## Lane–Morrison on isolated edges in proper rainbow saturation
+
+The Lean module [`LaneMorrisonIsolated.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/LaneMorrisonIsolated.lean) proves the negative answer to Question 5.7 of Lane and Morrison and the sharp extension theorem for proper rainbow saturation. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/lane-morrison-isolated/FORMALIZATION.md).
+
 ## Shapiro’s question on the disc algebra and homeomorphisms of the circle
 
-The Lean module [`DiscAlgebraHomeomorphisms.lean`](../lean/Conjectures/DiscAlgebraHomeomorphisms.lean) disproves Shapiro’s conjecture in Problem 8.12. The sufficiency half of the characterisation assumes Stoïlow’s published factorisation theorem. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/disc-algebra-homeomorphisms/FORMALIZATION.md).
+The Lean module [`DiscAlgebraHomeomorphisms.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/DiscAlgebraHomeomorphisms.lean) disproves Shapiro’s conjecture in Problem 8.12. The sufficiency half of the characterisation assumes Stoïlow’s published factorisation theorem. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/disc-algebra-homeomorphisms/FORMALIZATION.md).
 
 ## The separable derangement limit
 

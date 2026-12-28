@@ -2800,4 +2800,8 @@ import Conjectures.GridWeakLefschetz
 import Conjectures.KrooNonsymmetricBodies
 import Conjectures.ThinPartitionsOnOmega
 import Conjectures.OneIntersectionCocliques
+import Conjectures.RothbergerPropertySorgenfrey
+import Conjectures.WeaklyDisjointOperators
+import Conjectures.MixingShiftPerturbations
+import Conjectures.LaneMorrisonIsolated
 import Conjectures.DiscAlgebraHomeomorphisms
