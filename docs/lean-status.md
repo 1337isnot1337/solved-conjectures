@@ -534,7 +534,27 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 | Harary’s edge reconstruction conjecture (partial) | Partial | `EdgeReconstructionMinDegree.layers_after_stripping` proves parts 1–3 of the written result for a hypothetical pair of nonisomorphic graphs with the same edge deck and at least four edges, after stripping isolated vertices: both graphs have the same minimum degree $`d`$, no two degree-$`d`$ vertices are adjacent, and two adjacent vertices of remaining degree $`d`$ force the induced four-vertex path with the stated external neighbourhoods (`four_path`). The Laplacian eigenvalue conditions and the five-position cancellation are not formalized. [Scope](../results/edge-reconstruction/FORMALIZATION.md) |
 | Zhu’s vertex coloring game questions | Complete | Palette reversal on connected graphs for all 6 ≤ k < L. The vertex count and optional searches lie outside the statement. [Details](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/lean-status-receipts-20261226.md#receipt-38) |
 | Chae–Lee’s dense sumset conjecture | Partial | `ChaeLeeThreefoldSumsets.chaeLee_conjecture_5_1_false` disproves [Conjecture 5.1](../results/chae-lee-threefold-sumsets/) through binary vector spaces and odd summand counts. Other groups and even counts are not covered. [Scope](../results/chae-lee-threefold-sumsets/FORMALIZATION.md) |
-| Dvořák–Wood on blowups for touching graphs of balls | Complete | [Scope](../results/ball-touching-graph-blowups/FORMALIZATION.md) |
+| Huang–Kitaev–Pyatkin’s de Bruijn graph question | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simplified-de-bruijn/FORMALIZATION.md) |
+| Lehner’s problem on universal graphs for classes with few balls | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/small-class-universal/FORMALIZATION.md) |
+| Krill’s problem on minors and the κ-Erdős–Pósa property | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/krill-minor-class-erdos-posa/FORMALIZATION.md) |
+| Balachandran and coauthors on intersecting families with distinct set sizes | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/distinct-size-fractional-families/FORMALIZATION.md) |
+| Partitions of polynomial J-sets | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polynomial-j-sets/FORMALIZATION.md) |
+| Ramani’s optimal cost problem for graph-constrained port arrays | Partial | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ramani-port-cost/FORMALIZATION.md) |
+| Griffiths’s question on consecutive restricted sumsets | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/griffiths-restricted-sums/FORMALIZATION.md) |
+| Campbell’s question on primitives of univalent functions | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/campbell-primitive-univalent/FORMALIZATION.md) |
+| Fremlin’s question on permutation-invariant lower densities | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/permutation-invariant-lower-density/FORMALIZATION.md) |
+| Four strictly different conclusions of the central sets theorem | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/central-sets-strict-hierarchy/FORMALIZATION.md) |
+| Prescribed differences of J-sets | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/j-sets-prescribed-differences/FORMALIZATION.md) |
+| Füredi, Riet and Tyomkyn on packings of even paths | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/even-path-packings/FORMALIZATION.md) |
+| Alon’s question on eliminating cycles in the torus | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-torus-spine/FORMALIZATION.md) |
+| King–Van Magnan–Palmer on 1-cross intersecting set pair systems | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-cross-set-pairs/FORMALIZATION.md) |
+| Hendrey–Wood on optimal tree-decompositions for maximum degree four | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/optimal-tree-decompositions-degree-four/FORMALIZATION.md) |
+| Fremlin’s question on the range of a positive operator | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/positive-operator-range-not-order-closed/FORMALIZATION.md) |
+| Pilipczuk on weak diameter colorings of bounded treewidth graphs | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/treewidth-weak-diameter/FORMALIZATION.md) |
+| Erdős–Graham’s optimal power for harmonic overshoots | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-314-harmonic-overshoots/FORMALIZATION.md) |
+| Dvořák and coauthors on nearest-neighbour graphs in products | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/nearest-neighbour-product-structure/FORMALIZATION.md) |
+| Frankl–Pach’s shattered matchings in maximal intersecting families | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/shattered-matchings/FORMALIZATION.md) |
+| Dvořák–Wood on blowups for touching graphs of balls | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ball-touching-graph-blowups/FORMALIZATION.md) |
 | Guo–Kang–Zwaneveld on vertex-transitive Seymour orientations | Complete | [Scope](../results/transitive-spheres/FORMALIZATION.md) |
 | Hajnal’s singular ordinal threshold | Partial | Theorems 1 and 2. Independence is not formalized. [Scope](../results/hajnal-singular-cardinal-threshold/FORMALIZATION.md) |
 | Bollobás–Erdős on a fixed irrational parameter | Complete | [Scope](../results/bollobas-erdos-fixed-irrational/FORMALIZATION.md) |
@@ -552,6 +572,10 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 | Best–Marbach–Stones–Wanless on small covers of Latin squares | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/best-marbach-stones-wanless/FORMALIZATION.md) |
 | Hà–Stokes–Zanello’s shifted-sum conjecture | Partial | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hsz-shifted-sums/FORMALIZATION.md) |
 | Sivaraman’s question on coloring square-complementary graphs | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/squco-chromatic-number/FORMALIZATION.md) |
+| Alon–Erdős–Holzman–Krivelevich clique saturation conjecture | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-erdos-holzman-krivelevich/FORMALIZATION.md) |
+| Ruzsa’s exponent gap for higher sumsets | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ruzsa-higher-sumsets/FORMALIZATION.md) |
+| Petrov’s question on distinct pair and triple sums | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/petrov-pair-triple-sums/FORMALIZATION.md) |
+| Hindman–Leader–Strauss on finite sums and image maximality | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-leader-strauss-consecutive-triples/FORMALIZATION.md) |
 | Abdi–Schwarcz test for ideal clutters | Complete | [Scope](../results/abdi-schwarcz-mfmc-test/FORMALIZATION.md) |
 | Kothari–Vempala–Wein–Xu’s coloring conjecture | Complete | [Scope](../results/kvwx-colorability/FORMALIZATION.md) |
 | Nguyen’s splitting question for induced paths | Complete | [Scope](../results/nguyen-splitting/FORMALIZATION.md) |

@@ -1,5 +1,193 @@
 # History
 
+## 28 December 2026 — Lean proof on touching graphs of balls
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the blowup theorem for touching graphs of balls](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ball-touching-graph-blowups/FORMALIZATION.md) in every dimension at least two.
+
+## 28 December 2026 — Lean proof on shattered matchings
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the bounds for shattered matchings in maximal intersecting families](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/shattered-matchings/FORMALIZATION.md) and the results of both notes.
+
+## 28 December 2026 — Lean proof on nearest-neighbour graphs in products
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the negative answers to Conjecture 28 and Open Problem 29](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/nearest-neighbour-product-structure/FORMALIZATION.md) in dimension three and higher.
+
+## 28 December 2026 — Lean proof on harmonic overshoots
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the power bound conjectured by Erdős and Graham](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-314-harmonic-overshoots/FORMALIZATION.md), its logarithmic strengthening and the subspace estimate behind them. The formalization also proves the transcendence of e.
+
+## 28 December 2026 — Lean proof on weak diameter colorings
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the quadratic weak diameter bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/treewidth-weak-diameter/FORMALIZATION.md) for graphs of bounded treewidth, with the versions for dominated bags and weighted graphs.
+
+## 28 December 2026 — Lean proof on the range of a positive operator
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the negative answer to Problem 375Z](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/positive-operator-range-not-order-closed/FORMALIZATION.md) for the regular open algebra of the line, with Fremlin’s definition of the function space.
+
+## 28 December 2026 — Lean proof on optimal tree-decompositions
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the theorem for maximum degree four](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/optimal-tree-decompositions-degree-four/FORMALIZATION.md). The proof defines tree-decompositions and treewidth and shows that the complete graph on five vertices forces the bound of four.
+
+## 28 December 2026 — Lean proof on 1-cross intersecting set pair systems
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the bound with growth rate below e](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-cross-set-pairs/FORMALIZATION.md), including the existence of the limit.
+
+## 28 December 2026 — Lean proof on eliminating cycles in the torus
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the logarithmic lower bound for vertex spines and the exact order](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-torus-spine/FORMALIZATION.md), with Alon’s upper bound for every side.
+
+## 28 December 2026 — Lean proof on packings of even paths
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the counterexamples for k ≥ 6 and the conjecture for k ≤ 4](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/even-path-packings/FORMALIZATION.md), including the case k = 1.
+
+## 27 December 2026 — Holleben’s questions on skeleta of simplicial complexes
+
+Claude and Cinna Davis answer [Questions 8.1, 8.3 and 8.4 of Holleben](https://arxiv.org/pdf/2404.12471#page=20) on [skeleta of simplicial complexes](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/holleben-skeleton-questions/README.md). Two answers are positive, for all bipartite graphs and for all pure quasi-forests. The third is negative, and the join of the boundaries of two tetrahedra is a counterexample. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/holleben-skeleton-questions/PROOF.md) treats the three questions separately.
+
+## 28 December 2026 — Lean proof on prescribed differences of J-sets
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the realization theorems and the idempotent criterion](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/j-sets-prescribed-differences/FORMALIZATION.md), including a J-set that is not combinatorially rich.
+
+## 27 December 2026 — Favacchio–Migliore on grids and the weak Lefschetz property
+
+Claude and Cinna Davis prove [Conjecture 8.1 of Favacchio and Migliore](https://arxiv.org/pdf/2406.09571#page=13). The $`d`$-th powers of the linear forms dual to an [$`a\times b`$ grid](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/grid-weak-lefschetz/README.md) with $`b>a\ge2`$ and $`d\ge a`$ define an algebra that fails the weak Lefschetz property. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/grid-weak-lefschetz/PROOF.md) compares the value of the Hilbert function forced by the property with an upper bound from the quadric.
+
+## 28 December 2026 — Lean proof on the conclusions of the central sets theorem
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the strict hierarchy of the four conclusions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/central-sets-strict-hierarchy/FORMALIZATION.md) on the positive integers and the integers, in linear and polynomial versions.
+
+## 27 December 2026 — Chow and Yu on missing-digit measures in independent bases
+
+OpenAI Codex and Cinna Davis prove the extension proposed in [Chow and Yu, §1.4.1](https://arxiv.org/pdf/2610.28839v2#page=5) and answer their questions about monotonicity and fluctuations in §§1.4.3 and 1.4.4. The [estimates](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/chow-yu-independent-bases/PROOF.md) apply even when the two independent bases have the same prime divisors. For example, with independent digits 0 and 17 in base 18, one can [count close returns to integers at odd powers of 12](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/chow-yu-independent-bases/README.md).
+
+## 28 December 2026 — Lean proof on permutation-invariant lower densities
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the negative answer to Fremlin’s Problem 346Z(b)](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/permutation-invariant-lower-density/FORMALIZATION.md) for all infinite products, before and after completion.
+
+## 27 December 2026 — Unique unions in circuit systems of matroids
+
+Claude and Cinna Davis prove [Conjectures 7.4 and 7.5 of Dochtermann, Huang, Mawhinney, Oh and Xu](https://arxiv.org/pdf/2609.13361#page=22). In a [circuit system of a matroid](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/circuit-systems-unique-union/README.md) every circuit is the unique union of exactly one subfamily. If the unique union of the whole system is a circuit, then the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/circuit-systems-unique-union/PROOF.md) shows that the system comes from the vertices of a graph.
+
+## 28 December 2026 — Lean proof on primitives of univalent functions
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the negative answer to Campbell’s question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/campbell-primitive-univalent/FORMALIZATION.md), also for functions without zeros and for the class $`S`$.
+
+## 27 December 2026 — Closeness in coarse structures
+
+Claude and Cinna Davis [show](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/closeness-coarse-structures/README.md) that the usual metric structure on the natural numbers is not determined by its close pairs of sets. This answers [two problems of Banakh and Protasov](https://arxiv.org/pdf/2004.01979v5#page=7) in ZFC. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/closeness-coarse-structures/PROOF.md) uses an ultrafilter from a minimal subsystem of the shift.
+
+## 27 December 2026 — Large coarse structures
+
+Claude and Cinna Davis [show](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/large-coarse-structures/README.md) that there are $`2^{\mathfrak c}`$ pairwise non-asymorphic large finitary coarse structures on the natural numbers. [Banakh](https://arxiv.org/abs/2002.08800v7) had asked whether there are infinitely many or continuum many. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/large-coarse-structures/PROOF.md) builds a monoid of injections along the distributivity number and computes its orbits on ultrafilters.
+
+## 28 December 2026 — Lean proof on consecutive restricted sumsets
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the counterexample and its range extension](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/griffiths-restricted-sums/FORMALIZATION.md) for Griffiths’s question, with a binomial local limit theorem in place of the Fourier argument.
+
+## 27 December 2026 — Uniqueness threshold and invariant spanning trees
+
+Claude and Cinna Davis answer [Question 11.31 of Lyons and Peres](https://rdlyons.pages.iu.edu/prbtree/book_pb.pdf). For Cayley graphs with p_u < 1 there is no implication between having several infinite clusters at p_u and having no invariant random spanning tree. One new graph has [several infinite clusters almost surely at p_u and an invariant random spanning tree](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/uniqueness-threshold-invariant-spanning-trees/PROOF.md). The other direction fails by the [counterexample to the Benjamini–Schramm conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/benjamini-schramm-minimal-spanning-forests/PROOF.md).
+
+## 27 December 2026 — One end in the wired minimal spanning forest
+
+Claude and Cinna Davis answer [Question 6.5 of Lyons, Peres and Schramm](https://arxiv.org/abs/math/0412263), which is Question 11.13 in the [book of Lyons and Peres](https://rdlyons.pages.iu.edu/prbtree/book_pb.pdf). On every connected, locally finite, nonamenable quasi-transitive graph, [every tree of the wired minimal spanning forest almost surely has one end](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/wired-minimal-spanning-forest-ends/PROOF.md). The proof uses the exponential decay theorem of [Hermon and Hutchcroft](https://arxiv.org/abs/1904.10448).
+
+## 27 December 2026 — Partial Lean proof on the cost of port arrays
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the exact formulas and the four-row criterion](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ramani-port-cost/FORMALIZATION.md) for Ramani’s cost problem. The statements for large row counts of arbitrary graphs assume a published decomposition theorem.
+
+## 27 December 2026 — Leray numbers of complexes with tolerance one
+
+Claude and Cinna Davis prove [the case t = 1 of a conjecture of Kim and Lew](https://arxiv.org/pdf/2109.03030v1#page=3) and answer [Question 6.2 of Selvaraja](https://arxiv.org/pdf/2611.14384v1#page=20). If a simplicial complex is $`d`$-Leray, then the sets that become faces after deleting at most one element [form a (⌊(d+3)²/4⌋−1)-Leray complex](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tolerance-one-leray/PROOF.md). The bound is best possible. [Two cases of the collapsibility version](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tolerance-one-leray/COLLAPSE.md) are proved as well.
+
+## 27 December 2026 — Lean proof on partitions of polynomial J-sets
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the two-coloring and the splitting theorems](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polynomial-j-sets/FORMALIZATION.md), including the polynomial van der Waerden theorem along finite sums that they use.
+
+## 27 December 2026 — Threefold mixing in minimal systems with uniformly positive entropy
+
+Claude and Cinna Davis [construct](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/upe-higher-mixing/README.md) minimal systems with uniformly positive entropy that are not mixing for three sets. This answers [Problem 7.4](https://arxiv.org/abs/2611.24665) of Zhang and Zhou, who had shown that such systems are mixing for two sets. The construction works for every order $`k`$ and also gives minimal systems with uniformly positive entropy of order $`k`$ and not of order $`k+1`$.
+
+## 27 December 2026 — Minimal actions with uniformly positive mean dimension
+
+Claude and Cinna Davis [construct](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/minimal-upmd/README.md) a minimal action with uniformly positive mean dimension for every countably infinite amenable group. This answers [Question 4.48](https://arxiv.org/abs/2401.10012) in the survey of García-Ramos and Li. Minimal systems with the weaker property that every non-trivial factor has positive mean dimension were known.
+
+## 27 December 2026 — Independent pairs in minimal systems
+
+Claude and Cinna Davis [construct](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/independent-pairs-minimal/README.md) minimal systems with points that are independent in pairs and not independent together. This answers [Question 4.38](https://arxiv.org/abs/2401.10012) in the survey of García-Ramos and Li for IT-tuples, IE-tuples and IN-tuples.
+
+## 27 December 2026 — Lean proof on intersecting families with distinct set sizes
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [both theorems](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/distinct-size-fractional-families/FORMALIZATION.md), including the exact order of the largest family.
+
+## 27 December 2026 — Cycle index and Parker vectors of generalised wreath products
+
+Claude and Cinna Davis [count the orbits on $`n`$-tuples and calculate the cycle index](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/wreath-cycle-index/README.md) of a generalised wreath product over an arbitrary finite partially ordered set. This is the main problem posed by [Cameron, Gewurz and Merola](https://doi.org/10.1016/j.disc.2006.11.054) in 2008. The [answer](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/wreath-cycle-index/PROOF.md) is a finite sum over order-preserving maps into a partition lattice. A related [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/parker-vectors-wreath/PROOF.md) answers [Problem 28 on Peter Cameron's page](https://cameroncounts.github.io/web/problems/oldprob_sta.html): the Parker vector does not depend on the partial order if the factors have pairwise coprime orders. The case of two factors was known from the 1998 thesis of Gewurz. OpenAI Codex sessions reviewed the proofs, and one of them contributed the argument for oligomorphic groups and the general formula for Parker vectors.
+
+## 27 December 2026 — Lean proof on minors and the κ-Erdős–Pósa property
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the answer to Krill’s Problem 1.20](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/krill-minor-class-erdos-posa/FORMALIZATION.md), including the part of Komjáth’s theorem that the construction uses.
+
+## 27 December 2026 — Nagel–Petrović on random monomial algebras
+
+Claude and Cinna Davis prove [Conjecture 3.9 of Nagel and Petrović](https://arxiv.org/pdf/2402.17618#page=10). [Random monomial algebras](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/random-monomial-lefschetz/README.md) with $`p=1/D^2`$ in at least three variables almost surely fail the weak Lefschetz property. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/random-monomial-lefschetz/PROOF.md) also answers their question on random level algebras. In three variables the Hilbert function is almost surely not unimodal, against another conjecture in the paper.
+
+## 27 December 2026 — Lean proof on universal graphs for classes with few balls
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [both theorems and the corollary](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/small-class-universal/FORMALIZATION.md) on Lehner’s problem, with an explicit matrix-group construction in place of the counting lemma for matchings.
+
+## 27 December 2026 — Thin partitions for permutation groups
+
+Claude and Cinna Davis [show](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/thin-partitions-on-omega/README.md) that ZFC, if consistent, does not prove the existence of an example asked for by [Banakh and Protasov](https://arxiv.org/pdf/2004.01979v5#page=16). It is a permutation group of cardinality $`\omega_1`$ on $`\omega`$ whose space is 2-thin but not a union of finitely many thin subsets. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/thin-partitions-on-omega/PROOF.md) combines Martin’s axiom with Kőnig’s edge colouring theorem.
+
+## 27 December 2026 — Thin subsets of groups
+
+Claude and Cinna Davis [answer](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/thin-subsets-aleph-one/README.md) a [question of Banakh and Protasov](https://arxiv.org/pdf/2004.01979v5#page=17). For every $`n\ge2`$ some group of cardinality $`\aleph_1`$ has an $`n`$-thin subset that cannot be partitioned into $`n`$ thin subsets. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/thin-subsets-aleph-one/PROOF.md) uses an HNN extension with $`\aleph_1`$ stable letters.
+
+## 27 December 2026 — Cellular coarse structures
+
+Claude and Cinna Davis [answer](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cellular-coarse-structures/README.md) [four questions of Banakh and Protasov](https://arxiv.org/pdf/2004.01979v5#page=6) on coarse structures on the natural numbers that are generated by equivalence relations. Two answers are theorems of ZFC and two are consistency results. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cellular-coarse-structures/PROOF.md) adds matchings between infinite sets along the levels of a base tree, so that finitely many of them never form a long chain.
+
+## 27 December 2026 — Suitable sets in topological groups
+
+Claude and Cinna Davis answer ten numbered problems on suitable sets from [Tkachenko's survey of 1997](http://topology.nipissingu.ca/tp/reprints/v22/tp22231.pdf). A suitable set is a discrete set that is closed together with the neutral element and generates a dense subgroup. There is a [linearly ordered group](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ordered-group-suitable-sets/README.md) without one, and an [ω-bounded group of cardinality 𝔠](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/omega-bounded-suitable-sets/README.md) with none in any power. [Extensions and countable unions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/suitable-set-extensions/README.md) do not preserve the property, but extensions by compact groups do. [Bohr topologies](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bohr-suitable-sets/README.md) need not have a suitable set. The same example shows that all groups of cardinality less than $`\mathfrak c`$ have one only under the continuum hypothesis. For [free groups on compact spaces](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/free-groups-suitable-sets/README.md) the answer is yes for Corson compact spaces, no for some scattered and some linearly ordered ones, and independent of ZFC for small cardinalities.
+
+## 27 December 2026 — Lean proof on word-representability of de Bruijn graphs
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [both theorems](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simplified-de-bruijn/FORMALIZATION.md), including the finite case for words of length three.
+
+## 27 December 2026 — Connected edge partitions
+
+Claude and Cinna Davis [disprove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/connected-edge-partitions/README.md) the [Jünger–Reinelt–Pulleyblank conjecture](https://arxiv.org/pdf/2612.40746v1#page=1) of 1985. For every $`s\ge53868`$ there is a 3-connected cubic graph with $`267s`$ edges that has no partition into connected subgraphs with $`s`$ edges. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/connected-edge-partitions/PROOF.md) turns such a partition into a nearly Hamiltonian subgraph of a cubic bipartite graph. The values $`5\le s<53868`$ stay open.
+
+## 27 December 2026 — Lean proof of the Hindman–Leader–Strauss answers
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Sonnet 5.6 to formalize [the sliding theorem and the two counterexamples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-leader-strauss-consecutive-triples/FORMALIZATION.md).
+
+## 27 December 2026 — Minimal spanning forests and uniqueness
+
+Claude and Cinna Davis disprove a conjecture of Benjamini and Schramm from 1998, [Conjecture 11.18 of Lyons and Peres](https://rdlyons.pages.iu.edu/prbtree/book_pb.pdf). There is a Cayley graph with p_u < 1 that has a [unique infinite cluster at p_u and a disconnected free minimal spanning forest](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/benjamini-schramm-minimal-spanning-forests/PROOF.md). Hutchcroft and Pan had [refuted the version with p_u = 1](https://arxiv.org/abs/2409.12283) and noted that the case p_u < 1 remained open.
+
+## 27 December 2026 — Lean proof on distinct pair and triple sums
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Sonnet 5.6 to formalize [the three written results](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/petrov-pair-triple-sums/FORMALIZATION.md).
+
+## 27 December 2026 — Lean proof of the sharp exponent for higher sumsets
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Sonnet 5.6 to formalize [the written theorems](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ruzsa-higher-sumsets/FORMALIZATION.md).
+
+## 27 December 2026 — Two problems on differentiable functions and perfect sets
+
+Claude and Cinna Davis answer Problems 6.3 and 6.5 in the [survey](https://arxiv.org/abs/1806.10994) of Ciesielski and Seoane-Sepúlveda. Every differentiable function [agrees with a C² function](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ulam-zahorski-d1-d2/README.md) on a perfect set, which settles the last case of the Ulam–Zahorski interpolation problem. A compact set with at least two points [has no differentiable map onto its square](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/compact-perfect-set-square/README.md).
+
+## 27 December 2026 — Kroó’s problems on homogeneous polynomials
+
+Claude and Cinna Davis answer Problems 2 to 9 in the [survey](https://drna.padovauniversitypress.it/system/files/papers/KrooSurvey2023.pdf) of A. Kroó on sums of two homogeneous polynomials of consecutive degrees. The results are the [rate 1/n](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kroo-rate-smooth-bodies/README.md) on smooth symmetric convex bodies, a [logarithmic lower bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kroo-lower-bound-corners/README.md) for symmetric convex bodies with corners, the answers for [bodies without symmetry](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kroo-nonsymmetric-bodies/README.md), the [exceptional set](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kroo-l-alpha-spheres/README.md) for irrational exponents and a [counterexample](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kroo-nonconvex-polytopes/README.md) for polytopes that are not convex. Problem 1 was solved by [M. J. Colbrook](https://arxiv.org/abs/2610.38877) in October 2026.
+
+## 27 December 2026 — Lean proof of the Alon–Erdős–Holzman–Krivelevich saturation conjecture
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Sonnet 5.6 to formalize [the conjecture and the uniform bounds](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-erdos-holzman-krivelevich/FORMALIZATION.md).
+
 ## 27 December 2026 — Inverses of cliques in Cayley graphs
 
 Claude and Cinna Davis [answer](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/inverse-cliques/README.md) [Problem 20 on Peter Cameron's page](https://cameroncounts.github.io/web/problems/oldprob_sta.html) in the negative. A primitive group with a regular subgroup $`H`$ can have an invariant graph with a clique $`A`$ and an independent set $`B`$ such that $`|A|\cdot|B|=|H|`$ and $`A^{-1}`$ is not a clique. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/inverse-cliques/PROOF.md) gives examples on $`n\times n`$ grids for every even $`n\ge4`$ and on the $`2\times2`$ matrices over $`\mathbb F_q`$ for every $`q=2^k\ge4`$. The [related question on synchronizing and separating groups](https://arxiv.org/pdf/1811.12671#page=12) is not answered.
@@ -7,10 +195,6 @@ Claude and Cinna Davis [answer](https://github.com/1337isnot1337/solved-conjectu
 ## 27 December 2026 — Kernels of subdivisions do not detect paradoxical reference graphs
 
 Claude and Cinna Davis [disprove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/beringer-conjecture-b/README.md) Conjecture B of [Timo Beringer's dissertation](https://edoc.ub.uni-muenchen.de/35655/), which [Qianli Zeng](https://arxiv.org/abs/2612.14981) repeated as an open question. Zeng's countable digraph without directed cycles carries a system of Boolean equations with no solution, but every subdigraph of every subdivision of it has a kernel. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/beringer-conjecture-b/PROOF.md) extends partial solutions along a tree and uses an ultrafilter at the first ordinal where this could fail.
-
-## 28 December 2026 — Lean proof on touching graphs of balls
-
-New Lean modules prove [the blowup theorem for touching graphs of balls](results/ball-touching-graph-blowups/FORMALIZATION.md) in every dimension at least two.
 
 ## 27 December 2026 — Types forcing unimodality for pure O-sequences and level algebras
 

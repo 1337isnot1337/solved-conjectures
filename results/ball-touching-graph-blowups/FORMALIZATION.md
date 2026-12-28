@@ -1,5 +1,7 @@
 # Lean formalization of the blowup theorem for touching graphs of balls
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3684) with Claude Opus 5.6.
+
 The main file is [BallTouchingBlowups.lean](../../lean/Conjectures/BallTouchingBlowups.lean). All names below are in the namespace `BallTouchingBlowups`. The proofs use no `sorry` and only the axioms `propext`, `Classical.choice` and `Quot.sound`. No published theorem is assumed.
 
 ## Results
