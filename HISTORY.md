@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Inverses of cliques in Cayley graphs
+
+Claude and Cinna Davis [answer](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/inverse-cliques/README.md) [Problem 20 on Peter Cameron's page](https://cameroncounts.github.io/web/problems/oldprob_sta.html) in the negative. A primitive group with a regular subgroup $`H`$ can have an invariant graph with a clique $`A`$ and an independent set $`B`$ such that $`|A|\cdot|B|=|H|`$ and $`A^{-1}`$ is not a clique. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/inverse-cliques/PROOF.md) gives examples on $`n\times n`$ grids for every even $`n\ge4`$ and on the $`2\times2`$ matrices over $`\mathbb F_q`$ for every $`q=2^k\ge4`$. The [related question on synchronizing and separating groups](https://arxiv.org/pdf/1811.12671#page=12) is not answered.
+
 ## 27 December 2026 — Kernels of subdivisions do not detect paradoxical reference graphs
 
 Claude and Cinna Davis [disprove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/beringer-conjecture-b/README.md) Conjecture B of [Timo Beringer's dissertation](https://edoc.ub.uni-muenchen.de/35655/), which [Qianli Zeng](https://arxiv.org/abs/2612.14981) repeated as an open question. Zeng's countable digraph without directed cycles carries a system of Boolean equations with no solution, but every subdigraph of every subdivision of it has a kernel. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/beringer-conjecture-b/PROOF.md) extends partial solutions along a tree and uses an ultrafilter at the first ordinal where this could fail.

@@ -504,6 +504,12 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Cameron’s question on groups containing all abelian groups of order p^m](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/abelian-minimum-covers/README.md) | The smallest abelian group containing all abelian groups of order $`2^m`$ is smallest among all groups exactly when $`m\in\{1,2,3,5\}`$. So the statement in [Subproblem 2 of Problem 26 on Cameron's page](https://cameroncounts.github.io/web/problems/oldprob_sta.html) is false in general. It is true for primes $`p\gt m`$ and for odd $`p`$ with $`m\le5`$. Odd $`p\le m`$ with $`m\ge6`$ is not settled. The more general Question 7.2 on sets of abelian $`p`$-groups was [answered earlier by others](https://github.com/yachi/lean-playground/commit/7f8fe60817bbf468b6f15fbadc0479735148366a). | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/abelian-minimum-covers/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/abelian-minimum-covers/REVIEW.md) · [Exact checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/abelian-minimum-covers/check_exact.py) |
 
+## Cayley graphs of primitive groups
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Cameron’s question on inverses of cliques in Cayley graphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/inverse-cliques/README.md) | Counterexamples to the statement in [Problem 20 on Cameron's page](https://cameroncounts.github.io/web/problems/oldprob_sta.html), on $`n\times n`$ grids for every even $`n\ge4`$ and on $`2\times2`$ matrices over $`\mathbb F_q`$ for every $`q=2^k\ge4`$. The question whether [synchronizing and separating agree](https://arxiv.org/pdf/1811.12671#page=12) for groups with a regular subgroup is not answered. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/inverse-cliques/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/inverse-cliques/REVIEW.md) · [Exact checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/inverse-cliques/check_exact.py) |
+
 ## Countable colorings and strong valency
 
 | Result | Scope | Lean status | Evidence |
