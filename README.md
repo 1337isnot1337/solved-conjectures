@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 629 ranked results:** ✅ 359 verified · 🟡🟢 78 partial · ⬜ 192 none
+**Lean proofs of the 629 ranked results:** ✅ 360 verified · 🟡🟢 78 partial · ⬜ 191 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -95,7 +95,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **101.** [Erdős–Reddy’s reciprocal approximation problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-reddy-reciprocal-approximation/README.md) | ✅ | **391.** [Kotrbčík et al.’s double-torus coloring question](results/grunbaum-even-double-torus/) | 🟡 |
 | **102.** [Erdős–Graham’s optimal power for harmonic overshoots](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-314-harmonic-overshoots/README.md) | ✅ | **392.** [Nathanson’s linear-form Sidon systems conjecture](results/nathanson-sidon-systems/) | ✅ |
 | **103.** [Erdős–Révész on the largest visit class](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-local-time-histogram/README.md) | ⬜ | **393.** [Alladi–Erdős–Hoggatt on unique partitions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alladi-erdos-hoggatt-additive-partitions/README.md) | ✅ |
-| **104.** [Fox–Wigderson on the order and the values of removal thresholds](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fox-wigderson-removal-thresholds/README.md) | ⬜ | **394.** [Splitting combinatorially rich and PP-rich sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/splitting-rich-sets/README.md) | ⬜ |
+| **104.** [Fox–Wigderson on the order and the values of removal thresholds](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fox-wigderson-removal-thresholds/README.md) | ⬜ | **394.** [Splitting combinatorially rich and PP-rich sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/splitting-rich-sets/README.md) | ✅ |
 | **105.** [Gishboliner–Jin–Sudakov on the values of polynomial removal thresholds](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polynomial-removal-thresholds-dense/README.md) | ⬜ | **395.** [Hajnal’s singular ordinal threshold](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hajnal-singular-cardinal-threshold/README.md) | 🟡 |
 | **106.** [Duke–Erdős–Rödl’s strong six-cycle problem](results/erdos-584-strong-c6/) | ✅ | **396.** [Fremlin’s question on Rothberger’s property and the Sorgenfrey line](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rothberger-property-sorgenfrey/README.md) | 🟡 |
 | **107.** [Alon’s question on eliminating cycles in the torus](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-torus-spine/README.md) | ✅ | **397.** [Gutev’s question on weak selections](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/weak-selections-metrizable/README.md) | ⬜ |

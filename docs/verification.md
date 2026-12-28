@@ -5760,6 +5760,10 @@ The Lean module [`RubelLightOpenCriterion.lean`](https://github.com/1337isnot133
 
 The Lean module [`KleeTricotFlats.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/KleeTricotFlats.lean) proves that the “at most” version of the conjecture of Klee and Tricot holds for a positive order bound $`s`$ exactly when $`s=1`$ or the continuous dual has dimension at most $`s`$. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/klee-tricot-flats/FORMALIZATION.md).
 
+## Splitting combinatorially rich and PP-rich sets
+
+The Lean module [`SplittingRichSets.lean`](../lean/Conjectures/SplittingRichSets.lean) proves the theorems on disjoint and almost disjoint families of combinatorially rich and PP-rich sets, which answer Questions 3.3, 5.8 and 5.9 of Zhang. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/splitting-rich-sets/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

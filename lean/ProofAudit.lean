@@ -19223,7 +19223,25 @@ run_cmd do
     `KleeTricotFlats.hasOrderAtMost_iff_frontier,
     `KleeTricotFlats.triangular_mem_lineFreeDims,
     `KleeTricotFlats.isGreatest_lineFreeDims_one,
-    `KleeTricotFlats.codim_of_containsTranslate_disc_piece]
+    `KleeTricotFlats.codim_of_containsTranslate_disc_piece,
+    `SplittingRichSets.cr_disjoint_families,
+    `SplittingRichSets.cr_almost_disjoint_families,
+    `SplittingRichSets.thickNumber_eq_mk,
+    `SplittingRichSets.thickNumber_lt_iff,
+    `SplittingRichSets.cr_max_eq_min,
+    `SplittingRichSets.cr_optimal_values,
+    `SplittingRichSets.cr_common_row_bounds,
+    `SplittingRichSets.cr_no_common_row_bound,
+    `SplittingRichSets.cr_partition,
+    `SplittingRichSets.cr_finite_case,
+    `SplittingRichSets.question_3_3_cancellative,
+    `SplittingRichSets.question_3_3_of_eq,
+    `SplittingRichSets.question_3_3_counterexample,
+    `SplittingRichSets.question_3_3_fails,
+    `SplittingRichSets.question_5_8,
+    `SplittingRichSets.question_5_9,
+    `SplittingRichSets.pprich_iff_exists_mem,
+    `SplittingRichSets.isDifferenceRing_pnat]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

@@ -31,7 +31,7 @@ Zhang's [earlier work on large subsets](https://doi.org/10.1017/jsl.2023.102) an
 | `PROOF.md` | `3858d0bc7d4fef61ed52a04b52a0dc85b650c439ce4aa6eb04aa18f718da024c` |
 | `POLYNOMIALS.md` | `cf1e0e07fdae54f262703bcd2400c394f11888e0a59b527ca70046a42994a643` |
 
-Two independent Codex readers checked the original proofs of all three answers, including the assumptions and the cited finite pattern result. Both also checked the optimum (3) and the examples in Sections 6–7 on SHA-256 `4e870393ed8c873f68c0d5e814cf204bb393116ba1a1d69be9a715d466c3023f`. The only subsequent change to that file moved the line separator in (3) to the start of the following source line. The two versions agree byte for byte after whitespace removal. The PP proof is unchanged. These are static internal readings. Neither paper has a Lean proof or an external referee report.
+Two independent Codex readers checked the original proofs of all three answers, including the assumptions and the cited finite pattern result. Both also checked the optimum (3) and the examples in Sections 6–7 on SHA-256 `4e870393ed8c873f68c0d5e814cf204bb393116ba1a1d69be9a715d466c3023f`. The only subsequent change to that file moved the line separator in (3) to the start of the following source line. The two versions agree byte for byte after whitespace removal. The PP proof is unchanged. These are static internal readings. Neither paper has an external referee report. A [Lean proof](FORMALIZATION.md) of both was added later.
 
 ## Literature and repository search
 

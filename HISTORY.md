@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on splitting rich sets
+
+New Lean modules prove the [splitting theorems for combinatorially rich and PP-rich sets](results/splitting-rich-sets/FORMALIZATION.md). They answer Questions 3.3, 5.8 and 5.9 of Zhang.
+
 ## 28 December 2026 — Lean proof on flats in convex tilings
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3753) with Claude Opus 5.6. The proof classifies the [inferred “at most” version](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/klee-tricot-flats/FORMALIZATION.md) of the Klee–Tricot conjecture and treats the printed inequality separately.
