@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 561 ranked results:** ✅ 276 verified · 🟡🟢 72 partial · ⬜ 213 none
+**Lean proofs of the 561 ranked results:** ✅ 277 verified · 🟡🟢 72 partial · ⬜ 212 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -58,7 +58,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **64.** [Erdős on stretched exponential frequencies](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-stretched-exponential-frequencies/README.md) | ⬜ | **320.** [Matijasevick’s odd-target conjecture](results/erdos-361/) | ✅ |
 | **65.** [Mendès France on uniform distribution in Pisot Cantor sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mendes-france-pisot-cantor/README.md) | ⬜ | **321.** [Bétermin’s FCC/BCC cold-spot conjecture](results/betermin-fcc-bcc-cold-spots/) | ✅ |
 | **66.** [Perron root of permanental compounds](results/perron-root-permanental-compounds/) | ✅ | **322.** [Blanco–Criado–Santos on cosimple zonotope containment](results/cosimple-zonotope-containment/) | ✅ |
-| **67.** [The Stanley–Iarrobino property in codimension four](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gorenstein-four-si/README.md) | ⬜ | **323.** [Nguyen–Scott–Seymour on cyclic triangles on both sides of a vertex](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-triangles-both-sides/README.md) | ⬜ |
+| **67.** [The Stanley–Iarrobino property in codimension four](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gorenstein-four-si/README.md) | ⬜ | **323.** [Nguyen–Scott–Seymour on cyclic triangles on both sides of a vertex](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-triangles-both-sides/README.md) | ✅ |
 | **68.** [Erdős’s one-third pinned-distance conjecture](results/erdos-general-position-pinned-distances/) | ✅ | **324.** [Ramani’s optimal cost problem for graph-constrained port arrays](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ramani-port-cost/README.md) | ⬜ |
 | **69.** [Kulesza’s question on metric completions and dimension](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/metric-completions-ind/README.md) | ⬜ | **325.** [Sivaraman’s question on coloring square-complementary graphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/squco-chromatic-number/README.md) | ⬜ |
 | **70.** [Fremlin’s question on liftings that respect coordinates](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/liftings-respect-coordinates/README.md) | ⬜ | **326.** [Kotrbčík et al.’s double-torus coloring question](results/grunbaum-even-double-torus/) | 🟡 |

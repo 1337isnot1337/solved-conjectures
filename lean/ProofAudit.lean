@@ -18394,7 +18394,15 @@ run_cmd do
     `FractionalErdosHajnal.moharWuConjecture_three,
     `FractionalErdosHajnal.not_isBipartite_of_keepsFracChromatic,
     `FractionalErdosHajnal.keepsFracChromatic_iff_not_isBipartite,
-    `FractionalErdosHajnal.not_moharWu_at]
+    `FractionalErdosHajnal.not_moharWu_at,
+    `TournamentTrianglesBothSides.three_colorable,
+    `TournamentTrianglesBothSides.exists_vertex_both_sides,
+    `TournamentTrianglesBothSides.isLeast_four,
+    `TournamentTrianglesBothSides.lemma1,
+    `TournamentTrianglesBothSides.lemma2,
+    `TournamentTrianglesBothSides.lemma3_subset,
+    `TournamentTrianglesBothSides.example_chi,
+    `TournamentTrianglesBothSides.example_no_vertex]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

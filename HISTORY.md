@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lean proof for cyclic triangles on both sides of a vertex
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Sonnet 5.6 to formalize the [threshold theorem and the eight-vertex example](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-triangles-both-sides/FORMALIZATION.md).
+
 ## 27 December 2026 — Yang’s depth conjecture for reciprocal sums
 
 OpenAI Codex and Cinna Davis [disprove the joint assertion](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/yang-kappa-depth/README.md) in the third family. Their [sequence](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/yang-kappa-depth/PROOF.md) has a larger reciprocal sum than the greedy sequence, yet every positive iterate of the proposed operation loses. A [supplement](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/yang-kappa-depth/LITERAL.md) treats the printed formula separately.
