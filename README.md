@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 628 ranked results:** ✅ 383 verified · 🟡🟢 83 partial · ⬜ 162 none
+**Lean proofs of the 628 ranked results:** ✅ 384 verified · 🟡🟢 83 partial · ⬜ 161 none
 ## Results
 
 The table counts results. A single entry can address several questions or strengthen an earlier answer. The symbols describe Lean coverage of the listed result. See [proof credits](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/prior-art-audit-20261214/lean-credit.md), [second catalogue review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/second-catalogue-review-20261228.md) and [priority corrections](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/priority-20261228.md).
@@ -64,7 +64,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **68.** [Lyons–Peres on the uniqueness threshold and invariant spanning trees](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/uniqueness-threshold-invariant-spanning-trees/README.md) | ⬜ | **357.** [Roos–Seiringer's conjecture](results/roos-seiringer-kernel/) | 🟢 |
 | **69.** [Partitions of polynomial J-sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polynomial-j-sets/README.md) | ✅ | **358.** [Jeffries’s hypertournament conjecture](results/jeffries-hypertournaments/) | ✅ |
 | **70.** [Triangle-free correspondence packing conjecture](results/triangle-free-correspondence-packing/) | ✅ | **359.** [Plagne’s exact-order bound for additive bases](results/plagne-exact-order/) | 🟡 |
-| **71.** [Nguyen on fractional chromatic number and polynomial χ-boundedness](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fractional-chi-boundedness/README.md) | ⬜ | **360.** [Martins’s sharp counting question for minimal covering systems](results/erdos-1188-covering-systems/) | ✅ |
+| **71.** [Nguyen on fractional chromatic number and polynomial χ-boundedness](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fractional-chi-boundedness/README.md) | ✅ | **360.** [Martins’s sharp counting question for minimal covering systems](results/erdos-1188-covering-systems/) | ✅ |
 | **72.** [Unavoidable hypergraphs in the dense range](results/unavoidable-hypergraphs/) | ✅ | **361.** [Ge–Lê’s polynomial essential-component problem](results/ge-le-essential-components/) | 🟡 |
 | **73.** [Clique-free correspondence packing conjecture](results/clique-free-correspondence-packing/) | ✅ | **362.** [Feldheim–Feldheim’s weighted tail conjecture](results/feldheim-weighted-tail/) | ✅ |
 | **74.** [Erdős’s jump conjecture for 4-graphs](results/erdos-1075-uniformity-four/) | ✅ | **363.** [Hegarty’s conjecture on essential subsets in integer bases](results/hegarty-essential-subsets/) | ⬜ |

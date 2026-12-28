@@ -19458,7 +19458,19 @@ run_cmd do
     `UnexpectedParametersAcyclic.isUnexpected_classSum,
     `UnexpectedParametersAcyclic.natDegree_hPolynomial_subdivision,
     `UnexpectedParametersAcyclic.faceCount_subdivision_sub,
-    `UnexpectedParametersAcyclic.IsUnexpected.natDegree_le]
+    `UnexpectedParametersAcyclic.IsUnexpected.natDegree_le,
+    `FractionalChiBoundedness.theorem_1,
+    `FractionalChiBoundedness.corollary_2,
+    `FractionalChiBoundedness.exists_class_question1,
+    `FractionalChiBoundedness.not_question1,
+    `FractionalChiBoundedness.corollary_3,
+    `FractionalChiBoundedness.exists_class_question2,
+    `FractionalChiBoundedness.not_question2,
+    `FractionalChiBoundedness.not_question2_poly,
+    `FractionalChiBoundedness.exists_graph,
+    `FractionalChiBoundedness.exists_class_with_bounding_function,
+    `FractionalChiBoundedness.Theorem1Graph.le_chif,
+    `FractionalChiBoundedness.exists_prime_two_mul_three_mul]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
