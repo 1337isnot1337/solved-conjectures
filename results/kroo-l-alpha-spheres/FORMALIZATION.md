@@ -1,5 +1,7 @@
 # Lean formalization: homogeneous approximation on spheres with an irrational exponent
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3714) with Claude Opus 5.6.
+
 The theorem and all numbered statements of the [written proof](PROOF.md) are proved in Lean 4 with Mathlib, without assumed results. The proofs use only the axioms `propext`, `Classical.choice` and `Quot.sound`.
 
 ## Definitions
@@ -32,6 +34,8 @@ theorem commonZeros_lpSphere (d : ℕ) {α : ℝ} (hα : 0 < α) (hα1 : α < 1)
 | Lemma 2 | `log_norm_eval_le_poisson` | For every nonzero complex polynomial. It also states that the integrand is integrable. The inequality has the hypothesis that the polynomial is not zero at the point $`x+iy`$, because Lean defines the logarithm of 0 as 0. The theorem `norm_eval_le_exp_poisson` is the exponential form. It holds for every complex polynomial and every point with nonzero imaginary part. |
 | Proposition 3 | `mem_commonZeros_of_coord_eq_zero` | For $`0\lt\alpha\lt1`$. |
 | Kroó's description of the limits | `mem_limitClass_iff_of_isCompact` | For every compact set $`K`$: the limits are the continuous functions on $`K`$ that are zero on `commonZeros K`. The written proof quotes this result. |
+
+Lemma 2 is also [formula (5) in the written proof of Kroó’s lower bound for bodies with a corner](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kroo-lower-bound-corners/PROOF.md#L39-L45). The [Lean proof of that bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kroo-lower-bound-corners/FORMALIZATION.md) uses a half-disc argument instead.
 
 Further theorems go slightly beyond the text.
 

@@ -5482,9 +5482,69 @@ The Lean module [`RadialLimitsSmallCoefficients.lean`](https://github.com/1337is
 
 The Lean module [`IntersectingShadowThreshold.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/IntersectingShadowThreshold.lean) proves both threshold theorems and the example with the constant 3007 + 1/35. Katona’s intersecting shadow theorem is proved in the development. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/intersecting-shadow-threshold/FORMALIZATION.md).
 
+## De Bernardi and coauthors on packing constants of sums with ℓ₁
+
+The Lean module [`L1SumsPackingConstant.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/L1SumsPackingConstant.lean) proves all three theorems, the cases in the source problems and the value for the Euclidean plane. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/l1-sums-packing-constant/FORMALIZATION.md).
+
+## Kalai’s generalized upper bound conjecture for Eulerian lattices
+
+The Lean module [`EulerianLatticeUpperBound.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/EulerianLatticeUpperBound.lean) proves that the conjecture fails for d = 5, d = 7 and all d ≥ 9 and holds for d ≤ 4. The Lean kernel does the finite check of the 16-vertex complex. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/eulerian-lattice-upper-bound/FORMALIZATION.md).
+
+## Chen–Liu–Qi–Yang on full stars with bounded matching number
+
+The Lean module [`FullStarMatching.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/FullStarMatching.lean) proves Theorems 1 to 4 and the quantitative statements of Theorem 5. The bound for the number of bit operations is not formalized. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/full-star-matching/FORMALIZATION.md).
+
+## Huang–Liu on an interval of blowup thresholds
+
+The Lean module [`BlowupThresholdInterval.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/BlowupThresholdInterval.lean) proves that every rational number from 2/5 up to but not including 1/2 is the blowup threshold of a connected graph with chromatic number 3. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/blowup-threshold-interval/FORMALIZATION.md).
+
+## Gishboliner–Huang–Liu on homomorphism thresholds of complete tripartite graphs
+
+The Lean module [`K123HomThreshold.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/K123HomThreshold.lean) proves that the homomorphism threshold of the complete tripartite graph with parts of sizes 1, 2 and 3 is at least 15/44, also for bounded VC-dimension, and that the conjecture is false. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/homomorphism-threshold-k123/FORMALIZATION.md).
+
+## Gishboliner–Huang–Liu on the homomorphism threshold of the gem
+
+The Lean module [`GemHomThreshold.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/GemHomThreshold.lean) proves that the homomorphism threshold of the gem is 2/5, also for graphs of bounded VC-dimension. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/homomorphism-threshold-gem/FORMALIZATION.md).
+
+## Beringer’s Conjecture B on subdivisions and paradoxical reference graphs
+
+The Lean module [`BeringerConjectureB.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/BeringerConjectureB.lean) proves that Zeng’s digraph is dangerous although every subdigraph of every subdivision of it has a kernel. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/beringer-conjecture-b/FORMALIZATION.md).
+
+## Colinot–Newman on domination and the fractional dichromatic number of tournaments
+
+The Lean module [`TournamentDominationDichromatic.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/TournamentDominationDichromatic.lean) proves that both conjectures are false and that any bound a·χ + b needs a ≥ 3/2. The Lean kernel checks the property of squares modulo 19 and 67 that the two explicit examples need. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-domination-fractional-dichromatic/FORMALIZATION.md).
+
+## Kroó’s logarithmic lower bound for symmetric convex polytopes
+
+The Lean module [`KrooCornerLowerBound.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/KrooCornerLowerBound.lean) proves the lower bound c/log n for every symmetric convex body with a corner, and from it Problems 3 and 4 of Kroó’s survey. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kroo-lower-bound-corners/FORMALIZATION.md).
+
+## The last case of the Ulam–Zahorski interpolation problem
+
+The Lean module [`UlamZahorskiD1C2.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/UlamZahorskiD1C2.lean) proves that every differentiable function agrees with a C² function on a non-empty perfect set, and Whitney’s extension theorem for C² functions on the line. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ulam-zahorski-d1-d2/FORMALIZATION.md).
+
+## Cameron’s question on inverses of cliques in Cayley graphs
+
+The Lean module [`InverseCliques.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/InverseCliques.lean) proves that the inverse of a clique need not be a clique, with both families of primitive groups in the written result. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/inverse-cliques/FORMALIZATION.md).
+
+## Yang’s depth conjecture for reciprocal sums
+
+The Lean module [`YangKappaDepth.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/YangKappaDepth.lean) proves that a non-enlargeable sequence of depth 82 exists in the third of Yang’s classes, so the joint conjecture is false. It also covers the printed form of the recurrence. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/yang-kappa-depth/FORMALIZATION.md).
+
+## Erdős–Reddy’s reciprocal approximation problem
+
+The Lean module [`ErdosReddyReciprocal.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/ErdosReddyReciprocal.lean) proves the exact limit of the nth root of the error, which answers Problem 2 of Erdős and Reddy, and both readings of their Problem 10. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-reddy-reciprocal-approximation/FORMALIZATION.md).
+
+## Soukup’s problems on common uncountably chromatic subgraphs
+
+The Lean module [`CommonUncountableChromatic.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/CommonUncountableChromatic.lean) proves in ZFC that a graph on ω₁, its complement and their product can all have chromatic number ℵ₁ while every common subgraph of the graph and its complement is countably chromatic. The Countryman line is constructed in Lean. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/common-uncountable-chromatic-subgraphs/FORMALIZATION.md).
+
+## Soukup’s problem on girth and homomorphisms
+
+The Lean module [`GirthCliqueFreeTargets.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/GirthCliqueFreeTargets.lean) proves that the statement of the problem holds exactly for l at most 5. It also proves that girth 13 is the optimal bound for homomorphisms to Henson’s triangle-free graph. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/girth-clique-free-targets/FORMALIZATION.md).
+
 ## Kroó’s irrational exponent problem for homogeneous approximation
 
-The Lean module [`KrooLAlphaSpheres.lean`](../lean/Conjectures/KrooLAlphaSpheres.lean) proves that the uniform limits are exactly the continuous functions that vanish at the points with a zero coordinate, for every real exponent between 0 and 1. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/kroo-l-alpha-spheres/FORMALIZATION.md).
+The Lean module [`KrooLAlphaSpheres.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/KrooLAlphaSpheres.lean) proves that the uniform limits are exactly the continuous functions that vanish at the points with a zero coordinate, for every real exponent between 0 and 1. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kroo-l-alpha-spheres/FORMALIZATION.md).
 
 ## The separable derangement limit
 
