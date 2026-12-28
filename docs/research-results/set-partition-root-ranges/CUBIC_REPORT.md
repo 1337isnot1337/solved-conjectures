@@ -97,4 +97,4 @@ The unrestricted conjecture and its known cases are described in the author's ca
 
 ## Contribution and review
 
-Adapted from [MathProofs](https://github.com/farilyaz/MathProofs/tree/07600ed6035d86ac04d043bdd81d83029eed8ea0/conjectures/set-partition-polynomials) by Farzeen Ilyas Zargar (@farilyaz) with AI assistance. See the [MIT license](LICENSE). The unrestricted real-rootedness conjecture has an external counterexample recorded in upstream issue #158. The submitted theorems cover their specified parameter ranges.
+Adapted from [MathProofs](https://github.com/farilyaz/MathProofs/tree/07600ed6035d86ac04d043bdd81d83029eed8ea0/conjectures/set-partition-polynomials) by Farzeen Ilyas Zargar (@farilyaz) with AI assistance. See the [MIT license](LICENSE). The unrestricted real-rootedness conjecture has an external counterexample recorded in [issue 158](https://github.com/1337isnot1337/solved-conjectures/issues/158#issuecomment-7655237296). The submitted theorems cover their specified parameter ranges.

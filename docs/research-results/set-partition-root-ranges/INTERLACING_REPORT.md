@@ -8,7 +8,7 @@ For $`P_{n,j}(t)`$ counting ordinary set partitions of $`[n]`$ by the number of 
 - Every cutoff $`j\ge131072`$ and every pair with $`n+1\le4j`$. This includes the transition into degree four.
 - A separate exact search checks the strip $`4\le j\le100`$ and $`n+1\le4j`$.
 
-The analytical interleaving is strict when both polynomials are nonconstant. Constant pairs satisfy the convention vacuously. The bounds below leave the general question unresolved, especially for fixed $`j\ge4`$ as $`n`$ increases. [Author's statement and known cases](https://www.symmetricfunctions.com/realRootedOpenProblems.htm) · [Interleaving convention](https://www.symmetricfunctions.com/realRootedInterlacing.htm)
+The analytical interleaving is strict when both polynomials are nonconstant. Constant pairs satisfy the convention vacuously. The unrestricted statement fails. At $`j=9`$ and $`n=18420`$, [Fang’s Proposition 1](https://hexagonmath.org/pdf/2611.01129v4#page=2) gives a nonreal pair. The bounds here concern the ranges above and the fixed-degree extension below. [Author's statement and known cases](https://www.symmetricfunctions.com/realRootedOpenProblems.htm) · [Interleaving convention](https://www.symmetricfunctions.com/realRootedInterlacing.htm)
 
 ## Shifted coefficients
 
