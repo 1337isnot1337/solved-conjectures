@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 546 ranked results:** ✅ 276 verified · 🟡🟢 71 partial · ⬜ 199 none
+**Lean proofs of the 546 ranked results:** ✅ 277 verified · 🟡🟢 71 partial · ⬜ 198 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -213,7 +213,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **219.** [Pomerance–Sárközy’s fluctuation conjecture](results/pomerance-sarkozy-fluctuations/) | ✅ | **467.** [Elizalde–Rivera–Zhuang’s big-descent Schur-positivity conjecture](results/erz-big-descent-schur/) | ✅ |
 | **220.** [Erdős–Turán on orders of conjugacy classes](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-turan-conjugacy-class-orders/README.md) | ⬜ | **468.** [Defant–Engen–Miller’s Lassalle refinement conjecture](results/defant-engen-miller-lassalle/) | ✅ |
 | **221.** [Chae–Lee’s dense sumset conjecture](results/chae-lee-threefold-sumsets/) | 🟡 | **469.** [Chern–Fu–Lin’s three-statistic equidistribution conjecture](results/chern-fu-lin-three-statistic/) | ✅ |
-| **222.** [Griffiths’s question on consecutive restricted sumsets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/griffiths-restricted-sums/README.md) | ⬜ | **470.** [Sagan–Wilson’s plactic coefficient-mode conjecture](results/sagan-wilson-plactic-mode/) | ✅ |
+| **222.** [Griffiths’s question on consecutive restricted sumsets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/griffiths-restricted-sums/README.md) | ✅ | **470.** [Sagan–Wilson’s plactic coefficient-mode conjecture](results/sagan-wilson-plactic-mode/) | ✅ |
 | **223.** [Petrov’s question on distinct pair and triple sums](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/petrov-pair-triple-sums/README.md) | ⬜ | **471.** [Liang’s 0.3123 slice problem](results/liang-03123-slice/) | ✅ |
 | **224.** [Alexandersson’s border-strip conjecture](results/alexandersson-border-strip/) | ⬜ | **472.** [Liang’s slice-period conjecture](results/liang-slice-period/) | ✅ |
 | **225.** [Binary Sidon spaces and cyclic orbit codes at half dimension](results/binary-sidon-spaces/) | ✅ | **473.** [Athanasiadis–Chapoton’s polar preorder duality conjecture](results/athanasiadis-chapoton-polar-duality/) | ✅ |

@@ -10332,6 +10332,22 @@ modules=(
   Conjectures.ErdosMoserBilevelSubgraphs
   Conjectures.ErdosFaudreeSubdividedStars
   Conjectures.ErdosGalvinHajnalStrongValency
+  Conjectures.GriffithsRestrictedSums.Pairs
+  Conjectures.GriffithsRestrictedSums.Average
+  Conjectures.GriffithsRestrictedSums.Weights
+  Conjectures.GriffithsRestrictedSums.Rank
+  Conjectures.GriffithsRestrictedSums.Tuples
+  Conjectures.GriffithsRestrictedSums.Window
+  Conjectures.GriffithsRestrictedSums.Moments
+  Conjectures.GriffithsRestrictedSums.Binomial
+  Conjectures.GriffithsRestrictedSums.Limit
+  Conjectures.GriffithsRestrictedSums.Core
+  Conjectures.GriffithsRestrictedSums.Law
+  Conjectures.GriffithsRestrictedSums.Scale
+  Conjectures.GriffithsRestrictedSums.Mellin
+  Conjectures.GriffithsRestrictedSums.Alternate
+  Conjectures.GriffithsRestrictedSums.Compare
+  Conjectures.GriffithsRestrictedSums
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

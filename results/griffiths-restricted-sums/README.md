@@ -20,4 +20,4 @@ The [extension](https://github.com/1337isnot1337/solved-conjectures/blob/main/re
 
 [Earlier results](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/griffiths-restricted-sums/SCREEN.md) · [Independent checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/griffiths-restricted-sums/REVIEW.md) · [Issue 3230](https://github.com/1337isnot1337/solved-conjectures/issues/3230)
 
-**Lean status.** Not formalized.
+**Lean status:** full. Both theorems are [proved in Lean](FORMALIZATION.md), with a different law for the random offsets.
