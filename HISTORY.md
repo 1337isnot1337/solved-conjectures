@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on suitable sets in extensions
+
+New Lean modules prove the [answers to Problems 1.4 and 3.1](results/suitable-set-extensions/FORMALIZATION.md) of Tkachenko’s survey on suitable sets in topological groups.
+
 ## 28 December 2026 — Lean proof on isosceles triangles in space
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize the [exact eventual maximum number of isosceles triangles](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-isosceles-triangles/FORMALIZATION.md) for the question of Erdős and Purdy in every fixed dimension at least three, with the structure of the maximizing sets. These counts exclude collinear triples and count each equilateral triangle once.

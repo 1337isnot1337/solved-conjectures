@@ -5724,6 +5724,10 @@ The Lean module [`DiscAlgebraHomeomorphisms.lean`](https://github.com/1337isnot1
 
 The Lean module [`ErdosPurdyIsoscelesTriangles.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/ErdosPurdyIsoscelesTriangles.lean) proves the exact maximum number of noncollinear isosceles triangles for all large point sets in every fixed dimension at least three. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-isosceles-triangles/FORMALIZATION.md).
 
+## Dikranjan–Tkachenko–Tkachuk on suitable sets in extensions and countable unions
+
+The Lean module [`SuitableSetExtensions.lean`](../lean/Conjectures/SuitableSetExtensions.lean) proves the answers to Problems 1.4 and 3.1 of Tkachenko’s survey on suitable sets in extensions and countable unions. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/suitable-set-extensions/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

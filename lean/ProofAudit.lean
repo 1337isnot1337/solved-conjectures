@@ -19129,7 +19129,21 @@ run_cmd do
     `ErdosPurdyIsoscelesTriangles.even_limit,
     `ErdosPurdyIsoscelesTriangles.odd_limit,
     `ErdosPurdyIsoscelesTriangles.circle_max,
-    `ErdosPurdyIsoscelesTriangles.regular_polygon_count]
+    `ErdosPurdyIsoscelesTriangles.regular_polygon_count,
+    `SuitableSetExtensions.theorem_1,
+    `SuitableSetExtensions.theorem_2,
+    `SuitableSetExtensions.theorem_3,
+    `SuitableSetExtensions.lemma_1,
+    `SuitableSetExtensions.problem_1_4_false,
+    `SuitableSetExtensions.problem_3_1_false,
+    `SuitableSetExtensions.extension_closed,
+    `SuitableSetExtensions.extension_of_closed_quotient,
+    `SuitableSetExtensions.problem_1_2_false,
+    `SuitableSetExtensions.inS_of_card_lt_continuum,
+    `SuitableSetExtensions.question_5_10_false,
+    `SuitableSetExtensions.not_completelyMetrizable,
+    `SuitableSetExtensions.inS_of_compact,
+    `SuitableSetExtensions.inS_of_firstCountable]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
