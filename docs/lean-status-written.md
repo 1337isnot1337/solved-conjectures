@@ -1,6 +1,6 @@
 # Written results without a Lean proof
 
-These results have no checked Lean proof of the stated claim or of a step in its proof. A verified statement about a related problem can still be useful. The [scope review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/prove2me-20261226.md) distinguishes these cases. See the [verification table](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/lean-status.md) for complete and partial proofs.
+These results have no checked Lean proof of the stated claim or of a step in its proof. A verified statement about a related problem can still be useful. The [scope review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/prove2me-20261226.md) distinguishes these cases. See the [verification table](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/lean-status.md) for complete proofs and the [list of partial proofs](lean-status-partial.md).
 
 | Note | Status | Checked scope and remaining gap |
 | --- | --- | --- |
