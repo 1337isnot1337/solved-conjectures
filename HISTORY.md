@@ -4,6 +4,10 @@
 
 New Lean modules give [negative answers to both questions of Nguyen](results/fractional-chi-boundedness/FORMALIZATION.md), with a construction from shift graphs that replaces the digraph on a sphere.
 
+## 28 December 2026 — Lean proof on unexpected systems of parameters
+
+New Lean modules answer [Holleben’s Question 7.2](results/unexpected-parameters-acyclic/FORMALIZATION.md). Collapsible balls with an unexpected system of parameters exist in every dimension from two on, and acyclic complexes of smaller dimension have none.
+
 ## 28 December 2026 — Lean proof on stretched exponential frequencies
 
 New Lean modules prove [the Gaussian limit for cosine sums with stretched exponential frequencies](results/erdos-stretched-exponential-frequencies/FORMALIZATION.md), a problem of Erdős, for every base above one and every positive exponent.
