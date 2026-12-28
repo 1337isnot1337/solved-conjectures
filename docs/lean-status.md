@@ -164,6 +164,17 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 
 | Note | Status | Checked scope and remaining gap |
 | --- | --- | --- |
+| Kroó on homogeneous approximation without symmetry | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kroo-nonsymmetric-bodies/FORMALIZATION.md) |
+| Favacchio–Migliore on grids and the weak Lefschetz property | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/grid-weak-lefschetz/FORMALIZATION.md) |
+| Ciesielski–Jasinski on differentiable maps of a compact set onto its square | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/compact-perfect-set-square/FORMALIZATION.md) |
+| Jünger–Reinelt–Pulleyblank conjecture on connected edge partitions | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/connected-edge-partitions/FORMALIZATION.md) |
+| García-Ramos–Li on independent pairs in minimal systems | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/independent-pairs-minimal/FORMALIZATION.md) |
+| Banakh on large coarse structures | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/large-coarse-structures/FORMALIZATION.md) |
+| Cameron–Gewurz–Merola on the cycle index of generalised wreath products | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/wreath-cycle-index/FORMALIZATION.md) |
+| Dikranjan–Tkachenko–Tkachuk on suitable sets in Bohr topologies and in small groups | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bohr-suitable-sets/FORMALIZATION.md) |
+| Tkachenko’s questions on ω-bounded groups without suitable sets | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/omega-bounded-suitable-sets/FORMALIZATION.md) |
+| Tkachenko’s question on suitable sets in linearly orderable groups | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ordered-group-suitable-sets/FORMALIZATION.md) |
+| Bezdek and Khan on the covering index of convex bodies | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/covering-index-convex-bodies/FORMALIZATION.md) |
 | Cameron’s question on Parker vectors of generalised wreath products | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/parker-vectors-wreath/FORMALIZATION.md) |
 | Balachandran–Mathew–Mishra’s linear rank question | Complete | The negative answer with distinct integer labels, the height criterion and the lower bound for few values. The constructions showing that the few-value bound is sharp and the extension to linear functions remain written. [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-rank/FORMALIZATION.md) |
 | Erdős–Freud–Hegyvári’s adjacent gcd prediction | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-adjacent-gcd-permutations/FORMALIZATION.md) |

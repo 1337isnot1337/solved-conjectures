@@ -72,6 +72,14 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/faithful-universal-graphs/PROOF.md) is written. It cites the extremal function for complete minors and a separator theorem. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/faithful-universal-graphs/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
 
+## Farkas–Révész on sums of periodic functions on abelian groups
+
+The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/periodic-decomposition-abelian-groups/PROOF.md) uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/periodic-decomposition-abelian-groups/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
+
+## Farkas–Révész on periodic decomposition for one-parameter semigroups
+
+The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/periodic-decomposition-semigroups/PROOF.md) uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/periodic-decomposition-semigroups/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
+
 ## Pommerenke’s questions on the discriminants of compact plane sets
 
 The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/discriminants-and-capacity/PROOF.md) covers all compact sets in the first part and all connected compact sets in the second part. It uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/discriminants-and-capacity/REVIEW.md) gives the reviewed version, a numerical check and the search for earlier work.
@@ -227,6 +235,10 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 ## Hayman–Lingham 6.19 on univalent series with a boundary curve of positive area
 
 The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/univalent-positive-area-boundary/PROOF.md) uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/univalent-positive-area-boundary/REVIEW.md) gives the reviewed version, the points checked and a comparison with the [earlier proof](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/04b212e504d03e8a8639e892fe431fcc6d25dd0b/research/opus-research/univalent-wiener-osgood/PROOF.md).
+
+## Rubel’s light open criterion for functions homeomorphic to harmonic functions
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-light-open-criterion/PROOF.md) uses a winding number and the local contractibility of real analytic zero sets. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-light-open-criterion/REVIEW.md) gives both versions’ digests and the search for earlier answers.
 
 ## Rubel’s question on ranges and bounded univalent perturbations
 
@@ -661,6 +673,10 @@ Read the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/r
 ## Wesolek on amenable groups that are not elementary
 
 Read the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/amenable-non-elementary-group/PROOF.md). It uses no computation, so there is no program to run. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/amenable-non-elementary-group/AUDIT.md) lists the results it takes from the literature and the independent readings.
+
+## Reid on well-founded locally compact groups
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/group-not-sim-well-founded/PROOF.md) relies on the construction of the group without simple sections. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/group-not-sim-well-founded/AUDIT.md) lists the results it uses, the independent readings and the search for earlier answers.
 
 ## Wesolek and Caprace on simple sections of non-elementary groups
 
@@ -5631,6 +5647,54 @@ The Lean module [`TournamentRank.lean`](https://github.com/1337isnot1337/solved-
 ## Cameron’s question on Parker vectors of generalised wreath products
 
 The Lean module [`ParkerVectorsWreath.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/ParkerVectorsWreath.lean) proves the formula for the Parker vector of a generalised wreath product, and that this vector is the same for all partial orders if and only if the factors have pairwise coprime orders. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/parker-vectors-wreath/FORMALIZATION.md).
+
+## Bezdek and Khan on the covering index of convex bodies
+
+The Lean module [`CoveringIndexConvexBodies.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/CoveringIndexConvexBodies.lean) proves that the covering index of convex bodies is not upper semicontinuous, that it can decrease under Minkowski sums, and that the ball does not have the largest index in dimension 26 or higher. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/covering-index-convex-bodies/FORMALIZATION.md).
+
+## Tkachenko’s question on suitable sets in linearly orderable groups
+
+The Lean module [`OrderedGroupSuitableSets.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/OrderedGroupSuitableSets.lean) proves in ZFC that some linearly ordered abelian group has no suitable set in its order topology, including the club guessing theorem that the construction needs. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ordered-group-suitable-sets/FORMALIZATION.md).
+
+## Tkachenko’s questions on ω-bounded groups without suitable sets
+
+The Lean module [`OmegaBoundedSuitableSets.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/OmegaBoundedSuitableSets.lean) proves in ZFC that some ω-bounded group of cardinality continuum has no suitable set in any nonempty power. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/omega-bounded-suitable-sets/FORMALIZATION.md).
+
+## Dikranjan–Tkachenko–Tkachuk on suitable sets in Bohr topologies and in small groups
+
+The Lean module [`BohrSuitableSets.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/BohrSuitableSets.lean) proves in ZFC that some discrete group of cardinality ℵ₁ has no suitable set in its Bohr topology, and that all Hausdorff groups with fewer than continuum many elements have one if and only if the continuum hypothesis holds. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bohr-suitable-sets/FORMALIZATION.md).
+
+## Cameron–Gewurz–Merola on the cycle index of generalised wreath products
+
+The Lean module [`WreathCycleIndex.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/WreathCycleIndex.lean) proves formulas for the number of orbits on tuples and for the cycle index of a generalised wreath product over any finite partially ordered set, for finite and for oligomorphic factors. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/wreath-cycle-index/FORMALIZATION.md).
+
+## Banakh on large coarse structures
+
+The Lean module [`LargeCoarseStructures.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/LargeCoarseStructures.lean) proves in ZFC that there are exactly 2^𝔠 pairwise non-asymorphic large finitary coarse structures on the natural numbers. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/large-coarse-structures/FORMALIZATION.md).
+
+## García-Ramos–Li on independent pairs in minimal systems
+
+The Lean module [`IndependentPairsMinimal.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/IndependentPairsMinimal.lean) proves that for every k at least 3 some minimal subshift has k points of which any k − 1 are independent together, while all k are not. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/independent-pairs-minimal/FORMALIZATION.md).
+
+## Jünger–Reinelt–Pulleyblank conjecture on connected edge partitions
+
+The Lean module [`ConnectedEdgePartitions.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/ConnectedEdgePartitions.lean) proves that for every s from 53868 on some 3-connected cubic graph with 267s edges cannot be divided into connected pieces with s edges. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/connected-edge-partitions/FORMALIZATION.md).
+
+## Ciesielski–Jasinski on differentiable maps of a compact set onto its square
+
+The Lean module [`CompactPerfectSetSquare.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/CompactPerfectSetSquare.lean) proves that a compact set with at least two points in a finite-dimensional space has no pointwise Lipschitz map onto its square. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/compact-perfect-set-square/FORMALIZATION.md).
+
+## Favacchio–Migliore on grids and the weak Lefschetz property
+
+The Lean module [`GridWeakLefschetz.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/GridWeakLefschetz.lean) proves that powers of the linear forms dual to a nonsquare grid define an algebra without the weak Lefschetz property, and decides the property for all grids. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/grid-weak-lefschetz/FORMALIZATION.md).
+
+## Kroó on homogeneous approximation without symmetry
+
+The Lean module [`KrooNonsymmetricBodies.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/KrooNonsymmetricBodies.lean) proves that a unit ball has the homogeneous approximation property exactly when the origin is not on its boundary, and that nonsymmetric polytopes around the origin never have it. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kroo-nonsymmetric-bodies/FORMALIZATION.md).
+
+## Banakh–Protasov on thin partitions for permutation groups
+
+The Lean module [`ThinPartitionsOnOmega.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/ThinPartitionsOnOmega.lean) proves that Martin’s axiom excludes the group in Problem 6.7 of Banakh and Protasov, and that the continuum hypothesis gives one. The consistency of these hypotheses is not formalized. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/thin-partitions-on-omega/FORMALIZATION.md).
 
 ## Lane–Morrison on isolated edges in proper rainbow saturation
 

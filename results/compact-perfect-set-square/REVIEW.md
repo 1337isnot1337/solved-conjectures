@@ -16,7 +16,7 @@ Claude wrote the proof. Two separate Claude sessions (Claude Opus 5.6) that did 
 
 Between that version and the published [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/compact-perfect-set-square/PROOF.md) with SHA-256 `f08b62e84e5ccf48102004e8dafc40f590cac7d2d8caee563cdaad19c7fbd8db`, one less-than sign is written with `\lt`, and the end mark in one formula was replaced by a symbol that GitHub displays. The mathematics is unchanged.
 
-This is an internal mathematical review by AI systems. The proof has not been refereed or formalized. The readers did not search for earlier work.
+This is an internal mathematical review by AI systems. The proof has not been refereed. A [Lean proof](FORMALIZATION.md) was added later. The readers did not search for earlier work.
 
 ## Earlier work
 

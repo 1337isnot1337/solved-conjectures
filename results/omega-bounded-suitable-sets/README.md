@@ -7,7 +7,11 @@ A *suitable* set in a topological group is a discrete set $`S`$ such that $`S\cu
 **The idea.** Take a coherent sequence of finite-to-one functions $`e_\alpha:\alpha\to\omega`$, $`\alpha\lt\omega_1`$. Two of them always differ only at finitely many places, but no function on $`\omega_1`$ is close to all of them. The graphs and the points of $`\omega_1\times\omega`$ span a vector space $`B`$ over $`\mathbb F_2`$, and $`G`$ consists of the linear functionals on $`B`$ which depend only on a countable part of $`\omega_1\times\omega`$. In a countably compact group a suitable set converges to the neutral element. So every graph is seen by only finitely many of its elements, and by Fodor's lemma these are the same for stationarily many graphs. This forces the functions $`e_\alpha`$ to agree exactly along a stationary set, which is impossible for finite-to-one functions.
 
 - [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/omega-bounded-suitable-sets/proof.md), three pages.
-- [Sources, prior work and reviews](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/omega-bounded-suitable-sets/audit.md). There is no Lean formalization.
+- [Sources, prior work and reviews](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/omega-bounded-suitable-sets/audit.md).
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3723) with Claude Opus 5.6.
+
+**Lean status:** full. The results are [proved in Lean](FORMALIZATION.md).
 
 The group $`G`$ also has a closed subgroup $`N`$ such that $`N`$ and $`G/N`$ have suitable sets. For extensions in general see [Suitable sets in extensions and countable unions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/suitable-set-extensions/README.md).
 

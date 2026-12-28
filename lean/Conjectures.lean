@@ -2787,4 +2787,16 @@ import Conjectures.CircuitSystemsUniqueUnion
 import Conjectures.ErdosAdjacentGcdPermutations
 import Conjectures.TournamentRank
 import Conjectures.ParkerVectorsWreath
+import Conjectures.CoveringIndexConvexBodies
+import Conjectures.OrderedGroupSuitableSets
+import Conjectures.OmegaBoundedSuitableSets
+import Conjectures.BohrSuitableSets
+import Conjectures.WreathCycleIndex
+import Conjectures.LargeCoarseStructures
+import Conjectures.IndependentPairsMinimal
+import Conjectures.ConnectedEdgePartitions
+import Conjectures.CompactPerfectSetSquare
+import Conjectures.GridWeakLefschetz
+import Conjectures.KrooNonsymmetricBodies
+import Conjectures.ThinPartitionsOnOmega
 import Conjectures.LaneMorrisonIsolated
