@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on homogeneous approximation without symmetry
+
+New Lean modules answer [Problems 7, 8 and 9 of Kroó’s survey](results/kroo-nonsymmetric-bodies/FORMALIZATION.md) on homogeneous approximation on convex bodies that are not symmetric.
+
 ## 28 December 2026 — A consecutive-width skew Schur interlacing counterexample
 
 For the shapes (2,2,1)/(1) and (3,3,2)/(2) over nine letters, both degree-15 Ehrhart numerators have real roots, and those roots fail to alternate. [Publication note](docs/research-results/skew-schur-width-interlacing/README.md).

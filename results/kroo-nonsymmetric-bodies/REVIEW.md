@@ -20,7 +20,7 @@ Claude wrote the proof. A Claude session (Claude Opus 5.6) that did not develop 
 
 Between that version and the published [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kroo-nonsymmetric-bodies/PROOF.md) with SHA-256 `4eaec4aee8bdbdb5df8dd24d434b28816ef6210d1ac3d8d77792ff0233f279aa`, a byline and the source line were added at the top. The mathematics is unchanged.
 
-This is an internal mathematical review by an AI system. The proof has not been refereed or formalized. The reader did not search for earlier work.
+This is an internal mathematical review by an AI system. The proof has not been refereed. A [Lean proof](FORMALIZATION.md) was added later. The reader did not search for earlier work.
 
 ## Numerical checks
 

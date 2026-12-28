@@ -10722,6 +10722,14 @@ modules=(
   Conjectures.ZakSelfEmbedding.Subcubic
   Conjectures.ZakSelfEmbedding.Levels
   Conjectures.ZakSelfEmbedding
+  Conjectures.KrooNonsymmetricBodies.Balls
+  Conjectures.KrooNonsymmetricBodies.Basic
+  Conjectures.KrooNonsymmetricBodies.Corner
+  Conjectures.KrooNonsymmetricBodies.Examples
+  Conjectures.KrooNonsymmetricBodies.Polytopes
+  Conjectures.KrooNonsymmetricBodies.RationalSeries
+  Conjectures.KrooNonsymmetricBodies.Smooth
+  Conjectures.KrooNonsymmetricBodies
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

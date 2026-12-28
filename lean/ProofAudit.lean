@@ -18922,7 +18922,17 @@ run_cmd do
     `ZakSelfEmbedding.selfPacks_of_card_le_ten,
     `ZakSelfEmbedding.isLeast_counterexample_order,
     `ZakSelfEmbedding.selfPacks_of_subcubic,
-    `ZakSelfEmbedding.selfPacks_iff_exists_hom]
+    `ZakSelfEmbedding.selfPacks_iff_exists_hom,
+    `KrooNonsymmetricBodies.unitBall_hasHomogeneousApproximation_iff,
+    `KrooNonsymmetricBodies.polytope_not_hasHomogeneousApproximation,
+    `KrooNonsymmetricBodies.polytope_not_isPairLimit_one,
+    `KrooNonsymmetricBodies.isSmoothHypersurfaceNear,
+    `KrooNonsymmetricBodies.proposition_four,
+    `KrooNonsymmetricBodies.ellipsoid_hasHomogeneousApproximation_iff,
+    `KrooNonsymmetricBodies.exists_halfBall_not_isSmoothHypersurfaceNear,
+    `KrooNonsymmetricBodies.kroo_problem_seven,
+    `KrooNonsymmetricBodies.kroo_problem_eight,
+    `KrooNonsymmetricBodies.kroo_problem_nine]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

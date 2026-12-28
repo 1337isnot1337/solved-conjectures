@@ -5584,6 +5584,10 @@ The Lean module [`HadamardGapDeficiency.lean`](https://github.com/1337isnot1337/
 
 The Lean module [`ZakSelfEmbedding.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/ZakSelfEmbedding.lean) proves the counterexamples and both classifications, with the finite search done in the Lean kernel. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-self-embedding/FORMALIZATION.md).
 
+## Kroó on homogeneous approximation without symmetry
+
+The Lean module [`KrooNonsymmetricBodies.lean`](../lean/Conjectures/KrooNonsymmetricBodies.lean) proves that a unit ball has the homogeneous approximation property exactly when the origin is not on its boundary, and that nonsymmetric polytopes around the origin never have it. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/kroo-nonsymmetric-bodies/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite
