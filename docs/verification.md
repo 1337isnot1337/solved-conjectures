@@ -351,6 +351,10 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pathwidth-four-blowups/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pathwidth-four-blowups/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
 
+## Huang–Rao on the largest degrees in intersecting families
+
+The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/intersecting-family-degree/PROOF.md) uses deletion and the spectrum of the disjointness graph to find a point in almost every member of a hypothetical counterexample. For bounded gaps the argument also uses the influence inequality on a slice. Counting incidences in two shadows excludes the remaining exceptions. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/intersecting-family-degree/REVIEW.md) covers the boundary case, both shadow estimates and the order of quantifiers. The universal gap of three remains open.
+
 ## Chen–Liu–Qi–Yang’s star-colored clique conjecture
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ordered-star-cliques/PROOF.md) uses maximal lists and Hall’s theorem for equality. A countable random sample describes all near-extremal systems, including the extra possibilities when the numbers of colors and stars agree. With a fixed matching bound the application to triples gives an exact formula at sufficiently large orders. Its additive constant for more colors than stars is a finite inclusion-exclusion formula on the centers. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ordered-star-cliques/REVIEW.md) covers all three sections. No computational check is needed.

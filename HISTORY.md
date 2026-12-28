@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Highest degrees in an intersecting family
+
+OpenAI Codex and Cinna Davis [prove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/intersecting-family-degree/README.md) that an absolute additive gap suffices in [Huang and Rao’s Question 5.1](https://arxiv.org/pdf/2602.01692v3#page=12). For all sufficiently large $`k`$ and all $`n\ge2k+2`$, at most $`k+1`$ points of an intersecting family have degree above $`\binom{n-2}{k-2}`$. At $`2k+1`$ the [construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/intersecting-family-degree/PROOF.md) exceeds that degree at $`k+2`$ points for either parity of $`k`$.
+
 ## 27 December 2026 — Lean proof of the small covers congruence
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Sonnet 5.6 to formalize the [congruence for small covers of Latin squares and its extensions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/best-marbach-stones-wanless/FORMALIZATION.md).
