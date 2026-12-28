@@ -10747,6 +10747,15 @@ modules=(
   Conjectures.ParkerVectorsWreath.Parker
   Conjectures.ParkerVectorsWreath.Wreath
   Conjectures.ParkerVectorsWreath
+  Conjectures.CoveringIndexConvexBodies.BallBound
+  Conjectures.CoveringIndexConvexBodies.Basic
+  Conjectures.CoveringIndexConvexBodies.Bodies
+  Conjectures.CoveringIndexConvexBodies.Cap
+  Conjectures.CoveringIndexConvexBodies.Disc
+  Conjectures.CoveringIndexConvexBodies.Hexagon
+  Conjectures.CoveringIndexConvexBodies.SphereCover
+  Conjectures.CoveringIndexConvexBodies.TheoremOne
+  Conjectures.CoveringIndexConvexBodies
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

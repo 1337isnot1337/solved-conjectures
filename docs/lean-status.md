@@ -164,6 +164,7 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 
 | Note | Status | Checked scope and remaining gap |
 | --- | --- | --- |
+| Bezdek and Khan on the covering index of convex bodies | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/covering-index-convex-bodies/FORMALIZATION.md) |
 | Cameron’s question on Parker vectors of generalised wreath products | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/parker-vectors-wreath/FORMALIZATION.md) |
 | Balachandran–Mathew–Mishra’s linear rank question | Complete | The negative answer with distinct integer labels, the height criterion and the lower bound for few values. The constructions showing that the few-value bound is sharp and the extension to linear functions remain written. [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-rank/FORMALIZATION.md) |
 | Erdős–Freud–Hegyvári’s adjacent gcd prediction | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-adjacent-gcd-permutations/FORMALIZATION.md) |

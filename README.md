@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 625 ranked results:** ✅ 334 verified · 🟡🟢 75 partial · ⬜ 216 none
+**Lean proofs of the 625 ranked results:** ✅ 335 verified · 🟡🟢 75 partial · ⬜ 215 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -77,7 +77,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **83.** [Erdős–Hajnal on finite coloring numbers](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-finite-coloring-number/README.md) | ⬜ | **371.** [Edel–Pott’s APN switching invariant problem](results/inverse-apn-switching/) | 🟡 |
 | **84.** [Erdős’s one-third pinned-distance conjecture](results/erdos-general-position-pinned-distances/) | ✅ | **372.** [Prescribed dice tournaments and recurring ties](results/jeffries-dice-tournaments/) | ✅ |
 | **85.** [Aharoni–Korman’s fish bone conjecture for bounded width](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/aharoni-korman-fish-bone/README.md) | ⬜ | **373.** [Botsford’s interval-difference and cycle-spectrum conjectures](results/botsford-cycle-spectra/) | 🟡 |
-| **86.** [Wesolek and Caprace on simple sections of non-elementary groups](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-elementary-group-without-simple-sections/README.md) | ⬜ | **374.** [Bezdek and Khan on the covering index of convex bodies](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/covering-index-convex-bodies/README.md) | ⬜ |
+| **86.** [Wesolek and Caprace on simple sections of non-elementary groups](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-elementary-group-without-simple-sections/README.md) | ⬜ | **374.** [Bezdek and Khan on the covering index of convex bodies](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/covering-index-convex-bodies/README.md) | ✅ |
 | **87.** [Kulesza’s question on metric completions and dimension](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/metric-completions-ind/README.md) | ⬜ | **375.** [Lángi–Wang’s disk-average question for convex tilings](results/langi-wang-convex-tiling/) | 🟡 |
 | **88.** [Fremlin’s question on liftings that respect coordinates](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/liftings-respect-coordinates/README.md) | ⬜ | **376.** [De Bernardi–Russo–Somaglia on tiling by rotund and smooth balls](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rotund-smooth-ball-tilings/README.md) | ⬜ |
 | **89.** [Fremlin’s question on invariant measures of homogeneous compact spaces](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/homogeneous-compact-two-invariant-measures/README.md) | ⬜ | **377.** [Arista–Rivero's uniqueness conjecture](results/arista-rivero-uniqueness/) | ✅ |

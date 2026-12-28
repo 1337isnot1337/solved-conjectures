@@ -2787,3 +2787,4 @@ import Conjectures.CircuitSystemsUniqueUnion
 import Conjectures.ErdosAdjacentGcdPermutations
 import Conjectures.TournamentRank
 import Conjectures.ParkerVectorsWreath
+import Conjectures.CoveringIndexConvexBodies
