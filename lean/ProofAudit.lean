@@ -19348,7 +19348,17 @@ run_cmd do
     `HollebenSkeletonQuestions.question_8_4,
     `HollebenSkeletonQuestions.symbolicPower_eq_iInf_associatedPrimes,
     `HollebenSkeletonQuestions.sdefect_eq_ncard,
-    `HollebenSkeletonQuestions.sdefect_simplex]
+    `HollebenSkeletonQuestions.sdefect_simplex,
+    `PureOTypeFive.type_five_unimodal,
+    `PureOTypeFive.type_le_five_unimodal,
+    `PureOTypeFive.not_levelForces,
+    `PureOTypeFive.question_9_1_b,
+    `PureOTypeFive.question_9_1_b_initial,
+    `PureOTypeFive.exists_greatest_levelForces,
+    `PureOTypeFive.exists_type_five,
+    `PureOTypeFive.exists_level,
+    `PureOTypeFive.outsideIdeal_isLevelAlgebra,
+    `PureOTypeFive.fall_rise_bound]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

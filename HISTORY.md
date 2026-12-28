@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on pure O-sequences of type five
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize that [every pure O-sequence of type five in three variables is unimodal](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pure-o-type-five/FORMALIZATION.md). With non-unimodal level algebras of type five, this answers Question 9.1(b) of Boij, Migliore, Miró-Roig, Nagel and Zanello.
+
 ## 28 December 2026 — Lean proof on Holleben's skeleton questions
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize the [answers to Questions 8.1, 8.3 and 8.4 of Holleben](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/holleben-skeleton-questions/FORMALIZATION.md) on skeleta of simplicial complexes.
