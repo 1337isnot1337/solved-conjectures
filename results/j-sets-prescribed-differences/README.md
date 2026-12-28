@@ -25,6 +25,8 @@ The excluded multiples allow every finite length, while their spacing rules out 
 
 A C-set belongs to an idempotent ultrafilter whose members are all J-sets. Replacing J-sets by CR sets gives **essential CR sets**. The [finite pattern criterion](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/j-sets-prescribed-differences/PATTERNS.md) treats both classes. It also produces a CR set containing no translate of a C-set, even though its differences meet every set of the form $`\{x,y,x+y\}`$ with $`x,y>0`$.
 
-The [sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/j-sets-prescribed-differences/AUDIT.md) give the exact question numbers and the scope of the independent readings. 
+The [sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/j-sets-prescribed-differences/AUDIT.md) give the exact question numbers and the scope of the independent readings.
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3672) with Claude Opus 5.6.
 
 **Lean status:** full. The theorems of both proofs are [formalized in Lean](FORMALIZATION.md).

@@ -1,0 +1,46 @@
+{
+  "name": "Unequal polynomial and algebraic approximation exponents in the Cantor set",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "number-theory",
+    "analysis"
+  ],
+  "goal": "Prove2MeCantorExponents.quadratic_gap",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeCantorExponents",
+      "title": "Unequal polynomial and algebraic approximation exponents in the Cantor set — definitions",
+      "file": "Definitions/Def_Prove2MeCantorExponents.lean",
+      "natural_language_statement": "Cantor points have ternary digits zero or two. Height is the largest absolute coefficient. Small values require infinitely many degree-bounded integer polynomials with nonzero evaluation at most height to the negative exponent in magnitude. Close roots use infinitely many distinct real roots of irreducible integer polynomials, a positive distance and the additional factor of inverse height.",
+      "source": "Bugeaud, Problem 10.38. Explicit quadratic example in Section 1 of the finite-degree proof. https://staff.dc.uba.ar/becher/aa/Bugeaud2012.pdf#page=238",
+      "tags": [
+        "number-theory",
+        "analysis",
+        "hausdorff-dimension",
+        "diophantine-approximation"
+      ],
+      "readback_sha256": "d68c7f36eade3bc230aaa5c6d24f29ceb335e6d8fc0f95d861a5677d302760a3",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "definitions-readback.md"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeCantorExponents.quadratic_gap",
+      "title": "Unequal polynomial and algebraic approximation exponents in the Cantor set",
+      "file": "missions/cantor-mahler-koksma/goal.lean",
+      "natural_language_statement": "The subset of the middle-third Cantor set on which both degree-one exponents are 100, the degree-two polynomial exponent is 203/2 and the degree-two algebraic exponent is 101 has Hausdorff dimension at least log 2 divided by 1224 log 3.\n\n[Original source](https://staff.dc.uba.ar/becher/aa/Bugeaud2012.pdf#page=238) · [Published result](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/cantor-mahler-koksma/README.md) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/cantor-mahler-koksma/PROOF.md) · [Source and scope](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/cantor-mahler-koksma/REVIEW.md) · [All degrees](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/cantor-mahler-koksma/ALLDEGREES.md) · [Sources](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/cantor-mahler-koksma/SOURCES.md)",
+      "source": "Bugeaud, Problem 10.38. Explicit quadratic example in Section 1 of the finite-degree proof. https://staff.dc.uba.ar/becher/aa/Bugeaud2012.pdf#page=238",
+      "tags": [
+        "number-theory",
+        "analysis",
+        "hausdorff-dimension",
+        "diophantine-approximation"
+      ],
+      "readback_sha256": "d73713c988b1df94deddee49ebff0f077ec6edae45d9bd2ee2802a69915c1795",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "goal-readback.md"
+    }
+  ],
+  "description": "description.md"
+}

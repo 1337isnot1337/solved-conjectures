@@ -1,5 +1,7 @@
 # Lean formalization of prescribed difference sets
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3672) with Claude Opus 5.6.
+
 The theorems of [PROOF.md](PROOF.md) and [PATTERNS.md](PATTERNS.md) are proved in Lean 4 with Mathlib. No published theorem is assumed. Partition regularity of J-sets and of combinatorially rich sets, which the text cites, is proved here from the Hales–Jewett theorem in Mathlib.
 
 ## Definitions
