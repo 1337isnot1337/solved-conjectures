@@ -1,5 +1,7 @@
 # Lean formalization of the lower bound at corners
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3697) with Claude Opus 5.6.
+
 The module proves the theorem of the [written proof](PROOF.md) and its two consequences, Problems 3 and 4 of Kroó's survey, without unproved hypotheses. All names below are in the namespace `KrooCornerLowerBound`.
 
 [Lean source](../../lean/Conjectures/KrooCornerLowerBound.lean)
@@ -46,7 +48,7 @@ The boundary is `frontier K` for the usual topology on `Fin d → ℝ`.
 
 The reduction to one variable and the comparison of second differences follow the written proof, with other constants. Two steps are different.
 
-- Section 2 of the written proof bounds the polynomial near the corner with Jensen's inequality in a half-plane, formula (5), and an estimate of a logarithmic integral. The Lean proof divides by an explicit function without zeros in a half-disc and uses the maximum principle. On the half-circle it uses a crude bound from the Phragmén–Lindelöf principle in Mathlib. Formula (5) is not formalized.
+- Section 2 of the written proof bounds the polynomial near the corner with Jensen's inequality in a half-plane, formula (5), and an estimate of a logarithmic integral. The Lean proof divides by an explicit function without zeros in a half-disc and uses the maximum principle. On the half-circle it uses a crude bound from the Phragmén–Lindelöf principle in Mathlib. This proof does not use formula (5).
 - The Lean estimate has $`1+\log N`$ in place of $`\log N`$ and holds for every $`N\ge1`$. The compactness argument for small degrees is not needed.
 
 ## Scope
