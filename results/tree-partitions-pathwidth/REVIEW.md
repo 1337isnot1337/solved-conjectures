@@ -27,7 +27,7 @@ The published text has SHA-256 `6882a910dca954af15c8285d99387b90e53c7b40e12a9e2c
 
 Claude also ran the construction of the upper bound with a program on about 2,900 random graphs with path-decompositions. In all cases the result was a valid tree-partition, and both bounds of Theorem 1 held. The proof does not use this experiment.
 
-This is an internal mathematical review by an AI system. The proof has not been refereed or formalized.
+This is an internal mathematical review by an AI system. The proof has not been refereed. A [Lean proof](FORMALIZATION.md) was added later.
 
 ## Earlier work
 

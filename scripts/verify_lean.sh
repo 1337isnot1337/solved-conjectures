@@ -10924,6 +10924,16 @@ modules=(
   Conjectures.SuitableSetExtensions.Example
   Conjectures.SuitableSetExtensions.Sparse
   Conjectures.SuitableSetExtensions
+  Conjectures.TreePartitionsPathwidth.Cells
+  Conjectures.TreePartitionsPathwidth.Cuts
+  Conjectures.TreePartitionsPathwidth.Defs
+  Conjectures.TreePartitionsPathwidth.Exact
+  Conjectures.TreePartitionsPathwidth.Filling
+  Conjectures.TreePartitionsPathwidth.Fold
+  Conjectures.TreePartitionsPathwidth.Lower
+  Conjectures.TreePartitionsPathwidth.Small
+  Conjectures.TreePartitionsPathwidth.Star
+  Conjectures.TreePartitionsPathwidth
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
