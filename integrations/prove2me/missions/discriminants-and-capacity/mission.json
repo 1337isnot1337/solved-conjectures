@@ -1,0 +1,62 @@
+{
+  "name": "Capacity bounds for discriminants of compact plane sets",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "analysis"
+  ],
+  "goal": "Prove2MePlaneDiscriminant.compact_lower",
+  "additional_goals": [
+    "Prove2MePlaneDiscriminant.connected_upper"
+  ],
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MePlaneDiscriminant",
+      "title": "Capacity bounds for discriminants of compact plane sets — definitions",
+      "file": "Definitions/Def_Prove2MePlaneDiscriminant.lean",
+      "natural_language_statement": "The discriminant is the supremum over n-tuples of the product of distances for ordered pairs of different indices. Capacity is the infimum over n ≥ 2 of its n(n−1)-th root.",
+      "source": "Pommerenke (1964) and Hayman–Lingham, Problem 7.1. Theorems 1 and 2 of the written proof. https://doi.org/10.1007/BF01112141",
+      "tags": [
+        "analysis",
+        "capacity",
+        "potential-theory"
+      ],
+      "readback_sha256": "1f974857813f1ef755154531b17feee44897c2e03bcffd9770eaa05faedd7757",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "definitions-readback.md"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MePlaneDiscriminant.compact_lower",
+      "title": "Capacity bounds for discriminants of compact plane sets",
+      "file": "missions/discriminants-and-capacity/goal.lean",
+      "natural_language_statement": "For every compact plane set E and n ≥ 2, its n-point discriminant is at least nⁿ times the logarithmic capacity of E raised to n(n−1).\n\n[Original source](https://doi.org/10.1007/BF01112141) · [Published result](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/discriminants-and-capacity/README.md) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/discriminants-and-capacity/PROOF.md) · [Source and scope](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/discriminants-and-capacity/REVIEW.md) · [Problem 7.1](https://arxiv.org/pdf/1809.07200v2#page=161)",
+      "source": "Pommerenke (1964) and Hayman–Lingham, Problem 7.1. Theorems 1 and 2 of the written proof. https://doi.org/10.1007/BF01112141",
+      "tags": [
+        "analysis",
+        "capacity",
+        "potential-theory"
+      ],
+      "readback_sha256": "4ce5c67d95a54b6441788315cc3d6bfdaa770e77329943dddc55761444400ddd",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "goal-readback.md"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MePlaneDiscriminant.connected_upper",
+      "title": "A constant in place of a logarithmic loss",
+      "file": "missions/discriminants-and-capacity/goal2.lean",
+      "natural_language_statement": "For every connected compact plane set E and n ≥ 2, the discriminant is at most 16ⁿ nⁿ times capacity to the power n(n−1).\n\n[Original source](https://doi.org/10.1007/BF01112141) · [Published result](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/discriminants-and-capacity/README.md) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/discriminants-and-capacity/PROOF.md) · [Source and scope](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/discriminants-and-capacity/REVIEW.md) · [Problem 7.1](https://arxiv.org/pdf/1809.07200v2#page=161)",
+      "source": "Pommerenke (1964) and Hayman–Lingham, Problem 7.1. Theorems 1 and 2 of the written proof. https://doi.org/10.1007/BF01112141",
+      "tags": [
+        "analysis",
+        "capacity",
+        "potential-theory"
+      ],
+      "readback_sha256": "1a391efa69cca4d8d54be534d06aebb694d69abb7d7c0eb9b4865b0658c1ea72",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "goal2-readback.md"
+    }
+  ],
+  "description": "description.md"
+}

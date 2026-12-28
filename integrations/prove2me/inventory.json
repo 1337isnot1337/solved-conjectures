@@ -191,6 +191,34 @@
       ]
     },
     {
+      "id": "alon-torus-spine",
+      "title": "A logarithmic lower bound for vertex spines of discrete tori",
+      "status": "written_unformalized",
+      "source": "https://web.math.princeton.edu/~nalon/PDFS/torusone1.pdf",
+      "scope": "On the d-dimensional discrete torus of side m ≥ 3, with d ≥ 1, every vertex set meeting all nontrivial cycles has size at least m^(d − 1) times log(2d + 1) divided by 4 + (10d + 2)log(2d + 1)/m.",
+      "difficulty": "advanced",
+      "mission": "alon-torus-spine",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/alon-torus-spine/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/alon-torus-spine/REVIEW.md",
+      "catalogue": [
+        "alon-torus-spine"
+      ]
+    },
+    {
+      "id": "apex-forest-blowups",
+      "title": "Square-root blowups of apex-forests for proper minor-closed classes",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/pdf/2212.08739#page=14",
+      "scope": "For each fixed positive r there is C > 0 such that every n-vertex graph excluding the complete graph of order r as a minor is a subgraph of a blowup of an apex-forest in which each vertex is replaced by a clique of size at most C√n.",
+      "difficulty": "advanced",
+      "mission": "apex-forest-blowups",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/apex-forest-blowups/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/apex-forest-blowups/REVIEW.md",
+      "catalogue": [
+        "apex-forest-blowups"
+      ]
+    },
+    {
       "id": "arista-rivero-uniqueness",
       "title": "Arista–Rivero uniqueness for the renewal density equation",
       "status": "written_unformalized",
@@ -278,6 +306,20 @@
       ]
     },
     {
+      "id": "ball-touching-graph-blowups",
+      "title": "Apex-forest blowups for intersection graphs of fat convex bodies",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/pdf/2208.10074#page=22",
+      "scope": "For each d ≥ 2, α ≥ 2 and integer k ≥ 1, a constant C suffices for every family of n α-fat convex bodies in Euclidean d-space of interior ply at most k. Their intersection graph embeds in a blowup of an apex-forest with part size at most C n^(1 − 1/d).",
+      "difficulty": "advanced",
+      "mission": "ball-touching-graph-blowups",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/ball-touching-graph-blowups/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/ball-touching-graph-blowups/REVIEW.md",
+      "catalogue": [
+        "ball-touching-graph-blowups"
+      ]
+    },
+    {
       "id": "bapat-gurvits-stability",
       "title": "Bapat–Gurvits stability with a dimension-free constant",
       "status": "written_unformalized",
@@ -346,6 +388,20 @@
       "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/EgyptianTheorem.lean",
       "catalogue": [
         "batista-egyptian-fractions"
+      ]
+    },
+    {
+      "id": "becker-schwarzian-convergence",
+      "title": "Schwarzian convergence without pre-Schwarzian convergence",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/pdf/1809.07200",
+      "scope": "There is an explicit sequence of normalized exterior univalent maps and a normalized univalent limit map with weighted Schwarzian distance at most 8π²/n² for n ≥ 1. The lower limit of the weighted pre-Schwarzian distances is at least 2/π.",
+      "difficulty": "advanced",
+      "mission": "becker-schwarzian-convergence",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/becker-schwarzian-convergence/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/becker-schwarzian-convergence/REVIEW.md",
+      "catalogue": [
+        "becker-schwarzian-convergence"
       ]
     },
     {
@@ -433,6 +489,20 @@
       "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/BernardiMorales.lean",
       "catalogue": [
         "bernardi-morales-delta"
+      ]
+    },
+    {
+      "id": "berndtsson-zeros-near-reals",
+      "title": "Separated real zeros in products of right half-planes",
+      "status": "written_unformalized",
+      "source": "https://doi.org/10.1007/BF02385999",
+      "scope": "For every n ≥ 2 there is a nonzero holomorphic function of modulus at most one on the product of n right half-planes, real on the positive orthant, with a set E of real zeros whose coordinates are within a factor two of each other. All but one fixed coordinate are integral, distinct zeros in E are at least one apart and the sum over E of the inverse nth powers of their norms diverges.",
+      "difficulty": "advanced",
+      "mission": "berndtsson-zeros-near-reals",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/berndtsson-zeros-near-reals/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/berndtsson-zeros-near-reals/REVIEW.md",
+      "catalogue": [
+        "berndtsson-zeros-near-reals"
       ]
     },
     {
@@ -720,6 +790,48 @@
       ]
     },
     {
+      "id": "bugeaud-cantor-self-normal",
+      "title": "Almost every Cantor parameter gives a self-normal base",
+      "status": "written_unformalized",
+      "source": "https://staff.dc.uba.ar/becher/aa/Bugeaud2012.pdf#page=240",
+      "scope": "Sample t from the fair middle-third Cantor law. For almost every such t, the orbit of 1 under x ↦ (1+t)x mod 1 is generic for the absolutely continuous invariant probability of that transformation.",
+      "difficulty": "advanced",
+      "mission": "bugeaud-cantor-self-normal",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/bugeaud-cantor-self-normal/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/bugeaud-cantor-self-normal/REVIEW.md",
+      "catalogue": [
+        "bugeaud-cantor-self-normal"
+      ]
+    },
+    {
+      "id": "bugeaud-digit-frequencies",
+      "title": "Prescribed digit frequencies among badly approximable numbers",
+      "status": "written_unformalized",
+      "source": "https://staff.dc.uba.ar/becher/aa/Bugeaud2012.pdf#page=238",
+      "scope": "In each integer base b ≥ 2 and for every probability vector p on its digits, the Hausdorff dimension of the badly approximable points in [0,1) with digit frequencies p equals the entropy of p divided by log b.",
+      "difficulty": "advanced",
+      "mission": "bugeaud-digit-frequencies",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/bugeaud-digit-frequencies/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/bugeaud-digit-frequencies/REVIEW.md",
+      "catalogue": [
+        "bugeaud-digit-frequencies"
+      ]
+    },
+    {
+      "id": "bugeaud-lacunary-irrationality",
+      "title": "A finite-window formula for the irrationality exponent of lacunary binary sums",
+      "status": "written_unformalized",
+      "source": "https://staff.dc.uba.ar/becher/aa/Bugeaud2012.pdf#page=238",
+      "scope": "For strictly increasing positive positions with limiting lower ratio greater than one, the irrationality exponent of the associated binary sum exceeds a given real a > 2 exactly when some fixed integer H ≥ 8 and real y > a give finite-test scores strictly larger than ym at arbitrarily large integer scales m.",
+      "difficulty": "advanced",
+      "mission": "bugeaud-lacunary-irrationality",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/bugeaud-lacunary-irrationality/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/bugeaud-lacunary-irrationality/REVIEW.md",
+      "catalogue": [
+        "bugeaud-lacunary-irrationality"
+      ]
+    },
+    {
       "id": "builder-blocker-general-position-complexity",
       "title": "PSPACE-completeness for both starters of Builder–Blocker general position",
       "status": "written_unformalized",
@@ -847,6 +959,34 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/cameron-clow-twok2-free-path-perfect/REVIEW.md",
       "catalogue": [
         "cameron-clow-twok2-free-path-perfect"
+      ]
+    },
+    {
+      "id": "campbell-primitive-univalent",
+      "title": "A univalent derivative with a nonnormal primitive",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/pdf/1809.07200",
+      "scope": "The function g(z) = (1−z)^(−1/20) − (1−z)^(−1/20−i/2) vanishes at zero and is holomorphic with holomorphic injective derivative on Re z < 1. Its weighted spherical derivative (1−|z|²)|g′(z)|/(1+|g(z)|²) is unbounded on the unit disc.",
+      "difficulty": "advanced",
+      "mission": "campbell-primitive-univalent",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/campbell-primitive-univalent/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/campbell-primitive-univalent/REVIEW.md",
+      "catalogue": [
+        "campbell-primitive-univalent"
+      ]
+    },
+    {
+      "id": "cantor-mahler-koksma",
+      "title": "Unequal polynomial and algebraic approximation exponents in the Cantor set",
+      "status": "written_unformalized",
+      "source": "https://staff.dc.uba.ar/becher/aa/Bugeaud2012.pdf#page=238",
+      "scope": "The subset of the middle-third Cantor set on which both degree-one exponents are 100, the degree-two polynomial exponent is 203/2 and the degree-two algebraic exponent is 101 has Hausdorff dimension at least log 2 divided by 1224 log 3.",
+      "difficulty": "advanced",
+      "mission": "cantor-mahler-koksma",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/cantor-mahler-koksma/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/cantor-mahler-koksma/REVIEW.md",
+      "catalogue": [
+        "cantor-mahler-koksma"
       ]
     },
     {
@@ -1267,6 +1407,20 @@
       ]
     },
     {
+      "id": "continued-fraction-patterns-multiples",
+      "title": "Finding every continued fraction pattern in a bounded list of multiples",
+      "status": "written_unformalized",
+      "source": "https://people.math.ethz.ch/~einsiedl/EFS6.pdf#page=17",
+      "scope": "Fix a positive bad approximation constant c, a positive divisor M and a nonempty word w of positive integers. There are positive integers N,L and a threshold Y > 1 such that for every α with that constant and every X ≥ Y, some positive multiple n of M at most N has w in the continued fraction of nα immediately after a convergent with denominator in [exp(−L)X,exp(L)X].",
+      "difficulty": "advanced",
+      "mission": "continued-fraction-patterns-multiples",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/continued-fraction-patterns-multiples/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/continued-fraction-patterns-multiples/REVIEW.md",
+      "catalogue": [
+        "continued-fraction-patterns-multiples"
+      ]
+    },
+    {
       "id": "continuum-rainbow-stars",
       "title": "Erdős–Galvin–Hajnal continuum rainbow stars avoiding short odd cycles",
       "status": "written_unformalized",
@@ -1497,6 +1651,34 @@
       ]
     },
     {
+      "id": "disc-algebra-homeomorphisms",
+      "title": "Agreement on large closed sets after reparametrizing the circle",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/pdf/1809.07200v2#page=193",
+      "scope": "Every continuous complex function on the unit circle agrees with a reparametrized disc algebra function on a closed subset of arc length greater than 2π−ε, for every ε > 0. The new function has no larger supremum norm. The series whose coefficient at frequency −2ⁿ is 2⁻ⁿ for n ≥ 1 and whose other coefficients vanish cannot itself be obtained by such a reparametrization.",
+      "difficulty": "advanced",
+      "mission": "disc-algebra-homeomorphisms",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/disc-algebra-homeomorphisms/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/disc-algebra-homeomorphisms/REVIEW.md",
+      "catalogue": [
+        "disc-algebra-homeomorphisms"
+      ]
+    },
+    {
+      "id": "discriminants-and-capacity",
+      "title": "Capacity bounds for discriminants of compact plane sets",
+      "status": "written_unformalized",
+      "source": "https://doi.org/10.1007/BF01112141",
+      "scope": "For every compact plane set E and n ≥ 2, its n-point discriminant is at least nⁿ times the logarithmic capacity of E raised to n(n−1). For every connected compact plane set E and n ≥ 2, the discriminant is at most 16ⁿ nⁿ times capacity to the power n(n−1).",
+      "difficulty": "advanced",
+      "mission": "discriminants-and-capacity",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/discriminants-and-capacity/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/discriminants-and-capacity/REVIEW.md",
+      "catalogue": [
+        "discriminants-and-capacity"
+      ]
+    },
+    {
       "id": "distance-graph-gap-5",
       "title": "Exact independence densities for integer distance graphs of gap 5",
       "status": "lean_complete",
@@ -1522,6 +1704,20 @@
       "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/distance-graph-densities/LEAN.md",
       "catalogue": [
         "distance-graph-densities"
+      ]
+    },
+    {
+      "id": "distinct-size-fractional-families",
+      "title": "Distinct sizes in hierarchically closed intersecting families",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/pdf/2211.02540v3#page=17",
+      "scope": "For each rational 0 < θ < 1, distinct-size families on n points with the θ-intersection condition on pairs and triples have size at most C√(n log log n) for all large n. Families of size at least c√(n log log n) exist that obey the condition on every subfamily of at least two sets. Both constants are positive and depend only on θ. For rational 0 < θ < 1, a distinct-size family on n points in which every two distinct sets meet in θ times the size of the larger one has at most 2√(3(1−θ)n/θ) + 1 members.",
+      "difficulty": "advanced",
+      "mission": "distinct-size-fractional-families",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/distinct-size-fractional-families/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/distinct-size-fractional-families/REVIEW.md",
+      "catalogue": [
+        "distinct-size-fractional-families"
       ]
     },
     {
@@ -1712,6 +1908,20 @@
       ]
     },
     {
+      "id": "erdos-314-harmonic-overshoots",
+      "title": "A uniform lower bound for the error of consecutive harmonic sums",
+      "status": "written_unformalized",
+      "source": "https://mathweb.ucsd.edu/~ronspubs/80_11_number_theory.pdf#page=37",
+      "scope": "For every η > 0, the absolute error from one of the sum of reciprocals from n to m, multiplied by n²(log n/log log n)^(2+η), tends to positive infinity uniformly over all integers m ≥ n as n grows.",
+      "difficulty": "advanced",
+      "mission": "erdos-314-harmonic-overshoots",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/erdos-314-harmonic-overshoots/REDUCTION.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/erdos-314-harmonic-overshoots/AUDIT.md",
+      "catalogue": [
+        "erdos-314-harmonic-overshoots"
+      ]
+    },
+    {
       "id": "erdos-361",
       "title": "Matijasevick’s unique odd-target extremizer",
       "status": "written_lean_incomplete",
@@ -1841,6 +2051,20 @@
       ]
     },
     {
+      "id": "erdos-876-reciprocal-threshold",
+      "title": "A sharp asymptotic expansion for reciprocal tails after powers of two",
+      "status": "written_unformalized",
+      "source": "https://www.erdosproblems.com/876",
+      "scope": "Fix d ≥ 2. For admissible sets with minimum at least N let R(N) be the supremum of their reciprocal mass. There is a unique positive integer k maximizing log(k+1)/(d−1+k), with value C. Then N(R(N)−C) − b₁ − 2(log N−log log N+Bₖ)/(k+2) tends to zero, with b₁ and Bₖ as in the definition bundle.",
+      "difficulty": "advanced",
+      "mission": "erdos-876-reciprocal-threshold",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/erdos-876-reciprocal-threshold/SHARP.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/erdos-876-reciprocal-threshold/AUDIT.md",
+      "catalogue": [
+        "erdos-876-reciprocal-threshold"
+      ]
+    },
+    {
       "id": "erdos-901-property-b",
       "title": "An iterated-logarithm lower bound for Property B",
       "status": "written_unformalized",
@@ -1852,6 +2076,20 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/0b445174afdbe076f46cc546207b28c0e59e7453/research/erdos-901-property-b/CAPPED-AUDIT.md",
       "catalogue": [
         "erdos-901-property-b"
+      ]
+    },
+    {
+      "id": "erdos-954-rosen-sequence",
+      "title": "A five-fourths bound for Rosen’s greedy pair count",
+      "status": "written_unformalized",
+      "source": "https://www.erdosproblems.com/954",
+      "scope": "Let the sequence start at zero and one and continue by taking the least next integer whose current pair count falls short of that integer. For every n ≥ 0 the number R(n) of unordered pairs summing to at most n satisfies n ≤ R(n) ≤ 5n/4. Pairs may repeat a term and may use zero, except for the pair of two zeros.",
+      "difficulty": "advanced",
+      "mission": "erdos-954-rosen-sequence",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/erdos-954-rosen-sequence/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/erdos-954-rosen-sequence/AUDIT.md",
+      "catalogue": [
+        "erdos-954-rosen-sequence"
       ]
     },
     {
@@ -3497,6 +3735,20 @@
       ]
     },
     {
+      "id": "full-star-matching",
+      "title": "The eventual exact form for triples avoiding full stars and large matchings",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/pdf/2511.17000v1#page=14",
+      "scope": "For fixed s ≥ 1 and q ≥ 2, consider triple systems on m+s points with no s+1 disjoint triples and no full star on q+1 leaves. For all sufficiently large m the maximum number of triples equals s(q−1)m²/(2q) + ρm + γ(m mod p), for a positive integer period and rational coefficients.",
+      "difficulty": "advanced",
+      "mission": "full-star-matching",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/full-star-matching/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/full-star-matching/REVIEW.md",
+      "catalogue": [
+        "full-star-matching"
+      ]
+    },
+    {
       "id": "gajser-mohar-polynomial-normal-cover",
       "title": "Gajser–Mohar’s optimal polynomial degree for normal graph covers",
       "status": "written_unformalized",
@@ -3732,6 +3984,20 @@
       ]
     },
     {
+      "id": "griffiths-restricted-sums",
+      "title": "A range of counterexamples for consecutive restricted sums",
+      "status": "written_unformalized",
+      "source": "https://math.colgate.edu/~integers/m55/m55.pdf#page=2",
+      "scope": "There are positive absolute constants δ < 1/2 and c such that for every sufficiently large even n and every integer j between (1/2 − δ)n and n/2, some set of n positive integers has Pⱼ − Pⱼ₋₁ ≥ c/√n. Here Pⱼ is the number of different j-term restricted sums divided by the number of j-subsets.",
+      "difficulty": "advanced",
+      "mission": "griffiths-restricted-sums",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/griffiths-restricted-sums/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/griffiths-restricted-sums/REVIEW.md",
+      "catalogue": [
+        "griffiths-restricted-sums"
+      ]
+    },
+    {
       "id": "grunbaum-even-double-torus",
       "title": "The 18-triangle lower bound on the double torus",
       "status": "written_lean_incomplete",
@@ -3801,6 +4067,34 @@
       "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/hadamard-2396/README.md",
       "catalogue": [
         "hadamard-2396"
+      ]
+    },
+    {
+      "id": "hadamard-gap-deficiency",
+      "title": "Uniform proximity bounds for Hadamard gap series",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/pdf/1809.07200v2#page=112",
+      "scope": "For q > 1 there is a positive bound B depending only on q. If a Hadamard gap series on the disc has ratio at least q and characteristic tending to infinity, its circular means of the positive logarithm of the reciprocal distance to any complex value are eventually at most B, uniformly in the value.",
+      "difficulty": "advanced",
+      "mission": "hadamard-gap-deficiency",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/hadamard-gap-deficiency/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/hadamard-gap-deficiency/REVIEW.md",
+      "catalogue": [
+        "hadamard-gap-deficiency"
+      ]
+    },
+    {
+      "id": "hadamard-gap-lower-growth",
+      "title": "Almost everywhere cancellation in Hadamard gap series",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/pdf/1809.07200v2#page=110",
+      "scope": "Suppose a series on the disc has Hadamard gaps with ratio at least q > 1 and the modulus of its largest term tends to infinity as the radius tends to one. On almost every ray the modulus of the sum divided by that largest term has lower limit zero.",
+      "difficulty": "advanced",
+      "mission": "hadamard-gap-lower-growth",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/hadamard-gap-lower-growth/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/hadamard-gap-lower-growth/REVIEW.md",
+      "catalogue": [
+        "hadamard-gap-lower-growth"
       ]
     },
     {
@@ -4052,6 +4346,20 @@
       ]
     },
     {
+      "id": "hindman-leader-strauss-consecutive-triples",
+      "title": "Finite sums and sliding rows with unit endpoints in one color",
+      "status": "written_unformalized",
+      "source": "https://www.combinatorics.org/ojs/index.php/eljc/article/download/v22i2p29/pdf/#page=11",
+      "scope": "Take any family of nonzero finitely supported integer rows with first and last nonzero coefficients one and only finitely many rows starting at each index. In every finite coloring of the positive integers some strictly increasing positive integer sequence has all nonempty finite subsums and all the row values positive and of one common color.",
+      "difficulty": "advanced",
+      "mission": "hindman-leader-strauss-consecutive-triples",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/hindman-leader-strauss-consecutive-triples/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/hindman-leader-strauss-consecutive-triples/AUDIT.md",
+      "catalogue": [
+        "hindman-leader-strauss-consecutive-triples"
+      ]
+    },
+    {
       "id": "hkm-ehrhart",
       "title": "Higashitani–Kummer–Michałek Ehrhart-root conjecture",
       "status": "lean_complete",
@@ -4082,6 +4390,48 @@
       ]
     },
     {
+      "id": "hou-wang-shared-neighbors",
+      "title": "All extremizers for expanded trees with shared minimum-degree neighbors",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/pdf/2610.15447v1#page=26",
+      "scope": "Fix r ≥ 4 and a bipartition of a tree whose smaller side A has odd minimum degree k ≥ 3. Suppose two degree-k vertices of A share a neighbor. Let b+2 be the minimum degree of such a neighbor, q = |A|−1 and c = binom(q,2)−⌊q(b−1)/2⌋ for b ≥ 1. For all sufficiently large orders the maximum r-uniform families avoiding the expansion are exactly Family 2 if b ≥ 1 and c < (k−1)/2, and exactly Family 1 otherwise.",
+      "difficulty": "advanced",
+      "mission": "hou-wang-shared-neighbors",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/hou-wang-shared-neighbors/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/hou-wang-shared-neighbors/AUDIT.md",
+      "catalogue": [
+        "hou-wang-shared-neighbors"
+      ]
+    },
+    {
+      "id": "hsz-shifted-sums",
+      "title": "Failure of purity for shifted sums in every degree at least five",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/pdf/1006.0325v2#page=5",
+      "scope": "For each degree e ≥ 5 the polynomials P = (1+t)^e and Q = (1+t+t²)²(1+t)^(e−5) are pure O-sequences of degrees e and e−1. P dominates Q coefficientwise through e−1 and in first differences through ⌈e/2⌉. Nevertheless P+tQ is not a pure O-sequence.",
+      "difficulty": "advanced",
+      "mission": "hsz-shifted-sums",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/hsz-shifted-sums/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/hsz-shifted-sums/AUDIT.md",
+      "catalogue": [
+        "hsz-shifted-sums"
+      ]
+    },
+    {
+      "id": "intersecting-shadow-threshold",
+      "title": "Sharp thresholds for the Frankl–Katona shadow inequality",
+      "status": "written_unformalized",
+      "source": "https://real.mtak.hu/221015/1/1-s2.0-S0097316521001096-main.pdf#page=20",
+      "scope": "Let 1 ≤ j < t, w ≥ 0, d = t+w+1 < k, m = t+2w+2 and C = binom(m,d). The largest size of a t-intersecting k-uniform family violating the shadow inequality, divided by binom(n,k−d), converges to the maximum K of the finite list in formula (3) with C included. The ratio is eventually at most K, with K < 2C and K = C when w = 0. When 1 ≤ j < t and k = t+w+1, write C = binom(t+2w+2,k). The largest violating family on 2Ck points has size at least C and strictly below 2C, and the same maximum holds on every larger ground set.",
+      "difficulty": "advanced",
+      "mission": "intersecting-shadow-threshold",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/intersecting-shadow-threshold/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/intersecting-shadow-threshold/REVIEW.md",
+      "catalogue": [
+        "intersecting-shadow-threshold"
+      ]
+    },
+    {
       "id": "inverse-apn-switching",
       "title": "Affine orbit recognition for the inverse graph",
       "status": "written_lean_incomplete",
@@ -4094,6 +4444,20 @@
       "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/lean/Conjectures/InverseAPNSwitching.lean",
       "catalogue": [
         "inverse-apn-switching"
+      ]
+    },
+    {
+      "id": "ivan-leader-zamboni-initial-sums",
+      "title": "Monochromatic initial sums with independent interior coefficients",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/pdf/2010.09081v2#page=17",
+      "scope": "Fix an integer q ≥ 2. Every set of positive upper Banach density in the positive integers contains all the weighted initial sums of one strictly increasing positive integer sequence, with both end coefficients one and each interior coefficient independently one or q.",
+      "difficulty": "advanced",
+      "mission": "ivan-leader-zamboni-initial-sums",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/ivan-leader-zamboni-initial-sums/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/ivan-leader-zamboni-initial-sums/AUDIT.md",
+      "catalogue": [
+        "ivan-leader-zamboni-initial-sums"
       ]
     },
     {
@@ -4630,6 +4994,20 @@
       ]
     },
     {
+      "id": "mendes-france-pisot-cantor",
+      "title": "Uniformly distributed powers from two-digit Cantor sets in cubic Pisot bases",
+      "status": "written_unformalized",
+      "source": "https://staff.dc.uba.ar/becher/aa/Bugeaud2012.pdf#page=240",
+      "scope": "There are arbitrarily large cubic Pisot numbers α > 2 for which the two-digit Cantor set of ratio 1/α contains a point x such that xαⁿ is uniformly distributed modulo one.",
+      "difficulty": "advanced",
+      "mission": "mendes-france-pisot-cantor",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/mendes-france-pisot-cantor/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/mendes-france-pisot-cantor/REVIEW.md",
+      "catalogue": [
+        "mendes-france-pisot-cantor"
+      ]
+    },
+    {
       "id": "merlini-sala-sala",
       "title": "Merlini–Sala–Sala tiny Li–Keiper coefficients violate subpower growth",
       "status": "written_unformalized",
@@ -4758,6 +5136,20 @@
       ]
     },
     {
+      "id": "nearest-neighbour-product-structure",
+      "title": "Nearest-neighbour graphs beyond products with a bounded-treewidth factor",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/pdf/2001.08860#page=14",
+      "scope": "Fix a dimension d ≥ 3, a neighbor count k ≥ 2, a positive number m of paths and a treewidth bound t ≥ 0. Some finite k-nearest-neighbor graph in Euclidean d-space fails to embed into the strong product of any graph of treewidth at most t with m two-way infinite paths.",
+      "difficulty": "advanced",
+      "mission": "nearest-neighbour-product-structure",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/nearest-neighbour-product-structure/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/nearest-neighbour-product-structure/REVIEW.md",
+      "catalogue": [
+        "nearest-neighbour-product-structure"
+      ]
+    },
+    {
       "id": "nemeth-seberry-shu-permanent-values",
       "title": "Németh–Seberry–Shu distinct permanent values of binary circulants",
       "status": "lean_complete",
@@ -4844,6 +5236,34 @@
         "nuttall-cumulants"
       ],
       "deferred_reason": "Kessler’s earlier work proves Nuttall’s Conjecture 1. The repository’s later proof and Lean replay are archival for the original target."
+    },
+    {
+      "id": "one-cross-set-pairs",
+      "title": "The exponential rate of one-cross set pairs is below e",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/pdf/2609.23891v1#page=5",
+      "scope": "There is an absolute ε > 0 such that m ≤ exp((1 − ε)√(ab)) for every system of m pairs of sets of sizes at most a and b, where a,b ≥ 1. Matching sets are disjoint and each first set meets every other second set in exactly one point.",
+      "difficulty": "advanced",
+      "mission": "one-cross-set-pairs",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/one-cross-set-pairs/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/one-cross-set-pairs/REVIEW.md",
+      "catalogue": [
+        "one-cross-set-pairs"
+      ]
+    },
+    {
+      "id": "optimal-tree-decompositions-degree-four",
+      "title": "Optimal tree decompositions with bag treewidth at most four",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/pdf/2511.22196#page=23",
+      "scope": "Every finite simple graph of maximum degree at most four has a minimum-width tree decomposition in which the graph induced by each bag has treewidth at most four.",
+      "difficulty": "advanced",
+      "mission": "optimal-tree-decompositions-degree-four",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/optimal-tree-decompositions-degree-four/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/optimal-tree-decompositions-degree-four/REVIEW.md",
+      "catalogue": [
+        "optimal-tree-decompositions-degree-four"
+      ]
     },
     {
       "id": "oravcova-sotak",
@@ -4959,6 +5379,20 @@
       ]
     },
     {
+      "id": "pathwidth-four-blowups",
+      "title": "Square-root blowups of graphs of pathwidth four",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/pdf/2212.08739#page=15",
+      "scope": "For each fixed positive r there is C > 0 such that every n-vertex graph excluding the complete graph of order r as a minor is a subgraph of a blowup of a graph of pathwidth at most four in which each vertex is replaced by a clique of size at most C√n.",
+      "difficulty": "advanced",
+      "mission": "pathwidth-four-blowups",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/pathwidth-four-blowups/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/pathwidth-four-blowups/REVIEW.md",
+      "catalogue": [
+        "pathwidth-four-blowups"
+      ]
+    },
+    {
       "id": "pereira-plosker-trumping",
       "title": "When does a countable catalyst have finite Shannon entropy?",
       "status": "written_lean_incomplete",
@@ -5013,6 +5447,20 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/permutation-group-expanders/REVIEW.md",
       "catalogue": [
         "permutation-group-expanders"
+      ]
+    },
+    {
+      "id": "petrov-pair-triple-sums",
+      "title": "Distinct pair and triple sums, equality and sharp growth",
+      "status": "written_unformalized",
+      "source": "https://mathoverflow.net/questions/454590/is-number-of-different-sums-monotone/454618#comment1176994_454618",
+      "scope": "For an integer set A of at least six elements the number W₂ of different sums of two distinct elements is at most the corresponding count W₃ for triples. Equality holds exactly for translates of {0, i, i+j, 3i+j, 3i+2j, 4i+2j} with positive integers i,j. The least ratio W₃/W₂ among n-element sets of integers tends to 5/4 as n tends to infinity. For k ≥ 1 and n ≥ 2k+2, every n-element integer set satisfies Wₖ₊₁ ≥ (1 + 2^(−12k²) − k/n)Wₖ.",
+      "difficulty": "advanced",
+      "mission": "petrov-pair-triple-sums",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/petrov-pair-triple-sums/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/petrov-pair-triple-sums/REVIEW.md",
+      "catalogue": [
+        "petrov-pair-triple-sums"
       ]
     },
     {
@@ -5073,6 +5521,20 @@
       ]
     },
     {
+      "id": "planar-fan-blowups",
+      "title": "Fan blowups of square-root order cannot cover all planar graphs",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/pdf/2407.05936#page=3",
+      "scope": "For every positive c and every sufficiently large n some n-vertex planar graph needs blowup size strictly greater than c√n for containment in any fan blowup.",
+      "difficulty": "advanced",
+      "mission": "planar-fan-blowups",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/planar-fan-blowups/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/planar-fan-blowups/REVIEW.md",
+      "catalogue": [
+        "planar-fan-blowups"
+      ]
+    },
+    {
       "id": "planar-subtraction-games",
       "title": "A finite planar subtraction game with nonsemilinear outcomes",
       "status": "written_unformalized",
@@ -5098,6 +5560,20 @@
       "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/poisson-correlations-bounded-gaps/FORMALIZATION.md",
       "catalogue": [
         "poisson-correlations-bounded-gaps"
+      ]
+    },
+    {
+      "id": "polynomial-j-sets",
+      "title": "Splitting a polynomial J-set into two ordinary J-sets",
+      "status": "written_unformalized",
+      "source": "https://www.combinatorics.org/ojs/index.php/eljc/article/download/v30i4p36/pdf#page=10",
+      "scope": "There are disjoint ordinary J-sets B and C of positive integers whose union is a polynomial J-set even for integer coefficients. Neither cell contains b, b+t, b+t² for positive b and any nonempty finite subsum t of the sequence 2^((j+1)!) indexed by j ≥ 1.",
+      "difficulty": "advanced",
+      "mission": "polynomial-j-sets",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/polynomial-j-sets/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/polynomial-j-sets/AUDIT.md",
+      "catalogue": [
+        "polynomial-j-sets"
       ]
     },
     {
@@ -5159,6 +5635,34 @@
       "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/lean/Conjectures/QuantumSchrijver.lean",
       "catalogue": [
         "quantum-schrijver"
+      ]
+    },
+    {
+      "id": "queffelec-continued-fraction-normal",
+      "title": "Continued fraction normality with sparse digits and linear block complexity",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/pdf/math/0608249#page=9",
+      "scope": "For b ≥ 2, 2 ≤ θ ≤ 5/2 and a nondecreasing unbounded function A on the natural numbers, there is a continued fraction normal Liouville number in (0,1) using only base-b digits zero and one. The gaps between ones tend to infinity, their count through m is eventually at most A(m), and the subsequential limits of the length-n block count divided by n form exactly [1,θ].",
+      "difficulty": "advanced",
+      "mission": "queffelec-continued-fraction-normal",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/queffelec-continued-fraction-normal/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/queffelec-continued-fraction-normal/REVIEW.md",
+      "catalogue": [
+        "queffelec-continued-fraction-normal"
+      ]
+    },
+    {
+      "id": "radial-limits-small-coefficients",
+      "title": "Prescribing radial limits with small Taylor coefficients",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/pdf/1809.07200",
+      "scope": "For every Borel extended-real boundary function, every positive nondecreasing gauge ω tending to zero at zero, and every unbounded positive nondecreasing radial majorant M, there is an analytic function f with |f(z)| ≤ M(|z|) whose radial limits agree with the data almost everywhere. Its coefficients satisfy ∑ |aₙ|²ω(|aₙ|) < ∞ over nonzero coefficients. Under the same gauge and majorant conditions any Borel complex boundary data can be prescribed almost everywhere by radial limits with the same growth and weighted coefficient bounds.",
+      "difficulty": "advanced",
+      "mission": "radial-limits-small-coefficients",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/radial-limits-small-coefficients/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/radial-limits-small-coefficients/REVIEW.md",
+      "catalogue": [
+        "radial-limits-small-coefficients"
       ]
     },
     {
@@ -5306,6 +5810,48 @@
       ]
     },
     {
+      "id": "rubel-bounded-entire",
+      "title": "Two incompatible bounds on transcendental entire functions",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/pdf/1809.07200",
+      "scope": "Take the closed sector of angle π/2 about the negative real ray, together with the closed discs centered at 4ⁿ of radii exp(−4^(n²)) for n ≥ 1. This set is closed. Some transcendental entire function is bounded on it and some transcendental entire function is bounded away from zero outside it. Every entire function satisfying both restrictions is constant.",
+      "difficulty": "advanced",
+      "mission": "rubel-bounded-entire",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/rubel-bounded-entire/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/rubel-bounded-entire/REVIEW.md",
+      "catalogue": [
+        "rubel-bounded-entire"
+      ]
+    },
+    {
+      "id": "rubel-range-univalent-perturbation",
+      "title": "A surjective disc function that loses infinite area under bounded perturbations",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/pdf/1809.07200",
+      "scope": "There is a locally univalent holomorphic function from the disc onto the whole complex plane such that adding any nonconstant bounded holomorphic function of finite Dirichlet integral leaves a set of infinite planar area out of the range.",
+      "difficulty": "advanced",
+      "mission": "rubel-range-univalent-perturbation",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/rubel-range-univalent-perturbation/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/rubel-range-univalent-perturbation/REVIEW.md",
+      "catalogue": [
+        "rubel-range-univalent-perturbation"
+      ]
+    },
+    {
+      "id": "ruzsa-higher-sumsets",
+      "title": "Sharp growth of higher sumsets at a prescribed first increase",
+      "status": "written_unformalized",
+      "source": "https://doi.org/10.1007/978-3-7643-8962-8_10",
+      "scope": "For 1 ≤ D ≤ m, maximize |A+2B| − |A+B| over nonempty finite integer sets with |A| = m and |A+B| = m+D. The maximum lies between D^(3/2)/24 and D√((1+2D+D²/m)/2). Fix 1 ≤ r < h. For each attainable pair m,D with D > 0, the maximum growth from A+rB to A+hB is within positive constant factors of D^(2−r/h) when D ≤ m, and m^(2−r/h)(D/m)^(h/r) otherwise.",
+      "difficulty": "advanced",
+      "mission": "ruzsa-higher-sumsets",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/ruzsa-higher-sumsets/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/ruzsa-higher-sumsets/REVIEW.md",
+      "catalogue": [
+        "ruzsa-higher-sumsets"
+      ]
+    },
+    {
       "id": "ruzsa-slow-bases",
       "title": "Ruzsa’s two-sided sublogarithmic additive bases",
       "status": "written_unformalized",
@@ -5419,6 +5965,20 @@
       "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/seven-speed-spectrum/README.md",
       "catalogue": [
         "seven-speed-spectrum"
+      ]
+    },
+    {
+      "id": "shattered-matchings",
+      "title": "How many disjoint blocks must a maximal intersecting family shatter?",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/pdf/2005.04880v1#page=10",
+      "scope": "For each r ≥ 2 and every n ≥ 2, every maximal intersecting family on n points shatters at least ⌊n/(2r−1)⌋ disjoint r-element blocks. Some maximal intersecting family shatters no more than n/(2r−1) + Cᵣ n(log n/n)^((r−1)/(2(2r−1))) such blocks for a constant depending only on r.",
+      "difficulty": "advanced",
+      "mission": "shattered-matchings",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/shattered-matchings/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/shattered-matchings/REVIEW.md",
+      "catalogue": [
+        "shattered-matchings"
       ]
     },
     {
@@ -5811,6 +6371,20 @@
       ]
     },
     {
+      "id": "taylor-series-centre",
+      "title": "The centers of absolute Taylor convergence in the unit disc",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/pdf/1809.07200v2#page=93",
+      "scope": "Given any nonempty finite subset E of the open unit disc there exists a holomorphic function for which the centers of absolute Taylor convergence form exactly the complement of E in the disc. There is a bounded injective holomorphic function on the disc with absolute Taylor convergence at center zero whose set of all such centers has planar measure zero.",
+      "difficulty": "advanced",
+      "mission": "taylor-series-centre",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/taylor-series-centre/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/taylor-series-centre/REVIEW.md",
+      "catalogue": [
+        "taylor-series-centre"
+      ]
+    },
+    {
       "id": "tight-eight-speeds",
       "title": "All equality cases for eight moving lonely runners",
       "status": "written_lean_incomplete",
@@ -5896,6 +6470,63 @@
       ]
     },
     {
+      "id": "transitive-spheres",
+      "title": "Classification of vertex-transitive Seymour orientations",
+      "status": "lean_complete",
+      "source": "https://arxiv.org/pdf/2603.29626v1#page=22",
+      "scope": "A finite relation is an orientation transitive on vertices with second out-sphere no larger than the first at every vertex if and only if it is built by iterated lexicographic products from edgeless graphs, powers of directed cycles and vertex-transitive regular tournaments, up to isomorphism.",
+      "difficulty": "advanced",
+      "mission": "transitive-spheres",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/transitive-spheres/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/transitive-spheres/REVIEW.md",
+      "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/lean/Conjectures/TransitiveSpheres.lean",
+      "catalogue": [
+        "transitive-spheres"
+      ]
+    },
+    {
+      "id": "tree-partitions-pathwidth",
+      "title": "Tree partitions of optimal order for bounded pathwidth and degree",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/pdf/2605.27780#page=8",
+      "scope": "Every finite graph of pathwidth at most k and maximum degree at most d ≥ 1 has a tree-partition with at most 74d(k + 1) vertices per part. The indexing tree has pathwidth at most (k + 1)(1 + log₂(k + 2)). Some absolute c > 0 works for all k,d ≥ 3. There is a finite graph of pathwidth at most k and maximum degree at most d for which every tree-partition has width at least ckd.",
+      "difficulty": "advanced",
+      "mission": "tree-partitions-pathwidth",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/tree-partitions-pathwidth/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/tree-partitions-pathwidth/REVIEW.md",
+      "catalogue": [
+        "tree-partitions-pathwidth"
+      ]
+    },
+    {
+      "id": "tree-treewidth-3d-grids",
+      "title": "A large-treewidth bag in every decomposition of a triangulated three-dimensional grid",
+      "status": "written_unformalized",
+      "source": "https://arxiv.org/pdf/2410.20333#page=39",
+      "scope": "For n ≥ 2 every tree decomposition of a triangulated n by n by n grid has a bag whose induced graph has treewidth at least n/2 − 1.",
+      "difficulty": "advanced",
+      "mission": "tree-treewidth-3d-grids",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/tree-treewidth-3d-grids/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/tree-treewidth-3d-grids/REVIEW.md",
+      "catalogue": [
+        "tree-treewidth-3d-grids"
+      ]
+    },
+    {
+      "id": "treewidth-weak-diameter",
+      "title": "A quadratic weak diameter bound for two colors",
+      "status": "written_unformalized",
+      "source": "https://web.math.princeton.edu/~pds/barbados26/problems2.pdf",
+      "scope": "For each integer k ≥ 1 every finite simple graph of treewidth at most k admits a two-coloring under which any two vertices connected by a monochromatic path are at distance at most 4k² + 3k − 2 in the whole graph.",
+      "difficulty": "advanced",
+      "mission": "treewidth-weak-diameter",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/treewidth-weak-diameter/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/treewidth-weak-diameter/REVIEW.md",
+      "catalogue": [
+        "treewidth-weak-diameter"
+      ]
+    },
+    {
       "id": "turan-augmented-pentagon",
       "title": "An upper bound for augmented three-chromatic graphs",
       "status": "written_lean_incomplete",
@@ -5922,6 +6553,20 @@
       "formalization": "https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/lean/Conjectures/MotzkinCompact.lean",
       "catalogue": [
         "two-difference-motzkin"
+      ]
+    },
+    {
+      "id": "two-path-separators",
+      "title": "Two shortest paths need not balance a planar graph",
+      "status": "written_unformalized",
+      "source": "https://web.math.princeton.edu/~pds/barbados26/problems2.pdf",
+      "scope": "There is a constant c > 0 such that for every sufficiently large n a planar n-vertex graph defeats every pair of shortest paths. The first is shortest in the original graph. The second may be shortest either there or after deleting the first. Some component after both deletions has more than (1/2+c)n vertices.",
+      "difficulty": "advanced",
+      "mission": "two-path-separators",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/two-path-separators/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/two-path-separators/REVIEW.md",
+      "catalogue": [
+        "two-path-separators"
       ]
     },
     {
@@ -5954,6 +6599,20 @@
       ]
     },
     {
+      "id": "unavoidable-equations-j-sets",
+      "title": "A polynomial curve criterion for unavoidable equations in J-sets",
+      "status": "written_unformalized",
+      "source": "https://www.combinatorics.org/ojs/index.php/eljc/article/download/v30i4p36/pdf#page=11",
+      "scope": "Let R be an integer polynomial in s ≥ 1 variables and d ≥ 1. Every set passing the degree-d polynomial J-test contains x₀,…,xₛ, not all equal, with R(x₁−x₀,…,xₛ−x₀) = 0 exactly when R vanishes identically along a nonzero tuple of rational polynomials of degree at most d vanishing at zero.",
+      "difficulty": "advanced",
+      "mission": "unavoidable-equations-j-sets",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/unavoidable-equations-j-sets/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/unavoidable-equations-j-sets/AUDIT.md",
+      "catalogue": [
+        "unavoidable-equations-j-sets"
+      ]
+    },
+    {
       "id": "unavoidable-near-complete",
       "title": "Unavoidable hypergraphs at near-complete density",
       "status": "written_unformalized",
@@ -5965,6 +6624,20 @@
       "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/560269ba4213a56063f21a89806e8ffb75ffd936/results/unavoidable-near-complete/sources.md",
       "catalogue": [
         "unavoidable-near-complete"
+      ]
+    },
+    {
+      "id": "unbranched-level-curve",
+      "title": "A regular level curve of infinite length in the disc",
+      "status": "written_unformalized",
+      "source": "https://doi.org/10.1090/S0002-9939-1982-0660605-9",
+      "scope": "A bounded holomorphic function on the unit disc has a positive modulus level with nonzero derivative everywhere on that level. One connected component is a simple real analytic curve of infinite length, tending at both ends to the same point of the unit circle.",
+      "difficulty": "advanced",
+      "mission": "unbranched-level-curve",
+      "proof": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/unbranched-level-curve/PROOF.md",
+      "proof_review": "https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/unbranched-level-curve/REVIEW.md",
+      "catalogue": [
+        "unbranched-level-curve"
       ]
     },
     {
