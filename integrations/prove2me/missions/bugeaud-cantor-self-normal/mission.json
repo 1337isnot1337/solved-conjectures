@@ -1,0 +1,46 @@
+{
+  "name": "Almost every Cantor parameter gives a self-normal base",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "number-theory",
+    "dynamical-systems"
+  ],
+  "goal": "Prove2MeSelfNormalCantor.almost_every_base",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeSelfNormalCantor",
+      "title": "Almost every Cantor parameter gives a self-normal base — definitions",
+      "file": "Definitions/Def_Prove2MeSelfNormalCantor.lean",
+      "natural_language_statement": "Uniform binary digits become ternary digits zero and two. The base map takes the fractional part after multiplication. Genericity asks for convergence of all continuous time averages from 1 to the integrals against an absolutely continuous invariant probability on the unit interval.",
+      "source": "Bugeaud, Problem 10.60. Application of the parameter theorem to the middle-third Cantor law. https://staff.dc.uba.ar/becher/aa/Bugeaud2012.pdf#page=240",
+      "tags": [
+        "number-theory",
+        "dynamical-systems",
+        "normal-numbers",
+        "beta-expansions"
+      ],
+      "readback_sha256": "bc4020e2e9768625ed12f01a6f841c2fe294cc83d3700a720f806f5c242b10ed",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "definitions-readback.md"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeSelfNormalCantor.almost_every_base",
+      "title": "Almost every Cantor parameter gives a self-normal base",
+      "file": "missions/bugeaud-cantor-self-normal/goal.lean",
+      "natural_language_statement": "Sample t from the fair middle-third Cantor law. For almost every such t, the orbit of 1 under x ↦ (1+t)x mod 1 is generic for the absolutely continuous invariant probability of that transformation.\n\n[Original source](https://staff.dc.uba.ar/becher/aa/Bugeaud2012.pdf#page=240) · [Published result](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/bugeaud-cantor-self-normal/README.md) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/bugeaud-cantor-self-normal/PROOF.md) · [Source and scope](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/bugeaud-cantor-self-normal/REVIEW.md) · [Fixed-base argument](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/bugeaud-cantor-self-normal/RIGIDITY.md) · [Source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/bugeaud-cantor-self-normal/SOURCES.md)",
+      "source": "Bugeaud, Problem 10.60. Application of the parameter theorem to the middle-third Cantor law. https://staff.dc.uba.ar/becher/aa/Bugeaud2012.pdf#page=240",
+      "tags": [
+        "number-theory",
+        "dynamical-systems",
+        "normal-numbers",
+        "beta-expansions"
+      ],
+      "readback_sha256": "cbad9daa178cc786aea800202017e98e921d510eafed094dff2c67952db60da6",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "goal-readback.md"
+    }
+  ],
+  "description": "description.md"
+}

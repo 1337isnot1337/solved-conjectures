@@ -1,0 +1,46 @@
+{
+  "name": "A five-fourths bound for Rosen’s greedy pair count",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "number-theory",
+    "combinatorics"
+  ],
+  "goal": "Prove2MeRosenGreedy.five_fourths",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeRosenGreedy",
+      "title": "A five-fourths bound for Rosen’s greedy pair count — definitions",
+      "file": "Definitions/Def_Prove2MeRosenGreedy.lean",
+      "natural_language_statement": "The prefix count through index k includes all 0 ≤ i ≤ j ≤ k with j ≥ 1 and sum at most n. After each index k ≥ 1, take the first larger integer m with prefix count below m.",
+      "source": "Erdős problem 954, Rosen sequence with zero. Theorem (1) of the proof. https://www.erdosproblems.com/954",
+      "tags": [
+        "number-theory",
+        "combinatorics",
+        "greedy-sequences",
+        "additive-bases"
+      ],
+      "readback_sha256": "b0984a238553067aaaae7ff0de0c8b640f385b94056c3785df3f92740cf7b25f",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "definitions-readback.md"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeRosenGreedy.five_fourths",
+      "title": "A five-fourths bound for Rosen’s greedy pair count",
+      "file": "missions/erdos-954-rosen-sequence/goal.lean",
+      "natural_language_statement": "Let the sequence start at zero and one and continue by taking the least next integer whose current pair count falls short of that integer. For every n ≥ 0 the number R(n) of unordered pairs summing to at most n satisfies n ≤ R(n) ≤ 5n/4. Pairs may repeat a term and may use zero, except for the pair of two zeros.\n\n[Original source](https://www.erdosproblems.com/954) · [Published result](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/erdos-954-rosen-sequence/README.md) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/erdos-954-rosen-sequence/PROOF.md) · [Source and scope](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/erdos-954-rosen-sequence/AUDIT.md) · [Rosen’s sequence](https://oeis.org/A390642) · [1977 survey](https://www.renyi.hu/~p_erdos/1977-27.pdf#page=29)",
+      "source": "Erdős problem 954, Rosen sequence with zero. Theorem (1) of the proof. https://www.erdosproblems.com/954",
+      "tags": [
+        "number-theory",
+        "combinatorics",
+        "greedy-sequences",
+        "additive-bases"
+      ],
+      "readback_sha256": "bec439b8b49a7616cc212de16bb8c8a62368118b35275bcd9024d70514529c2f",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "goal-readback.md"
+    }
+  ],
+  "description": "description.md"
+}

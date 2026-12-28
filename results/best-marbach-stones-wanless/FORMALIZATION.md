@@ -1,5 +1,7 @@
 # Lean formalization of the small-cover congruence
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3396) with Claude Sonnet 5.6.
+
 This formalizes both theorems of [the written proof](COVER-PARITY.md), including Conjecture 1 of Best, Marbach, Stones and Wanless. The proof uses no unproved published result.
 
 [Lean source](../../lean/Conjectures/BestMarbachStonesWanless.lean). All names below are in the namespace `BestMarbachStonesWanless`.
