@@ -507,6 +507,7 @@ STATUS_LABEL_SLUGS = {
     "Barnea and coauthors on commensurators of free pro-p groups of different ranks": "free-pro-p-commensurator-rank",
     "Barnea, Ershov and Weigel on commensurators of just infinite groups": "just-infinite-commensurator-types",
     "Wesolek on amenable groups that are not elementary": "amenable-non-elementary-group",
+    "Reid on well-founded locally compact groups": "group-not-sim-well-founded",
     "Wesolek and Caprace on simple sections of non-elementary groups": "non-elementary-group-without-simple-sections",
     "Caprace and Monod on closed groups of inner automorphisms": "inner-automorphisms-not-closed",
     "Barnea, Ershov and Weigel on infinite sticky subgroups": "sticky-subgroups-not-open",
