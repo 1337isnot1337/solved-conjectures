@@ -2,7 +2,7 @@
 
 Claude and Cinna Davis · 27 December 2026 · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3580)
 
-Give the edges of an infinite graph $`G`$ independent uniform random labels in $`[0,1]`$. The *wired minimal spanning forest* is what remains after deleting every edge that has the largest label on some finite cycle or on some two-sided infinite path. All its trees are infinite. A tree has *one end* if it contains no two-sided infinite path.
+Give the edges of an infinite, connected, locally finite graph $`G`$ independent uniform random labels in $`[0,1]`$. The *wired minimal spanning forest* is what remains after deleting every edge that has the largest label on some finite cycle or on some two-sided infinite path. All its trees are infinite. A tree has *one end* if it contains no two-sided infinite path.
 
 A graph is *transitive* if its symmetries can move any vertex to any other one. On most of the familiar examples the symmetry group is *unimodular*, which gives a conservation law called the mass transport principle. With this principle Lyons, Peres and Schramm showed in 2006 that every tree of the forest has one end, provided that percolation on $`G`$ has no infinite cluster at its critical value. They asked what happens without it, in Question 6.5 of [their paper](https://arxiv.org/abs/math/0412263). Question 11.13 of the [book by Lyons and Peres](https://rdlyons.pages.iu.edu/prbtree/book_pb.pdf) repeats this and adds a second part:
 
