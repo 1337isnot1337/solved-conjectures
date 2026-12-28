@@ -2620,6 +2620,12 @@ jobs:
       - name: Check Farey tessellation and inequalities for minimal spanning forests and uniqueness
         if: ${{ !contains(steps.scope.outputs.skip, ',v3538,') }}
         run: python3 -I -B results/benjamini-schramm-minimal-spanning-forests/check.py
+      - name: Check free products and duality for the uniqueness threshold and invariant spanning trees
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3568,') }}
+        run: python3 -I -B results/uniqueness-threshold-invariant-spanning-trees/check.py
+      - name: Check the counting inequality for ends in the wired minimal spanning forest
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3580,') }}
+        run: python3 -I -B results/wired-minimal-spanning-forest-ends/check.py
       - name: Check intersecting families with distinct set sizes
         if: ${{ !contains(steps.scope.outputs.skip, ',v3270,') }}
         run: python3 -I -B results/distinct-size-fractional-families/check_construction.py

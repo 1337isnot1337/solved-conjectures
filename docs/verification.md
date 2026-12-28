@@ -5089,6 +5089,26 @@ Run `python3 results/xu-zhou-laplacian-diameter/check.py` for exact rational ine
 
 The [mixed-group threshold proof](../results/ma-tang-random-subset-sums/PROOF.md), its [remainder supplement](../results/ma-tang-random-subset-sums/BOUNDED-REMAINDER.md) and [Han’s simultaneous saturation proof](../results/han-spherical-harmonic-saturation/PROOF.md) are analytic arguments independently checked against their primary sources. No finite-range search or Lean proof is used.
 
+## Lyons–Peres–Schramm on one-ended trees in the wired minimal spanning forest
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/wired-minimal-spanning-forest-ends/PROOF.md) is written. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/wired-minimal-spanning-forest-ends/REVIEW.md) records who read it. The following check uses only the Python standard library.
+
+```sh
+python3 -I -B results/wired-minimal-spanning-forest-ends/check.py
+```
+
+It tests the counting inequality of Lemma 1 with exact arithmetic on small graphs. It does not prove the theorem.
+
+## Lyons–Peres on the uniqueness threshold and invariant spanning trees
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/uniqueness-threshold-invariant-spanning-trees/PROOF.md) is written. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/uniqueness-threshold-invariant-spanning-trees/REVIEW.md) records who read it. The following check uses only the Python standard library.
+
+```sh
+python3 -I -B results/uniqueness-threshold-invariant-spanning-trees/check.py
+```
+
+It tests facts about two free products, the planar duality on finite trees and the constants of the proof. It does not prove the theorem.
+
 ## Benjamini–Schramm on minimal spanning forests and uniqueness
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/benjamini-schramm-minimal-spanning-forests/PROOF.md) is written. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/benjamini-schramm-minimal-spanning-forests/REVIEW.md) records who read it. The following check uses only the Python standard library.
