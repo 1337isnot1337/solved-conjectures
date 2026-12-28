@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 613 ranked results:** ✅ 304 verified · 🟡🟢 74 partial · ⬜ 235 none
+**Lean proofs of the 613 ranked results:** ✅ 305 verified · 🟡🟢 74 partial · ⬜ 234 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -163,7 +163,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **169.** [Huynh and coauthors on universal graphs for list colouring](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/list-colour-universal/README.md) | ⬜ | **451.** [Dougherty-Bliss–Galván–Polley–Shuster’s separable derangement conjecture](results/separable-derangements-limit/) | 🟡 |
 | **170.** [Lehner’s problem on universal graphs for classes with few balls](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/small-class-universal/README.md) | ✅ | **452.** [Dougherty-Bliss–Galván–Polley–Shuster’s separable derangement asymptotic conjecture](results/separable-derangements-asymptotic/) | 🟡 |
 | **171.** [Liu–Norin–Wood on tree-decompositions of 3-dimensional grids](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-treewidth-3d-grids/README.md) | ⬜ | **453.** [Cameron–Gewurz–Merola on the cycle index of generalised wreath products](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/wreath-cycle-index/README.md) | ⬜ |
-| **172.** [Dvořák and coauthors on nearest-neighbour graphs in products](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/nearest-neighbour-product-structure/README.md) | ⬜ | **454.** [Hart–Rowley’s involution length profile conjectures](results/hart-rowley-involution-lengths/) | 🟢 |
+| **172.** [Dvořák and coauthors on nearest-neighbour graphs in products](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/nearest-neighbour-product-structure/README.md) | ✅ | **454.** [Hart–Rowley’s involution length profile conjectures](results/hart-rowley-involution-lengths/) | 🟢 |
 | **173.** [Huynh and coauthors on acyclic colouring and universal graphs for surfaces](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/acyclic-genus-universal/README.md) | ⬜ | **455.** [Dukes’s parity conjectures for signed involutions](results/dukes-signed-involutions/) | ✅ |
 | **174.** [Chen–Liu–Qi–Yang’s star-colored clique conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ordered-star-cliques/README.md) | ⬜ | **456.** [Best–Marbach–Stones–Wanless on small covers of Latin squares](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/best-marbach-stones-wanless/README.md) | ✅ |
 | **175.** [Gerbner–Tompkins–Zhou on expansions with bounded matching number](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gtz-expansion-matching/README.md) | ⬜ | **457.** [Billey–Konvalinka–Swanson on rectangular tableaux](results/bks-rectangular-tableaux/) | ⬜ |

@@ -18643,7 +18643,18 @@ run_cmd do
     `HarmonicOvershoots.product_theorem,
     `HarmonicOvershoots.no_second_term,
     `HarmonicOvershoots.transcendental_exp_one,
-    `HarmonicOvershoots.eventually_forall_lt_abs]
+    `HarmonicOvershoots.eventually_forall_lt_abs,
+    `NearestNeighbourProducts.exists_nnGraph_not_isContained,
+    `NearestNeighbourProducts.exists_ballPacking_not_cliqueSum,
+    `NearestNeighbourProducts.not_conjecture28,
+    `NearestNeighbourProducts.not_exists_treewidth_bound,
+    `NearestNeighbourProducts.conjecture28_one,
+    `NearestNeighbourProducts.conjecture28_line,
+    `NearestNeighbourProducts.conjecture28_iff_of_ne_two,
+    `NearestNeighbourProducts.conjecture28_iff,
+    `NearestNeighbourProducts.not_openProblem29,
+    `NearestNeighbourProducts.not_openProblem29_self,
+    `NearestNeighbourProducts.exists_nnGraph_not_isContained_general]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

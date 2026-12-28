@@ -10496,6 +10496,14 @@ modules=(
   Conjectures.HarmonicOvershoots.EulerExpansion
   Conjectures.HarmonicOvershoots.Logarithmic
   Conjectures.HarmonicOvershoots
+  Conjectures.NearestNeighbourProducts.Treewidth
+  Conjectures.NearestNeighbourProducts.Products
+  Conjectures.NearestNeighbourProducts.Construction
+  Conjectures.NearestNeighbourProducts.Geometry
+  Conjectures.NearestNeighbourProducts.Grid
+  Conjectures.NearestNeighbourProducts.Placement
+  Conjectures.NearestNeighbourProducts.Positive
+  Conjectures.NearestNeighbourProducts
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

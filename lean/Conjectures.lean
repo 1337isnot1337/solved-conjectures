@@ -2756,3 +2756,4 @@ import Conjectures.OptimalTreeDecompositions
 import Conjectures.PositiveOperatorRange
 import Conjectures.TreewidthWeakDiameter
 import Conjectures.HarmonicOvershoots
+import Conjectures.NearestNeighbourProducts
