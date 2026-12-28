@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on mixing perturbations of the identity
+
+New Lean modules give the positive answer to [Question 5.9 of Li and Liao](results/mixing-shift-perturbations/FORMALIZATION.md) on the density of mixing operators among perturbations of the identity by weighted shifts.
+
 ## 28 December 2026 — Lean proof on sublinear rank with distinct labels
 
 [Theo Coates](https://github.com/Theo7c) used Claude Opus 5.6 to formalize [the negative answer](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-rank/FORMALIZATION.md) to Open Problem 16 of Balachandran, Mathew and Mishra, the criterion for how large the distinct integer labels must be, and the lower bound for at most a fixed number of values.

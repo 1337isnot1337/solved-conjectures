@@ -5628,6 +5628,10 @@ The Lean module [`ErdosAdjacentGcdPermutations.lean`](https://github.com/1337isn
 
 The Lean module [`TournamentRank.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/TournamentRank.lean) proves the counterexample with distinct integer labels, the height criterion and the lower bound for few values. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-rank/FORMALIZATION.md).
 
+## Li–Liao on mixing perturbations of the identity by weighted shifts
+
+The Lean module [`MixingShiftPerturbations.lean`](../lean/Conjectures/MixingShiftPerturbations.lean) proves that the mixing operators are dense among the perturbations of the identity by bilateral weighted shifts with weights in c₀(ℤ). It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/mixing-shift-perturbations/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

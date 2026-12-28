@@ -18948,7 +18948,15 @@ run_cmd do
     `TournamentRank.minRank_isLittleO_iff,
     `TournamentRank.exists_rank_le_of_height,
     `TournamentRank.card_le_of_labels_le,
-    `TournamentRank.card_le_mul_rank]
+    `TournamentRank.card_le_mul_rank,
+    `MixingShiftPerturbations.dense_isMixing_lp,
+    `MixingShiftPerturbations.dense_isMixing_c0,
+    `MixingShiftPerturbations.exists_weight_isMixing_lp_c0,
+    `MixingShiftPerturbations.one_stage_linear,
+    `MixingShiftPerturbations.isMixing_of_small_left_weights,
+    `MixingShiftPerturbations.norm_lpShift_sub,
+    `MixingShiftPerturbations.dense_isTopologicallyErgodic_lp,
+    `MixingShiftPerturbations.dense_isMildlyMixing_lp]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
