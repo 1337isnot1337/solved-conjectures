@@ -5494,6 +5494,10 @@ The Lean module [`EulerianLatticeUpperBound.lean`](https://github.com/1337isnot1
 
 The Lean module [`FullStarMatching.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/FullStarMatching.lean) proves Theorems 1 to 4 and the quantitative statements of Theorem 5. The bound for the number of bit operations is not formalized. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/full-star-matching/FORMALIZATION.md).
 
+## Huang–Liu on an interval of blowup thresholds
+
+The Lean module [`BlowupThresholdInterval.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/BlowupThresholdInterval.lean) proves that every rational number from 2/5 up to but not including 1/2 is the blowup threshold of a connected graph with chromatic number 3. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/blowup-threshold-interval/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

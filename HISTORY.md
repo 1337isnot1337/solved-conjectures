@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on an interval of blowup thresholds
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the proof of Conjecture 4.8 of Huang and Liu](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/blowup-threshold-interval/FORMALIZATION.md). Every rational number in $`[\frac25,\frac12)`$ is a blowup threshold.
+
 ## 28 December 2026 — Partial Lean proof on full stars
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the exact answer for full stars with a bounded matching number](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/full-star-matching/FORMALIZATION.md), including the criterion with affine planes. The bound for the number of bit operations is not formalized.

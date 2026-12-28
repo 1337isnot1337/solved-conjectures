@@ -2765,3 +2765,4 @@ import Conjectures.IntersectingShadowThreshold
 import Conjectures.L1SumsPackingConstant
 import Conjectures.EulerianLatticeUpperBound
 import Conjectures.FullStarMatching
+import Conjectures.BlowupThresholdInterval

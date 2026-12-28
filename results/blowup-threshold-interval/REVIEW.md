@@ -1,6 +1,6 @@
 # Review of the proof
 
-27 December 2026. This record covers [PROOF.md](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/blowup-threshold-interval/PROOF.md). All checks were internal to the project and done by reading. There is no external referee report and no Lean verification.
+27 December 2026. This record covers [PROOF.md](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/blowup-threshold-interval/PROOF.md). All checks were internal to the project and done by reading. There is no external referee report. A [Lean proof](FORMALIZATION.md) was added later.
 
 ## Who checked what
 

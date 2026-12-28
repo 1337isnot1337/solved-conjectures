@@ -18754,7 +18754,18 @@ run_cmd do
     `FullStarMatching.theorem_five_estimate,
     `FullStarMatching.theorem_five_links,
     `FullStarMatching.theorem_five_template,
-    `FullStarMatching.theorem_five_sizes_partial]
+    `FullStarMatching.theorem_five_sizes_partial,
+    `BlowupThresholdInterval.blowupThreshold_H_bounds,
+    `BlowupThresholdInterval.blowupThreshold_H_bounds',
+    `BlowupThresholdInterval.blowupThreshold_H_eq,
+    `BlowupThresholdInterval.rational_blowupThreshold,
+    `BlowupThresholdInterval.huang_liu_conjecture_4_8,
+    `BlowupThresholdInterval.parameters_iff,
+    `BlowupThresholdInterval.Icc_subset_closure_thresholds,
+    `BlowupThresholdInterval.maximalFree_iff,
+    `BlowupThresholdInterval.blowupThreshold_mem_Icc,
+    `BlowupThresholdInterval.H_connected,
+    `BlowupThresholdInterval.H_chromaticNumber]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

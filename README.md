@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 613 ranked results:** ✅ 312 verified · 🟡🟢 75 partial · ⬜ 226 none
+**Lean proofs of the 613 ranked results:** ✅ 313 verified · 🟡🟢 75 partial · ⬜ 225 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -126,7 +126,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **132.** [Yan–Peng’s sparse hypergraph conjecture](results/yan-peng-sparse-perfection/) | ✅ | **414.** [Banakh–Protasov on closeness and metrizability](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/closeness-coarse-structures/README.md) | ⬜ |
 | **133.** [Distel and coauthors on the logarithmic factor for blowups of fans](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/planar-fan-blowups/README.md) | ⬜ | **415.** [Braun–Bruegge’s minimum facet conjecture](results/braun-bruegge-minimum-facets/) | ✅ |
 | **134.** [Gishboliner–Huang–Liu on positive homomorphism thresholds](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/homomorphism-threshold-positivity/README.md) | ⬜ | **416.** [Abreu–Brondani–de Lima–Oliveira’s adjacency Nordhaus–Gaddum conjecture](results/abreu-brondani-adjacency-nordhaus-gaddum/) | ✅ |
-| **135.** [Huang–Liu on an interval of blowup thresholds](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/blowup-threshold-interval/README.md) | ⬜ | **417.** [Barrett–Evans–Hall–Kempton’s spectrally extreme graph conjecture](results/barrett-evans-hall-kempton-se/) | ✅ |
+| **135.** [Huang–Liu on an interval of blowup thresholds](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/blowup-threshold-interval/README.md) | ✅ | **417.** [Barrett–Evans–Hall–Kempton’s spectrally extreme graph conjecture](results/barrett-evans-hall-kempton-se/) | ✅ |
 | **136.** [Huang–Liu on accumulation points of blowup thresholds](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/blowup-threshold-accumulation-points/README.md) | ⬜ | **418.** [Barrett–Evans–Hall–Kempton’s dandelion conjecture and connected-complement minimum](results/barrett-evans-hall-kempton-dandelion/) | ✅ |
 | **137.** [Erdős–Szemerédi’s weak Δ-system question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-szemeredi-weak-delta-systems/README.md) | ✅ | **419.** [Steinerberger’s closed-geodesic compactness problem](results/steinerberger-closed-geodesic-compactness/) | ✅ |
 | **138.** [Pilipczuk on weak diameter colorings of bounded treewidth graphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/treewidth-weak-diameter/README.md) | ✅ | **420.** [Mauldin’s circle subgroup problem](results/mauldin-circle-origami/) | ✅ |
