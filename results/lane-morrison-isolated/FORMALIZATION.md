@@ -1,5 +1,7 @@
 # Lean formalization of the isolated-edge theorem
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3740) with Claude Opus 5.6.
+
 The Lean module proves every theorem of the written note, including the extension theorem, the coloring lemma behind it and the sharpness of its order. No published theorem is assumed.
 
 [Lean source](../../lean/Conjectures/LaneMorrisonIsolated.lean). The supporting files are in [the folder of the same name](../../lean/Conjectures/LaneMorrisonIsolated).
@@ -58,7 +60,7 @@ The case $`s=2`$ is `exists_not_forces_of_degree_le`: for large $`k`$, a finite 
 
 - The written proof cites theorems of Alon, of Babai, and of Alon, Lefmann and Rödl. The Lean proof does not use them as hypotheses. The isolated-edge case is the extension theorem with $`h=2`$. The lower bound for $`N(k)`$ follows from the deletion claim.
 - The upper bound for $`N(k)`$ is `exists_forces_top`. Its proof chooses vertices one at a time with random weights and controls the process by an exponential potential.
-- The coloring lemma uses an averaging bound in place of the bounded differences and Chernoff inequalities. It reuses the local lemma already proved for the Yan–Peng result.
+- The coloring lemma uses an averaging bound in place of the bounded differences and Chernoff inequalities. It reuses the [lopsided local lemma](https://github.com/1337isnot1337/solved-conjectures/blob/b99d8078cd62c20d8b3573d0ee5d0e3b8c098a29/lean/Conjectures/YanPengSparsePerfection/LLL.lean#L55-L63) that [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed with Claude Opus 5.5 in [the Yan–Peng formalization](https://github.com/1337isnot1337/solved-conjectures/pull/2635).
 - The linear upper bound for the saturation numbers is proved directly instead of being cited from Lane and Morrison.
 
 The constants are not optimized. The comparison of $`K_k`$ with $`K_k\sqcup F`$ is proved only for sufficiently large $`k`$, with no explicit threshold. The module does not treat the variant in which a coloring is fixed before the missing edge is added.

@@ -10835,6 +10835,26 @@ modules=(
   Conjectures.ThinPartitionsOnOmega.Martin
   Conjectures.ThinPartitionsOnOmega.Thin
   Conjectures.ThinPartitionsOnOmega
+  Conjectures.OneIntersectionCocliques.Chain
+  Conjectures.OneIntersectionCocliques.Cube
+  Conjectures.OneIntersectionCocliques.Fano
+  Conjectures.OneIntersectionCocliques.Graph
+  Conjectures.OneIntersectionCocliques.Numbers
+  Conjectures.OneIntersectionCocliques.Scheme
+  Conjectures.OneIntersectionCocliques
+  Conjectures.RothbergerPropertySorgenfrey.Basic
+  Conjectures.RothbergerPropertySorgenfrey.Coding
+  Conjectures.RothbergerPropertySorgenfrey.Martin
+  Conjectures.RothbergerPropertySorgenfrey
+  Conjectures.WeaklyDisjointOperators.Ansari
+  Conjectures.WeaklyDisjointOperators.Basic
+  Conjectures.WeaklyDisjointOperators.Shifts
+  Conjectures.WeaklyDisjointOperators
+  Conjectures.MixingShiftPerturbations.Coefficients
+  Conjectures.MixingShiftPerturbations.Criterion
+  Conjectures.MixingShiftPerturbations.Dynamics
+  Conjectures.MixingShiftPerturbations.Stage
+  Conjectures.MixingShiftPerturbations
   Conjectures.LaneMorrisonIsolated.AntiRamsey
   Conjectures.LaneMorrisonIsolated.Coloring
   Conjectures.LaneMorrisonIsolated.Conflict

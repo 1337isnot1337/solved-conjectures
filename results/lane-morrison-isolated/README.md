@@ -14,4 +14,6 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 
 The [source record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/lane-morrison-isolated/SOURCES.md) compares the proper-coloring question with the version in which a coloring is fixed before a missing edge is added. The [independent reviews](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/lane-morrison-isolated/REVIEW.md) cover both the isolated-edge argument and the stronger extension.
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3740) with Claude Opus 5.6.
+
 **Lean status:** full. Every theorem of the note is [proved in Lean](FORMALIZATION.md).
