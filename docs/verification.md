@@ -48,6 +48,18 @@ The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/mai
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/optimal-tree-decompositions-degree-four/PROOF.md) is written and self-contained. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/optimal-tree-decompositions-degree-four/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
 
+## Duren’s Tauberian estimate for coefficients of univalent functions
+
+The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/duren-tauberian-coefficients/PROOF.md) gives the estimate and examples that show that its exponent is best possible. It uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/duren-tauberian-coefficients/REVIEW.md) gives the reviewed version, a small numerical check and the search for earlier work.
+
+## Paths of finite length to the boundary of a finely open set
+
+The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/finely-open-finite-paths/PROOF.md) covers every finely open set with a complement that is not polar, in every dimension from 2 on. It uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/finely-open-finite-paths/REVIEW.md) gives the reviewed version and the search for earlier work.
+
+## Øksendal’s question on curves that end at a non-peak point
+
+The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-peak-points-finite-paths/PROOF.md) covers every compact plane set and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-peak-points-finite-paths/REVIEW.md) gives the reviewed version and the search for earlier work.
+
 ## Liu–Norin–Wood on tree-decompositions of 3-dimensional grids
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-treewidth-3d-grids/PROOF.md) is written and self-contained, apart from the remark on maximum degree $`7`$. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-treewidth-3d-grids/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
