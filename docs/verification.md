@@ -5876,6 +5876,10 @@ The Lean module [`SubmaximalMinorsGin.lean`](../lean/Conjectures/SubmaximalMinor
 
 The Lean module [`DurenTauberianCoefficients.lean`](../lean/Conjectures/DurenTauberianCoefficients.lean) proves the estimate for every rate on the radius and that the exponent is best possible. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/duren-tauberian-coefficients/FORMALIZATION.md).
 
+## Øksendal’s question on curves that end at a non-peak point
+
+The Lean module [`NonPeakPointsFinitePaths.lean`](../lean/Conjectures/NonPeakPointsFinitePaths.lean) proves both theorems for every compact plane set, with the cited facts on peak points and Gleason parts. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/non-peak-points-finite-paths/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

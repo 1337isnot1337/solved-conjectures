@@ -2842,4 +2842,5 @@ import Conjectures.IntersectingFamilyDegree
 import Conjectures.AbelianMinimumCovers
 import Conjectures.SubmaximalMinorsGin
 import Conjectures.StabbingTrianglesFlats
+import Conjectures.NonPeakPointsFinitePaths
 import Conjectures.DurenTauberianCoefficients
