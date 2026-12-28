@@ -1,5 +1,7 @@
 # Lean formalization of suitable sets in extensions and countable unions
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3746) with Claude Opus 5.6.
+
 The Lean development proves Theorems 1, 2 and 3 of the [written proof](proof.md), without any unproved hypothesis. The main file is [SuitableSetExtensions.lean](../../lean/Conjectures/SuitableSetExtensions.lean). The proofs use only the axioms `propext`, `Classical.choice` and `Quot.sound`.
 
 ## Definitions

@@ -10909,6 +10909,15 @@ modules=(
   Conjectures.ErdosPurdyIsoscelesTriangles.Stability
   Conjectures.ErdosPurdyIsoscelesTriangles.Weights
   Conjectures.ErdosPurdyIsoscelesTriangles
+  Conjectures.BeckerSchwarzianConvergence.Basic
+  Conjectures.BeckerSchwarzianConvergence.Distances
+  Conjectures.BeckerSchwarzianConvergence.Extension
+  Conjectures.BeckerSchwarzianConvergence.Quasiconformal
+  Conjectures.BeckerSchwarzianConvergence
+  Conjectures.RubelBoundedEntire.Analysis
+  Conjectures.RubelBoundedEntire.NoZeros
+  Conjectures.RubelBoundedEntire.Set
+  Conjectures.RubelBoundedEntire
   Conjectures.SuitableSetExtensions.Basic
   Conjectures.SuitableSetExtensions.Compact
   Conjectures.SuitableSetExtensions.Complete
