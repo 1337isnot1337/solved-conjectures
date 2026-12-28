@@ -5768,6 +5768,14 @@ The Lean module [`InfiniteMidpointSets.lean`](https://github.com/1337isnot1337/s
 
 The Lean module [`SplittingRichSets.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/SplittingRichSets.lean) proves the theorems on disjoint and almost disjoint families of combinatorially rich and PP-rich sets, which answer Questions 3.3, 5.8 and 5.9 of Zhang. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/splitting-rich-sets/FORMALIZATION.md).
 
+## De Bernardi–Russo–Somaglia on tiling by rotund and smooth balls
+
+The Lean module [`RotundSmoothBallTilings.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/RotundSmoothBallTilings.lean) proves that every normed space embeds isometrically in one tiled by disjoint closed unit balls, with rotundity and smoothness kept. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rotund-smooth-ball-tilings/FORMALIZATION.md).
+
+## Mendès France on uniform distribution in Pisot Cantor sets
+
+The Lean module [`MendesFrancePisotCantor.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/MendesFrancePisotCantor.lean) proves the Pisot property of the cubic bases and the reduction to one observable. The existence of a letter sequence that makes it uniformly distributed is a hypothesis. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mendes-france-pisot-cantor/FORMALIZATION.md).
+
 ## Croft’s question on rotating a body inside a convex set
 
 The Lean module [`CroftRotation.lean`](../lean/Conjectures/CroftRotation.lean) proves the counterexample in every dimension from three on, and that hulls of compact families of balls centred on a line can always be rotated. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/croft-rotation/FORMALIZATION.md).

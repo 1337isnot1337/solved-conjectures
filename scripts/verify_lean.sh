@@ -10981,6 +10981,16 @@ modules=(
   Conjectures.SplittingRichSets.Rich
   Conjectures.SplittingRichSets.Sharp
   Conjectures.SplittingRichSets
+  Conjectures.RotundSmoothBallTilings.Renorm
+  Conjectures.RotundSmoothBallTilings.Stage
+  Conjectures.RotundSmoothBallTilings.Step
+  Conjectures.RotundSmoothBallTilings
+  Conjectures.MendesFrancePisotCantor.Angles
+  Conjectures.MendesFrancePisotCantor.Coeff
+  Conjectures.MendesFrancePisotCantor.Cubic
+  Conjectures.MendesFrancePisotCantor.Reduction
+  Conjectures.MendesFrancePisotCantor.Transfer
+  Conjectures.MendesFrancePisotCantor
   Conjectures.CroftRotation.Balls
   Conjectures.CroftRotation.Counterexample
   Conjectures.CroftRotation.Defs
