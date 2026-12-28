@@ -1,5 +1,7 @@
 # Lean formalization
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3735) with Claude Opus 5.6.
+
 **Status: partial.** The equivalence and every implication in the corollary are complete in Lean. The independence from ZFC is not formalized.
 
 The Lean files prove the equivalence in the [written proof](PROOF.md) and every implication in its corollary. No published theorem is assumed. The last sentence of the corollary, that the equality of the two families is independent of ZFC, is a statement about ZFC and is not formalized. The files contain no `sorry`, and the theorems below use only the axioms `propext`, `Classical.choice` and `Quot.sound`.

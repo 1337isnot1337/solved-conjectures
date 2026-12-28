@@ -32,4 +32,6 @@ The complete argument is in the [proof](https://github.com/1337isnot1337/solved-
 
 ## Verification
 
-This is a written proof without Lean verification. A [program](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/grid-weak-lefschetz/check.py) tests the inequality for 3,129 triples $`(a,b,d)`$ and computes the algebras of 18 random grids directly. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/grid-weak-lefschetz/AUDIT.md) records the sources, the search for earlier answers and the checks.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3730) with Claude Opus 5.6.
+
+**Lean status:** full. The theorems are [proved in Lean](FORMALIZATION.md), including the earlier cases of Favacchio and Migliore. A [program](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/grid-weak-lefschetz/check.py) tests the inequality for 3,129 triples $`(a,b,d)`$ and computes the algebras of 18 random grids directly. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/grid-weak-lefschetz/AUDIT.md) records the sources, the search for earlier answers and the checks.
