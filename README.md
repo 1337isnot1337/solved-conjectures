@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 629 ranked results:** ✅ 370 verified · 🟡🟢 83 partial · ⬜ 176 none
+**Lean proofs of the 629 ranked results:** ✅ 371 verified · 🟡🟢 83 partial · ⬜ 175 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -187,7 +187,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **193.** [Kitaev’s half-order bound for word-representable graphs](results/kitaev-word-representation/) | ✅ | **483.** [Gravgaard–Lee’s mixed Lüroth sumset conjecture](results/gravgaard-lee-mixed-luroth/) | ✅ |
 | **194.** [de Joannis de Verclos’s projective rigidity conjecture](results/de-verclos-projective-rigidity/) | ✅ | **484.** [Gravgaard–Lee’s mixed upper/lower Lüroth conjecture](results/gravgaard-lee-upper-lower-luroth/) | ✅ |
 | **195.** [Erdős on contracted orthogonal zeros](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-contracted-zeros/README.md) | 🟡 | **485.** [Gravgaard–Lee’s large-digit Lüroth sumset conjecture](results/gravgaard-lee-large-luroth/) | ✅ |
-| **196.** [Croft’s question on rotating a body inside a convex set](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/croft-rotation/README.md) | ⬜ | **486.** [Gravgaard–Lee’s Lüroth diameter question](results/gravgaard-lee-diameter-condition/) | ✅ |
+| **196.** [Croft’s question on rotating a body inside a convex set](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/croft-rotation/README.md) | ✅ | **486.** [Gravgaard–Lee’s Lüroth diameter question](results/gravgaard-lee-diameter-condition/) | ✅ |
 | **197.** [The last case of the Ulam–Zahorski interpolation problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ulam-zahorski-d1-d2/README.md) | ✅ | **487.** [Frankl–Gehér–Sagdeev–Tóth’s strictly convex coloring conjecture](results/frankl-geher-sagdeev-toth-strict-convexity/) | ✅ |
 | **198.** [Myroshnychenko–Ryabogin–Saroglou on symmetric projections](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/symmetric-projections/README.md) | ⬜ | **488.** [Distance graphs with three missing differences](results/distance-graph-densities/) | ✅ |
 | **199.** [Erdős’s prescribed critical point problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-prescribed-critical-points/README.md) | 🟡 | **489.** [Erdős–Gyárfás point-degree spectrum conjecture](results/erdos-gyarfas-point-degree-spectrum/) | ✅ |

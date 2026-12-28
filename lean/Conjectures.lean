@@ -2821,4 +2821,5 @@ import Conjectures.RotundSmoothBallTilings
 import Conjectures.MendesFrancePisotCantor
 import Conjectures.ZanelloLevelInterval
 import Conjectures.BlowupThresholdAccumulationPoints
+import Conjectures.CroftRotation
 import Conjectures.GorensteinHilbertMinima

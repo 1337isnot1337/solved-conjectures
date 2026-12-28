@@ -347,7 +347,7 @@ lemma constPart_finrank_le (Z : Submodule (E k) (Q → E k)) :
   classical
   let β := Module.finBasis k (constPart Z)
   let v : Fin (finrank k (constPart Z)) → Q → k := fun x ↦ (β x).1
-  have hv : LinearIndependent k v := 
+  have hv : LinearIndependent k v :=
     β.linearIndependent.map' (constPart Z).subtype (Submodule.ker_subtype _)
   obtain ⟨g, hg⟩ := LinearMap.exists_leftInverse_of_injective (Fintype.linearCombination k v)
     (by

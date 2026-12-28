@@ -1,5 +1,7 @@
 # Lean formalization
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3762) with Claude Opus 5.6.
+
 The [Lean source](../../lean/Conjectures/GorensteinHilbertMinima.lean) proves the written results over every field: the formula for the least entry, the interval theorem, the classification in socle degrees four and five, and the sharpness test for the bound of Migliore, Nagel and Zanello. No published theorem is assumed. The parts of Macaulay's theorem that the argument needs are proved in the [supporting modules](../../lean/Conjectures/GorensteinHilbertMinima).
 
 ## Definitions
@@ -33,6 +35,10 @@ s+\sum_{l=0}^{e-2}b_l(s)+1+b_1(s)\le r .
 * `isLeast_drop_one` and `testCost_four`: for a drop of one the least $`s`$ is four, and its cost is $`4e-3`$.
 * `example_ten`, `example_thirteen`, `example_twentythree` and `prefix_ten`: the written examples for $`e=4`$. The bound $`9`$ for $`r=10`$ is not attained, and the bound $`12`$ for $`r=13`$ is attained. For $`r=23`$ the bound is $`19`$ and the entries $`h_2`$ are the integers from $`20`$ to $`276`$. The first ten cubics cost $`24`$ and the first nine cost $`23`$.
 
+Migliore, Nagel and Zanello credit the example in codimension 13 to Stanley in [Example 5](https://arxiv.org/pdf/math/0609414v3#page=4). Their [note after Question 12](https://arxiv.org/pdf/math/0609414v3#page=7) credits the exclusion in codimension 10 to Boij and Zanello. The general sharpness test covers both examples.
+
 ## Scope
+
+The [written review](AUDIT.md) credits Adrián Vázquez Velasco’s R401 for the interval in characteristic zero and in characteristic greater than the socle degree. The [archived Kiwi release v2.0.0](https://doi.org/10.5281/zenodo.25137867) identifies the collection but does not include R401. The GitHub revision cited in the review was unavailable on 28 December 2026. The Lean proof works over every field and does not import R401.
 
 The proof follows the written argument, with explicit order ideals, functionals and a construction with exterior powers that works over the field of two elements. The written proof cites a theorem of Fortin and Reutenauer over the free skew field. In its place the module `NcRank` proves the rank statement that is needed over the division ring of left fractions of a skew polynomial ring. The comparisons with earlier work and the references to other results in this folder are not part of the formalization.

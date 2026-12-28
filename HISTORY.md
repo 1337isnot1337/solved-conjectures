@@ -1,5 +1,13 @@
 # History
 
+## 28 December 2026 — Lean proof on Gorenstein Hilbert functions
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize the [exact range of a later entry of a Gorenstein Hilbert function](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gorenstein-hilbert-minima/FORMALIZATION.md), given one earlier entry in the first half, over every field. This answers Question 12 of Migliore, Nagel and Zanello.
+
+## 28 December 2026 — Lean proof on Croft's rotation question
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize the [answer to Croft's question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/croft-rotation/FORMALIZATION.md) on rotating a body inside a convex set. They cover the counterexample in every dimension from three on and the positive result for hulls of balls centred on a line.
+
 ## 28 December 2026 — Lean proof on accumulation points of blowup thresholds
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [Conjecture 4.7 of Huang and Liu](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/blowup-threshold-accumulation-points/FORMALIZATION.md). For every integer m at least 2, the number (m-1)/m is an accumulation point of the blowup thresholds.
@@ -7,10 +15,6 @@
 ## 28 December 2026 — Lean proof on Zanello's Interval Conjecture
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3759) with Claude Opus 5.6. New Lean modules [disprove the Interval Conjecture for level algebras](results/zanello-level-interval/FORMALIZATION.md) over every field. In characteristic zero they prove that it holds exactly through socle degree three.
-
-## 28 December 2026 — Lean proof on Gorenstein Hilbert functions
-
-New Lean modules prove the [exact range of a later entry of a Gorenstein Hilbert function](results/gorenstein-hilbert-minima/FORMALIZATION.md), given one earlier entry in the first half, over every field. This answers Question 12 of Migliore, Nagel and Zanello.
 
 ## 28 December 2026 — Partial Lean proof on Pisot Cantor sets
 

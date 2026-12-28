@@ -11030,6 +11030,18 @@ modules=(
   Conjectures.BlowupThresholdAccumulationPoints.Stability
   Conjectures.BlowupThresholdAccumulationPoints.Template
   Conjectures.BlowupThresholdAccumulationPoints
+  Conjectures.CroftRotation.Balls
+  Conjectures.CroftRotation.Counterexample
+  Conjectures.CroftRotation.Defs
+  Conjectures.CroftRotation.Examples
+  Conjectures.CroftRotation.Generic
+  Conjectures.CroftRotation.Glue
+  Conjectures.CroftRotation.Lift
+  Conjectures.CroftRotation.Profile
+  Conjectures.CroftRotation.Rotations
+  Conjectures.CroftRotation.Support
+  Conjectures.CroftRotation.Wedge
+  Conjectures.CroftRotation
   Conjectures.GorensteinHilbertMinima.Colex
   Conjectures.GorensteinHilbertMinima.Compressed
   Conjectures.GorensteinHilbertMinima.CyclicAlgebra
