@@ -45,7 +45,7 @@ The written proof is at <https://github.com/1337isnot1337/solved-conjectures/blo
 
 ## Scope of the review
 
-Separate OpenAI Codex passes examined the lower bound, the matching construction, the Chebyshev comparison and the sources. Three additional independent OpenAI Codex reviews checked the assembled argument in §§1–4, §§5–8 and §9, including estimates (32)–(34) and the small sizes. They used the proof with SHA-256 `f815027827741284190c3759b7ecc8d4d1c5a29842648e66579e7224f1bbb035` before display formatting. This is a mathematical manuscript without formal verification or a claim of external peer review.
+Separate OpenAI Codex passes examined the lower bound, the matching construction, the Chebyshev comparison and the sources. Three additional independent OpenAI Codex reviews checked the assembled argument in §§1–4, §§5–8 and §9, including estimates (32)–(34) and the small sizes. They used the proof with SHA-256 `f815027827741284190c3759b7ecc8d4d1c5a29842648e66579e7224f1bbb035` before display formatting. The [four Lean proofs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-interpolation-length/README.md#external-lean-proof-of-the-mission-goal) cover the statements on the full interval. We checked them separately from these internal reviews.
 
 The literature checks covered the original proceedings and related papers, citation records and searches for exceptional sets, level distributions, shifted Chebyshev nodes and the adjacent catalogue questions. The search included arXiv, Crossref, DataCite, Hexagon and public problem discussions. Citation indexes and OCR of older papers are incomplete. These checks do not establish priority.
 

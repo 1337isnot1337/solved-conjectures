@@ -8,8 +8,7 @@ The theorem of [PROOF.md](PROOF.md) is verified in Lean, including the finite es
 limit superior form and the upper bound for the rotation by $`\sqrt2`$. No published result is
 assumed. The only axioms used are `propext`, `Classical.choice` and `Quot.sound`.
 
-The sharp weighted minimum and the asymptotic coefficient for limit superiors in
-[SHARP.md](SHARP.md) are **not** formalized.
+A separate [Lean proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-aggregate-power-sums/README.md#external-lean-proof-of-the-mission-goal) gives the sharp weighted minimum and the asymptotic coefficient for limit superiors in [the companion paper](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-aggregate-power-sums/SHARP.md).
 
 ## Conventions
 
@@ -95,9 +94,7 @@ Parseval for the sine system and Bessel for the half-integer cosine system.
 
 `aggregate_prefix_bound` has the same statement as the goal of the
 [maximal prefix power sums mission](../../integrations/prove2me/missions/erdos-maximal-prefix-power-sums),
-with identical copies of its definitions in the namespace of this module. The
-[limit superior mission](../../integrations/prove2me/missions/erdos-limsup-power-sums) concerns
-SHARP.md and is not covered.
+with identical copies of its definitions in the namespace of this module. The [proof of the limit superior mission](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-aggregate-power-sums/README.md#external-lean-proof-of-the-mission-goal) uses the mission definitions directly.
 
 ## Check
 
