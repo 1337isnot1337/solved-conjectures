@@ -66,3 +66,5 @@ where $Z$ is standard normal, $G$ is standard Gumbel with distribution function 
 ## External Lean proof of the mission goal
 
 [Fixed-length progression thresholds in random sumsets](../../integrations/prove2me/missions/random-sumset-progressions/goal.lean) · [Lean proof](../../integrations/mission-proofs/fixed_lengths.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. This covers the fixed-length law above for each $`k\ge4`$ as $`N`$ tends to infinity through the primes: the probability that the sumset of a random subset has no $`k`$-term progression differs from the displayed formula by $`o(1)`$, uniformly in the density. It gives no rate. The growing lengths, the fluctuations near coverage and the full all-density question of Alon and Pham are not part of the statement. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).
+
+Prove2Me verified [@garyholm’s submission](https://prove2.me/submissions/a6228eba-ff3f-4b74-8769-feb7a757f2bb) on 27 December 2026. The submitter renamed only the final theorem from `Prove2MeRandomSumsetAP.fixed_lengths` to `solution`.

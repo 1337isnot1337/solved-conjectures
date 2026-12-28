@@ -1,0 +1,43 @@
+{
+  "name": "A surjective disc function that loses infinite area under bounded perturbations",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "analysis"
+  ],
+  "goal": "Prove2MeRubelPerturbations.omitted_area",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeRubelPerturbations",
+      "title": "A surjective disc function that loses infinite area under bounded perturbations — definitions",
+      "file": "Definitions/Def_Prove2MeRubelPerturbations.lean",
+      "natural_language_statement": "Allowed perturbations are holomorphic, nonconstant and bounded on the open disc. The squared norm of the complex derivative must be integrable there for planar Lebesgue measure.",
+      "source": "Rubel, Hayman–Lingham Problem 6.52. Main theorem and concluding Remark 2 in the proof. https://arxiv.org/pdf/1809.07200",
+      "tags": [
+        "analysis",
+        "holomorphic-functions",
+        "dirichlet-integral"
+      ],
+      "readback_sha256": "ce84e6d924779926b1cf4a8f09cb2b0e31d629ddffa60a085659256001869da4",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "definitions-readback.md"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeRubelPerturbations.omitted_area",
+      "title": "A surjective disc function that loses infinite area under bounded perturbations",
+      "file": "missions/rubel-range-univalent-perturbation/goal.lean",
+      "natural_language_statement": "There is a locally univalent holomorphic function from the disc onto the whole complex plane such that adding any nonconstant bounded holomorphic function of finite Dirichlet integral leaves a set of infinite planar area out of the range.\n\n[Original source](https://arxiv.org/pdf/1809.07200) · [Published result](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/rubel-range-univalent-perturbation/README.md) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/rubel-range-univalent-perturbation/PROOF.md) · [Source and scope](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/rubel-range-univalent-perturbation/REVIEW.md)",
+      "source": "Rubel, Hayman–Lingham Problem 6.52. Main theorem and concluding Remark 2 in the proof. https://arxiv.org/pdf/1809.07200",
+      "tags": [
+        "analysis",
+        "holomorphic-functions",
+        "dirichlet-integral"
+      ],
+      "readback_sha256": "295fa2a0e26522730582fcfc07174e85f17c29e2c345840abcae92d80a480f46",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "goal-readback.md"
+    }
+  ],
+  "description": "description.md"
+}
