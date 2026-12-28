@@ -2738,3 +2738,4 @@ import Conjectures.AlonErdosHolzmanKrivelevich
 import Conjectures.RuzsaHigherSumsets
 import Conjectures.PetrovPairTripleSums
 import Conjectures.HLSConsecutiveTriples
+import Conjectures.SimplifiedDeBruijn

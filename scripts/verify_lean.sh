@@ -10351,6 +10351,10 @@ modules=(
   Conjectures.PetrovPairTripleSums.Examples
   Conjectures.PetrovPairTripleSums
   Conjectures.HLSConsecutiveTriples
+  Conjectures.SimplifiedDeBruijn.Checker
+  Conjectures.SimplifiedDeBruijn.Data
+  Conjectures.SimplifiedDeBruijn.Cert
+  Conjectures.SimplifiedDeBruijn
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

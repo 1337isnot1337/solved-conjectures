@@ -18485,7 +18485,12 @@ run_cmd do
     `HLSConsecutiveTriples.question_5_10,
     `HLSConsecutiveTriples.conjecture_5_2,
     `HLSConsecutiveTriples.conjecture_5_2_new_rows,
-    `HLSConsecutiveTriples.exists_enumeration]
+    `HLSConsecutiveTriples.exists_enumeration,
+    `SimplifiedDeBruijn.deBruijn_wordRepresentable,
+    `SimplifiedDeBruijn.restricted_wordRepresentable,
+    `SimplifiedDeBruijn.restricted_three_wordRepresentable_iff,
+    `SimplifiedDeBruijn.not_semiTransitive_one_three_five,
+    `SimplifiedDeBruijn.wordRepresentable_iff_semiTransitive]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

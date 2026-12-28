@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 590 ranked results:** ✅ 287 verified · 🟡🟢 73 partial · ⬜ 230 none
+**Lean proofs of the 590 ranked results:** ✅ 288 verified · 🟡🟢 73 partial · ⬜ 229 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -288,7 +288,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **294.** [Gishboliner–Huang–Liu on the homomorphism threshold of the gem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/homomorphism-threshold-gem/README.md) | ⬜ | **564.** [López Pouso–Segura's node conjecture](results/lopez-pouso-segura-quadrature/) | ✅ |
 | **295.** [King–Van Magnan–Palmer on 1-cross intersecting set pair systems](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-cross-set-pairs/README.md) | ⬜ | **565.** [Lyon's conjecture](results/lyon-gamma-median/) | ⬜ |
 | **296.** [Erdős–Gyárfás–Ordman–Zalcstein on threshold subgraphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-threshold-subgraphs/README.md) | ✅ | **566.** [Ferreira–Simon's diagonal Mittag–Leffler conjecture](results/ferreira-simon-diagonal/) | ✅ |
-| **297.** [Füredi, Riet and Tyomkyn on packings of even paths](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/even-path-packings/README.md) | ⬜ | **567.** [Huang–Kitaev–Pyatkin’s de Bruijn graph question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simplified-de-bruijn/README.md) | ⬜ |
+| **297.** [Füredi, Riet and Tyomkyn on packings of even paths](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/even-path-packings/README.md) | ⬜ | **567.** [Huang–Kitaev–Pyatkin’s de Bruijn graph question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simplified-de-bruijn/README.md) | ✅ |
 | **298.** [Kaul–Reiniger graph packing questions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kaul-reiniger-graph-packing/README.md) | ✅ | **568.** [Chen–Kitaev–Zhang's record conjectures](results/chen-kitaev-zhang-records/) | ✅ |
 | **299.** [Malek's conjecture](results/malek-subpermanent/) | 🟡 | **569.** [McCrea's conjecture](results/mccrea-single-crossover/) | ✅ |
 | **300.** [Fallat–Xing rank-two spread conjecture](results/fallat-xing-spread/) | ⬜ | **570.** [Generalized Bulgarian solitaire limit shapes](results/l-solitaire-limit-shapes/) | ✅ |

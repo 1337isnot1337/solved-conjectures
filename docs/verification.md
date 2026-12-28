@@ -5291,6 +5291,10 @@ The Lean module [`PetrovPairTripleSums.lean`](https://github.com/1337isnot1337/s
 
 The Lean module [`HLSConsecutiveTriples.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/HLSConsecutiveTriples.lean) proves the written results and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-leader-strauss-consecutive-triples/FORMALIZATION.md).
 
+## Huang–Kitaev–Pyatkin’s de Bruijn graph question
+
+The Lean module [`SimplifiedDeBruijn.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/SimplifiedDeBruijn.lean) proves both written theorems and is part of the `scripts/verify_lean.sh` package gate. The finite refutation is generated data in two files of about 0.9 MB each, checked by the kernel in about five minutes. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simplified-de-bruijn/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite
