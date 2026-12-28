@@ -1,0 +1,63 @@
+{
+  "name": "Distinct sizes in hierarchically closed intersecting families",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "extremal-set-theory",
+    "combinatorics"
+  ],
+  "goal": "Prove2MeFractionalFamilies.exact_order",
+  "additional_goals": [
+    "Prove2MeFractionalFamilies.exceptional_bound"
+  ],
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeFractionalFamilies",
+      "title": "Distinct sizes in hierarchically closed intersecting families — definitions",
+      "file": "Definitions/Def_Prove2MeFractionalFamilies.lean",
+      "natural_language_statement": "Distinct sizes means equality of sizes forces equality of members. For closure up to order r, every subfamily of size two through r has common intersection size θ times the size of one of its members.",
+      "source": "Balachandran et al., Questions 4.4 and 4.5 and the exceptional-set question on page 16. Theorems 1 and 2. https://arxiv.org/pdf/2211.02540v3#page=17",
+      "tags": [
+        "extremal-set-theory",
+        "combinatorics",
+        "intersections"
+      ],
+      "readback_sha256": "5109e951481fcb15703a3e6b51d6a38d83c08a8a13d3191b81f52007e4eaa439",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "definitions-readback.md"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeFractionalFamilies.exact_order",
+      "title": "Distinct sizes in hierarchically closed intersecting families",
+      "file": "missions/distinct-size-fractional-families/goal.lean",
+      "natural_language_statement": "For each rational 0 < θ < 1, distinct-size families on n points with the θ-intersection condition on pairs and triples have size at most C√(n log log n) for all large n. Families of size at least c√(n log log n) exist that obey the condition on every subfamily of at least two sets. Both constants are positive and depend only on θ.\n\n[Original source](https://arxiv.org/pdf/2211.02540v3#page=17) · [Published result](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/distinct-size-fractional-families/README.md) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/distinct-size-fractional-families/PROOF.md) · [Source and scope](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/distinct-size-fractional-families/REVIEW.md) · [Exceptional sets](https://arxiv.org/pdf/2211.02540v3#page=16)",
+      "source": "Balachandran et al., Questions 4.4 and 4.5 and the exceptional-set question on page 16. Theorems 1 and 2. https://arxiv.org/pdf/2211.02540v3#page=17",
+      "tags": [
+        "extremal-set-theory",
+        "combinatorics",
+        "intersections"
+      ],
+      "readback_sha256": "0b990728f796b674093312bb9decef80dead031aa250b2e92157e9dd4f4fb059",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "goal-readback.md"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeFractionalFamilies.exceptional_bound",
+      "title": "A square-root bound for exceptional sets",
+      "file": "missions/distinct-size-fractional-families/goal2.lean",
+      "natural_language_statement": "For rational 0 < θ < 1, a distinct-size family on n points in which every two distinct sets meet in θ times the size of the larger one has at most 2√(3(1−θ)n/θ) + 1 members.\n\n[Original source](https://arxiv.org/pdf/2211.02540v3#page=17) · [Published result](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/distinct-size-fractional-families/README.md) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/distinct-size-fractional-families/PROOF.md) · [Source and scope](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/distinct-size-fractional-families/REVIEW.md) · [Exceptional sets](https://arxiv.org/pdf/2211.02540v3#page=16)",
+      "source": "Balachandran et al., Questions 4.4 and 4.5 and the exceptional-set question on page 16. Theorems 1 and 2. https://arxiv.org/pdf/2211.02540v3#page=17",
+      "tags": [
+        "extremal-set-theory",
+        "combinatorics",
+        "intersections"
+      ],
+      "readback_sha256": "0bae0b2e8f1d1169df479ab6a6adaab852144056ecdcfa038dd738f9131184d7",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "goal2-readback.md"
+    }
+  ],
+  "description": "description.md"
+}

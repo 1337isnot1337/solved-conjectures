@@ -1,0 +1,46 @@
+{
+  "name": "A polynomial curve criterion for unavoidable equations in J-sets",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "combinatorics",
+    "number-theory"
+  ],
+  "goal": "Prove2MeUnavoidableJ.bounded_degree_criterion",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeUnavoidableJ",
+      "title": "A polynomial curve criterion for unavoidable equations in J-sets — definitions",
+      "file": "Definitions/Def_Prove2MeUnavoidableJ.lean",
+      "natural_language_statement": "The J-test requires a single positive translate of all tested polynomial values on corresponding finite sums from an arbitrary finite list of positive sequences. A solution uses differences from a base point. A curve is a tuple of rational polynomials through zero, at least one nonzero, annihilating the equation by substitution.",
+      "source": "Goswami, Luperi Baglini and Patra, Questions 20–22. Section 2, polynomial curve criterion. https://www.combinatorics.org/ojs/index.php/eljc/article/download/v30i4p36/pdf#page=11",
+      "tags": [
+        "combinatorics",
+        "number-theory",
+        "j-sets",
+        "polynomial-equations"
+      ],
+      "readback_sha256": "e6e26aad0b6ae124ccadb2061b60a550dc5345f216fe7d2a650d87c2857c07bf",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "definitions-readback.md"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeUnavoidableJ.bounded_degree_criterion",
+      "title": "A polynomial curve criterion for unavoidable equations in J-sets",
+      "file": "missions/unavoidable-equations-j-sets/goal.lean",
+      "natural_language_statement": "Let R be an integer polynomial in s ≥ 1 variables and d ≥ 1. Every set passing the degree-d polynomial J-test contains x₀,…,xₛ, not all equal, with R(x₁−x₀,…,xₛ−x₀) = 0 exactly when R vanishes identically along a nonzero tuple of rational polynomials of degree at most d vanishing at zero.\n\n[Original source](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v30i4p36/pdf#page=11) · [Published result](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/unavoidable-equations-j-sets/README.md) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/unavoidable-equations-j-sets/PROOF.md) · [Source and scope](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/unavoidable-equations-j-sets/AUDIT.md) · [Question 22](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v30i4p36/pdf#page=12)",
+      "source": "Goswami, Luperi Baglini and Patra, Questions 20–22. Section 2, polynomial curve criterion. https://www.combinatorics.org/ojs/index.php/eljc/article/download/v30i4p36/pdf#page=11",
+      "tags": [
+        "combinatorics",
+        "number-theory",
+        "j-sets",
+        "polynomial-equations"
+      ],
+      "readback_sha256": "d7f9d21433cc3d3a6dac9fb1482b613fc307d6e786ad1caa46129f84881943a7",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "goal-readback.md"
+    }
+  ],
+  "description": "description.md"
+}
