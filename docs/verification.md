@@ -5578,6 +5578,10 @@ The Lean module [`KrooNonconvexPolytopes.lean`](https://github.com/1337isnot1337
 
 The Lean module [`HadamardGapDeficiency.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/HadamardGapDeficiency.lean) proves both theorems, with a bound for the proximity functions that depends only on the gap ratio. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hadamard-gap-deficiency/FORMALIZATION.md).
 
+## Żak’s self-embedding conjecture
+
+The Lean module [`ZakSelfEmbedding.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/ZakSelfEmbedding.lean) proves the counterexamples and both classifications, with the finite search done in the Lean kernel. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-self-embedding/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

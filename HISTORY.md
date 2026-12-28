@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on Żak’s self-embedding conjecture
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the counterexamples and the classifications](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-self-embedding/FORMALIZATION.md) for clique unions, subcubic graphs and all orders through fourteen. The Lean kernel performs the finite search.
+
 ## 27 December 2026 — Hypercyclic and mixing operators
 
 Claude and Cinna Davis [answer](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/weakly-disjoint-operators/README.md) two questions of [Li, Liao and Ruan](https://arxiv.org/abs/2512.08519v2) on operators whose direct sums are hypercyclic. A mildly mixing operator need not have return sets that meet the differences of every IP-set, unlike a mildly mixing compact system. On the other hand there is a family $`\mathcal F`$ for which $`\mathcal F`$-transitivity is the same as weak disjointness from all $`\mathcal F`$-transitive operators, which is impossible for compact systems. They also [prove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mixing-shift-perturbations/README.md) that every operator $`I+B_w`$ with a bilateral weighted shift and weights tending to zero can be made mixing by an arbitrarily small change of the weights. This answers [Question 5.9](https://arxiv.org/pdf/2609.10957v2#page=30) of Li and Liao.
