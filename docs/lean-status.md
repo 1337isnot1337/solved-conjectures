@@ -164,6 +164,7 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 
 | Note | Status | Checked scope and remaining gap |
 | --- | --- | --- |
+| Kroó’s irrational exponent problem for homogeneous approximation | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kroo-l-alpha-spheres/FORMALIZATION.md) |
 | Soukup’s problem on girth and homomorphisms | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/girth-clique-free-targets/FORMALIZATION.md) |
 | Soukup’s problems on common uncountably chromatic subgraphs | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/common-uncountable-chromatic-subgraphs/FORMALIZATION.md) |
 | Erdős–Reddy’s reciprocal approximation problem | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-reddy-reciprocal-approximation/FORMALIZATION.md) |

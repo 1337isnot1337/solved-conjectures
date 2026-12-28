@@ -5542,6 +5542,10 @@ The Lean module [`CommonUncountableChromatic.lean`](https://github.com/1337isnot
 
 The Lean module [`GirthCliqueFreeTargets.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/GirthCliqueFreeTargets.lean) proves that the statement of the problem holds exactly for l at most 5. It also proves that girth 13 is the optimal bound for homomorphisms to Henson’s triangle-free graph. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/girth-clique-free-targets/FORMALIZATION.md).
 
+## Kroó’s irrational exponent problem for homogeneous approximation
+
+The Lean module [`KrooLAlphaSpheres.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/KrooLAlphaSpheres.lean) proves that the uniform limits are exactly the continuous functions that vanish at the points with a zero coordinate, for every real exponent between 0 and 1. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kroo-l-alpha-spheres/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

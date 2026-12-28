@@ -18875,7 +18875,15 @@ run_cmd do
     `GirthCliqueFreeTargets.target_not_isBipartite,
     `GirthCliqueFreeTargets.target_counterexample,
     `GirthCliqueFreeTargets.exists_girth_eq_six,
-    `GirthCliqueFreeTargets.clique_condition_necessary]
+    `GirthCliqueFreeTargets.clique_condition_necessary,
+    `KrooLAlphaSpheres.commonZeros_lpSphere,
+    `KrooLAlphaSpheres.kroo_problem_five,
+    `KrooLAlphaSpheres.pullback_mem_limitClass,
+    `KrooLAlphaSpheres.mem_commonZeros_of_coord_eq_zero,
+    `KrooLAlphaSpheres.mem_limitClass_iff_of_isCompact,
+    `KrooLAlphaSpheres.mem_limitClass_lpSphere_iff,
+    `KrooLAlphaSpheres.eq_commonZeros_of_forall_iff,
+    `KrooLAlphaSpheres.commonZeros_lpSphere_two]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
