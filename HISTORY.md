@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Random series and weighted lemniscates
+
+OpenAI Codex completed the [Dvoretzky–Erdős majorant proof](results/erdos-random-series-convergence/README.md#lean-verification) using Jaaaayden’s formalization of the distinct-frequency theorem with Claude Opus 5.6. A [separate Lean proof](results/erdos-lemniscate-integral-maximum/README.md#lean-verification) rules out the monomial as a maximizer in every degree at least four. The classification of maximizers remains a written result.
+
 ## 28 December 2026 — Lean proof on interleaving points on convex curves
 
 Farzan Ahmed Hossain and Claude Opus 5.6 formalized [the bound with the constant 13](results/interleaving-convex-curves/FORMALIZATION.md), the lower bound on the moment curve and the corollaries on weak nets and alternating Tverberg partitions. The linear bound was first proved by Infinilux, and the entry stays unranked.

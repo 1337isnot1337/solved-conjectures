@@ -1,5 +1,9 @@
 # Verification
 
+## Random series and weighted lemniscates
+
+The [focused check](../integrations/mission-proofs/README.md#random-series-and-weighted-lemniscates) compares both random-series declarations with the original goals, checks the axioms and replays the kernel. Independent Codex reviews compared the [series theorem](../results/erdos-random-series-convergence/README.md#lean-verification) with the quantifiers in the paper and the [lemniscate estimates](../results/erdos-lemniscate-integral-maximum/README.md#lean-verification) with the original connected sublevel set and area measure. The estimates settle only part of the latter claim.
+
 ## Wood on the width of tree-partitions for given pathwidth
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-partitions-pathwidth/PROOF.md) is written. It cites the existence of cubic expanders and standard facts on pathwidth. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-partitions-pathwidth/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.

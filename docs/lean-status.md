@@ -164,6 +164,7 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 
 | Note | Status | Checked scope and remaining gap |
 | --- | --- | --- |
+| Dvoretzky–Erdős on convergence of random power series | Complete | Lean checks the [explicit majorant and both convergence statements](../results/erdos-random-series-convergence/README.md#lean-verification), with one event for every target and every arc. |
 | Huynh and coauthors on universal graphs for list colouring | Complete | The class of countable d-list-colourable graphs [has a universal graph exactly for d ≤ 2](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/list-colour-universal/FORMALIZATION.md). For d ≥ 3 the obstruction already occurs at maximum degree at most d + 2. |
 | Unavoidable polynomial equations in J-sets | Complete | An equation in differences is [unavoidable in J-sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unavoidable-equations-j-sets/FORMALIZATION.md) exactly when it vanishes on a rational line through the origin. For PP-rich sets the test uses a nonconstant rational polynomial curve through the origin. |
 | Zanello on the first half of level Hilbert functions | Complete | Over every field, level Hilbert functions of socle degree e and codimension at most three [are flawless](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-first-half/FORMALIZATION.md) and their first differences form an O-sequence through degree ⌊(e+1)/2⌋. |

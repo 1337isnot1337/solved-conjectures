@@ -130,6 +130,20 @@ These proofs use the [mission definitions](../prove2me/Definitions/) in the neig
 | [erdos-revesz-cube-centres-records/erdos-revesz-cube-centres-uniform-law](../prove2me/missions/erdos-revesz-cube-centres-records/erdos-revesz-cube-centres-uniform-law.lean) | [joint_entry_and_uniform_centre_limit](joint_entry_and_uniform_centre_limit.lean) | Jaaaayden, using Claude Opus 5.6 |
 | [pantone-bona-second-largest-terminal/goal](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/prove2me/missions/pantone-bona-second-largest-terminal/goal.lean) | [Prove2MeSecondLargestTerminalAvoidance_explicit_leading_term](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/Prove2MeSecondLargestTerminalAvoidance_explicit_leading_term.lean) | OpenAI Codex, applying two proofs contributed by Jaaaayden |
 
+### Random series and weighted lemniscates
+
+OpenAI Codex proved [explicit_majorant](explicit_majorant.lean) for the [random power series goal](../prove2me/missions/dvoretzky-erdos-random-power-series/goal.lean). It imports [distinct_integer_frequencies](distinct_integer_frequencies.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. The [weighted lemniscate proof](lemniscate_shift.lean) checks [a partial result](../../results/erdos-lemniscate-integral-maximum/README.md#lean-verification). Neither new file was submitted to Prove2Me.
+
+Run the [focused checker](check_analytic_proofs.py) from the repository root with the pinned Lean toolchain.
+
+```bash
+cd integrations/prove2me
+lake exe cache get
+python3 ../mission-proofs/check_analytic_proofs.py
+```
+
+Pass `series` or `area` to check one proof. The checker compiles the original definitions, checks the exported series theorems against both mission statements, audits all eleven named declarations and replays the compiled modules with `leanchecker`. The [series job](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52411270092/job/162123677711) and [area job](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52411270092/job/162123677039) ran with Lean 4.33.1 and Mathlib `0df444a360eaa60ab8c11dca51a86af692955474`. The only reported axioms were `propext`, `Classical.choice` and `Quot.sound`.
+
 ### Reproduce the checks
 
 From the [Prove2Me package](../prove2me/README.md) with Elan and Python 3.11 or newer, use the pinned Lean 4.33.1 and Mathlib `0df444a360eaa60ab8c11dca51a86af692955474`.
