@@ -10632,6 +10632,21 @@ modules=(
   Conjectures.UlamZahorskiD1C2.Whitney
   Conjectures.UlamZahorskiD1C2
   Conjectures.InverseCliques
+  Conjectures.YangKappaDepth.Basic
+  Conjectures.YangKappaDepth.Counterexample
+  Conjectures.YangKappaDepth.Estimates
+  Conjectures.YangKappaDepth.Literal
+  Conjectures.YangKappaDepth
+  Conjectures.ErdosReddyReciprocal.Comparison
+  Conjectures.ErdosReddyReciprocal.Growth
+  Conjectures.ErdosReddyReciprocal.Homogeneous
+  Conjectures.ErdosReddyReciprocal.Lower
+  Conjectures.ErdosReddyReciprocal.Mixture
+  Conjectures.ErdosReddyReciprocal.Nodes
+  Conjectures.ErdosReddyReciprocal.Potential
+  Conjectures.ErdosReddyReciprocal.Upper
+  Conjectures.ErdosReddyReciprocal
+  Conjectures.CommonUncountableChromatic
   Conjectures.ErdosAdjacentGcdPermutations.Attain
   Conjectures.ErdosAdjacentGcdPermutations.Basic
   Conjectures.ErdosAdjacentGcdPermutations.Density

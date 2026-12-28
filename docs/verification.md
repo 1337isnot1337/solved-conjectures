@@ -5526,6 +5526,18 @@ The Lean module [`UlamZahorskiD1C2.lean`](https://github.com/1337isnot1337/solve
 
 The Lean module [`InverseCliques.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/InverseCliques.lean) proves that the inverse of a clique need not be a clique, with both families of primitive groups in the written result. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/inverse-cliques/FORMALIZATION.md).
 
+## Yang’s depth conjecture for reciprocal sums
+
+The Lean module [`YangKappaDepth.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/YangKappaDepth.lean) proves that a non-enlargeable sequence of depth 82 exists in the third of Yang’s classes, so the joint conjecture is false. It also covers the printed form of the recurrence. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/yang-kappa-depth/FORMALIZATION.md).
+
+## Erdős–Reddy’s reciprocal approximation problem
+
+The Lean module [`ErdosReddyReciprocal.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/ErdosReddyReciprocal.lean) proves the exact limit of the nth root of the error, which answers Problem 2 of Erdős and Reddy, and both readings of their Problem 10. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-reddy-reciprocal-approximation/FORMALIZATION.md).
+
+## Soukup’s problems on common uncountably chromatic subgraphs
+
+The Lean module [`CommonUncountableChromatic.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/CommonUncountableChromatic.lean) proves in ZFC that a graph on ω₁, its complement and their product can all have chromatic number ℵ₁ while every common subgraph of the graph and its complement is countably chromatic. The Countryman line is constructed in Lean. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/common-uncountable-chromatic-subgraphs/FORMALIZATION.md).
+
 ## Erdős–Freud–Hegyvári’s adjacent gcd prediction
 
 The Lean module [`ErdosAdjacentGcdPermutations.lean`](../lean/Conjectures/ErdosAdjacentGcdPermutations.lean) proves that some permutation of the positive integers has adjacent gcd liminf 125/248, that 13/24 is a universal upper bound, and that the optimal value is attained. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-adjacent-gcd-permutations/FORMALIZATION.md).
