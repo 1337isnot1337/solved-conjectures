@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 615 ranked results:** ✅ 328 verified · 🟡🟢 75 partial · ⬜ 212 none
+**Lean proofs of the 615 ranked results:** ✅ 329 verified · 🟡🟢 75 partial · ⬜ 211 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -202,7 +202,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **208.** [Duren’s Tauberian estimate for coefficients of univalent functions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/duren-tauberian-coefficients/README.md) | ⬜ | **491.** [Buratti–Galici–Montinaro–Nakić–Wassermann’s cyclic additive (511, 7, 1)-design question](results/cyclic-additive-steiner-511/) | ✅ |
 | **209.** [Paths of finite length to the boundary of a finely open set](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/finely-open-finite-paths/README.md) | ⬜ | **492.** [Pula–Song–Wanless conjecture](results/pula-song-wanless/) | 🟡 |
 | **210.** [Øksendal’s question on curves that end at a non-peak point](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-peak-points-finite-paths/README.md) | ⬜ | **493.** [de Berg–Sadhukhan–Spieksma’s stable domination threshold](results/de-berg-sadhukhan-spieksma-stable-domination-threshold/) | ✅ |
-| **211.** [Murai’s question on deficient values of Hadamard gap series](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hadamard-gap-deficiency/README.md) | ⬜ | **494.** [Coulangeon–Lazzarini’s two-shell conjecture](results/coulangeon-lazzarini-two-shells/) | ✅ |
+| **211.** [Murai’s question on deficient values of Hadamard gap series](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hadamard-gap-deficiency/README.md) | ✅ | **494.** [Coulangeon–Lazzarini’s two-shell conjecture](results/coulangeon-lazzarini-two-shells/) | ✅ |
 | **212.** [The Gnuschke–Pommerenke question on the lower radial growth of Hadamard gap series](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hadamard-gap-lower-growth/README.md) | ⬜ | **495.** [Cameron’s question on inverses of cliques in Cayley graphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/inverse-cliques/README.md) | ✅ |
 | **213.** [An unbranched level curve of infinite length for a bounded analytic function](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unbranched-level-curve/README.md) | ⬜ | **496.** [Kovalev's conjecture](results/kovalev-hardy-duality/) | ✅ |
 | **214.** [Absolutely convergent Taylor series and the choice of the centre](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/taylor-series-centre/README.md) | ⬜ | **497.** [Kenkireth–Sajith–Sasidharan’s questions on multi-word-representability](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/multi-word-representability/README.md) | ⬜ |

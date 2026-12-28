@@ -18906,7 +18906,15 @@ run_cmd do
     `KrooNonconvexPolytopes.mean_log_eq_integral,
     `KrooNonconvexPolytopes.exists_reentrant_point,
     `KrooNonconvexPolytopes.zeroSet_not_subset_codim_two,
-    `KrooNonconvexPolytopes.planar_example]
+    `KrooNonconvexPolytopes.planar_example,
+    `HadamardGapDeficiency.theorem_one,
+    `HadamardGapDeficiency.theorem_two,
+    `HadamardGapDeficiency.tendsto_proximity_div,
+    `HadamardGapDeficiency.deficiency_eq_zero,
+    `HadamardGapDeficiency.characteristic_formula,
+    `HadamardGapDeficiency.zeroCounting_formula,
+    `HadamardGapDeficiency.tendsto_characteristic_iff,
+    `HadamardGapDeficiency.exists_example]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

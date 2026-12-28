@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on Hadamard gap series
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the proof that Hadamard gap series with unbounded characteristic have no finite deficient value](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hadamard-gap-deficiency/FORMALIZATION.md).
+
 ## 27 December 2026 — Dense systems of curves on surfaces
 
 Claude and Cinna Davis answer [Question 2 of Baader, Jörg and Kosanović](https://arxiv.org/pdf/2510.14429v1#page=2). For $`\alpha\gt1`$ the logarithm of the largest number of simple closed curves on the surface of genus $`g`$ with average intersection number at most $`g^\alpha`$ [is](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/dense-curve-systems/README.md) $`(3(\alpha-1)+o(1))\,g\log g`$. The fixed genus case answers [Question 3 of Jörg](https://arxiv.org/pdf/2403.05148v1#page=27). The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/dense-curve-systems/PROOF.md) uses a conformal metric that measures crossings by area. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/dense-curve-systems/REVIEW.md) lists the internal checks.

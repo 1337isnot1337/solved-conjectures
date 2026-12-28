@@ -10675,6 +10675,16 @@ modules=(
   Conjectures.KrooNonconvexPolytopes.Jensen
   Conjectures.KrooNonconvexPolytopes.Reentrant
   Conjectures.KrooNonconvexPolytopes
+  Conjectures.HadamardGapDeficiency.Poisson
+  Conjectures.HadamardGapDeficiency.LogIneq
+  Conjectures.HadamardGapDeficiency.Moments
+  Conjectures.HadamardGapDeficiency.Interval
+  Conjectures.HadamardGapDeficiency.Scale
+  Conjectures.HadamardGapDeficiency.Recursion
+  Conjectures.HadamardGapDeficiency.Bound
+  Conjectures.HadamardGapDeficiency.Limit
+  Conjectures.HadamardGapDeficiency.Period
+  Conjectures.HadamardGapDeficiency
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
