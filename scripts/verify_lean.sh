@@ -11042,6 +11042,30 @@ modules=(
   Conjectures.CroftRotation.Support
   Conjectures.CroftRotation.Wedge
   Conjectures.CroftRotation
+  Conjectures.GorensteinHilbertMinima.Colex
+  Conjectures.GorensteinHilbertMinima.Compressed
+  Conjectures.GorensteinHilbertMinima.CyclicAlgebra
+  Conjectures.GorensteinHilbertMinima.ExteriorForm
+  Conjectures.GorensteinHilbertMinima.ExteriorOps
+  Conjectures.GorensteinHilbertMinima.Formula
+  Conjectures.GorensteinHilbertMinima.Functional
+  Conjectures.GorensteinHilbertMinima.GenericRank
+  Conjectures.GorensteinHilbertMinima.Gorenstein
+  Conjectures.GorensteinHilbertMinima.Growth
+  Conjectures.GorensteinHilbertMinima.LowerValues
+  Conjectures.GorensteinHilbertMinima.MacaulayBound
+  Conjectures.GorensteinHilbertMinima.MonomialAlgebra
+  Conjectures.GorensteinHilbertMinima.NcRank
+  Conjectures.GorensteinHilbertMinima.Necessity
+  Conjectures.GorensteinHilbertMinima.OrderIdeal
+  Conjectures.GorensteinHilbertMinima.PurePowers
+  Conjectures.GorensteinHilbertMinima.Recursion
+  Conjectures.GorensteinHilbertMinima.Segments
+  Conjectures.GorensteinHilbertMinima.Sharpness
+  Conjectures.GorensteinHilbertMinima.SkewField
+  Conjectures.GorensteinHilbertMinima.TwoPartRing
+  Conjectures.GorensteinHilbertMinima.UpperValues
+  Conjectures.GorensteinHilbertMinima
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

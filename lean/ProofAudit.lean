@@ -19296,7 +19296,23 @@ run_cmd do
     `CroftRotation.rotationProperty_closedBall,
     `CroftRotation.rotationProperty_ellipsoid,
     `CroftRotation.exists_rotationProperty,
-    `CroftRotation.RotationProperty.canRotate_of_isCompact]
+    `CroftRotation.RotationProperty.canRotate_of_isCompact,
+    `GorensteinHilbertMinima.possible_entries,
+    `GorensteinHilbertMinima.isLeast_minEntry,
+    `GorensteinHilbertMinima.isGreatest_maxDrop,
+    `GorensteinHilbertMinima.ncard_divisors,
+    `GorensteinHilbertMinima.isGorensteinHilbert_four_iff,
+    `GorensteinHilbertMinima.isGorensteinHilbert_five_iff,
+    `GorensteinHilbertMinima.isGorensteinHilbert_field_independent,
+    `GorensteinHilbertMinima.mnzBound_le_of_isGorensteinHilbert,
+    `GorensteinHilbertMinima.mnzBound_attained_iff,
+    `GorensteinHilbertMinima.isLeast_drop_one,
+    `GorensteinHilbertMinima.testCost_four,
+    `GorensteinHilbertMinima.prefix_ten,
+    `GorensteinHilbertMinima.example_ten,
+    `GorensteinHilbertMinima.example_thirteen,
+    `GorensteinHilbertMinima.example_twentythree,
+    `GorensteinHilbertMinima.IsStandardGorenstein.isGorensteinHilbert]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
