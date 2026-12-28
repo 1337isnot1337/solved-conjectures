@@ -53,4 +53,8 @@ For $`p=q=2`$, combine the term $`a_1`$ with the first summand to get
 ```
 Equality requires $`a_1`$ in $`\{3,4\}`$ and $`a_2`$ in $`\{4,5\}`$, so both equal four. Hence $`n=2A_2-5=11`$ and all further components are singletons. This gives the first example.
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3679) with Claude Opus 5.6.
+
+**Lean status:** full. The counterexamples and both classifications are [proved in Lean](FORMALIZATION.md), including the finite search.
+
 [Source, prior work and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-self-embedding/REVIEW.md)
