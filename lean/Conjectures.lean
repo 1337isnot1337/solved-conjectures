@@ -2761,4 +2761,5 @@ import Conjectures.ShatteredMatchings
 import Conjectures.BallTouchingBlowups
 import Conjectures.FinchContinuousMaximum
 import Conjectures.RadialLimitsSmallCoefficients
+import Conjectures.IntersectingShadowThreshold
 import Conjectures.KrooLAlphaSpheres

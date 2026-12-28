@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on intersecting shadows
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the sharp size thresholds in the intersecting shadow inequality](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/intersecting-shadow-threshold/FORMALIZATION.md), which answer Problem 7.4 of Frankl and Katona.
+
 ## 28 December 2026 — Lean proof for Kroó’s irrational exponent problem
 
 New Lean modules answer [Problem 5 in Kroó’s survey](results/kroo-l-alpha-spheres/FORMALIZATION.md) on homogeneous approximation, for every real exponent between 0 and 1 and in every dimension.
