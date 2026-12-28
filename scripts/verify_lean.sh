@@ -10355,6 +10355,19 @@ modules=(
   Conjectures.SimplifiedDeBruijn.Data
   Conjectures.SimplifiedDeBruijn.Cert
   Conjectures.SimplifiedDeBruijn
+  Conjectures.SmallClassUniversal.Basic
+  Conjectures.SmallClassUniversal.Finiteness
+  Conjectures.SmallClassUniversal.Labels
+  Conjectures.SmallClassUniversal.Codes
+  Conjectures.SmallClassUniversal.Host
+  Conjectures.SmallClassUniversal.Rows
+  Conjectures.SmallClassUniversal.Chain
+  Conjectures.SmallClassUniversal.Local
+  Conjectures.SmallClassUniversal.Neighbors
+  Conjectures.SmallClassUniversal.BallCount
+  Conjectures.SmallClassUniversal.Packing
+  Conjectures.SmallClassUniversal.NoHost
+  Conjectures.SmallClassUniversal
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

@@ -535,6 +535,7 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 | Zhu’s vertex coloring game questions | Complete | Palette reversal on connected graphs for all 6 ≤ k < L. The vertex count and optional searches lie outside the statement. [Details](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/lean-status-receipts-20261226.md#receipt-38) |
 | Chae–Lee’s dense sumset conjecture | Partial | `ChaeLeeThreefoldSumsets.chaeLee_conjecture_5_1_false` disproves [Conjecture 5.1](../results/chae-lee-threefold-sumsets/) through binary vector spaces and odd summand counts. Other groups and even counts are not covered. [Scope](../results/chae-lee-threefold-sumsets/FORMALIZATION.md) |
 | Huang–Kitaev–Pyatkin’s de Bruijn graph question | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simplified-de-bruijn/FORMALIZATION.md) |
+| Lehner’s problem on universal graphs for classes with few balls | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/small-class-universal/FORMALIZATION.md) |
 | Guo–Kang–Zwaneveld on vertex-transitive Seymour orientations | Complete | [Scope](../results/transitive-spheres/FORMALIZATION.md) |
 | Hajnal’s singular ordinal threshold | Partial | Theorems 1 and 2. Independence is not formalized. [Scope](../results/hajnal-singular-cardinal-threshold/FORMALIZATION.md) |
 | Bollobás–Erdős on a fixed irrational parameter | Complete | [Scope](../results/bollobas-erdos-fixed-irrational/FORMALIZATION.md) |

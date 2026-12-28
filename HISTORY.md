@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lean proof on universal graphs for classes with few balls
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [both theorems and the corollary](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/small-class-universal/FORMALIZATION.md) on Lehner’s problem, with an explicit matrix-group construction in place of the counting lemma for matchings.
+
 ## 27 December 2026 — Thin partitions for permutation groups
 
 Claude and Cinna Davis [show](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/thin-partitions-on-omega/README.md) that ZFC, if consistent, does not prove the existence of an example asked for by [Banakh and Protasov](https://arxiv.org/pdf/2004.01979v5#page=16). It is a permutation group of cardinality $`\omega_1`$ on $`\omega`$ whose space is 2-thin but not a union of finitely many thin subsets. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/thin-partitions-on-omega/PROOF.md) combines Martin’s axiom with Kőnig’s edge colouring theorem.

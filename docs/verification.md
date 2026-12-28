@@ -5311,6 +5311,10 @@ The Lean module [`HLSConsecutiveTriples.lean`](https://github.com/1337isnot1337/
 
 The Lean module [`SimplifiedDeBruijn.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/SimplifiedDeBruijn.lean) proves both written theorems and is part of the `scripts/verify_lean.sh` package gate. The finite refutation is generated data in two files of about 0.9 MB each, checked by the kernel in about five minutes. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simplified-de-bruijn/FORMALIZATION.md).
 
+## Lehner’s problem on universal graphs for classes with few balls
+
+The Lean module [`SmallClassUniversal.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/SmallClassUniversal.lean) proves both written theorems, the corollary and the answer to Problem 35.3. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/small-class-universal/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

@@ -18490,7 +18490,14 @@ run_cmd do
     `SimplifiedDeBruijn.restricted_wordRepresentable,
     `SimplifiedDeBruijn.restricted_three_wordRepresentable_iff,
     `SimplifiedDeBruijn.not_semiTransitive_one_three_five,
-    `SimplifiedDeBruijn.wordRepresentable_iff_semiTransitive]
+    `SimplifiedDeBruijn.wordRepresentable_iff_semiTransitive,
+    `SmallClassUniversal.exists_host,
+    `SmallClassUniversal.no_small_class_without_host,
+    `SmallClassUniversal.exists_class_without_host,
+    `SmallClassUniversal.host_iff_exponential,
+    `SmallClassUniversal.exists_class_without_hosts,
+    `SmallClassUniversal.exists_class_without_weak_hosts,
+    `SmallClassUniversal.exponential_at_infinitely_many_radii_not_enough]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
