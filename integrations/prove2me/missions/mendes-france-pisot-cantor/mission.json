@@ -1,0 +1,49 @@
+{
+  "name": "Uniformly distributed powers from two-digit Cantor sets in cubic Pisot bases",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "number-theory",
+    "dynamical-systems",
+    "algebraic-number-theory"
+  ],
+  "goal": "Prove2MePisotCantor.unbounded_bases",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MePisotCantor",
+      "title": "Uniformly distributed powers from two-digit Cantor sets in cubic Pisot bases — definitions",
+      "file": "Definitions/Def_Prove2MePisotCantor.lean",
+      "natural_language_statement": "A cubic Pisot number is an algebraic integer greater than one of degree three whose other conjugates have modulus below one. Two-digit points are (α−1) times a sum of digits zero and one weighted by negative powers of α. Every half-open subinterval has limiting frequency equal to its length.",
+      "source": "Mendès France as stated in Bugeaud, Problem 10.61, p. 222. Consequence of the cubic construction. https://staff.dc.uba.ar/becher/aa/Bugeaud2012.pdf#page=240",
+      "tags": [
+        "number-theory",
+        "dynamical-systems",
+        "algebraic-number-theory",
+        "pisot-numbers",
+        "uniform-distribution"
+      ],
+      "readback_sha256": "3241a4a76f7cb779f2ecf34c751fb2fb72dc37b479804ebddc9ee94b84e91231",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "definitions-readback.md"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MePisotCantor.unbounded_bases",
+      "title": "Uniformly distributed powers from two-digit Cantor sets in cubic Pisot bases",
+      "file": "missions/mendes-france-pisot-cantor/goal.lean",
+      "natural_language_statement": "There are arbitrarily large cubic Pisot numbers α > 2 for which the two-digit Cantor set of ratio 1/α contains a point x such that xαⁿ is uniformly distributed modulo one.\n\n[Original source](https://staff.dc.uba.ar/becher/aa/Bugeaud2012.pdf#page=240) · [Published result](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/mendes-france-pisot-cantor/README.md) · [Proof 1](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/mendes-france-pisot-cantor/PROOF.md) · [Proof 2](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/mendes-france-pisot-cantor/STATE.md) · [Proof 3](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/mendes-france-pisot-cantor/ANGLES.md) · [Proof 4](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/mendes-france-pisot-cantor/CYCLES.md) · [Source and scope](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/mendes-france-pisot-cantor/REVIEW.md) · [Mendès France](https://doi.org/10.1007/BF02786669) · [Sources and priority](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/mendes-france-pisot-cantor/SOURCES.md)",
+      "source": "Mendès France as stated in Bugeaud, Problem 10.61, p. 222. Consequence of the cubic construction. https://staff.dc.uba.ar/becher/aa/Bugeaud2012.pdf#page=240",
+      "tags": [
+        "number-theory",
+        "dynamical-systems",
+        "algebraic-number-theory",
+        "pisot-numbers",
+        "uniform-distribution"
+      ],
+      "readback_sha256": "1485bfbe6779615606f4929e142c5009dbebc02d3b2728cce67109bcfe6218dd",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "goal-readback.md"
+    }
+  ],
+  "description": "description.md"
+}

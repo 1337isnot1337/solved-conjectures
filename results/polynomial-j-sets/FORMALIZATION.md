@@ -1,5 +1,7 @@
 # Lean formalization of the polynomial J-set results
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3665) with Claude Opus 5.6.
+
 The Lean development proves every theorem of the [two-color proof](PROOF.md) and of the [splitting proof](SPLITTING.md), with no hypothesis taken from the literature. It also proves the positive statement quoted there, that every finite coloring of the whole semigroup has a $`J_p`$ cell. The main module is [PolynomialJSets.lean](../../lean/Conjectures/PolynomialJSets.lean), and all names below are in the namespace `PolynomialJSets`.
 
 ## Definitions
