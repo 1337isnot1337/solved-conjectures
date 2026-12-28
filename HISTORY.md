@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Partial Lean proof on generic initial ideals of submaximal minors
+
+New Lean modules answer [Yu’s Question 2](results/submaximal-minors-gin/FORMALIZATION.md) without assumptions, with the explicit generic initial ideal. The classification of all sizes takes Yu’s published results as a hypothesis.
+
 ## 28 December 2026 — Lean proof on fractional chromatic number and χ-boundedness
 
 New Lean modules give [negative answers to both questions of Nguyen](results/fractional-chi-boundedness/FORMALIZATION.md), with a construction from shift graphs that replaces the digraph on a sphere.

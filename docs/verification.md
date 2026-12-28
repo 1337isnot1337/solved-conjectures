@@ -5848,6 +5848,10 @@ The Lean module [`FractionalChiBoundedness.lean`](../lean/Conjectures/Fractional
 
 The Lean module [`UnexpectedParametersAcyclic.lean`](../lean/Conjectures/UnexpectedParametersAcyclic.lean) proves Theorems 1, 2 and 3 over every field. The remark that every triangulated ball of dimension 5 satisfies the condition of Theorem 2 is not formalized. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/unexpected-parameters-acyclic/FORMALIZATION.md).
 
+## Yu’s question on generic initial ideals of submaximal minors
+
+The Lean module [`SubmaximalMinorsGin.lean`](../lean/Conjectures/SubmaximalMinorsGin.lean) proves the answer to Question 2, the explicit generic initial ideal and the strong Lefschetz property for submaximal minors. The list for all other sizes assumes Yu’s published results. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/submaximal-minors-gin/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

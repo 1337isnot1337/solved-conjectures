@@ -11213,6 +11213,24 @@ modules=(
   Conjectures.FractionalChiBoundedness.Primes
   Conjectures.FractionalChiBoundedness.Shift
   Conjectures.FractionalChiBoundedness
+  Conjectures.SubmaximalMinorsGin.Count
+  Conjectures.SubmaximalMinorsGin.Defs
+  Conjectures.SubmaximalMinorsGin.Diagonal
+  Conjectures.SubmaximalMinorsGin.DiagonalOrder
+  Conjectures.SubmaximalMinorsGin.Dimension
+  Conjectures.SubmaximalMinorsGin.Facets
+  Conjectures.SubmaximalMinorsGin.Generic
+  Conjectures.SubmaximalMinorsGin.GinIdeal
+  Conjectures.SubmaximalMinorsGin.InitialIdeal
+  Conjectures.SubmaximalMinorsGin.Lefschetz
+  Conjectures.SubmaximalMinorsGin.Maximal
+  Conjectures.SubmaximalMinorsGin.Open
+  Conjectures.SubmaximalMinorsGin.Paths
+  Conjectures.SubmaximalMinorsGin.Revlex
+  Conjectures.SubmaximalMinorsGin.Slice
+  Conjectures.SubmaximalMinorsGin.Standard
+  Conjectures.SubmaximalMinorsGin.TwoVariables
+  Conjectures.SubmaximalMinorsGin
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
