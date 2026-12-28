@@ -441,7 +441,7 @@ It tests the shattering criterion and the lower bound on every maximal intersect
 
 ## Rank of symmetric tournament matrices
 
-The [distinct-label proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-rank/PROOF.md) and its two extensions are written. See the [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-rank/REVIEW.md) for a hand check of the cancellation and a parameter choice giving rank below $`0.42n`$. The following examples use Python 3 with NumPy 2.2.6 for the first script. Run them from the repository root.
+The [distinct-label proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-rank/PROOF.md) and its two extensions are written. The [Lean proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-rank/FORMALIZATION.md) covers the first, and the lower bound for few values. See the [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-rank/REVIEW.md) for a hand check of the cancellation and a parameter choice giving rank below $`0.42n`$. The following examples use Python 3 with NumPy 2.2.6 for the first script. Run them from the repository root.
 
 ```sh
 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python3 -I -B results/tournament-rank/check_few_values.py
@@ -5623,6 +5623,10 @@ The Lean module [`CircuitSystemsUniqueUnion.lean`](https://github.com/1337isnot1
 ## Erdős–Freud–Hegyvári’s adjacent gcd prediction
 
 The Lean module [`ErdosAdjacentGcdPermutations.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/ErdosAdjacentGcdPermutations.lean) proves that some permutation of the positive integers has adjacent gcd liminf 125/248, that 13/24 is a universal upper bound, and that the optimal value is attained. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-adjacent-gcd-permutations/FORMALIZATION.md).
+
+## Sublinear rank with distinct labels
+
+The Lean module [`TournamentRank.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/TournamentRank.lean) proves the counterexample with distinct integer labels, the height criterion and the lower bound for few values. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-rank/FORMALIZATION.md).
 
 ## The separable derangement limit
 

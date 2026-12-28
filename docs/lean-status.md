@@ -164,6 +164,7 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 
 | Note | Status | Checked scope and remaining gap |
 | --- | --- | --- |
+| Balachandran–Mathew–Mishra’s linear rank question | Complete | The negative answer with distinct integer labels, the height criterion and the lower bound for few values. The constructions showing that the few-value bound is sharp and the extension to linear functions remain written. [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-rank/FORMALIZATION.md) |
 | Erdős–Freud–Hegyvári’s adjacent gcd prediction | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-adjacent-gcd-permutations/FORMALIZATION.md) |
 | Unique unions in circuit systems of matroids | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/circuit-systems-unique-union/FORMALIZATION.md) |
 | Żak’s self-embedding conjecture | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-self-embedding/FORMALIZATION.md) |

@@ -10738,6 +10738,11 @@ modules=(
   Conjectures.ErdosAdjacentGcdPermutations.UpperFinite
   Conjectures.ErdosAdjacentGcdPermutations.Weights
   Conjectures.ErdosAdjacentGcdPermutations
+  Conjectures.TournamentRank.Basic
+  Conjectures.TournamentRank.Integers
+  Conjectures.TournamentRank.Construction
+  Conjectures.TournamentRank.Lower
+  Conjectures.TournamentRank
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

@@ -18939,7 +18939,16 @@ run_cmd do
     `ErdosAdjacentGcdPermutations.L_le_upper,
     `ErdosAdjacentGcdPermutations.finite_approximation,
     `ErdosAdjacentGcdPermutations.realize_lists,
-    `ErdosAdjacentGcdPermutations.exists_L_eq_gam]
+    `ErdosAdjacentGcdPermutations.exists_L_eq_gam,
+    `TournamentRank.exists_rank_le,
+    `TournamentRank.no_linear_rank_bound,
+    `TournamentRank.minRankInt_isLittleO,
+    `TournamentRank.minRankInt_mem,
+    `TournamentRank.minRank_mem,
+    `TournamentRank.minRank_isLittleO_iff,
+    `TournamentRank.exists_rank_le_of_height,
+    `TournamentRank.card_le_of_labels_le,
+    `TournamentRank.card_le_mul_rank]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
