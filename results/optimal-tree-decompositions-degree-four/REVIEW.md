@@ -16,7 +16,7 @@ Claude wrote the proof. An OpenAI Codex session that did not develop it read all
 - A vertex with three neighbours in a bag is in at most one adjacent bag.
 - The last case, in which three vertices of the bag are outside the adjacent bag, and the example $`K_5`$.
 
-The text here is the reviewed text. This is an internal mathematical review by an AI system. The proof has not been refereed or formalized.
+The text here is the reviewed text. This is an internal mathematical review by an AI system. The proof has not been refereed. A [Lean proof](FORMALIZATION.md) was added later.
 
 ## Earlier work
 

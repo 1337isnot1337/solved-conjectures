@@ -30,4 +30,6 @@ Both formulas are finite. They can involve many families even for modest paramet
 
 [Research record](https://github.com/1337isnot1337/solved-conjectures/issues/3434) · Independent written review within this project · No external referee report
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3688) with Claude Opus 5.6.
+
 **Lean status:** full. Both theorems, the case $`j=t`$ and the example are [proved in Lean](FORMALIZATION.md).

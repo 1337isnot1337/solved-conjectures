@@ -30,4 +30,6 @@ The proof is short. Fremlin’s exercise 375Yd gives an operator of this kind fo
 
 The proof uses no computation.
 
-**Lean status.** Not formalized. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3506).
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3677) with Claude Opus 5.6.
+
+**Lean status:** full. The operator and the negative answer are [proved in Lean](FORMALIZATION.md) with Fremlin’s own definitions. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3506).

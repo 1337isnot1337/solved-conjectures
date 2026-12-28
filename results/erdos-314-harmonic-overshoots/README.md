@@ -25,7 +25,11 @@ Thus even a sum just below one cannot improve the exponent two.
 $`\liminf n^2\epsilon_n=0`$, which is why
 [Erdős problem 314](https://www.erdosproblems.com/314) is marked solved.
 Together the two results determine the power of $`n`$. The best logarithmic
-factor is still undetermined. This written proof has no Lean formalization.
+factor is still undetermined.
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3681) with Claude Opus 5.6.
+
+**Lean status:** full. The power bound, the logarithmic bound and the subspace estimate are [proved in Lean](FORMALIZATION.md).
 
 ## How the proof works
 

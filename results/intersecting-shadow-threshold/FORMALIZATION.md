@@ -1,5 +1,7 @@
 # Lean formalization of the intersecting shadow thresholds
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3688) with Claude Opus 5.6.
+
 The [Lean module](../../lean/Conjectures/IntersectingShadowThreshold.lean) proves Theorems 1 and 2 of the written proof, the statement for one constant at all widths, and the example of Section 7. No published theorem is assumed. Mathlib supplies the shifting operation and the Kruskal–Katona theorem. Katona's intersecting shadow theorem is proved in the development.
 
 ## Definitions
@@ -40,6 +42,8 @@ theorem isLeast_example {k : ℕ} (hk : 9 ≤ k) :
 ```
 
 ## Differences from the written argument
+
+The [colex argument](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/IntersectingShadowThreshold/Colex.lean#L34) transfers shadows between finite sets of natural numbers and finite ground sets. It uses [the shadow and initial-segment lemmas](https://github.com/1337isnot1337/solved-conjectures/blob/7d4e9871c40829aad7f457a2b312de08907efb6b/lean/Conjectures/BellSkandera/Complex.lean#L203-L267) that Farzan Ahmed Hossain formalized with Claude Opus 5.6 for the Bell–Skandera conjecture.
 
 The proof follows Sections 2 to 6. The width lemma and the local incidence bound come from one weighted count. In Section 7 the upper bound uses the same reduction to the complements of the missing eight-sets. The Lovász form of Kruskal–Katona and the case distinction are replaced by a double count, the bound from the binomial representation (`cascade_le`) and a finite check evaluated in the Lean kernel.
 
