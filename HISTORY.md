@@ -1,8 +1,8 @@
 # History
 
-## 28 December 2026 — A consecutive-width skew Schur interlacing counterexample
+## 28 December 2026 — Lean proof on the range of a positive operator
 
-For the shapes (2,2,1)/(1) and (3,3,2)/(2) over nine letters, both degree-15 Ehrhart numerators have real roots, and those roots fail to alternate. [Publication note](docs/research-results/skew-schur-width-interlacing/README.md).
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the negative answer to Problem 375Z](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/positive-operator-range-not-order-closed/FORMALIZATION.md) for the regular open algebra of the line, with Fremlin’s definition of the function space.
 
 ## 28 December 2026 — Lean proof on optimal tree-decompositions
 
@@ -59,6 +59,10 @@ Claude and Cinna Davis [show](https://github.com/1337isnot1337/solved-conjecture
 ## 27 December 2026 — Large coarse structures
 
 Claude and Cinna Davis [show](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/large-coarse-structures/README.md) that there are $`2^{\mathfrak c}`$ pairwise non-asymorphic large finitary coarse structures on the natural numbers. [Banakh](https://arxiv.org/abs/2002.08800v7) had asked whether there are infinitely many or continuum many. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/large-coarse-structures/PROOF.md) builds a monoid of injections along the distributivity number and computes its orbits on ultrafilters.
+
+## 28 December 2026 — A consecutive-width skew Schur interlacing counterexample
+
+For the shapes (2,2,1)/(1) and (3,3,2)/(2) over nine letters, both degree-15 Ehrhart numerators have real roots, and those roots fail to alternate. [Publication note](docs/research-results/skew-schur-width-interlacing/README.md).
 
 ## 28 December 2026 — Lean proof on consecutive restricted sumsets
 
