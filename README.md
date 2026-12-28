@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 629 ranked results:** ✅ 350 verified · 🟡🟢 78 partial · ⬜ 201 none
+**Lean proofs of the 629 ranked results:** ✅ 351 verified · 🟡🟢 78 partial · ⬜ 200 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -108,7 +108,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **114.** [Diot–Gavoille’s two-path separator question for planar graphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/two-path-separators/README.md) | ⬜ | **404.** [Li–Liao–Ruan on weakly disjoint operators](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/weakly-disjoint-operators/README.md) | ✅ |
 | **115.** [Liu–Song–Yuan on triple expansions of edge-critical trees](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/edge-critical-tree-triples/README.md) | ⬜ | **405.** [Li–Liao on mixing perturbations of the identity by weighted shifts](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mixing-shift-perturbations/README.md) | ✅ |
 | **116.** [Fox–Sudakov’s eight-cycle exponent question](results/fox-sudakov-eight-cycles/) | ✅ | **406.** [Lambie-Hanson and Soukup’s maximal triangle-free colourings](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/maximal-triangle-free-colourings/README.md) | ⬜ |
-| **117.** [Bukh’s conjecture on quadratic growth for matrices with few distinct entries](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-primitive-relations/README.md) | ⬜ | **407.** [Banakh–Protasov on cellular coarse structures](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cellular-coarse-structures/README.md) | ⬜ |
+| **117.** [Bukh’s conjecture on quadratic growth for matrices with few distinct entries](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-primitive-relations/README.md) | ✅ | **407.** [Banakh–Protasov on cellular coarse structures](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cellular-coarse-structures/README.md) | ⬜ |
 | **118.** [Erdős–Hajnal–Szemerédi independence-ratio problem](results/erdos-hajnal-szemeredi-independence/) | 🟡 | **408.** [Erdős–Galvin–Hajnal’s Shelah-graph avoidance problem](results/erdos-galvin-hajnal-shelah-graph-avoidance/) | 🟡 |
 | **119.** [Erdős–Révész on partial coverage and escape in transient dimensions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-partial-cube-profiles/README.md) | ⬜ | **409.** [Erdős–Galvin–Hajnal’s strong-valency problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-galvin-hajnal-strong-valency/README.md) | 🟡 |
 | **120.** [Ulam decompositions of triple systems](results/ulam-triple-decompositions/) | ✅ | **410.** [Erdős–Galvin–Hajnal’s link-path partition problem](results/erdos-galvin-hajnal-link-path-partition/) | 🟡 |

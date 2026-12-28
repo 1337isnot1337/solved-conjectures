@@ -17,7 +17,7 @@ The same reader compared [Theorem 3](https://arxiv.org/pdf/1508.00145v5#page=5) 
 | Proof | `57896f4d60e1ea8806420d86b98220c4288fffc35d675b34fe5571ca1ed740ce` |
 | Statement and example on research | `1b1d2a2b92c60aba82cecb6c94910ffe46753055d6ef1e28a06c51faa88781ec` |
 
-These are internal checks of a written proof. There is no external referee report or Lean formalization.
+These are internal checks of a written proof. There is no external referee report. A [Lean proof](FORMALIZATION.md) was added later.
 
 ## Checks by hand
 

@@ -24,4 +24,4 @@ The only primitive linear relation has coefficients $`(-2,-2,-2,7)`$, by compari
 
 [Earlier work and scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-primitive-relations/PRIOR-ART.md) · [Independent review and hand checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-primitive-relations/REVIEW.md)
 
-Written proof. No Lean formalization.
+**Lean status:** full. The theorem, the dichotomy and the example are [proved in Lean](FORMALIZATION.md).

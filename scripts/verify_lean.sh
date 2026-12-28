@@ -10909,6 +10909,15 @@ modules=(
   Conjectures.ErdosPurdyIsoscelesTriangles.Stability
   Conjectures.ErdosPurdyIsoscelesTriangles.Weights
   Conjectures.ErdosPurdyIsoscelesTriangles
+  Conjectures.BukhPrimitiveRelations.Attain
+  Conjectures.BukhPrimitiveRelations.Cubics
+  Conjectures.BukhPrimitiveRelations.Example
+  Conjectures.BukhPrimitiveRelations.Lower
+  Conjectures.BukhPrimitiveRelations.Main
+  Conjectures.BukhPrimitiveRelations.Seed
+  Conjectures.BukhPrimitiveRelations.Tables
+  Conjectures.BukhPrimitiveRelations.Upper
+  Conjectures.BukhPrimitiveRelations
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

@@ -5724,6 +5724,10 @@ The Lean module [`DiscAlgebraHomeomorphisms.lean`](https://github.com/1337isnot1
 
 The Lean module [`ErdosPurdyIsoscelesTriangles.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/ErdosPurdyIsoscelesTriangles.lean) proves the exact maximum number of noncollinear isosceles triangles for all large point sets in every fixed dimension at least three. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-isosceles-triangles/FORMALIZATION.md).
 
+## Bukh’s conjecture on quadratic growth for matrices with few distinct entries
+
+The Lean module [`BukhPrimitiveRelations.lean`](../lean/Conjectures/BukhPrimitiveRelations.lean) proves that a primitive linear relation on the allowed entries gives quadratic growth, and that the growth is linear without one. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/bukh-primitive-relations/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite
