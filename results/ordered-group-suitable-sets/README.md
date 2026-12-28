@@ -7,7 +7,8 @@ The group is easy to describe. It consists of integer-valued functions on $`\ome
 **The idea.** A suitable set $`S`$ isolates each nonzero element $`g`$ of the group: some coordinate $`\beta(g)`$ is so large that no other element of $`S`$ agrees with $`g`$ up to there. These bounds define a closed unbounded set, and some $`A_\gamma`$ lies inside it. As $`S`$ generates a dense subgroup, one $`s\in S`$ is a nonzero multiple of the indicator function of $`A_\gamma`$ on a final part of $`\gamma`$. Cut $`s`$ off just before a late element of $`A_\gamma`$. The result is an element of the group which $`s`$ follows past its bound, so $`s`$ would have to be equal to it. But $`s`$ is not zero at the next element of $`A_\gamma`$.
 
 - [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ordered-group-suitable-sets/proof.md), two pages, including the club guessing lemma.
-- [Sources, prior work and reviews](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ordered-group-suitable-sets/audit.md). There is no Lean formalization.
+- [Sources, prior work and reviews](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ordered-group-suitable-sets/audit.md).
+- **Lean status:** full. The results are [proved in Lean](FORMALIZATION.md).
 
 The same group answers a question of [Sanchis and Tkachenko](https://doi.org/10.1016/S0022-4049(01)00120-7), whether every subgroup of a product of discrete groups with the linear topology has a suitable set. It also contradicts [Theorem 4.21](https://arxiv.org/pdf/2508.13443v2#page=10) of a 2025 preprint, and the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ordered-group-suitable-sets/proof.md#4-remarks) names the step that fails there. For groups of functions on $`\omega_1`$ the answer is no in some models of set theory, and we do not know whether ZFC decides it.
 

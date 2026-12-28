@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on suitable sets in ordered groups
+
+New Lean modules give the negative answer to [Tkachenko’s question on linearly orderable groups](results/ordered-group-suitable-sets/FORMALIZATION.md) in ZFC. Shelah’s club guessing theorem is proved in the case that is needed.
+
 ## 28 December 2026 — Lean proof for Kroó’s irrational exponent problem
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3714) with Claude Opus 5.6. New Lean modules answer [Problem 5 in Kroó’s survey](results/kroo-l-alpha-spheres/FORMALIZATION.md) on homogeneous approximation, for every real exponent between 0 and 1 and in every dimension.

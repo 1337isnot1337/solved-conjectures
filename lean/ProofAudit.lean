@@ -18883,7 +18883,16 @@ run_cmd do
     `KrooLAlphaSpheres.mem_limitClass_iff_of_isCompact,
     `KrooLAlphaSpheres.mem_limitClass_lpSphere_iff,
     `KrooLAlphaSpheres.eq_commonZeros_of_forall_iff,
-    `KrooLAlphaSpheres.commonZeros_lpSphere_two]
+    `KrooLAlphaSpheres.commonZeros_lpSphere_two,
+    `OrderedGroupSuitableSets.exists_ordered_group_without_suitable_set,
+    `OrderedGroupSuitableSets.tkachenko_question_false,
+    `OrderedGroupSuitableSets.club_guessing_omega_two,
+    `OrderedGroupSuitableSets.exists_ordered_group_of_isRegular,
+    `OrderedGroupSuitableSets.exists_subgroup_linearProduct,
+    `OrderedGroupSuitableSets.exists_closed_subgroup_no_club,
+    `OrderedGroupSuitableSets.exists_ordered_group_of_diamond,
+    `OrderedGroupSuitableSets.exists_omegaOmegaBase_without_suitable_set,
+    `OrderedGroupSuitableSets.lex_boundingNumber]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

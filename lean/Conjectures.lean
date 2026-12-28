@@ -2778,3 +2778,4 @@ import Conjectures.ErdosReddyReciprocal
 import Conjectures.CommonUncountableChromatic
 import Conjectures.GirthCliqueFreeTargets
 import Conjectures.KrooLAlphaSpheres
+import Conjectures.OrderedGroupSuitableSets
