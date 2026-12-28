@@ -1,5 +1,7 @@
 # Lean formalization of the counterexample to Rubel’s light open criterion
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3752) with Claude Opus 5.6.
+
 The [Lean module](../../lean/Conjectures/RubelLightOpenCriterion.lean) proves the complete theorem of the written proof for every $`n\ge3`$, together with its consequences for harmonic functions. It assumes no unproved theorem. The proof of the second part is different from the written one and does not use triangulations of analytic sets.
 
 ## Definitions
