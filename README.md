@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 625 ranked results:** ✅ 331 verified · 🟡🟢 75 partial · ⬜ 219 none
+**Lean proofs of the 625 ranked results:** ✅ 332 verified · 🟡🟢 75 partial · ⬜ 218 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.

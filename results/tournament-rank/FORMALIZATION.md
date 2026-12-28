@@ -23,7 +23,7 @@ noncomputable def minRank (n A : ℕ) : ℕ := sInf (rankSet n A)
 noncomputable def minRankInt (n : ℕ) : ℕ := sInf (⋃ A, rankSet n A)
 ```
 
-So `minRank n A` is the minimum rank over lists of $`n`$ distinct positive integers at most $`A`$, and `minRankInt n` is the minimum over all lists of $`n`$ distinct positive integers. Lean's `sInf` of the empty set of natural numbers is zero. The theorems `minRank_mem` (for $`n\le A`$) and `minRankInt_mem` show that this case does not occur and that both minima are attained.
+So `minRank n A` is the minimum rank over lists of $`n`$ distinct positive integers at most $`A`$, and `minRankInt n` is the minimum over all lists of $`n`$ distinct positive integers. Lean's `sInf` of the empty set of natural numbers is zero. The theorems `minRank_mem` (for $`n\le A`$) and `minRankInt_mem` show that this case does not occur and that both minima are attained. For $`A<n`$ there is no admissible label list, and `minRank n A` is zero by this convention; the height corollary assumes $`A(n)\ge n`$, so it never uses that value.
 
 ## The written statements and the Lean statements
 
@@ -111,6 +111,6 @@ python3 scripts/verify_lean_target.py --root Conjectures.TournamentRank \
   --out /tmp/tournament-rank-gate
 ```
 
-It compiles the five modules with warnings as errors, audits all 89 declarations and replays them in the kernel. Only `propext`, `Classical.choice` and `Quot.sound` occur. There is no `sorry`, `native_decide` or custom axiom. In separate runs the slowest module, the construction, compiled in 30 seconds under `-M4500`. The full package gate `scripts/verify_lean.sh` was not run. Nobody has reviewed the formalization independently.
+It compiles the five modules with warnings as errors, audits all 89 declarations and replays them in the kernel. Only `propext`, `Classical.choice` and `Quot.sound` occur. There is no `sorry`, `native_decide` or custom axiom. In separate runs the slowest module, the construction, compiled in 30 seconds under `-M4500`. The full package gate `scripts/verify_lean.sh` was not run. No human has reviewed the formalization. An independent source review by another model family (OpenAI GPT-6.2 Sol, 28 December 2026) found the statements faithful to the written proof and the published problem; it did not rebuild the Lean.
 
 [Lean source](../../lean/Conjectures/TournamentRank.lean) · [Construction](../../lean/Conjectures/TournamentRank/Construction.lean) · [Integer list](../../lean/Conjectures/TournamentRank/Integers.lean) · [Lower bounds](../../lean/Conjectures/TournamentRank/Lower.lean) · [Definition and rank tools](../../lean/Conjectures/TournamentRank/Basic.lean)
