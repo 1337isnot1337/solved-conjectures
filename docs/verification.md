@@ -76,6 +76,14 @@ The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/mai
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/nearest-neighbour-product-structure/PROOF.md) is written. A [program](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/nearest-neighbour-product-structure/check.py) checks the construction for $`L\le4`$ in exact integer arithmetic, and the proof does not depend on it. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/nearest-neighbour-product-structure/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
 
+## Klee–Tricot’s conjecture on flats in convex tilings (“at most” version)
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/klee-tricot-flats/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/klee-tricot-flats/REVIEW.md) gives the reviewed versions, the points checked and the limits of the search for earlier work.
+
+## Universal families for pants decompositions
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/universal-pants-families/PROOF.md) encodes each selected type of pants decomposition using $`O(\varepsilon g)`$ curves and $`O(g/\varepsilon)`$ additional bits. The choice of $`\varepsilon`$ in the proof gives $`O(g\log g)`$ additional bits. The [written checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/universal-pants-families/REVIEW.md) record the digest that was read and a test of the arc count and the reconstruction on triangulated surfaces of genus 4 to 51. The computation is not a step of the proof. It has no Lean verification.
+
 ## Huynh and coauthors on a least graph containing every planar graph
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/least-planar-universal/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/least-planar-universal/REVIEW.md) gives the reviewed versions, the points checked and the limits of the search for earlier work.
@@ -315,6 +323,10 @@ The first script checks the arithmetic recursion and example matrices. It comput
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-homotopic-multigraph-growth/PROOF.md) has two independent parts, the exact monotone maximum and the growth rate for general drawings. The [written checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-homotopic-multigraph-growth/REVIEW.md) record the digests that were read, an exhaustive check of the monotone formulas for at most five vertices and a random test of the main lemma. Neither computation is a step of the proof. It has no Lean verification.
 
+## Colinot–Newman on domination and the fractional dichromatic number of tournaments
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-domination-fractional-dichromatic/PROOF.md) is written and does not rely on computation. Run `python3 results/tournament-domination-fractional-dichromatic/check.py` to check the two explicit examples with 114 and 670 vertices. This takes about 20 seconds. For 670 vertices it does not search for dominating sets of size 4, which the proof excludes. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-domination-fractional-dichromatic/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
+
 ## Nguyen–Scott–Seymour on cyclic triangles on both sides of a vertex
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-triangles-both-sides/PROOF.md) is written and does not rely on computation. Run `python3 results/tournament-triangles-both-sides/check.py` to verify the eight-vertex example and to test the three parts on random tournaments for about 20 seconds. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-triangles-both-sides/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
@@ -424,6 +436,10 @@ The [elementary proof](https://github.com/1337isnot1337/solved-conjectures/blob/
 ## Pointwise normality in arbitrary real bases
 
 The [scenery theorem and self-similar application](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/normality-beyond-pisot/PROOF.md) and the [positive-entropy theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/normality-beyond-pisot/HOST.md) concern the iterated greedy map in any fixed real base greater than one. Both use the [greedy cylinder decomposition](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/normality-beyond-pisot/GREEDY.md), [branch count](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/normality-beyond-pisot/BRANCHES.md) and [entropy estimate for resampling](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/normality-beyond-pisot/PROJECTION.md). The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/normality-beyond-pisot/REVIEW.md) identifies the exact versions read and the inputs used by each reader. The [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/normality-beyond-pisot/SOURCES.md) explains the earlier Pisot restriction and the scope of the prior-work search. There is no Lean verification.
+
+## Algom’s question on Rajchman measures in Pisot bases
+
+The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pisot-rajchman-normality/PROOF.md) combines the [Pisot product criterion](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pisot-rajchman-normality/JOINT.md) with [conditional power averages](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pisot-rajchman-normality/POWERS.md). The [two converses](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pisot-rajchman-normality/CLASSIFICATION.md) distinguish failure for some affine image from failure for the original measure and construct examples for every non-Pisot base. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pisot-rajchman-normality/REVIEW.md) gives the versions and scope of the independent readings. The [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pisot-rajchman-normality/SOURCES.md) records earlier results and the limits of the priority search. There is no Lean verification.
 
 ## Bugeaud’s unequal approximation exponents on the middle-third Cantor set
 
@@ -5128,6 +5144,18 @@ The Lean module [`FractionalErdosHajnal.lean`](https://github.com/1337isnot1337/
 ## Nguyen–Scott–Seymour on cyclic triangles on both sides of a vertex
 
 The Lean module [`TournamentTrianglesBothSides.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/TournamentTrianglesBothSides.lean) proves the written results and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-triangles-both-sides/FORMALIZATION.md).
+
+## Zero forcing in powers of grids
+
+The Lean module [`GridPowerZeroForcing.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/GridPowerZeroForcing.lean) proves the written results and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/grid-power-zero-forcing/FORMALIZATION.md).
+
+## Gilboa–Hefetz comparison for rainbow bicliques
+
+The Lean module [`GilboaHefetzDegree.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/GilboaHefetzDegree.lean) proves the written results and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gilboa-hefetz-degree/FORMALIZATION.md).
+
+## Cho–Cummings–Defant–Sonneborn on rainbow rectangles
+
+The Lean module [`ChoRainbowRectangles.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/ChoRainbowRectangles.lean) proves the written theorem and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cho-rainbow-rectangles/FORMALIZATION.md).
 
 ## Erdős–Graham’s optimal power for harmonic overshoots
 

@@ -2726,4 +2726,7 @@ import Conjectures.ErdosFaudreeSubdividedStars
 import Conjectures.ErdosGalvinHajnalStrongValency
 import Conjectures.FractionalErdosHajnal
 import Conjectures.TournamentTrianglesBothSides
+import Conjectures.GridPowerZeroForcing
+import Conjectures.GilboaHefetzDegree
+import Conjectures.ChoRainbowRectangles
 import Conjectures.HarmonicOvershoots

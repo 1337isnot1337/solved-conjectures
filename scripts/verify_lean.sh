@@ -10334,6 +10334,9 @@ modules=(
   Conjectures.ErdosGalvinHajnalStrongValency
   Conjectures.FractionalErdosHajnal
   Conjectures.TournamentTrianglesBothSides
+  Conjectures.GridPowerZeroForcing
+  Conjectures.GilboaHefetzDegree
+  Conjectures.ChoRainbowRectangles
   Conjectures.HarmonicOvershoots.Wronskian
   Conjectures.HarmonicOvershoots.Transcendence
   Conjectures.HarmonicOvershoots.Selection

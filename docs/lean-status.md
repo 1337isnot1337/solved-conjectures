@@ -154,7 +154,7 @@ proofs are documented separately in the catalogue and result package.
 
 The [Searles counterexample](../results/searles-counterexample/) uses an exact integer certificate. The [two checks](../results/searles-counterexample/PUBLICATION-REVIEW.md) are separate from the contributor's external formal work. The shared package has a [Lean proof](../results/searles-counterexample/FORMALIZATION.md) of both counts.
 
-The [Gilboa–Hefetz comparison, rainbow rectangles and Latin square congruence](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/lean-receipts-20261227.md#three-written-proofs) have written proofs and finite checks. None has a Lean proof.
+The [three written proofs](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/lean-receipts-20261227.md#three-written-proofs) noted on 27 December 2026 are the Gilboa–Hefetz comparison, rainbow rectangles and the Latin square congruence. Any later Lean proof of one has its own row in this file.
 
 The [shifted-sum counterexamples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hsz-shifted-sums/README.md) have a written proof and an exhaustive check in degree five for the displayed six-variable example. They have no Lean verification.
 
@@ -545,6 +545,9 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 | Erdős–Galvin–Hajnal’s strong-valency problem | Partial | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-galvin-hajnal-strong-valency/FORMALIZATION.md) |
 | Mohar–Wu’s fractional Erdős–Hajnal conjecture | Partial | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fractional-erdos-hajnal/FORMALIZATION.md) |
 | Nguyen–Scott–Seymour on cyclic triangles on both sides of a vertex | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-triangles-both-sides/FORMALIZATION.md) |
+| Zero forcing in powers of grids | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/grid-power-zero-forcing/FORMALIZATION.md) |
+| Gilboa–Hefetz comparison for rainbow bicliques | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gilboa-hefetz-degree/FORMALIZATION.md) |
+| Cho–Cummings–Defant–Sonneborn on rainbow rectangles | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cho-rainbow-rectangles/FORMALIZATION.md) |
 | Abdi–Schwarcz test for ideal clutters | Complete | [Scope](../results/abdi-schwarcz-mfmc-test/FORMALIZATION.md) |
 | Kothari–Vempala–Wein–Xu’s coloring conjecture | Complete | [Scope](../results/kvwx-colorability/FORMALIZATION.md) |
 | Nguyen’s splitting question for induced paths | Complete | [Scope](../results/nguyen-splitting/FORMALIZATION.md) |
