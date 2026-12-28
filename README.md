@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 629 ranked results:** ✅ 341 verified · 🟡🟢 75 partial · ⬜ 213 none
+**Lean proofs of the 629 ranked results:** ✅ 342 verified · 🟡🟢 75 partial · ⬜ 212 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -117,7 +117,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **123.** [Bukh’s algebraically independent distance conjecture](results/bukh-independent-distances/) | ✅ | **413.** [Erdős–Galvin–Hajnal’s rainbow-star girth problem](results/erdos-galvin-hajnal-rainbow-star-girth/) | ✅ |
 | **124.** [Pach–Raz–Solymosi’s rigidity conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pach-raz-solymosi-rigidity/README.md) | ✅ | **414.** [Erdős–Galvin–Hajnal’s continuum rainbow-star problem](results/erdos-galvin-hajnal-continuum-rainbow-star/) | ✅ |
 | **125.** [Kalai’s generalized upper bound conjecture for Eulerian lattices](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/eulerian-lattice-upper-bound/README.md) | ✅ | **415.** [Erdős–Galvin–Hajnal’s half-overlap hypergraph problem](results/erdos-galvin-hajnal-half-overlap-hypergraphs/) | ✅ |
-| **126.** [Jünger–Reinelt–Pulleyblank conjecture on connected edge partitions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/connected-edge-partitions/README.md) | ⬜ | **416.** [Banakh on large coarse structures](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/large-coarse-structures/README.md) | ✅ |
+| **126.** [Jünger–Reinelt–Pulleyblank conjecture on connected edge partitions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/connected-edge-partitions/README.md) | ✅ | **416.** [Banakh on large coarse structures](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/large-coarse-structures/README.md) | ✅ |
 | **127.** [Żak’s graph packing conjecture for large orders](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-graph-packing/README.md) | ⬜ | **417.** [Lambie-Hanson–Uhrik’s regressive Hajnal–Máté problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/regressive-hajnal-mate/README.md) | ⬜ |
 | **128.** [Caprace and Monod on topologically simple elementary groups](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simple-elementary-groups-rank/README.md) | ⬜ | **418.** [Volkmann’s small Davenport conjecture (independent disproofs)](results/extraspecial-davenport/) | 🟡 |
 | **129.** [Reid and Wesolek on sequences of chief factors](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/elementary-self-chief-factor/README.md) | ⬜ | **419.** [Beringer’s Conjecture B on subdivisions and paradoxical reference graphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/beringer-conjecture-b/README.md) | ✅ |

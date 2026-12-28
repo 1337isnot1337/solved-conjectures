@@ -5676,6 +5676,10 @@ The Lean module [`LargeCoarseStructures.lean`](https://github.com/1337isnot1337/
 
 The Lean module [`IndependentPairsMinimal.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/IndependentPairsMinimal.lean) proves that for every k at least 3 some minimal subshift has k points of which any k − 1 are independent together, while all k are not. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/independent-pairs-minimal/FORMALIZATION.md).
 
+## Jünger–Reinelt–Pulleyblank conjecture on connected edge partitions
+
+The Lean module [`ConnectedEdgePartitions.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/ConnectedEdgePartitions.lean) proves that for every s from 53868 on some 3-connected cubic graph with 267s edges cannot be divided into connected pieces with s edges. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/connected-edge-partitions/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

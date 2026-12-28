@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on connected edge partitions
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize the [counterexamples to the Jünger–Reinelt–Pulleyblank conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/connected-edge-partitions/FORMALIZATION.md) for every s from 53868 on.
+
 ## 28 December 2026 — Lean proof on independent pairs in minimal systems
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3727) with Claude Opus 5.6. New Lean modules give the negative answer to [Question 4.38 of García-Ramos and Li](results/independent-pairs-minimal/FORMALIZATION.md) for IT-tuples, IE-tuples and IN-tuples.

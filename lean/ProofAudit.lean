@@ -19016,7 +19016,14 @@ run_cmd do
     `IndependentPairsMinimal.question_4_38_false_IE,
     `IndependentPairsMinimal.question_4_38_false_IN,
     `IndependentPairsMinimal.card_independenceSet_le,
-    `IndependentPairsMinimal.card_independenceSet_le_sixteen]
+    `IndependentPairsMinimal.card_independenceSet_le_sixteen,
+    `ConnectedEdgePartitions.exists_cubic_graph_without_partition,
+    `ConnectedEdgePartitions.conjecture_false,
+    `ConnectedEdgePartitions.conjecture_false_all,
+    `ConnectedEdgePartitions.exists_cubic_graph_without_exact_partition,
+    `ConnectedEdgePartitions.IsSPartition.exact,
+    `ConnectedEdgePartitions.Horton.no_hamiltonian,
+    `ConnectedEdgePartitions.five_exceptions]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
