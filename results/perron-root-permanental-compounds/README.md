@@ -34,6 +34,8 @@ The [proof](proof.md) includes stability preservation, the trace estimate, the c
 
 ## Scope and review
 
+**Two definitions of the compound.** The entry of $`P_k(A)`$ here is the permanent of the submatrix on the chosen rows and columns. A [fixed-rank study of Pate’s compound](https://zenodo.org/records/24551928/files/higher-permanental-compounds-fixed-rank-0.1.0-candidate.pdf#page=1) multiplies this by the permanent on the complementary rows and columns. That study estimates eigenvalue ratios for Gram matrices. The present algorithm approximates the Perron root for nonnegative rational matrices.
+
 This answers the general randomized approximation formulation of [Minc Problem 18](https://yair-lavi.com/mincs-list/problem-18/index.html). The historical wording asks for an algorithm without specifying a complexity threshold. The theorem does not assert exact polynomial-time computation of an algebraic eigenvalue or of the permanent. It does not solve Minc Problem 17 on characteristic polynomials.
 
 Two independent internal reviews found no remaining gap after a correction to the positive-support argument. The [source audit](source-audit.md) found no previous full-domain FPRAS under permanental-compound, zeon, transfer-matrix or stable-operator terminology; that search does not certify priority. Known ingredients are credited explicitly.

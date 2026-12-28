@@ -4,6 +4,8 @@
 
 **Lean status:** none. Written proof with finite arithmetic checks. No independent mathematical review has been obtained.
 
+**Which minimum?** Write $`f(n)`$ for the minimum below and $`P(n)`$ for the largest prime factor. [Henriksson’s 8 December draft](https://zenodo.org/records/24973574/files/Erdos-700-prime-power-partitions.pdf#page=1) addresses equality $`f(n)=n/P(n)`$ in part (i). [Agustin](https://zenodo.org/records/25118987/files/Agustin_2026_Erdos_700.pdf#page=1) treats particular products and progressions. [Henriksson’s 17 December draft](https://zenodo.org/records/25311641/files/Erdos-700-i-asymptotic.pdf#page=1) reports an asymptotic count of these equality cases. [Yu’s saving for exceptional exponents](https://doi.org/10.5281/zenodo.24766503) uses the largest prime **power** divisor instead. Our exceptional set consists of composite integers failing a logarithmic inequality.
+
 [Erdős and Szekeres](https://static.renyi.hu/~p_erdos/1978-46.pdf#page=3) ask whether for each $`A>0`$ and every sufficiently large composite $`n`$ one can find $`1\lt k\le n/2`$ with
 
 ```math

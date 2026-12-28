@@ -8,6 +8,8 @@
 
 **Stronger theorem:** [The signs have exact relative density 1/2 on every arithmetic progression](EXACT_DENSITY.md).
 
+[Jinmin Yu, Wenzhong Lei and Shaofang Hong](https://arxiv.org/abs/2606.25825v1) prove a different conjecture of the same authors on the same power series. Their theorem concerns unbounded coefficient magnitudes for every integer power at least two. Conjecture 5.8 here concerns frequencies of signs.
+
 **Lean status: complete for original Conjecture 5.8.** [Source-matched proof and verification receipt](LEAN.md). Both exception sets satisfy the full finite-prefix estimates; strict compilation, all-owned axiom audit, and independent kernel replay passed for the three-module closure. The stronger exact-density theorem is not formalized here.
 
 ## Prove2Me submissions

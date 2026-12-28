@@ -10,6 +10,8 @@ The proof is computer-assisted. The extremal example starts from a 46-vertex, 23
 
 [Six-color proof and replay](CONSTANT.md) · [Three-case reduction](SIX.md) · [General theorems](PROOF.md) · [Sources and attribution](PRIOR.md) · [Audit](REVIEW.md)
 
+**Earlier work and later improvements.** [Adam Henriksson’s 8 December draft](https://zenodo.org/records/24974410/files/Erdos-1011-triangle-thresholds.pdf#page=1) gives a finite formula for every chromatic parameter. Its [Corollary 3](https://zenodo.org/records/24974410/files/Erdos-1011-triangle-thresholds.pdf#page=6) gives $`g(6)=12`$ and bounds the remaining constant. The [11 December computation](https://github.com/1337isnot1337/solved-conjectures/issues/1344#issuecomment-7634346011) determines that constant. [Bennet Luis Koch’s 12 December Theorem 1](https://zenodo.org/records/25136618/files/Koch-1011.pdf#page=1) gives the same six-color formula for $`n\ge170`$ and improves the seven-color range below. [Comparison of conventions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-1011/PRIOR.md#comparison-added-on-28-december-2026).
+
 ## General results
 
 Let $`g(r)`$ be the least number of vertices that must be deleted to obtain a bipartite graph, minimized over triangle-free graphs of chromatic number at least $`r`$. Let $`h(k)`$ be the least order of a triangle-free graph of chromatic number at least $`k`$.

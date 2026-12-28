@@ -4,6 +4,8 @@
 
 How far must one search modulo a large prime $`p`$ before finding three consecutive nonzero $`k`$th powers? Write $`r(k,3,p)`$ for the least starting integer, with value $`\infty`$ if there is no run. Lehmer and Lehmer asked about the largest possible delay as the prime grows. On 21 December 2026, after the results below were published here, [Alexander J. D. Russell registered a Lean proof](https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000112&version=1) that $`\limsup_{p\to\infty} r(k,3,p)`$ is finite for every odd $`k\ge3`$. How it grows with $`k`$ remains open. The [research note](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-436-power-residue-triples/README.md) lists the work it builds on.
 
+[Yi Yu’s density estimate](https://doi.org/10.5281/zenodo.24701741) supplies the large-prime matching idea used here. [Russell’s registration](https://data.palomar-registry.org/entries/PALOMAR-2026-12-21-000112-v1.json) uses the [affine Elliott result credited to Brice Pouly](https://github.com/AlexxRussell/erdos-436-parts-ii-palomar/blob/390af4092413f2f48b383e03a6c1e70369fdd96b/README.md#L33-L36). For fixed odd $k$, the uniform bound in that registration leaves at most finitely many exceptional primes once $X$ is large enough. Thus $`D(X)=0`$ there, even within a fixed reduced progression. The density estimate below records an earlier step. The correlation criterion is a separate result.
+
 ## Exceptional primes
 
 Fix an odd **prime exponent** $`k`$. Among primes $`p`$ in any fixed reduced arithmetic progression, the relative natural density $`D(X)`$ of those with $`r(k,3,p)>X`$ exists. For every $`\varepsilon>0`$ and all sufficiently large $`X`$,

@@ -4,6 +4,8 @@
 
 [Adam Henriksson’s 8 December draft](https://zenodo.org/records/24965491/files/Erdos-349-conductor-regions.pdf#page=1) describes finite tests for prescribed conductor bounds. A [17 December version](https://zenodo.org/records/25309460/files/Erdos-349.pdf#page=1) describes regions of parameter space with specified conductors. The test here instead uses residues modulo one integer fixed by the algebraic base.
 
+[Henriksson’s 20 December draft](https://zenodo.org/records/25435786/files/Erdos-349.pdf#page=9) credits the project’s earlier finite-modulus argument for certain bases. Its [Theorem 8](https://zenodo.org/records/25435786/files/Erdos-349.pdf#page=12) gives a residue test when $`1\lt\alpha\lt\sqrt 2`$ and $`\alpha^2`$ is algebraic and non-Pisot. The ranges overlap. That theorem reaches above the plastic constant, while the test below also applies to bases whose squares are Pisot numbers.
+
 **Partial theorem.** Let $`\rho`$ be the plastic constant, the positive root of $`x^3=x+1`$. Fix any algebraic $`1\lt\alpha\lt\rho`$ and any real $`t>0`$. Every sufficiently large integer is a sum of distinct terms of $`(\lfloor t\alpha^n\rfloor)_{n\ge1}`$ if and only if one finite prefix represents all residues modulo an explicit integer depending only on the minimal polynomial of $`\alpha`$. The prefix length has no prescribed bound.
 
 For a reduced rational base $`p/q`$, the modulus is $`\mathop{\mathrm{lcm}}(1,\ldots,p-1)`$. For example, at $`5/4`$ it is 12. For arbitrary real bases in this interval the modulus 6 suffices outside a countable set of pairs. With either parameter fixed, an odd term suffices outside a countable set of values of the other parameter.

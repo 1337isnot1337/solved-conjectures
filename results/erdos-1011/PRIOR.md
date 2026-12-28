@@ -1,5 +1,20 @@
 # Scope and prior work checked on 11 December 2026
 
+## Comparison added on 28 December 2026
+
+The search receipt below missed an earlier draft. The [8 December file inventory](https://zenodo.org/api/records/24974410/files) for the record titled “1011” includes Adam Henriksson’s *A finite formula for triangle thresholds with a chromatic constraint*. The definition of $`f_r`$ in [Theorem 1](https://zenodo.org/records/24974410/files/Erdos-1011-triangle-thresholds.pdf#page=1) uses the same convention as this page. It is one more than the maximum number of edges in a triangle-free graph requiring at least $r$ colors, with zero for an empty class.
+
+[Theorem 2](https://zenodo.org/records/24974410/files/Erdos-1011-triangle-thresholds.pdf#page=5) gives an eventual shifted quadratic and a formula for its constant. [Corollary 3](https://zenodo.org/records/24974410/files/Erdos-1011-triangle-thresholds.pdf#page=6) gives $`g(6)=12`$ and $`-40\le D_6\le6978`$ from order 18,000. The statement in the draft is subject to further review. The [project computation on 11 December](https://github.com/1337isnot1337/solved-conjectures/issues/1344#issuecomment-7634346011) gives $`D_6=-36`$ from order 372. Indeed, $`\lfloor(n-12)^2/4\rfloor-36=\lfloor n^2/4\rfloor-6n`$. The earlier overlap includes the deletion parameter and the finite formula.
+
+[Bennet Luis Koch’s paper](https://zenodo.org/records/25136618/files/Koch-1011.pdf#page=1) credits the project’s ranges and reports two improvements. Its $`M_r(n)`$ is the edge maximum, so the forcing threshold is $`M_r(n)+1`$.
+
+| Colors | This project | Koch, Theorem 1 |
+| --- | --- | --- |
+| Six | Exact formula from order 372 | Same formula from order 170. It fails at every order from 40 through 107. |
+| Seven | $`M_7(n)=\lfloor(n-23)^2/4\rfloor+C_7`$ from order 12,675 with $`-191\le C_7\le276`$ | Same form from order 8,887 with $`-191\le C_7\le241`$ |
+
+This comparison uses the stated theorems. We did not replay either external computation.
+
 **Target.** [Erdős's Oxford question](https://www.renyi.hu/~p_erdos/1971-25.pdf#page=2), proceedings published in 1971, p. 98, item 3, asks for the edge threshold forcing a triangle under a chromatic lower bound. The [current problem](https://www.erdosproblems.com/1011) and [formal statement](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1011.lean) use at least the stated number of edges. We use that convention throughout, including the zero threshold when the relevant triangle-free class is empty.
 
 ## Essential distinctions

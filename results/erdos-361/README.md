@@ -4,6 +4,8 @@
 
 [Written proof](PROOF.md) · [Source audit and checks](REVIEW.md) · [Finite checks](check.py) · [Research record](https://github.com/1337isnot1337/solved-conjectures/issues/1369)
 
+**Explicit finite range.** Let $`F(N,t)`$ be the maximum size of a subset of $`[1,N]`$ avoiding the sum $t$. [Aditya Reddy Pullagurla, version 3 of 23 December](https://zenodo.org/records/25570451/files/erdos361-odd-targets.pdf#page=1), obtains $`F(N,t)=\lfloor N/2\rfloor`$ for every $`N\ge15`$ and odd $`N+6\le t\le2N-1`$. This gives an explicit cutoff for the value when $`1/2\lt c\lt1`$. The result here includes uniqueness for every fixed $`0\lt c\lt1`$ once $t$ is large enough.
+
 ## Beyond odd targets
 
 Let $F(N,t)$ be the largest size for cutoff $N$ and target $t$, and let $q$ be the smallest positive integer that does not divide $t$. There is an absolute $a>0$ such that, for all sufficiently large $N$ and $`\eta=\exp(-a(\log N)^{1/9})`$,
@@ -25,6 +27,8 @@ For example, if $t$ is even and indivisible by three, these formulas determine t
 The difficulty is to control the elements that disappear in a density estimate. A large set first yields many elements that can be used repeatedly in a short sum. The remainder term in Lev's interval bound then forces all those elements to be multiples of $q$. Those multiples can fill any sufficiently large shortfall. This leaves an exact question about subset sums in the cyclic group of order $q$.
 
 ## Scope and credit
+
+[Open Math Agents](https://github.com/lefttosolve2/open-math-agents/blob/6f4821596c99a2d13fe9a782681ad4d7bd0c7bec/proofs/Erdos361.erdos_361.lean#L111-L119) cites the least-nondivisor and odd-target results here alongside other inputs. Its [finite algorithm](https://github.com/lefttosolve2/open-math-agents/blob/6f4821596c99a2d13fe9a782681ad4d7bd0c7bec/proofs/Erdos361.erdos_361.lean#L11769-L11785) computes the extremal **size**. The uniqueness result above also identifies the **set** attaining that size.
 
 **Lean status.** [Lean proves Conjecture 9.4](../../lean/Conjectures/Erdos361OddTarget.lean) and the size formula. The [sparse case of Freiman’s lemma](../../lean/Conjectures/FreimanSparse.lean) follows from Kneser’s theorem. The uniform extension above remains outside the [formalization](FORMALIZATION.md).
 

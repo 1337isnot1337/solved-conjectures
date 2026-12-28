@@ -4,6 +4,8 @@
 
 **Later comparison.** [ShaoweiWangGZHU’s 28 December deposit](https://zenodo.org/records/25701943) gives a butterfly example with coefficient $`609/416`$ along multiples of 1,248. This also refutes the proposed larger coefficient. The optimized example gives the smaller value used here.
 
+The [14 December Palomar version](https://data.palomar-registry.org/entries/PALOMAR-2026-12-11-000012-v3.json) gives $`h(3682)=5390`$ and examples attaining an upper coefficient of $`385/263`$ along multiples of 3,682. Its general lower coefficient is $`4574/3125`$. The [version history](sources.md#dated-versions-of-the-flag-bounds) distinguishes those statements from the sharp asymptotic and from the earlier disproof of a larger constant.
+
 **How large a degree sum must appear on some triangle as soon as a graph has more than $`n^2/4`$ edges?** Write $`h(n)`$ for the best universal guarantee, counting degrees in the whole graph.
 
 **Theorem.** Let $`y=1.463877226961\ldots`$ be the [algebraic constant](optimization.md) from Wouter CvB’s optimized butterfly construction. For every $`n\ge3`$, $`h(n)\gt yn`$, and for all sufficiently large $`n`$, $`h(n)\le yn+300`$. Thus

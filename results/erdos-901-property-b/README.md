@@ -14,6 +14,8 @@ A small obstruction to two-coloring must contain a large family in which we can 
 
 [Erdős and Lovász, p. 610](https://users.renyi.hu/~p_erdos/1975-34.pdf#page=2) suggested order $`n2^n`$. The order remains open.
 
+For small uniformities, [Adam Henriksson’s draft](https://zenodo.org/records/24988368/files/Erdos-901-link-matchings.pdf#page=1) reports lower bounds 33, 68, 141, 291 and 601 for $`n=5,\ldots,9`$. [Abraham Ledesma Márquez](https://zenodo.org/records/25370871/files/erdos-901-property-b-2026-12-18.pdf#page=1) reports 37, 70, 145, 300 and 620 for those same values and continues through $`n=12`$. The bound here applies for sufficiently large $n$ and gives no improvement at those specific values.
+
 ## Lower bound on the number of edges
 
 The [square-root bound](ROUNDS.md) removes the iterated logarithm from the [previous estimate](CAPPED.md). For all sufficiently large uniformities it gives

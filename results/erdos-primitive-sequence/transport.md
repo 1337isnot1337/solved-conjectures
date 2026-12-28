@@ -4,6 +4,8 @@ A set of positive integers is *primitive* if no distinct members divide one anot
 
 Here is a test using just the supplied cutoffs and finite linear programs. It applies to **any** increasing sequence of integer cutoffs $`2\le X_1\lt X_2\lt\cdots`$. For Erdős's question use $`X_i=2^{n_i}`$ with positive integer exponents.
 
+[Henriksson’s earlier Theorem 1](https://zenodo.org/records/24973807/files/Erdos-892-primitive-scales.pdf#page=1) has an equivalent matching formulation. The [source comparison](REVIEW.md#matching-and-transport) identifies its optimum with the transport gap used below.
+
 ## The criterion
 
 Write $`u\prec v`$ if $`v`$ is a positive integer multiple of $`u`$ other than $`u`$ itself. Form any finite probability mixture of the uniform laws on $`[1,X_i]\cap\mathbb N`$. Take two random integers $`U,V`$ with that same marginal law, allowing arbitrary dependence.

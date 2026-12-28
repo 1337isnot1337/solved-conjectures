@@ -18,4 +18,6 @@ Think of a color as an entry of an $m$ by $2m$ array. A rainbow copy uses either
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3377) with Claude Sonnet 5.6.
 
+[Valentin Strach’s 27 December release](https://zenodo.org/records/25693939) credits the original authors for the small cases, [this project](https://github.com/1337isnot1337/solved-conjectures/pull/3096) for the full range and Claude Opus 5.6 for the Lean code. It includes the [classification and a four-row, nine-column example](https://github.com/ValentinStrach/rainbow-rectangles/blob/2f65fea66ea27488346957d8243c63fd69eb30b7/RainbowRectangles/Main.lean#L545-L567).
+
 **Lean status:** full. The written theorem is [proved in Lean](FORMALIZATION.md). It concerns proper colorings of a particular family of bipartite hosts. The [balanced complete-graph problem](https://www.erdosproblems.com/811) is separate.

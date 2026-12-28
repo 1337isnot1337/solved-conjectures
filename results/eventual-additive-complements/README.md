@@ -8,6 +8,8 @@ This proves [Question 5.1 of van Doorn, Liu and Tang](https://arxiv.org/pdf/2610
 
 **Lean status:** full. For any two infinite sets of nonnegative integers with unique representations on a tail, the liminf of the excess of the product of their counts over the argument is finite. Both infinite endpoints are excluded. There is no independent review of the written or formal proof. [Lean source](../../lean/Conjectures/EventualComplementLimit.lean) · [Scope, credit and checks](../../docs/verification/shared-lean-20261218.md#eventualcomplementlimit)
 
+[efekamak’s 16 December release](https://zenodo.org/records/25265692) also gives a [Lean proof of eventual complements](https://github.com/efekamak/solved-conjectures-lean/blob/ad831b02eff473d954447589cddc3f6c0b2ba011/SolvedConjectures/EventualComplements.lean#L989-L1020). It cites the written argument in this project. Its hypothesis is uniqueness of the ordered pair for each sufficiently large sum. The [bounded representation problem](https://www.erdosproblems.com/1145) allows several pairs. [Henriksson’s draft](https://zenodo.org/records/24965758/files/Erdos-1145-bounded-representation-counts.pdf#page=1) treats that different question.
+
 <details>
 <summary>Citation and credit</summary>
 
