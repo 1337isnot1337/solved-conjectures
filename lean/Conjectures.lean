@@ -2728,3 +2728,4 @@ import Conjectures.FractionalErdosHajnal
 import Conjectures.TournamentTrianglesBothSides
 import Conjectures.GridPowerZeroForcing
 import Conjectures.GilboaHefetzDegree
+import Conjectures.ChoRainbowRectangles

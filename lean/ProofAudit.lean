@@ -18415,7 +18415,13 @@ run_cmd do
     `GilboaHefetzDegree.isLeast_localForcing,
     `GilboaHefetzDegree.isLeast_balancedForcing,
     `GilboaHefetzDegree.infinite_strict,
-    `GilboaHefetzDegree.example_K24]
+    `GilboaHefetzDegree.example_K24,
+    `ChoRainbowRectangles.rainbow_forced_iff,
+    `ChoRainbowRectangles.exists_avoiding_coloring,
+    `ChoRainbowRectangles.hasRainbow_of_le_three,
+    `ChoRainbowRectangles.two_mul_le_colors,
+    `ChoRainbowRectangles.five_reserved_cycles,
+    `ChoRainbowRectangles.five_mixed_five_cycles]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

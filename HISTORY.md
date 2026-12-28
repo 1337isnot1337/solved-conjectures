@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lean proof of the rainbow rectangle classification
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Sonnet 5.6 to formalize the [classification of widths](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cho-rainbow-rectangles/FORMALIZATION.md).
+
 ## 27 December 2026 — Universal families for pants decompositions
 
 Claude and Cinna Davis answer [Question 4 of Bin, Fuladi, de Mesmay and Tinarrage](https://arxiv.org/pdf/2612.16880v1#page=3). A set of curves that realizes every type of pants decomposition of the surface of genus $`g`$ [has at least](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/universal-pants-families/README.md) $`\exp(c(\log g)^2)`$ members, which is more than any polynomial in $`g`$. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/universal-pants-families/PROOF.md) uses random sampling of curves and folding of graphs. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/universal-pants-families/REVIEW.md) lists the internal checks.

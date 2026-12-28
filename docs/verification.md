@@ -5153,6 +5153,10 @@ The Lean module [`GridPowerZeroForcing.lean`](https://github.com/1337isnot1337/s
 
 The Lean module [`GilboaHefetzDegree.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/GilboaHefetzDegree.lean) proves the written results and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gilboa-hefetz-degree/FORMALIZATION.md).
 
+## Cho–Cummings–Defant–Sonneborn on rainbow rectangles
+
+The Lean module [`ChoRainbowRectangles.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/ChoRainbowRectangles.lean) proves the written theorem and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cho-rainbow-rectangles/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite
