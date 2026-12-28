@@ -26,7 +26,9 @@ The proofs use the description of symbolic powers of squarefree monomial ideals 
 
 ## Mathematical readings
 
-An OpenAI Codex session that took no part in the work read all three [proofs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/holleben-skeleton-questions/PROOF.md), compared the definitions with the paper, and found no gap. The explicit count for the third coefficient in Section 4 follows its suggestion. A second independent reading has been requested.
+An OpenAI Codex session that took no part in the work read all three [proofs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/holleben-skeleton-questions/PROOF.md), compared the definitions with the paper, and found no gap. The explicit count for the third coefficient in Section 4 follows its suggestion. A Claude session that took no part in the work also read all three proofs and compared the definitions with the paper. It tested Theorem 1 in 68 cases and Theorem 3 in 62 cases with its own small computations, and found no gap. In the definition of a graph that is split at the core, the two independent sets may be equal.
+
+The [publication copy](https://github.com/1337isnot1337/solved-conjectures/blob/0359f48a68ada803f58758a248d95137976d8237/results/holleben-skeleton-questions/PROOF.md) has SHA-256 digest `ef37d0ee908fda2bff6aa30620e82e57f295d021946f425d42c4c132326faecf`.
 
 ## Computer check
 
