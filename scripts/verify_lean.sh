@@ -10722,6 +10722,7 @@ modules=(
   Conjectures.ZakSelfEmbedding.Subcubic
   Conjectures.ZakSelfEmbedding.Levels
   Conjectures.ZakSelfEmbedding
+  Conjectures.CircuitSystemsUniqueUnion
   Conjectures.OneIntersectionCocliques.Chain
   Conjectures.OneIntersectionCocliques.Cube
   Conjectures.OneIntersectionCocliques.Fano

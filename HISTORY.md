@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on circuit systems of matroids
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [Conjectures 7.4 and 7.5 of Dochtermann, Huang, Mawhinney, Oh and Xu](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/circuit-systems-unique-union/FORMALIZATION.md) on circuit systems, and the description of these systems by a graph.
+
 ## 28 December 2026 — Lean proof on forbidden single-point intersections
 
 New Lean modules prove [Conjecture 6.1 of Aljohani, Bamberg and Cameron](results/one-intersection-cocliques/FORMALIZATION.md) for every k from 4 on.
