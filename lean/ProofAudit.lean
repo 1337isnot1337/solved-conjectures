@@ -19114,7 +19114,13 @@ run_cmd do
     `DiscAlgebraHomeomorphisms.exists_extension_notMem,
     `DiscAlgebraHomeomorphisms.rudin_carleson,
     `DiscAlgebraHomeomorphisms.fatou,
-    `DiscAlgebraHomeomorphisms.eq_zero_of_radial_zero]
+    `DiscAlgebraHomeomorphisms.eq_zero_of_radial_zero,
+    `RubelBoundedEntire.rubel_counterexample,
+    `RubelBoundedEntire.rubel_question_false,
+    `RubelBoundedEntire.E_eq,
+    `RubelBoundedEntire.disjoint_discs,
+    `RubelBoundedEntire.disjoint_sector_disc,
+    `RubelBoundedEntire.harnack]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

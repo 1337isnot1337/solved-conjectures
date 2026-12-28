@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on Rubel’s question
+
+New Lean modules prove the [negative answer to Problem 2.54](results/rubel-bounded-entire/FORMALIZATION.md) of Hayman and Lingham on entire functions that are bounded on a closed set and bounded away from zero off it.
+
 ## 28 December 2026 — Lean proof on the disc algebra and homeomorphisms
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3741) with Claude Opus 5.6. New Lean modules disprove [Shapiro’s conjecture in Problem 8.12](results/disc-algebra-homeomorphisms/FORMALIZATION.md) of Hayman and Lingham. One direction of the characterisation assumes Stoïlow’s factorisation theorem.

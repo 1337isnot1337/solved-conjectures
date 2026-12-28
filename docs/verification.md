@@ -5720,6 +5720,10 @@ The Lean module [`LaneMorrisonIsolated.lean`](https://github.com/1337isnot1337/s
 
 The Lean module [`DiscAlgebraHomeomorphisms.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/DiscAlgebraHomeomorphisms.lean) disproves Shapiro’s conjecture in Problem 8.12. The sufficiency half of the characterisation assumes Stoïlow’s published factorisation theorem. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/disc-algebra-homeomorphisms/FORMALIZATION.md).
 
+## Rubel’s question on entire functions bounded on a set and bounded away from zero off it
+
+The Lean module [`RubelBoundedEntire.lean`](../lean/Conjectures/RubelBoundedEntire.lean) proves that a closed set can have a bounded and a bounded-away transcendental entire function without one function that does both. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/rubel-bounded-entire/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

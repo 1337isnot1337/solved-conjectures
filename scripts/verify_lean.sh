@@ -10882,6 +10882,10 @@ modules=(
   Conjectures.DiscAlgebraHomeomorphisms.Uniqueness
   Conjectures.DiscAlgebraHomeomorphisms.Winding
   Conjectures.DiscAlgebraHomeomorphisms
+  Conjectures.RubelBoundedEntire.Analysis
+  Conjectures.RubelBoundedEntire.NoZeros
+  Conjectures.RubelBoundedEntire.Set
+  Conjectures.RubelBoundedEntire
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
