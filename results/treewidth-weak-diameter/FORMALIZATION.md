@@ -1,5 +1,7 @@
 # Lean formalization of the quadratic weak diameter bound
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3680) with Claude Opus 5.6.
+
 The module [TreewidthWeakDiameter.lean](../../lean/Conjectures/TreewidthWeakDiameter.lean) proves Theorems 1, 2 and 3 of the [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/treewidth-weak-diameter/PROOF.md), and Remarks 1 and 2 of its last section. No published theorem is assumed. The proofs use only the axioms `propext`, `Classical.choice` and `Quot.sound`. All names below are in the namespace `TreewidthWeakDiameter`.
 
 ## Definitions
