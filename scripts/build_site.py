@@ -395,6 +395,8 @@ STATUS_LABEL_SLUGS = {
     "Fremlin’s question on permutation-invariant lower densities": "permutation-invariant-lower-density",
     "Fremlin’s question on Hausdorff measures of the plane and the line": "hausdorff-measures-plane-line",
     "Banakh–Protasov on cellular coarse structures": "cellular-coarse-structures",
+    "Banakh–Protasov on thin partitions for permutation groups": "thin-partitions-on-omega",
+    "Banakh–Protasov on thin subsets of groups of cardinality ℵ₁": "thin-subsets-aleph-one",
     "Pommerenke’s questions on the discriminants of compact plane sets": "discriminants-and-capacity",
     "Shapiro’s question on the disc algebra and homeomorphisms of the circle": "disc-algebra-homeomorphisms",
     "An unbranched level curve of infinite length for a bounded analytic function": "unbranched-level-curve",
