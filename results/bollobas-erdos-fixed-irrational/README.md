@@ -38,9 +38,9 @@ A parameter chosen separately at each order can give the uniform count for all p
 - Written proof · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bollobas-erdos-fixed-irrational/PROOF.md>
 - Sources, comparisons and mathematical checks · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bollobas-erdos-fixed-irrational/REVIEW.md>
 
-Earlier approximation results already give both signs for almost every parameter, as explained in the review. The proof here includes badly approximable irrationals. OpenAI Codex developed and wrote the argument. Separate OpenAI Codex readings checked the original question and the two deviations. This is a written proof without formal verification or external refereeing.
+Earlier approximation results already give both signs for almost every parameter, as explained in the review. The proof here includes badly approximable irrationals. OpenAI Codex developed and wrote the argument. Separate OpenAI Codex readings checked the original question and the two deviations. There is no external refereeing.
 
-**Lean status:** none. The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/bollobas-erdos-fixed-irrational) is a statement with a proof placeholder. The result has a written proof only.
+**Lean status:** full. [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) [formalized the written results](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bollobas-erdos-fixed-irrational/FORMALIZATION.md) with Claude Sonnet 5.6. The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/bollobas-erdos-fixed-irrational) is a statement with a proof placeholder.
 
 <details>
 <summary>Citation</summary>
