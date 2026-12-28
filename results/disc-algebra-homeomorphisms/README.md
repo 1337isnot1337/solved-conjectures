@@ -29,4 +29,8 @@ Theorem 1 uses homeomorphisms that do not preserve sets of measure 0, which the 
 
 ## Verification
 
-The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/disc-algebra-homeomorphisms/PROOF.md) is complete and uses no computation. There is no Lean formalization. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/disc-algebra-homeomorphisms/REVIEW.md) describes the independent readings and the search for earlier answers. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3424).
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3741) with Claude Opus 5.6.
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/disc-algebra-homeomorphisms/PROOF.md) is complete and uses no computation.
+
+**Lean status:** partial. [Lean proves](FORMALIZATION.md) Theorem 1, the statements on $`L`$ and the necessity part of Theorem 2. The sufficiency part assumes Stoïlow's published factorisation theorem. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/disc-algebra-homeomorphisms/REVIEW.md) describes the independent readings and the search for earlier answers. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3424).

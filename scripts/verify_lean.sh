@@ -10855,6 +10855,33 @@ modules=(
   Conjectures.MixingShiftPerturbations.Dynamics
   Conjectures.MixingShiftPerturbations.Stage
   Conjectures.MixingShiftPerturbations
+  Conjectures.LaneMorrisonIsolated.AntiRamsey
+  Conjectures.LaneMorrisonIsolated.Coloring
+  Conjectures.LaneMorrisonIsolated.Conflict
+  Conjectures.LaneMorrisonIsolated.Defs
+  Conjectures.LaneMorrisonIsolated.Extension
+  Conjectures.LaneMorrisonIsolated.Forcing
+  Conjectures.LaneMorrisonIsolated.GreedyRun
+  Conjectures.LaneMorrisonIsolated.GreedyStep
+  Conjectures.LaneMorrisonIsolated.Local
+  Conjectures.LaneMorrisonIsolated.Process
+  Conjectures.LaneMorrisonIsolated.Repair
+  Conjectures.LaneMorrisonIsolated.Saturation
+  Conjectures.LaneMorrisonIsolated
+  Conjectures.DiscAlgebraHomeomorphisms.Agreement
+  Conjectures.DiscAlgebraHomeomorphisms.ArcConstant
+  Conjectures.DiscAlgebraHomeomorphisms.Basic
+  Conjectures.DiscAlgebraHomeomorphisms.LocalWinding
+  Conjectures.DiscAlgebraHomeomorphisms.Peak
+  Conjectures.DiscAlgebraHomeomorphisms.RadialLimits
+  Conjectures.DiscAlgebraHomeomorphisms.RadialMap
+  Conjectures.DiscAlgebraHomeomorphisms.RudinCarleson
+  Conjectures.DiscAlgebraHomeomorphisms.Shapiro
+  Conjectures.DiscAlgebraHomeomorphisms.Sufficiency
+  Conjectures.DiscAlgebraHomeomorphisms.Sweep
+  Conjectures.DiscAlgebraHomeomorphisms.Uniqueness
+  Conjectures.DiscAlgebraHomeomorphisms.Winding
+  Conjectures.DiscAlgebraHomeomorphisms
   Conjectures.BeckerSchwarzianConvergence.Basic
   Conjectures.BeckerSchwarzianConvergence.Distances
   Conjectures.BeckerSchwarzianConvergence.Extension

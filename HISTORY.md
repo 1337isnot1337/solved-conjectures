@@ -1,5 +1,13 @@
 # History
 
+## 28 December 2026 — Lean proof on the disc algebra and homeomorphisms
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3741) with Claude Opus 5.6. New Lean modules disprove [Shapiro’s conjecture in Problem 8.12](results/disc-algebra-homeomorphisms/FORMALIZATION.md) of Hayman and Lingham. One direction of the characterisation assumes Stoïlow’s factorisation theorem.
+
+## 28 December 2026 — Lean proof on isolated edges in rainbow saturation
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3740) with Claude Opus 5.6. New Lean modules give the negative answer to [Question 5.7 of Lane and Morrison](results/lane-morrison-isolated/FORMALIZATION.md) and prove the sharp extension theorem for added graphs with small components.
+
 ## 28 December 2026 — Lean proof on Becker’s question
 
 New Lean modules prove the [negative answer to Problem 6.68](results/becker-schwarzian-convergence/FORMALIZATION.md) of Hayman and Lingham on the convergence of Schwarzian and pre-Schwarzian derivatives.

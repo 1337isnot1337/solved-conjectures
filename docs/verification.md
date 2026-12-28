@@ -5712,6 +5712,14 @@ The Lean module [`WeaklyDisjointOperators.lean`](https://github.com/1337isnot133
 
 The Lean module [`MixingShiftPerturbations.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/MixingShiftPerturbations.lean) proves that the mixing operators are dense among the perturbations of the identity by bilateral weighted shifts with weights in c₀(ℤ). It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mixing-shift-perturbations/FORMALIZATION.md).
 
+## Lane–Morrison on isolated edges in proper rainbow saturation
+
+The Lean module [`LaneMorrisonIsolated.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/LaneMorrisonIsolated.lean) proves the negative answer to Question 5.7 of Lane and Morrison and the sharp extension theorem for proper rainbow saturation. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/lane-morrison-isolated/FORMALIZATION.md).
+
+## Shapiro’s question on the disc algebra and homeomorphisms of the circle
+
+The Lean module [`DiscAlgebraHomeomorphisms.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/DiscAlgebraHomeomorphisms.lean) disproves Shapiro’s conjecture in Problem 8.12. The sufficiency half of the characterisation assumes Stoïlow’s published factorisation theorem. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/disc-algebra-homeomorphisms/FORMALIZATION.md).
+
 ## Becker’s question on Schwarzian and pre-Schwarzian convergence
 
 The Lean module [`BeckerSchwarzianConvergence.lean`](../lean/Conjectures/BeckerSchwarzianConvergence.lean) proves that convergence of the Schwarzian derivatives of normalised univalent functions does not imply convergence of the pre-Schwarzian derivatives. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/becker-schwarzian-convergence/FORMALIZATION.md).
