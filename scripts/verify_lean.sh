@@ -10624,6 +10624,14 @@ modules=(
   Conjectures.GemHomThreshold.Upper
   Conjectures.GemHomThreshold.VC
   Conjectures.GemHomThreshold
+  Conjectures.BeringerConjectureB
+  Conjectures.TournamentDominationDichromatic
+  Conjectures.KrooCornerLowerBound
+  Conjectures.UlamZahorskiD1C2.Cantor
+  Conjectures.UlamZahorskiD1C2.Convex
+  Conjectures.UlamZahorskiD1C2.Whitney
+  Conjectures.UlamZahorskiD1C2
+  Conjectures.InverseCliques
   Conjectures.CircuitSystemsUniqueUnion
 )
 # Build proof modules one at a time so independent certificate reductions do

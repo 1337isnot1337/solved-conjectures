@@ -2768,4 +2768,9 @@ import Conjectures.FullStarMatching
 import Conjectures.BlowupThresholdInterval
 import Conjectures.K123HomThreshold
 import Conjectures.GemHomThreshold
+import Conjectures.BeringerConjectureB
+import Conjectures.TournamentDominationDichromatic
+import Conjectures.KrooCornerLowerBound
+import Conjectures.UlamZahorskiD1C2
+import Conjectures.InverseCliques
 import Conjectures.CircuitSystemsUniqueUnion

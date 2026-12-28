@@ -22,7 +22,7 @@ An OpenAI Codex session that took no part in the work read the whole proof and p
 - The criterion for an affine primitive group to be basic in [Araújo, Cameron and Steinberg](https://arxiv.org/pdf/1511.03184#page=17), and the comparison of orbit sizes.
 - The wording of Problem 20 and of the related question at the source.
 
-This is an internal mathematical review by an AI system. The proof has not been refereed or formalized.
+This is an internal mathematical review by an AI system. The proof has not been refereed. A [Lean proof](FORMALIZATION.md) was added later.
 
 ## Computer checks
 

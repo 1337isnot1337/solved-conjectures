@@ -1,5 +1,25 @@
 # History
 
+## 28 December 2026 — Lean proof on inverses of cliques in Cayley graphs
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the counterexamples to Cameron’s Problem 20](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/inverse-cliques/FORMALIZATION.md), on square grids and on $`2\times2`$ matrices.
+
+## 28 December 2026 — Lean proof of the last Ulam–Zahorski case
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the last case of the Ulam–Zahorski problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ulam-zahorski-d1-d2/FORMALIZATION.md): every differentiable function agrees with a $`C^2`$ function on a non-empty perfect set. They include Whitney’s extension theorem for $`C^2`$ functions and compact subsets of the line.
+
+## 28 December 2026 — Lean proof of Kroó’s logarithmic lower bound
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [Kroó’s lower bound for homogeneous approximation](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kroo-lower-bound-corners/FORMALIZATION.md) on convex bodies symmetric about the origin with a corner. The error is at least a constant over log n. This answers Problems 3 and 4 of Kroó’s survey.
+
+## 28 December 2026 — Lean proof on domination in tournaments
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the proof that Conjectures 4 and 5 of Colinot and Newman are false](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-domination-fractional-dichromatic/FORMALIZATION.md). The formalization includes the explicit tournaments on 114 and 670 vertices.
+
+## 28 December 2026 — Lean disproof of Beringer’s Conjecture B
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the proof that Beringer’s Conjecture B is false](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/beringer-conjecture-b/FORMALIZATION.md). The formalization includes Zeng’s theorem that his digraph is dangerous.
+
 ## 28 December 2026 — Lean proof on circuit systems of matroids
 
 A new Lean module proves [Conjectures 7.4 and 7.5 of Dochtermann, Huang, Mawhinney, Oh and Xu](results/circuit-systems-unique-union/FORMALIZATION.md) on circuit systems, and the description of these systems by a graph.

@@ -16,7 +16,7 @@ Claude wrote the proof. Two separate Claude sessions (Claude Opus 5.6) that did 
 
 Between that version and the published [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ulam-zahorski-d1-d2/PROOF.md) with SHA-256 `9e244d2885e1bee77a0c2715b73fae2edb08e636bebd948f3e6f83ea613c08ac`, less-than signs in front of letters are written with `\lt`. Nothing else changed.
 
-This is an internal mathematical review by AI systems. The proof has not been refereed or formalized. The readers did not search for earlier work.
+This is an internal mathematical review by AI systems. The proof has not been refereed. A [Lean proof](FORMALIZATION.md) was added later. The readers did not search for earlier work.
 
 ## Earlier work
 
