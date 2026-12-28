@@ -5804,6 +5804,10 @@ The Lean module [`EssentialCrMatrixPreimages.lean`](https://github.com/1337isnot
 
 The Lean module [`HollebenSkeletonQuestions.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/HollebenSkeletonQuestions.lean) proves the answers to Questions 8.1, 8.3 and 8.4 on symbolic defects and the strong Lefschetz property. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/holleben-skeleton-questions/FORMALIZATION.md).
 
+## Types forcing unimodality for pure O-sequences and level algebras
+
+The Lean module [`PureOTypeFive.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/PureOTypeFive.lean) proves that type five forces unimodality for pure O-sequences in three variables, but not for level algebras of codimension three over infinite fields. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pure-o-type-five/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

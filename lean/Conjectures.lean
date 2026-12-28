@@ -2826,3 +2826,4 @@ import Conjectures.GorensteinHilbertMinima
 import Conjectures.ProductStructureSizeOfH
 import Conjectures.EssentialCrMatrixPreimages
 import Conjectures.HollebenSkeletonQuestions
+import Conjectures.PureOTypeFive
