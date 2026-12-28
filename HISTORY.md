@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on interleaving points on convex curves
+
+Farzan Ahmed Hossain and Claude Opus 5.6 formalized [the bound with the constant 13](results/interleaving-convex-curves/FORMALIZATION.md), the lower bound on the moment curve and the corollaries on weak nets and alternating Tverberg partitions. The linear bound was first proved by Infinilux, and the entry stays unranked.
+
 ## 28 December 2026 — Lean proof on paths that end at a non-peak point
 
 New Lean modules answer [Øksendal’s question](results/non-peak-points-finite-paths/FORMALIZATION.md). Every non-peak point of a compact plane set is the end of a simple arc of finite length in the set.

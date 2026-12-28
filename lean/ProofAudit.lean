@@ -19536,7 +19536,22 @@ run_cmd do
     `DurenTauberianCoefficients.theorem2,
     `DurenTauberianCoefficients.exponent_best_possible,
     `DurenTauberianCoefficients.isS_koebe,
-    `DurenTauberianCoefficients.radialRate_koebe]
+    `DurenTauberianCoefficients.radialRate_koebe,
+    `InterleavingConvexCurves.sign_lemma,
+    `InterleavingConvexCurves.delta_gt,
+    `InterleavingConvexCurves.blocks_common_point,
+    `InterleavingConvexCurves.convex_curve_common_point,
+    `InterleavingConvexCurves.convex_curve_interleaving,
+    `InterleavingConvexCurves.moment_curve_interleaving,
+    `InterleavingConvexCurves.CurveOfOrder.exists_common_point,
+    `InterleavingConvexCurves.moment_curve_lower_bound,
+    `InterleavingConvexCurves.no_common_point_succ,
+    `InterleavingConvexCurves.no_common_point_same,
+    `InterleavingConvexCurves.convex_curve_weak_net,
+    `InterleavingConvexCurves.alternating_tverberg,
+    `InterleavingConvexCurves.tverbergNumber_le,
+    `InterleavingConvexCurves.tverbergNumber_zero_le,
+    `InterleavingConvexCurves.momentCurve_isConvexCurve]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
