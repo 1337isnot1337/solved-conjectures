@@ -1,5 +1,97 @@
 # History
 
+## 28 December 2026 — Lean proof on domination in tournaments
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the proof that Conjectures 4 and 5 of Colinot and Newman are false](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-domination-fractional-dichromatic/FORMALIZATION.md). The formalization includes the explicit tournaments on 114 and 670 vertices.
+
+## 28 December 2026 — Lean disproof of Beringer’s Conjecture B
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the proof that Beringer’s Conjecture B is false](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/beringer-conjecture-b/FORMALIZATION.md). The formalization includes Zeng’s theorem that his digraph is dangerous.
+
+## 28 December 2026 — Lean proof on the homomorphism threshold of the gem
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the proof that the homomorphism threshold of the gem is 2/5](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/homomorphism-threshold-gem/FORMALIZATION.md), also for graphs of bounded VC-dimension.
+
+## 28 December 2026 — Lean proof on the homomorphism threshold of K(1,2,3)
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the proof that the homomorphism threshold of K(1,2,3) is at least 15/44](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/homomorphism-threshold-k123/FORMALIZATION.md). This refutes Conjecture 1.2 of Gishboliner, Huang and Liu.
+
+## 28 December 2026 — Lean proof on an interval of blowup thresholds
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the proof of Conjecture 4.8 of Huang and Liu](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/blowup-threshold-interval/FORMALIZATION.md). Every rational number in $`[\frac25,\frac12)`$ is a blowup threshold.
+
+## 28 December 2026 — Partial Lean proof on full stars
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the exact answer for full stars with a bounded matching number](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/full-star-matching/FORMALIZATION.md), including the criterion with affine planes. The bound for the number of bit operations is not formalized.
+
+## 28 December 2026 — Lean disproof of the upper bound conjecture for Eulerian lattices
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the proof that Kalai’s generalized upper bound conjecture fails for Eulerian lattices](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/eulerian-lattice-upper-bound/FORMALIZATION.md) for d = 5, d = 7 and all d ≥ 9, and that it holds for d ≤ 4.
+
+## 28 December 2026 — Lean proof on packing constants of sums with ℓ₁
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the packing and covering constants of sums with ℓ₁](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/l1-sums-packing-constant/FORMALIZATION.md), which answer two problems of De Bernardi, Russo, Sezgek and Somaglia.
+
+## 28 December 2026 — Lean proof on intersecting shadows
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the sharp size thresholds in the intersecting shadow inequality](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/intersecting-shadow-threshold/FORMALIZATION.md), which answer Problem 7.4 of Frankl and Katona.
+
+## 28 December 2026 — Lean proof on radial limits of power series
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the theorem on prescribed radial limits with small coefficients](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/radial-limits-small-coefficients/FORMALIZATION.md) and its corollaries.
+
+## 28 December 2026 — Lean proof on Finch's continuous problem
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the integral bound, the counterexample and the integer coincidences](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/finch-continuous-maximum/FORMALIZATION.md).
+
+## 28 December 2026 — Separate page for partial Lean proofs
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to move the 150 rows for partial proofs from the [Lean status page](docs/lean-status.md) to [their own page](docs/lean-status-partial.md), because the page was close to its size limit. No row text or status changed.
+
+## 28 December 2026 — Lean proof on touching graphs of balls
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the blowup theorem for touching graphs of balls](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ball-touching-graph-blowups/FORMALIZATION.md) in every dimension at least two.
+
+## 28 December 2026 — Lean proof on shattered matchings
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the bounds for shattered matchings in maximal intersecting families](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/shattered-matchings/FORMALIZATION.md) and the results of both notes.
+
+## 28 December 2026 — Lean proof on nearest-neighbour graphs in products
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the negative answers to Conjecture 28 and Open Problem 29](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/nearest-neighbour-product-structure/FORMALIZATION.md) in dimension three and higher.
+
+## 28 December 2026 — Lean proof on harmonic overshoots
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the power bound conjectured by Erdős and Graham](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-314-harmonic-overshoots/FORMALIZATION.md), its logarithmic strengthening and the subspace estimate behind them. The formalization also proves the transcendence of e.
+
+## 28 December 2026 — Lean proof on weak diameter colorings
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the quadratic weak diameter bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/treewidth-weak-diameter/FORMALIZATION.md) for graphs of bounded treewidth, with the versions for dominated bags and weighted graphs.
+
+## 28 December 2026 — Lean proof on the range of a positive operator
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the negative answer to Problem 375Z](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/positive-operator-range-not-order-closed/FORMALIZATION.md) for the regular open algebra of the line, with Fremlin’s definition of the function space.
+
+## 28 December 2026 — Lean proof on optimal tree-decompositions
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the theorem for maximum degree four](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/optimal-tree-decompositions-degree-four/FORMALIZATION.md). The proof defines tree-decompositions and treewidth and shows that the complete graph on five vertices forces the bound of four.
+
+## 28 December 2026 — Lean proof on 1-cross intersecting set pair systems
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the bound with growth rate below e](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-cross-set-pairs/FORMALIZATION.md), including the existence of the limit.
+
+## 28 December 2026 — Lean proof on eliminating cycles in the torus
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the logarithmic lower bound for vertex spines and the exact order](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-torus-spine/FORMALIZATION.md), with Alon’s upper bound for every side.
+
+## 28 December 2026 — Lean proof on packings of even paths
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the counterexamples for k ≥ 6 and the conjecture for k ≤ 4](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/even-path-packings/FORMALIZATION.md), including the case k = 1.
+
+## 27 December 2026 — Holleben’s questions on skeleta of simplicial complexes
+
+Claude and Cinna Davis answer [Questions 8.1, 8.3 and 8.4 of Holleben](https://arxiv.org/pdf/2404.12471#page=20) on [skeleta of simplicial complexes](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/holleben-skeleton-questions/README.md). Two answers are positive, for all bipartite graphs and for all pure quasi-forests. The third is negative, and the join of the boundaries of two tetrahedra is a counterexample. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/holleben-skeleton-questions/PROOF.md) treats the three questions separately.
+
 ## 28 December 2026 — Lean proof on prescribed differences of J-sets
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the realization theorems and the idempotent criterion](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/j-sets-prescribed-differences/FORMALIZATION.md), including a J-set that is not combinatorially rich.
@@ -7,10 +99,6 @@
 ## 27 December 2026 — Favacchio–Migliore on grids and the weak Lefschetz property
 
 Claude and Cinna Davis prove [Conjecture 8.1 of Favacchio and Migliore](https://arxiv.org/pdf/2406.09571#page=13). The $`d`$-th powers of the linear forms dual to an [$`a\times b`$ grid](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/grid-weak-lefschetz/README.md) with $`b>a\ge2`$ and $`d\ge a`$ define an algebra that fails the weak Lefschetz property. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/grid-weak-lefschetz/PROOF.md) compares the value of the Hilbert function forced by the property with an upper bound from the quadric.
-
-## 28 December 2026 — Lean proof on domination in tournaments
-
-A new Lean module proves [that Conjectures 4 and 5 of Colinot and Newman are false](results/tournament-domination-fractional-dichromatic/FORMALIZATION.md). It includes the explicit tournaments on 114 and 670 vertices.
 
 ## 28 December 2026 — Lean proof on the conclusions of the central sets theorem
 

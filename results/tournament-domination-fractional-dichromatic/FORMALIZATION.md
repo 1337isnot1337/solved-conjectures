@@ -1,5 +1,7 @@
 # Lean formalization
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3696) with Claude Opus 5.6.
+
 The [Lean module](../../lean/Conjectures/TournamentDominationDichromatic.lean) proves every numbered statement of the written proof: Lemma 2, Lemma 3 and all three parts of Theorem 1. It also proves that both conjectures are false, the consequences for bounds of the form $`a\,\vec\chi_f(T)+b`$, and the two explicit examples of Section 3. No published theorem is assumed. All names below are in the namespace `TournamentDominationDichromatic`.
 
 ## Definitions

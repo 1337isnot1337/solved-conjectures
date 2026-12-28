@@ -35,4 +35,6 @@ The best factor $`a`$ lies between $`\frac32`$ and $`4.91`$. We do not know whet
 - [Program](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-domination-fractional-dichromatic/check.py) that builds the two explicit examples. `python3 check.py` takes about 20 seconds.
 - [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-domination-fractional-dichromatic/REVIEW.md).
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3696) with Claude Opus 5.6.
+
 **Lean status:** full. The theorem, the failure of both conjectures and the examples on 114 and 670 vertices are [proved in Lean](FORMALIZATION.md). See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3466).
