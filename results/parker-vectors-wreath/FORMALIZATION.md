@@ -1,5 +1,7 @@
 # Lean formalization: Parker vectors of generalised wreath products
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3720) with Claude Opus 5.6.
+
 The Lean development proves both parts of the [written theorem](PROOF.md), its two lemmas, its consequences and its example. It assumes no published theorem: Parker's lemma is proved, and Cauchy's theorem comes from Mathlib.
 
 Sources, all in the namespace `ParkerVectorsWreath`:
