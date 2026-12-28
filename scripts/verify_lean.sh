@@ -10970,6 +10970,10 @@ modules=(
   Conjectures.KleeTricotFlats.Products
   Conjectures.KleeTricotFlats.Smooth
   Conjectures.KleeTricotFlats
+  Conjectures.InfiniteMidpointSets.Finite
+  Conjectures.InfiniteMidpointSets.Points
+  Conjectures.InfiniteMidpointSets.SmoothNorm
+  Conjectures.InfiniteMidpointSets
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
