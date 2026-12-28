@@ -16,6 +16,10 @@ The proof compares the sums left after removing denominators above $`N^2`$ at tw
 
 [Theorems and proof](short-intervals.md) · [Sources, scope and checks](short-intervals-audit.md) · [Finite verifier](check_short_intervals.py)
 
+## Subsequent work
+
+[Juan Soriano and OpenAI Codex](https://github.com/juankysoriano/erdos-295-crossing/tree/669c60fac9e1e7bfc6d9dd7a38411740debeae72) report on 20 December that $`k(N)\ge h(N)+2`$ for all sufficiently large starts. On 28 December [Juan Camilo Osorio Oviedo](https://github.com/osvo/erdos-295-short-intervals/tree/e7222b154cbd2b926a631e399b54f642ed797d36) extended the separation argument to a third length, reporting $`O(X^{3/7})`$ starts with $`k(N)\le h(N)+2`$ up to $`X`$. The two claims concern different cutoffs. Neither gives divergence of the excess.
+
 ## What remains open
 
 [Erdős and Graham, printed p. 35](https://mathweb.ucsd.edu/~ronspubs/80_11_number_theory.pdf#page=31), ask whether $`k(N)-(e-1)N`$ tends to infinity at **all** starts. The bound above allows infinitely many isolated exceptions. It is a partial result on [Erdős problem 295](https://www.erdosproblems.com/295).

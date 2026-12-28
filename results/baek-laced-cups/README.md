@@ -2,6 +2,8 @@
 
 OpenAI Codex and Cinna Davis · 26 December 2026
 
+**Contemporaneous work.** [Scott Duke Kominers, Section 2](https://hexagonmath.org/pdf/2612.08602v1#page=4) also proves the lacing assertion for ordered triple colorings and obtains an array with cup columns. His manuscript is dated 25 December. The [first Hexagon release](https://hexagonmath.org/api/v1/works/2612.08602) and [this project’s public proof](https://github.com/1337isnot1337/solved-conjectures/issues/394#issuecomment-8082548455) both appeared on 26 December. The two dates do not establish who first derived the result.
+
 [Jineon Baek’s Conjecture 5](https://arxiv.org/pdf/2206.04260v2#page=15) asks for several long cups in one ordered triple colouring. A cup is an increasing sequence in which every consecutive triple has the first colour. In a cap the consecutive triples have the other colour.
 
 **Theorem.** Let $`n\ge3`$ and $`k\ge1`$. Colour all triples of at least $`\binom{n-1}{2}+k`$ ordered vertices. If there is no four-vertex cap or $`n`$-vertex cup, there are $`k`$ laced cups of size $`n-1`$. Their starts and ends can be indexed so that

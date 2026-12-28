@@ -88,8 +88,9 @@ These checks cannot exclude unindexed or inaccessible work.
   Agents. Further matches included the [Lopez](https://github.com/Alex-lop/erdos-195-197-paper),
   [Park](https://github.com/parksumin1017/erdos197-notes) and
   [Li](https://github.com/crabsatellite/erdos-197-residue-deficits)
-  partial results. The Omega all-residues gadget concerns the restricted order
-  problem. The [Formal Conjectures file](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/197.lean)
+  partial results. The Omega [September obstruction](https://github.com/the-omega-institute/trureturing/commit/309fbac62512c294df04fae6d7e7169b30900165)
+  and [October displacement theorem](https://github.com/the-omega-institute/trureturing/commit/af5b9eff65691a0f02d29103dcdacc2551a29db4)
+  concern restricted orders. Neither gives the unrestricted two-list result. The [Formal Conjectures file](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/197.lean)
   is a statement. The Open Math Agents hits included subgoals of a
   reduction to finite orders with rank bounds. A proof of that
   reduction or an individual subgoal does not supply the required

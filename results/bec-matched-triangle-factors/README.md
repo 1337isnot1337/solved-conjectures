@@ -1,5 +1,7 @@
 # Bollobás–Eldridge–Catlin conjecture
 
+**Update on 28 December.** [Peiwei Wu and Qian Peng](https://hexagonmath.org/pdf/2612.08993v1#page=1) report a proof for all sufficiently large orders with no restriction on the ratio of the degrees. Their paper credits the stability and grid arguments here. The claim has not been independently checked in this review. It leaves possible small exceptions separate. The status remarks below describe the scope at the time of each partial result.
+
 **Lean status:** none.
 
 ## Stability at the degree-product threshold

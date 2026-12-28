@@ -1,6 +1,8 @@
 # Which results overlap earlier work?
 
-28 December 2026 · [Review register for 887 entries](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/catalogue-screen-20261228.tsv) · [Evidence for Erdős 66, 104 and 158](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/priority-20261228.md)
+[The second review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/second-catalogue-review-20261228.md) supersedes these ranks and adds evidence on Erdős 611 and 1194.
+
+28 December 2026 · [First review register for 887 entries](https://github.com/1337isnot1337/solved-conjectures/blob/704d7ab4eff02dffe7a143d50315e22fd9395168/docs/catalogue-screen-20261228.tsv) · [Evidence for Erdős 66, 104 and 158](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/priority-20261228.md)
 
 The collection ranks mathematical results. One problem may lead to several different statements, and one result may answer more than one question. A complete Lean proof describes verification of the stated conclusion. It does not establish priority or authorship.
 

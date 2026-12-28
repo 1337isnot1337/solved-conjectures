@@ -181,7 +181,7 @@ SCOPE_NOTES = {
 def catalogue_scope(slug: str, *, partial_category: str | None = None) -> str:
     if partial_category is not None:
         return "earlier" if partial_category == "Earlier partial results" else "partial"
-    if slug == "erdos-197-two-set-permutations":
+    if slug in {"erdos-197-two-set-permutations", "erdos-611-clique-transversals"}:
         return "priority"
     return "supplement" if slug in UNRANKED_SUPPLEMENTS else "result"
 

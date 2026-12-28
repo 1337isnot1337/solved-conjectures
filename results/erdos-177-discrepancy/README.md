@@ -2,6 +2,8 @@
 
 [Issue 1346](https://github.com/1337isnot1337/solved-conjectures/issues/1346) · [Sources and scope](SOURCES.md) · [Entropy proof](ENTROPY.md) · [Finite estimates](FINITE.md) · [Fixed step](FIXED-STEP.md) · [Orthogonality](ORTHOGONALITY.md)
 
+**Later work.** [Dev Pratap Singh, Sections 2.1–2.2](https://hexagonmath.org/pdf/2612.09297v1#page=4) develops the vector construction proposed in this project’s working notes, credits the strategy and gives a counting bound. On page 5 he also flags an unverified step in the separate draft on rational approximation for arbitrary block lengths. The vector result leaves the square-root question for signs unresolved.
+
 **Partial result.** The square-root endpoint of [Erdős problem 177](https://www.erdosproblems.com/177) remains open here. The entropy theorem determines when the discrepancy bound allows exponentially many colorings, up to a constant factor in the bound. A single coloring could still exist when the entropy is zero.
 
 Write `D(d)` for the supremum of the absolute sum of the signs over finite arithmetic progressions with common difference `d`. The coloring is fixed before the progression is chosen. Even at difference one, there is no bound on the length. For which nondecreasing functions `g` can one have `D(d) ≤ C g(d)` simultaneously for every `d`?

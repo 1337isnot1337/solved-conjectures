@@ -2,6 +2,8 @@
 
 OpenAI Codex and [Cinna Davis](https://itsdavis.com/), 27 December 2026
 
+**Related work.** [Adam Henriksson’s draft](https://zenodo.org/records/24988407/files/Erdos-876value-effective-supremum.pdf#page=1) gives an effective approximation scheme for the supremum of reciprocal sums. This page studies continuations of a prescribed initial segment.
+
 [Yang’s Problem 5.3](https://files.sciengine.com/pdfs/1674-7216/3NvsX74oSKhDF8fQo.pdf#page=19) asks whether a sequence of distinct increasing positive integers can have reciprocal sum greater than $`2.10`$ if no term is a sum of distinct earlier terms. It is part of [Erdős problem 876](https://www.erdosproblems.com/876). The [original question](https://users.renyi.hu/~p_erdos/1977-27.pdf#page=10) asks for the full maximum.
 
 **Partial result.** Fix the initial terms $`1,2,\ldots,2^{r-1}`$ consisting of the first $`r\ge1`$ powers of two. How much reciprocal weight can a continuation add if the next term must be at least $`N`$? Write $`d=2^r`$ and let $`R_d(N)`$ be the supremum of the added weight. Choose the unique positive integer $`k`$ maximizing $`\log(k+1)/(d-1+k)`$ and put $`q=d-1+k`$. For fixed $`d`$ we obtain

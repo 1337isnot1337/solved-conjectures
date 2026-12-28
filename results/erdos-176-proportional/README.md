@@ -2,6 +2,8 @@
 
 [Fixed-length proof](PAIRED-SCALES.md) · [One coloring for all lengths](ONE-COLORING.md) · [Sources and audit](AUDIT.md) · [Integer checks](check_scales.py) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1498)
 
+**Related work.** [Adam Henriksson’s draft](https://zenodo.org/records/24969575/files/Erdos-176-progression-discrepancy.pdf#page=1) treats discrepancy two and a square-root threshold. Here the prescribed discrepancy is a fixed positive fraction of the progression length.
+
 **Lean status:** full. For every positive discrepancy proportion, one signing of all integers works for every sufficiently large length, all starting points and all positive steps up to the stated exponential bound. At each fixed interior proportion the forcing length eventually exceeds every fixed exponential. [Lean source](../../lean/Conjectures/Erdos176Simultaneous.lean) · [Scope, credit and checks](../../docs/verification/shared-lean-20261218.md#erdos176simultaneous)
 
 **Negative answer.** Fix $`0<\varepsilon<1`$. For all sufficiently large $`k`$ one can two-color an interval of length

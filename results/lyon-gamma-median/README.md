@@ -2,6 +2,8 @@
 
 **Lean status:** none.
 
+**Related proof.** [See Hai Ong’s 17 December preprint](https://hexagonmath.org/pdf/2612.03353v1#page=1) also proves the strict monotonicity below. The project recorded its computer-assisted argument in November.
+
 The computer-assisted proof establishes the strict decrease of
 
 ```math

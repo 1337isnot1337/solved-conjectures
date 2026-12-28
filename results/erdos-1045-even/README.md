@@ -11,9 +11,9 @@
 
 This graph is connected and contains **exactly one cycle**, which is odd. Every active distance constraint has a strictly positive multiplier. The conclusion holds in both parities. The new application is to even orders.
 
-## What remains open
+## The classification beyond this result
 
-[Cambie, Decadt, Dong, Hu and Tang](https://arxiv.org/abs/2603.07088v1) ask for much more. At every even $`n\ge6`$ must the cycle have length exactly $`n-3`$ with three pendant edges? Must there be reflection symmetry, and also threefold rotational symmetry when $`6\mid n`$? The four-point case in their paper is separate. [Hu's eventual theorem](https://github.com/Rogerhu12/Erdos1045/blob/278303faeaad3d74b9e6eac8a82e2fe51e390a28/paper/Erdos1045.pdf) gives the stronger conclusions for sufficiently large even orders. The arguments here leave the general classification open.
+[Cambie, Decadt, Dong, Hu and Tang](https://arxiv.org/abs/2603.07088v1) ask for much more. At every even $`n\ge6`$ must the cycle have length exactly $`n-3`$ with three pendant edges? Must there be reflection symmetry, and also threefold rotational symmetry when $`6\mid n`$? The four-point case in their paper is separate. [Hu's eventual theorem](https://github.com/Rogerhu12/Erdos1045/blob/278303faeaad3d74b9e6eac8a82e2fe51e390a28/paper/Erdos1045.pdf) gives the stronger conclusions for sufficiently large even orders. On 28 December [Brian Yu](https://hexagonmath.org/pdf/2612.09875v2#page=1) reported a classification for all orders, including the cycle of length $`n-3`$ with three leaves for all even $`n\ge6`$. His [account of the argument](https://hexagonmath.org/pdf/2612.09875v2#page=3) credits the structural result here and Hu’s eventual classification. We have not independently checked the new claim.
 
 ## Proof
 

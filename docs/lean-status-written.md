@@ -181,7 +181,7 @@ These results have no checked Lean proof of the stated claim or of a step in its
 | Erdős–Tuza’s rainbow disjoint-triangles problem | Not formalized | [Computer-assisted proof](../results/erdos-tuza-rainbow-triangles/proof.md) for degree at least 104 per color. The [integer certificates](../results/erdos-tuza-rainbow-triangles/audit.md#verification-receipt) have standalone checks. |
 | Green 27 and sets without unique sums | Not formalized | [Written partial bound](../results/green-27-no-unique-sums/proof.md) with finite checks of sampling, forests, signed substitutions and determinants. No independent review. |
 | Square-lattice hard-core model (partial) | Not formalized | [Written criteria](../results/hard-core-square/) for a return to uniqueness, with finite checks of disagreement and insertion identities. |
-| Periodic De Gregorio regularity | Not formalized | [Written concentration and arc estimates](../results/de-gregorio-circle/). Global smoothness remains open. |
+| Periodic De Gregorio regularity | Not formalized | [Written concentration and arc estimates](../results/de-gregorio-circle/). For the later global claim see [Sun](https://hexagonmath.org/pdf/2612.05437v1#page=1). |
 | Binary symmetric channel reliability (partial) | Not formalized | [Decoding and detection](../results/bsc-reliability/) have matching corrected exponents through critical rate. The general low-rate value remains open. |
 | Fixed off-diagonal Ramsey numbers | Not formalized | [Written partial bound](../results/off-diagonal-ramsey-order/), [obstruction](../results/off-diagonal-ramsey-order/flag-obstruction.md) and [finite checks](../results/off-diagonal-ramsey-order/review.md). Matching the upper bound in order remains open. |
 | Sudakov’s conjecture on degenerate Ramsey numbers | Not formalized | [Written proof](../results/sudakov-degenerate-ramsey/) of a subquadratic exponent, with finite checks of the embedding procedure. |
@@ -359,7 +359,7 @@ The [two tests for a return to uniqueness](../results/hard-core-square/) have wr
 
 ### Periodic De Gregorio regularity
 
-The [necessary conditions for blowup](../results/de-gregorio-circle/) have written proofs only. The table above records the remaining global question.
+The [necessary conditions for blowup](../results/de-gregorio-circle/) have written proofs only. The table above links the subsequent global claim.
 
 ### Local stability of the Gaussian tetrahedron
 

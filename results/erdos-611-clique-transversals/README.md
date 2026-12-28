@@ -1,6 +1,10 @@
 # Bollobás–Erdős–Tuza conjecture and Erdős #611
 
-**Related work.** [21ybv](https://zenodo.org/records/24820859) obtained a lower bound of order $`n/\log n`$ and [Demin](https://zenodo.org/records/25068865) obtained a deterministic near-linear bound. Those estimates did not force a fixed fraction of the vertices. The linear lower bound here does, for each fixed $`0<c<1`$.
+**Unranked pending review of an earlier proof claim.** On 8 December 2026 Adam Henriksson deposited two drafts covering both questions. [Theorem 1 of the companion paper](https://zenodo.org/records/24988604/files/Erdos-611dense-every-density.pdf#page=1) treats every fixed clique density. [Theorem 2 of the main paper](https://zenodo.org/records/24988604/files/Erdos-611full-linear-transversals.pdf#page=1) gives the linear threshold. Both drafts credit GPT-6.2 Astra and request independent review.
+
+The [project’s multipartite construction and threshold proof](https://github.com/1337isnot1337/solved-conjectures/issues/830#issuecomment-7639355451) appeared on 11 December. The [27 December refinement](https://zenodo.org/records/25680757/files/Erdos611-v2.pdf#page=2) uses Hong Haomiao’s formalization of Davis’s construction for its Lean proof. That dependency applies to the refinement. [Dates and evidence](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/second-catalogue-review-20261228.md#clique-transversals).
+
+**Related work.** [21ybv](https://zenodo.org/records/24820859) obtained a lower bound of order $`n/\log n`$ and [Demin](https://zenodo.org/records/25068865) obtained a deterministic near-linear bound. Both estimates allow the fraction of vertices in the transversal to tend to zero.
 
 **Lean status:** full. For every fixed c strictly between zero and one some graphs require a linear number of vertices to meet their maximal cliques even when each such clique has size at least c times the graph order. The construction works for every sufficiently large order. The threshold has linear order, with its leading constant open. The earlier bounds for special graph classes remain separate. [Lean source](../../lean/Conjectures/Erdos611AllCliques.lean) · [Scope, credit and checks](../../docs/verification/shared-lean-20261218.md#erdos611allcliques)
 
@@ -39,7 +43,7 @@ Thus no fixed power saving is possible. A second theorem gives a transversal of 
 - [Earlier random lower bound and bounded modular width](../../docs/bollobas-erdos-tuza-research.md)
 - [Independent review of the earlier results, primary sources and reproducible checks](AUDIT.md)
 
-If you use these results, please credit the problem authors and Cinna Davis’s proof, cite [the project](https://itsdavis.com/) and link the relevant argument for [the counterexamples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-611-clique-transversals/LINEAR-TRANSVERSALS.md) or [the threshold](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-611-clique-transversals/THRESHOLD.md).
+For the earlier claims, cite [Henriksson’s 8 December papers](https://zenodo.org/records/24988604). For this construction, please credit OpenAI Codex and Cinna Davis, cite [the project](https://itsdavis.com/) and link the relevant argument for [the counterexamples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-611-clique-transversals/LINEAR-TRANSVERSALS.md) or [the threshold](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-611-clique-transversals/THRESHOLD.md).
 
 ## Prove2Me submissions
 

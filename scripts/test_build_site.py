@@ -151,6 +151,7 @@ class StatusChecks(unittest.TestCase):
 
     def test_priority_and_later_work_are_unranked(self):
         b, results = self.builder()
+        self.assertEqual(catalogue_scope('erdos-611-clique-transversals'), 'priority')
         slug = 'erdos-197-two-set-permutations'
         results[slug] = Result(slug, 'Two lists', 'Combinatorics', 'none', 'Claim', scope=catalogue_scope(slug))
         self.assertIn('earlier public proof claim', SCOPE_NOTES[results[slug].scope])
