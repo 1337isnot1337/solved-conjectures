@@ -1,5 +1,7 @@
 # Source and scope checks for Erdős 104
 
+**28 December correction.** [Epoch AI’s 10 December proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/priority-20261228.md#unit-circles) gives the general subquadratic bound. The results here give explicit exponents under curve restrictions. The dated search below missed the earlier general proof.
+
 ## The question
 
 [Erdős, *Some Problems on Elementary Geometry* (1975), printed p. 2, display (2)](https://users.renyi.hu/~p_erdos/1975-41.pdf#page=1) asks about the maximum number of distinct unit circles determined by triples. The scan separates the general-position modification from the unrestricted question. [Bloom's catalogue](https://www.erdosproblems.com/104) and its [discussion](https://www.erdosproblems.com/forum/thread/104) distinguish the subquadratic problem from the stronger question of an upper bound of order $`n^{3/2}`$. See also the [1983 account by Erdős](https://www.renyi.hu/~p_erdos/1983-15.pdf#page=18). The [Elekes construction](https://erdosproblems.ai/problems/104) already yields order $`n^{3/2}`$. A general subquadratic upper bound would separate unit circles from straight lines for triple intersections, even without designated points or any restriction on the centers.

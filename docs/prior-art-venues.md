@@ -8,6 +8,8 @@ The [14 December review](verification/prior-art-audit-20261214/README.md) includ
 
 ## Venues where earlier resolutions were found
 
+**[Epoch AI](https://github.com/epoch-research/LeanOpenProblems-results) and [Plasma AI](https://github.com/plasma-ai/erdos).** Read the passing declarations and any lemmas supplying witnesses. Check research notes as well as claim summaries. Compare GitHub branch activity with the files at each revision. A force push can hide an earlier public proof. See the [examples for Erdős 66, 104 and 158](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/priority-20261228.md).
+
 **Zenodo, figshare and ResearchGate, through DataCite.** This is where most misses were found.
 
 - Search with `https://api.datacite.org/dois?query=<terms>&page%5Bsize%5D=50`. Use the conjecture authors' surnames and the object's name, and also quoted phrases. The Zenodo API may refuse automated requests, but DataCite answers.

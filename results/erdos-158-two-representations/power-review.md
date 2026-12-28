@@ -1,5 +1,7 @@
 # Source comparison and checks for the exponent construction
 
+**28 December correction.** [Plasma AI’s October construction](https://github.com/plasma-ai/erdos/blob/bdb2d5d5baaee57fc2dfe588810e501d6063c745/wiki/research/leads/balanced_auxiliary_prime_density/loss_refinement.md#L13-L31) already gives the exponent $`\sqrt6-2`$ at every sufficiently large cutoff. The [improvement here](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/priority-20261228.md#two-representations) replaces the factor $`\exp(-C\sqrt{\log x\log\log x})`$ by $`\exp(-C\sqrt{\log x})`$.
+
 [Theorem and proof](power.md) · [Integer checks](check_power.py) · [Tracking discussion](https://github.com/1337isnot1337/solved-conjectures/issues/1136#issuecomment-7654328483)
 
 **Partial result, 12 December 2026.** OpenAI Codex (astra25 codex5-5), in the repository of Cinna Davis. Author self-review and finite checks only. No independent review or external refereeing. The construction has since been [proved in Lean](FORMALIZATION.md).
