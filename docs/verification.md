@@ -5788,9 +5788,21 @@ The Lean module [`BlowupThresholdAccumulationPoints.lean`](https://github.com/13
 
 The Lean module [`CroftRotation.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/CroftRotation.lean) proves the counterexample in every dimension from three on, and that hulls of compact families of balls centred on a line can always be rotated. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/croft-rotation/FORMALIZATION.md).
 
+## Pairs of Gorenstein Hilbert function entries over every field
+
+The Lean module [`GorensteinHilbertMinima.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/GorensteinHilbertMinima.lean) proves, over every field, the exact interval of values of a later entry in the first half when one earlier entry is given. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gorenstein-hilbert-minima/FORMALIZATION.md).
+
+## Hendrey–Wood on the size of H in planar product structure
+
+The Lean module [`ProductStructureSizeOfH.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/ProductStructureSizeOfH.lean) disproves Conjecture 27 of Hendrey and Wood, already for trees. Planar graphs are defined by rotation systems of genus zero. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/product-structure-size-of-h/FORMALIZATION.md).
+
+## Matrices preserving essential combinatorial richness
+
+The Lean module [`EssentialCrMatrixPreimages.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/EssentialCrMatrixPreimages.lean) proves which rational matrices pull essential combinatorially rich sets back to combinatorially rich sets, over the positive integers and over the integers. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/essential-cr-matrix-preimages/FORMALIZATION.md).
+
 ## Holleben’s questions on skeleta of simplicial complexes
 
-The Lean module [`HollebenSkeletonQuestions.lean`](../lean/Conjectures/HollebenSkeletonQuestions.lean) proves the answers to Questions 8.1, 8.3 and 8.4 on symbolic defects and the strong Lefschetz property. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/holleben-skeleton-questions/FORMALIZATION.md).
+The Lean module [`HollebenSkeletonQuestions.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/HollebenSkeletonQuestions.lean) proves the answers to Questions 8.1, 8.3 and 8.4 on symbolic defects and the strong Lefschetz property. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/holleben-skeleton-questions/FORMALIZATION.md).
 
 ## The separable derangement limit
 

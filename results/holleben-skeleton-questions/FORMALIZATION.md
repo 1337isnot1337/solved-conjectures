@@ -1,5 +1,7 @@
 # Lean formalization of the answers to three questions of Holleben
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3765) with Claude Opus 5.6.
+
 All three theorems of the written proof are proved in Lean, without assumed results. The questions are 8.1, 8.3 and 8.4 of [Holleben's paper](https://arxiv.org/abs/2404.12471). The final statements are in the [main module](../../lean/Conjectures/HollebenSkeletonQuestions.lean), in the namespace `HollebenSkeletonQuestions`.
 
 ## Results

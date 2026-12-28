@@ -11042,6 +11042,43 @@ modules=(
   Conjectures.CroftRotation.Support
   Conjectures.CroftRotation.Wedge
   Conjectures.CroftRotation
+  Conjectures.GorensteinHilbertMinima.Colex
+  Conjectures.GorensteinHilbertMinima.Compressed
+  Conjectures.GorensteinHilbertMinima.CyclicAlgebra
+  Conjectures.GorensteinHilbertMinima.ExteriorForm
+  Conjectures.GorensteinHilbertMinima.ExteriorOps
+  Conjectures.GorensteinHilbertMinima.Formula
+  Conjectures.GorensteinHilbertMinima.Functional
+  Conjectures.GorensteinHilbertMinima.GenericRank
+  Conjectures.GorensteinHilbertMinima.Gorenstein
+  Conjectures.GorensteinHilbertMinima.Growth
+  Conjectures.GorensteinHilbertMinima.LowerValues
+  Conjectures.GorensteinHilbertMinima.MacaulayBound
+  Conjectures.GorensteinHilbertMinima.MonomialAlgebra
+  Conjectures.GorensteinHilbertMinima.NcRank
+  Conjectures.GorensteinHilbertMinima.Necessity
+  Conjectures.GorensteinHilbertMinima.OrderIdeal
+  Conjectures.GorensteinHilbertMinima.PurePowers
+  Conjectures.GorensteinHilbertMinima.Recursion
+  Conjectures.GorensteinHilbertMinima.Segments
+  Conjectures.GorensteinHilbertMinima.Sharpness
+  Conjectures.GorensteinHilbertMinima.SkewField
+  Conjectures.GorensteinHilbertMinima.TwoPartRing
+  Conjectures.GorensteinHilbertMinima.UpperValues
+  Conjectures.GorensteinHilbertMinima
+  Conjectures.ProductStructureSizeOfH.Defs
+  Conjectures.ProductStructureSizeOfH.Planar
+  Conjectures.ProductStructureSizeOfH
+  Conjectures.EssentialCrMatrixPreimages.CSets
+  Conjectures.EssentialCrMatrixPreimages.Defs
+  Conjectures.EssentialCrMatrixPreimages.Ideal
+  Conjectures.EssentialCrMatrixPreimages.Layers
+  Conjectures.EssentialCrMatrixPreimages.Localized
+  Conjectures.EssentialCrMatrixPreimages.Necessity
+  Conjectures.EssentialCrMatrixPreimages.Positive
+  Conjectures.EssentialCrMatrixPreimages.Scalars
+  Conjectures.EssentialCrMatrixPreimages.Sparse
+  Conjectures.EssentialCrMatrixPreimages
   Conjectures.HollebenSkeletonQuestions.Algebra
   Conjectures.HollebenSkeletonQuestions.Defs
   Conjectures.HollebenSkeletonQuestions.Graphs
