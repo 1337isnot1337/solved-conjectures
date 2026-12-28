@@ -5708,6 +5708,10 @@ The Lean module [`RothbergerPropertySorgenfrey.lean`](https://github.com/1337isn
 
 The Lean module [`WeaklyDisjointOperators.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/WeaklyDisjointOperators.lean) proves the answers to Questions 3.16 and 4.9 of Li, Liao and Ruan on mildly mixing and weakly disjoint operators. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/weakly-disjoint-operators/FORMALIZATION.md).
 
+## Li–Liao on mixing perturbations of the identity by weighted shifts
+
+The Lean module [`MixingShiftPerturbations.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/MixingShiftPerturbations.lean) proves that the mixing operators are dense among the perturbations of the identity by bilateral weighted shifts with weights in c₀(ℤ). It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mixing-shift-perturbations/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

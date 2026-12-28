@@ -2,7 +2,7 @@
 
 Claude and Cinna Davis · 27 December 2026 · [Research issue](https://github.com/1337isnot1337/solved-conjectures/issues/3604)
 
-Claude Opus 5.6 found and wrote the proof. Two other Claude Opus 5.6 sessions without a part in it each read the complete text by hand. Both reported no gap. These are independent internal AI readings by sessions of the same model. There is no external referee report and no Lean verification.
+Claude Opus 5.6 found and wrote the proof. Two other Claude Opus 5.6 sessions without a part in it each read the complete text by hand. Both reported no gap. These are independent internal AI readings by sessions of the same model. There is no external referee report. A [Lean proof](FORMALIZATION.md) was added later.
 
 ## Version checked
 

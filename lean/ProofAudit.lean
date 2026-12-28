@@ -19084,7 +19084,15 @@ run_cmd do
     `WeaklyDisjointOperators.exists_isMaximalShiftInvariantFilter,
     `WeaklyDisjointOperators.progressions_pow,
     `WeaklyDisjointOperators.mildlyMixing_shiftCzero_pow,
-    `WeaklyDisjointOperators.ansari]
+    `WeaklyDisjointOperators.ansari,
+    `MixingShiftPerturbations.dense_isMixing_lp,
+    `MixingShiftPerturbations.dense_isMixing_c0,
+    `MixingShiftPerturbations.exists_weight_isMixing_lp_c0,
+    `MixingShiftPerturbations.one_stage_linear,
+    `MixingShiftPerturbations.isMixing_of_small_left_weights,
+    `MixingShiftPerturbations.norm_lpShift_sub,
+    `MixingShiftPerturbations.dense_isTopologicallyErgodic_lp,
+    `MixingShiftPerturbations.dense_isMildlyMixing_lp]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
