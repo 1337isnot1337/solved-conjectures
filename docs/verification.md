@@ -5736,6 +5736,10 @@ The Lean module [`RubelBoundedEntire.lean`](https://github.com/1337isnot1337/sol
 
 The Lean module [`SuitableSetExtensions.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/SuitableSetExtensions.lean) proves the answers to Problems 1.4 and 3.1 of Tkachenko’s survey on suitable sets in extensions and countable unions. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/suitable-set-extensions/FORMALIZATION.md).
 
+## Wood on the width of tree-partitions for given pathwidth
+
+The Lean module [`TreePartitionsPathwidth.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/TreePartitionsPathwidth.lean) proves the upper and lower bounds that answer Wood’s open problem on tree-partitions of graphs with given pathwidth and maximum degree. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-partitions-pathwidth/FORMALIZATION.md).
+
 ## Farkas–Révész on periodic decomposition for one-parameter semigroups
 
 The Lean module [`PeriodicDecompositionSemigroups.lean`](../lean/Conjectures/PeriodicDecompositionSemigroups.lean) proves the periodic decomposition for all bounded strongly continuous semigroups and groups on Banach spaces, with any number of periods. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/periodic-decomposition-semigroups/FORMALIZATION.md).
