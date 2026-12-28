@@ -405,6 +405,7 @@ STATUS_LABEL_SLUGS = {
     "Liu–Norin–Wood on tree-decompositions of 3-dimensional grids": "tree-treewidth-3d-grids",
     "Cameron’s question on groups containing all abelian groups of order p^m": "abelian-minimum-covers",
     "Zanello on the first half of level Hilbert functions": "zanello-level-first-half",
+    "Types forcing unimodality for pure O-sequences and level algebras": "pure-o-type-five",
     "Bukh–Matoušek–Nivasch on flats of codimension two that stab many triangles": "stabbing-triangles-flats",
     "Berndtsson’s conjecture on zeros close to the reals": "berndtsson-zeros-near-reals",
     "Dvořák and coauthors on nearest-neighbour graphs in products": "nearest-neighbour-product-structure",
