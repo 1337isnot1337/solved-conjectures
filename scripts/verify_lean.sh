@@ -11069,6 +11069,16 @@ modules=(
   Conjectures.ProductStructureSizeOfH.Defs
   Conjectures.ProductStructureSizeOfH.Planar
   Conjectures.ProductStructureSizeOfH
+  Conjectures.EssentialCrMatrixPreimages.CSets
+  Conjectures.EssentialCrMatrixPreimages.Defs
+  Conjectures.EssentialCrMatrixPreimages.Ideal
+  Conjectures.EssentialCrMatrixPreimages.Layers
+  Conjectures.EssentialCrMatrixPreimages.Localized
+  Conjectures.EssentialCrMatrixPreimages.Necessity
+  Conjectures.EssentialCrMatrixPreimages.Positive
+  Conjectures.EssentialCrMatrixPreimages.Scalars
+  Conjectures.EssentialCrMatrixPreimages.Sparse
+  Conjectures.EssentialCrMatrixPreimages
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

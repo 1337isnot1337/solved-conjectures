@@ -5796,6 +5796,10 @@ The Lean module [`GorensteinHilbertMinima.lean`](https://github.com/1337isnot133
 
 The Lean module [`ProductStructureSizeOfH.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/ProductStructureSizeOfH.lean) disproves Conjecture 27 of Hendrey and Wood, already for trees. Planar graphs are defined by rotation systems of genus zero. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/product-structure-size-of-h/FORMALIZATION.md).
 
+## Matrices preserving essential combinatorial richness
+
+The Lean module [`EssentialCrMatrixPreimages.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/EssentialCrMatrixPreimages.lean) proves which rational matrices pull essential combinatorially rich sets back to combinatorially rich sets, over the positive integers and over the integers. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/essential-cr-matrix-preimages/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite
