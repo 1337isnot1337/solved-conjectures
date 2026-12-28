@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 629 ranked results:** ✅ 338 verified · 🟡🟢 75 partial · ⬜ 216 none
+**Lean proofs of the 629 ranked results:** ✅ 339 verified · 🟡🟢 75 partial · ⬜ 215 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -170,7 +170,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **176.** [Dvořák and coauthors on nearest-neighbour graphs in products](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/nearest-neighbour-product-structure/README.md) | ✅ | **466.** [Heinig’s Andrásfai bipartification conjecture](results/heinig-andrasfai-bipartification/) | ✅ |
 | **177.** [Huynh and coauthors on acyclic colouring and universal graphs for surfaces](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/acyclic-genus-universal/README.md) | ⬜ | **467.** [Dougherty-Bliss–Galván–Polley–Shuster’s separable derangement conjecture](results/separable-derangements-limit/) | 🟡 |
 | **178.** [Chen–Liu–Qi–Yang’s star-colored clique conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ordered-star-cliques/README.md) | ⬜ | **468.** [Dougherty-Bliss–Galván–Polley–Shuster’s separable derangement asymptotic conjecture](results/separable-derangements-asymptotic/) | 🟡 |
-| **179.** [Gerbner–Tompkins–Zhou on expansions with bounded matching number](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gtz-expansion-matching/README.md) | ⬜ | **469.** [Cameron–Gewurz–Merola on the cycle index of generalised wreath products](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/wreath-cycle-index/README.md) | ⬜ |
+| **179.** [Gerbner–Tompkins–Zhou on expansions with bounded matching number](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gtz-expansion-matching/README.md) | ⬜ | **469.** [Cameron–Gewurz–Merola on the cycle index of generalised wreath products](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/wreath-cycle-index/README.md) | ✅ |
 | **180.** [Erdős’s aggregate power-sum question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-aggregate-power-sums/README.md) | 🟡 | **470.** [Hart–Rowley’s involution length profile conjectures](results/hart-rowley-involution-lengths/) | 🟢 |
 | **181.** [Chung–Erdős–Graham’s covering product problem](results/ceg-covering-extrema/) | ✅ | **471.** [Dukes’s parity conjectures for signed involutions](results/dukes-signed-involutions/) | ✅ |
 | **182.** [Haralambis’s three-difference conjecture](results/haralambis-three-differences/) | ✅ | **472.** [Best–Marbach–Stones–Wanless on small covers of Latin squares](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/best-marbach-stones-wanless/README.md) | ✅ |

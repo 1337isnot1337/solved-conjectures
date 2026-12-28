@@ -10773,6 +10773,16 @@ modules=(
   Conjectures.BohrSuitableSets.PeterWeyl
   Conjectures.BohrSuitableSets.Space
   Conjectures.BohrSuitableSets
+  Conjectures.WreathCycleIndex.Counting
+  Conjectures.WreathCycleIndex.CycleType
+  Conjectures.WreathCycleIndex.Cycles
+  Conjectures.WreathCycleIndex.Expansion
+  Conjectures.WreathCycleIndex.Induced
+  Conjectures.WreathCycleIndex.Orbits
+  Conjectures.WreathCycleIndex.Parker
+  Conjectures.WreathCycleIndex.SpecialCases
+  Conjectures.WreathCycleIndex.Wreath
+  Conjectures.WreathCycleIndex
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

@@ -5664,6 +5664,10 @@ The Lean module [`OmegaBoundedSuitableSets.lean`](https://github.com/1337isnot13
 
 The Lean module [`BohrSuitableSets.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/BohrSuitableSets.lean) proves in ZFC that some discrete group of cardinality ℵ₁ has no suitable set in its Bohr topology, and that all Hausdorff groups with fewer than continuum many elements have one if and only if the continuum hypothesis holds. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bohr-suitable-sets/FORMALIZATION.md).
 
+## Cameron–Gewurz–Merola on the cycle index of generalised wreath products
+
+The Lean module [`WreathCycleIndex.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/WreathCycleIndex.lean) proves formulas for the number of orbits on tuples and for the cycle index of a generalised wreath product over any finite partially ordered set, for finite and for oligomorphic factors. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/wreath-cycle-index/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

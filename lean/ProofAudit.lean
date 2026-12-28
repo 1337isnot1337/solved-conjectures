@@ -18992,7 +18992,17 @@ run_cmd do
     `BohrSuitableSets.lemma_2,
     `BohrSuitableSets.exists_finset_unitary,
     `BohrSuitableSets.finite_closure,
-    `BohrSuitableSets.exists_isSuitable_of_countable]
+    `BohrSuitableSets.exists_isSuitable_of_countable,
+    `WreathCycleIndex.card_orbits_tuples,
+    `WreathCycleIndex.card_orbits_distinct,
+    `WreathCycleIndex.card_fixed_orbits,
+    `WreathCycleIndex.coeff_modifiedCycleIndex,
+    `WreathCycleIndex.cycleIndex_expansion,
+    `WreathCycleIndex.numFixed_eq_deriv,
+    `WreathCycleIndex.cycleIndex_genWreath_congr,
+    `WreathCycleIndex.modifiedCycleIndex_genWreath_congr,
+    `WreathCycleIndex.parker_genWreath,
+    `WreathCycleIndex.parker_eq_card_cycles]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

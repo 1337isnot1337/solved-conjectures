@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on the cycle index of generalised wreath products
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize the [formulas for the orbits on tuples and for the cycle index](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/wreath-cycle-index/FORMALIZATION.md) of a generalised wreath product, which answer a problem of Cameron, Gewurz and Merola.
+
 ## 28 December 2026 — Lean proof on suitable sets in Bohr topologies
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3724) with Claude Opus 5.6. New Lean modules give the negative answer to [Problem 5.3 of Tkachenko’s survey](results/bohr-suitable-sets/FORMALIZATION.md) in ZFC. They also prove that Problem 1.2 is equivalent to the continuum hypothesis.
