@@ -12,6 +12,8 @@ A permutation group $`G`$ on $`\omega`$ makes $`\omega`$ a coarse space, in whic
 
 [Proof](PROOF.md) · [Review](REVIEW.md) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3555)
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3733) with Claude Opus 5.6.
+
 **Lean status:** partial. [Theorem 1 and both implications behind the independence statement](FORMALIZATION.md) are proved. The consistency of the two hypotheses with ZFC is not formalized.
 
 ## How the proof works

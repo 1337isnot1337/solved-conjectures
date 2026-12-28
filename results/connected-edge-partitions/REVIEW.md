@@ -27,7 +27,7 @@ The reviewed proof has SHA-256 `2013a5db68121d724065a5e5d1988027aec1ef97491b0d39
 
 All three readers took the properties of the Ellingham–Horton graph as given. These are checked by [check.py](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/connected-edge-partitions/check.py), which counts Hamiltonian cycles exactly and reproduces the known counts for four small graphs. The program also checks the graph $`B`$, the skeleton of $`G`$, the arithmetic of Section 3 for a range of $`s`$, and one small instance of the complete construction. It does not search for partitions.
 
-These are internal mathematical reviews by AI systems. The proof has not been refereed or formalized.
+These are internal mathematical reviews by AI systems. The proof has not been refereed. A [Lean proof](FORMALIZATION.md) was added later.
 
 ## Search for earlier answers
 

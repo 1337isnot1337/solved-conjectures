@@ -1,5 +1,7 @@
 # Lean formalization
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3733) with Claude Opus 5.6.
+
 The Lean development proves Theorem 1 of [PROOF.md](PROOF.md), both implications behind Corollary 2, and the closing remark. The independence statement of Corollary 2 is not formalized. It says that ZFC neither proves nor refutes the existence of the group, so it is a statement about ZFC and not a theorem inside it. The Lean theorems are the implications from Martin's axiom and from the continuum hypothesis. That each hypothesis is consistent with ZFC is quoted from the literature.
 
 - [Main theorems and the existence of a group](../../lean/Conjectures/ThinPartitionsOnOmega.lean)
