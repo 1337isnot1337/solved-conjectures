@@ -23,4 +23,4 @@ Smoothness cannot be strengthened to positive curvature. If the unit sphere is a
 - [Full proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/infinite-midpoint-sets/PROOF.md). It uses no computation.
 - [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/infinite-midpoint-sets/REVIEW.md).
 
-**Lean status.** Not formalized. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3526).
+**Lean status:** full. Theorem 1 and Proposition 2 are [proved in Lean](FORMALIZATION.md) without the published extension theorem. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3526).

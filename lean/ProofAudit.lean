@@ -19199,7 +19199,15 @@ run_cmd do
     `KrooRateSmoothBodies.rate_optimal,
     `KrooRateSmoothBodies.HasC2Boundary.hasC11Boundary,
     `KrooRateSmoothBodies.lipschitzOnWith_lipConst,
-    `KrooRateSmoothBodies.not_hasC11Boundary_square]
+    `KrooRateSmoothBodies.not_hasC11Boundary_square,
+    `InfiniteMidpointSets.exists_smooth_strictConvex_infinite_isMSet,
+    `InfiniteMidpointSets.swanepoel_conjecture_one,
+    `InfiniteMidpointSets.IsMSet.finite,
+    `InfiniteMidpointSets.IsMSet.encard_le_three,
+    `InfiniteMidpointSets.IsMSet.encard_le_two,
+    `InfiniteMidpointSets.isMSet_real_pair,
+    `InfiniteMidpointSets.hasPositivelyCurvedSphere_of_innerProductSpace,
+    `InfiniteMidpointSets.exists_smooth_strictConvex_not_positivelyCurved]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

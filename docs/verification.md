@@ -5752,6 +5752,10 @@ The Lean module [`PeriodicDecompositionSemigroups.lean`](https://github.com/1337
 
 The Lean module [`KrooRateSmoothBodies.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/KrooRateSmoothBodies.lean) proves the rate O(1/n) for the approximation of Lipschitz functions by two homogeneous polynomials on symmetric convex bodies with smooth boundary. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kroo-rate-smooth-bodies/FORMALIZATION.md).
 
+## Swanepoel’s conjecture on infinite midpoint sets
+
+The Lean module [`InfiniteMidpointSets.lean`](../lean/Conjectures/InfiniteMidpointSets.lean) proves that a smooth and strictly convex normed space of any dimension from four can have an infinite midpoint set, and that such sets are finite if the unit sphere is positively curved. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/infinite-midpoint-sets/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

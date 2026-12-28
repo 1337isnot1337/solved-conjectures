@@ -16,7 +16,7 @@ One Claude Opus 5.6 session wrote the proof. Three sessions that took no part in
 - Smoothness and strict convexity of the unit ball, and that the points of the M-set lie outside it.
 - The Gram matrix argument in Proposition 2.
 
-Two of the readers compared Theorem 3 with Theorem 1.10 of the preprint of Azagra and Mudarra and the target with Swanepoel's Conjecture 1. The third took the extension theorem as quoted. None of them searched for earlier work. There is no Lean proof and no external refereeing.
+Two of the readers compared Theorem 3 with Theorem 1.10 of the preprint of Azagra and Mudarra and the target with Swanepoel's Conjecture 1. The third took the extension theorem as quoted. None of them searched for earlier work. There is no external refereeing. A [Lean proof](FORMALIZATION.md) was added later.
 
 ## Numerical test
 
