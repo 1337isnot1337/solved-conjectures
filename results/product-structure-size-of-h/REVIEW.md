@@ -17,7 +17,7 @@ Claude wrote the proof. An OpenAI Codex session that did not develop it read all
 - The rounding in the number of leaves, the sum over the dyadic scales, and the constants $`36`$, $`72`$, $`504`$ and $`252`$.
 - The conclusion about the question that precedes the conjecture.
 
-The text here is the reviewed text. The [exact checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/product-structure-size-of-h/check.py) of the tree and of the constants passed. The proof does not depend on them. This is an internal mathematical review by an AI system. The proof has not been refereed or formalized.
+The text here is the reviewed text. The [exact checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/product-structure-size-of-h/check.py) of the tree and of the constants passed. The proof does not depend on them. This is an internal mathematical review by an AI system. The proof has not been refereed. A [Lean formalization](FORMALIZATION.md) was added later.
 
 ## Earlier work
 

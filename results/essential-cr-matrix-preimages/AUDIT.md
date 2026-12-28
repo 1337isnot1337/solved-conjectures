@@ -29,7 +29,7 @@ Two independent internal readers, one using Codex and one using Claude, checked 
 * All unions of the chosen disjoint blocks use one ordered pair of columns, hence one modulus. For offsets inherited from earlier blocks, the new center plus the pattern element is exactly divisible by that modulus. This prevents any increase in the phase error.
 * The same index $`j`$ works for every row in the final two-column obstruction. Taking absolute differences allows signs to vary and the bound on the sum of errors is strict. Zero rows and the embedding from the positive integers into the integers are covered separately.
 
-These are internal static readings. There is no external referee report or Lean formalization.
+These are internal static readings. There is no external referee report. A [Lean formalization](FORMALIZATION.md) was added later.
 
 ## Literature search
 

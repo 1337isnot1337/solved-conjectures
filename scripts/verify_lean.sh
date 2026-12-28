@@ -11066,6 +11066,19 @@ modules=(
   Conjectures.GorensteinHilbertMinima.TwoPartRing
   Conjectures.GorensteinHilbertMinima.UpperValues
   Conjectures.GorensteinHilbertMinima
+  Conjectures.ProductStructureSizeOfH.Defs
+  Conjectures.ProductStructureSizeOfH.Planar
+  Conjectures.ProductStructureSizeOfH
+  Conjectures.EssentialCrMatrixPreimages.CSets
+  Conjectures.EssentialCrMatrixPreimages.Defs
+  Conjectures.EssentialCrMatrixPreimages.Ideal
+  Conjectures.EssentialCrMatrixPreimages.Layers
+  Conjectures.EssentialCrMatrixPreimages.Localized
+  Conjectures.EssentialCrMatrixPreimages.Necessity
+  Conjectures.EssentialCrMatrixPreimages.Positive
+  Conjectures.EssentialCrMatrixPreimages.Scalars
+  Conjectures.EssentialCrMatrixPreimages.Sparse
+  Conjectures.EssentialCrMatrixPreimages
   Conjectures.PureOTypeFive.Bound
   Conjectures.PureOTypeFive.Five
   Conjectures.PureOTypeFive.Kernels

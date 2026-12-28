@@ -2823,4 +2823,6 @@ import Conjectures.ZanelloLevelInterval
 import Conjectures.BlowupThresholdAccumulationPoints
 import Conjectures.CroftRotation
 import Conjectures.GorensteinHilbertMinima
+import Conjectures.ProductStructureSizeOfH
+import Conjectures.EssentialCrMatrixPreimages
 import Conjectures.PureOTypeFive
