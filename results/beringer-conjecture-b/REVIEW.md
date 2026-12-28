@@ -24,7 +24,7 @@ Claude wrote the proof. Two sessions that did not take part in developing it, on
 
 The Codex session read the text with SHA-256 `d4944bf266e8fb23b9935ce96673501548b66c521cc1cb17f723c1e4fb1e3f2a`, which is on the [research branch](https://github.com/1337isnot1337/solved-conjectures/blob/ee6df91912e77fe0bfc1045e2bb29c9c18b98048/research/beringer-conjecture-b/README.md). It asked for a more precise remark on the converse of the conjecture. The Claude session read the text with that change, SHA-256 `1b31015598467933b92c42a0ad163d177cf5df43b97f18ad29c5f7eb2eeb2c5b`. The version here adds only the line with authors and date.
 
-There is no Lean proof and no external refereeing.
+There is no external refereeing. A [Lean proof](FORMALIZATION.md) was added later.
 
 ## Computation
 

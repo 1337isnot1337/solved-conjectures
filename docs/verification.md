@@ -5506,6 +5506,22 @@ The Lean module [`K123HomThreshold.lean`](https://github.com/1337isnot1337/solve
 
 The Lean module [`GemHomThreshold.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/GemHomThreshold.lean) proves that the homomorphism threshold of the gem is 2/5, also for graphs of bounded VC-dimension. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/homomorphism-threshold-gem/FORMALIZATION.md).
 
+## Beringer’s Conjecture B on subdivisions and paradoxical reference graphs
+
+The Lean module [`BeringerConjectureB.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/BeringerConjectureB.lean) proves that Zeng’s digraph is dangerous although every subdigraph of every subdivision of it has a kernel. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/beringer-conjecture-b/FORMALIZATION.md).
+
+## Colinot–Newman on domination and the fractional dichromatic number of tournaments
+
+The Lean module [`TournamentDominationDichromatic.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/TournamentDominationDichromatic.lean) proves that both conjectures are false and that any bound a·χ + b needs a ≥ 3/2. The Lean kernel checks the property of squares modulo 19 and 67 that the two explicit examples need. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-domination-fractional-dichromatic/FORMALIZATION.md).
+
+## Kroó’s logarithmic lower bound for symmetric convex polytopes
+
+The Lean module [`KrooCornerLowerBound.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/KrooCornerLowerBound.lean) proves the lower bound c/log n for every symmetric convex body with a corner, and from it Problems 3 and 4 of Kroó’s survey. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kroo-lower-bound-corners/FORMALIZATION.md).
+
+## The last case of the Ulam–Zahorski interpolation problem
+
+The Lean module [`UlamZahorskiD1C2.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/UlamZahorskiD1C2.lean) proves that every differentiable function agrees with a C² function on a non-empty perfect set, and Whitney’s extension theorem for C² functions on the line. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ulam-zahorski-d1-d2/FORMALIZATION.md).
+
 ## Kroó’s question on polytopes that are not convex
 
 The Lean module [`KrooNonconvexPolytopes.lean`](../lean/Conjectures/KrooNonconvexPolytopes.lean) proves that the exceptional zero set of a symmetric star-like polytope need not be the union of its inner facets, and that for a polytope of this kind that is not convex it is not contained in the inner faces of dimension d − 2. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/kroo-nonconvex-polytopes/FORMALIZATION.md).

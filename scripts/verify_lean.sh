@@ -10624,6 +10624,13 @@ modules=(
   Conjectures.GemHomThreshold.Upper
   Conjectures.GemHomThreshold.VC
   Conjectures.GemHomThreshold
+  Conjectures.BeringerConjectureB
+  Conjectures.TournamentDominationDichromatic
+  Conjectures.KrooCornerLowerBound
+  Conjectures.UlamZahorskiD1C2.Cantor
+  Conjectures.UlamZahorskiD1C2.Convex
+  Conjectures.UlamZahorskiD1C2.Whitney
+  Conjectures.UlamZahorskiD1C2
   Conjectures.KrooNonconvexPolytopes.Basic
   Conjectures.KrooNonconvexPolytopes.Dent
   Conjectures.KrooNonconvexPolytopes.Example
