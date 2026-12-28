@@ -5752,9 +5752,13 @@ The Lean module [`PeriodicDecompositionSemigroups.lean`](https://github.com/1337
 
 The Lean module [`KrooRateSmoothBodies.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/KrooRateSmoothBodies.lean) proves the rate O(1/n) for the approximation of Lipschitz functions by two homogeneous polynomials on symmetric convex bodies with smooth boundary. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kroo-rate-smooth-bodies/FORMALIZATION.md).
 
+## Rubel’s light open criterion for functions homeomorphic to harmonic functions
+
+The Lean module [`RubelLightOpenCriterion.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/RubelLightOpenCriterion.lean) proves that the light open criterion does not suffice for a function to be harmonic after a homeomorphism, in every dimension from three. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-light-open-criterion/FORMALIZATION.md).
+
 ## Klee–Tricot’s conjecture on flats in convex tilings (“at most” version)
 
-The Lean module [`KleeTricotFlats.lean`](../lean/Conjectures/KleeTricotFlats.lean) proves that the “at most” version of the conjecture of Klee and Tricot holds exactly when the order is one or the space has few continuous linear functionals. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/klee-tricot-flats/FORMALIZATION.md).
+The Lean module [`KleeTricotFlats.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/KleeTricotFlats.lean) proves that the “at most” version of the conjecture of Klee and Tricot holds for a positive order bound $`s`$ exactly when $`s=1`$ or the continuous dual has dimension at most $`s`$. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/klee-tricot-flats/FORMALIZATION.md).
 
 ## The separable derangement limit
 

@@ -2,7 +2,11 @@
 
 ## 28 December 2026 — Lean proof on flats in convex tilings
 
-New Lean modules decide the [“at most” version of the conjecture of Klee and Tricot](results/klee-tricot-flats/FORMALIZATION.md) on flats in countable convex tilings.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3753) with Claude Opus 5.6. The proof classifies the [inferred “at most” version](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/klee-tricot-flats/FORMALIZATION.md) of the Klee–Tricot conjecture and treats the printed inequality separately.
+
+## 28 December 2026 — Lean proof on Rubel’s light open criterion
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize that [Rubel’s light open criterion is not sufficient](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-light-open-criterion/FORMALIZATION.md) in any dimension from three.
 
 ## 28 December 2026 — Lean proof on the rate of homogeneous approximation
 

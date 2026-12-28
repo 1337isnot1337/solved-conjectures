@@ -31,4 +31,6 @@ Repeating the idea in higher dimensions makes the gap grow. For every $`s\ge2`$ 
 
 **Scope.** The "at most" version is true for locally finite tilings of $`\mathbb R^d`$, as they note. In the counterexample infinitely many squares accumulate at the disc. It stays open whether some weaker bound holds, for example whether every tile contains a flat of codimension at most 3 when $`s=2`$.
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3753) with Claude Opus 5.6.
+
 **Lean status:** full. Every numbered result is [proved in Lean](FORMALIZATION.md), including the case $`s=1`$. The proof uses no computation. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3453).

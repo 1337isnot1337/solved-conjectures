@@ -10957,6 +10957,15 @@ modules=(
   Conjectures.KrooRateSmoothBodies.Near
   Conjectures.KrooRateSmoothBodies.Sharp
   Conjectures.KrooRateSmoothBodies
+  Conjectures.RubelLightOpenCriterion.Critical
+  Conjectures.RubelLightOpenCriterion.Extension
+  Conjectures.RubelLightOpenCriterion.Flat
+  Conjectures.RubelLightOpenCriterion.Harmonic
+  Conjectures.RubelLightOpenCriterion.HarmonicAnalytic
+  Conjectures.RubelLightOpenCriterion.Mapping
+  Conjectures.RubelLightOpenCriterion.Obstruction
+  Conjectures.RubelLightOpenCriterion.Weierstrass
+  Conjectures.RubelLightOpenCriterion
   Conjectures.KleeTricotFlats.Basic
   Conjectures.KleeTricotFlats.Products
   Conjectures.KleeTricotFlats.Smooth

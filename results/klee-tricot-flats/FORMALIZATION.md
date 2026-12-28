@@ -1,5 +1,7 @@
 # Lean formalization: flats in convex tilings
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3753) with Claude Opus 5.6.
+
 Every numbered result of the [written proof](PROOF.md) is proved in Lean 4, including the case of order one, which the written proof takes from the paper of Klee and Tricot. No published theorem is assumed.
 
 **Which statement this is.** The 1987 paper prints that each tile contains a flat of codimension at least $`s`$. That sentence is trivially true, because a point of a tile is such a flat (`printed_version_trivial`). The formalized conjecture is the "at most" version. Reading the printed inequality as a misprint is our inference, and we know of no published erratum.
