@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on degrees in intersecting families
+
+New Lean modules prove [the sharp bound for the (k+2)-nd largest degree of an intersecting family](results/intersecting-family-degree/FORMALIZATION.md) for all large ranks, and an absolute additive gap for all ranks. This answers a question of Huang and Rao.
+
 ## 28 December 2026 — Lean proof on stretched exponential frequencies
 
 New Lean modules prove [the Gaussian limit for cosine sums with stretched exponential frequencies](results/erdos-stretched-exponential-frequencies/FORMALIZATION.md), a problem of Erdős, for every base above one and every positive exponent.

@@ -5840,6 +5840,10 @@ The Lean module [`TreeAlphaFragileIndependenceDegeneracy.lean`](../lean/Conjectu
 
 The Lean module [`ErdosStretchedExponentialFrequencies.lean`](../lean/Conjectures/ErdosStretchedExponentialFrequencies.lean) proves the Gaussian limit for every base above one and every positive exponent, with the variance normalization. The stronger 1962 counting problem remains separate. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-stretched-exponential-frequencies/FORMALIZATION.md).
 
+## Huang–Rao on the largest degrees in intersecting families
+
+The Lean module [`IntersectingFamilyDegree.lean`](../lean/Conjectures/IntersectingFamilyDegree.lean) proves the bound for all large ranks and every ground set of at least 2k+2 points, its failure at 2k+1 points, and an absolute additive gap for all ranks. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/intersecting-family-degree/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite
