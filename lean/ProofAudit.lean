@@ -19358,7 +19358,21 @@ run_cmd do
     `PureOTypeFive.exists_type_five,
     `PureOTypeFive.exists_level,
     `PureOTypeFive.outsideIdeal_isLevelAlgebra,
-    `PureOTypeFive.fall_rise_bound]
+    `PureOTypeFive.fall_rise_bound,
+    `UnavoidableEquationsJSets.criterion,
+    `UnavoidableEquationsJSets.criterion_zero,
+    `UnavoidableEquationsJSets.criterion_isJSet,
+    `UnavoidableEquationsJSets.criterion_isPPRich,
+    `UnavoidableEquationsJSets.criterion_isPPRichZero,
+    `UnavoidableEquationsJSets.criterion_system,
+    `UnavoidableEquationsJSets.criterion_shiftZero,
+    `UnavoidableEquationsJSets.exists_avoiding,
+    `UnavoidableEquationsJSets.curve_powEq_iff,
+    `UnavoidableEquationsJSets.exists_isUd_not_isJd_succ,
+    `UnavoidableEquationsJSets.questions_20_21,
+    `UnavoidableEquationsJSets.question_22,
+    `UnavoidableEquationsJSets.olderSet_long_progressions,
+    `UnavoidableEquationsJSets.not_isPPRich_olderSet]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

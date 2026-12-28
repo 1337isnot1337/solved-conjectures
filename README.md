@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 629 ranked results:** ✅ 375 verified · 🟡🟢 83 partial · ⬜ 171 none
+**Lean proofs of the 629 ranked results:** ✅ 376 verified · 🟡🟢 83 partial · ⬜ 170 none
 ## Results
 
 The table counts results. A single entry can address several questions or strengthen an earlier answer. The symbols describe Lean coverage of the listed result. See [proof credits](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/prior-art-audit-20261214/lean-credit.md) and [priority corrections](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/priority-20261228.md).
@@ -16,7 +16,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **1.** [Erdős–Graham’s proportional discrepancy question (Erdős 176)](results/erdos-176-proportional/) | ✅ | **26.** [Hàn–Rödl–Szabó density Folkman conjecture](results/bollobas-erdos-tuza-maximum-sets/) | ✅ |
 | **2.** [Unrestricted fast Johnson–Lindenstrauss embeddings](results/fast-johnson-lindenstrauss/) | ✅ | **27.** [Ruzsa’s exponent gap for higher sumsets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ruzsa-higher-sumsets/README.md) | ✅ |
 | **3.** [Ruzsa’s question on progressions in uniform sets](results/ruzsa-uniform-progressions/) | ✅ | **28.** [Bencs–Csikvári’s Tutte limit for regular graphs](results/random-cluster-regular/) | ✅ |
-| **4.** [Saxton–Yu’s permanent conjecture](results/saxton-yu/) | ✅ | **29.** [Unavoidable polynomial equations in J-sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unavoidable-equations-j-sets/README.md) | ⬜ |
+| **4.** [Saxton–Yu’s permanent conjecture](results/saxton-yu/) | ✅ | **29.** [Unavoidable polynomial equations in J-sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unavoidable-equations-j-sets/README.md) | ✅ |
 | **5.** [Expanding generators for arbitrary permutation groups](results/permutation-group-expanders/) | 🟡 | **30.** [Mohar–Wu’s fractional Erdős–Hajnal conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fractional-erdos-hajnal/README.md) | 🟡 |
 | **6.** [Kostrykin–Makarov–Motovilov subspace perturbation conjectures](results/kmm-subspace-perturbation/) | ✅ | **31.** [Erdős–Freud sumsets and quasi-Sidon sets](results/erdos-819-quasi-sidon/) | ✅ |
 | **7.** [Dong–Mani–Pham–Tidor’s odd-length conjecture](results/odd-linear-equations/) | ✅ | **32.** [Four strictly different conclusions of the central sets theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/central-sets-strict-hierarchy/README.md) | ✅ |

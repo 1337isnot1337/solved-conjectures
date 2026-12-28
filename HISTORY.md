@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on unavoidable equations in J-sets
+
+New Lean modules prove [the criterion for equations that are solvable in every J-set](results/unavoidable-equations-j-sets/FORMALIZATION.md), its polynomial versions and the examples that answer Questions 20, 21 and 22 of Goswami, Luperi Baglini and Patra.
+
 ## 28 December 2026 — Lean proof on pure O-sequences of type five
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize that [every pure O-sequence of type five in three variables is unimodal](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pure-o-type-five/FORMALIZATION.md). With non-unimodal level algebras of type five, this answers Question 9.1(b) of Boij, Migliore, Miró-Roig, Nagel and Zanello.

@@ -5808,6 +5808,10 @@ The Lean module [`HollebenSkeletonQuestions.lean`](https://github.com/1337isnot1
 
 The Lean module [`PureOTypeFive.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/PureOTypeFive.lean) proves that type five forces unimodality for pure O-sequences in three variables, but not for level algebras of codimension three over infinite fields. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pure-o-type-five/FORMALIZATION.md).
 
+## Unavoidable polynomial equations in J-sets
+
+The Lean module [`UnavoidableEquationsJSets.lean`](../lean/Conjectures/UnavoidableEquationsJSets.lean) proves the curve criterion and the examples that answer Questions 20, 21 and 22 of Goswami, Luperi Baglini and Patra. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/unavoidable-equations-j-sets/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite
