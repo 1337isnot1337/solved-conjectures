@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — A consecutive-width skew Schur interlacing counterexample
+
+For the shapes (2,2,1)/(1) and (3,3,2)/(2) over nine letters, both degree-15 Ehrhart numerators have real roots, and those roots fail to alternate. [Publication note](docs/research-results/skew-schur-width-interlacing/README.md).
+
 ## 28 December 2026 — Real-rooted parking excedances at half density
 
 For m cars and n spaces with m < n and n ≥ 2m−1, the strict preference excedance polynomial has m simple negative roots. The roots strictly interlace as the number of cars increases with the number of spaces fixed. [Publication note](docs/research-results/parking-half-density/README.md).

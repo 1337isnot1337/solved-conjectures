@@ -5932,3 +5932,12 @@ Read the [proof and review](../docs/research-results/parking-half-density/README
 ```sh
 python3 -I -B docs/research-results/parking-half-density/verify_half_density.py
 ```
+
+## A consecutive-width skew Schur interlacing counterexample
+
+Read the [proof and review](../docs/research-results/skew-schur-width-interlacing/README.md). From the repository root
+
+```sh
+python3 -B docs/research-results/skew-schur-width-interlacing/verify_width_interlacing_obstruction.py
+python3 -B docs/research-results/skew-schur-width-interlacing/verify_width_interlacing_roots.py
+```
