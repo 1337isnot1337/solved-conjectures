@@ -19510,7 +19510,15 @@ run_cmd do
     `SubmaximalMinorsGin.exists_isDiagonal,
     `SubmaximalMinorsGin.hasSLP_iff_of_yu,
     `SubmaximalMinorsGin.hasWLP_iff_of_yu,
-    `SubmaximalMinorsGin.hasSLP_maximal_of_yu]
+    `SubmaximalMinorsGin.hasSLP_maximal_of_yu,
+    `StabbingTrianglesFlats.exists_points,
+    `StabbingTrianglesFlats.admissible_le,
+    `StabbingTrianglesFlats.stabbingConstant_le,
+    `StabbingTrianglesFlats.isLUB_stabbingConstant,
+    `StabbingTrianglesFlats.isGreatest_admissible,
+    `StabbingTrianglesFlats.stabbingConstant_eq,
+    `StabbingTrianglesFlats.stabbingConstant_eq_of_admissible,
+    `StabbingTrianglesFlats.lowerBound_of_quadratic_error]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
