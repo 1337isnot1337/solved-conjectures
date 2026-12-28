@@ -394,6 +394,7 @@ STATUS_LABEL_SLUGS = {
     "Fremlin’s question on invariant measures of homogeneous compact spaces": "homogeneous-compact-two-invariant-measures",
     "Fremlin’s question on permutation-invariant lower densities": "permutation-invariant-lower-density",
     "Fremlin’s question on Hausdorff measures of the plane and the line": "hausdorff-measures-plane-line",
+    "Banakh–Protasov on cellular coarse structures": "cellular-coarse-structures",
     "Pommerenke’s questions on the discriminants of compact plane sets": "discriminants-and-capacity",
     "Shapiro’s question on the disc algebra and homeomorphisms of the circle": "disc-algebra-homeomorphisms",
     "An unbranched level curve of infinite length for a bounded analytic function": "unbranched-level-curve",

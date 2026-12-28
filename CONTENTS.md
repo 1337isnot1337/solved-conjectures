@@ -814,6 +814,12 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Soukup’s problems on common uncountably chromatic subgraphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/common-uncountable-chromatic-subgraphs/README.md) | Not always, in ZFC. There is a graph $`G`$ on $`\omega_1`$ such that $`G`$, its complement and their categorical product have chromatic number $`\omega_1`$, but every common subgraph of $`G`$ and its complement is countably chromatic. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/common-uncountable-chromatic-subgraphs/PROOF.md) · [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/common-uncountable-chromatic-subgraphs/REVIEW.md) |
 
+## Cellular coarse structures on the natural numbers
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Banakh–Protasov on cellular coarse structures](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cellular-coarse-structures/README.md) | [Problems 2.7 to 2.10](https://arxiv.org/pdf/2004.01979v5#page=6) of Banakh and Protasov. ZFC proves that there is an inseparated cellular finitary coarse structure on $`\omega`$, and that the least weight of an indiscrete cellular locally finite one is $`\mathfrak b`$. In the finitary case the least weight can be smaller than the continuum. ZFC does not prove that a large cellular locally finite coarse structure exists. The least weight in the finitary case is not determined. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cellular-coarse-structures/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cellular-coarse-structures/REVIEW.md) |
+
 ## Must some graph and its complement violate Hedetniemi’s equality on the first uncountable cardinal?
 
 | Result | Scope | Lean status | Evidence |
