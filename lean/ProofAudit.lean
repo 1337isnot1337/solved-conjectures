@@ -19296,7 +19296,20 @@ run_cmd do
     `CroftRotation.rotationProperty_closedBall,
     `CroftRotation.rotationProperty_ellipsoid,
     `CroftRotation.exists_rotationProperty,
-    `CroftRotation.RotationProperty.canRotate_of_isCompact]
+    `CroftRotation.RotationProperty.canRotate_of_isCompact,
+    `HollebenSkeletonQuestions.theorem_one,
+    `HollebenSkeletonQuestions.symbolicDefectPolynomial_of_isBipartite,
+    `HollebenSkeletonQuestions.question_8_1,
+    `HollebenSkeletonQuestions.theorem_two,
+    `HollebenSkeletonQuestions.theorem_two_uniform,
+    `HollebenSkeletonQuestions.twoTetrahedra_sphere,
+    `HollebenSkeletonQuestions.question_8_3,
+    `HollebenSkeletonQuestions.theorem_three,
+    `HollebenSkeletonQuestions.theorem_three_of_charP,
+    `HollebenSkeletonQuestions.question_8_4,
+    `HollebenSkeletonQuestions.symbolicPower_eq_iInf_associatedPrimes,
+    `HollebenSkeletonQuestions.sdefect_eq_ncard,
+    `HollebenSkeletonQuestions.sdefect_simplex]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

@@ -30,4 +30,4 @@ The complete arguments are in the [proof](https://github.com/1337isnot1337/solve
 
 ## Verification
 
-This is a written proof without Lean verification. A [program](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/holleben-skeleton-questions/check.py) tests the statements on random graphs and random quasi-forests, and computes the first symbolic defects of the sphere. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/holleben-skeleton-questions/AUDIT.md) records the sources, the search for earlier answers and the checks.
+**Lean status:** full. The three theorems are [formalized in Lean](FORMALIZATION.md). A [program](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/holleben-skeleton-questions/check.py) tests the statements on random graphs and random quasi-forests, and computes the first symbolic defects of the sphere. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/holleben-skeleton-questions/AUDIT.md) records the sources, the search for earlier answers and the checks.

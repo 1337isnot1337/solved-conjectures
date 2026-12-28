@@ -5788,6 +5788,10 @@ The Lean module [`BlowupThresholdAccumulationPoints.lean`](https://github.com/13
 
 The Lean module [`CroftRotation.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/CroftRotation.lean) proves the counterexample in every dimension from three on, and that hulls of compact families of balls centred on a line can always be rotated. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/croft-rotation/FORMALIZATION.md).
 
+## Holleben’s questions on skeleta of simplicial complexes
+
+The Lean module [`HollebenSkeletonQuestions.lean`](../lean/Conjectures/HollebenSkeletonQuestions.lean) proves the answers to Questions 8.1, 8.3 and 8.4 on symbolic defects and the strong Lefschetz property. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/holleben-skeleton-questions/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite
