@@ -1,5 +1,7 @@
 # Lean formalization of the weak Lefschetz property for grids
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3730) with Claude Opus 5.6.
+
 The Lean development proves every theorem of the [written proof](PROOF.md). It has no assumed results: the parts of Corollary 2 that the written proof cites from Favacchio and Migliore are proved here as well.
 
 [Main Lean source](../../lean/Conjectures/GridWeakLefschetz.lean) · [Definitions](../../lean/Conjectures/GridWeakLefschetz/Defs.lean)
