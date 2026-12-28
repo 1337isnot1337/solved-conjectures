@@ -124,11 +124,38 @@ jobs:
         if: ${{ !contains(steps.scope.outputs.skip, ',v3709,') }}
         run: |
           python3 -I -B docs/research-results/gao-gu-tail-obstruction/verify_tail.py
+      - name: Check morse-link-period-onset
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3710,') }}
+        run: |
+          python3 -B docs/research-results/morse-link-period-onset/verify_periods.py
+      - name: Check shentu-explicit-growth-bound
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3708,') }}
+        run: |
+          python3 -I -B docs/research-results/shentu-explicit-growth-bound/verify_seed.py
+      - name: Check set-partition-root-ranges
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3716,') }}
+        run: |
+          mkdir -p docs/research-results/set-partition-root-ranges/results
+          python3 -B docs/research-results/set-partition-root-ranges/verify_quadratic.py
+          python3 -B docs/research-results/set-partition-root-ranges/verify_cubic.py
+          python3 -B docs/research-results/set-partition-root-ranges/verify_interlacing_strip.py
+      - name: Check parking-half-density
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3714,') }}
+        run: |
+          python3 -I -B docs/research-results/parking-half-density/verify_half_density.py
+      - name: Check skew-schur-width-interlacing
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3715,') }}
+        run: |
+          python3 -B docs/research-results/skew-schur-width-interlacing/verify_width_interlacing_obstruction.py
+          python3 -B docs/research-results/skew-schur-width-interlacing/verify_width_interlacing_roots.py
       - name: Check Searles flips and comparison walls
         if: ${{ !contains(steps.scope.outputs.skip, ',v558,') }}
         run: |
           python3 -I -B results/searles-counterexample/verify.py
           python3 -I -B results/searles-counterexample/check_walls.py
+      - name: Check the even-dimensional Searles construction
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3705,') }}
+        run: python3 -I -B results/searles-counterexample/verify_even.py
       - name: Check trifference projections and the weighted polynomial transfer
         if: ${{ !contains(steps.scope.outputs.skip, ',v554,') }}
         run: |

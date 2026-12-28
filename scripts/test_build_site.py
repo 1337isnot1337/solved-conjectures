@@ -188,6 +188,7 @@ class StatusChecks(unittest.TestCase):
                 ('green-12-abelian-mobius-ladder', 'partial', 'DISTINCT.md'),
                 ('green-12-abelian-mobius-ladder', 'partial', 'MOMENT.md'),
                 ('moore-fixed-radius', 'full', 'diameter-three/SEQUENCES-AUDIT.md'),
+                ('searles-counterexample', 'full', 'EVEN.md'),
             ):
                 b.result_map[slug] = Result(slug, 'Example', 'Math', parent, 'Summary')
                 b.groups[slug] = []

@@ -1,4 +1,6 @@
-# Lean formalization: no compact perfect set has a differentiable map onto its square
+# Lean proof for nonempty compact perfect subsets of the line
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3729) with Claude Opus 5.6.
 
 The theorem of the [written proof](PROOF.md) is proved in Lean 4 with Mathlib in full, without assumed results. The proofs use only the axioms `propext`, `Classical.choice` and `Quot.sound`.
 

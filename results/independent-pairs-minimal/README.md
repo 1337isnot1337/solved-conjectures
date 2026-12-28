@@ -21,4 +21,8 @@ Let $`v(n)`$ be the exponent of 2 in the integer $`n`$. The sequence $`v(n)\bmod
 
 If all $`k`$ letters were independent along $`m`$ times, there would be $`k^m`$ patterns. There are at most $`km^2(k-1)^m`$, which is less when $`m`$ is large. On the other hand, the regular sequence can be changed at a single time without leaving the system, and this makes any $`k-1`$ of the points independent. Powers of 2 and odd periods do not interfere with each other, so the combined system is still minimal.
 
-The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/independent-pairs-minimal/PROOF.md) is complete and elementary. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/independent-pairs-minimal/REVIEW.md) describes two independent internal readings, and the [sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/independent-pairs-minimal/SOURCES.md) give the exact question and the literature search. This is a written proof without Lean verification. See [issue 3529](https://github.com/1337isnot1337/solved-conjectures/issues/3529).
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3727) with Claude Opus 5.6.
+
+**Lean status:** full. The theorem is [proved in Lean](FORMALIZATION.md).
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/independent-pairs-minimal/PROOF.md) is complete and elementary. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/independent-pairs-minimal/REVIEW.md) describes two independent internal readings, and the [sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/independent-pairs-minimal/SOURCES.md) give the exact question and the literature search. See also [issue 3529](https://github.com/1337isnot1337/solved-conjectures/issues/3529).

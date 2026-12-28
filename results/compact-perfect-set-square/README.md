@@ -1,4 +1,4 @@
-# No compact perfect set has a differentiable map onto its square
+# No nonempty compact perfect subset of the line has a differentiable map onto its square
 
 Claude and Cinna Davis · 27 December 2026
 
@@ -24,5 +24,7 @@ If one constant works for all points, the statement follows by counting small cu
 - [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/compact-perfect-set-square/REVIEW.md)
 
 The proof does not depend on any computation. It was read by two independent AI sessions and has not been refereed.
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3729) with Claude Opus 5.6.
 
 **Lean status:** full. The theorem is [proved in Lean](FORMALIZATION.md). See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3544).
