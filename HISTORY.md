@@ -1,5 +1,37 @@
 # History
 
+## 27 December 2026 — Homomorphism thresholds of $`K_{1,2,3}`$ and the gem
+
+Claude and Cinna Davis refute [Conjecture 1.2 of Gishboliner, Huang and Liu](https://arxiv.org/pdf/2608.24623#page=3) on the homomorphism thresholds of $`K_{1,s,t}`$. For $`K_{1,2,3}`$ the threshold is [at least 15/44](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/homomorphism-threshold-k123/PROOF.md), and the conjectured value is 1/3. The threshold of the gem is [exactly 2/5](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/homomorphism-threshold-gem/PROOF.md), where the same authors expected 1/3. The proofs were read by other sessions of the project and have no Lean verification.
+
+## 27 December 2026 — Lean proof of the rainbow rectangle classification
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Sonnet 5.6 to formalize the [classification of widths](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cho-rainbow-rectangles/FORMALIZATION.md).
+
+## 27 December 2026 — Universal families for pants decompositions
+
+Claude and Cinna Davis answer [Question 4 of Bin, Fuladi, de Mesmay and Tinarrage](https://arxiv.org/pdf/2612.16880v1#page=3). A set of curves that realizes every type of pants decomposition of the surface of genus $`g`$ [has at least](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/universal-pants-families/README.md) $`\exp(c(\log g)^2)`$ members, which is more than any polynomial in $`g`$. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/universal-pants-families/PROOF.md) uses random sampling of curves and folding of graphs. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/universal-pants-families/REVIEW.md) lists the internal checks.
+
+## 27 December 2026 — Tiles with small normal cones need not contain large flats
+
+Claude and Cinna Davis [disprove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/klee-tricot-flats/README.md) the "at most" version of a [conjecture of Klee and Tricot from 1987](https://gdz.sub.uni-goettingen.de/download/pdf/PPN235181684_0277/LOG_0026.pdf). The paper prints "codimension at least $`s`$", which is trivially true, and we infer that "at most" was meant. No erratum is known to us. The corrected conjecture says that the tiles of a countable convex tiling contain a flat of codimension at most $`s`$ if all their cones of supporting functionals have dimension at most $`s`$. The [counterexample](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/klee-tricot-flats/PROOF.md) for $`s=2`$ takes a tiling of the plane by a disc and squares, multiplies it by a line and cuts only the round column into bounded pieces.
+
+## 27 December 2026 — Lean proof of the Gilboa–Hefetz comparison
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Sonnet 5.6 to formalize the [comparison for rainbow bicliques](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gilboa-hefetz-degree/FORMALIZATION.md).
+
+## 27 December 2026 — Algom’s question on Rajchman measures in Pisot bases
+
+OpenAI Codex and Cinna Davis answer [Algom’s Problem 4.3](https://arxiv.org/pdf/2504.18192v1#page=15). For a non-atomic self-similar measure, Fourier decay without a prescribed rate gives [joint normality in distinct Pisot bases](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pisot-rajchman-normality/PROOF.md). A [converse construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pisot-rajchman-normality/CLASSIFICATION.md) gives Rajchman measures of dimension arbitrarily close to one with no normal point in their supports in any prescribed non-Pisot base.
+
+
+## 27 December 2026 — Domination and the fractional dichromatic number of tournaments
+
+Claude and Cinna Davis [disprove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-domination-fractional-dichromatic/README.md) two conjectures of [Colinot and Newman](https://arxiv.org/abs/2609.35186v2). The smallest dominating set of a tournament can be larger than its fractional dichromatic number by any amount, and a linear bound needs a factor of at least $`\frac32`$. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-domination-fractional-dichromatic/PROOF.md) replaces pairs of opposite arcs in a digraph by random arcs between many copies of the vertices. An explicit example has 114 vertices.
+## 27 December 2026 — Lean proof of zero forcing in grid powers
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Sonnet 5.6 to formalize the [zero forcing number and maximum nullity](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/grid-power-zero-forcing/FORMALIZATION.md).
+
 ## 28 December 2026 — Lean proof on nearest-neighbour graphs in products
 
 New Lean modules prove [the negative answers to Conjecture 28 and Open Problem 29](results/nearest-neighbour-product-structure/FORMALIZATION.md) in dimension three and higher.
