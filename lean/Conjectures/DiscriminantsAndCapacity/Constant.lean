@@ -161,7 +161,7 @@ lemma sum_third_second (n : ℕ) (hn : 1 ≤ n) (L : ℕ) :
   have hqn : q ≤ n * (1 - q) := by
     have h1 := Real.add_one_le_exp (1 / n : ℝ)
     have h2 : q * Real.exp (1 / n : ℝ) = 1 := by rw [hq, ← Real.exp_add]; simp
-    have h3 : q * (1 / n + 1) ≤ 1 := 
+    have h3 : q * (1 / n + 1) ≤ 1 :=
       (mul_le_mul_of_nonneg_left h1 hq0.le).trans_eq h2
     have h4 : q * (1 / n + 1) * n ≤ 1 * n := mul_le_mul_of_nonneg_right h3 hn'.le
     have h5 : q * (1 / n + 1) * n = q + q * n := by field_simp

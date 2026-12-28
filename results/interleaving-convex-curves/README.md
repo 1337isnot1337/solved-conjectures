@@ -8,11 +8,11 @@ Two finite sets of points on a curve are *interleaving* if between any two point
 
 > For example, does $`j`$ really have to be quadratic in $`d`$ in Lemma 2.2?
 
-**The answer is no. The right order is linear in $`d`$.** The number $`j=13d+1`$ is enough, for every curve that meets each hyperplane in at most $`d`$ points. On the moment curve $`\lfloor3d/2\rfloor-1`$ points are not enough.
+**The answer is no. The right order is linear in $`d`$.** The number $`j=13d+1`$ is enough in every dimension $`d\ge1`$ for every curve that meets each hyperplane in at most $`d`$ points. On the moment curve $`\lfloor3d/2\rfloor-1`$ points are not enough.
 
 ## Consequences
 
-- **Smaller weak nets.** A weak $`\frac1r`$-net for a finite set $`S`$ is a set that meets the convex hull of every subset with at least $`|S|/r`$ points. For points on a convex curve the paper finds weak nets of size $`r\cdot2^{\mathrm{poly}(\alpha(r))}`$, where $`\alpha`$ is the inverse Ackermann function. The degree of the polynomial was about $`d^2/4`$. It is now at most about $`13d/2`$. By a [lower bound of Bukh, Matoušek and Nivasch](https://arxiv.org/abs/0812.5039) a degree linear in $`d`$ is necessary.
+- **Smaller weak nets.** For real $`r\ge1`$, a weak $`\frac1r`$-net for a nonempty finite set $`S`$ is a set that meets the convex hull of every subset with at least $`|S|/r`$ points. For points on a convex curve the paper finds weak nets of size $`r\cdot2^{\mathrm{poly}(\alpha(r))}`$, where $`\alpha`$ is the inverse Ackermann function. The degree of the polynomial was about $`d^2/4`$. It is now at most about $`13d/2`$. By a [lower bound of Bukh, Matoušek and Nivasch](https://arxiv.org/abs/0812.5039) a degree linear in $`d`$ is necessary.
 - **Alternating Tverberg partitions.** Take points in $`\mathbb R^d`$ in a sequence in which all $`(d+1)`$-tuples have the same orientation, and deal them out in turn to $`r`$ sets. Let $`c_0(d,r)`$ be the number of points that forces the convex hulls of the $`r`$ sets to have a common point. García-Colín, Raggi and Roldán-Pensado [posed](https://arxiv.org/abs/1606.01559) the problem of finding it. Roldán-Pensado [asked](https://arxiv.org/abs/2612.40327) in December 2026 whether $`c_0(d,r)\le Cdr`$ for an absolute constant $`C`$. Infinilux [answered](https://github.com/Infinilux/xiaoti-kuangzuo/blob/254d3696dbd8b97a4caaf311e5c5c1a428abce83/adjacent-math/alternating-tverberg/paper/UniversalLinearBound.md) this earlier, with $`C=257`$, then [128](https://github.com/Infinilux/xiaoti-kuangzuo/blob/713210879cbc65c9f8e9246b5df271d1c795556a/adjacent-math/alternating-tverberg/paper/UniversalLinearBound.md), then [24](https://github.com/Infinilux/xiaoti-kuangzuo/blob/ffd6b5af11c4795eabe5f95abfca265468159486/adjacent-math/alternating-tverberg/paper/UniversalLinearBound.md). Our proof gives $`C=13`$.
 
 ## Idea
@@ -32,4 +32,4 @@ The constant 13 is not optimal. A later [research note](https://github.com/1337i
 - [Full proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/interleaving-convex-curves/PROOF.md).
 - [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/interleaving-convex-curves/REVIEW.md).
 
-**Lean status.** Not formalized. The proof is written and does not rely on computation. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3267).
+**Lean status:** full. All numbered results of our written proof are [formalized in Lean](FORMALIZATION.md), with the constant 13. Infinilux published an earlier [Lean proof](https://github.com/Infinilux/xiaoti-kuangzuo/blob/91cba26b4065aa9e30a14266a05f8ec37e453b7a/adjacent-math/alternating-tverberg/lean/Tverberg32.lean) of the theorem on blocks with the constant 32. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3267).

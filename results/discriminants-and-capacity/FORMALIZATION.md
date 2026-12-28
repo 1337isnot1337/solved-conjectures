@@ -1,10 +1,10 @@
 # Lean formalization of the bounds for discriminants and capacity
 
-The module proves the three theorems of the [written proof](PROOF.md) and the statements derived from them. No published theorem is assumed. All declarations are in the namespace `DiscriminantsAndCapacity`.
+Farzan Ahmed Hossain contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3791) with Claude Opus 5.6. It proves the three theorems of the [written proof](PROOF.md) by Claude and Cinna Davis and the consequences listed below. All declarations are in the namespace `DiscriminantsAndCapacity`.
 
 ## Definitions
 
-* `discriminant E n` is $`\Delta_n(E)`$, the supremum of $`\prod_{i\ne j}|w_i-w_j|`$ over all $`n`$-tuples of points of $`E`$. For a nonempty compact set the supremum is attained (`exists_pairProduct_eq`).
+* `discriminant E n` is $`\Delta_n(E)`$, the supremum of $`\prod_{i\ne j}|w_i-w_j|`$ over all $`n`$-tuples of points of $`E`$. For a nonempty compact set the supremum is attained (`exists_pairProduct_eq`). Repeated points give product zero. For $`E=\varnothing`$ and $`n\ge2`$ the real supremum of the empty set is zero.
 * `diameter E n` is $`d_n(E)=\Delta_n(E)^{1/(n(n-1))}`$.
 * `capacity E` is the infimum of $`d_n(E)`$ over $`n\ge2`$. For compact sets $`d_{n+1}(E)\le d_n(E)`$ for $`n\ge2`$, and $`d_n(E)`$ tends to this number (`diameter_succ_le`, `tendsto_diameter`), so it is the transfinite diameter.
 * `logCapacity E` is the capacity defined by the energy. It is the supremum of the numbers
@@ -13,7 +13,7 @@ The module proves the three theorems of the [written proof](PROOF.md) and the st
 \exp\iint\log|z-w|\,d\mu(z)\,d\mu(w)
 ```
 
-over the probability measures $`\mu`$ on $`E`$ with finite logarithmic energy, and $`0`$ if there are none. Finite energy means that the diagonal is a null set of $`\mu\times\mu`$ and the logarithm is integrable. The theorem `logCapacity_eq` says that both capacities agree for every compact set.
+over the probability measures $`\mu`$ on $`E`$ with finite logarithmic energy, and $`0`$ if there are none. Finite energy means that the diagonal is a null set of $`\mu\times\mu`$ and the logarithm is integrable. Since `Real.log 0 = 0` in Lean, integrability alone would allow atoms. The theorem `logCapacity_eq` proves that the two capacities agree for every compact set (Fekete and Szegő).
 
 ## Main theorems
 
@@ -33,8 +33,8 @@ theorem theorem_two {E : Set ℂ} (hE : IsCompact E) (hEc : IsConnected E) {n : 
 
 ## Further statements
 
-* `discriminant_closedBall` and `capacity_closedBall`: for a closed disc of radius $`r`$ we have $`\Delta_n=n^nr^{n(n-1)}`$ and $`\kappa=r`$, so Theorem 1 is sharp.
-* `exists_connected_large`: for every $`n\ge2`$ there is a connected compact set with $`\kappa=1`$ and $`\Delta_n\ge4^{n-1}n^n`$. The proof scales the star of all $`z`$ with $`z^n\in[0,4]`$ to capacity $`1`$.
+* `discriminant_closedBall` and `capacity_closedBall`: for a closed disc of radius $`r\ge0`$ and $`n\ge1`$ we have $`\Delta_n=n^nr^{n(n-1)}`$ and $`\kappa=r`$, so Theorem 1 is sharp.
+* `exists_connected_large`: for every $`n\ge2`$ there is a connected compact set with $`\kappa=1`$ and $`\Delta_n\ge4^{n-1}n^n`$. The proof uses Pommerenke’s examples. It scales the star of all $`z`$ with $`z^n\in[0,4]`$ to capacity $`1`$.
 * `constant_ge_four`: if Theorem 2 holds with a real number $`c`$ in place of $`16`$, then $`c\ge4`$.
 * `le_diameter_pow` and `diameter_pow_le`: for $`\kappa=1`$ we have $`d_n(E)^{n-1}\ge n`$ for compact sets and $`d_n(E)^{n-1}\le16n`$ for connected compact sets.
 * `maxDiameter_bounds`: $`4^{1/n}n^{1/(n-1)}\le D_n\le(16n)^{1/(n-1)}`$ for $`n\ge2`$. In Lean $`D_n`$ is the supremum of $`d_n(E)`$ over the connected compact sets with $`\kappa=1`$.
@@ -48,6 +48,8 @@ theorem theorem_two {E : Set ℂ} (hE : IsCompact E) (hEc : IsConnected E) {n : 
 * Grunsky's inequality is replaced by the area inequality for a single Faber polynomial. Hadamard's inequality uses only this case.
 
 ## Not covered
+
+Lean bounds the optimal constant between $`4`$ and $`16`$. The strict improvement on $`16`$ implicit in Section 3 of the written proof is outside the formalization.
 
 The written proof quotes some results of other authors as background: Pommerenke's bound with the logarithm, his 1965 error terms, and the work on the exact value of $`D_n`$ for small $`n`$ and on the extremal sets. These are not formalized, and neither is the existence of a set that attains $`D_n`$. None of them is used in the proofs. The remarks that the second printed inequality also follows from Pommerenke's bound and that Theorem 3 also follows from Siciak's formula are not formalized either.
 
