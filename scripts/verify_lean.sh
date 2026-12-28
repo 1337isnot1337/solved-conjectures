@@ -11112,6 +11112,14 @@ modules=(
   Conjectures.ZanelloLevelFirstHalf.Pairing
   Conjectures.ZanelloLevelFirstHalf.Quotient
   Conjectures.ZanelloLevelFirstHalf
+  Conjectures.UnavoidableEquationsJSets.Avoid
+  Conjectures.UnavoidableEquationsJSets.Basic
+  Conjectures.UnavoidableEquationsJSets.Build
+  Conjectures.UnavoidableEquationsJSets.Coloring
+  Conjectures.UnavoidableEquationsJSets.Defs
+  Conjectures.UnavoidableEquationsJSets.Gaps
+  Conjectures.UnavoidableEquationsJSets.Variety
+  Conjectures.UnavoidableEquationsJSets
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
