@@ -5225,6 +5225,10 @@ The Lean module [`HszShiftedSums.lean`](https://github.com/1337isnot1337/solved-
 
 The Lean module [`SqucoChromaticNumber.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/SqucoChromaticNumber.lean) proves the written theorems and is part of the `scripts/verify_lean.sh` package gate. Its finite checks for the sixteen small primes are kernel computations in a separate file and take a few minutes. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/squco-chromatic-number/FORMALIZATION.md).
 
+## Finch’s continuous convex maximization problem
+
+The Lean module [`FinchContinuousMaximum.lean`](../lean/Conjectures/FinchContinuousMaximum.lean) proves the bound 4, the counterexample to the proposed maximizer and the infinitely many integer coincidences. The exact supremum stays open. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/finch-continuous-maximum/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

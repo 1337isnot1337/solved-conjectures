@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 579 ranked results:** ✅ 283 verified · 🟡🟢 73 partial · ⬜ 223 none
+**Lean proofs of the 579 ranked results:** ✅ 284 verified · 🟡🟢 73 partial · ⬜ 222 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -143,7 +143,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **149.** [Erdős’s triangle degree-sum problem](results/erdos-1033-triangle-degree-sums/) | ⬜ | **414.** [Erdős’s reciprocal growth question for consecutive sums](results/erdos-consecutive-reciprocal-growth/) | ✅ |
 | **150.** [Erdős on cap discrepancy under a distance product bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-spherical-cap-discrepancy/README.md) | ⬜ | **415.** [Erdős–Weiss’s rearranged dot products](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-weiss-dot-product-rearrangements/README.md) | ✅ |
 | **151.** [Bienvenu–Girard–Lê’s typical order problem for translatable semigroups](results/grekos-group-orders/) | 🟡 | **416.** [Ćurgus–Mascioni’s Fréchet root-matching extremizer question](results/curgus-mascioni-frechet/) | ✅ |
-| **152.** [Plagne’s asymptotic typical order problem](results/grekos-order-growth/) | ✅ | **417.** [Finch’s continuous convex maximization problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/finch-continuous-maximum/README.md) | ⬜ |
+| **152.** [Plagne’s asymptotic typical order problem](results/grekos-order-growth/) | ✅ | **417.** [Finch’s continuous convex maximization problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/finch-continuous-maximum/README.md) | ✅ |
 | **153.** [De Bernardi–Russo–Somaglia on point-finite ball coverings of Hilbert spaces](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/point-finite-hilbert-balls/README.md) | ⬜ | **418.** [Jin–Nebel’s unimodality conjecture](results/jin-nebel-unimodality/) | ✅ |
 | **154.** [Hutchinson–Richter–Seymour’s uniform width question](results/hutchinson-richter-seymour/) | ✅ | **419.** [Heinig’s Andrásfai bipartification conjecture](results/heinig-andrasfai-bipartification/) | ✅ |
 | **155.** [Erdős–Faudree–Ordman’s clique-partition ratio](results/erdos-faudree-ordman-clique-ratio/) | ✅ | **420.** [Dougherty-Bliss–Galván–Polley–Shuster’s separable derangement conjecture](results/separable-derangements-limit/) | 🟡 |

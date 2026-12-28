@@ -18451,7 +18451,19 @@ run_cmd do
     `SqucoChromaticNumber.chromaticNumber_squco_not_bounded,
     `SqucoChromaticNumber.lemma_one,
     `SqucoChromaticNumber.lemma_four,
-    `SqucoChromaticNumber.inequality_one]
+    `SqucoChromaticNumber.inequality_one,
+    `FinchContinuousMaximum.integral_le_four,
+    `FinchContinuousMaximum.exists_improvement,
+    `FinchContinuousMaximum.finch_not_maximizer,
+    `FinchContinuousMaximum.finch_solution,
+    `FinchContinuousMaximum.finch_prescription,
+    `FinchContinuousMaximum.finch_pieces,
+    `FinchContinuousMaximum.contact_subgradient,
+    `FinchContinuousMaximum.finch_coincidence,
+    `FinchContinuousMaximum.finch_infinite_coincidences,
+    `FinchContinuousMaximum.finch_junctions,
+    `FinchContinuousMaximum.finch_eq_discrete_of_not_analyticAt,
+    `FinchContinuousMaximum.finch_at_245395]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

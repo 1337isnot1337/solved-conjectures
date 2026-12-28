@@ -10343,6 +10343,13 @@ modules=(
   Conjectures.KomornikFeng
   Conjectures.SqucoChromaticNumber.Tables
   Conjectures.SqucoChromaticNumber
+  Conjectures.FinchContinuousMaximum.Bound
+  Conjectures.FinchContinuousMaximum.Improvement
+  Conjectures.FinchContinuousMaximum.Recursion
+  Conjectures.FinchContinuousMaximum.Contact
+  Conjectures.FinchContinuousMaximum.Discrete
+  Conjectures.FinchContinuousMaximum.Analytic
+  Conjectures.FinchContinuousMaximum
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
