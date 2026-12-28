@@ -5743,3 +5743,11 @@ python3 -O analyst/certify_G3_D_full_iv.py --part all --workers 4
 ```
 
 For the optional floating-point comparison, run `python3 -O results/bardakov-kozlovskaya-even-coefficients/analyst/verify_G3_empirical_corners.py` from the repository root.
+
+## The sharp onset of Morse-link periodicity
+
+Read the [proof and review](../docs/research-results/morse-link-period-onset/README.md). From the repository root
+
+```sh
+python3 -B docs/research-results/morse-link-period-onset/verify_periods.py
+```

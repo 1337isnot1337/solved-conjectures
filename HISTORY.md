@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — The sharp onset of Morse-link periodicity
+
+The first periodic index modulo each power of three is determined exactly. For exponent r ≥ 3 it is max(1, ceil((r−4)/2)). [Publication note](docs/research-results/morse-link-period-onset/README.md).
+
 ## 28 December 2026 — Lean proof on eliminating cycles in the torus
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the logarithmic lower bound for vertex spines and the exact order](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-torus-spine/FORMALIZATION.md), with Alon’s upper bound for every side.
