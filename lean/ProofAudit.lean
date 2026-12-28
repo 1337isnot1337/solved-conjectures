@@ -18929,7 +18929,17 @@ run_cmd do
     `CircuitSystemsUniqueUnion.isCographic,
     `CircuitSystemsUniqueUnion.isCographic_delete_coloops,
     `CircuitSystemsUniqueUnion.question_7_6,
-    `CircuitSystemsUniqueUnion.not_injective_uniqueUnion_example]
+    `CircuitSystemsUniqueUnion.not_injective_uniqueUnion_example,
+    `ErdosAdjacentGcdPermutations.counterexamples,
+    `ErdosAdjacentGcdPermutations.exact_liminf,
+    `ErdosAdjacentGcdPermutations.eventually_gcd_gt,
+    `ErdosAdjacentGcdPermutations.not_forall_le_half,
+    `ErdosAdjacentGcdPermutations.gam_bounds,
+    `ErdosAdjacentGcdPermutations.finite_inequality,
+    `ErdosAdjacentGcdPermutations.L_le_upper,
+    `ErdosAdjacentGcdPermutations.finite_approximation,
+    `ErdosAdjacentGcdPermutations.realize_lists,
+    `ErdosAdjacentGcdPermutations.exists_L_eq_gam]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

@@ -10723,6 +10723,21 @@ modules=(
   Conjectures.ZakSelfEmbedding.Levels
   Conjectures.ZakSelfEmbedding
   Conjectures.CircuitSystemsUniqueUnion
+  Conjectures.ErdosAdjacentGcdPermutations.Attain
+  Conjectures.ErdosAdjacentGcdPermutations.Basic
+  Conjectures.ErdosAdjacentGcdPermutations.Density
+  Conjectures.ErdosAdjacentGcdPermutations.Examples
+  Conjectures.ErdosAdjacentGcdPermutations.Family
+  Conjectures.ErdosAdjacentGcdPermutations.Finite
+  Conjectures.ErdosAdjacentGcdPermutations.Glue
+  Conjectures.ErdosAdjacentGcdPermutations.Join
+  Conjectures.ErdosAdjacentGcdPermutations.ListIneq
+  Conjectures.ErdosAdjacentGcdPermutations.Lower
+  Conjectures.ErdosAdjacentGcdPermutations.Scale
+  Conjectures.ErdosAdjacentGcdPermutations.Upper
+  Conjectures.ErdosAdjacentGcdPermutations.UpperFinite
+  Conjectures.ErdosAdjacentGcdPermutations.Weights
+  Conjectures.ErdosAdjacentGcdPermutations
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
