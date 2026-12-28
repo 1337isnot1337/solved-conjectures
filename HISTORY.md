@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on weak diameter colorings
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the quadratic weak diameter bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/treewidth-weak-diameter/FORMALIZATION.md) for graphs of bounded treewidth, with the versions for dominated bags and weighted graphs.
+
 ## 28 December 2026 — Lean proof on the range of a positive operator
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the negative answer to Problem 375Z](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/positive-operator-range-not-order-closed/FORMALIZATION.md) for the regular open algebra of the line, with Fremlin’s definition of the function space.

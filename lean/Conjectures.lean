@@ -2754,3 +2754,4 @@ import Conjectures.AlonTorusSpine
 import Conjectures.OneCrossSetPairs
 import Conjectures.OptimalTreeDecompositions
 import Conjectures.PositiveOperatorRange
+import Conjectures.TreewidthWeakDiameter

@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 613 ranked results:** ✅ 302 verified · 🟡🟢 74 partial · ⬜ 237 none
+**Lean proofs of the 613 ranked results:** ✅ 303 verified · 🟡🟢 74 partial · ⬜ 236 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -129,7 +129,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **135.** [Huang–Liu on an interval of blowup thresholds](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/blowup-threshold-interval/README.md) | ⬜ | **417.** [Barrett–Evans–Hall–Kempton’s spectrally extreme graph conjecture](results/barrett-evans-hall-kempton-se/) | ✅ |
 | **136.** [Huang–Liu on accumulation points of blowup thresholds](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/blowup-threshold-accumulation-points/README.md) | ⬜ | **418.** [Barrett–Evans–Hall–Kempton’s dandelion conjecture and connected-complement minimum](results/barrett-evans-hall-kempton-dandelion/) | ✅ |
 | **137.** [Erdős–Szemerédi’s weak Δ-system question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-szemeredi-weak-delta-systems/README.md) | ✅ | **419.** [Steinerberger’s closed-geodesic compactness problem](results/steinerberger-closed-geodesic-compactness/) | ✅ |
-| **138.** [Pilipczuk on weak diameter colorings of bounded treewidth graphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/treewidth-weak-diameter/README.md) | ⬜ | **420.** [Mauldin’s circle subgroup problem](results/mauldin-circle-origami/) | ✅ |
+| **138.** [Pilipczuk on weak diameter colorings of bounded treewidth graphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/treewidth-weak-diameter/README.md) | ✅ | **420.** [Mauldin’s circle subgroup problem](results/mauldin-circle-origami/) | ✅ |
 | **139.** [Eriksson’s quantum Schrijver and Bethe conjectures](results/quantum-schrijver/) | 🟡 | **421.** [The Steiner triple system sail problem](results/steiner-triple-system-sail/) | ✅ |
 | **140.** [Eriksson’s dimension-free Bapat–Gurvits stability question](results/bapat-gurvits-stability/) | ✅ | **422.** [Simmons–Weiss’s Hausdorff-measure question](results/simmons-weiss-hausdorff/) | ⬜ |
 | **141.** [Gyárfás’s nearly bipartite graph conjecture](results/gyarfas-nearly-bipartite/) | ⬜ | **423.** [Karp–Vishnyakova–Zhang's gamma-quotient conjecture](results/kvz-gamma-quotient/) | ✅ |

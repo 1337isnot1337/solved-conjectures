@@ -18624,7 +18624,15 @@ run_cmd do
     `PositiveOperatorRange.range_ne_univ,
     `PositiveOperatorRange.gt_add,
     `PositiveOperatorRange.gt_smul,
-    `PositiveOperatorRange.regularOpenEquiv]
+    `PositiveOperatorRange.regularOpenEquiv,
+    `TreewidthWeakDiameter.two_coloring_of_treewidth_le,
+    `TreewidthWeakDiameter.two_coloring_of_dominated,
+    `TreewidthWeakDiameter.weighted_two_coloring,
+    `TreewidthWeakDiameter.two_coloring_of_treeDecomposition,
+    `TreewidthWeakDiameter.lower_bound,
+    `TreewidthWeakDiameter.optimalBound_bounds,
+    `TreewidthWeakDiameter.weighted_cover,
+    `TreewidthWeakDiameter.treewidth_le_iff]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
