@@ -1,5 +1,7 @@
 # Lean formalization of the torus spine theorem
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3674) with Claude Opus 5.6.
+
 Everything stated as a theorem in the [written proof](PROOF.md) is proved in Lean 4 with Mathlib: Theorem 1, Corollary 2 with both bounds, Proposition 3, and the negative answer to Alon's question. No published result is assumed. Alon's upper bound is proved in Lean too, for every side $`m\ge3`$, odd or even. The proofs use only the axioms `propext`, `Classical.choice` and `Quot.sound`.
 
 The main file is [AlonTorusSpine.lean](../../lean/Conjectures/AlonTorusSpine.lean). The definitions are in [Defs.lean](../../lean/Conjectures/AlonTorusSpine/Defs.lean).
