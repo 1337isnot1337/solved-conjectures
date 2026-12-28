@@ -22,4 +22,4 @@ A product of a bounded number of conjugates of finitely many elements can then r
 
 ## Verification
 
-This is a written proof, with no Lean formalization or external refereeing. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/just-infinite-dense-normal-subgroup/AUDIT.md) records the independent internal readings and the search for earlier work.
+**Lean status:** full. The theorem is [formalized in Lean](FORMALIZATION.md). There has been no external refereeing. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/just-infinite-dense-normal-subgroup/AUDIT.md) records the independent internal readings and the search for earlier work.
