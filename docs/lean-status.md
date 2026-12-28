@@ -164,6 +164,7 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 
 | Note | Status | Checked scope and remaining gap |
 | --- | --- | --- |
+| Aljohani–Bamberg–Cameron on forbidden single-point intersections | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-intersection-cocliques/FORMALIZATION.md) |
 | Kroó on homogeneous approximation without symmetry | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kroo-nonsymmetric-bodies/FORMALIZATION.md) |
 | Favacchio–Migliore on grids and the weak Lefschetz property | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/grid-weak-lefschetz/FORMALIZATION.md) |
 | Ciesielski–Jasinski on differentiable maps of a compact set onto its square | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/compact-perfect-set-square/FORMALIZATION.md) |

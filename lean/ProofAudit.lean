@@ -19060,7 +19060,14 @@ run_cmd do
     `ThinPartitionsOnOmega.exists_group_of_ch,
     `ThinPartitionsOnOmega.leastBad_le_reaping,
     `ThinPartitionsOnOmega.not_martin_leastBad,
-    `ThinPartitionsOnOmega.exists_edgeColouring]
+    `ThinPartitionsOnOmega.exists_edgeColouring,
+    `OneIntersectionCocliques.one_intersection_cocliques,
+    `OneIntersectionCocliques.aljohani_bamberg_cameron,
+    `OneIntersectionCocliques.two_le_card_inter,
+    `OneIntersectionCocliques.adjOp_eigenspace,
+    `OneIntersectionCocliques.seven_three_indepNum,
+    `OneIntersectionCocliques.isMaximumIndepSet_seven_three_iff,
+    `OneIntersectionCocliques.ncard_maximum_seven_three]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

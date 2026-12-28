@@ -10835,6 +10835,13 @@ modules=(
   Conjectures.ThinPartitionsOnOmega.Martin
   Conjectures.ThinPartitionsOnOmega.Thin
   Conjectures.ThinPartitionsOnOmega
+  Conjectures.OneIntersectionCocliques.Chain
+  Conjectures.OneIntersectionCocliques.Cube
+  Conjectures.OneIntersectionCocliques.Fano
+  Conjectures.OneIntersectionCocliques.Graph
+  Conjectures.OneIntersectionCocliques.Numbers
+  Conjectures.OneIntersectionCocliques.Scheme
+  Conjectures.OneIntersectionCocliques
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
