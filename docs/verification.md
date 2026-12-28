@@ -5792,6 +5792,10 @@ The Lean module [`CroftRotation.lean`](https://github.com/1337isnot1337/solved-c
 
 The Lean module [`GorensteinHilbertMinima.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/GorensteinHilbertMinima.lean) proves, over every field, the exact interval of values of a later entry in the first half when one earlier entry is given. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gorenstein-hilbert-minima/FORMALIZATION.md).
 
+## Hendrey–Wood on the size of H in planar product structure
+
+The Lean module [`ProductStructureSizeOfH.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/ProductStructureSizeOfH.lean) disproves Conjecture 27 of Hendrey and Wood, already for trees. Planar graphs are defined by rotation systems of genus zero. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/product-structure-size-of-h/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

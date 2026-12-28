@@ -19312,7 +19312,18 @@ run_cmd do
     `GorensteinHilbertMinima.example_ten,
     `GorensteinHilbertMinima.example_thirteen,
     `GorensteinHilbertMinima.example_twentythree,
-    `GorensteinHilbertMinima.IsStandardGorenstein.isGorensteinHilbert]
+    `GorensteinHilbertMinima.IsStandardGorenstein.isGorensteinHilbert,
+    `ProductStructureSizeOfH.exists_tree,
+    `ProductStructureSizeOfH.not_conjecture27,
+    `ProductStructureSizeOfH.not_conjecture27_trees,
+    `ProductStructureSizeOfH.exists_tree_of_edge_bound,
+    `ProductStructureSizeOfH.trivial_bound_not_tight,
+    `ProductStructureSizeOfH.InProduct.ppw_le,
+    `ProductStructureSizeOfH.IsPlanar.card_edges_le,
+    `ProductStructureSizeOfH.IsPlanar.card_edges_add_six_le,
+    `ProductStructureSizeOfH.isPlanar_of_isTree,
+    `ProductStructureSizeOfH.not_isPlanar_K5,
+    `ProductStructureSizeOfH.isPlanar_K4]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
