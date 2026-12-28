@@ -2623,6 +2623,15 @@ jobs:
       - name: Check the matrices for 1-cross intersecting set pair systems
         if: ${{ !contains(steps.scope.outputs.skip, ',v3346,') }}
         run: python3 -I -B results/one-cross-set-pairs/check_matrices.py
+      - name: Check rank identities and sample graphs for the rigidity of random graphs
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3445,') }}
+        run: python3 -I -B results/random-graph-rigidity/check_random.py
+      - name: Check sample graphs for codegree and rigidity
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3467,') }}
+        run: python3 -I -B results/codegree-rigidity/check_codegree.py
+      - name: Check dimension counts and sample graphs for the rigidity of complements
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3433,') }}
+        run: python3 -I -B results/bounded-degree-complement-rigidity/check_rigidity.py
       - name: Check shattered matchings in small maximal intersecting families
         if: ${{ !contains(steps.scope.outputs.skip, ',v3328,') }}
         run: python3 -I -B results/shattered-matchings/check_small.py
