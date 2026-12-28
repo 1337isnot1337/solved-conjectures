@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on sublinear rank with distinct labels
+
+Claude Opus 5.6 formalized [the negative answer](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-rank/FORMALIZATION.md) to Open Problem 16 of Balachandran, Mathew and Mishra, the criterion for how large the distinct integer labels must be, and the lower bound for at most a fixed number of values.
+
 ## 28 December 2026 — Lean proof on circuit systems of matroids
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [Conjectures 7.4 and 7.5 of Dochtermann, Huang, Mawhinney, Oh and Xu](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/circuit-systems-unique-union/FORMALIZATION.md) on circuit systems, and the description of these systems by a graph.

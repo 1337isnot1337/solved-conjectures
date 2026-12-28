@@ -18929,7 +18929,16 @@ run_cmd do
     `CircuitSystemsUniqueUnion.isCographic,
     `CircuitSystemsUniqueUnion.isCographic_delete_coloops,
     `CircuitSystemsUniqueUnion.question_7_6,
-    `CircuitSystemsUniqueUnion.not_injective_uniqueUnion_example]
+    `CircuitSystemsUniqueUnion.not_injective_uniqueUnion_example,
+    `TournamentRank.exists_rank_le,
+    `TournamentRank.no_linear_rank_bound,
+    `TournamentRank.minRankInt_isLittleO,
+    `TournamentRank.minRankInt_mem,
+    `TournamentRank.minRank_mem,
+    `TournamentRank.minRank_isLittleO_iff,
+    `TournamentRank.exists_rank_le_of_height,
+    `TournamentRank.card_le_of_labels_le,
+    `TournamentRank.card_le_mul_rank]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

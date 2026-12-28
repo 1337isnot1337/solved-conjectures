@@ -24,7 +24,7 @@ The exact order of growth of the unrestricted minimum remains open. The matrices
 
 ## Verification
 
-The proofs are written, with [internal mathematical reviews and hand checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-rank/REVIEW.md) and a [supplementary search record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-rank/PRIOR-ART.md). No part is Lean verified. The two finite checks illustrate the companion arguments. From the repository root, with Python 3 and NumPy 2.2.6 installed, run
+The proofs are written, with [internal mathematical reviews and hand checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-rank/REVIEW.md) and a [supplementary search record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-rank/PRIOR-ART.md). **Lean status:** full for the question. The counterexample with distinct integers, the height criterion and the lower bound for few values are [proved in Lean](FORMALIZATION.md). The sharpness of the few-value bound and the extension to linear functions are written proofs only. The two finite checks illustrate the companion arguments. From the repository root, with Python 3 and NumPy 2.2.6 installed, run
 
 ```sh
 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python3 -I -B results/tournament-rank/check_few_values.py
