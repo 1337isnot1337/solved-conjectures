@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on splitting rich sets
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize the [splitting theorems for combinatorially rich and PP-rich sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/splitting-rich-sets/FORMALIZATION.md). They answer Questions 3.3, 5.8 and 5.9 of Zhang.
+
 ## 28 December 2026 — Lean proof on infinite midpoint sets
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [Swanepoel’s Conjecture 1](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/infinite-midpoint-sets/FORMALIZATION.md) on infinite midpoint sets in every dimension from four.

@@ -19231,7 +19231,25 @@ run_cmd do
     `InfiniteMidpointSets.IsMSet.encard_le_two,
     `InfiniteMidpointSets.isMSet_real_pair,
     `InfiniteMidpointSets.hasPositivelyCurvedSphere_of_innerProductSpace,
-    `InfiniteMidpointSets.exists_smooth_strictConvex_not_positivelyCurved]
+    `InfiniteMidpointSets.exists_smooth_strictConvex_not_positivelyCurved,
+    `SplittingRichSets.cr_disjoint_families,
+    `SplittingRichSets.cr_almost_disjoint_families,
+    `SplittingRichSets.thickNumber_eq_mk,
+    `SplittingRichSets.thickNumber_lt_iff,
+    `SplittingRichSets.cr_max_eq_min,
+    `SplittingRichSets.cr_optimal_values,
+    `SplittingRichSets.cr_common_row_bounds,
+    `SplittingRichSets.cr_no_common_row_bound,
+    `SplittingRichSets.cr_partition,
+    `SplittingRichSets.cr_finite_case,
+    `SplittingRichSets.question_3_3_cancellative,
+    `SplittingRichSets.question_3_3_of_eq,
+    `SplittingRichSets.question_3_3_counterexample,
+    `SplittingRichSets.question_3_3_fails,
+    `SplittingRichSets.question_5_8,
+    `SplittingRichSets.question_5_9,
+    `SplittingRichSets.pprich_iff_exists_mem,
+    `SplittingRichSets.isDifferenceRing_pnat]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

@@ -5764,6 +5764,10 @@ The Lean module [`KleeTricotFlats.lean`](https://github.com/1337isnot1337/solved
 
 The Lean module [`InfiniteMidpointSets.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/InfiniteMidpointSets.lean) proves that a smooth and strictly convex normed space of any dimension from four can have an infinite midpoint set, and that such sets are finite if the unit sphere is positively curved. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/infinite-midpoint-sets/FORMALIZATION.md).
 
+## Splitting combinatorially rich and PP-rich sets
+
+The Lean module [`SplittingRichSets.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/SplittingRichSets.lean) proves the theorems on disjoint and almost disjoint families of combinatorially rich and PP-rich sets, which answer Questions 3.3, 5.8 and 5.9 of Zhang. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/splitting-rich-sets/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

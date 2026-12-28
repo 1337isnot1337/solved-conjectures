@@ -164,6 +164,7 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 
 | Note | Status | Checked scope and remaining gap |
 | --- | --- | --- |
+| Splitting combinatorially rich and PP-rich sets | Complete | Lean proves the [exact disjoint splitting bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/splitting-rich-sets/FORMALIZATION.md) for combinatorially rich sets and answers Zhang’s Questions 3.3, 5.8 and 5.9 in the stated semigroup settings. |
 | Swanepoel’s conjecture on infinite midpoint sets | Complete | Lean constructs [infinite M-sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/infinite-midpoint-sets/FORMALIZATION.md) in smooth strictly convex spaces of every dimension at least four and proves finiteness under positive curvature. The cited bounds in dimensions two and three remain outside this proof. |
 | Klee–Tricot’s conjecture on flats in convex tilings (“at most” version) | Complete | Lean classifies the inferred [“at most” version](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/klee-tricot-flats/FORMALIZATION.md) and proves the printed “at least” version using a single point. |
 | Rubel’s light open criterion for functions homeomorphic to harmonic functions | Complete | In every dimension at least three, a [smooth light open surjection](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-light-open-criterion/FORMALIZATION.md) disproves sufficiency. The proof leaves necessity for nonconstant functions unresolved. |

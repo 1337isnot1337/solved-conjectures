@@ -10974,6 +10974,13 @@ modules=(
   Conjectures.InfiniteMidpointSets.Points
   Conjectures.InfiniteMidpointSets.SmoothNorm
   Conjectures.InfiniteMidpointSets
+  Conjectures.SplittingRichSets.Families
+  Conjectures.SplittingRichSets.Finite
+  Conjectures.SplittingRichSets.Optimum
+  Conjectures.SplittingRichSets.Polynomial
+  Conjectures.SplittingRichSets.Rich
+  Conjectures.SplittingRichSets.Sharp
+  Conjectures.SplittingRichSets
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

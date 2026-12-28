@@ -2816,3 +2816,4 @@ import Conjectures.KrooRateSmoothBodies
 import Conjectures.RubelLightOpenCriterion
 import Conjectures.KleeTricotFlats
 import Conjectures.InfiniteMidpointSets
+import Conjectures.SplittingRichSets
