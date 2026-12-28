@@ -11079,6 +11079,14 @@ modules=(
   Conjectures.EssentialCrMatrixPreimages.Scalars
   Conjectures.EssentialCrMatrixPreimages.Sparse
   Conjectures.EssentialCrMatrixPreimages
+  Conjectures.HollebenSkeletonQuestions.Algebra
+  Conjectures.HollebenSkeletonQuestions.Defs
+  Conjectures.HollebenSkeletonQuestions.Graphs
+  Conjectures.HollebenSkeletonQuestions.Lefschetz
+  Conjectures.HollebenSkeletonQuestions.Sphere
+  Conjectures.HollebenSkeletonQuestions.Symbolic
+  Conjectures.HollebenSkeletonQuestions.Topology
+  Conjectures.HollebenSkeletonQuestions
   Conjectures.PureOTypeFive.Bound
   Conjectures.PureOTypeFive.Five
   Conjectures.PureOTypeFive.Kernels

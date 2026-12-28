@@ -1,5 +1,7 @@
 # Lean formalization
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3766) with Claude Opus 5.6.
+
 Both results of the [written proof](PROOF.md) are proved in Lean 4 without assumed theorems. The main file is [PureOTypeFive.lean](../../lean/Conjectures/PureOTypeFive.lean), with supporting files in [PureOTypeFive](../../lean/Conjectures/PureOTypeFive).
 
 ## Definitions
@@ -66,7 +68,9 @@ The written proof cites Weiss for the level algebras. The theorem `exists_level`
 
 The written page also mentions two results from other sources that its proofs do not need. These are not formalized here:
 
-* Types up to four force unimodality for all level algebras of codimension three, so that the largest type there is exactly four.
-* Some pure O-sequences of type thirteen in three variables are not unimodal, which gives the upper bound twelve.
+* [Types up to four](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-unimodality/PROOF.md) force unimodality for all level algebras of codimension three over an infinite field, so that the largest type there is exactly four.
+* Adrián Vázquez Velasco’s Kiwi collection gives non-unimodal pure O-sequences in three variables for every type from thirteen onward. This gives the upper bound twelve. The [audit](AUDIT.md) retains the original reference. GitHub returned 404 for the cited revision on 28 December 2026.
+
+Here is the type thirteen example from the archived text of *Positive density of nonunimodal pure O-sequences at fixed type*. Take the monomials with exponent triples $`(25i-1,172-25i,21)`$ and $`(21i-1,146-21i,47)`$ for $`1\le i\le6`$, together with $`(48,48,96)`$. All thirteen have degree 192. Counting distinct divisors in degrees 144 through 147 gives 7,057, 7,056, 7,056 and 7,057, so a fall precedes a rise.
 
 The theorems `exists_level`, `not_levelForces`, `question_9_1_b`, `question_9_1_b_initial` and `exists_greatest_levelForces` assume that the field is infinite, as the source paper does. `outsideIdeal_isLevelAlgebra` holds over every field. All theorems depend only on the axioms `propext`, `Classical.choice` and `Quot.sound`.

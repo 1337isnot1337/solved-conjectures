@@ -10,12 +10,12 @@ Take $`t`$ monomials of the same degree $`e`$ and count their divisors of each d
 
 ## Where the two classes part
 
-| Type in three variables | Pure O-sequences | All level algebras |
+| Type in three variables | Pure O-sequences | Level algebras over an infinite field |
 | --- | --- | --- |
 | 1 to 4 | unimodal | [unimodal](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-unimodality/README.md) |
 | 5 | **unimodal**, here | [not always](https://arxiv.org/pdf/0708.3354#page=152) |
 | 6 to 12 | open | not always |
-| 13 and more | [not always](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/bb866afeefe7afbbde7af0769469b76014a8c250/results/algebra-and-coding/s0527-random-pure-o-sequence-nonunimodality/boij-migliore-miro-roig-nagel-zanello-positive-density-nonunimodal-pure-o-sequences.md) | not always |
+| 13 and more | [not always](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pure-o-type-five/FORMALIZATION.md#not-covered) | not always |
 
 For level algebras the largest type is four. For pure O-sequences it is between five and twelve.
 
@@ -30,5 +30,7 @@ Suppose that the sequence falls and later rises from degree $`i`$ to degree $`i+
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pure-o-type-five/PROOF.md) uses the bound in step 1 from the [theorem on level algebras](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-unimodality/PROOF.md). The rest is elementary counting.
 
 ## Verification
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3766) with Claude Opus 5.6.
 
 **Lean status:** full. The theorem and its corollary are [formalized in Lean](FORMALIZATION.md). The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pure-o-type-five/AUDIT.md) records the readings, the search for earlier answers and an exact check of the counting steps on examples.

@@ -1,5 +1,13 @@
 # History
 
+## 28 December 2026 — Lean proof on pure O-sequences of type five
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize that [every pure O-sequence of type five in three variables is unimodal](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pure-o-type-five/FORMALIZATION.md). With non-unimodal level algebras of type five, this answers Question 9.1(b) of Boij, Migliore, Miró-Roig, Nagel and Zanello.
+
+## 28 December 2026 — Lean proof on Holleben's skeleton questions
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize the [answers to Questions 8.1, 8.3 and 8.4 of Holleben](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/holleben-skeleton-questions/FORMALIZATION.md) on skeleta of simplicial complexes.
+
 ## 28 December 2026 — Lean proof on matrices and essential combinatorial richness
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize the [criteria for matrices that preserve essential combinatorial richness](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/essential-cr-matrix-preimages/FORMALIZATION.md) and answer Question 1.9 of Debnath in the negative.
@@ -7,10 +15,6 @@
 ## 28 December 2026 — Lean proof on planar product structure
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3763) with Claude Opus 5.6. New Lean modules [disprove Conjecture 27 of Hendrey and Wood](results/product-structure-size-of-h/FORMALIZATION.md) on the size of the first factor in the Planar Graph Product Structure Theorem.
-
-## 28 December 2026 — Lean proof on pure O-sequences of type five
-
-New Lean modules prove that [every pure O-sequence of type five in three variables is unimodal](results/pure-o-type-five/FORMALIZATION.md). With non-unimodal level algebras of type five, this answers Question 9.1(b) of Boij, Migliore, Miró-Roig, Nagel and Zanello.
 
 ## 28 December 2026 — Lean proof on Gorenstein Hilbert functions
 
