@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on universal graphs for list colouring
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize that [the class of countable d-list-colourable graphs has a universal graph](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/list-colour-universal/FORMALIZATION.md) exactly for d at most 2. This answers a question of Huynh, Mohar, Šámal, Thomassen and Wood.
+
 ## 28 December 2026 — Lean proof on unavoidable equations in J-sets
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the criterion for equations that are solvable in every J-set](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unavoidable-equations-j-sets/FORMALIZATION.md), its polynomial versions and the examples that answer Questions 20, 21 and 22 of Goswami, Luperi Baglini and Patra.

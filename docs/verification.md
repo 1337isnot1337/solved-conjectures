@@ -5816,6 +5816,10 @@ The Lean module [`ZanelloLevelFirstHalf.lean`](https://github.com/1337isnot1337/
 
 The Lean module [`UnavoidableEquationsJSets.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/UnavoidableEquationsJSets.lean) proves the curve criterion and the examples that answer Questions 20, 21 and 22 of Goswami, Luperi Baglini and Patra. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unavoidable-equations-j-sets/FORMALIZATION.md).
 
+## Huynh and coauthors on universal graphs for list colouring
+
+The Lean module [`ListColourUniversal.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/ListColourUniversal.lean) proves that a universal graph exists exactly for lists of size at most 2. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/list-colour-universal/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

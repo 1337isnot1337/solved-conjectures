@@ -19381,7 +19381,15 @@ run_cmd do
     `UnavoidableEquationsJSets.questions_20_21,
     `UnavoidableEquationsJSets.question_22,
     `UnavoidableEquationsJSets.olderSet_long_progressions,
-    `UnavoidableEquationsJSets.not_isPPRich_olderSet]
+    `UnavoidableEquationsJSets.not_isPPRich_olderSet,
+    `ListColourUniversal.hasUniversalGraph_iff,
+    `ListColourUniversal.not_contains_bounded_degree,
+    `ListColourUniversal.exists_larger_lists,
+    `ListColourUniversal.exists_larger_lists_lt,
+    `ListColourUniversal.lt_of_contains_choosable,
+    `ListColourUniversal.exists_degenerate_larger_lists,
+    `ListColourUniversal.alon_choice_number,
+    `ListColourUniversal.IsUniversal.contains]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

@@ -10,7 +10,7 @@ The class of $`k`$-colourable graphs has a universal graph, and so does the clas
 
 **Answer.** There is one for $`d\le2`$, and there is none for any $`d\ge3`$.
 
-For $`d\ge3`$ there is no countable $`d`$-list-colourable graph that contains even all $`d`$-list-colourable graphs of maximum degree $`d+2`$.
+For $`d\ge3`$ there is no countable $`d`$-list-colourable graph that contains even all $`d`$-list-colourable graphs of maximum degree at most $`d+2`$.
 
 ## Idea
 
@@ -24,4 +24,6 @@ For $`d\ge3`$ there is no countable $`d`$-list-colourable graph that contains ev
 - [Full proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/list-colour-universal/PROOF.md).
 - [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/list-colour-universal/REVIEW.md).
 
-**Lean status.** Not formalized. The proof uses no computation. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3352).
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3771) with Claude Opus 5.6.
+
+**Lean status:** full. Lean proves the [classification, the bounded-degree obstruction and the existence of a host for larger lists](FORMALIZATION.md). For the same degeneracy bound $`D`$, the Lean construction uses $`(D+1)^2+D+1`$ colours. The written remark gets $`D+1`$ from a separate theorem. The proof uses no computation. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3352).
