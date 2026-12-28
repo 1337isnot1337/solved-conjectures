@@ -18914,7 +18914,14 @@ run_cmd do
     `HadamardGapDeficiency.characteristic_formula,
     `HadamardGapDeficiency.zeroCounting_formula,
     `HadamardGapDeficiency.tendsto_characteristic_iff,
-    `HadamardGapDeficiency.exists_example]
+    `HadamardGapDeficiency.exists_example,
+    `ConnectedEdgePartitions.exists_cubic_graph_without_partition,
+    `ConnectedEdgePartitions.conjecture_false,
+    `ConnectedEdgePartitions.conjecture_false_all,
+    `ConnectedEdgePartitions.exists_cubic_graph_without_exact_partition,
+    `ConnectedEdgePartitions.IsSPartition.exact,
+    `ConnectedEdgePartitions.Horton.no_hamiltonian,
+    `ConnectedEdgePartitions.five_exceptions]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

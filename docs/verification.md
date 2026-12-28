@@ -5578,6 +5578,10 @@ The Lean module [`KrooNonconvexPolytopes.lean`](https://github.com/1337isnot1337
 
 The Lean module [`HadamardGapDeficiency.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/HadamardGapDeficiency.lean) proves both theorems, with a bound for the proximity functions that depends only on the gap ratio. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hadamard-gap-deficiency/FORMALIZATION.md).
 
+## Jünger–Reinelt–Pulleyblank conjecture on connected edge partitions
+
+The Lean module [`ConnectedEdgePartitions.lean`](../lean/Conjectures/ConnectedEdgePartitions.lean) proves that for every s from 53868 on some 3-connected cubic graph with 267s edges cannot be divided into connected pieces with s edges. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/connected-edge-partitions/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

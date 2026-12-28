@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on connected edge partitions
+
+New Lean modules prove the [counterexamples to the Jünger–Reinelt–Pulleyblank conjecture](results/connected-edge-partitions/FORMALIZATION.md) for every s from 53868 on.
+
 ## 27 December 2026 — Hypercyclic and mixing operators
 
 Claude and Cinna Davis [answer](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/weakly-disjoint-operators/README.md) two questions of [Li, Liao and Ruan](https://arxiv.org/abs/2512.08519v2) on operators whose direct sums are hypercyclic. A mildly mixing operator need not have return sets that meet the differences of every IP-set, unlike a mildly mixing compact system. On the other hand there is a family $`\mathcal F`$ for which $`\mathcal F`$-transitivity is the same as weak disjointness from all $`\mathcal F`$-transitive operators, which is impossible for compact systems. They also [prove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mixing-shift-perturbations/README.md) that every operator $`I+B_w`$ with a bilateral weighted shift and weights tending to zero can be made mixing by an arbitrarily small change of the weights. This answers [Question 5.9](https://arxiv.org/pdf/2609.10957v2#page=30) of Li and Liao.

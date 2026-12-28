@@ -27,4 +27,4 @@ Together these conditions force a connected subgraph of $`B`$ in which all but a
 - [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/connected-edge-partitions/REVIEW.md).
 - [Check of the graphs and the arithmetic](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/connected-edge-partitions/check.py), Python standard library only.
 
-**Lean status.** Not formalized. The proof uses one computational or cited fact, that the Ellingham–Horton graph has no Hamiltonian cycle. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3561).
+**Lean status:** full. The theorem is [proved in Lean](FORMALIZATION.md), including the fact that the Ellingham–Horton graph has no Hamiltonian cycle. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3561).
