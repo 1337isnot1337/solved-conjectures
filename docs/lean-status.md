@@ -164,6 +164,7 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 
 | Note | Status | Checked scope and remaining gap |
 | --- | --- | --- |
+| Lane–Morrison on isolated edges in proper rainbow saturation | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/lane-morrison-isolated/FORMALIZATION.md) |
 | Li–Liao on mixing perturbations of the identity by weighted shifts | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mixing-shift-perturbations/FORMALIZATION.md) |
 | Li–Liao–Ruan on weakly disjoint operators | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/weakly-disjoint-operators/FORMALIZATION.md) |
 | Aljohani–Bamberg–Cameron on forbidden single-point intersections | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-intersection-cocliques/FORMALIZATION.md) |

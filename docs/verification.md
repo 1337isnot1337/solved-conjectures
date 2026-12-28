@@ -5712,6 +5712,10 @@ The Lean module [`WeaklyDisjointOperators.lean`](https://github.com/1337isnot133
 
 The Lean module [`MixingShiftPerturbations.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/MixingShiftPerturbations.lean) proves that the mixing operators are dense among the perturbations of the identity by bilateral weighted shifts with weights in c₀(ℤ). It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mixing-shift-perturbations/FORMALIZATION.md).
 
+## Lane–Morrison on isolated edges in proper rainbow saturation
+
+The Lean module [`LaneMorrisonIsolated.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/LaneMorrisonIsolated.lean) proves the negative answer to Question 5.7 of Lane and Morrison and the sharp extension theorem for proper rainbow saturation. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/lane-morrison-isolated/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

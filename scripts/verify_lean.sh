@@ -10855,6 +10855,19 @@ modules=(
   Conjectures.MixingShiftPerturbations.Dynamics
   Conjectures.MixingShiftPerturbations.Stage
   Conjectures.MixingShiftPerturbations
+  Conjectures.LaneMorrisonIsolated.AntiRamsey
+  Conjectures.LaneMorrisonIsolated.Coloring
+  Conjectures.LaneMorrisonIsolated.Conflict
+  Conjectures.LaneMorrisonIsolated.Defs
+  Conjectures.LaneMorrisonIsolated.Extension
+  Conjectures.LaneMorrisonIsolated.Forcing
+  Conjectures.LaneMorrisonIsolated.GreedyRun
+  Conjectures.LaneMorrisonIsolated.GreedyStep
+  Conjectures.LaneMorrisonIsolated.Local
+  Conjectures.LaneMorrisonIsolated.Process
+  Conjectures.LaneMorrisonIsolated.Repair
+  Conjectures.LaneMorrisonIsolated.Saturation
+  Conjectures.LaneMorrisonIsolated
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

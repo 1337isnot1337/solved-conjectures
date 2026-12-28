@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 629 ranked results:** ✅ 348 verified · 🟡🟢 77 partial · ⬜ 204 none
+**Lean proofs of the 629 ranked results:** ✅ 349 verified · 🟡🟢 77 partial · ⬜ 203 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -42,7 +42,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 
 | Problem | Lean verification status | Problem | Lean verification status |
 | :--- | :---: | :--- | :---: |
-| **51.** [Dvoretzky–Erdős on convergence of random power series](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-random-series-convergence/README.md) | ⬜ | **341.** [Lane–Morrison on isolated edges in proper rainbow saturation](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/lane-morrison-isolated/README.md) | ⬜ |
+| **51.** [Dvoretzky–Erdős on convergence of random power series](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-random-series-convergence/README.md) | ⬜ | **341.** [Lane–Morrison on isolated edges in proper rainbow saturation](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/lane-morrison-isolated/README.md) | ✅ |
 | **52.** [Realizable limit shapes in planar first-passage percolation](results/fpp-limit-shapes/) | ✅ | **342.** [Nguyen’s splitting question for induced paths](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/nguyen-splitting/README.md) | ✅ |
 | **53.** [Algom’s problem on the rate of equidistribution for self-similar measures](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/effective-self-similar-normality/README.md) | ⬜ | **343.** [Akbari–Ghandehari–Hadian–Mohammadian’s commuting-graph conjecture](results/akbari-ghandehari-hadian-mohammadian-commuting-graphs/) | ✅ |
 | **54.** [Bugeaud’s unequal approximation exponents on the middle-third Cantor set](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cantor-mahler-koksma/README.md) | ⬜ | **344.** [Faustini–Ferroni–Piazza’s simplex conjecture for augmented Chow polynomials](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/augmented-chow-simplex-minimum/README.md) | ⬜ |

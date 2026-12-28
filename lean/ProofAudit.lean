@@ -19092,7 +19092,18 @@ run_cmd do
     `MixingShiftPerturbations.isMixing_of_small_left_weights,
     `MixingShiftPerturbations.norm_lpShift_sub,
     `MixingShiftPerturbations.dense_isTopologicallyErgodic_lp,
-    `MixingShiftPerturbations.dense_isMildlyMixing_lp]
+    `MixingShiftPerturbations.dense_isMildlyMixing_lp,
+    `LaneMorrisonIsolated.lane_morrison_question_5_7,
+    `LaneMorrisonIsolated.isolated_edge,
+    `LaneMorrisonIsolated.exists_disjoint_edge,
+    `LaneMorrisonIsolated.satNumber_linear,
+    `LaneMorrisonIsolated.extension_theorem,
+    `LaneMorrisonIsolated.exists_coloring,
+    `LaneMorrisonIsolated.exists_clique_after_deletion,
+    `LaneMorrisonIsolated.forcingOrder_bounds,
+    `LaneMorrisonIsolated.matching_threshold,
+    `LaneMorrisonIsolated.not_forces_matching,
+    `LaneMorrisonIsolated.exists_not_forces_of_degree_le]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
