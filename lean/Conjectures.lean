@@ -2757,3 +2757,4 @@ import Conjectures.PositiveOperatorRange
 import Conjectures.TreewidthWeakDiameter
 import Conjectures.HarmonicOvershoots
 import Conjectures.NearestNeighbourProducts
+import Conjectures.YangKappaDepth

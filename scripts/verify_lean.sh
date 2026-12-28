@@ -10504,6 +10504,11 @@ modules=(
   Conjectures.NearestNeighbourProducts.Placement
   Conjectures.NearestNeighbourProducts.Positive
   Conjectures.NearestNeighbourProducts
+  Conjectures.YangKappaDepth.Basic
+  Conjectures.YangKappaDepth.Counterexample
+  Conjectures.YangKappaDepth.Estimates
+  Conjectures.YangKappaDepth.Literal
+  Conjectures.YangKappaDepth
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

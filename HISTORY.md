@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean disproof of Yang’s depth conjecture
+
+New Lean modules prove [that Yang’s Conjecture 5.1 is false](results/yang-kappa-depth/FORMALIZATION.md), with the sequence of depth 82 in the written proof. They also cover the printed form of the recurrence.
+
 ## 28 December 2026 — Lean proof on nearest-neighbour graphs in products
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the negative answers to Conjecture 28 and Open Problem 29](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/nearest-neighbour-product-structure/FORMALIZATION.md) in dimension three and higher.

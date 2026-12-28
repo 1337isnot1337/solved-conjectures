@@ -18654,7 +18654,14 @@ run_cmd do
     `NearestNeighbourProducts.conjecture28_iff,
     `NearestNeighbourProducts.not_openProblem29,
     `NearestNeighbourProducts.not_openProblem29_self,
-    `NearestNeighbourProducts.exists_nnGraph_not_isContained_general]
+    `NearestNeighbourProducts.exists_nnGraph_not_isContained_general,
+    `YangKappaDepth.kappa22_counterexample,
+    `YangKappaDepth.not_depthConjecture_kappa22,
+    `YangKappaDepth.not_yangConjecture,
+    `YangKappaDepth.greedy_not_maximal,
+    `YangKappaDepth.A_six,
+    `YangKappaDepth.literal_reading,
+    `YangKappaDepth.not_depthConjecture_literal]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
