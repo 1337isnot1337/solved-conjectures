@@ -33,4 +33,4 @@ The same paper asks in Question 7.2 whether every set of abelian $`p`$-groups ha
 - [Review, sources and search for earlier work](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/abelian-minimum-covers/REVIEW.md).
 - [Exact checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/abelian-minimum-covers/check_exact.py) of the groups of order 64, 128 and 256 and of the case $`m\ge6`$ up to $`m=30`$.
 
-**Lean status.** Not formalized. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3503).
+**Lean status:** full. Theorems 1, 2 and 3 and all answers above are [formalized in Lean](FORMALIZATION.md). The wider statement in the remark after Theorem 3, on abelian groups of rank at most 5, keeps the theorem of Konvisser and Jonah as a hypothesis. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3503).

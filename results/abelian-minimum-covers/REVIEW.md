@@ -27,7 +27,7 @@ An OpenAI Codex session that took no part in the work read the whole [proof page
 - Theorem 3, in particular the upper central series and the regular subgroup in Lemma 2 and the passage to the quotient in Lemma 3.
 - The wording of Questions 7.2 and 8.2, Corollary 7.6 and Problem 26 at the source.
 
-This is an internal mathematical review by an AI system. The proof has not been refereed or formalized.
+This is an internal mathematical review by an AI system. The proof has not been refereed. A [Lean formalization](FORMALIZATION.md) was added later.
 
 ## Computer checks
 

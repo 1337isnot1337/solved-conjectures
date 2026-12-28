@@ -19487,7 +19487,21 @@ run_cmd do
     `IntersectingFamilyDegree.three_le_of_absolute_constant,
     `IntersectingFamilyDegree.lt_nthDegree_iff,
     `IntersectingFamilyDegree.degree_gapFamily,
-    `IntersectingFamilyDegree.degree_gapFamily_center]
+    `IntersectingFamilyDegree.degree_gapFamily_center,
+    `AbelianMinimumCovers.theorem_one,
+    `AbelianMinimumCovers.isLeast_cover_two,
+    `AbelianMinimumCovers.theorem_two,
+    `AbelianMinimumCovers.hasAbelianMinimumCover_two_iff,
+    `AbelianMinimumCovers.no_smaller_nonabelian_two_iff,
+    `AbelianMinimumCovers.noSmallerNonabelian_of_lt_prime,
+    `AbelianMinimumCovers.noSmallerNonabelian_of_odd,
+    `AbelianMinimumCovers.exists_minimum_abelian_cover,
+    `AbelianMinimumCovers.abelian_minimum_is_minimum,
+    `AbelianMinimumCovers.isLeast_abelian_cover,
+    `AbelianMinimumCovers.abelianCover_unique,
+    `AbelianMinimumCovers.isLeast_cover_of_prime,
+    `AbelianMinimumCovers.exists_smaller_nonabelian,
+    `AbelianMinimumCovers.exists_minimum_abelian_cover_of_normalization]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

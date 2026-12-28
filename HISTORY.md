@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on groups containing all abelian groups of a given order
+
+New Lean modules answer [Cameron’s question](results/abelian-minimum-covers/FORMALIZATION.md) for all powers of two, for primes larger than the exponent, and for odd primes with exponent at most five.
+
 ## 28 December 2026 — Lean proof on dense normal subgroups of just infinite groups
 
 New Lean modules construct [a hereditarily just infinite profinite group with a proper dense normal subgroup](results/just-infinite-dense-normal-subgroup/FORMALIZATION.md) that is not virtually abelian. This answers a problem of Caprace and Monod.
