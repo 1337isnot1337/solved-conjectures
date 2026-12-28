@@ -2238,7 +2238,7 @@ Earlier sources established the exceptional orders. These companion theorems are
 
 | Problem | Result | Formalization | Evidence |
 | --- | --- | --- | --- |
-| [Bukh’s conjecture on quadratic growth for matrices with few distinct entries](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-primitive-relations/README.md) | A primitive linear relation on the allowed nonzero entries gives symmetric zero-diagonal matrices of every order $`n`$ and rank $`O_L(\sqrt n)`$, over every field. This excludes growth strictly between linear and quadratic. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-primitive-relations/PROOF.md) · [Review and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-primitive-relations/REVIEW.md) |
+| [Bukh’s conjecture on quadratic growth for matrices with few distinct entries](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-primitive-relations/README.md) | A primitive linear relation on the allowed nonzero entries gives symmetric zero-diagonal matrices of every order $`n`$ and rank $`O_L(\sqrt n)`$, over every field. This excludes growth strictly between linear and quadratic. | ✅ Complete | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-primitive-relations/PROOF.md) · [Review and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-primitive-relations/REVIEW.md) · [Lean scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-primitive-relations/FORMALIZATION.md) |
 
 ## Growth rate of 1-cross intersecting set pair systems
 

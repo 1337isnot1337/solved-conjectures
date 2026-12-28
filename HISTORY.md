@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on matrices with few distinct entries
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [Bukh’s conjecture on quadratic growth](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-primitive-relations/FORMALIZATION.md) from a primitive linear relation, over every field.
+
 ## 28 December 2026 — Lean proof on the rate of homogeneous approximation
 
 New Lean modules prove the [rate O(1/n) on smooth convex bodies](results/kroo-rate-smooth-bodies/FORMALIZATION.md) that Kroó asked for in Problem 2 of the 2023 survey.
