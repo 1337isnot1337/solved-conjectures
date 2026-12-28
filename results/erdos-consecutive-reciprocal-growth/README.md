@@ -1,5 +1,7 @@
 # Erdős’s reciprocal growth question for consecutive sums
 
+**Related work.** [DotCSV and OpenAI Codex](https://www.erdosproblemaday.com/submission/7beev2) reported on 17 December that a modification of the stages gives a larger lower bound, $`(\log x)\exp(-C\sqrt{\log\log x})`$. The density questions in [Erdős 839](https://www.erdosproblems.com/839) are separate.
+
 How large can the sum of reciprocals be if no term of an increasing sequence of positive integers is the sum of two or more consecutive earlier terms?
 
 **The order suggested by Erdős can be exceeded by an unbounded factor.** There is a single such sequence $A$ for which, at all sufficiently large real $x$,

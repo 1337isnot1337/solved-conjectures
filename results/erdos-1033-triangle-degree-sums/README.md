@@ -1,5 +1,7 @@
 # Erdős’s triangle degree-sum problem
 
+**Related work.** The candidate coefficient came from [Wouter CvB’s optimization](https://woutercvb.github.io/Erdos1033_smalloptimization.pdf) of the butterfly example. An [earlier lower estimate](https://github.com/ukniusanqian-alt/erdos1033-bounds/blob/e0942c817/k3/RESULTS.md) reached $`1.463875`$. The step here is the matching lower bound at the optimized coefficient, with bounded additive error in the extremal value.
+
 **How large a degree sum must appear on some triangle as soon as a graph has more than $`n^2/4`$ edges?** Write $`h(n)`$ for the best universal guarantee, counting degrees in the whole graph.
 
 **Theorem.** Let $`y=1.463877226961\ldots`$ be the [algebraic constant](optimization.md) from Wouter CvB’s optimized butterfly construction. For every $`n\ge3`$, $`h(n)\gt yn`$, and for all sufficiently large $`n`$, $`h(n)\le yn+300`$. Thus

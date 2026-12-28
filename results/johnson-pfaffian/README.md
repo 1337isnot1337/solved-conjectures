@@ -1,5 +1,7 @@
 # Johnson's conjecture
 
+**Related work.** The Omega Institute’s [December record](https://github.com/the-omega-institute/trureturing/issues/40358) and [Lean theorem](https://github.com/the-omega-institute/trureturing/blob/8ad6bb3e94bb5eb7db407d39bcaff411e14bf398/D5/S3/Combinatorics/PerfectMatchings/JohnsonMatchingBound.lean#L318-L328) cover the matching inequality of Conjecture 7.1. The November proof here also proves a circular interval-product theorem.
+
 **Lean status:** complete for the full conjecture and the circular interval-product theorem
 
 Proof of Conjecture 7.1 in William Johnson's *Pfaffian Positivity for Convex Kernels and Optimal Matching Bounds*, [arXiv:2610.24371v1](https://arxiv.org/abs/2610.24371v1). Three separate internal mathematical reviews passed. The current-source and seven-archive priority audit found no earlier complete resolution within its documented scope.

@@ -1,5 +1,7 @@
 # Erdős–Freud sumsets and quasi-Sidon sets
 
+**Related work.** For [819](https://www.erdosproblems.com/819), [Yu Leon Liu](https://leon2k2k2k.github.io/assets/pdf/erdos/erdos819.pdf) obtained a lower coefficient of about $`0.46895`$. The construction here attains $`1/2`$ in the limit. For [840](https://www.erdosproblems.com/840), [Jamar Johnson](https://doi.org/10.5281/zenodo.24760300) already had the upper inequality. The contribution here is the matching lower construction. The two numbers describe related results in one catalogue entry.
+
 The [sharp asymptotic results](sharp/README.md) concern finite sets. We count distinct integer sums of two elements, allowing repeated summands.
 
 **Lean verification.** [Erdős 819](../../lean/Conjectures/Erdos819Final.lean) and [Erdős 840 and Pikhurko’s Problem 11](../../lean/Conjectures/SumCurveMain.lean) are all checked. See the [scope, credit and checks](../../docs/verification/shared-lean-20261218.md#sumcurvemain).

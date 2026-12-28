@@ -1,5 +1,7 @@
 # Kostrykin–Makarov–Motovilov subspace perturbation conjectures
 
+**Related work.** The Open Problems in Numerical Linear Algebra catalogue records the project’s 12 December proposal and Ezzeri Esa’s 15 December Lean proofs for [the half-gap threshold](https://github.com/ajt60gaibb/OpenProblemsInNLA/tree/340d261da9607b99d0bdf60c9ffa1289cd3c5f52/eigenvalues-and-inverse-problems/SP-01) and [the off-diagonal threshold](https://github.com/ajt60gaibb/OpenProblemsInNLA/tree/340d261da9607b99d0bdf60c9ffa1289cd3c5f52/eigenvalues-and-inverse-problems/SP-02). Esa also gives a uniform angle bound in the off-diagonal case.
+
 **Both sharp thresholds, verified in Lean.** Let $`A`$ be self-adjoint,
 possibly unbounded, with spectrum split into two nonempty closed sets
 $`\sigma`$ and $`\Sigma`$ at distance $`d>0`$. Put $`P=E_A(\sigma)`$

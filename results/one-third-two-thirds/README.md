@@ -1,6 +1,8 @@
 # 1/3–2/3 conjecture
 
-**Status:** Partial result on an open problem.
+**Outside results.** [Steven Heilman’s submission](https://hexagonmath.org/2612.02085v2) reports a computer-assisted proof for all finite posets in the conjecture. It credits GPT Astra 6.3 and a strategy suggested by Swee Hong Chan. The bounded-incomparability results here are separate. We have not reproduced the outside computation.
+
+**Status:** Earlier partial result.
 
 **Lean status:** none.
 
