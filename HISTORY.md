@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on primitives of univalent functions
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the negative answer to Campbell’s question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/campbell-primitive-univalent/FORMALIZATION.md), also for functions without zeros and for the class $`S`$.
+
 ## 28 December 2026 — Lean proof on an interval of blowup thresholds
 
 New Lean modules prove [that every rational number in $`[\frac25,\frac12)`$ is a blowup threshold](results/blowup-threshold-interval/FORMALIZATION.md), which confirms Conjecture 4.8 of Huang and Liu.

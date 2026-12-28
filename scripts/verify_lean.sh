@@ -10434,6 +10434,7 @@ modules=(
   Conjectures.GriffithsRestrictedSums.Alternate
   Conjectures.GriffithsRestrictedSums.Compare
   Conjectures.GriffithsRestrictedSums
+  Conjectures.CampbellPrimitiveUnivalent
   Conjectures.BlowupThresholdInterval.Defs
   Conjectures.BlowupThresholdInterval.Embed
   Conjectures.BlowupThresholdInterval.Lower
