@@ -18548,7 +18548,18 @@ run_cmd do
     `PermutationInvariantLowerDensity.no_invariant_linearLifting,
     `PermutationInvariantLowerDensity.no_invariant_linearLifting_completion,
     `PermutationInvariantLowerDensity.exists_invariant_of_countablyGenerated,
-    `PermutationInvariantLowerDensity.exists_invariant_finite_support]
+    `PermutationInvariantLowerDensity.exists_invariant_finite_support,
+    `BeringerConjectureB.not_conjectureB,
+    `BeringerConjectureB.exists_counterexample,
+    `BeringerConjectureB.Subdigraph.exists_isKernel,
+    `BeringerConjectureB.exists_isFixedPoint_of_isSignedConjunctive,
+    `BeringerConjectureB.exists_isFixedPoint_of_finiteInformation,
+    `BeringerConjectureB.stronglyKernelPerfect_of_isSubdivision_zeng,
+    `BeringerConjectureB.not_safe_zeng,
+    `BeringerConjectureB.zeng_acyclic,
+    `BeringerConjectureB.Safe.stronglyKernelPerfect_of_isSubdivision,
+    `BeringerConjectureB.IsSubdivision.safe_iff,
+    `BeringerConjectureB.not_safe_of_isSubdivision]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

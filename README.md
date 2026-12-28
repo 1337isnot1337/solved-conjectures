@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 611 ranked results:** ✅ 295 verified · 🟡🟢 74 partial · ⬜ 242 none
+**Lean proofs of the 611 ranked results:** ✅ 296 verified · 🟡🟢 74 partial · ⬜ 241 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -111,7 +111,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **117.** [Erdős–Hajnal–Szemerédi independence-ratio problem](results/erdos-hajnal-szemeredi-independence/) | 🟡 | **398.** [Banakh on large coarse structures](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/large-coarse-structures/README.md) | ⬜ |
 | **118.** [Erdős–Révész on partial coverage and escape in transient dimensions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-partial-cube-profiles/README.md) | ⬜ | **399.** [Lambie-Hanson–Uhrik’s regressive Hajnal–Máté problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/regressive-hajnal-mate/README.md) | ⬜ |
 | **119.** [Ulam decompositions of triple systems](results/ulam-triple-decompositions/) | ✅ | **400.** [Volkmann’s small Davenport conjecture (independent disproofs)](results/extraspecial-davenport/) | 🟡 |
-| **120.** [Ulam decompositions of two odd-uniform hypergraphs](results/ulam-odd-decompositions/) | ✅ | **401.** [Beringer’s Conjecture B on subdivisions and paradoxical reference graphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/beringer-conjecture-b/README.md) | ⬜ |
+| **120.** [Ulam decompositions of two odd-uniform hypergraphs](results/ulam-odd-decompositions/) | ✅ | **401.** [Beringer’s Conjecture B on subdivisions and paradoxical reference graphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/beringer-conjecture-b/README.md) | ✅ |
 | **121.** [Chung–Erdős–Graham on common graph decompositions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/chung-erdos-graham-ulam-decompositions/README.md) | ⬜ | **402.** [Banakh–Protasov on thin subsets of groups of cardinality ℵ₁](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/thin-subsets-aleph-one/README.md) | ⬜ |
 | **122.** [Bukh’s algebraically independent distance conjecture](results/bukh-independent-distances/) | ✅ | **403.** [Keszegh–Pálvölgyi’s Property S conjecture](results/keszegh-palvolgyi-property-s/) | ✅ |
 | **123.** [Pach–Raz–Solymosi’s rigidity conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pach-raz-solymosi-rigidity/README.md) | ✅ | **404.** [Carlet’s linear structure question for APN maps](results/carlet-apn-linear-structures/) | ✅ |
