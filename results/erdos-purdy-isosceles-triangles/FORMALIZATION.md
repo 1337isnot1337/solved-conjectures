@@ -1,5 +1,7 @@
 # Lean formalization of the maximum number of isosceles triangles
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3742) with Claude Opus 5.6.
+
 The main module is [ErdosPurdyIsoscelesTriangles.lean](../../lean/Conjectures/ErdosPurdyIsoscelesTriangles.lean), with supporting modules in [ErdosPurdyIsoscelesTriangles](../../lean/Conjectures/ErdosPurdyIsoscelesTriangles). All names below are in the namespace `ErdosPurdyIsoscelesTriangles`. The formalization proves the theorems of the [three-dimensional proof](PROOF.md) and of the [companion for every fixed dimension at least three](DIMENSIONS.md). It assumes no published theorem, and the weighted graph inequality of Motzkin–Straus type is proved in the form needed.
 
 ## Definitions

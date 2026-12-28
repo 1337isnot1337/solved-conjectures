@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 629 ranked results:** ✅ 349 verified · 🟡🟢 77 partial · ⬜ 203 none
+**Lean proofs of the 629 ranked results:** ✅ 350 verified · 🟡🟢 78 partial · ⬜ 201 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -42,7 +42,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 
 | Problem | Lean verification status | Problem | Lean verification status |
 | :--- | :---: | :--- | :---: |
-| **51.** [Dvoretzky–Erdős on convergence of random power series](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-random-series-convergence/README.md) | ⬜ | **341.** [Lane–Morrison on isolated edges in proper rainbow saturation](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/lane-morrison-isolated/README.md) | ⬜ |
+| **51.** [Dvoretzky–Erdős on convergence of random power series](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-random-series-convergence/README.md) | ⬜ | **341.** [Lane–Morrison on isolated edges in proper rainbow saturation](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/lane-morrison-isolated/README.md) | ✅ |
 | **52.** [Realizable limit shapes in planar first-passage percolation](results/fpp-limit-shapes/) | ✅ | **342.** [Nguyen’s splitting question for induced paths](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/nguyen-splitting/README.md) | ✅ |
 | **53.** [Algom’s problem on the rate of equidistribution for self-similar measures](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/effective-self-similar-normality/README.md) | ⬜ | **343.** [Akbari–Ghandehari–Hadian–Mohammadian’s commuting-graph conjecture](results/akbari-ghandehari-hadian-mohammadian-commuting-graphs/) | ✅ |
 | **54.** [Bugeaud’s unequal approximation exponents on the middle-third Cantor set](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cantor-mahler-koksma/README.md) | ⬜ | **344.** [Faustini–Ferroni–Piazza’s simplex conjecture for augmented Chow polynomials](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/augmented-chow-simplex-minimum/README.md) | ⬜ |
@@ -200,7 +200,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **206.** [Ortel–Schneider on radial limits of power series with bounded coefficients](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/radial-limits-small-coefficients/README.md) | ✅ | **496.** [Erdős–Faudree–Gyárfás–Schelp girth-six question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-girth-six/README.md) | ⬜ |
 | **207.** [Erdős–Herzog–Piranian on exponents of univalent series](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-herzog-piranian-univalent-series/README.md) | ⬜ | **497.** [Horňák–Woźniak conjecture](results/hornak-wozniak/) | ✅ |
 | **208.** [Pommerenke’s questions on the discriminants of compact plane sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/discriminants-and-capacity/README.md) | ⬜ | **498.** [Alavi and coauthors on path irregular hosts](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-irregular-path-hosts/README.md) | ✅ |
-| **209.** [Shapiro’s question on the disc algebra and homeomorphisms of the circle](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/disc-algebra-homeomorphisms/README.md) | ⬜ | **499.** [Żak’s self-embedding conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-self-embedding/README.md) | ✅ |
+| **209.** [Shapiro’s question on the disc algebra and homeomorphisms of the circle](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/disc-algebra-homeomorphisms/README.md) | 🟡 | **499.** [Żak’s self-embedding conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-self-embedding/README.md) | ✅ |
 | **210.** [Duren’s Tauberian estimate for coefficients of univalent functions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/duren-tauberian-coefficients/README.md) | ⬜ | **500.** [Searles’ Fibonacci conjecture for comparative probability orders](results/searles-counterexample/) | ✅ |
 | **211.** [Paths of finite length to the boundary of a finely open set](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/finely-open-finite-paths/README.md) | ⬜ | **501.** [Dyer–Payne–Shalaby–Wicks’s Skolem pivot questions](results/rosa-skolem-pivots/) | 🟡 |
 | **212.** [Øksendal’s question on curves that end at a non-peak point](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-peak-points-finite-paths/README.md) | ⬜ | **502.** [Erdős–Purdy–Straus triangle area ratio](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-straus-areas/README.md) | ⬜ |

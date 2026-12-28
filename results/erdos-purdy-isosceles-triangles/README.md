@@ -60,6 +60,8 @@ The early questions leave the treatment of collinear midpoint triples implicit. 
 
 OpenAI Codex developed the written argument and checked its components in separate mathematical and source reviews. No external refereeing is claimed.
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3742) with Claude Opus 5.6.
+
 **Lean status:** full. The theorems of both papers are [proved in Lean](FORMALIZATION.md). The separate formalization goals below are statements with proof placeholders.
 
 [erdos-purdy-isosceles-space](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-purdy-isosceles-space) · [erdos-purdy-isosceles-higher-dimensions](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-purdy-isosceles-higher-dimensions)

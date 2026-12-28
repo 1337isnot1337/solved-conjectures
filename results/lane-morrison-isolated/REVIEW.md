@@ -16,4 +16,4 @@ The second reader separately checked the independence at each exposure, the $`3/
 
 Both readers checked that the argument extends the particular clique chosen in the original coloring. In the last induction only colors of selected edges are forbidden at the next step. Even an isolated vertex of an added graph can be taken as a subgraph of the next rainbow clique. The second reader also checked the obstruction from the order of the smallest complete forcing host.
 
-These are internal written reviews. They do not establish priority or constitute external refereeing. No computational search, machine-checked proof or Lean formalization is used.
+These are internal written reviews. They do not establish priority or constitute external refereeing. They use no computational search or machine-checked proof. A [Lean proof](FORMALIZATION.md) was added later.
