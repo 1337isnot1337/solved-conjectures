@@ -19103,7 +19103,18 @@ run_cmd do
     `LaneMorrisonIsolated.forcingOrder_bounds,
     `LaneMorrisonIsolated.matching_threshold,
     `LaneMorrisonIsolated.not_forces_matching,
-    `LaneMorrisonIsolated.exists_not_forces_of_degree_le]
+    `LaneMorrisonIsolated.exists_not_forces_of_degree_le,
+    `DiscAlgebraHomeomorphisms.theorem_one,
+    `DiscAlgebraHomeomorphisms.shapiro_conjecture_false,
+    `DiscAlgebraHomeomorphisms.not_shapiro_conjecture,
+    `DiscAlgebraHomeomorphisms.theorem_two_necessity,
+    `DiscAlgebraHomeomorphisms.theorem_two,
+    `DiscAlgebraHomeomorphisms.mem_of_factorisation,
+    `DiscAlgebraHomeomorphisms.const_mem,
+    `DiscAlgebraHomeomorphisms.exists_extension_notMem,
+    `DiscAlgebraHomeomorphisms.rudin_carleson,
+    `DiscAlgebraHomeomorphisms.fatou,
+    `DiscAlgebraHomeomorphisms.eq_zero_of_radial_zero]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

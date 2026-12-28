@@ -5716,6 +5716,10 @@ The Lean module [`MixingShiftPerturbations.lean`](https://github.com/1337isnot13
 
 The Lean module [`LaneMorrisonIsolated.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/LaneMorrisonIsolated.lean) proves the negative answer to Question 5.7 of Lane and Morrison and the sharp extension theorem for proper rainbow saturation. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/lane-morrison-isolated/FORMALIZATION.md).
 
+## Shapiro’s question on the disc algebra and homeomorphisms of the circle
+
+The Lean module [`DiscAlgebraHomeomorphisms.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/DiscAlgebraHomeomorphisms.lean) disproves Shapiro’s conjecture in Problem 8.12. The sufficiency half of the characterisation assumes Stoïlow’s published factorisation theorem. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/disc-algebra-homeomorphisms/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

@@ -2804,3 +2804,4 @@ import Conjectures.RothbergerPropertySorgenfrey
 import Conjectures.WeaklyDisjointOperators
 import Conjectures.MixingShiftPerturbations
 import Conjectures.LaneMorrisonIsolated
+import Conjectures.DiscAlgebraHomeomorphisms
