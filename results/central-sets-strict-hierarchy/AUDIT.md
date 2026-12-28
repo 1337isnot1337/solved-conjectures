@@ -36,7 +36,7 @@ The first proof has SHA-256 `c7ed20a750a1bfcfe60c083b46229ed9057ecf80994f1b56f8e
 
 Another Claude reader independently checked the entire first proof, the three questions, and Theorems 1.4, 1.6 and 2.2 of De, Hindman and Strauss. This included the correction for signed columns, both label bounds, the simultaneous enumeration and both uses of divisibility.
 
-These internal mathematical readings on 27 December 2026 found no gap. There is no computer calculation in either proof. No external referee report or Lean verification is claimed.
+These internal mathematical readings on 27 December 2026 found no gap. There is no computer calculation in either proof. No external referee report is claimed. A [Lean proof](FORMALIZATION.md) was added later.
 
 ## Search for prior work
 

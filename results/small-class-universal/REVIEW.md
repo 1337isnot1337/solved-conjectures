@@ -23,7 +23,7 @@ The same session then read the remarks on several hosts and on Petrunin’s weak
 
 The authors also ran a [small numerical check](https://github.com/1337isnot1337/solved-conjectures/blob/b20b6a9608e2ffed2c9c6f21794c6dd80dc06610/research/small-class-universal/check.py) of the switching step in Lemma 3 and of the ball count for two radii. The proof does not depend on it.
 
-These are internal mathematical reviews by AI systems. The proof has not been refereed or formalized.
+These are internal mathematical reviews by AI systems. The proof has not been refereed. It was [formalized in Lean](FORMALIZATION.md) after these reviews.
 
 ## Earlier work
 

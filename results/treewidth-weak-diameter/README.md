@@ -12,7 +12,7 @@ Color the vertices of a graph with two colors, not necessarily properly. How clo
 f(k)\le4k^2+3k-2 .
 ```
 
-Triangulated grids give $`f(k)\ge k-2`$, so the growth is between linear and quadratic.
+The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/treewidth-weak-diameter/PROOF.md#L166) uses a triangulated grid of side $`k-1`$ to give $`f(k)\ge k-2`$ for $`k\ge2`$. The [Lean proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/TreewidthWeakDiameter.lean#L1827-L1834) uses a grid of side $`k`$ and gives $`f(k)\ge k-1`$ for every $`k\ge1`$. The growth is between linear and quadratic.
 
 ## Idea
 
@@ -36,4 +36,6 @@ We do not know whether $`f(k)`$ is linear.
 - [Full proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/treewidth-weak-diameter/PROOF.md). It uses no computation.
 - [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/treewidth-weak-diameter/REVIEW.md).
 
-**Lean status.** Not formalized. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3323).
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3680) with Claude Opus 5.6.
+
+**Lean status:** full. The three theorems and a lower bound of $`k-1`$ are [proved in Lean](FORMALIZATION.md). See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3323).
