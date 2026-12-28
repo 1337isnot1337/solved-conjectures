@@ -1,5 +1,7 @@
 # Lean formalization of the counterexample to the upper bound conjecture for Eulerian lattices
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3690) with Claude Opus 5.6.
+
 The Lean files prove Theorem 1, Theorem 2, Proposition 3 and Lemmas 4 to 8 of the written proof. No published theorem is assumed. Two intermediate steps use a different construction or constant, as described below.
 
 Sources: [main file](../../lean/Conjectures/EulerianLatticeUpperBound.lean) and its [submodules](../../lean/Conjectures/EulerianLatticeUpperBound). All names below are in the namespace `EulerianLatticeUpperBound`.

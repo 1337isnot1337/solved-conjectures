@@ -33,6 +33,8 @@ cd results/eulerian-lattice-upper-bound
 python3 -I -B check_lattice.py
 ```
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3690) with Claude Opus 5.6.
+
 **Lean status:** full. The theorems, the case $`d\le4`$ and the finite check of the complex are [proved in Lean](FORMALIZATION.md).
 
 Nothing here is externally refereed. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/eulerian-lattice-upper-bound/AUDIT.md) records the readings and the search for earlier work.
