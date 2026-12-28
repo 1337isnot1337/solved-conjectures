@@ -403,6 +403,7 @@ STATUS_LABEL_SLUGS = {
     "Banakh–Protasov on closeness and metrizability": "closeness-coarse-structures",
     "Banakh on large coarse structures": "large-coarse-structures",
     "Unique unions in circuit systems of matroids": "circuit-systems-unique-union",
+    "Favacchio–Migliore on grids and the weak Lefschetz property": "grid-weak-lefschetz",
     "Pommerenke’s questions on the discriminants of compact plane sets": "discriminants-and-capacity",
     "Shapiro’s question on the disc algebra and homeomorphisms of the circle": "disc-algebra-homeomorphisms",
     "An unbranched level curve of infinite length for a bounded analytic function": "unbranched-level-curve",
