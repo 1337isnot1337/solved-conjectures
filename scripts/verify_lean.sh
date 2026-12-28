@@ -10966,6 +10966,10 @@ modules=(
   Conjectures.RubelLightOpenCriterion.Obstruction
   Conjectures.RubelLightOpenCriterion.Weierstrass
   Conjectures.RubelLightOpenCriterion
+  Conjectures.KleeTricotFlats.Basic
+  Conjectures.KleeTricotFlats.Products
+  Conjectures.KleeTricotFlats.Smooth
+  Conjectures.KleeTricotFlats
   Conjectures.InfiniteMidpointSets.Finite
   Conjectures.InfiniteMidpointSets.Points
   Conjectures.InfiniteMidpointSets.SmoothNorm

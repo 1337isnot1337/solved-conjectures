@@ -24,9 +24,9 @@ An OpenAI Codex session that took no part in the work read the [first complete v
 
 Three things were changed at its suggestion. The case $`s=1`$ now says why each boundary point has a supporting functional and why the tiles are plump. The correction of the printed inequality is called an inference. The paper is credited for filling the complement of a closed packing by cubes. A second reviewer, a separate Claude session, read Proposition 2, the preimages under $`\pi`$ and part (a) of the same version and also found no error. The [current text](https://github.com/1337isnot1337/solved-conjectures/blob/5ba752b6f1657acc3d5b3981de412842fb121847/research/klee-tricot-flats/PROOF.md) contains these changes. After that only the label of the conjecture and a note below it were changed, so that the "at most" reading is visible at the start.
 
-Part (a) for $`s=1`$ uses Corollary 3.2 of the paper, which we did not prove again.
+Part (a) for $`s=1`$ uses Corollary 3.2 of the paper, which we did not prove again. The later [Lean proof](FORMALIZATION.md) proves this case directly.
 
-These are internal mathematical reviews by AI systems. The proof has not been refereed or formalized.
+These are internal mathematical reviews by AI systems. The proof has not been refereed. A [Lean proof](FORMALIZATION.md) was added later.
 
 ## Earlier work
 

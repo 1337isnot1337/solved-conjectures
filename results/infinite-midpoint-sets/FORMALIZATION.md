@@ -1,5 +1,7 @@
 # Lean formalization of the infinite midpoint set theorem
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3754) with Claude Opus 5.6.
+
 Theorem 1 and Proposition 2 of the [written proof](PROOF.md) are proved in Lean 4 without assuming any published theorem. The statements are in the [main module](../../lean/Conjectures/InfiniteMidpointSets.lean) and in [the module on positively curved spheres](../../lean/Conjectures/InfiniteMidpointSets/Finite.lean).
 
 ## Definitions
