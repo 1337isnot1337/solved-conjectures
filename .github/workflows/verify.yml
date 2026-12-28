@@ -120,6 +120,10 @@ jobs:
       - name: Check BSC pair, shell and random walk bounds
         if: ${{ !contains(steps.scope.outputs.skip, ',v550,') }}
         run: python3 -I -B results/bsc-reliability/check.py
+      - name: Check shentu-explicit-growth-bound
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3708,') }}
+        run: |
+          python3 -I -B docs/research-results/shentu-explicit-growth-bound/verify_seed.py
       - name: Check Searles flips and comparison walls
         if: ${{ !contains(steps.scope.outputs.skip, ',v558,') }}
         run: |

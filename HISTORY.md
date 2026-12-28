@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — An explicit log-squared growth bound for Shentu’s subset counts
+
+The proof bounds the lower limit of log(a(n)) divided by (log n)² below by (log 2)/16 for OEIS A400093, and gives the adjacent ratio estimate used in the induction. [Publication note](docs/research-results/shentu-explicit-growth-bound/README.md).
+
 ## 28 December 2026 — Lean proof on eliminating cycles in the torus
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the logarithmic lower bound for vertex spines and the exact order](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-torus-spine/FORMALIZATION.md), with Alon’s upper bound for every side.

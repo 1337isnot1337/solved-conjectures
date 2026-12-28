@@ -5743,3 +5743,11 @@ python3 -O analyst/certify_G3_D_full_iv.py --part all --workers 4
 ```
 
 For the optional floating-point comparison, run `python3 -O results/bardakov-kozlovskaya-even-coefficients/analyst/verify_G3_empirical_corners.py` from the repository root.
+
+## An explicit log-squared growth bound for Shentu’s subset counts
+
+Read the [proof and review](../docs/research-results/shentu-explicit-growth-bound/README.md). From the repository root
+
+```sh
+python3 -I -B docs/research-results/shentu-explicit-growth-bound/verify_seed.py
+```
