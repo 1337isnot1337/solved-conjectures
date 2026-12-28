@@ -6,7 +6,7 @@ Brelot and Choquet proved in 1951 that the boundary points of an open set $`U\su
 
 Let $`n\ge2`$. The *fine topology* is the coarsest topology on $`\mathbb R^n`$ for which all superharmonic functions are continuous. Let $`V\subset\mathbb R^n`$ be finely open with a complement that is not polar, and let $`x\in V`$. The *Keldysh measure* $`\mu_x`$ is the measure obtained by sweeping the unit mass at $`x`$ onto $`\mathbb R^n\setminus V`$. In terms of a Brownian motion $`W`$ that starts at $`x`$, it is the law of $`W_T`$ on $`\{T\lt\infty\}`$, where $`T=\inf\{s\gt0:W_s\notin V\}`$. If $`V`$ is the fine interior of a compact set $`K`$, this is the usual Keldysh measure of $`K`$, because $`\mathbb R^n\setminus K`$ and its fine closure have the same swept measures. If $`V`$ is open, it is the harmonic measure.
 
-We say that $`y\notin V`$ is *accessible from $`x`$* if there is a continuous path $`\gamma:[0,1]\to\mathbb R^n`$ of finite length with $`\gamma(0)=x`$, $`\gamma(1)=y`$ and $`\gamma(s)\in V`$ for $`0\le s\lt1`$.
+We say that $`y\notin V`$ is *accessible* from $`x`$ if there is a continuous path $`\gamma:[0,1]\to\mathbb R^n`$ of finite length with $`\gamma(0)=x`$, $`\gamma(1)=y`$ and $`\gamma(s)\in V`$ for $`0\le s\lt1`$.
 
 **Theorem.** The set of all points that are not accessible from $`x`$ has outer measure $`0`$ for $`\mu_x`$. If $`V`$ lies in a ball of radius $`R`$, then there is a random path of this kind whose end has the law $`\mu_x`$ and whose length has a mean value of at most $`C_nR`$, where $`C_n`$ depends only on $`n`$.
 
