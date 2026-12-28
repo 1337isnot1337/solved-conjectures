@@ -32,4 +32,6 @@ In the grid example one can also choose $`B`$ so that the products $`ab`$ with $
 - [Review, sources and search for earlier work](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/inverse-cliques/REVIEW.md).
 - [Exact checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/inverse-cliques/check_exact.py) of the grids with $`n=4,6,8`$ and of the matrices over $`\mathbb F_4`$.
 
-**Lean status.** Not formalized. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3553).
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3705) with Claude Opus 5.6.
+
+**Lean status:** full. Both families of counterexamples are [proved in Lean](FORMALIZATION.md). See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3553).

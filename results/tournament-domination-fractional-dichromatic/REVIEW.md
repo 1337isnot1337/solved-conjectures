@@ -26,7 +26,7 @@ The text here differs from that version in six places. The line with authors and
 
 The program here also differs from the version the readers saw, blob `10c3e79952712edd1c438c956a817a98789af08c`. The construction and the search are the same. Every check now stops with an error on a wrong value, also under `python3 -O`, and eight controls with wrong data must be rejected. The readers did not see this change.
 
-There is no Lean proof and no external refereeing.
+There is no external refereeing. A [Lean proof](FORMALIZATION.md) was added later.
 
 ## Computation
 

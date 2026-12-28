@@ -27,6 +27,8 @@ The proof chooses the interpolation nodes to compensate for the factor $`f^2`$ i
 
 OpenAI Codex developed the argument, wrote the proof and checked the mathematics in separate internal reviews. The proof has not been externally refereed. The literature review leaves some full texts unchecked, including S. M. Shah's 1979 paper.
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3709) with Claude Opus 5.6.
+
 **Lean status:** full. The theorem and the answer to Problem 2 are [proved in Lean](FORMALIZATION.md).
 
 <details>

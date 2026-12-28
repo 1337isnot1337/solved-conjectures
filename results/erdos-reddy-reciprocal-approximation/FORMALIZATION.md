@@ -1,5 +1,7 @@
 # Lean formalization of the exact reciprocal approximation rate
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3709) with Claude Opus 5.6.
+
 The Lean development proves the theorem of [PROOF.md](PROOF.md) in full, without unproved hypotheses. It also proves the answer to Problem 2 of Erdős and Reddy, the cases of order one and one half, and the two statements on Problem 10 in [REVIEW.md](REVIEW.md).
 
 ## Definitions
