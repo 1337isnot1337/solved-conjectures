@@ -5616,6 +5616,10 @@ The Lean module [`HadamardGapDeficiency.lean`](https://github.com/1337isnot1337/
 
 The Lean module [`ZakSelfEmbedding.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/ZakSelfEmbedding.lean) proves the counterexamples and both classifications, with the finite search done in the Lean kernel. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-self-embedding/FORMALIZATION.md).
 
+## Aljohani–Bamberg–Cameron on forbidden single-point intersections
+
+The Lean module [`OneIntersectionCocliques.lean`](../lean/Conjectures/OneIntersectionCocliques.lean) proves that the largest families of k-subsets of a set of size k² − k + 1 with no intersection of size one are the 2-stars, for every k at least 4. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/one-intersection-cocliques/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

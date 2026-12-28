@@ -18922,7 +18922,14 @@ run_cmd do
     `ZakSelfEmbedding.selfPacks_of_card_le_ten,
     `ZakSelfEmbedding.isLeast_counterexample_order,
     `ZakSelfEmbedding.selfPacks_of_subcubic,
-    `ZakSelfEmbedding.selfPacks_iff_exists_hom]
+    `ZakSelfEmbedding.selfPacks_iff_exists_hom,
+    `OneIntersectionCocliques.one_intersection_cocliques,
+    `OneIntersectionCocliques.aljohani_bamberg_cameron,
+    `OneIntersectionCocliques.two_le_card_inter,
+    `OneIntersectionCocliques.adjOp_eigenspace,
+    `OneIntersectionCocliques.seven_three_indepNum,
+    `OneIntersectionCocliques.isMaximumIndepSet_seven_three_iff,
+    `OneIntersectionCocliques.ncard_maximum_seven_three]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

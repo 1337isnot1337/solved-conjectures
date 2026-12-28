@@ -23,4 +23,4 @@ The case $`n=q^2+q+1`$, $`k=q+1`$ is special, because the lines of a projective 
 - [Review, sources and search for earlier work](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-intersection-cocliques/REVIEW.md).
 - [Exact checks of the formulas and of the exceptional case](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-intersection-cocliques/check_exact.py).
 
-**Lean status.** Not formalized. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3250).
+**Lean status:** full. The theorem is [proved in Lean](FORMALIZATION.md), with the classification for $`k=3`$ and $`n=7`$. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3250).

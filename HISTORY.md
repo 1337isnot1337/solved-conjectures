@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on forbidden single-point intersections
+
+New Lean modules prove [Conjecture 6.1 of Aljohani, Bamberg and Cameron](results/one-intersection-cocliques/FORMALIZATION.md) for every k from 4 on.
+
 ## 27 December 2026 — Primitive groups that are not well-founded
 
 Claude and Cinna Davis answer [Question 1.13 of Reid](https://arxiv.org/pdf/2108.02952#page=7). A primitive closed permutation group with finite suborbits [need not be well-founded](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/primitive-group-not-well-founded/README.md), even if it is topologically simple and one-ended. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/primitive-group-not-well-founded/PROOF.md) uses a group acting on a square complex, with local actions from an affine plane and from small cancellation theory.
