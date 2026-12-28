@@ -120,6 +120,14 @@ jobs:
       - name: Check BSC pair, shell and random walk bounds
         if: ${{ !contains(steps.scope.outputs.skip, ',v550,') }}
         run: python3 -I -B results/bsc-reliability/check.py
+      - name: Check gao-gu-tail-obstruction
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3709,') }}
+        run: |
+          python3 -I -B docs/research-results/gao-gu-tail-obstruction/verify_tail.py
+      - name: Check morse-link-period-onset
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3710,') }}
+        run: |
+          python3 -B docs/research-results/morse-link-period-onset/verify_periods.py
       - name: Check shentu-explicit-growth-bound
         if: ${{ !contains(steps.scope.outputs.skip, ',v3708,') }}
         run: |
@@ -129,6 +137,9 @@ jobs:
         run: |
           python3 -I -B results/searles-counterexample/verify.py
           python3 -I -B results/searles-counterexample/check_walls.py
+      - name: Check the even-dimensional Searles construction
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3705,') }}
+        run: python3 -I -B results/searles-counterexample/verify_even.py
       - name: Check trifference projections and the weighted polynomial transfer
         if: ${{ !contains(steps.scope.outputs.skip, ',v554,') }}
         run: |

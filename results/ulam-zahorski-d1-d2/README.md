@@ -28,4 +28,6 @@ With the survey’s results this completes the table. $`C^2`$ is the best class 
 
 The proof does not depend on any computation. It was read by two independent AI sessions and has not been refereed.
 
-**Lean status.** Not formalized. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3545).
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3698) with Claude Opus 5.6.
+
+**Lean status:** full. The theorem and the answer to Problem 6.5 are [proved in Lean](FORMALIZATION.md). See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3545).

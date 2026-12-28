@@ -150,12 +150,10 @@ python3 -B docs/research-results/shentu-explicit-growth-bound/verify_seed.py
 ~~~
 
 The computation is confined to the base cases in sections 1 and 3.
-The induction and asymptotic argument are written proofs, open for review.
+The induction and the asymptotic argument are proved in writing.
 
 ## Contribution and review
 
 Adapted from [MathProofs](https://github.com/farilyaz/MathProofs/tree/07600ed6035d86ac04d043bdd81d83029eed8ea0/conjectures/subset-count-growth) by Farzeen Ilyas Zargar (@farilyaz) with AI assistance. See the [MIT license](LICENSE). The MathProofs proof was posted on December 15. A later Lean development proves superpolynomial growth and a sharper adjacent ratio. The explicit log-squared lower bound and the original argument are the focus here. [Later growth proof](https://github.com/the-omega-institute/trureturing/pull/46581) · [Sharp ratio](https://github.com/the-omega-institute/trureturing/pull/46587).
 
-## Review and attribution
-
-Farzeen Ilyas Zargar (@farilyaz) contributed this argument with AI assistance. The [research PR and maintainer review](https://github.com/1337isnot1337/solved-conjectures/pull/3008#issuecomment-8106280438) record the independent mathematical checks and reproduced computations. The [contributed files](https://github.com/1337isnot1337/solved-conjectures/pull/3008/files) identify the MathProofs source and MIT license. The MathProofs argument appeared on December 15. Later Lean work on superpolynomial growth and the sharper adjacent ratio keeps its separate attribution. The explicit asymptotic lower bound is the publication scope.
+The [maintainer’s review](https://github.com/1337isnot1337/solved-conjectures/pull/3008#issuecomment-8106280438) checks the induction, the completion argument and the finite seeds.
