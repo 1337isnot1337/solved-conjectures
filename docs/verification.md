@@ -5812,9 +5812,13 @@ The Lean module [`PureOTypeFive.lean`](https://github.com/1337isnot1337/solved-c
 
 The Lean module [`ZanelloLevelFirstHalf.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/ZanelloLevelFirstHalf.lean) proves that level Hilbert functions of codimension at most three are flawless with a differentiable first half, for every type and over every field. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-first-half/FORMALIZATION.md).
 
+## Unavoidable polynomial equations in J-sets
+
+The Lean module [`UnavoidableEquationsJSets.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/UnavoidableEquationsJSets.lean) proves the curve criterion and the examples that answer Questions 20, 21 and 22 of Goswami, Luperi Baglini and Patra. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unavoidable-equations-j-sets/FORMALIZATION.md).
+
 ## Huynh and coauthors on universal graphs for list colouring
 
-The Lean module [`ListColourUniversal.lean`](../lean/Conjectures/ListColourUniversal.lean) proves that a universal graph exists exactly for lists of size at most 2. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/list-colour-universal/FORMALIZATION.md).
+The Lean module [`ListColourUniversal.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/ListColourUniversal.lean) proves that a universal graph exists exactly for lists of size at most 2. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/list-colour-universal/FORMALIZATION.md).
 
 ## The separable derangement limit
 

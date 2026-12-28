@@ -1,5 +1,7 @@
 # Lean formalization of the universal graph theorem for list colouring
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3771) with Claude Opus 5.6.
+
 The main theorem of the written proof and the claims of its two remarks are proved in Lean, with no published theorem assumed as a hypothesis. The list size in the remark on larger lists differs, as explained below. The [main module](../../lean/Conjectures/ListColourUniversal.lean) contains the final statements.
 
 ## Statements
