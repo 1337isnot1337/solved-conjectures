@@ -15,3 +15,5 @@ Primary source: [Merlini–Sala–Sala, arXiv:1903.06233v2, Conclusion](https://
 ## External Lean proof of the mission goal
 
 [Unbounded quarter-power normalized tiny term](../../integrations/prove2me/missions/merlini-sala-sala/goal.lean) · [Lean proof](../../integrations/mission-proofs/unbounded_quarter_power_ratio.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6 and Claude Opus 5.5. This shows that the absolute value of the tiny Li term divided by $`n^{1/4}`$ is unbounded, which refutes the logarithmic and all-ε subpower growth conjecture. Exponents above $`1/4`$ and the authors’ weaker linear stability conjecture are not part of the statement. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).
+
+Prove2Me verified [@garyholm’s submission](https://prove2.me/submissions/23448c50-3cce-46d1-ad90-3748aa5728c2) on 27 December 2026. The submitter renamed only the final theorem from `Prove2MeLiTinyGrowth.unbounded_quarter_power_ratio` to `solution`.

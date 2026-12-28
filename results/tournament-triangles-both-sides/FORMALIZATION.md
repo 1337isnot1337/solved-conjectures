@@ -1,5 +1,7 @@
 # Lean formalization: cyclic triangles on both sides of a vertex
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3343) with Claude Sonnet 5.6.
+
 Source: [`TournamentTrianglesBothSides.lean`](../../lean/Conjectures/TournamentTrianglesBothSides.lean), namespace `TournamentTrianglesBothSides`. It formalizes [the written proof](PROOF.md): the theorem, Lemmas 1 to 3, property (R), (P1), (P2), the three classes (inside the proof of `three_classes`) and the eight-vertex example. The only axioms used are `propext`, `Classical.choice` and `Quot.sound`.
 
 ## Main statements

@@ -1,0 +1,43 @@
+{
+  "name": "A finite-window formula for the irrationality exponent of lacunary binary sums",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "number-theory"
+  ],
+  "goal": "Prove2MeLacunaryBinary.fixed_window",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeLacunaryBinary",
+      "title": "A finite-window formula for the irrationality exponent of lacunary binary sums — definitions",
+      "file": "Definitions/Def_Prove2MeLacunaryBinary.lean",
+      "natural_language_statement": "Good approximation uses infinitely many reduced fractions with positive denominator and error below q^(−t). The window takes positions in (m/H,Hm]. Choices encode the allowed signed shifts, bounded nonzero coefficients and leading-part test. Components split shifted positions at gaps greater than H. A score exceeds ym if both the cap Hm and every surviving initial position after m exceed ym.",
+      "source": "Bugeaud, Problem 10.40. First equality of equation (1) in the finite test. https://staff.dc.uba.ar/becher/aa/Bugeaud2012.pdf#page=238",
+      "tags": [
+        "number-theory",
+        "irrationality-exponent",
+        "lacunary-series"
+      ],
+      "readback_sha256": "695efe7c5b2236d5c17eb0e83d0e41d31af02999d936586567c29eecd9f18f46",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "definitions-readback.md"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeLacunaryBinary.fixed_window",
+      "title": "A finite-window formula for the irrationality exponent of lacunary binary sums",
+      "file": "missions/bugeaud-lacunary-irrationality/goal.lean",
+      "natural_language_statement": "For strictly increasing positive positions with limiting lower ratio greater than one, the irrationality exponent of the associated binary sum exceeds a given real a > 2 exactly when some fixed integer H ≥ 8 and real y > a give finite-test scores strictly larger than ym at arbitrarily large integer scales m.\n\n[Original source](https://staff.dc.uba.ar/becher/aa/Bugeaud2012.pdf#page=238) · [Published result](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/bugeaud-lacunary-irrationality/README.md) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/bugeaud-lacunary-irrationality/PROOF.md) · [Source and scope](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/bugeaud-lacunary-irrationality/REVIEW.md) · [Ratio examples](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/bugeaud-lacunary-irrationality/EXAMPLES.md) · [Source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/bugeaud-lacunary-irrationality/SOURCES.md)",
+      "source": "Bugeaud, Problem 10.40. First equality of equation (1) in the finite test. https://staff.dc.uba.ar/becher/aa/Bugeaud2012.pdf#page=238",
+      "tags": [
+        "number-theory",
+        "irrationality-exponent",
+        "lacunary-series"
+      ],
+      "readback_sha256": "484420bc62c44ead0301092a90441b717d1056eb29c1a0fab5c3cb5b5b806715",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "goal-readback.md"
+    }
+  ],
+  "description": "description.md"
+}

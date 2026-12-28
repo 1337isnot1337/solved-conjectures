@@ -32,4 +32,4 @@ The module is imported by `lean/Conjectures.lean` and registered in `lean/ProofA
 
 ## Related Lean
 
-Google DeepMind’s [formalization of arXiv:2609.27046](https://github.com/google-deepmind/formal-papers-2026/tree/f9d1bd914e884d4f49573abc7aa3f2ba82fec413/arxiv/2609.27046) defines switching and main eigenvalues, states the conjecture and proves asymptotic theorems of that paper. It does not contain the bound proved here, and nothing from it is used. The search for other Lean was limited.
+Google DeepMind’s [formalization of arXiv:2609.27046](https://github.com/google-deepmind/formal-papers-2026/tree/f9d1bd914e884d4f49573abc7aa3f2ba82fec413/arxiv/2609.27046) defines switching and main eigenvalues, states the conjecture and proves asymptotic theorems of that paper. It does not contain the bound proved here, and nothing from it is used. The [`tree-switching-zero` project by wispiANt](https://github.com/wispiANt/lean-proofs/tree/afef918cc1b99b5afaacbb2136f565436ee8ea82/tree-switching-zero) proves the full tree case in Lean. It is separate from the files here and we did not rebuild it. The search for other Lean was limited.
