@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on thin subsets of groups
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3716) with Claude Opus 5.6. New Lean modules give the negative answer to [Problem 6.10 of Banakh and Protasov](results/thin-subsets-aleph-one/FORMALIZATION.md) in ZFC, with one group for all values of n.
+
 ## 28 December 2026 — Lean proof on closeness and coarse structures
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3715) with Claude Opus 5.6. New Lean modules answer [Problems 2.11 and 2.14 of Banakh and Protasov](results/closeness-coarse-structures/FORMALIZATION.md) in ZFC. They also cover the related question of Protasov on cellular structures.

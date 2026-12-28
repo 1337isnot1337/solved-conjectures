@@ -18891,7 +18891,13 @@ run_cmd do
     `ClosenessCoarseStructures.isCellular_of_deltaEquiv,
     `ClosenessCoarseStructures.mk_smaller,
     `ClosenessCoarseStructures.mk_finitary_deltaEquiv_usual,
-    `ClosenessCoarseStructures.eq_of_deltaEquiv_of_isMetrizable]
+    `ClosenessCoarseStructures.eq_of_deltaEquiv_of_isMetrizable,
+    `ThinSubsetsAlephOne.thin_subsets_aleph_one,
+    `ThinSubsetsAlephOne.banakh_protasov_problem_6_10,
+    `ThinSubsetsAlephOne.isNThin_iff_coarse,
+    `ThinSubsetsAlephOne.isUnionOfThin_iff_partition,
+    `ThinSubsetsAlephOne.G_universal,
+    `ThinSubsetsAlephOne.britton]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
