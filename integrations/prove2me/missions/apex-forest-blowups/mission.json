@@ -1,0 +1,43 @@
+{
+  "name": "Square-root blowups of apex-forests for proper minor-closed classes",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "graph-theory"
+  ],
+  "goal": "Prove2MeApexForestBlowups.square_root_blowup",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeApexForestBlowups",
+      "title": "Square-root blowups of apex-forests for proper minor-closed classes — definitions",
+      "file": "Definitions/Def_Prove2MeApexForestBlowups.lean",
+      "natural_language_statement": "A clique minor consists of nonempty connected branch sets, pairwise disjoint with an edge between each two. Deleting some vertex of an apex-forest leaves an acyclic graph. Containment in a blowup is a map of vertices with bounded fiber sizes taking adjacent vertices to equal or adjacent images.",
+      "source": "Distel and coauthors, two questions on treewidth-two blowups and apex-forests. https://arxiv.org/pdf/2212.08739#page=14",
+      "tags": [
+        "graph-theory",
+        "graph-minors",
+        "blowups"
+      ],
+      "readback_sha256": "34085f00e2cc763f532d8cbf7318d4665e1b2108670790772b1bc28ee4377c92",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "definitions-readback.md"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeApexForestBlowups.square_root_blowup",
+      "title": "Square-root blowups of apex-forests for proper minor-closed classes",
+      "file": "missions/apex-forest-blowups/goal.lean",
+      "natural_language_statement": "For each fixed positive r there is C > 0 such that every n-vertex graph excluding the complete graph of order r as a minor is a subgraph of a blowup of an apex-forest in which each vertex is replaced by a clique of size at most C√n.\n\n[Original source](https://arxiv.org/pdf/2212.08739#page=14) · [Published result](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/apex-forest-blowups/README.md) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/apex-forest-blowups/PROOF.md) · [Source and scope](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/apex-forest-blowups/REVIEW.md)",
+      "source": "Distel and coauthors, two questions on treewidth-two blowups and apex-forests. https://arxiv.org/pdf/2212.08739#page=14",
+      "tags": [
+        "graph-theory",
+        "graph-minors",
+        "blowups"
+      ],
+      "readback_sha256": "129e94c484cef1c623c52a5c1625868a28cfbfc1e93edeab329025112cd197b7",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "goal-readback.md"
+    }
+  ],
+  "description": "description.md"
+}

@@ -2,6 +2,8 @@
 
 Claude and [Cinna Davis](https://itsdavis.com/), 27 December 2026 UTC.
 
+**Prior work.** This answer was not the first. Yiyuan Wang, Ao Xiao and Fangfang Zhou posted [*A Tauberian theorem for Taylor series with arbitrary boundary singular sets*](https://hexagonmath.org/abs/2612.08320v1) on 26 December 2026, one day before ours. They prove the same theorem, also with bounds that may depend on the point. Cite that paper for the result. This page keeps our later proof, which we found independently. It is unranked and is not counted as a new resolution. [Details](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ransford-singular-set/REVIEW.md#earlier-work)
+
 Let $`f(z)=\sum_{n\ge0}a_nz^n`$ have radius of convergence 1. A point of the unit circle $`\mathbb T`$ is singular if $`f`$ does not extend analytically across it. Let $`E`$ be the set of singular points.
 
 **Theorem.** If the partial sums $`\sum_{n=0}^Na_n\xi^n`$, $`N=0,1,2,\dots`$, are bounded for each $`\xi\in E`$, then $`a_n\to0`$, and the power series converges to $`f(\xi)`$ at every $`\xi\in\mathbb T\setminus E`$.
