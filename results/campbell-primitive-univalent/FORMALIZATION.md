@@ -1,5 +1,7 @@
 # Lean formalization of the answer to Campbell's question
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3668) with Claude Opus 5.6.
+
 The [written proof](PROOF.md) answers Problem 6.80 of Hayman and Lingham in the negative: the primitive of a univalent function in the unit disc need not be normal. The [Lean source](../../lean/Conjectures/CampbellPrimitiveUnivalent.lean) proves this theorem and the first two remarks, with no assumed results. All names below are in the namespace `CampbellPrimitiveUnivalent`.
 
 ## Definitions

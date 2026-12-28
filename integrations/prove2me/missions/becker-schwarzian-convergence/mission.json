@@ -1,0 +1,43 @@
+{
+  "name": "Schwarzian convergence without pre-Schwarzian convergence",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "analysis"
+  ],
+  "goal": "Prove2MeBeckerSchwarzian.two_distances",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeBeckerSchwarzian",
+      "title": "Schwarzian convergence without pre-Schwarzian convergence — definitions",
+      "file": "Definitions/Def_Prove2MeBeckerSchwarzian.lean",
+      "natural_language_statement": "Normalized maps are injective and holomorphic on |z| > 1 with f(z)−z converging at infinity. The pre-Schwarzian is f″/f′. The Schwarzian is its derivative minus half its square. The maps are 2/U and 2α/(exp(αU)−1) with U = log((z+1)/(z−1)) and α = 2πi/(n+2πi).",
+      "source": "Becker, Hayman–Lingham Problem 6.68. Main theorem and explicit sequence in Section 1 of the proof. https://arxiv.org/pdf/1809.07200",
+      "tags": [
+        "analysis",
+        "univalent-functions",
+        "schwarzian"
+      ],
+      "readback_sha256": "627d52360e791d6473826381cdf1953a086a7c8abf173b0cd563f72cc573e680",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "definitions-readback.md"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeBeckerSchwarzian.two_distances",
+      "title": "Schwarzian convergence without pre-Schwarzian convergence",
+      "file": "missions/becker-schwarzian-convergence/goal.lean",
+      "natural_language_statement": "There is an explicit sequence of normalized exterior univalent maps and a normalized univalent limit map with weighted Schwarzian distance at most 8π²/n² for n ≥ 1. The lower limit of the weighted pre-Schwarzian distances is at least 2/π.\n\n[Original source](https://arxiv.org/pdf/1809.07200) · [Published result](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/becker-schwarzian-convergence/README.md) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/becker-schwarzian-convergence/PROOF.md) · [Source and scope](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/becker-schwarzian-convergence/REVIEW.md)",
+      "source": "Becker, Hayman–Lingham Problem 6.68. Main theorem and explicit sequence in Section 1 of the proof. https://arxiv.org/pdf/1809.07200",
+      "tags": [
+        "analysis",
+        "univalent-functions",
+        "schwarzian"
+      ],
+      "readback_sha256": "9f620dbf6f8762c0168e050bc665c8461330543953cf39c62e053eb2b39072e4",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "goal-readback.md"
+    }
+  ],
+  "description": "description.md"
+}
