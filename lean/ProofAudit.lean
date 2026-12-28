@@ -19092,7 +19092,15 @@ run_cmd do
     `MixingShiftPerturbations.isMixing_of_small_left_weights,
     `MixingShiftPerturbations.norm_lpShift_sub,
     `MixingShiftPerturbations.dense_isTopologicallyErgodic_lp,
-    `MixingShiftPerturbations.dense_isMildlyMixing_lp]
+    `MixingShiftPerturbations.dense_isMildlyMixing_lp,
+    `BeckerSchwarzianConvergence.becker_counterexample,
+    `BeckerSchwarzianConvergence.becker_question_negative,
+    `BeckerSchwarzianConvergence.limitMap_image,
+    `BeckerSchwarzianConvergence.limitMap_no_quasiconformal_extension_plane,
+    `BeckerSchwarzianConvergence.limitMap_no_quasiconformal_extension_sphere,
+    `BeckerSchwarzianConvergence.limitMap_laurent_zero,
+    `BeckerSchwarzianConvergence.approximant_laurent_zero,
+    `BeckerSchwarzianConvergence.tendsto_weighted_preSchwarzian_testPoint]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

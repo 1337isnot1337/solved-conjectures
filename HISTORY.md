@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on Becker’s question
+
+New Lean modules prove the [negative answer to Problem 6.68](results/becker-schwarzian-convergence/FORMALIZATION.md) of Hayman and Lingham on the convergence of Schwarzian and pre-Schwarzian derivatives.
+
 ## 28 December 2026 — Lean proof on mixing perturbations of the identity
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3737) with Claude Opus 5.6. New Lean modules give the positive answer to [Question 5.9 of Li and Liao](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mixing-shift-perturbations/FORMALIZATION.md). For bilateral weights tending to zero at both ends, an arbitrarily small change of weights makes the identity plus the shift mixing on all the stated spaces at once.

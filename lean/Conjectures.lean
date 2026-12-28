@@ -2803,3 +2803,4 @@ import Conjectures.OneIntersectionCocliques
 import Conjectures.RothbergerPropertySorgenfrey
 import Conjectures.WeaklyDisjointOperators
 import Conjectures.MixingShiftPerturbations
+import Conjectures.BeckerSchwarzianConvergence
