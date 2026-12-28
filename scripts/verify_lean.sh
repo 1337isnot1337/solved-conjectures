@@ -10449,6 +10449,10 @@ modules=(
   Conjectures.JSetsPrescribedDifferences.Patterns
   Conjectures.JSetsPrescribedDifferences.Examples
   Conjectures.JSetsPrescribedDifferences
+  Conjectures.UlamZahorskiD1C2.Cantor
+  Conjectures.UlamZahorskiD1C2.Convex
+  Conjectures.UlamZahorskiD1C2.Whitney
+  Conjectures.UlamZahorskiD1C2
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

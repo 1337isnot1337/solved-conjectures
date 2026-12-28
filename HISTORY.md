@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof of the last Ulam–Zahorski case
+
+New Lean modules prove [the last case of the Ulam–Zahorski problem](results/ulam-zahorski-d1-d2/FORMALIZATION.md): every differentiable function agrees with a $`C^2`$ function on a non-empty perfect set. They include Whitney’s extension theorem for $`C^2`$ functions and compact subsets of the line.
+
 ## 28 December 2026 — Lean proof on prescribed differences of J-sets
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the realization theorems and the idempotent criterion](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/j-sets-prescribed-differences/FORMALIZATION.md), including a J-set that is not combinatorially rich.

@@ -5426,6 +5426,10 @@ The Lean module [`CentralSetsHierarchy.lean`](https://github.com/1337isnot1337/s
 
 The Lean module [`JSetsPrescribedDifferences.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/JSetsPrescribedDifferences.lean) proves the theorems of both written proofs, including partition regularity of J-sets and CR sets. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/j-sets-prescribed-differences/FORMALIZATION.md).
 
+## The last case of the Ulam–Zahorski interpolation problem
+
+The Lean module [`UlamZahorskiD1C2.lean`](../lean/Conjectures/UlamZahorskiD1C2.lean) proves that every differentiable function agrees with a C² function on a non-empty perfect set, and Whitney’s extension theorem for C² functions on the line. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/ulam-zahorski-d1-d2/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

@@ -18573,7 +18573,17 @@ run_cmd do
     `JSetsPrescribedDifferences.exists_isCR_no_translate,
     `JSetsPrescribedDifferences.isCSet_iff_pnat,
     `JSetsPrescribedDifferences.isEssentialCR_iff_pnat,
-    `JSetsPrescribedDifferences.exists_mul_isJSet_not_isCR]
+    `JSetsPrescribedDifferences.exists_mul_isJSet_not_isCR,
+    `UlamZahorskiD1C2.exists_contDiff_eqOn_perfect,
+    `UlamZahorskiD1C2.uz_D1_C2,
+    `UlamZahorskiD1C2.uz_D1_D2,
+    `UlamZahorskiD1C2.exists_twice_differentiable_uncountable,
+    `UlamZahorskiD1C2.whitney_extension,
+    `UlamZahorskiD1C2.exists_whitney_of_convexOn,
+    `UlamZahorskiD1C2.exists_contact,
+    `UlamZahorskiD1C2.exists_contact_pair,
+    `UlamZahorskiD1C2.exists_whitney_of_nowhere,
+    `UlamZahorskiD1C2.exists_contDiff_eqOn_perfect_second_deriv]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
