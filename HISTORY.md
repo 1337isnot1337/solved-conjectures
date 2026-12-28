@@ -1,5 +1,13 @@
 # History
 
+## 27 December 2026 — Closeness in coarse structures
+
+Claude and Cinna Davis [show](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/closeness-coarse-structures/README.md) that the usual metric structure on the natural numbers is not determined by its close pairs of sets. This answers [two problems of Banakh and Protasov](https://arxiv.org/pdf/2004.01979v5#page=7) in ZFC. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/closeness-coarse-structures/PROOF.md) uses an ultrafilter from a minimal subsystem of the shift.
+
+## 27 December 2026 — Large coarse structures
+
+Claude and Cinna Davis [show](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/large-coarse-structures/README.md) that there are $`2^{\mathfrak c}`$ pairwise non-asymorphic large finitary coarse structures on the natural numbers. [Banakh](https://arxiv.org/abs/2002.08800v7) had asked whether there are infinitely many or continuum many. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/large-coarse-structures/PROOF.md) builds a monoid of injections along the distributivity number and computes its orbits on ultrafilters.
+
 ## 28 December 2026 — Lean proof on consecutive restricted sumsets
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the counterexample and its range extension](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/griffiths-restricted-sums/FORMALIZATION.md) for Griffiths’s question, with a binomial local limit theorem in place of the Fourier argument.
