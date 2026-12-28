@@ -2817,3 +2817,4 @@ import Conjectures.RubelLightOpenCriterion
 import Conjectures.KleeTricotFlats
 import Conjectures.InfiniteMidpointSets
 import Conjectures.SplittingRichSets
+import Conjectures.RotundSmoothBallTilings

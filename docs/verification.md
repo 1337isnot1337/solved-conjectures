@@ -5768,6 +5768,10 @@ The Lean module [`InfiniteMidpointSets.lean`](https://github.com/1337isnot1337/s
 
 The Lean module [`SplittingRichSets.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/SplittingRichSets.lean) proves the theorems on disjoint and almost disjoint families of combinatorially rich and PP-rich sets, which answer Questions 3.3, 5.8 and 5.9 of Zhang. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/splitting-rich-sets/FORMALIZATION.md).
 
+## De Bernardi–Russo–Somaglia on tiling by rotund and smooth balls
+
+The Lean module [`RotundSmoothBallTilings.lean`](../lean/Conjectures/RotundSmoothBallTilings.lean) proves that every normed space embeds isometrically in one tiled by disjoint closed unit balls, with rotundity and smoothness kept. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/rotund-smooth-ball-tilings/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on tilings by rotund and smooth balls
+
+New Lean modules prove that [some rotund and smooth normed space is tiled by disjoint closed unit balls](results/rotund-smooth-ball-tilings/FORMALIZATION.md). This answers Problem 6.5 of De Bernardi, Russo and Somaglia for normed spaces.
+
 ## 28 December 2026 — Nine Lean proofs of mission statements
 
 [Jayden](https://github.com/Jaaaayden) used Claude Opus 5.6 to prove [nine statements](https://github.com/1337isnot1337/solved-conjectures/pull/3747) across seven result pages. Four ranked results gained partial Lean proofs. They concern random power series, contracted zeros of orthogonal polynomials, graphs of girth six and countable cliques. The [verification record](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/README.md#reproduce-the-checks) links the source and explains the checks.
