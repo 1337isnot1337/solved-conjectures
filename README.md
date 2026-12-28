@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 612 ranked results:** ✅ 297 verified · 🟡🟢 74 partial · ⬜ 241 none
+**Lean proofs of the 612 ranked results:** ✅ 298 verified · 🟡🟢 74 partial · ⬜ 240 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -218,7 +218,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **224.** [Becker’s question on Schwarzian and pre-Schwarzian convergence](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/becker-schwarzian-convergence/README.md) | ⬜ | **505.** [Welton–Khudairi–Tuite terminal-set conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/welton-khudairi-tuite-terminal-set/README.md) | ⬜ |
 | **225.** [Campbell’s question on primitives of univalent functions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/campbell-primitive-univalent/README.md) | ✅ | **506.** [Zero forcing in powers of grids](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/grid-power-zero-forcing/README.md) | ✅ |
 | **226.** [Kroó on the rate of homogeneous approximation on smooth convex bodies](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kroo-rate-smooth-bodies/README.md) | ⬜ | **507.** [Fractional general position conjecture for square grids](results/fractional-general-position-square-grids/) | ✅ |
-| **227.** [Kroó’s logarithmic lower bound for symmetric convex polytopes](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kroo-lower-bound-corners/README.md) | ⬜ | **508.** [Cioba–Savvas shutout number conjecture](results/cioba-savvas-shutout-number/) | ✅ |
+| **227.** [Kroó’s logarithmic lower bound for symmetric convex polytopes](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kroo-lower-bound-corners/README.md) | ✅ | **508.** [Cioba–Savvas shutout number conjecture](results/cioba-savvas-shutout-number/) | ✅ |
 | **228.** [Kroó on homogeneous approximation without symmetry](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kroo-nonsymmetric-bodies/README.md) | ⬜ | **509.** [Mobile general position complexity](results/mobile-general-position-complexity/) | 🟡 |
 | **229.** [Alon–Friedgut–Kalai–Kindler’s random independent-set conjecture](results/afkk-random-induced-subgraphs/) | ✅ | **510.** [Builder–Blocker general position complexity conjecture](results/builder-blocker-general-position-complexity/) | 🟡 |
 | **230.** [Chen’s prescribed-parity exact-one-marker conjecture](results/chen-prescribed-parity-exact-one-marker/) | ⬜ | **511.** [Misère Domination Game](results/misere-domination-game/) | ✅ |

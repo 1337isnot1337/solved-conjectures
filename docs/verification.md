@@ -5426,6 +5426,10 @@ The Lean module [`CentralSetsHierarchy.lean`](https://github.com/1337isnot1337/s
 
 The Lean module [`JSetsPrescribedDifferences.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/JSetsPrescribedDifferences.lean) proves the theorems of both written proofs, including partition regularity of J-sets and CR sets. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/j-sets-prescribed-differences/FORMALIZATION.md).
 
+## Kroó’s logarithmic lower bound for symmetric convex polytopes
+
+The Lean module [`KrooCornerLowerBound.lean`](../lean/Conjectures/KrooCornerLowerBound.lean) proves the lower bound c/log n for every symmetric convex body with a corner, and from it Problems 3 and 4 of Kroó’s survey. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/kroo-lower-bound-corners/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

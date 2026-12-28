@@ -18573,7 +18573,13 @@ run_cmd do
     `JSetsPrescribedDifferences.exists_isCR_no_translate,
     `JSetsPrescribedDifferences.isCSet_iff_pnat,
     `JSetsPrescribedDifferences.isEssentialCR_iff_pnat,
-    `JSetsPrescribedDifferences.exists_mul_isJSet_not_isCR]
+    `JSetsPrescribedDifferences.exists_mul_isJSet_not_isCR,
+    `KrooCornerLowerBound.log_lower_bound,
+    `KrooCornerLowerBound.polytope_hasCorner,
+    `KrooCornerLowerBound.kroo_problem_four,
+    `KrooCornerLowerBound.kroo_problem_three,
+    `KrooCornerLowerBound.exists_boundary_point_error,
+    `KrooCornerLowerBound.not_hasCorner_of_dim_one]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

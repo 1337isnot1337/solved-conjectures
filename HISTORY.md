@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof of Kroó’s logarithmic lower bound
+
+A new Lean module proves [Kroó’s lower bound for homogeneous approximation](results/kroo-lower-bound-corners/FORMALIZATION.md) on symmetric convex bodies with a corner. The error is at least a constant over log n. This answers Problems 3 and 4 of Kroó’s survey.
+
 ## 28 December 2026 — Lean proof on prescribed differences of J-sets
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the realization theorems and the idempotent criterion](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/j-sets-prescribed-differences/FORMALIZATION.md), including a J-set that is not combinatorially rich.
