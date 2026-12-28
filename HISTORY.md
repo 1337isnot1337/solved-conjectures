@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on interleaving points on convex curves
+
+Farzan Ahmed Hossain and Claude Opus 5.6 formalized [the bound with the constant 13](results/interleaving-convex-curves/FORMALIZATION.md), the lower bound on the moment curve and the corollaries on weak nets and alternating Tverberg partitions. The linear bound was first proved by Infinilux, and the entry stays unranked.
+
 ## 28 December 2026 — Lean proof on images in dense sets and J-sets
 
 New Lean modules prove [the answers to Question 5.7 of Hindman and Strauss](results/hindman-strauss-density-j/FORMALIZATION.md) for positive upper Banach density and for J-sets, and the note on translates. They include a proof of the density Hales–Jewett theorem.
@@ -8,9 +12,17 @@ New Lean modules prove [the answers to Question 5.7 of Hindman and Strauss](resu
 
 New Lean modules answer [Øksendal’s question](results/non-peak-points-finite-paths/FORMALIZATION.md). Every non-peak point of a compact plane set is the end of a simple arc of finite length in the set.
 
+## 28 December 2026 — Lean proof on codegree and rigidity
+
+New Lean modules prove [that many common neighbours make a graph rigid](results/codegree-rigidity/FORMALIZATION.md), with the constant 1/16 for all graphs and the best possible dimension for large graphs. This answers a question of Krivelevich, Lew and Michaeli.
+
 ## 28 December 2026 — Third catalogue review
 
 [Yan’s Theorem 1.1](https://www.researchgate.net/publication/418987456_The_exact_value_of_Grekos%27_S_function) states the exact value of Grekos’s typical order. The upload date precedes both project proofs. We removed the [asymptotic result](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/grekos-order-growth/README.md) and [the value at three](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/grekos-typical-order/README.md) from ranks 159 and 331 pending review. The separate deletion bounds and Lean proofs remain available. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/third-catalogue-review-20261228.md) records the other changes, including earlier results for Erdős 892 and 1011, later estimates for 301 and 609 and the source of the Lean arguments for 66 and 1035.
+
+## 28 December 2026 — Lean proof on Duren’s Tauberian estimate
+
+New Lean modules prove [a power rate for the coefficients of univalent functions](results/duren-tauberian-coefficients/FORMALIZATION.md) under Duren’s condition, and that the exponent is best possible. This answers Problem 6.31 of Hayman and Lingham.
 
 ## 28 December 2026 — Partial Lean proof on generic initial ideals of submaximal minors
 
