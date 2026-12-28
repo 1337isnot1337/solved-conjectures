@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 607 ranked results:** ✅ 292 verified · 🟡🟢 74 partial · ⬜ 241 none
+**Lean proofs of the 607 ranked results:** ✅ 293 verified · 🟡🟢 74 partial · ⬜ 240 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -268,7 +268,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **274.** [Barnea and coauthors on perfect automorphism groups of free pro-p groups](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/free-pro-p-perfect-automorphisms/README.md) | ⬜ | **553.** [Gawron–Miska–Ulas’s Thue–Morse valuation conjecture](results/gawron-miska-ulas-thue-morse-valuation/) | ✅ |
 | **275.** [Erdős–Turán on orders of conjugacy classes](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-turan-conjugacy-class-orders/README.md) | ⬜ | **554.** [Gawron–Miska–Ulas’s Thue–Morse sign-density conjecture](results/gawron-miska-ulas-thue-morse-sign-density/) | ✅ |
 | **276.** [Chae–Lee’s dense sumset conjecture](results/chae-lee-threefold-sumsets/) | 🟡 | **555.** [Yang’s depth conjecture for reciprocal sums](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/yang-kappa-depth/README.md) | ⬜ |
-| **277.** [Griffiths’s question on consecutive restricted sumsets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/griffiths-restricted-sums/README.md) | ⬜ | **556.** [Burstein’s A218225 enumeration conjecture](results/burstein-a218225-enumeration/) | ✅ |
+| **277.** [Griffiths’s question on consecutive restricted sumsets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/griffiths-restricted-sums/README.md) | ✅ | **556.** [Burstein’s A218225 enumeration conjecture](results/burstein-a218225-enumeration/) | ✅ |
 | **278.** [Two-difference Motzkin density](results/two-difference-motzkin/) | ✅ | **557.** [Burstein’s descent-top shape-Wilf conjecture](results/burstein-descent-top-shape-wilf/) | ✅ |
 | **279.** [Petrov’s question on distinct pair and triple sums](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/petrov-pair-triple-sums/README.md) | ✅ | **558.** [Eight-speed Loneliness Spectrum Conjecture](results/eight-speed-spectrum/) | 🟢 |
 | **280.** [Alexandersson’s border-strip conjecture](results/alexandersson-border-strip/) | ⬜ | **559.** [Seven-speed Amended Loneliness Spectrum Conjecture](results/seven-speed-spectrum/) | 🟢 |

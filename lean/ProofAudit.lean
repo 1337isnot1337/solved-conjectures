@@ -18527,7 +18527,13 @@ run_cmd do
     `RamaniPortCost.crownOrder_isLeast,
     `RamaniPortCost.portCost_eq_of_decompositionTheorem,
     `RamaniPortCost.portCost_asymptotic,
-    `RamaniPortCost.maxCrownEdges_asymptotic]
+    `RamaniPortCost.maxCrownEdges_asymptotic,
+    `GriffithsRestrictedSums.layer_range,
+    `GriffithsRestrictedSums.middle_layer,
+    `GriffithsRestrictedSums.question_fails,
+    `GriffithsRestrictedSums.question_fails_linearly,
+    `GriffithsRestrictedSums.question_fails_range,
+    `GriffithsRestrictedSums.question_negative]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
