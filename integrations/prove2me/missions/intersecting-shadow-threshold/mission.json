@@ -1,0 +1,66 @@
+{
+  "name": "Sharp thresholds for the Frankl–Katona shadow inequality",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "extremal-set-theory",
+    "combinatorics"
+  ],
+  "goal": "Prove2MeIntersectingShadows.positive_degree",
+  "additional_goals": [
+    "Prove2MeIntersectingShadows.constant_degree"
+  ],
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeIntersectingShadows",
+      "title": "Sharp thresholds for the Frankl–Katona shadow inequality — definitions",
+      "file": "Definitions/Def_Prove2MeIntersectingShadows.lean",
+      "natural_language_statement": "The j-shadow collects subsets obtained by removing j elements. The ratio g is binom(t+2w,t+w−j)/binom(t+2w,t+w). The score of A is g|A| minus its shadow size. The largest size with positive score is zero if none exists. The candidates include binom(m,d) and |A| plus the score of A divided by the excess shadow ratio of B over g, for the indicated jointly t-intersecting families.",
+      "source": "Frankl and Katona, Problem 7.4. Width ratio (2.7) and Theorems 1 and 2 of the linked proof. https://real.mtak.hu/221015/1/1-s2.0-S0097316521001096-main.pdf#page=20",
+      "tags": [
+        "extremal-set-theory",
+        "combinatorics",
+        "shadows",
+        "intersecting-families"
+      ],
+      "readback_sha256": "63ff820f32b21286ae47bfab3d9d4cd74584ca10050a9d9c159cef072ec9e4f8",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "definitions-readback.md"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeIntersectingShadows.positive_degree",
+      "title": "Sharp thresholds for the Frankl–Katona shadow inequality",
+      "file": "missions/intersecting-shadow-threshold/goal.lean",
+      "natural_language_statement": "Let 1 ≤ j < t, w ≥ 0, d = t+w+1 < k, m = t+2w+2 and C = binom(m,d). The largest size of a t-intersecting k-uniform family violating the shadow inequality, divided by binom(n,k−d), converges to the maximum K of the finite list in formula (3) with C included. The ratio is eventually at most K, with K < 2C and K = C when w = 0.\n\n[Original source](https://real.mtak.hu/221015/1/1-s2.0-S0097316521001096-main.pdf#page=20) · [Published result](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/intersecting-shadow-threshold/README.md) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/intersecting-shadow-threshold/PROOF.md) · [Source and scope](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/intersecting-shadow-threshold/REVIEW.md) · [Width ratio (2.7)](https://arxiv.org/pdf/2101.03015#page=7)",
+      "source": "Frankl and Katona, Problem 7.4. Width ratio (2.7) and Theorems 1 and 2 of the linked proof. https://real.mtak.hu/221015/1/1-s2.0-S0097316521001096-main.pdf#page=20",
+      "tags": [
+        "extremal-set-theory",
+        "combinatorics",
+        "shadows",
+        "intersecting-families"
+      ],
+      "readback_sha256": "211f37c887c112c9efecf59d97790f54e3db5d479fae3efb79feac8da01088f0",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "goal-readback.md"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeIntersectingShadows.constant_degree",
+      "title": "The eventual largest counterexample when k = t+w+1",
+      "file": "missions/intersecting-shadow-threshold/goal2.lean",
+      "natural_language_statement": "When 1 ≤ j < t and k = t+w+1, write C = binom(t+2w+2,k). The largest violating family on 2Ck points has size at least C and strictly below 2C, and the same maximum holds on every larger ground set.\n\n[Original source](https://real.mtak.hu/221015/1/1-s2.0-S0097316521001096-main.pdf#page=20) · [Published result](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/intersecting-shadow-threshold/README.md) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/intersecting-shadow-threshold/PROOF.md) · [Source and scope](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/intersecting-shadow-threshold/REVIEW.md) · [Width ratio (2.7)](https://arxiv.org/pdf/2101.03015#page=7)",
+      "source": "Frankl and Katona, Problem 7.4. Width ratio (2.7) and Theorems 1 and 2 of the linked proof. https://real.mtak.hu/221015/1/1-s2.0-S0097316521001096-main.pdf#page=20",
+      "tags": [
+        "extremal-set-theory",
+        "combinatorics",
+        "shadows",
+        "intersecting-families"
+      ],
+      "readback_sha256": "ddd7fc469e3579cbba890f8cda4e5893a885b6008911837d957be89b31af85d5",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "goal2-readback.md"
+    }
+  ],
+  "description": "description.md"
+}

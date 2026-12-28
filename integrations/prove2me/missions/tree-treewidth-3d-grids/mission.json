@@ -1,0 +1,43 @@
+{
+  "name": "A large-treewidth bag in every decomposition of a triangulated three-dimensional grid",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "graph-theory"
+  ],
+  "goal": "Prove2MeGridTreeTreewidth.bag_width",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeGridTreeTreewidth",
+      "title": "A large-treewidth bag in every decomposition of a triangulated three-dimensional grid — definitions",
+      "file": "Definitions/Def_Prove2MeGridTreeTreewidth.lean",
+      "natural_language_statement": "A tree decomposition covers every edge in a bag. The tree nodes carrying any one vertex induce a nonempty connected graph. A width bound k permits at most k + 1 vertices per bag. Grid edges change one coordinate by a unit. Each square in two distinct coordinate directions contains at least one diagonal.",
+      "source": "Liu, Norin and Wood, Open Problem 4.30. Theorem 1 for products of three paths. https://arxiv.org/pdf/2410.20333#page=39",
+      "tags": [
+        "graph-theory",
+        "treewidth",
+        "grids"
+      ],
+      "readback_sha256": "21285ac30b13828af6988555db50620f651e42b2cb0686fa447caad9c058abd3",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "definitions-readback.md"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeGridTreeTreewidth.bag_width",
+      "title": "A large-treewidth bag in every decomposition of a triangulated three-dimensional grid",
+      "file": "missions/tree-treewidth-3d-grids/goal.lean",
+      "natural_language_statement": "For n ≥ 2 every tree decomposition of a triangulated n by n by n grid has a bag whose induced graph has treewidth at least n/2 − 1.\n\n[Original source](https://arxiv.org/pdf/2410.20333#page=39) · [Published result](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/tree-treewidth-3d-grids/README.md) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/tree-treewidth-3d-grids/PROOF.md) · [Source and scope](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/tree-treewidth-3d-grids/REVIEW.md)",
+      "source": "Liu, Norin and Wood, Open Problem 4.30. Theorem 1 for products of three paths. https://arxiv.org/pdf/2410.20333#page=39",
+      "tags": [
+        "graph-theory",
+        "treewidth",
+        "grids"
+      ],
+      "readback_sha256": "0d478eb7eb9c02840b03ccd0969349075fcd247e12f0a1305b515df735d2f974",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "goal-readback.md"
+    }
+  ],
+  "description": "description.md"
+}
