@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean disproof of Yang’s depth conjecture
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the proof that Yang’s Conjecture 5.1 is false](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/yang-kappa-depth/FORMALIZATION.md), with the sequence of depth 82 in the written proof. They also cover the printed form of the recurrence.
+
 ## 28 December 2026 — Lean proof on inverses of cliques in Cayley graphs
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the counterexamples to Cameron’s Problem 20](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/inverse-cliques/FORMALIZATION.md), on square grids and on $`2\times2`$ matrices.

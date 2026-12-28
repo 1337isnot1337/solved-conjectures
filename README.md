@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 613 ranked results:** ✅ 320 verified · 🟡🟢 75 partial · ⬜ 218 none
+**Lean proofs of the 613 ranked results:** ✅ 321 verified · 🟡🟢 75 partial · ⬜ 217 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -270,7 +270,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **276.** [Barnea, Ershov and Weigel on commensurators of just infinite groups](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/just-infinite-commensurator-types/README.md) | ⬜ | **558.** [Sobolewski–Ulas’s binary-partition exception regularity conjecture](results/sobolewski-ulas-exception-regularity/) | ✅ |
 | **277.** [Barnea and coauthors on commensurators of free pro-p groups of different ranks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/free-pro-p-commensurator-rank/README.md) | ⬜ | **559.** [Gawron–Miska–Ulas’s Thue–Morse valuation conjecture](results/gawron-miska-ulas-thue-morse-valuation/) | ✅ |
 | **278.** [Barnea and coauthors on perfect automorphism groups of free pro-p groups](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/free-pro-p-perfect-automorphisms/README.md) | ⬜ | **560.** [Gawron–Miska–Ulas’s Thue–Morse sign-density conjecture](results/gawron-miska-ulas-thue-morse-sign-density/) | ✅ |
-| **279.** [Erdős–Turán on orders of conjugacy classes](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-turan-conjugacy-class-orders/README.md) | ⬜ | **561.** [Yang’s depth conjecture for reciprocal sums](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/yang-kappa-depth/README.md) | ⬜ |
+| **279.** [Erdős–Turán on orders of conjugacy classes](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-turan-conjugacy-class-orders/README.md) | ⬜ | **561.** [Yang’s depth conjecture for reciprocal sums](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/yang-kappa-depth/README.md) | ✅ |
 | **280.** [Chae–Lee’s dense sumset conjecture](results/chae-lee-threefold-sumsets/) | 🟡 | **562.** [Burstein’s A218225 enumeration conjecture](results/burstein-a218225-enumeration/) | ✅ |
 | **281.** [Griffiths’s question on consecutive restricted sumsets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/griffiths-restricted-sums/README.md) | ✅ | **563.** [Burstein’s descent-top shape-Wilf conjecture](results/burstein-descent-top-shape-wilf/) | ✅ |
 | **282.** [Two-difference Motzkin density](results/two-difference-motzkin/) | ✅ | **564.** [Eight-speed Loneliness Spectrum Conjecture](results/eight-speed-spectrum/) | 🟢 |

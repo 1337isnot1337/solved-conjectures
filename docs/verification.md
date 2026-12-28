@@ -5526,6 +5526,10 @@ The Lean module [`UlamZahorskiD1C2.lean`](https://github.com/1337isnot1337/solve
 
 The Lean module [`InverseCliques.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/InverseCliques.lean) proves that the inverse of a clique need not be a clique, with both families of primitive groups in the written result. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/inverse-cliques/FORMALIZATION.md).
 
+## Yang’s depth conjecture for reciprocal sums
+
+The Lean module [`YangKappaDepth.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/YangKappaDepth.lean) proves that a non-enlargeable sequence of depth 82 exists in the third of Yang’s classes, so the joint conjecture is false. It also covers the printed form of the recurrence. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/yang-kappa-depth/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

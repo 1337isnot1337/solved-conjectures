@@ -18841,7 +18841,14 @@ run_cmd do
     `InverseCliques.Twist.inv_not_clique,
     `InverseCliques.translations_regular_comm,
     `InverseCliques.inv_isClique_of_other_multiplications,
-    `InverseCliques.IsCounterexample.not_comm]
+    `InverseCliques.IsCounterexample.not_comm,
+    `YangKappaDepth.kappa22_counterexample,
+    `YangKappaDepth.not_depthConjecture_kappa22,
+    `YangKappaDepth.not_yangConjecture,
+    `YangKappaDepth.greedy_not_maximal,
+    `YangKappaDepth.A_six,
+    `YangKappaDepth.literal_reading,
+    `YangKappaDepth.not_depthConjecture_literal]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
