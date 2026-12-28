@@ -35,4 +35,4 @@ The number of cells gives the factor of order $`D^{-2D}`$. The proof of Fox, Pac
 - [Full proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pach-selection-constant/PROOF.md).
 - [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pach-selection-constant/REVIEW.md).
 
-**Lean status.** Not formalized. The proof is written and uses no computation. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3305).
+**Lean status:** full. Theorem 1, Corollary 2, the lemmas and Remarks 1 and 2 are [formalized in Lean](FORMALIZATION.md), and no published theorem is assumed there. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3305).

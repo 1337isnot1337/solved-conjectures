@@ -5876,6 +5876,10 @@ The Lean module [`SubmaximalMinorsGin.lean`](../lean/Conjectures/SubmaximalMinor
 
 The Lean module [`NonPeakPointsFinitePaths.lean`](../lean/Conjectures/NonPeakPointsFinitePaths.lean) proves both theorems for every compact plane set, with the cited facts on peak points and Gleason parts. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/non-peak-points-finite-paths/FORMALIZATION.md).
 
+## The order of growth of Pach’s selection constant
+
+The Lean module [`PachSelectionConstant.lean`](../lean/Conjectures/PachSelectionConstant.lean) proves the explicit lower bound, the known upper bound and the order of growth of the exponent. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/pach-selection-constant/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

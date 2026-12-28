@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on Pach’s selection constant
+
+New Lean modules prove [the order of growth of Pach’s selection constant](results/pach-selection-constant/FORMALIZATION.md), with a proof of the known upper bound.
+
 ## 28 December 2026 — Lean proof on paths that end at a non-peak point
 
 New Lean modules answer [Øksendal’s question](results/non-peak-points-finite-paths/FORMALIZATION.md). Every non-peak point of a compact plane set is the end of a simple arc of finite length in the set.
