@@ -1,5 +1,7 @@
 # Lean formalization of optimal tree-decompositions at maximum degree four
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3676) with Claude Opus 5.6.
+
 The [Lean source](../../lean/Conjectures/OptimalTreeDecompositions.lean) proves the complete written theorem: every finite graph of maximum degree at most four has an optimal tree-decomposition in which every bag induces a subgraph of treewidth at most four, and the constant four is best possible. No published theorem is assumed. The proof uses only the axioms `propext`, `Classical.choice` and `Quot.sound`.
 
 All names below are in the namespace `OptimalTreeDecompositions`.
