@@ -1032,6 +1032,12 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [The order of growth of Pach’s selection constant](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pach-selection-constant/README.md) | Let $`c_d^{\sup}`$ be the largest $`c`$ such that every $`d+1`$ sets of $`n`$ points in $`\mathbb R^d`$ have subsets of at least $`cn`$ points for which all simplices with one vertex in each subset share a point. Then $`c_d^{\sup}\ge e^{-(2+o(1))d\ln d}`$. With the [upper bound](https://arxiv.org/pdf/1403.8147#page=2) $`e^{-(1/2-o(1))d\ln d}`$ of Karasev, Kynčl, Paták, Patáková and Tancer this gives $`\ln(1/c_d^{\sup})=\Theta(d\ln d)`$. The [earlier lower bound](https://arxiv.org/pdf/1502.01730#page=5) of Fox, Pach and Suk was $`2^{-O(d^2\log d)}`$. The constant in the exponent is open. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pach-selection-constant/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pach-selection-constant/REVIEW.md) |
 
+## Depth of flats in the stretched grid
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Bukh–Nivasch on the depth of flats in the stretched grid](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stretched-grid-flats/README.md) | In the stretched grid with $`n`$ points in $`\mathbb R^d`$ every $`k`$-flat has depth at most $`\bigl(\frac{k+1}{k+d+1}+o(1)\bigr)n`$, for all $`0\le k\le d-1`$. This was [conjectured](https://arxiv.org/pdf/1107.3421#page=9) by Bukh and Nivasch, who proved it for lines. Another set of $`n`$ points gives the bound $`\frac{k+1}{k+d+1}n+2^d`$. So the fraction in the centerflat conjecture cannot be larger for any $`k`$. Whether flats of this depth always exist stays open for $`1\le k\le d-3`$. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stretched-grid-flats/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stretched-grid-flats/REVIEW.md) |
+
 ## Triangles stabbed by a flat of codimension two
 
 | Result | Scope | Lean status | Evidence |
