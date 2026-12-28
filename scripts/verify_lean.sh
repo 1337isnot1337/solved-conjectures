@@ -10918,6 +10918,12 @@ modules=(
   Conjectures.RubelBoundedEntire.NoZeros
   Conjectures.RubelBoundedEntire.Set
   Conjectures.RubelBoundedEntire
+  Conjectures.SuitableSetExtensions.Basic
+  Conjectures.SuitableSetExtensions.Compact
+  Conjectures.SuitableSetExtensions.Complete
+  Conjectures.SuitableSetExtensions.Example
+  Conjectures.SuitableSetExtensions.Sparse
+  Conjectures.SuitableSetExtensions
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on suitable sets in extensions
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize the [answers to Problems 1.4 and 3.1](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/suitable-set-extensions/FORMALIZATION.md) of Tkachenko’s survey on suitable sets in topological groups.
+
 ## 28 December 2026 — Lean proof on Rubel’s question
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize the [negative answer to Problem 2.54](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-bounded-entire/FORMALIZATION.md) of Hayman and Lingham on entire functions that are bounded on a closed set and bounded away from zero off it.
