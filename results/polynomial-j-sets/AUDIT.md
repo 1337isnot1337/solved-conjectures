@@ -30,7 +30,7 @@ A different Codex reader and a Claude reader independently checked the entire sp
 
 To keep GitHub from duplicating a backslash, we joined two lines of display (2) in the splitting proof. The published file has SHA-256 `ecdbea77486ebd6880ff582c48f940a2ff3b6d8be794154a75dcdb1b023f0a34`. Restoring that one newline recovers the independently checked file byte for byte.
 
-These readings on 27 December 2026 found no mathematical gap. The arguments use no computer calculation. No external refereeing or Lean verification is claimed.
+These readings on 27 December 2026 found no mathematical gap. The arguments use no computer calculation. No external refereeing is claimed. The [Lean formalization](FORMALIZATION.md) was added later.
 
 ## Search for earlier solutions
 

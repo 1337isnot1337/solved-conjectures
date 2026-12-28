@@ -1,5 +1,7 @@
 # Lean formalization of the restricted sumset counterexamples
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3667) with Claude Opus 5.6.
+
 The target is Question 1.2 in Simon Griffiths, "(k + 1)-sums versus k-sums", *Integers* 12 (2012), A55. Lean proves the theorem of [PROOF.md](PROOF.md) and the theorem of [RANGE.md](RANGE.md), with no unproved hypothesis. The final statements are in [GriffithsRestrictedSums.lean](../../lean/Conjectures/GriffithsRestrictedSums.lean), and the supporting modules are in the folder of the same name next to it.
 
 ## Definitions
@@ -31,6 +33,8 @@ theorem layer_range : ∃ δ > (0 : ℝ), ∃ c > (0 : ℝ), ∃ n₀ : ℕ, ∀
 ```
 
 ## Where the argument differs from the written proof
+
+The binomial estimate in [the local limit argument](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/GriffithsRestrictedSums/Binomial.lean#L52) uses [`GeLeEssentialComponents.choose_sq_mul_le`](https://github.com/1337isnot1337/solved-conjectures/blob/06ef0504f98f2db5c29d815dc2d8d8ba72a22c36/lean/Conjectures/GeLeEssentialComponents/Counting.lean#L49). Claude Opus 5.5 proved this bound in the earlier formalization of the Ge–Lê problem.
 
 The set is again a union of pairs with random offsets, and the comparison of consecutive layers follows the written proof. The offset law is different. The written proof takes offsets uniform on one long interval and uses Fourier inversion in several dimensions. In Lean most offsets lie in a short interval just above a large number $`\Lambda`$, and a few are uniform on $`\{1,\ldots,\Lambda\}`$.
 

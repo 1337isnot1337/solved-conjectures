@@ -20,4 +20,6 @@ The [extension](https://github.com/1337isnot1337/solved-conjectures/blob/main/re
 
 [Earlier results](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/griffiths-restricted-sums/SCREEN.md) · [Independent checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/griffiths-restricted-sums/REVIEW.md) · [Issue 3230](https://github.com/1337isnot1337/solved-conjectures/issues/3230)
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3667) with Claude Opus 5.6.
+
 **Lean status:** full. Both theorems are [proved in Lean](FORMALIZATION.md), with a different law for the random offsets.
