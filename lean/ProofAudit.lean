@@ -18387,7 +18387,18 @@ run_cmd do
     `ErdosGalvinHajnalStrongValency.not_strongValencyAssertion_of_nonstationary_dense,
     `ErdosGalvinHajnalStrongValency.countably_colorable_of_transversal,
     `ErdosGalvinHajnalStrongValency.exists_coloring_of_noUncountableDisjoint,
-    `ErdosGalvinHajnalStrongValency.exists_club_link_tail_coloring]
+    `ErdosGalvinHajnalStrongValency.exists_club_link_tail_coloring,
+    `OneCrossSetPairs.exists_rate,
+    `OneCrossSetPairs.maxSize_le_const_mul_exp,
+    `OneCrossSetPairs.maxSize_le_exp,
+    `OneCrossSetPairs.exists_limit,
+    `OneCrossSetPairs.limit_lt_e,
+    `OneCrossSetPairs.maxSize_isGreatest,
+    `OneCrossSetPairs.maxSize_mul_le,
+    `OneCrossSetPairs.two_scales,
+    `OneCrossSetPairs.maxSize_le_exp_of_const,
+    `OneCrossSetPairs.limit_le_of_const,
+    `OneCrossSetPairs.maxSize_le_exp_sqrt]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
