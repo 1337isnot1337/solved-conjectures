@@ -28,4 +28,6 @@ The points can be chosen so that the needed links are strictly the two closest p
 - [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/nearest-neighbour-product-structure/REVIEW.md).
 - [Program](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/nearest-neighbour-product-structure/check.py) that checks the points and the balls for $`L\le4`$ in exact integer arithmetic. Run `python3 -I check.py 4`. The proof does not depend on it.
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3682) with Claude Opus 5.6.
+
 **Lean status:** full. Theorems 1 and 2 and the cases $`d=1`$ and $`k=1`$ are [proved in Lean](FORMALIZATION.md). The case $`d=2`$ of Conjecture 28 is earlier work and is not formalized. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3400).

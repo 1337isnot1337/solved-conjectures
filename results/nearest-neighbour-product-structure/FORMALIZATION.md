@@ -1,5 +1,7 @@
 # Lean formalization of nearest-neighbour graphs and products with grids
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3682) with Claude Opus 5.6.
+
 The main Lean source is [NearestNeighbourProducts.lean](../../lean/Conjectures/NearestNeighbourProducts.lean). It imports seven parts:
 
 - [Treewidth](../../lean/Conjectures/NearestNeighbourProducts/Treewidth.lean): tree-decompositions, subtrees of a tree, and clique-sums of two graphs.
