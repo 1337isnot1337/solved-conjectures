@@ -5506,6 +5506,10 @@ The Lean module [`K123HomThreshold.lean`](https://github.com/1337isnot1337/solve
 
 The Lean module [`GemHomThreshold.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/GemHomThreshold.lean) proves that the homomorphism threshold of the gem is 2/5, also for graphs of bounded VC-dimension. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/homomorphism-threshold-gem/FORMALIZATION.md).
 
+## Beringer’s Conjecture B on subdivisions and paradoxical reference graphs
+
+The Lean module [`BeringerConjectureB.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/BeringerConjectureB.lean) proves that Zeng’s digraph is dangerous although every subdigraph of every subdivision of it has a kernel. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/beringer-conjecture-b/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

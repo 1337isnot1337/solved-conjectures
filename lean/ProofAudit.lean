@@ -18787,7 +18787,18 @@ run_cmd do
     `GemHomThreshold.lemma_one_components,
     `GemHomThreshold.lemma_one_edges,
     `GemHomThreshold.lemma_one_odd_walk,
-    `GemHomThreshold.graphVCDim_le_iff]
+    `GemHomThreshold.graphVCDim_le_iff,
+    `BeringerConjectureB.not_conjectureB,
+    `BeringerConjectureB.exists_counterexample,
+    `BeringerConjectureB.Subdigraph.exists_isKernel,
+    `BeringerConjectureB.exists_isFixedPoint_of_isSignedConjunctive,
+    `BeringerConjectureB.exists_isFixedPoint_of_finiteInformation,
+    `BeringerConjectureB.stronglyKernelPerfect_of_isSubdivision_zeng,
+    `BeringerConjectureB.not_safe_zeng,
+    `BeringerConjectureB.zeng_acyclic,
+    `BeringerConjectureB.Safe.stronglyKernelPerfect_of_isSubdivision,
+    `BeringerConjectureB.IsSubdivision.safe_iff,
+    `BeringerConjectureB.not_safe_of_isSubdivision]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
