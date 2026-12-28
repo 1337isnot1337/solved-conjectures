@@ -11330,6 +11330,11 @@ modules=(
   Conjectures.PachSelectionConstant.Scaling
   Conjectures.PachSelectionConstant.Upper
   Conjectures.PachSelectionConstant
+  Conjectures.SmoothIsosystolic
+  Conjectures.NormalityBeyondPisot
+  Conjectures.HindmanStraussDensityJ
+  Conjectures.HindmanStraussDensity
+  Conjectures.KleeTilings
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

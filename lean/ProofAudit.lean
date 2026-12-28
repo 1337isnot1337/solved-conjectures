@@ -19582,7 +19582,28 @@ run_cmd do
     `PachSelectionConstant.exists_selection_of_measures,
     `PachSelectionConstant.exists_diagonal_scaling,
     `PachSelectionConstant.exists_diagonal_scaling_norm,
-    `PachSelectionConstant.isPachConstant_iff]
+    `PachSelectionConstant.isPachConstant_iff,
+    `SmoothIsosystolic.positive_on_closure,
+    `SmoothIsosystolic.no_conjugate_time,
+    `SmoothIsosystolic.support_obstruction,
+    `SmoothIsosystolic.conformal_gain,
+    `SmoothIsosystolic.projected_length_four,
+    `SmoothIsosystolic.cutoff_corner,
+    `SmoothIsosystolic.cutoff_edge,
+    `NormalityBeyondPisot.branch_of_continuous_tests,
+    `NormalityBeyondPisot.conditional_tail,
+    `NormalityBeyondPisot.branch_atomless,
+    `HindmanStraussDensityJ.jset_counterexample,
+    `HindmanStraussDensityJ.fails_preservation,
+    `HindmanStraussDensity.density_necessity,
+    `KleeTilings.simultaneous_values,
+    `KleeTilings.no_margin,
+    `KleeTilings.limit_margin,
+    `KleeTilings.regular_forces_contact,
+    `KleeTilings.not_disjoint_of_regular,
+    `KleeTilings.no_steered_sequence,
+    `KleeTilings.causal_schedule,
+    `KleeTilings.no_disjoint_cover_of_regularity]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
