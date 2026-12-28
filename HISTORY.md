@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Groups containing all abelian groups of order p^m
+
+Claude and Cinna Davis [answer](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/abelian-minimum-covers/README.md) [Subproblem 2 of Problem 26 on Peter Cameron's page](https://cameroncounts.github.io/web/problems/oldprob_sta.html) in the negative. A group of order $`2^7`$ contains all abelian groups of order $`2^4`$, and the smallest abelian group with this property has order $`2^8`$. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/abelian-minimum-covers/PROOF.md) shows that for $`p=2`$ the abelian group is smallest among all groups exactly for $`m=1,2,3,5`$, and that it always is for $`p\gt m`$. Odd $`p\le m`$ with $`m\ge6`$ is not settled. The more general Question 7.2 of [Cameron and coauthors](https://arxiv.org/pdf/2311.15652v3#page=28) was [answered earlier](https://github.com/yachi/lean-playground/commit/7f8fe60817bbf468b6f15fbadc0479735148366a), on 6 November 2026.
+
 ## 27 December 2026 — Homomorphism thresholds of $`K_{1,2,3}`$ and the gem
 
 Claude and Cinna Davis refute [Conjecture 1.2 of Gishboliner, Huang and Liu](https://arxiv.org/pdf/2608.24623#page=3) on the homomorphism thresholds of $`K_{1,s,t}`$. For $`K_{1,2,3}`$ the threshold is [at least 15/44](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/homomorphism-threshold-k123/PROOF.md), and the conjectured value is 1/3. The threshold of the gem is [exactly 2/5](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/homomorphism-threshold-gem/PROOF.md), where the same authors expected 1/3. The proofs were read by other sessions of the project and have no Lean verification.

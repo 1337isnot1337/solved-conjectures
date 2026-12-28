@@ -498,6 +498,12 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Aljohani–Bamberg–Cameron on forbidden single-point intersections](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-intersection-cocliques/README.md) | For $`k\ge4`$ and $`n=k^2-k+1`$, the largest families of $`k`$-subsets of an $`n`$-set with no two members meeting in exactly one element are exactly the families of all $`k`$-sets containing two fixed elements. The graph joining sets that meet in one element has chromatic number at least $`n+1`$. This proves [Conjecture 6.1 of Aljohani, Bamberg and Cameron](https://arxiv.org/pdf/1706.01365v2#page=16). | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-intersection-cocliques/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-intersection-cocliques/REVIEW.md) · [Exact checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-intersection-cocliques/check_exact.py) |
 
+## Small groups containing prescribed subgroups
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Cameron’s question on groups containing all abelian groups of order p^m](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/abelian-minimum-covers/README.md) | The smallest abelian group containing all abelian groups of order $`2^m`$ is smallest among all groups exactly when $`m\in\{1,2,3,5\}`$. So the statement in [Subproblem 2 of Problem 26 on Cameron's page](https://cameroncounts.github.io/web/problems/oldprob_sta.html) is false in general. It is true for primes $`p\gt m`$ and for odd $`p`$ with $`m\le5`$. Odd $`p\le m`$ with $`m\ge6`$ is not settled. The more general Question 7.2 on sets of abelian $`p`$-groups was [answered earlier by others](https://github.com/yachi/lean-playground/commit/7f8fe60817bbf468b6f15fbadc0479735148366a). | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/abelian-minimum-covers/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/abelian-minimum-covers/REVIEW.md) · [Exact checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/abelian-minimum-covers/check_exact.py) |
+
 ## Countable colorings and strong valency
 
 | Result | Scope | Lean status | Evidence |
