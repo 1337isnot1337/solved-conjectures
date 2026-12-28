@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on ω-bounded groups without suitable sets
+
+New Lean modules answer [Problems 2.3 and 2.4 of Tkachenko’s survey](results/omega-bounded-suitable-sets/FORMALIZATION.md) with one group in ZFC. They also show that having a suitable set does not pass from a closed subgroup and its quotient to the group.
+
 ## 28 December 2026 — Lean proof for Kroó’s irrational exponent problem
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3714) with Claude Opus 5.6. New Lean modules answer [Problem 5 in Kroó’s survey](results/kroo-l-alpha-spheres/FORMALIZATION.md) on homogeneous approximation, for every real exponent between 0 and 1 and in every dimension.

@@ -5546,6 +5546,10 @@ The Lean module [`GirthCliqueFreeTargets.lean`](https://github.com/1337isnot1337
 
 The Lean module [`KrooLAlphaSpheres.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/KrooLAlphaSpheres.lean) proves that the uniform limits are exactly the continuous functions that vanish at the points with a zero coordinate, for every real exponent between 0 and 1. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kroo-l-alpha-spheres/FORMALIZATION.md).
 
+## Tkachenko’s questions on ω-bounded groups without suitable sets
+
+The Lean module [`OmegaBoundedSuitableSets.lean`](../lean/Conjectures/OmegaBoundedSuitableSets.lean) proves in ZFC that some ω-bounded group of cardinality continuum has no suitable set in any nonempty power. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/omega-bounded-suitable-sets/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite
