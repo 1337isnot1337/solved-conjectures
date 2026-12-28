@@ -2830,4 +2830,6 @@ import Conjectures.PureOTypeFive
 import Conjectures.ZanelloLevelFirstHalf
 import Conjectures.UnavoidableEquationsJSets
 import Conjectures.ListColourUniversal
+import Conjectures.ZanelloLevelUnimodality
+import Conjectures.RigidFunctions
 import Conjectures.HomomorphismThresholdPositivity
