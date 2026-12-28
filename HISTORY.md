@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on thin partitions for permutation groups
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [both implications behind the answer to Problem 6.7 of Banakh and Protasov](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/thin-partitions-on-omega/FORMALIZATION.md). The consistency results needed to deduce independence from ZFC remain outside the formalization.
+
 ## 28 December 2026 — Lean proof on homogeneous approximation without symmetry
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3731) with Claude Opus 5.6. New Lean modules answer [Problems 7, 8 and 9 of Kroó’s survey](results/kroo-nonsymmetric-bodies/FORMALIZATION.md) on homogeneous approximation on convex bodies that are not symmetric.

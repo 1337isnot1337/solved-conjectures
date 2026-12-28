@@ -19050,7 +19050,17 @@ run_cmd do
     `KrooNonsymmetricBodies.exists_halfBall_not_isSmoothHypersurfaceNear,
     `KrooNonsymmetricBodies.kroo_problem_seven,
     `KrooNonsymmetricBodies.kroo_problem_eight,
-    `KrooNonsymmetricBodies.kroo_problem_nine]
+    `KrooNonsymmetricBodies.kroo_problem_nine,
+    `ThinPartitionsOnOmega.isUnionOfThin_of_martin,
+    `ThinPartitionsOnOmega.isUnionOfThin_of_countable,
+    `ThinPartitionsOnOmega.martinSigmaLinked_aleph0,
+    `ThinPartitionsOnOmega.no_group_of_martinSigmaLinked,
+    `ThinPartitionsOnOmega.no_group_of_martinsAxiom,
+    `ThinPartitionsOnOmega.exists_group_reaping,
+    `ThinPartitionsOnOmega.exists_group_of_ch,
+    `ThinPartitionsOnOmega.leastBad_le_reaping,
+    `ThinPartitionsOnOmega.not_martin_leastBad,
+    `ThinPartitionsOnOmega.exists_edgeColouring]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

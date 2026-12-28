@@ -5692,6 +5692,10 @@ The Lean module [`GridWeakLefschetz.lean`](https://github.com/1337isnot1337/solv
 
 The Lean module [`KrooNonsymmetricBodies.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/KrooNonsymmetricBodies.lean) proves that a unit ball has the homogeneous approximation property exactly when the origin is not on its boundary, and that nonsymmetric polytopes around the origin never have it. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kroo-nonsymmetric-bodies/FORMALIZATION.md).
 
+## Banakh–Protasov on thin partitions for permutation groups
+
+The Lean module [`ThinPartitionsOnOmega.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/ThinPartitionsOnOmega.lean) proves that Martin’s axiom excludes the group in Problem 6.7 of Banakh and Protasov, and that the continuum hypothesis gives one. The consistency of these hypotheses is not formalized. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/thin-partitions-on-omega/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

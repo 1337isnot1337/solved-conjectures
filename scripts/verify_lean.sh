@@ -10830,6 +10830,11 @@ modules=(
   Conjectures.KrooNonsymmetricBodies.RationalSeries
   Conjectures.KrooNonsymmetricBodies.Smooth
   Conjectures.KrooNonsymmetricBodies
+  Conjectures.ThinPartitionsOnOmega.AlmostDisjoint
+  Conjectures.ThinPartitionsOnOmega.EdgeColouring
+  Conjectures.ThinPartitionsOnOmega.Martin
+  Conjectures.ThinPartitionsOnOmega.Thin
+  Conjectures.ThinPartitionsOnOmega
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
