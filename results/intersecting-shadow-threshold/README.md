@@ -28,4 +28,6 @@ Fix $`k>t\ge1`$, $`1\le j\le t`$ and $`0\le w\le k-t-1`$. Write $`s=k-t-w-1`$. T
 
 Both formulas are finite. They can involve many families even for modest parameters. The [source comparison and review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/intersecting-shadow-threshold/REVIEW.md) explain the width notation in the paper and which arguments were checked.
 
-[Research record](https://github.com/1337isnot1337/solved-conjectures/issues/3434) · Independent written review within this project · No Lean formalization or external referee report
+[Research record](https://github.com/1337isnot1337/solved-conjectures/issues/3434) · Independent written review within this project · No external referee report
+
+**Lean status:** full. Both theorems, the case $`j=t`$ and the example are [proved in Lean](FORMALIZATION.md).

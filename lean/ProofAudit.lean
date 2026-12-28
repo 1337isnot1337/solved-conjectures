@@ -18517,7 +18517,19 @@ run_cmd do
     `PolynomialJSets.uncountable_counterexample,
     `PolynomialJSets.exists_disjoint_subsets,
     `PolynomialJSets.exists_jp_cell,
-    `PolynomialJSets.exists_jp_meets_slices]
+    `PolynomialJSets.exists_jp_meets_slices,
+    `IntersectingShadowThreshold.theorem_one,
+    `IntersectingShadowThreshold.isLeast_threshold,
+    `IntersectingShadowThreshold.sufficient_threshold_iff,
+    `IntersectingShadowThreshold.threshold_rational,
+    `IntersectingShadowThreshold.theorem_two,
+    `IntersectingShadowThreshold.isLeast_constantThreshold,
+    `IntersectingShadowThreshold.isLeast_all_widths,
+    `IntersectingShadowThreshold.threshold_lt_constantThreshold,
+    `IntersectingShadowThreshold.katona_no_size_condition,
+    `IntersectingShadowThreshold.isLeast_self,
+    `IntersectingShadowThreshold.threshold_example,
+    `IntersectingShadowThreshold.isLeast_example]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

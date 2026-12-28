@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 604 ranked results:** ✅ 292 verified · 🟡🟢 73 partial · ⬜ 239 none
+**Lean proofs of the 604 ranked results:** ✅ 293 verified · 🟡🟢 73 partial · ⬜ 238 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -273,7 +273,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **279.** [Sharp Fourier rank for plateaued spectra and the dimension of bent families](results/plateaued-fourier-rank/) | ✅ | **556.** [Seven-speed Amended Loneliness Spectrum Conjecture](results/seven-speed-spectrum/) | 🟢 |
 | **280.** [Hou–Wang’s expanded trees with shared minimum-degree neighbors](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hou-wang-shared-neighbors/README.md) | ⬜ | **557.** [Six-speed Loneliness Spectrum Conjecture](results/six-speed-spectrum/) | 🟢 |
 | **281.** [Aljohani–Bamberg–Cameron on forbidden single-point intersections](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-intersection-cocliques/README.md) | ⬜ | **558.** [Five-speed Loneliness Spectrum Conjecture](results/five-speed-spectrum/) | 🟢 |
-| **282.** [Frankl–Katona on sharp size thresholds for intersecting shadows](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/intersecting-shadow-threshold/README.md) | ⬜ | **559.** [Benfield–Lippard’s stable Waring-gap symmetry conjecture](results/benfield-lippard-waring-gap-symmetry/) | ✅ |
+| **282.** [Frankl–Katona on sharp size thresholds for intersecting shadows](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/intersecting-shadow-threshold/README.md) | ✅ | **559.** [Benfield–Lippard’s stable Waring-gap symmetry conjecture](results/benfield-lippard-waring-gap-symmetry/) | ✅ |
 | **283.** [Huang–Rao on the largest degrees in intersecting families](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/intersecting-family-degree/README.md) | ⬜ | **560.** [Heim–Neuhauser–Tröger’s plane-partition polynomial Turán conjecture](results/heim-neuhauser-troeger-plane-partition-turan/) | ✅ |
 | **284.** [Chen–Liu–Qi–Yang on full stars with bounded matching number](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/full-star-matching/README.md) | ⬜ | **561.** [Heim–Neuhauser’s plane-partition polynomization conjecture](results/heim-neuhauser-plane-partition-polynomization/) | ✅ |
 | **285.** [Haslegrave–Michaeli–Nixon on the rigidity of complements](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bounded-degree-complement-rigidity/README.md) | ⬜ | **562.** [Charlton et al.’s distinct D’Arcais zeros question](results/darcais-distinct-right-half-plane-zeros/) | ✅ |

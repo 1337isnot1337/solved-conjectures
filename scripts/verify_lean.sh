@@ -10399,6 +10399,19 @@ modules=(
   Conjectures.PolynomialJSets.Forbidden
   Conjectures.PolynomialJSets.Uncountable
   Conjectures.PolynomialJSets
+  Conjectures.IntersectingShadowThreshold.Asymp
+  Conjectures.IntersectingShadowThreshold.Basic
+  Conjectures.IntersectingShadowThreshold.Cascade
+  Conjectures.IntersectingShadowThreshold.Colex
+  Conjectures.IntersectingShadowThreshold.Constant
+  Conjectures.IntersectingShadowThreshold.Example
+  Conjectures.IntersectingShadowThreshold.Lower
+  Conjectures.IntersectingShadowThreshold.Payment
+  Conjectures.IntersectingShadowThreshold.Sections
+  Conjectures.IntersectingShadowThreshold.Threshold
+  Conjectures.IntersectingShadowThreshold.Upper
+  Conjectures.IntersectingShadowThreshold.Width
+  Conjectures.IntersectingShadowThreshold
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

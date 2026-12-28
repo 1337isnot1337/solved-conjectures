@@ -1419,7 +1419,7 @@ For the separate open question on maximum independent sets see the [fixed-ratio 
 
 | Problem | Result | Formalization | Evidence |
 | --- | --- | --- | --- |
-| [Frankl–Katona on sharp size thresholds for intersecting shadows](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/intersecting-shadow-threshold/README.md) | [Problem 7.4](https://real.mtak.hu/221015/1/1-s2.0-S0097316521001096-main.pdf#page=20). Finite formulas give the least constant at each width and the least one for all widths at once. The sharp constant can be nonintegral. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/intersecting-shadow-threshold/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/intersecting-shadow-threshold/REVIEW.md) |
+| [Frankl–Katona on sharp size thresholds for intersecting shadows](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/intersecting-shadow-threshold/README.md) | [Problem 7.4](https://real.mtak.hu/221015/1/1-s2.0-S0097316521001096-main.pdf#page=20). Finite formulas give the least constant at each width and the least one for all widths at once. The sharp constant can be nonintegral. | ✅ Complete | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/intersecting-shadow-threshold/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/intersecting-shadow-threshold/REVIEW.md) · [Lean scope](results/intersecting-shadow-threshold/FORMALIZATION.md) |
 
 ## Full stars with a bounded matching number
 
