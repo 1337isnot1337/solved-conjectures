@@ -11274,6 +11274,11 @@ modules=(
   Conjectures.StabbingTrianglesFlats.Scales
   Conjectures.StabbingTrianglesFlats.Signs
   Conjectures.StabbingTrianglesFlats
+  Conjectures.NonPeakPointsFinitePaths.Algebra
+  Conjectures.NonPeakPointsFinitePaths.Distance
+  Conjectures.NonPeakPointsFinitePaths.Field
+  Conjectures.NonPeakPointsFinitePaths.Transport
+  Conjectures.NonPeakPointsFinitePaths
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

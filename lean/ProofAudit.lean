@@ -19518,7 +19518,20 @@ run_cmd do
     `StabbingTrianglesFlats.isGreatest_admissible,
     `StabbingTrianglesFlats.stabbingConstant_eq,
     `StabbingTrianglesFlats.stabbingConstant_eq_of_admissible,
-    `StabbingTrianglesFlats.lowerBound_of_quadratic_error]
+    `StabbingTrianglesFlats.lowerBound_of_quadratic_error,
+    `NonPeakPointsFinitePaths.random_path,
+    `NonPeakPointsFinitePaths.ae_exists_path,
+    `NonPeakPointsFinitePaths.ae_exists_simple_arc,
+    `NonPeakPointsFinitePaths.exists_simple_arc,
+    `NonPeakPointsFinitePaths.exists_arc_of_not_isPeakPoint,
+    `NonPeakPointsFinitePaths.gleason_path,
+    `NonPeakPointsFinitePaths.random_path_of_field,
+    `NonPeakPointsFinitePaths.gleasonRel_of_cauchyDiff_ne_zero,
+    `NonPeakPointsFinitePaths.isPeakPoint_iff,
+    `NonPeakPointsFinitePaths.exists_common_measures,
+    `NonPeakPointsFinitePaths.gleasonRel_equivalence,
+    `NonPeakPointsFinitePaths.IsGleasonPart.measurableSet,
+    `NonPeakPointsFinitePaths.measurable_lengthIn]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
