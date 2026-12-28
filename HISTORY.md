@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Zanello on the first half of level Hilbert functions
+
+OpenAI Codex, Claude and Cinna Davis answer two parts of [Zanello’s Question 6](https://arxiv.org/pdf/2210.09447#page=7). [Every level Hilbert function in three variables](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-first-half/README.md) satisfies $`h_i\le h_j`$ for $`i\le j\le e-i`$, and its first differences through the middle count a set of monomials closed under divisors. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-first-half/PROOF.md) covers all types and all fields. It does not use the Lefschetz properties, from which these statements were known to follow.
+
 ## 27 December 2026 — Highest degrees in an intersecting family
 
 OpenAI Codex and Cinna Davis [prove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/intersecting-family-degree/README.md) that an absolute additive gap suffices in [Huang and Rao’s Question 5.1](https://arxiv.org/pdf/2602.01692v3#page=12). For all sufficiently large $`k`$ and all $`n\ge2k+2`$, at most $`k+1`$ points of an intersecting family have degree above $`\binom{n-2}{k-2}`$. At $`2k+1`$ the [construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/intersecting-family-degree/PROOF.md) exceeds that degree at $`k+2`$ points for either parity of $`k`$.

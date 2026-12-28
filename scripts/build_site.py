@@ -404,6 +404,7 @@ STATUS_LABEL_SLUGS = {
     "Øksendal’s question on curves that end at a non-peak point": "non-peak-points-finite-paths",
     "Liu–Norin–Wood on tree-decompositions of 3-dimensional grids": "tree-treewidth-3d-grids",
     "Cameron’s question on groups containing all abelian groups of order p^m": "abelian-minimum-covers",
+    "Zanello on the first half of level Hilbert functions": "zanello-level-first-half",
     "Bukh–Matoušek–Nivasch on flats of codimension two that stab many triangles": "stabbing-triangles-flats",
     "Berndtsson’s conjecture on zeros close to the reals": "berndtsson-zeros-near-reals",
     "Dvořák and coauthors on nearest-neighbour graphs in products": "nearest-neighbour-product-structure",
