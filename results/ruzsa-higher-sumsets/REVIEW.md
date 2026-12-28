@@ -20,7 +20,7 @@ For the construction with bounded $`m`$, the second reader checked that cancella
 
 A third Codex session checked the landing-page statement and the two calculations below against the proofs. The landing page now repeats the full interval for $`\alpha`$ at the reader’s suggestion. This reading concerned the examples and statement only.
 
-These were internal mathematical checks. There is no formal proof here.
+These were internal mathematical checks. A Lean proof was [added later](FORMALIZATION.md).
 
 ## Two checks by hand
 

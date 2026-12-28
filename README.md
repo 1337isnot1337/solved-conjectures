@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 588 ranked results:** ✅ 284 verified · 🟡🟢 73 partial · ⬜ 231 none
+**Lean proofs of the 588 ranked results:** ✅ 285 verified · 🟡🟢 73 partial · ⬜ 230 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -12,7 +12,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | Problem | Lean verification status | Problem | Lean verification status |
 | :--- | :---: | :--- | :---: |
 | **1.** [Erdős–Graham’s proportional discrepancy question (Erdős 176)](results/erdos-176-proportional/) | ✅ | **26.** [Hàn–Rödl–Szabó density Folkman conjecture](results/bollobas-erdos-tuza-maximum-sets/) | ✅ |
-| **2.** [Unrestricted fast Johnson–Lindenstrauss embeddings](results/fast-johnson-lindenstrauss/) | ✅ | **27.** [Ruzsa’s exponent gap for higher sumsets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ruzsa-higher-sumsets/README.md) | ⬜ |
+| **2.** [Unrestricted fast Johnson–Lindenstrauss embeddings](results/fast-johnson-lindenstrauss/) | ✅ | **27.** [Ruzsa’s exponent gap for higher sumsets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ruzsa-higher-sumsets/README.md) | ✅ |
 | **3.** [Ruzsa’s question on progressions in uniform sets](results/ruzsa-uniform-progressions/) | ✅ | **28.** [Bencs–Csikvári’s Tutte limit for regular graphs](results/random-cluster-regular/) | ✅ |
 | **4.** [Saxton–Yu’s permanent conjecture](results/saxton-yu/) | ✅ | **29.** [Unavoidable polynomial equations in J-sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unavoidable-equations-j-sets/README.md) | ⬜ |
 | **5.** [Erdős’s logarithmic representation problem](results/erdos-66-logarithmic-bases/) | ✅ | **30.** [Mohar–Wu’s fractional Erdős–Hajnal conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fractional-erdos-hajnal/README.md) | 🟡 |

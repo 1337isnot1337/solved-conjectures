@@ -5265,6 +5265,10 @@ The Lean module [`SqucoChromaticNumber.lean`](https://github.com/1337isnot1337/s
 
 The Lean module [`AlonErdosHolzmanKrivelevich.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/AlonErdosHolzmanKrivelevich.lean) proves the written theorems and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-erdos-holzman-krivelevich/FORMALIZATION.md).
 
+## Ruzsa’s exponent gap for higher sumsets
+
+The Lean module [`RuzsaHigherSumsets.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/RuzsaHigherSumsets.lean) proves the written theorems and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ruzsa-higher-sumsets/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite
