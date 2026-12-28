@@ -13,7 +13,7 @@ Two other Codex sessions, 10 and 18, independently reviewed both proofs and comp
 
 For GitHub rendering, the line break command in the sieve's two-case display subsequently moved to the beginning of its continuation line. The formula is unchanged. The resulting proof has SHA-256 `e7acc684f954c52ecf2edf897bfd1e2c1f4684c8a3391e53945e74b7b2aee01e`.
 
-These were mathematical reviews. Neither reviewer certified priority or checked the program. There is no Lean verification of this result.
+These were mathematical reviews. Neither reviewer certified priority or checked the program. There was no Lean verification at the time of these reviews. The result was later [formalized in Lean](FORMALIZATION.md).
 
 ## Direct enumeration
 

@@ -8,7 +8,7 @@
 * An independent Claude session read the same proof and recomputed the argument by hand. It checked in particular the estimates $`O_r(s^{q/2}(1-2^{-q})^s)`$ in rank $`q\lt r`$ and $`O_r(s^{r/2}e^{-2s^{1/3}})`$ for the atypical full-rank contribution. It verified $`\det Q=(r+1)/4^r`$, all three ranges in the characteristic-function estimate, the alternating remainder signs and the nonzero integral. It confirmed that $`k=n/2-1`$ satisfies the printed hypothesis and found no gap.
 * The Codex reader separately checked the range extension with the main lemma as given. It verified the multinomial and conditional constants, location of the mode, parity, both deletion weights, uniform convergence as the central index grows, and that the conclusion allows a different set for each pair of parameters. No gap was found.
 
-These were independent internal readings. There has been no journal review or Lean verification. The source readings did not amount to an exhaustive search for prior work.
+These were independent internal readings. There has been no journal review. A [Lean proof](FORMALIZATION.md) was added later. The source readings did not amount to an exhaustive search for prior work.
 
 ## Versions
 

@@ -1,0 +1,44 @@
+{
+  "name": "Finding every continued fraction pattern in a bounded list of multiples",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "number-theory",
+    "dynamical-systems"
+  ],
+  "goal": "Prove2MeRecurringQuotients.uniform_scale",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeRecurringQuotients",
+      "title": "Finding every continued fraction pattern in a bounded list of multiples — definitions",
+      "file": "Definitions/Def_Prove2MeRecurringQuotients.lean",
+      "natural_language_statement": "Starting from the fractional part, iterate the fractional part of the reciprocal. The successive integer parts of reciprocals are the partial quotients after the integer part. Words start at zero-based indices. The preceding denominator is q₀ = 1, q₁ = a₁, qᵢ₊₂ = aᵢ₊₂qᵢ₊₁ + qᵢ. Bad approximation means q|qx−a| ≥ c for all positive q and integral a.",
+      "source": "Einsiedler, Fishman and Shapira, Question 5.7. Uniform theorem (1)–(2) in the proof extension. https://people.math.ethz.ch/~einsiedl/EFS6.pdf#page=17",
+      "tags": [
+        "number-theory",
+        "dynamical-systems",
+        "continued-fractions"
+      ],
+      "readback_sha256": "c420bc7ac3017d178853ad2b8791e01eda88677b8ea1d19f945782c182173426",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "definitions-readback.md"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeRecurringQuotients.uniform_scale",
+      "title": "Finding every continued fraction pattern in a bounded list of multiples",
+      "file": "missions/continued-fraction-patterns-multiples/goal.lean",
+      "natural_language_statement": "Fix a positive bad approximation constant c, a positive divisor M and a nonempty word w of positive integers. There are positive integers N,L and a threshold Y > 1 such that for every α with that constant and every X ≥ Y, some positive multiple n of M at most N has w in the continued fraction of nα immediately after a convergent with denominator in [exp(−L)X,exp(L)X].\n\n[Original source](https://people.math.ethz.ch/~einsiedl/EFS6.pdf#page=17) · [Published result](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/continued-fraction-patterns-multiples/README.md) · [Proof 1](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/continued-fraction-patterns-multiples/PROOF.md) · [Proof 2](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/continued-fraction-patterns-multiples/UNIFORM.md) · [Source and scope](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/continued-fraction-patterns-multiples/REVIEW.md) · [Bugeaud, Problem 10.55](https://staff.dc.uba.ar/becher/aa/Bugeaud2012.pdf#page=240) · [Earlier results](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/continued-fraction-patterns-multiples/SOURCES.md)",
+      "source": "Einsiedler, Fishman and Shapira, Question 5.7. Uniform theorem (1)–(2) in the proof extension. https://people.math.ethz.ch/~einsiedl/EFS6.pdf#page=17",
+      "tags": [
+        "number-theory",
+        "dynamical-systems",
+        "continued-fractions"
+      ],
+      "readback_sha256": "0484a0e4e866836d5fe869314f3bbfcaf86f8473c5b3c0ce6a7ae7912e328858",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "goal-readback.md"
+    }
+  ],
+  "description": "description.md"
+}

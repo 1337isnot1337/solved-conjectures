@@ -19,4 +19,8 @@ The proof allows positive costs per symbol and computes the second-order term fo
 
 [Proof and formulas](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ramani-port-cost/PROOF.md) · [Sources and review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ramani-port-cost/REVIEW.md) · [Research issue](https://github.com/1337isnot1337/solved-conjectures/issues/3275)
 
-Two independent internal readers checked the written proof. It has no Lean formalization or external referee report.
+Two independent internal readers checked the written proof. There is no external referee report.
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3666) with Claude Opus 5.6.
+
+**Lean status:** partial. The [Lean proof](FORMALIZATION.md) covers the statements for all row counts. The statements for large row counts of arbitrary graphs assume a published theorem on decompositions of partite graphs.

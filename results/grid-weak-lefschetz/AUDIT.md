@@ -23,7 +23,13 @@ The source is [Favacchio and Migliore, *On the weak Lefschetz property for certa
 
 ## Mathematical readings
 
-An OpenAI Codex session that took no part in the work read the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/grid-weak-lefschetz/PROOF.md) completely and found no gap. It noticed the misprint in Lemma 4.1(a) of the paper, and the proof now derives the formula directly. A second independent reading has been requested.
+An OpenAI Codex session that took no part in the work read the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/grid-weak-lefschetz/PROOF.md) completely and found no gap. It noticed the misprint in Lemma 4.1(a) of the paper, and the proof now derives the formula directly.
+
+On 28 December 2026 a second OpenAI Codex session, independent of the author and the first reader, read the full [submitted proof](https://github.com/1337isnot1337/solved-conjectures/blob/e3b64a1522724de3c7690f8dfe8512cc0c566c61/results/grid-weak-lefschetz/PROOF.md) and found no gap. Its SHA-256 digest is `41299cbcac4f2bfb2f39ca8479c409306782f88cde7f0c4021d60db700db1f3c`. This was an internal review.
+
+The reader compared [Conjecture 8.1](https://arxiv.org/pdf/2406.09571v2#page=13) and the inputs to Corollary 2 with the paper. In degree $`d+\beta-1`$, duality gives multiplicity $`\beta`$ in the projected plane. This agrees with the proof of [Lemma 4.1](https://arxiv.org/pdf/2406.09571v2#page=5). The consecutive syzygies give the second sum in (2). The reader also checked the index change in (6), the extra term from the truncated binomial coefficient at $`m=0`$ in Lemma 3 and the count of the $`a-r`$ unmatched elements in Lemma 4. Each contributes at least one when $`b\gt a`$.
+
+The reader checked the strict inequality in the example $`(a,b,d)=(2,3,4)`$ over the rationals. Choose the two points of one ruling as the coordinate points and the three of the other as the coordinate points and $`[1:1]`$. The algebra is then the tensor product of two copies of $`K[x,y]/(x^4,y^4,(x+y)^4)`$. Each has Hilbert function $`(1,2,3,4,2,0,\ldots)`$. In degree five, multiplication of $`(x+y)^4`$ by $`x`$ and $`y`$ modulo $`(x^4,y^4)`$ gives a two-by-two matrix with diagonal entries 6 and off-diagonal entries 4. Its determinant is 20. The tensor product has dimension $`2\cdot 3+4\cdot 4+3\cdot 2=28`$ in degree six, whereas the restriction bound is $`1+17+9+3=30`$.
 
 ## Computer check
 

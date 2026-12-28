@@ -133,4 +133,4 @@ With one Boolean variable per edge these conditions give 6,288 clauses. They are
 - [rup.cpp](rup.cpp) checks a clausal refutation by unit propagation. Glucose 4, called through python-sat 1.9, produced a refutation, and the checker accepted it after 63,970 steps. It rejects a truncated refutation and a false step. CaDiCaL 1.5.3 also reports the system unsatisfiable.
 - `python3 verify.py cnf2 second.cnf` writes a second encoding, built from words instead of the graph and without assuming a source. CaDiCaL 1.5.3 reports it unsatisfiable too. This run has no checked refutation, but it indicates that Proposition 3 does not depend on condition 3.
 
-The proof has not been formalized in Lean and has not been refereed.
+The proof was [formalized in Lean](FORMALIZATION.md) later. It has not been refereed.
