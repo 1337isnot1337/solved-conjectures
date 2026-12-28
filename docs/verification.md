@@ -5751,3 +5751,12 @@ python3 -O analyst/certify_G3_D_full_iv.py --part all --workers 4
 ```
 
 For the optional floating-point comparison, run `python3 -O results/bardakov-kozlovskaya-even-coefficients/analyst/verify_G3_empirical_corners.py` from the repository root.
+
+## A consecutive-width skew Schur interlacing counterexample
+
+Read the [proof and review](../docs/research-results/skew-schur-width-interlacing/README.md). From the repository root
+
+```sh
+python3 -B docs/research-results/skew-schur-width-interlacing/verify_width_interlacing_obstruction.py
+python3 -B docs/research-results/skew-schur-width-interlacing/verify_width_interlacing_roots.py
+```

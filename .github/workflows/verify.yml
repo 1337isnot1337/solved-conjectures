@@ -120,6 +120,11 @@ jobs:
       - name: Check BSC pair, shell and random walk bounds
         if: ${{ !contains(steps.scope.outputs.skip, ',v550,') }}
         run: python3 -I -B results/bsc-reliability/check.py
+      - name: Check skew-schur-width-interlacing
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3715,') }}
+        run: |
+          python3 -B docs/research-results/skew-schur-width-interlacing/verify_width_interlacing_obstruction.py
+          python3 -B docs/research-results/skew-schur-width-interlacing/verify_width_interlacing_roots.py
       - name: Check Searles flips and comparison walls
         if: ${{ !contains(steps.scope.outputs.skip, ',v558,') }}
         run: |

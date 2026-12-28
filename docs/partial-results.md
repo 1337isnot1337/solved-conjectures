@@ -307,6 +307,8 @@ These entries have later solutions, pending claims or earlier work that affects 
 
 ## Supplements and corrections
 
+- [A consecutive-width skew Schur interlacing counterexample](../docs/research-results/skew-schur-width-interlacing/README.md). For the shapes (2,2,1)/(1) and (3,3,2)/(2) over nine letters, both degree-15 Ehrhart numerators have real roots, and those roots fail to alternate.
+
 - [Two-set permutations, Erdős 197](../results/erdos-197-two-set-permutations/). A full Lean claim posted on 3 December predates this collection’s 12 December argument. The entry is unranked pending review.
 
 - [Signed sets with heterogeneous and biased labels](../results/borg-signed-set-strictness/). [thriller1982’s 10 December theorem](https://github.com/thriller1982/borg-signed-sets-chang-liu-liu-equality/blob/fac5524540503b24a46cf8ed17f02a3d74d998d4/PREPRINT.md#1-statement) proves the common-alphabet strictness criterion and classifies equality. The supplements treat coordinate-specific alphabets, biased labels and a restricted higher-intersection template.

@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — A consecutive-width skew Schur interlacing counterexample
+
+For the shapes (2,2,1)/(1) and (3,3,2)/(2) over nine letters, both degree-15 Ehrhart numerators have real roots, and those roots fail to alternate. [Publication note](docs/research-results/skew-schur-width-interlacing/README.md).
+
 ## 28 December 2026 — Lean proof on optimal tree-decompositions
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the theorem for maximum degree four](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/optimal-tree-decompositions-degree-four/FORMALIZATION.md). The proof defines tree-decompositions and treewidth and shows that the complete graph on five vertices forces the bound of four.
