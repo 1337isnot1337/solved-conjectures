@@ -1,5 +1,41 @@
 # History
 
+## 28 December 2026 — Lean proof on closeness and coarse structures
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3715) with Claude Opus 5.6. New Lean modules answer [Problems 2.11 and 2.14 of Banakh and Protasov](results/closeness-coarse-structures/FORMALIZATION.md) in ZFC. They also cover the related question of Protasov on cellular structures.
+
+## 28 December 2026 — Lean proof for Kroó’s irrational exponent problem
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3714) with Claude Opus 5.6. New Lean modules answer [Problem 5 in Kroó’s survey](results/kroo-l-alpha-spheres/FORMALIZATION.md) on homogeneous approximation, for every real exponent between 0 and 1 and in every dimension.
+
+## 28 December 2026 — Lean proof on girth and homomorphisms
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3713) with Claude Opus 5.6. New Lean modules answer [Problem 10.1 of D. T. Soukup’s list](results/girth-clique-free-targets/FORMALIZATION.md). The statement is true for girth bounds up to 5 and false from 6 on. The theorem on Henson’s graph is covered too.
+
+## 28 December 2026 — Lean proof on common uncountably chromatic subgraphs
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3712) with Claude Opus 5.6. A new Lean module answers [Problems 4.2 and 4.3 of D. T. Soukup’s list](results/common-uncountable-chromatic-subgraphs/FORMALIZATION.md) in ZFC, with one graph for both. It also proves that a Countryman line exists.
+
+## 28 December 2026 — Lean proof of the reciprocal approximation rate
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the exact rate of reciprocal polynomial approximation on the half-line](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-reddy-reciprocal-approximation/FORMALIZATION.md). This answers Problem 2 of Erdős and Reddy. The two readings of their Problem 10 are covered too.
+
+## 28 December 2026 — Lean disproof of Yang’s depth conjecture
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the proof that Yang’s Conjecture 5.1 is false](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/yang-kappa-depth/FORMALIZATION.md), with the sequence of depth 82 in the written proof. They also cover the printed form of the recurrence.
+
+## 28 December 2026 — Lean proof on inverses of cliques in Cayley graphs
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the counterexamples to Cameron’s Problem 20](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/inverse-cliques/FORMALIZATION.md), on square grids and on $`2\times2`$ matrices.
+
+## 28 December 2026 — Lean proof of the last Ulam–Zahorski case
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the last case of the Ulam–Zahorski problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ulam-zahorski-d1-d2/FORMALIZATION.md): every differentiable function agrees with a $`C^2`$ function on a non-empty perfect set. They include Whitney’s extension theorem for $`C^2`$ functions and compact subsets of the line.
+
+## 28 December 2026 — Lean proof of Kroó’s logarithmic lower bound
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [Kroó’s lower bound for homogeneous approximation](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kroo-lower-bound-corners/FORMALIZATION.md) on convex bodies symmetric about the origin with a corner. The error is at least a constant over log n. This answers Problems 3 and 4 of Kroó’s survey.
+
 ## 28 December 2026 — Lean proof on domination in tournaments
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the proof that Conjectures 4 and 5 of Colinot and Newman are false](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-domination-fractional-dichromatic/FORMALIZATION.md). The formalization includes the explicit tournaments on 114 and 670 vertices.
@@ -7,10 +43,6 @@
 ## 28 December 2026 — Lean disproof of Beringer’s Conjecture B
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the proof that Beringer’s Conjecture B is false](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/beringer-conjecture-b/FORMALIZATION.md). The formalization includes Zeng’s theorem that his digraph is dangerous.
-
-## 28 December 2026 — Lean proof on closeness and coarse structures
-
-New Lean modules answer [Problems 2.11 and 2.14 of Banakh and Protasov](results/closeness-coarse-structures/FORMALIZATION.md) in ZFC. They also cover the related question of Protasov on cellular structures.
 
 ## 28 December 2026 — Lean proof on the homomorphism threshold of the gem
 

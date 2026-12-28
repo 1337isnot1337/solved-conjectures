@@ -21,6 +21,8 @@ Both are from I. Protasov and K. Protasova, [*Closeness and linkness in balleans
 
 [Proof](PROOF.md) · [Review](REVIEW.md) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3611)
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3715) with Claude Opus 5.6.
+
 **Lean status:** full. The theorem and the answers to all these questions are [proved in Lean](FORMALIZATION.md).
 
 ## How the proof works

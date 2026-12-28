@@ -164,6 +164,15 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 
 | Note | Status | Checked scope and remaining gap |
 | --- | --- | --- |
+| Banakh–Protasov on closeness and metrizability | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/closeness-coarse-structures/FORMALIZATION.md) |
+| Kroó’s irrational exponent problem for homogeneous approximation | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kroo-l-alpha-spheres/FORMALIZATION.md) |
+| Soukup’s problem on girth and homomorphisms | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/girth-clique-free-targets/FORMALIZATION.md) |
+| Soukup’s problems on common uncountably chromatic subgraphs | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/common-uncountable-chromatic-subgraphs/FORMALIZATION.md) |
+| Erdős–Reddy’s reciprocal approximation problem | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-reddy-reciprocal-approximation/FORMALIZATION.md) |
+| Yang’s depth conjecture for reciprocal sums | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/yang-kappa-depth/FORMALIZATION.md) |
+| Cameron’s question on inverses of cliques in Cayley graphs | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/inverse-cliques/FORMALIZATION.md) |
+| The last case of the Ulam–Zahorski interpolation problem | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ulam-zahorski-d1-d2/FORMALIZATION.md) |
+| Kroó’s logarithmic lower bound for symmetric convex polytopes | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kroo-lower-bound-corners/FORMALIZATION.md) |
 | Colinot–Newman on domination and the fractional dichromatic number of tournaments | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-domination-fractional-dichromatic/FORMALIZATION.md) |
 | Beringer’s Conjecture B on subdivisions and paradoxical reference graphs | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/beringer-conjecture-b/FORMALIZATION.md) |
 | Gishboliner–Huang–Liu on the homomorphism threshold of the gem | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/homomorphism-threshold-gem/FORMALIZATION.md) |
@@ -519,7 +528,6 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 | Frankl–Gehér–Sagdeev–Tóth’s strictly convex coloring conjecture | Complete | `FranklGeherSagdeevTothStrictConvexity.strict_convex_counterexample` proves the [counterexample](../results/frankl-geher-sagdeev-toth-strict-convexity/PROOF.md) in real five-space, with no assumed theorem. The two earlier positive notes are not covered. [Scope](../results/frankl-geher-sagdeev-toth-strict-convexity/FORMALIZATION.md) |
 | Plasma AI’s rainbow seven-cycle questions and exact odd-cycle thresholds | Complete | `RainbowSevenCycle` proves Questions 1–5 and the exact odd-cycle threshold unconditionally with no Szemerédi regularity lemma import: `scarce_walks_lemma` and `walk_to_cycle_cleaning` (Q5), `sharp_seven_cycle_density_curve` (Q1), `unified_linear_stability` and `threshold_*` (Q2–Q4), and `exact_odd_cycle_threshold` with full extremal characterization. [Scope](../results/rainbow-seven-cycle/FORMALIZATION.md) |
 | Hàn–Rödl–Szabó density Folkman conjecture | Complete | `DensityFolkman` proves `densityFolkman_main`, `han_rodl_szabo_conjecture1_disproof`, `uniformHitting_unconditional`, `erdosRogers_uniform`, `coloringLemma_unconditional` and `valiant_brebner_routing_lemma` unconditionally with no assumed theorem. The separate fixed-ratio and regular Bollobás–Erdős–Tuza supplements remain written. [Scope](../results/bollobas-erdos-tuza-maximum-sets/FORMALIZATION.md) |
-| Banakh–Protasov on closeness and metrizability | Complete | [Scope](../results/closeness-coarse-structures/FORMALIZATION.md) |
 
 The full verification receipts are collected in [Lean verification checkpoints, part 1](lean-checkpoints-1.md), [Lean verification checkpoints, part 2](lean-checkpoints-2.md).
 

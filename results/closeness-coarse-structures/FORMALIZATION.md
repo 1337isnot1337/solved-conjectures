@@ -1,5 +1,7 @@
 # Lean formalization
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3715) with Claude Opus 5.6.
+
 The Lean development proves both theorems of the [written proof](PROOF.md) and its Remarks 1, 2 and 3. It assumes no published theorem.
 
 Source: [main module](../../lean/Conjectures/ClosenessCoarseStructures.lean), [definitions](../../lean/Conjectures/ClosenessCoarseStructures/Basic.lean), [structures from ultrafilters](../../lean/Conjectures/ClosenessCoarseStructures/Cuts.lean), [cellular structures](../../lean/Conjectures/ClosenessCoarseStructures/Cellular.lean). All names below are in the namespace `ClosenessCoarseStructures`.
