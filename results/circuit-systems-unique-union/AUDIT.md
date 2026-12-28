@@ -23,7 +23,15 @@ The proof uses Propositions 3.5, 3.6 and 3.7, Corollary 3.8 and Theorems 3.10 an
 
 ## Mathematical readings
 
-An OpenAI Codex session that took no part in the work read the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/circuit-systems-unique-union/PROOF.md) completely, including the comparison with both papers, and found no gap. It took the published theorems as inputs. A second independent reading has been requested.
+An OpenAI Codex session that took no part in the work read the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/circuit-systems-unique-union/PROOF.md) completely, including the comparison with both papers, and found no gap. It took the published theorems as inputs.
+
+On 28 December 2026 a second OpenAI Codex session, independent of the author and the first reader, read the full [submitted proof](https://github.com/1337isnot1337/solved-conjectures/blob/0a9062518c4ec204bcca9ac053926147f5403c2b/results/circuit-systems-unique-union/PROOF.md) and found no gap. Its SHA-256 digest is `844f032814f9ec7f56c1980e209d869e1b19e141d69561b4eb2182cf5ca0bfd6`. This was an internal review.
+
+The reader compared the two conjectures and Question 7.6 with [the original statements](https://arxiv.org/pdf/2609.13361v1#page=22) and checked (F1) to (F6) against [Corry and coauthors](https://arxiv.org/pdf/2509.11460v1#page=8), taking those results as inputs.
+
+For Theorem 1, contracting all but one element of the circuit leaves the last element as a loop. The first component in Step 4 must have an index meeting the circuit, since equality of the two ranks would otherwise split the original matroid. After omitting that index, the dependent set from the new last component lies inside a circuit of the contraction, so it is the whole circuit. In Step 6 the same minimality argument applies to the nonempty part of the smaller circuit outside the contracted set.
+
+For Theorem 2, a removed index cannot occur in any representation of the target circuit. At termination the multiplicity bound excludes a proper subfamily with the same unique union. For Theorem 3, minimality in both directions identifies the bonds with the circuits, including when the graph has parallel edges. In [Example 6.8](https://arxiv.org/pdf/2609.13361v1#page=20), every nonempty subset of the five edges forms a forest with at least two leaves. Deleting the central edge preserves the four leaves of the full tree, which verifies the collision in the remark.
 
 ## Computer check
 
