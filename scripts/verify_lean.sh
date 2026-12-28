@@ -10659,6 +10659,10 @@ modules=(
   Conjectures.KrooLAlphaSpheres.Peaks
   Conjectures.KrooLAlphaSpheres.Vanishing
   Conjectures.KrooLAlphaSpheres
+  Conjectures.ClosenessCoarseStructures.Basic
+  Conjectures.ClosenessCoarseStructures.Cellular
+  Conjectures.ClosenessCoarseStructures.Cuts
+  Conjectures.ClosenessCoarseStructures
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

@@ -18883,7 +18883,15 @@ run_cmd do
     `KrooLAlphaSpheres.mem_limitClass_iff_of_isCompact,
     `KrooLAlphaSpheres.mem_limitClass_lpSphere_iff,
     `KrooLAlphaSpheres.eq_commonZeros_of_forall_iff,
-    `KrooLAlphaSpheres.commonZeros_lpSphere_two]
+    `KrooLAlphaSpheres.commonZeros_lpSphere_two,
+    `ClosenessCoarseStructures.exists_nonmetrizable_deltaEquiv_usual,
+    `ClosenessCoarseStructures.problem_2_14,
+    `ClosenessCoarseStructures.problem_2_11,
+    `ClosenessCoarseStructures.metrizable_not_deltaRigid,
+    `ClosenessCoarseStructures.isCellular_of_deltaEquiv,
+    `ClosenessCoarseStructures.mk_smaller,
+    `ClosenessCoarseStructures.mk_finitary_deltaEquiv_usual,
+    `ClosenessCoarseStructures.eq_of_deltaEquiv_of_isMetrizable]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
