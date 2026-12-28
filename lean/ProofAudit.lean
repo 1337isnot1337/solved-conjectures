@@ -19389,7 +19389,19 @@ run_cmd do
     `ListColourUniversal.lt_of_contains_choosable,
     `ListColourUniversal.exists_degenerate_larger_lists,
     `ListColourUniversal.alon_choice_number,
-    `ListColourUniversal.IsUniversal.contains]
+    `ListColourUniversal.IsUniversal.contains,
+    `HomomorphismThresholdPositivity.theorem_one,
+    `HomomorphismThresholdPositivity.theorem_two,
+    `HomomorphismThresholdPositivity.theorem_three,
+    `HomomorphismThresholdPositivity.lemma_four,
+    `HomomorphismThresholdPositivity.proposition_five,
+    `HomomorphismThresholdPositivity.vcHomThreshold_pos,
+    `HomomorphismThresholdPositivity.family_pos,
+    `HomomorphismThresholdPositivity.all_odd_cycles_eq_zero,
+    `HomomorphismThresholdPositivity.exists_target,
+    `HomomorphismThresholdPositivity.oddCycles_le_homThreshold,
+    `HomomorphismThresholdPositivity.vcHomThreshold_le,
+    `HomomorphismThresholdPositivity.homThreshold_oddCycle_pos]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

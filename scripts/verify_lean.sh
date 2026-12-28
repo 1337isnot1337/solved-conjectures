@@ -11131,6 +11131,14 @@ modules=(
   Conjectures.ListColourUniversal.Sparse
   Conjectures.ListColourUniversal.Two
   Conjectures.ListColourUniversal
+  Conjectures.HomomorphismThresholdPositivity.Basic
+  Conjectures.HomomorphismThresholdPositivity.Dense
+  Conjectures.HomomorphismThresholdPositivity.Ramsey
+  Conjectures.HomomorphismThresholdPositivity.Shift
+  Conjectures.HomomorphismThresholdPositivity.Sparse
+  Conjectures.HomomorphismThresholdPositivity.Template
+  Conjectures.HomomorphismThresholdPositivity.Upper
+  Conjectures.HomomorphismThresholdPositivity
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

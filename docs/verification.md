@@ -5820,6 +5820,10 @@ The Lean module [`UnavoidableEquationsJSets.lean`](https://github.com/1337isnot1
 
 The Lean module [`ListColourUniversal.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/ListColourUniversal.lean) proves that a universal graph exists exactly for lists of size at most 2. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/list-colour-universal/FORMALIZATION.md).
 
+## Gishboliner–Huang–Liu on positive homomorphism thresholds
+
+The Lean module [`HomomorphismThresholdPositivity.lean`](../lean/Conjectures/HomomorphismThresholdPositivity.lean) proves that the homomorphism threshold of every non-bipartite graph is positive, also if only graphs of VC-dimension at most 4 are considered. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/homomorphism-threshold-positivity/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

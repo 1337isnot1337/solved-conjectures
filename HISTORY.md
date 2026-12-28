@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on positive homomorphism thresholds
+
+New Lean modules prove that [the homomorphism threshold of every non-bipartite graph is positive](results/homomorphism-threshold-positivity/FORMALIZATION.md), also with VC-dimension at most 4. This answers a problem of Gishboliner, Huang and Liu.
+
 ## 28 December 2026 — Earlier manuscripts on Erdős 611 and 1194
 
 The [second catalogue review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/second-catalogue-review-20261228.md) located Adam Henriksson’s 8 December drafts claiming both answers to [Erdős 611](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-611-clique-transversals/README.md). We removed the entry from rank 42 pending review, preserved the construction and Lean credits, and advanced each lower entry by one place. The [earlier endpoint estimate](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-1194-perfect-differences/README.md) also improves on the exponent recorded here. The review distinguishes the November Lean contributions of Ali Romman on signed sets and Antoine Nardone and Codex on occupancy from later work.
