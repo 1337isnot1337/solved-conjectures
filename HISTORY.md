@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on inverses of cliques in Cayley graphs
+
+A new Lean module proves [the counterexamples to Cameron’s Problem 20](results/inverse-cliques/FORMALIZATION.md), on square grids and on $`2\times2`$ matrices.
+
 ## 28 December 2026 — Lean proof on eliminating cycles in the torus
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the logarithmic lower bound for vertex spines and the exact order](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-torus-spine/FORMALIZATION.md), with Alon’s upper bound for every side.

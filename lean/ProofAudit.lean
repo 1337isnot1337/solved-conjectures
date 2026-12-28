@@ -18593,7 +18593,17 @@ run_cmd do
     `AlonTorusSpine.isoperimetry,
     `AlonTorusSpine.isNontrivial_iff_forall,
     `AlonTorusSpine.exists_minimal_spine,
-    `AlonTorusSpine.exists_nontrivial_cycle]
+    `AlonTorusSpine.exists_nontrivial_cycle,
+    `InverseCliques.cameron_problem_20_false,
+    `InverseCliques.grid_counterexample,
+    `InverseCliques.matrix_counterexample,
+    `InverseCliques.grid_products_counterexample,
+    `InverseCliques.grid_four_inverse,
+    `InverseCliques.Twist.group_regular,
+    `InverseCliques.Twist.inv_not_clique,
+    `InverseCliques.translations_regular_comm,
+    `InverseCliques.inv_isClique_of_other_multiplications,
+    `InverseCliques.IsCounterexample.not_comm]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 613 ranked results:** ✅ 299 verified · 🟡🟢 74 partial · ⬜ 240 none
+**Lean proofs of the 613 ranked results:** ✅ 300 verified · 🟡🟢 74 partial · ⬜ 239 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -202,7 +202,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **208.** [Øksendal’s question on curves that end at a non-peak point](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-peak-points-finite-paths/README.md) | ⬜ | **490.** [Pula–Song–Wanless conjecture](results/pula-song-wanless/) | 🟡 |
 | **209.** [Murai’s question on deficient values of Hadamard gap series](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hadamard-gap-deficiency/README.md) | ⬜ | **491.** [de Berg–Sadhukhan–Spieksma’s stable domination threshold](results/de-berg-sadhukhan-spieksma-stable-domination-threshold/) | ✅ |
 | **210.** [The Gnuschke–Pommerenke question on the lower radial growth of Hadamard gap series](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hadamard-gap-lower-growth/README.md) | ⬜ | **492.** [Coulangeon–Lazzarini’s two-shell conjecture](results/coulangeon-lazzarini-two-shells/) | ✅ |
-| **211.** [An unbranched level curve of infinite length for a bounded analytic function](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unbranched-level-curve/README.md) | ⬜ | **493.** [Cameron’s question on inverses of cliques in Cayley graphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/inverse-cliques/README.md) | ⬜ |
+| **211.** [An unbranched level curve of infinite length for a bounded analytic function](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unbranched-level-curve/README.md) | ⬜ | **493.** [Cameron’s question on inverses of cliques in Cayley graphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/inverse-cliques/README.md) | ✅ |
 | **212.** [Absolutely convergent Taylor series and the choice of the centre](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/taylor-series-centre/README.md) | ⬜ | **494.** [Kovalev's conjecture](results/kovalev-hardy-duality/) | ✅ |
 | **213.** [Rubel’s question on ranges and bounded univalent perturbations](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-range-univalent-perturbation/README.md) | ⬜ | **495.** [Kenkireth–Sajith–Sasidharan’s questions on multi-word-representability](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/multi-word-representability/README.md) | ⬜ |
 | **214.** [White’s question on Volterra values of holomorphic operator functions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/volterra-values/README.md) | ⬜ | **496.** [Cameron’s question on Parker vectors of generalised wreath products](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/parker-vectors-wreath/README.md) | ⬜ |
