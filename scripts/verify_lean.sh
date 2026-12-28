@@ -10418,6 +10418,18 @@ modules=(
   Conjectures.RamaniPortCost.Examples
   Conjectures.RamaniPortCost.Geometry
   Conjectures.RamaniPortCost
+  Conjectures.EulerianLatticeUpperBound.AddTop
+  Conjectures.EulerianLatticeUpperBound.Basic
+  Conjectures.EulerianLatticeUpperBound.Complex
+  Conjectures.EulerianLatticeUpperBound.Cyclic
+  Conjectures.EulerianLatticeUpperBound.FreeSum
+  Conjectures.EulerianLatticeUpperBound.Gale
+  Conjectures.EulerianLatticeUpperBound.K3
+  Conjectures.EulerianLatticeUpperBound.Merge
+  Conjectures.EulerianLatticeUpperBound.SmallFaces
+  Conjectures.EulerianLatticeUpperBound.SmallRank
+  Conjectures.EulerianLatticeUpperBound.Surface
+  Conjectures.EulerianLatticeUpperBound
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

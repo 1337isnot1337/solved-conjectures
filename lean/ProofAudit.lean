@@ -18527,7 +18527,21 @@ run_cmd do
     `RamaniPortCost.crownOrder_isLeast,
     `RamaniPortCost.portCost_eq_of_decompositionTheorem,
     `RamaniPortCost.portCost_asymptotic,
-    `RamaniPortCost.maxCrownEdges_asymptotic]
+    `RamaniPortCost.maxCrownEdges_asymptotic,
+    `EulerianLatticeUpperBound.theorem_1,
+    `EulerianLatticeUpperBound.not_GUB_five,
+    `EulerianLatticeUpperBound.theorem_2,
+    `EulerianLatticeUpperBound.not_GUB,
+    `EulerianLatticeUpperBound.not_GUB_universe,
+    `EulerianLatticeUpperBound.isLeast_not_GUB,
+    `EulerianLatticeUpperBound.proposition_3,
+    `EulerianLatticeUpperBound.no_linear_bound,
+    `EulerianLatticeUpperBound.hinman_inequality_fails,
+    `EulerianLatticeUpperBound.lemma_4,
+    `EulerianLatticeUpperBound.lemma_5,
+    `EulerianLatticeUpperBound.lemma_7,
+    `EulerianLatticeUpperBound.facets5,
+    `EulerianLatticeUpperBound.cyclicF_eq]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

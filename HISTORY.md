@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean disproof of the upper bound conjecture for Eulerian lattices
+
+New Lean modules prove [that Kalai’s generalized upper bound conjecture fails for Eulerian lattices](results/eulerian-lattice-upper-bound/FORMALIZATION.md) for d = 5, d = 7 and all d ≥ 9, and that it holds for d ≤ 4.
+
 ## 27 December 2026 — Partial Lean proof on the cost of port arrays
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the exact formulas and the four-row criterion](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ramani-port-cost/FORMALIZATION.md) for Ramani’s cost problem. The statements for large row counts of arbitrary graphs assume a published decomposition theorem.

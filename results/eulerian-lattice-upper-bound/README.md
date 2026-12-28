@@ -33,4 +33,6 @@ cd results/eulerian-lattice-upper-bound
 python3 -I -B check_lattice.py
 ```
 
-Nothing here is formalized in Lean or externally refereed. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/eulerian-lattice-upper-bound/AUDIT.md) records the readings and the search for earlier work.
+**Lean status:** full. The theorems, the case $`d\le4`$ and the finite check of the complex are [proved in Lean](FORMALIZATION.md).
+
+Nothing here is externally refereed. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/eulerian-lattice-upper-bound/AUDIT.md) records the readings and the search for earlier work.
