@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lean proof that square-complementary graphs have unbounded chromatic number
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Sonnet 5.6 to formalize [both theorems and the unboundedness](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/squco-chromatic-number/FORMALIZATION.md).
+
 ## 27 December 2026 — Three problems on uncountable graphs
 
 Claude and Cinna Davis answer three questions from [D. T. Soukup’s list of open problems on uncountable graphs](https://danieltsoukup.github.io/academic/norwich_handout.pdf) of 2015. [Problem 10.1](https://danieltsoukup.github.io/academic/norwich_handout.pdf#page=4), due to L. Soukup, asks whether for every non-bipartite graph $`H`$ without an infinite clique there are graphs of arbitrarily large girth with no homomorphism to $`H`$. There are such graphs of girth 6, but [one countable graph](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/girth-clique-free-targets/README.md) without an infinite clique receives a homomorphism from every graph of girth at least 7. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/girth-clique-free-targets/PROOF.md) covers graphs of every cardinality.

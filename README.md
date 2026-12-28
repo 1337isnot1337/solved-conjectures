@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 578 ranked results:** ✅ 282 verified · 🟡🟢 73 partial · ⬜ 223 none
+**Lean proofs of the 578 ranked results:** ✅ 283 verified · 🟡🟢 73 partial · ⬜ 222 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -84,7 +84,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **90.** [Erdős–Purdy on isosceles triangles in space](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-isosceles-triangles/README.md) | ⬜ | **354.** [Nguyen–Scott–Seymour on cyclic triangles on both sides of a vertex](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-triangles-both-sides/README.md) | ✅ |
 | **91.** [Erdős on bounded loss of lemniscate components](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-lemniscate-component-deficit/README.md) | ⬜ | **355.** [Ramani’s optimal cost problem for graph-constrained port arrays](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ramani-port-cost/README.md) | ⬜ |
 | **92.** [Ruzsa’s two-sided stability question at the proposed sublogarithmic rate](results/ruzsa-slow-bases/) | ⬜ | **356.** [Dallard and coauthors on the independence degeneracy of fractionally tree-α-fragile classes](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-alpha-fragile-independence-degeneracy/README.md) | ⬜ |
-| **93.** [Proper h-conflict-free coloring conjectures](results/proper-conflict-free-coloring/) | ✅ | **357.** [Sivaraman’s question on coloring square-complementary graphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/squco-chromatic-number/README.md) | ⬜ |
+| **93.** [Proper h-conflict-free coloring conjectures](results/proper-conflict-free-coloring/) | ✅ | **357.** [Sivaraman’s question on coloring square-complementary graphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/squco-chromatic-number/README.md) | ✅ |
 | **94.** [Pomerance–Sárközy’s fluctuation conjecture](results/pomerance-sarkozy-fluctuations/) | ✅ | **358.** [Kotrbčík et al.’s double-torus coloring question](results/grunbaum-even-double-torus/) | 🟡 |
 | **95.** [Erdős–Révész on exact visit counts](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-occupation-counts/README.md) | ⬜ | **359.** [Nathanson’s linear-form Sidon systems conjecture](results/nathanson-sidon-systems/) | ✅ |
 | **96.** [Erdős–Révész on distinct favourite sites](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-favourite-sites/README.md) | ⬜ | **360.** [Alladi–Erdős–Hoggatt on unique partitions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alladi-erdos-hoggatt-additive-partitions/README.md) | ✅ |

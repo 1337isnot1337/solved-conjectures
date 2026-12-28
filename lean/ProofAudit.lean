@@ -18444,7 +18444,14 @@ run_cmd do
     `KomornikFeng.consecutive_gaps_tendsto_zero_iff,
     `KomornikFeng.exists_enumeration_of_not_pisot,
     `KomornikFeng.finite_of_separated,
-    `KomornikFeng.isPisot_of_finite]
+    `KomornikFeng.isPisot_of_finite,
+    `SqucoChromaticNumber.theorem_one,
+    `SqucoChromaticNumber.theorem_two,
+    `SqucoChromaticNumber.squco_unbounded,
+    `SqucoChromaticNumber.chromaticNumber_squco_not_bounded,
+    `SqucoChromaticNumber.lemma_one,
+    `SqucoChromaticNumber.lemma_four,
+    `SqucoChromaticNumber.inequality_one]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

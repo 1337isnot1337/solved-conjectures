@@ -2733,3 +2733,4 @@ import Conjectures.AchourSaturation
 import Conjectures.BestMarbachStonesWanless
 import Conjectures.HszShiftedSums
 import Conjectures.KomornikFeng
+import Conjectures.SqucoChromaticNumber

@@ -550,6 +550,7 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 | Achour’s saturation conjecture | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/achour-saturation/FORMALIZATION.md) |
 | Best–Marbach–Stones–Wanless on small covers of Latin squares | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/best-marbach-stones-wanless/FORMALIZATION.md) |
 | Hà–Stokes–Zanello’s shifted-sum conjecture | Partial | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hsz-shifted-sums/FORMALIZATION.md) |
+| Sivaraman’s question on coloring square-complementary graphs | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/squco-chromatic-number/FORMALIZATION.md) |
 | Abdi–Schwarcz test for ideal clutters | Complete | [Scope](../results/abdi-schwarcz-mfmc-test/FORMALIZATION.md) |
 | Kothari–Vempala–Wein–Xu’s coloring conjecture | Complete | [Scope](../results/kvwx-colorability/FORMALIZATION.md) |
 | Nguyen’s splitting question for induced paths | Complete | [Scope](../results/nguyen-splitting/FORMALIZATION.md) |
