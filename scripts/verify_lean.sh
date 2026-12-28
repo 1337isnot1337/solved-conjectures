@@ -10332,6 +10332,12 @@ modules=(
   Conjectures.ErdosMoserBilevelSubgraphs
   Conjectures.ErdosFaudreeSubdividedStars
   Conjectures.ErdosGalvinHajnalStrongValency
+  Conjectures.CentralSetsHierarchy.Defs
+  Conjectures.CentralSetsHierarchy.Tree
+  Conjectures.CentralSetsHierarchy.Finite
+  Conjectures.CentralSetsHierarchy.Countable
+  Conjectures.CentralSetsHierarchy.Blocks
+  Conjectures.CentralSetsHierarchy
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

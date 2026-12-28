@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 546 ranked results:** ✅ 276 verified · 🟡🟢 71 partial · ⬜ 199 none
+**Lean proofs of the 546 ranked results:** ✅ 277 verified · 🟡🟢 71 partial · ⬜ 198 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -35,7 +35,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **22.** [Erdős–Révész on the longest wait for a new site](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-waiting-times/README.md) | ⬜ | **47.** [Bugeaud’s irrationality exponent problem for lacunary binary sums](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-lacunary-irrationality/README.md) | ⬜ |
 | **23.** [Realizable limit shapes in planar first-passage percolation](results/fpp-limit-shapes/) | ✅ | **48.** [Bugeaud’s self-normality question for Cantor parameters](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-cantor-self-normal/README.md) | ⬜ |
 | **24.** [Hàn–Rödl–Szabó density Folkman conjecture](results/bollobas-erdos-tuza-maximum-sets/) | ✅ | **49.** [Bugeaud’s digit frequencies and the dimension of badly approximable sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/README.md) | ⬜ |
-| **25.** [Four strictly different conclusions of the central sets theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/central-sets-strict-hierarchy/README.md) | ⬜ | **50.** [Queffélec’s question on normal continued fractions and low digit complexity](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/queffelec-continued-fraction-normal/README.md) | ⬜ |
+| **25.** [Four strictly different conclusions of the central sets theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/central-sets-strict-hierarchy/README.md) | ✅ | **50.** [Queffélec’s question on normal continued fractions and low digit complexity](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/queffelec-continued-fraction-normal/README.md) | ⬜ |
 
 <details>
 <summary><strong>More ranked results</strong></summary>
