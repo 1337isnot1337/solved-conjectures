@@ -18713,7 +18713,17 @@ run_cmd do
     `IntersectingShadowThreshold.katona_no_size_condition,
     `IntersectingShadowThreshold.isLeast_self,
     `IntersectingShadowThreshold.threshold_example,
-    `IntersectingShadowThreshold.isLeast_example]
+    `IntersectingShadowThreshold.isLeast_example,
+    `L1SumsPackingConstant.two_div_sqrt_three_le_gamma,
+    `L1SumsPackingConstant.gamma_l1_hilbert,
+    `L1SumsPackingConstant.gamma_absSum,
+    `L1SumsPackingConstant.gamma_l1_lp_l1,
+    `L1SumsPackingConstant.gamma_l1_separable,
+    `L1SumsPackingConstant.gamma_l1_real,
+    `L1SumsPackingConstant.gamma_l1_l2,
+    `L1SumsPackingConstant.gamma_plane,
+    `L1SumsPackingConstant.one_le_gamma,
+    `L1SumsPackingConstant.gamma_le_gammaStar]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

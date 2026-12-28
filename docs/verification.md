@@ -5482,6 +5482,10 @@ The Lean module [`RadialLimitsSmallCoefficients.lean`](https://github.com/1337is
 
 The Lean module [`IntersectingShadowThreshold.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/IntersectingShadowThreshold.lean) proves both threshold theorems and the example with the constant 3007 + 1/35. Katona’s intersecting shadow theorem is proved in the development. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/intersecting-shadow-threshold/FORMALIZATION.md).
 
+## De Bernardi and coauthors on packing constants of sums with ℓ₁
+
+The Lean module [`L1SumsPackingConstant.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/L1SumsPackingConstant.lean) proves all three theorems, the cases in the source problems and the value for the Euclidean plane. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/l1-sums-packing-constant/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite
