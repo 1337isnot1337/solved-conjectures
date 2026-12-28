@@ -1,5 +1,7 @@
 # Lean formalization of unique unions in circuit systems
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3718) with Claude Opus 5.6.
+
 The module [CircuitSystemsUniqueUnion](../../lean/Conjectures/CircuitSystemsUniqueUnion.lean) proves Theorems 1, 2 and 3 of the [written proof](PROOF.md) and the example in its remark. It assumes no published result on cycle systems. All names below are in the namespace `CircuitSystemsUniqueUnion`.
 
 ## Definitions

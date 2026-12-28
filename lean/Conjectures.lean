@@ -2773,4 +2773,14 @@ import Conjectures.TournamentDominationDichromatic
 import Conjectures.KrooCornerLowerBound
 import Conjectures.UlamZahorskiD1C2
 import Conjectures.InverseCliques
+import Conjectures.YangKappaDepth
+import Conjectures.ErdosReddyReciprocal
+import Conjectures.CommonUncountableChromatic
+import Conjectures.GirthCliqueFreeTargets
+import Conjectures.KrooLAlphaSpheres
+import Conjectures.ClosenessCoarseStructures
+import Conjectures.ThinSubsetsAlephOne
+import Conjectures.KrooNonconvexPolytopes
+import Conjectures.HadamardGapDeficiency
+import Conjectures.ZakSelfEmbedding
 import Conjectures.CircuitSystemsUniqueUnion
