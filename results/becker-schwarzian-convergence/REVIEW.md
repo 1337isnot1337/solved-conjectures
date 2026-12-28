@@ -19,7 +19,7 @@ Three Claude sessions that took no part in the work each read the whole argument
 
 The author session also evaluated both differences numerically. The values agree with the formulas. This is not part of the proof.
 
-These are internal mathematical reviews by AI systems. The proof has not been refereed or formalized.
+These are internal mathematical reviews by AI systems. The proof has not been refereed. A [Lean proof](FORMALIZATION.md) was added later.
 
 ## Earlier work
 
