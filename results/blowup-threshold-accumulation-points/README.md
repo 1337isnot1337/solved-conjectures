@@ -14,7 +14,9 @@ A graph is *maximal $`H`$-free* if it has no subgraph $`H`$, but every new edge 
 
 [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/blowup-threshold-accumulation-points/REVIEW.md) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3533) · [Companion result on Conjecture 4.8](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/blowup-threshold-interval/README.md)
 
-**Lean status.** Not formalized.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3760) with Claude Opus 5.6.
+
+**Lean status:** full. Theorem 1 and Corollary 2 are [formalized in Lean](FORMALIZATION.md).
 
 ## How the proof works
 

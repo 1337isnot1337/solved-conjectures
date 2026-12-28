@@ -24,4 +24,6 @@ Call an axis tight if no copy with that axis lies in the interior of $`K`$. The 
 - [Hulls of balls centred on a line](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/croft-rotation/BALLS-ON-A-LINE.md).
 - [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/croft-rotation/REVIEW.md), with a numerical cross-check of the counterexample.
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3761) with Claude Opus 5.6.
+
 **Lean status:** full. The counterexample and the positive result are [formalized in Lean](FORMALIZATION.md). The proofs do not depend on the computation. A classification of the bodies that can always be rotated is not known. Flat discs and cubes, which the collection mentions, are not settled here. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3227).

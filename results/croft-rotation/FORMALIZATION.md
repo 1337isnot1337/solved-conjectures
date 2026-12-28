@@ -1,5 +1,7 @@
 # Lean formalization of Croft's rotation question
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3761) with Claude Opus 5.6.
+
 Both written results of this folder are proved in Lean, without unproved hypotheses: the [counterexample in every dimension from three](PROOF.md) and the [positive result for hulls of balls centred on a line](BALLS-ON-A-LINE.md). The entry file is [CroftRotation.lean](../../lean/Conjectures/CroftRotation.lean).
 
 ## Definitions
