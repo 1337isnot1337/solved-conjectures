@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on matrices with few distinct entries
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [Bukh’s conjecture on quadratic growth](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-primitive-relations/FORMALIZATION.md) from a primitive linear relation, over every field.
+
 ## 28 December 2026 — Lean proof on tree-partitions and pathwidth
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize the [positive answer to Wood’s open problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-partitions-pathwidth/FORMALIZATION.md) on the width of tree-partitions of graphs with given pathwidth and maximum degree.

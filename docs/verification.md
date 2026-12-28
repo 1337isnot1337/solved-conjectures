@@ -5740,6 +5740,10 @@ The Lean module [`SuitableSetExtensions.lean`](https://github.com/1337isnot1337/
 
 The Lean module [`TreePartitionsPathwidth.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/TreePartitionsPathwidth.lean) proves the upper and lower bounds that answer Wood’s open problem on tree-partitions of graphs with given pathwidth and maximum degree. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-partitions-pathwidth/FORMALIZATION.md).
 
+## Bukh’s conjecture on quadratic growth for matrices with few distinct entries
+
+The Lean module [`BukhPrimitiveRelations.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/BukhPrimitiveRelations.lean) proves that a primitive linear relation on the allowed entries gives quadratic growth, and that the growth is linear without one. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-primitive-relations/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

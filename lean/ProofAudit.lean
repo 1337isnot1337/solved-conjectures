@@ -19170,7 +19170,18 @@ run_cmd do
     `TreePartitionsPathwidth.treePartitionWidth_le_two,
     `TreePartitionsPathwidth.treePartitionWidth_le_of_isTreePartition,
     `TreePartitionsPathwidth.no_lower_bound_two,
-    `TreePartitionsPathwidth.pathwidth_top]
+    `TreePartitionsPathwidth.pathwidth_top,
+    `BukhPrimitiveRelations.exists_symmetric_matrix,
+    `BukhPrimitiveRelations.quadratic_growth,
+    `BukhPrimitiveRelations.linear_or_quadratic,
+    `BukhPrimitiveRelations.linear_of_no_relation,
+    `BukhPrimitiveRelations.hasPrimitiveRelation_iff,
+    `BukhPrimitiveRelations.hasPrimitiveRelation_iff_exists,
+    `BukhPrimitiveRelations.exists_eq_N,
+    `BukhPrimitiveRelations.N_eq_top,
+    `BukhPrimitiveRelations.N_le_pow,
+    `BukhPrimitiveRelations.example_relation_iff,
+    `BukhPrimitiveRelations.example_quadratic]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
