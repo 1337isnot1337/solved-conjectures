@@ -612,6 +612,12 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Algom’s question on Rajchman measures in Pisot bases](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pisot-rajchman-normality/README.md) | Non-atomic Rajchman self-similar probabilities give the product of the greedy invariant laws in any fixed list of distinct Pisot bases. These are exactly the bases valid for every such probability. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pisot-rajchman-normality/PROOF.md) · [Converses](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pisot-rajchman-normality/CLASSIFICATION.md) · [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pisot-rajchman-normality/REVIEW.md) · [Sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pisot-rajchman-normality/SOURCES.md) |
 
+## Algom’s problem on the rate of equidistribution for self-similar measures
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Algom’s problem on the rate of equidistribution for self-similar measures](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/effective-self-similar-normality/README.md) | For a non-atomic self-similar law, one irrational logarithmic ratio to an integer base suffices for almost sure interval discrepancy to decay as a power of the double logarithm. There are joint and power-saving versions. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/effective-self-similar-normality/PROOF.md) · [Conditional averages](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/effective-self-similar-normality/AVERAGES.md) · [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/effective-self-similar-normality/REVIEW.md) · [Sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/effective-self-similar-normality/SOURCES.md) |
+
 ## Bugeaud’s unequal approximation exponents on the middle-third Cantor set
 
 | Result | Scope | Lean status | Evidence |

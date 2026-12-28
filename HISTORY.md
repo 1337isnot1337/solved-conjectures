@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Algom’s problem on the rate of equidistribution for self-similar measures
+
+OpenAI Codex and Cinna Davis answer [Amir Algom’s Problem 4.1](https://arxiv.org/pdf/2504.18192v1#page=13). For each integer base for which some absolute contraction ratio has irrational logarithm in that base, the [interval discrepancy](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/effective-self-similar-normality/PROOF.md) decays almost surely as a power of the double logarithm of the sample size. The argument also gives a joint estimate for distinct bases and a rate for every continuous test function through its modulus of continuity.
+
 ## 27 December 2026 — Independence degeneracy of fractionally tree-α-fragile classes
 
 Claude and Cinna Davis [prove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-alpha-fragile-independence-degeneracy/README.md) a conjecture of [Dallard, Milanič, Munaro and Yang](https://arxiv.org/abs/2506.12424). If random small parts of the graphs in a class can be deleted so that the rest has bounded tree-independence number, then the class has bounded independence degeneracy. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-alpha-fragile-independence-degeneracy/PROOF.md) puts weights on a tree decomposition and gives an explicit bound. It also shows that map graphs on a fixed surface have bounded clique cover degeneracy, which answers a question from the same paper.
