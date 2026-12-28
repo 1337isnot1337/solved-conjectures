@@ -1,5 +1,7 @@
 # Second catalogue review
 
+The [third review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/third-catalogue-review-20261228.md) updates credit, verification coverage and the ranking. The figures below describe the second review.
+
 28 December 2026 · [Review register for all 887 entries](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/catalogue-screen-20261228.tsv) · [First review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/catalogue-review-20261228.md)
 
 ## Clique transversals
