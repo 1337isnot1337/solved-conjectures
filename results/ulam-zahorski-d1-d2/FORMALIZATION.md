@@ -1,5 +1,7 @@
 # Lean formalization
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3698) with Claude Opus 5.6.
+
 The [Lean module](../../lean/Conjectures/UlamZahorskiD1C2.lean) proves the theorem of the [written proof](PROOF.md) in full, together with the answer to Problem 6.5 of Ciesielski and Seoane-Sepúlveda. No published theorem is assumed. Whitney's extension theorem is proved for the case that is needed. All names below are in the namespace `UlamZahorskiD1C2`.
 
 ## Definitions
