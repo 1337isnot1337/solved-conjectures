@@ -5402,6 +5402,10 @@ The Lean module [`GriffithsRestrictedSums.lean`](https://github.com/1337isnot133
 
 The Lean module [`CampbellPrimitiveUnivalent.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/CampbellPrimitiveUnivalent.lean) proves the written theorem and its first two remarks. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/campbell-primitive-univalent/FORMALIZATION.md).
 
+## Gishboliner–Huang–Liu on homomorphism thresholds of complete tripartite graphs
+
+The Lean module [`K123HomThreshold.lean`](../lean/Conjectures/K123HomThreshold.lean) proves that the homomorphism threshold of the complete tripartite graph with parts of sizes 1, 2 and 3 is at least 15/44, also for bounded VC-dimension, and that the conjecture is false. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/homomorphism-threshold-k123/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

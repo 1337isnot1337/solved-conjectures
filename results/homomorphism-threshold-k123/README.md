@@ -12,7 +12,7 @@ The *homomorphism threshold* $`\delta_{\hom}(H)`$ is the smallest number with th
 
 [Review](REVIEW.md) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3430)
 
-**Lean status.** Not formalized.
+**Lean status:** full. The bound for $`K_{1,2,3}`$ and the failure of the conjecture are [proved in Lean](FORMALIZATION.md).
 
 ## How the proof works
 

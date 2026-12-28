@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on the homomorphism threshold of K(1,2,3)
+
+A new Lean module proves [that the homomorphism threshold of $`K_{1,2,3}`$ is at least 15/44](results/homomorphism-threshold-k123/FORMALIZATION.md). This refutes Conjecture 1.2 of Gishboliner, Huang and Liu.
+
 ## 28 December 2026 — Lean proof on primitives of univalent functions
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the negative answer to Campbell’s question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/campbell-primitive-univalent/FORMALIZATION.md), also for functions without zeros and for the class $`S`$.

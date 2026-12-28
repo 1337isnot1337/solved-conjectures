@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 609 ranked results:** ✅ 294 verified · 🟡🟢 74 partial · ⬜ 241 none
+**Lean proofs of the 609 ranked results:** ✅ 295 verified · 🟡🟢 74 partial · ⬜ 240 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -291,7 +291,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **297.** [Unavoidable hypergraphs near complete density](results/unavoidable-near-complete/) | ✅ | **577.** [Pantone–Bóna’s second-largest-terminal asymptotic conjecture](results/pantone-bona-second-largest-terminal/) | ✅ |
 | **298.** [Tyomkyn–Uzzell’s twin threshold in strong Turán stability](results/tyomkyn-uzzell-twins/) | ✅ | **578.** [Pantone–Bóna’s third-largest-terminal asymptotic conjecture](results/pantone-bona-third-largest-terminal/) | ✅ |
 | **299.** [Caccetta–Erdős–Vijayan’s triangle degree triples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-triangle-degree-triples/README.md) | ✅ | **579.** [Pantone–Bóna’s second-smallest-terminal asymptotic conjecture](results/pantone-bona-second-smallest-terminal/) | ✅ |
-| **300.** [Gishboliner–Huang–Liu on homomorphism thresholds of complete tripartite graphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/homomorphism-threshold-k123/README.md) | ⬜ | **580.** [Kauers–Koutschan recurrence conjecture](results/kauers-koutschan-recurrence/) | ✅ |
+| **300.** [Gishboliner–Huang–Liu on homomorphism thresholds of complete tripartite graphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/homomorphism-threshold-k123/README.md) | ✅ | **580.** [Kauers–Koutschan recurrence conjecture](results/kauers-koutschan-recurrence/) | ✅ |
 | **301.** [Gishboliner–Huang–Liu on the homomorphism threshold of the gem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/homomorphism-threshold-gem/README.md) | ⬜ | **581.** [Currie's conjecture on complexity 2n+1 and critical exponent](results/currie-conjecture-19/) | ✅ |
 | **302.** [King–Van Magnan–Palmer on 1-cross intersecting set pair systems](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-cross-set-pairs/README.md) | ⬜ | **582.** [Ekhad–Zeilberger’s most unfair bet conjecture](results/ekhad-zeilberger-unfair-bet/) | 🟡 |
 | **303.** [Erdős–Gyárfás–Ordman–Zalcstein on threshold subgraphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-threshold-subgraphs/README.md) | ✅ | **583.** [López Pouso–Segura's node conjecture](results/lopez-pouso-segura-quadrature/) | ✅ |
