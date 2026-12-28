@@ -87,7 +87,7 @@ Gröchenig’s upper-density result is excluded after a [checked earlier resolut
 
 ## Three written proofs
 
-The [Gilboa–Hefetz comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gilboa-hefetz-degree/README.md) has a [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gilboa-hefetz-degree/PROOF.md) and [independent reviews](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gilboa-hefetz-degree/REVIEW.md). A [Python check](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gilboa-hefetz-degree/check.py) covers the first strict example. It has no Lean formalization.
+The [Gilboa–Hefetz comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gilboa-hefetz-degree/README.md) has a [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gilboa-hefetz-degree/PROOF.md) and [independent reviews](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gilboa-hefetz-degree/REVIEW.md). A [Python check](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gilboa-hefetz-degree/check.py) covers the first strict example. It was later [formalized in Lean](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gilboa-hefetz-degree/FORMALIZATION.md).
 
 The [rainbow rectangle classification](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cho-rainbow-rectangles/README.md) has a [written review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cho-rainbow-rectangles/AUDIT.md). The Python checks cover a finite range. No part of the proof has been formalized in Lean.
 

@@ -1,0 +1,43 @@
+{
+  "name": "Classification of vertex-transitive Seymour orientations",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "graph-theory"
+  ],
+  "goal": "Prove2MeTransitiveSpheres.classification",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeTransitiveSpheres",
+      "title": "Classification of vertex-transitive Seymour orientations — definitions",
+      "file": "Definitions/Def_Prove2MeTransitiveSpheres.lean",
+      "natural_language_statement": "An orientation excludes opposite arcs and loops. Transitivity uses automorphisms of the relation. The three base types and all lexicographic products up to relabeling generate the class recursively. The first two spheres count direct successors and new vertices reached in two steps.",
+      "source": "Guo, Kang and Zwaneveld, Open Problem 7.4. TransitiveSpheres.classification. https://arxiv.org/pdf/2603.29626v1#page=22",
+      "tags": [
+        "graph-theory",
+        "directed-graphs",
+        "tournaments"
+      ],
+      "readback_sha256": "e17816438f512f0989b4829806c2e3af7a1fc67ec19763c23e087ab9413760b1",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "definitions-readback.md"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeTransitiveSpheres.classification",
+      "title": "Classification of vertex-transitive Seymour orientations",
+      "file": "missions/transitive-spheres/goal.lean",
+      "natural_language_statement": "A finite relation is an orientation transitive on vertices with second out-sphere no larger than the first at every vertex if and only if it is built by iterated lexicographic products from edgeless graphs, powers of directed cycles and vertex-transitive regular tournaments, up to isomorphism.\n\n[Original source](https://arxiv.org/pdf/2603.29626v1#page=22) · [Published result](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/transitive-spheres/README.md) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/transitive-spheres/PROOF.md) · [Source and scope](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/transitive-spheres/REVIEW.md) · [Repository Lean](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/lean/Conjectures/TransitiveSpheres.lean) · [Formalization notes](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/transitive-spheres/FORMALIZATION.md) · [Hamidoune](https://arxiv.org/pdf/0902.1680#page=7)",
+      "source": "Guo, Kang and Zwaneveld, Open Problem 7.4. TransitiveSpheres.classification. https://arxiv.org/pdf/2603.29626v1#page=22",
+      "tags": [
+        "graph-theory",
+        "directed-graphs",
+        "tournaments"
+      ],
+      "readback_sha256": "8b4384173c76c6ffab35ec9242165be2ed04a4ed44f1488bca3e7263e6f9f9fb",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "goal-readback.md"
+    }
+  ],
+  "description": "description.md"
+}

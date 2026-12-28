@@ -1,0 +1,80 @@
+{
+  "name": "Distinct pair and triple sums, equality and sharp growth",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "number-theory",
+    "combinatorics"
+  ],
+  "goal": "Prove2MePetrovSums.pairs_triples",
+  "additional_goals": [
+    "Prove2MePetrovSums.sharp_limit",
+    "Prove2MePetrovSums.higher_orders"
+  ],
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MePetrovSums",
+      "title": "Distinct pair and triple sums, equality and sharp growth — definitions",
+      "file": "Definitions/Def_Prove2MePetrovSums.lean",
+      "natural_language_statement": "W(A,j) counts different sums of subsets of A with exactly j members. A value with several representations counts once.",
+      "source": "Petrov’s MathOverflow comment on question 454590. Main theorem, asymptotic ratio and uniform estimate (1). https://mathoverflow.net/questions/454590/is-number-of-different-sums-monotone/454618#comment1176994_454618",
+      "tags": [
+        "number-theory",
+        "combinatorics",
+        "restricted-sums"
+      ],
+      "readback_sha256": "c91d52cd2619d45b15a57dc6d794c92130493d57d8eefc7c42f8813fe601ca07",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "definitions-readback.md"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MePetrovSums.pairs_triples",
+      "title": "Distinct pair and triple sums, equality and sharp growth",
+      "file": "missions/petrov-pair-triple-sums/goal.lean",
+      "natural_language_statement": "For an integer set A of at least six elements the number W₂ of different sums of two distinct elements is at most the corresponding count W₃ for triples. Equality holds exactly for translates of {0, i, i+j, 3i+j, 3i+2j, 4i+2j} with positive integers i,j.\n\n[Original source](https://mathoverflow.net/questions/454590/is-number-of-different-sums-monotone/454618#comment1176994_454618) · [Published result](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/petrov-pair-triple-sums/README.md) · [Proof 1](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/petrov-pair-triple-sums/PROOF.md) · [Proof 2](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/petrov-pair-triple-sums/ASYMPTOTIC.md) · [Proof 3](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/petrov-pair-triple-sums/UNIFORM.md) · [Source and scope](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/petrov-pair-triple-sums/REVIEW.md) · [Equality example](https://mathoverflow.net/questions/454590/is-number-of-different-sums-monotone/454618#comment1177362_454618) · [Source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/petrov-pair-triple-sums/SCREEN.md)",
+      "source": "Petrov’s MathOverflow comment on question 454590. Main theorem, asymptotic ratio and uniform estimate (1). https://mathoverflow.net/questions/454590/is-number-of-different-sums-monotone/454618#comment1176994_454618",
+      "tags": [
+        "number-theory",
+        "combinatorics",
+        "restricted-sums"
+      ],
+      "readback_sha256": "8cc1d57191c3f470238c65e20de730e3c63bdafd244676d3babc70e5dd10c694",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "goal-readback.md"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MePetrovSums.sharp_limit",
+      "title": "The minimum triple-to-pair ratio tends to five fourths",
+      "file": "missions/petrov-pair-triple-sums/goal2.lean",
+      "natural_language_statement": "The least ratio W₃/W₂ among n-element sets of integers tends to 5/4 as n tends to infinity.\n\n[Original source](https://mathoverflow.net/questions/454590/is-number-of-different-sums-monotone/454618#comment1176994_454618) · [Published result](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/petrov-pair-triple-sums/README.md) · [Proof 1](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/petrov-pair-triple-sums/PROOF.md) · [Proof 2](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/petrov-pair-triple-sums/ASYMPTOTIC.md) · [Proof 3](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/petrov-pair-triple-sums/UNIFORM.md) · [Source and scope](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/petrov-pair-triple-sums/REVIEW.md) · [Equality example](https://mathoverflow.net/questions/454590/is-number-of-different-sums-monotone/454618#comment1177362_454618) · [Source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/petrov-pair-triple-sums/SCREEN.md)",
+      "source": "Petrov’s MathOverflow comment on question 454590. Main theorem, asymptotic ratio and uniform estimate (1). https://mathoverflow.net/questions/454590/is-number-of-different-sums-monotone/454618#comment1176994_454618",
+      "tags": [
+        "number-theory",
+        "combinatorics",
+        "restricted-sums"
+      ],
+      "readback_sha256": "32289df6de6e1037174d471b58d65d97fd3ab80b5a875ce953179ce3d073b397",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "goal2-readback.md"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MePetrovSums.higher_orders",
+      "title": "A quantitative bound for every fixed order of restricted sums",
+      "file": "missions/petrov-pair-triple-sums/goal3.lean",
+      "natural_language_statement": "For k ≥ 1 and n ≥ 2k+2, every n-element integer set satisfies Wₖ₊₁ ≥ (1 + 2^(−12k²) − k/n)Wₖ.\n\n[Original source](https://mathoverflow.net/questions/454590/is-number-of-different-sums-monotone/454618#comment1176994_454618) · [Published result](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/petrov-pair-triple-sums/README.md) · [Proof 1](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/petrov-pair-triple-sums/PROOF.md) · [Proof 2](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/petrov-pair-triple-sums/ASYMPTOTIC.md) · [Proof 3](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/petrov-pair-triple-sums/UNIFORM.md) · [Source and scope](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/petrov-pair-triple-sums/REVIEW.md) · [Equality example](https://mathoverflow.net/questions/454590/is-number-of-different-sums-monotone/454618#comment1177362_454618) · [Source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/petrov-pair-triple-sums/SCREEN.md)",
+      "source": "Petrov’s MathOverflow comment on question 454590. Main theorem, asymptotic ratio and uniform estimate (1). https://mathoverflow.net/questions/454590/is-number-of-different-sums-monotone/454618#comment1176994_454618",
+      "tags": [
+        "number-theory",
+        "combinatorics",
+        "restricted-sums"
+      ],
+      "readback_sha256": "733f1256e91cb7b53d464a3f3dd54a16d03bd6883fec920ef6f16e68ad50009b",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "goal3-readback.md"
+    }
+  ],
+  "description": "description.md"
+}
