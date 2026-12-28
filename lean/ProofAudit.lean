@@ -19389,7 +19389,18 @@ run_cmd do
     `ListColourUniversal.lt_of_contains_choosable,
     `ListColourUniversal.exists_degenerate_larger_lists,
     `ListColourUniversal.alon_choice_number,
-    `ListColourUniversal.IsUniversal.contains]
+    `ListColourUniversal.IsUniversal.contains,
+    `ZanelloLevelUnimodality.unimodal_of_type_le_four,
+    `ZanelloLevelUnimodality.unimodal_of_codimension_le_two,
+    `ZanelloLevelUnimodality.exists_not_unimodal,
+    `ZanelloLevelUnimodality.question_six,
+    `ZanelloLevelUnimodality.question_six_isLevelHilbert,
+    `ZanelloLevelUnimodality.forcesUnimodal_three,
+    `ZanelloLevelUnimodality.forces_unimodal_iff,
+    `ZanelloLevelUnimodality.exists_codimension_three,
+    `ZanelloLevelUnimodality.exists_codimension_four,
+    `ZanelloLevelUnimodality.exists_codimension_five,
+    `ZanelloLevelUnimodality.example_isLevelVector]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
