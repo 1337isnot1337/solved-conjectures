@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Eleven more Lean proofs of mission statements
+
+[Jayden](https://github.com/Jaaaayden) used Claude Opus 5.6 to prove [eleven statements](https://github.com/1337isnot1337/solved-conjectures/pull/3756). The proofs complete the ranked claims about aggregate power sums, finite coloring numbers, univalent series, interpolation lengths and one-sided random intervals. They also cover the two-oval example in odd degrees, two line-crossing inequalities and a fixed-time law for cube centres. The [verification record](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/README.md#reproduce-the-checks) links the source and reports the checks.
+
 ## 28 December 2026 — Lean proof on tilings by rotund and smooth balls
 
 New Lean modules prove that [some rotund and smooth normed space is tiled by disjoint closed unit balls](results/rotund-smooth-ball-tilings/FORMALIZATION.md). This answers Problem 6.5 of De Bernardi, Russo and Somaglia for normed spaces.
