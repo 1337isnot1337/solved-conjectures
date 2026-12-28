@@ -18914,7 +18914,13 @@ run_cmd do
     `HadamardGapDeficiency.characteristic_formula,
     `HadamardGapDeficiency.zeroCounting_formula,
     `HadamardGapDeficiency.tendsto_characteristic_iff,
-    `HadamardGapDeficiency.exists_example]
+    `HadamardGapDeficiency.exists_example,
+    `IndependentPairsMinimal.exists_minimal_subshift,
+    `IndependentPairsMinimal.question_4_38_false_IT,
+    `IndependentPairsMinimal.question_4_38_false_IE,
+    `IndependentPairsMinimal.question_4_38_false_IN,
+    `IndependentPairsMinimal.card_independenceSet_le,
+    `IndependentPairsMinimal.card_independenceSet_le_sixteen]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
