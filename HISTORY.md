@@ -1,8 +1,8 @@
 # History
 
-## 28 December 2026 — The sharp onset of Morse-link periodicity
+## 28 December 2026 — Lean proof on the range of a positive operator
 
-The first periodic index modulo each power of three is determined exactly. For exponent r ≥ 3 it is max(1, ceil((r−4)/2)). [Publication note](docs/research-results/morse-link-period-onset/README.md).
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the negative answer to Problem 375Z](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/positive-operator-range-not-order-closed/FORMALIZATION.md) for the regular open algebra of the line, with Fremlin’s definition of the function space.
 
 ## 28 December 2026 — Lean proof on optimal tree-decompositions
 
@@ -23,6 +23,10 @@ The first periodic index modulo each power of three is determined exactly. For e
 ## 27 December 2026 — Holleben’s questions on skeleta of simplicial complexes
 
 Claude and Cinna Davis answer [Questions 8.1, 8.3 and 8.4 of Holleben](https://arxiv.org/pdf/2404.12471#page=20) on [skeleta of simplicial complexes](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/holleben-skeleton-questions/README.md). Two answers are positive, for all bipartite graphs and for all pure quasi-forests. The third is negative, and the join of the boundaries of two tetrahedra is a counterexample. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/holleben-skeleton-questions/PROOF.md) treats the three questions separately.
+
+## 28 December 2026 — The sharp onset of Morse-link periodicity
+
+The first periodic index modulo each power of three is determined exactly. For exponent r ≥ 3 it is max(1, ceil((r−4)/2)). [Publication note](docs/research-results/morse-link-period-onset/README.md).
 
 ## 28 December 2026 — Lean proof on prescribed differences of J-sets
 

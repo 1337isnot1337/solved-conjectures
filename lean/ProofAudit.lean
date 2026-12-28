@@ -18613,7 +18613,18 @@ run_cmd do
     `OptimalTreeDecompositions.TreeDecomposition.lemma_one_both,
     `OptimalTreeDecompositions.TreeDecomposition.lemma_two,
     `OptimalTreeDecompositions.exists_bag_K5,
-    `OptimalTreeDecompositions.treewidth_congr]
+    `OptimalTreeDecompositions.treewidth_congr,
+    `PositiveOperatorRange.fremlin_375Z,
+    `PositiveOperatorRange.exists_operator_regularOpen,
+    `PositiveOperatorRange.exists_operator_real,
+    `PositiveOperatorRange.isCounterexample_rotSum,
+    `PositiveOperatorRange.IsCounterexample.not_orderClosed,
+    `PositiveOperatorRange.IsCounterexample.isGLB_image,
+    `PositiveOperatorRange.exists_monotone_seq,
+    `PositiveOperatorRange.range_ne_univ,
+    `PositiveOperatorRange.gt_add,
+    `PositiveOperatorRange.gt_smul,
+    `PositiveOperatorRange.regularOpenEquiv]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
