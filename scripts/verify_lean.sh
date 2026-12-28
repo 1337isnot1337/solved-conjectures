@@ -10332,6 +10332,16 @@ modules=(
   Conjectures.ErdosMoserBilevelSubgraphs
   Conjectures.ErdosFaudreeSubdividedStars
   Conjectures.ErdosGalvinHajnalStrongValency
+  Conjectures.EvenPathPackings.Basic
+  Conjectures.EvenPathPackings.Levels
+  Conjectures.EvenPathPackings.Counter
+  Conjectures.EvenPathPackings.Tree
+  Conjectures.EvenPathPackings.Stages
+  Conjectures.EvenPathPackings.Extract
+  Conjectures.EvenPathPackings.Pattern
+  Conjectures.EvenPathPackings.Links
+  Conjectures.EvenPathPackings.Positive
+  Conjectures.EvenPathPackings
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

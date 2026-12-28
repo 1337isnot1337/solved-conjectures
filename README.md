@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 546 ranked results:** ✅ 276 verified · 🟡🟢 71 partial · ⬜ 199 none
+**Lean proofs of the 546 ranked results:** ✅ 277 verified · 🟡🟢 71 partial · ⬜ 198 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -233,7 +233,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **239.** [Caccetta–Erdős–Vijayan’s triangle degree triples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-triangle-degree-triples/README.md) | ✅ | **487.** [Burstein’s A218225 enumeration conjecture](results/burstein-a218225-enumeration/) | ✅ |
 | **240.** [King–Van Magnan–Palmer on 1-cross intersecting set pair systems](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-cross-set-pairs/README.md) | ⬜ | **488.** [Burstein’s descent-top shape-Wilf conjecture](results/burstein-descent-top-shape-wilf/) | ✅ |
 | **241.** [Erdős–Gyárfás–Ordman–Zalcstein on threshold subgraphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-threshold-subgraphs/README.md) | ✅ | **489.** [Benfield–Lippard’s stable Waring-gap symmetry conjecture](results/benfield-lippard-waring-gap-symmetry/) | ✅ |
-| **242.** [Füredi, Riet and Tyomkyn on packings of even paths](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/even-path-packings/README.md) | ⬜ | **490.** [Heim–Neuhauser–Tröger’s plane-partition polynomial Turán conjecture](results/heim-neuhauser-troeger-plane-partition-turan/) | ✅ |
+| **242.** [Füredi, Riet and Tyomkyn on packings of even paths](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/even-path-packings/README.md) | ✅ | **490.** [Heim–Neuhauser–Tröger’s plane-partition polynomial Turán conjecture](results/heim-neuhauser-troeger-plane-partition-turan/) | ✅ |
 | **243.** [Kaul–Reiniger graph packing questions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kaul-reiniger-graph-packing/README.md) | ✅ | **491.** [Heim–Neuhauser’s plane-partition polynomization conjecture](results/heim-neuhauser-plane-partition-polynomization/) | ✅ |
 | **244.** [Fallat–Xing rank-two spread conjecture](results/fallat-xing-spread/) | ⬜ | **492.** [Charlton et al.’s distinct D’Arcais zeros question](results/darcais-distinct-right-half-plane-zeros/) | ✅ |
 | **245.** [Zhu–Lin’s spectral Turán problem with two extra colors](results/chromatic-turan-second-layer/) | ⬜ | **493.** [Rossi’s permutohedron characteristic-polynomial conjecture](results/rossi-permutohedron-roots/) | ✅ |

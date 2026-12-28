@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on packings of even paths
+
+New Lean modules prove [the counterexamples for k ≥ 6 and the conjecture for k ≤ 4](results/even-path-packings/FORMALIZATION.md), including the case k = 1.
+
 ## 27 December 2026 — Lean proofs for the strong-valency problem
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) formalized the [ZFC implications](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-galvin-hajnal-strong-valency/FORMALIZATION.md) with Claude Sonnet 5.6. The consistency and independence statements are not formalized.
