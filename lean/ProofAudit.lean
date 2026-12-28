@@ -19067,7 +19067,15 @@ run_cmd do
     `OneIntersectionCocliques.adjOp_eigenspace,
     `OneIntersectionCocliques.seven_three_indepNum,
     `OneIntersectionCocliques.isMaximumIndepSet_seven_three_iff,
-    `OneIntersectionCocliques.ncard_maximum_seven_three]
+    `OneIntersectionCocliques.ncard_maximum_seven_three,
+    `RothbergerPropertySorgenfrey.rbg_sorgenfrey_eq_usual_iff,
+    `RothbergerPropertySorgenfrey.rbg_ne_of_mCountable_eq_continuum,
+    `RothbergerPropertySorgenfrey.rbg_ne_of_martinsAxiom,
+    `RothbergerPropertySorgenfrey.rbg_ne_of_continuumHypothesis,
+    `RothbergerPropertySorgenfrey.rbg_eq_of_borelConjecture,
+    `RothbergerPropertySorgenfrey.mem_rbg_usual_iff,
+    `RothbergerPropertySorgenfrey.exists_subset_Icc_of_mCountable_eq_continuum,
+    `RothbergerPropertySorgenfrey.aleph_one_le_mCountable]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

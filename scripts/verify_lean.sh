@@ -10842,6 +10842,10 @@ modules=(
   Conjectures.OneIntersectionCocliques.Numbers
   Conjectures.OneIntersectionCocliques.Scheme
   Conjectures.OneIntersectionCocliques
+  Conjectures.RothbergerPropertySorgenfrey.Basic
+  Conjectures.RothbergerPropertySorgenfrey.Coding
+  Conjectures.RothbergerPropertySorgenfrey.Martin
+  Conjectures.RothbergerPropertySorgenfrey
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
