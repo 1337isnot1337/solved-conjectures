@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on discriminants and capacity
+
+New Lean modules prove [both bounds for the discriminants of compact plane sets](results/discriminants-and-capacity/FORMALIZATION.md). They answer Pommerenke’s questions, Problem 7.1 of Hayman and Lingham.
+
 ## 28 December 2026 — Lean proof on paths that end at a non-peak point
 
 New Lean modules answer [Øksendal’s question](results/non-peak-points-finite-paths/FORMALIZATION.md). Every non-peak point of a compact plane set is the end of a simple arc of finite length in the set.

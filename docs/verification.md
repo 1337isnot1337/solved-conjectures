@@ -5876,6 +5876,10 @@ The Lean module [`SubmaximalMinorsGin.lean`](../lean/Conjectures/SubmaximalMinor
 
 The Lean module [`NonPeakPointsFinitePaths.lean`](../lean/Conjectures/NonPeakPointsFinitePaths.lean) proves both theorems for every compact plane set, with the cited facts on peak points and Gleason parts. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/non-peak-points-finite-paths/FORMALIZATION.md).
 
+## Pommerenke’s questions on the discriminants of compact plane sets
+
+The Lean module [`DiscriminantsAndCapacity.lean`](../lean/Conjectures/DiscriminantsAndCapacity.lean) proves the lower bound for all compact sets, the upper bound with the constant 16 for connected sets and the bound for polynomials in several variables. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/discriminants-and-capacity/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite
