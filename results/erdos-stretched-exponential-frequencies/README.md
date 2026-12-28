@@ -35,6 +35,7 @@ On the increasing tail, for each $`\varepsilon>0`$ we bound the number of pairs 
 * The review compares the original statements, earlier results and the scope of the proof. <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-stretched-exponential-frequencies/REVIEW.md>
 
 OpenAI Codex developed the pair estimate, wrote the proof and checked the argument in a separate internal review. The proof has no external referee report.
+
 **Lean status:** full. The limit theorem and its consequences are [formalized in Lean](FORMALIZATION.md). An earlier [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-stretched-exponential-frequencies) states the theorem with a proof placeholder.
 
 <details>

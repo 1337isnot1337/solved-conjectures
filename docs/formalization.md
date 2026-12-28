@@ -1,6 +1,6 @@
 # Full formalization campaign
 
-Farzan Ahmed Hossain and Claude Opus 5.6 formalized Zanello’s threshold, the classification of continuous rigid functions, positive homomorphism thresholds and bounded independence degeneracy.
+Farzan Ahmed Hossain and Claude Opus 5.6 formalized Zanello’s threshold, rigid functions, homomorphism thresholds, independence degeneracy and Erdős’s Gaussian limit.
 
 On 28 December [eleven proofs](https://github.com/1337isnot1337/solved-conjectures/pull/3756) completed five ranked claims. They also cover the two ovals in odd degrees, two line-crossing bounds and the law for cube centres at a fixed time. The record-time law remains separate.
 
