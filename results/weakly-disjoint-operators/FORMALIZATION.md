@@ -1,5 +1,7 @@
 # Lean formalization of the answers to Questions 3.16 and 4.9
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3736) with Claude Opus 5.6.
+
 The Lean 4 development covers both theorems of the [written proof](PROOF.md) and the closing remark of its Scope section. No published theorem is assumed. The only axioms used are `propext`, `Classical.choice` and `Quot.sound`.
 
 Sources: [main module](../../lean/Conjectures/WeaklyDisjointOperators.lean), [definitions and standard facts](../../lean/Conjectures/WeaklyDisjointOperators/Basic.lean), [Ansari's theorem](../../lean/Conjectures/WeaklyDisjointOperators/Ansari.lean) and [weighted shifts](../../lean/Conjectures/WeaklyDisjointOperators/Shifts.lean). All names below are in the namespace `WeaklyDisjointOperators`.
