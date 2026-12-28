@@ -759,7 +759,7 @@ STATUS_LABEL_SLUGS = {
     "Alon–Bucić–Sudakov’s fixed-power conjecture for locally Ramsey graphs": "erdos-805-local-ramsey",
     "Erdős–Graham’s two-set permutation problem": "erdos-197-two-set-permutations",
     "Berge–Fulkerson conjecture (partial)": "berge-fulkerson",
-    "Erdős’s logarithmic representation problem": "erdos-66-logarithmic-bases",
+    "Prescribed one-sided logarithmic limits (Erdős 66)": "erdos-66-logarithmic-bases",
     "Maximum degree in path-pairable planar graphs": "planar-path-pairable-degree",
     "Erdős–Graham 349 on geometric floors": "erdos-349-geometric-completeness",
     "Komornik’s upper gap conjecture": "komornik-upper-gaps",
