@@ -24,7 +24,7 @@ A separate text search for the manuscript filename, identifiers, author near the
 
 ## Written checks
 
-On 27 December 2026 two independent OpenAI Codex readers checked both examples and the complete classification for unions of cliques. The draft had SHA-256 `333718303e3396881c0e5b2b05b10ab9b83c48fccc8ce1170d7425ef82bdeee5`. They checked the conversion to prescribed matrix margins, the interchange of the two indices after the Gale–Ryser step, both quadratic lower bounds and both equality cases. One reader compared the hypotheses directly with pages 1–2 and 4 of the author's manuscript. These arguments require no computation. The reviews are internal written checks. There has been no independent external refereeing or formal verification.
+On 27 December 2026 two independent OpenAI Codex readers checked both examples and the complete classification for unions of cliques. The draft had SHA-256 `333718303e3396881c0e5b2b05b10ab9b83c48fccc8ce1170d7425ef82bdeee5`. They checked the conversion to prescribed matrix margins, the interchange of the two indices after the Gale–Ryser step, both quadratic lower bounds and both equality cases. One reader compared the hypotheses directly with pages 1–2 and 4 of the author's manuscript. These arguments require no computation. The reviews are internal written checks. There has been no independent external refereeing. A [Lean proof](FORMALIZATION.md) was added later.
 
 ## Computational extension
 
