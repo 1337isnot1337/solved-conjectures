@@ -2005,7 +2005,7 @@ Earlier sources established the exceptional orders. These companion theorems are
 
 | Problem | Result | Formalization | Evidence |
 | --- | --- | --- | --- |
-| [Hà–Stokes–Zanello’s shifted-sum conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hsz-shifted-sums/README.md) | [Conjecture 3.1](https://arxiv.org/pdf/1006.0325v2#page=5) fails in every degree from five on, even for two principal inputs. In degree four the conclusion holds for a principal second input. Stanley’s conjecture remains open. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hsz-shifted-sums/PROOF.md) · [Audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hsz-shifted-sums/AUDIT.md) · [Checker](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hsz-shifted-sums/check_shifted_sum.py) |
+| [Hà–Stokes–Zanello’s shifted-sum conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hsz-shifted-sums/README.md) | [Conjecture 3.1](https://arxiv.org/pdf/1006.0325v2#page=5) fails in every degree from five on, even for two principal inputs. In degree four the conclusion holds for a principal second input. Stanley’s conjecture remains open. | 🟡 Partial | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hsz-shifted-sums/PROOF.md) · [Audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hsz-shifted-sums/AUDIT.md) · [Checker](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hsz-shifted-sums/check_shifted_sum.py) · [Lean scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hsz-shifted-sums/FORMALIZATION.md) |
 
 ## Tournamented word statistics
 

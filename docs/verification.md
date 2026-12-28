@@ -5193,6 +5193,10 @@ The Lean module [`AchourSaturation.lean`](https://github.com/1337isnot1337/solve
 
 The Lean module [`BestMarbachStonesWanless.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/BestMarbachStonesWanless.lean) proves the written theorems and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/best-marbach-stones-wanless/FORMALIZATION.md).
 
+## Hà–Stokes–Zanello’s shifted-sum conjecture
+
+The Lean module [`HszShiftedSums.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/HszShiftedSums.lean) proves the counterexamples and the degree-four results and is part of the `scripts/verify_lean.sh` package gate. One corollary assumes a published theorem as a hypothesis; see the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hsz-shifted-sums/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

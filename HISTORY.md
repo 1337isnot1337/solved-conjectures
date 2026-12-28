@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lean proof of the shifted-sum counterexamples
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Sonnet 5.6 to formalize the [counterexamples and the degree-four results](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hsz-shifted-sums/FORMALIZATION.md).
+
 ## 27 December 2026 — Zanello on the first half of level Hilbert functions
 
 OpenAI Codex, Claude and Cinna Davis answer two parts of [Zanello’s Question 6](https://arxiv.org/pdf/2210.09447#page=7). [Every level Hilbert function in three variables](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-first-half/README.md) satisfies $`h_i\le h_j`$ for $`i\le j\le e-i`$, and its first differences through the middle count a set of monomials closed under divisors. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-first-half/PROOF.md) covers all types and all fields. It does not use the Lefschetz properties, from which these statements were known to follow.

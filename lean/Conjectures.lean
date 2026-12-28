@@ -2731,3 +2731,4 @@ import Conjectures.GilboaHefetzDegree
 import Conjectures.ChoRainbowRectangles
 import Conjectures.AchourSaturation
 import Conjectures.BestMarbachStonesWanless
+import Conjectures.HszShiftedSums
