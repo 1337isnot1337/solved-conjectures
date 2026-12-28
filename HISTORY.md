@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Homomorphism thresholds of $`K_{1,2,3}`$ and the gem
+
+Claude and Cinna Davis refute [Conjecture 1.2 of Gishboliner, Huang and Liu](https://arxiv.org/pdf/2608.24623#page=3) on the homomorphism thresholds of $`K_{1,s,t}`$. For $`K_{1,2,3}`$ the threshold is [at least 15/44](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/homomorphism-threshold-k123/PROOF.md), and the conjectured value is 1/3. The threshold of the gem is [exactly 2/5](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/homomorphism-threshold-gem/PROOF.md), where the same authors expected 1/3. The proofs were read by other sessions of the project and have no Lean verification.
+
 ## 27 December 2026 — Lean proof of the rainbow rectangle classification
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Sonnet 5.6 to formalize the [classification of widths](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cho-rainbow-rectangles/FORMALIZATION.md).

@@ -833,6 +833,8 @@ STATUS_LABEL_SLUGS = {
     "Gishboliner–Jin–Sudakov on the values of polynomial removal thresholds": "polynomial-removal-thresholds-dense",
     "Huang–Liu on an interval of blowup thresholds": "blowup-threshold-interval",
     "Huang–Liu on accumulation points of blowup thresholds": "blowup-threshold-accumulation-points",
+    "Gishboliner–Huang–Liu on homomorphism thresholds of complete tripartite graphs": "homomorphism-threshold-k123",
+    "Gishboliner–Huang–Liu on the homomorphism threshold of the gem": "homomorphism-threshold-gem",
     "Krill’s problem on minors and the κ-Erdős–Pósa property": "krill-minor-class-erdos-posa",
     "Krill’s problems on trees and the κ-Erdős–Pósa property": "krill-tree-erdos-posa",
     "Soukup’s complementary graph product problem": "soukup-complementary-graph-product",
