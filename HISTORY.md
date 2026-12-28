@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on forbidden single-point intersections
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [Conjecture 6.1 of Aljohani, Bamberg and Cameron](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-intersection-cocliques/FORMALIZATION.md) for all set sizes k ≥ 4, corresponding to q = k − 1 in the conjecture.
+
 ## 28 December 2026 — Lean proof on the disc algebra and homeomorphisms
 
 New Lean modules disprove [Shapiro’s conjecture in Problem 8.12](results/disc-algebra-homeomorphisms/FORMALIZATION.md) of Hayman and Lingham. One direction of the characterisation assumes Stoïlow’s factorisation theorem.

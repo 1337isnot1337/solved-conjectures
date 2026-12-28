@@ -2799,4 +2799,5 @@ import Conjectures.CompactPerfectSetSquare
 import Conjectures.GridWeakLefschetz
 import Conjectures.KrooNonsymmetricBodies
 import Conjectures.ThinPartitionsOnOmega
+import Conjectures.OneIntersectionCocliques
 import Conjectures.DiscAlgebraHomeomorphisms

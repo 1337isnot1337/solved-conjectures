@@ -10835,6 +10835,13 @@ modules=(
   Conjectures.ThinPartitionsOnOmega.Martin
   Conjectures.ThinPartitionsOnOmega.Thin
   Conjectures.ThinPartitionsOnOmega
+  Conjectures.OneIntersectionCocliques.Chain
+  Conjectures.OneIntersectionCocliques.Cube
+  Conjectures.OneIntersectionCocliques.Fano
+  Conjectures.OneIntersectionCocliques.Graph
+  Conjectures.OneIntersectionCocliques.Numbers
+  Conjectures.OneIntersectionCocliques.Scheme
+  Conjectures.OneIntersectionCocliques
   Conjectures.DiscAlgebraHomeomorphisms.Agreement
   Conjectures.DiscAlgebraHomeomorphisms.ArcConstant
   Conjectures.DiscAlgebraHomeomorphisms.Basic
