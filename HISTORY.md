@@ -1,5 +1,13 @@
 # History
 
+## 27 December 2026 — Partial Lean proof on the cost of port arrays
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the exact formulas and the four-row criterion](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ramani-port-cost/FORMALIZATION.md) for Ramani’s cost problem. The statements for large row counts of arbitrary graphs assume a published decomposition theorem.
+
+## 27 December 2026 — Leray numbers of complexes with tolerance one
+
+Claude and Cinna Davis prove [the case t = 1 of a conjecture of Kim and Lew](https://arxiv.org/pdf/2109.03030v1#page=3) and answer [Question 6.2 of Selvaraja](https://arxiv.org/pdf/2611.14384v1#page=20). If a simplicial complex is $`d`$-Leray, then the sets that become faces after deleting at most one element [form a (⌊(d+3)²/4⌋−1)-Leray complex](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tolerance-one-leray/PROOF.md). The bound is best possible. [Two cases of the collapsibility version](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tolerance-one-leray/COLLAPSE.md) are proved as well.
+
 ## 28 December 2026 — Lean proof on intersecting shadows
 
 New Lean modules prove [the sharp size thresholds in the intersecting shadow inequality](results/intersecting-shadow-threshold/FORMALIZATION.md), which answer Problem 7.4 of Frankl and Katona.

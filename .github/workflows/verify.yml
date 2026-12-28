@@ -2635,6 +2635,11 @@ jobs:
       - name: Check dimension counts and sample graphs for the rigidity of complements
         if: ${{ !contains(steps.scope.outputs.skip, ',v3433,') }}
         run: python3 -I -B results/bounded-degree-complement-rigidity/check_rigidity.py
+      - name: Check Leray numbers and collapses for tolerance complexes
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3504,') }}
+        run: |
+          python3 -I -B results/tolerance-one-leray/check_leray.py
+          python3 -I -B results/tolerance-one-leray/check_collapse.py
       - name: Check shattered matchings in small maximal intersecting families
         if: ${{ !contains(steps.scope.outputs.skip, ',v3328,') }}
         run: python3 -I -B results/shattered-matchings/check_small.py
