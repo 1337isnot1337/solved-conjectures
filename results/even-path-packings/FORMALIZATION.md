@@ -1,5 +1,7 @@
 # Lean formalization of the results on packings of even paths
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3673) with Claude Opus 5.6.
+
 The Lean development proves both theorems of [the written proof](PROOF.md), including the case $`k=1`$, and the negative answer to the question about trees. No published result is assumed. The case $`k=5`$ is open and is not treated.
 
 The final statements are in the [main module](../../lean/Conjectures/EvenPathPackings.lean), in the namespace `EvenPathPackings`.
