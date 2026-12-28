@@ -5546,6 +5546,18 @@ The Lean module [`GirthCliqueFreeTargets.lean`](https://github.com/1337isnot1337
 
 The Lean module [`KrooLAlphaSpheres.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/KrooLAlphaSpheres.lean) proves that the uniform limits are exactly the continuous functions that vanish at the points with a zero coordinate, for every real exponent between 0 and 1. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kroo-l-alpha-spheres/FORMALIZATION.md).
 
+## Banakh–Protasov on closeness and metrizability
+
+The Lean module [`ClosenessCoarseStructures.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/ClosenessCoarseStructures.lean) proves the negative answers to Problems 2.11 and 2.14 of Banakh and Protasov, counts the structures with the same close pairs as the usual metric, and settles the question of Protasov on cellular structures. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/closeness-coarse-structures/FORMALIZATION.md).
+
+## Banakh–Protasov on thin subsets of groups of cardinality ℵ₁
+
+The Lean module [`ThinSubsetsAlephOne.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/ThinSubsetsAlephOne.lean) proves that for every n at least 2 some group of cardinality ℵ₁ has an n-thin subset that is not a union of n thin subsets. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/thin-subsets-aleph-one/FORMALIZATION.md).
+
+## Kroó’s question on polytopes that are not convex
+
+The Lean module [`KrooNonconvexPolytopes.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/KrooNonconvexPolytopes.lean) proves that the exceptional zero set of a symmetric star-like polytope need not be the union of its inner facets, and that for a polytope of this kind that is not convex it is not contained in the inner faces of dimension d − 2. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kroo-nonconvex-polytopes/FORMALIZATION.md).
+
 ## Tkachenko’s questions on ω-bounded groups without suitable sets
 
 The Lean module [`OmegaBoundedSuitableSets.lean`](../lean/Conjectures/OmegaBoundedSuitableSets.lean) proves in ZFC that some ω-bounded group of cardinality continuum has no suitable set in any nonempty power. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/omega-bounded-suitable-sets/FORMALIZATION.md).

@@ -10659,6 +10659,22 @@ modules=(
   Conjectures.KrooLAlphaSpheres.Peaks
   Conjectures.KrooLAlphaSpheres.Vanishing
   Conjectures.KrooLAlphaSpheres
+  Conjectures.ClosenessCoarseStructures.Basic
+  Conjectures.ClosenessCoarseStructures.Cellular
+  Conjectures.ClosenessCoarseStructures.Cuts
+  Conjectures.ClosenessCoarseStructures
+  Conjectures.ThinSubsetsAlephOne.Group
+  Conjectures.ThinSubsetsAlephOne.Set
+  Conjectures.ThinSubsetsAlephOne.Thin
+  Conjectures.ThinSubsetsAlephOne.Words
+  Conjectures.ThinSubsetsAlephOne
+  Conjectures.KrooNonconvexPolytopes.Basic
+  Conjectures.KrooNonconvexPolytopes.Dent
+  Conjectures.KrooNonconvexPolytopes.Example
+  Conjectures.KrooNonconvexPolytopes.Existence
+  Conjectures.KrooNonconvexPolytopes.Jensen
+  Conjectures.KrooNonconvexPolytopes.Reentrant
+  Conjectures.KrooNonconvexPolytopes
   Conjectures.OmegaBoundedSuitableSets.Extension
   Conjectures.OmegaBoundedSuitableSets.Group
   Conjectures.OmegaBoundedSuitableSets.Sequence

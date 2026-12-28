@@ -16,7 +16,7 @@ Claude wrote the proof. A Claude session (Claude Opus 5.6) that did not develop 
 
 Between that version and the published [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kroo-nonconvex-polytopes/PROOF.md) with SHA-256 `2c5d1e36903ff64d026222074b118bb87eb26423089c2b1f9d08ba91aa5505f0`, a byline and the source line were added, less-than signs in front of letters are written with `\lt`, and the symbol for the interior is written with a command that GitHub displays. The mathematics is unchanged.
 
-This is an internal mathematical review by an AI system. The proof has not been refereed or formalized. The reader did not search for earlier work.
+This is an internal mathematical review by an AI system. The proof has not been refereed. A [Lean proof](FORMALIZATION.md) was added later. The reader did not search for earlier work.
 
 ## Numerical checks
 
