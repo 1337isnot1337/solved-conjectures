@@ -1,0 +1,43 @@
+{
+  "name": "Fan blowups of square-root order cannot cover all planar graphs",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "graph-theory"
+  ],
+  "goal": "Prove2MePlanarFan.super_sqrt",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MePlanarFan",
+      "title": "Fan blowups of square-root order cannot cover all planar graphs — definitions",
+      "file": "Definitions/Def_Prove2MePlanarFan.lean",
+      "natural_language_statement": "Planarity is expressed by Wagner’s criterion, excluding K₅ and K₃,₃ as minors via pairwise disjoint nonempty connected branch sets. A fan cover assigns at most b vertices to each label. Edges may touch label zero, stay in one label or join consecutive positive labels.",
+      "source": "Distel et al., Theorem 1 and its sharpness question. Fan case of Question 6.1 in the follow-up. https://arxiv.org/pdf/2407.05936#page=3",
+      "tags": [
+        "graph-theory",
+        "planarity",
+        "blowups"
+      ],
+      "readback_sha256": "46e6e2533c3290c832204ea9e65d0987b1918917704870fb20a23a52ac0726a3",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "definitions-readback.md"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MePlanarFan.super_sqrt",
+      "title": "Fan blowups of square-root order cannot cover all planar graphs",
+      "file": "missions/planar-fan-blowups/goal.lean",
+      "natural_language_statement": "For every positive c and every sufficiently large n some n-vertex planar graph needs blowup size strictly greater than c√n for containment in any fan blowup.\n\n[Original source](https://arxiv.org/pdf/2407.05936#page=3) · [Published result](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/planar-fan-blowups/README.md) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/planar-fan-blowups/PROOF.md) · [Source and scope](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/planar-fan-blowups/REVIEW.md) · [Question 6.1](https://arxiv.org/pdf/2612.21399#page=15)",
+      "source": "Distel et al., Theorem 1 and its sharpness question. Fan case of Question 6.1 in the follow-up. https://arxiv.org/pdf/2407.05936#page=3",
+      "tags": [
+        "graph-theory",
+        "planarity",
+        "blowups"
+      ],
+      "readback_sha256": "efe0cb81a03643c0c246481d8bfcf5896e8666ecd506db447d2bd5e5a763a83e",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "goal-readback.md"
+    }
+  ],
+  "description": "description.md"
+}

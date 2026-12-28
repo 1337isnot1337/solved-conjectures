@@ -1,0 +1,46 @@
+{
+  "name": "The eventual exact form for triples avoiding full stars and large matchings",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "extremal-set-theory",
+    "extremal-graph-theory"
+  ],
+  "goal": "Prove2MeStarMatching.eventual_maximum",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeStarMatching",
+      "title": "The eventual exact form for triples avoiding full stars and large matchings — definitions",
+      "file": "Definitions/Def_Prove2MeStarMatching.lean",
+      "natural_language_statement": "An allowed family consists of triples, has at most s members in each disjoint subfamily and lacks at least one pair in every proposed set of q+1 leaves in each vertex link.",
+      "source": "Chen, Liu, Qi and Yang, final question on the full star. Theorem 1, equation (1) in the proof. https://arxiv.org/pdf/2511.17000v1#page=14",
+      "tags": [
+        "extremal-set-theory",
+        "extremal-graph-theory",
+        "hypergraphs",
+        "matching"
+      ],
+      "readback_sha256": "30bf809ec9ed397f2638e60563589ef1326d9b890eab0dd3710e362698c6c724",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "definitions-readback.md"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeStarMatching.eventual_maximum",
+      "title": "The eventual exact form for triples avoiding full stars and large matchings",
+      "file": "missions/full-star-matching/goal.lean",
+      "natural_language_statement": "For fixed s ≥ 1 and q ≥ 2, consider triple systems on m+s points with no s+1 disjoint triples and no full star on q+1 leaves. For all sufficiently large m the maximum number of triples equals s(q−1)m²/(2q) + ρm + γ(m mod p), for a positive integer period and rational coefficients.\n\n[Original source](https://arxiv.org/pdf/2511.17000v1#page=14) · [Published result](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/full-star-matching/README.md) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/full-star-matching/PROOF.md) · [Source and scope](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/full-star-matching/REVIEW.md) · [Earlier leading term](https://arxiv.org/pdf/2511.17000v1#page=3)",
+      "source": "Chen, Liu, Qi and Yang, final question on the full star. Theorem 1, equation (1) in the proof. https://arxiv.org/pdf/2511.17000v1#page=14",
+      "tags": [
+        "extremal-set-theory",
+        "extremal-graph-theory",
+        "hypergraphs",
+        "matching"
+      ],
+      "readback_sha256": "a1034bcd080341cd47016462f699017a43ad0c8bb61aa371da01c27aadeab4c0",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "goal-readback.md"
+    }
+  ],
+  "description": "description.md"
+}

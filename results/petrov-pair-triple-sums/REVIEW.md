@@ -10,7 +10,7 @@
 * A second Claude session checked both quantitative proofs. For the limiting minimum it verified the short interval bound, the treatment of the discarded pairs, the endpoint translations and the sharpness family. For higher orders it checked the sign choice, the count of possible displacements in the increasing walk, the strict separation at a gap in the magnitudes, the size needed to apply the induction, the remaining layers, the exponent and the final translation. It also verified the three-interval recurrence in the examples.
 * A third Claude session checked the full higher-order proof and examples, including the induction at the two endpoints, the exponent estimate and the translation back to the original set. It requested a direct reference for the matching lower limit at order two. The only change to the reviewed proof is a link to the [companion argument](https://github.com/1337isnot1337/solved-conjectures/blob/b4bfcde5ba9cc5c0a081140b26b266f761d27f5c/research/petrov-pair-triple-sums/ASYMPTOTIC.md).
 
-These were independent internal readings. The proofs have no Lean formalization or journal review. The higher-order estimates do not determine the best limiting constant for $`k\ge3`$.
+These were independent internal readings. The proofs had no Lean formalization at the time of these readings; one was [added later](FORMALIZATION.md). They have no journal review. The higher-order estimates do not determine the best limiting constant for $`k\ge3`$.
 
 ## Versions checked
 

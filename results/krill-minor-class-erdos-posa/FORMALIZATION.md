@@ -1,5 +1,7 @@
 # Lean formalization
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3663) with Claude Opus 5.6.
+
 The Lean development proves the theorem and the corollary of [PROOF.md](PROOF.md) for every infinite cardinal $`\kappa`$. No published theorem is assumed. The case of Komjáth's theorem that the construction uses is proved in Lean, following the shorter argument of [Pitz](https://arxiv.org/pdf/2005.05816).
 
 ## Main statements
