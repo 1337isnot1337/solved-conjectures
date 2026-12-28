@@ -1,5 +1,7 @@
 # Lean formalization of the higher sumset bounds
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3480) with Claude Sonnet 5.6.
+
 This page covers Theorem 1 and the general upper bound of the [exponent proof](PROOF.md), and Theorem 2 of the [exact-size note](EXACT.md). The [Lean source](../../lean/Conjectures/RuzsaHigherSumsets.lean) is one module with namespace `RuzsaHigherSumsets`. It uses no published result as a hypothesis.
 
 ## Objects

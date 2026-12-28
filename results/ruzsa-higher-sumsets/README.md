@@ -26,4 +26,6 @@ This holds at every attainable pair of sizes. Constants may depend on $`r,h`$. N
 
 The [source comparison](SCREEN.md) distinguishes the earlier general-group constructions and the question about dependence on the number of summands. The [review record](REVIEW.md) gives independent readings and two calculations that check the size adjustments.
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3480) with Claude Sonnet 5.6.
+
 **Lean status:** full. The written theorems are [proved in Lean](FORMALIZATION.md). [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3206)
