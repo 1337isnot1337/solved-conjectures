@@ -18,7 +18,7 @@ Claude wrote the proof. An OpenAI Codex session that did not develop it read the
 - The walk along $`G'`$, why it reaches $`x`$ before $`a`$, and the final contradiction.
 - The order inside the class $`K_3`$ and the logic of the exhaustive check of the eight-vertex example.
 
-The published proof differs from that version only in the address of one link. This is an internal mathematical review by an AI system. The proof has not been refereed or formalized.
+The published proof differs from that version only in the address of one link. This is an internal mathematical review by an AI system. The proof has not been refereed. It was later [formalized in Lean](FORMALIZATION.md).
 
 ## Computation
 

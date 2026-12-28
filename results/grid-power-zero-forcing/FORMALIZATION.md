@@ -1,5 +1,7 @@
 # Lean formalization of zero forcing in powers of grids
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3355) with Claude Sonnet 5.6.
+
 The [Lean source](../../lean/Conjectures/GridPowerZeroForcing.lean) formalizes the theorem, Lemmas 1 to 5, both upper bounds and the three remarks of the [written proof](PROOF.md). All names below are in the namespace `GridPowerZeroForcing`.
 
 ## Definitions

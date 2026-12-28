@@ -28,4 +28,4 @@ It is enough to find one matrix with the right zero pattern and nullity $`bk`$. 
 - [Review, sources and search for earlier work](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/grid-power-zero-forcing/REVIEW.md).
 - [Exact checks of small cases](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/grid-power-zero-forcing/check_exact.py).
 
-**Lean status:** full. The written results are [proved in Lean](FORMALIZATION.md). See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3202).
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3355) with Claude Sonnet 5.6. **Lean status:** full. The written results are [proved in Lean](FORMALIZATION.md). See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3202).
