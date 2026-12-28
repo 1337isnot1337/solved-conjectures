@@ -269,9 +269,9 @@ theorem projected_length_four {P D Y : Type*} [Nonempty P] [PseudoMetricSpace Y]
 /-! The equal-sign cutoff from CONSTRUCTION.md §3. The parameter r is √2,
 so a = r/2 and b = r-1. Radius equations are squared to avoid division. -/
 
-def cutoff (D R : ℝ) : ℝ := min D (3 / 8 + max 0 (R - 1 / 20))
+noncomputable def cutoff (D R : ℝ) : ℝ := min D (3 / 8 + max 0 (R - 1 / 20))
 
-def thirdSector (r u v : ℝ) : ℝ := min (1 - |u - v|) (r - min u v)
+noncomputable def thirdSector (r u v : ℝ) : ℝ := min (1 - |u - v|) (r - min u v)
 
 private theorem root_bounds {r : ℝ} (hr : 0 < r) (hr2 : r ^ 2 = 2) :
     141 / 100 < r ∧ r < 142 / 100 := by

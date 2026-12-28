@@ -490,4 +490,14 @@ theorem jset_counterexample :
   obtain ⟨B,hB,hJ⟩ := exists_blocks_j
   exact ⟨condition_h.1, condition_h.2, blocks B, hJ, no_image hB⟩
 
+/-- Both J-set implications fail for this same target. -/
+theorem fails_preservation : ∃ C : Set ℕ+, EssentialCrMatrixPreimages.IsJSet C ∧
+    solPNat A C = ∅ ∧ ¬ EssentialCrMatrixPreimages.IsJSet (solPNat A C) := by
+  obtain ⟨C,hC,hsol⟩ := jset_counterexample.2.2
+  refine ⟨C,hC,hsol,?_⟩
+  rw [hsol]
+  intro h
+  obtain ⟨a,H,_,hh⟩ := h 1 le_rfl (fun _ _ _ => 1)
+  exact hh 0
+
 end HindmanStraussDensityJ

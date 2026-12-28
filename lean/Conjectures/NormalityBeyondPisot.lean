@@ -63,7 +63,7 @@ theorem branch_absolute_continuity {P : Measure (A × B)} [IsFiniteMeasure P]
     (hmass : Tendsto (fun m => p m univ) atTop (𝓝 (P univ))) :
     P ≪ P.fst ⊗ₘ κ := by
   refine ac_of_full_mass p hle (fun m => ?_) hmass
-  letI : IsFiniteMeasure (p m) := isFiniteMeasure_of_le P (hle m)
+  let : IsFiniteMeasure (p m) := isFiniteMeasure_of_le P (hle m)
   have hdis := (p m).disintegrate (p m).condKernel
   have h : (p m).fst ⊗ₘ (p m).condKernel ≪ R m ⊗ₘ κ := by
     rw [hdis]
@@ -86,7 +86,7 @@ theorem branch_of_continuous_tests [TopologicalSpace A] [TopologicalSpace B]
     (hmass : Tendsto (fun m => p m univ) atTop (𝓝 (P univ))) :
     P ≪ P.fst ⊗ₘ κ := by
   refine branch_absolute_continuity κ p R hle (fun m => ?_) hmass
-  letI : IsFiniteMeasure (p m) := isFiniteMeasure_of_le P (hle m)
+  let : IsFiniteMeasure (p m) := isFiniteMeasure_of_le P (hle m)
   refine le_of_continuous_tests fun f => ?_
   rw [Measure.lintegral_compProd (measurable_coe_nnreal_ennreal.comp f.continuous.measurable)]
   exact htest m f
@@ -116,7 +116,7 @@ theorem tail_map_null_singletons {P : Measure (A × B)} [IsFiniteMeasure P]
   rw [measure_eq_zero_iff_ae_notMem]
   refine Measure.ae_compProd_of_ae_ae (hF (measurableSet_singleton x)).compl ?_
   filter_upwards [hκ, hinj] with a ha hi
-  letI : NullSingletonClass (κ a) := ha
+  let : NullSingletonClass (κ a) := ha
   have hs : {y | F (a, y) = x}.Subsingleton := by
     intro y hy z hz
     exact hi (Eq.trans hy (Eq.symm hz))
