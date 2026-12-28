@@ -19143,7 +19143,20 @@ run_cmd do
     `RubelBoundedEntire.E_eq,
     `RubelBoundedEntire.disjoint_discs,
     `RubelBoundedEntire.disjoint_sector_disc,
-    `RubelBoundedEntire.harnack]
+    `RubelBoundedEntire.harnack,
+    `TreePartitionsPathwidth.upper_bound,
+    `TreePartitionsPathwidth.lower_bound,
+    `TreePartitionsPathwidth.lower_bound_exact,
+    `TreePartitionsPathwidth.open_problem,
+    `TreePartitionsPathwidth.width_bound_optimal,
+    `TreePartitionsPathwidth.upper_bound_wood,
+    `TreePartitionsPathwidth.upper_bound_wood_of_ell_le,
+    `TreePartitionsPathwidth.upper_bound_wood_logStar,
+    `TreePartitionsPathwidth.treePartitionWidth_eq_one,
+    `TreePartitionsPathwidth.treePartitionWidth_le_two,
+    `TreePartitionsPathwidth.treePartitionWidth_le_of_isTreePartition,
+    `TreePartitionsPathwidth.no_lower_bound_two,
+    `TreePartitionsPathwidth.pathwidth_top]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
