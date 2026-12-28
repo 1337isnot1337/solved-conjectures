@@ -12,7 +12,7 @@ from unittest.mock import patch
 import zlib
 
 from build_site import Builder, Document, Result, landing_lean_status, pandoc, read_markdown
-from build_site import catalogue_scope, SCOPE_NOTES
+from build_site import catalogue_scope, LEAN_STATUS_WRITTEN, SCOPE_NOTES
 from build_site import nodes, pandoc_pool, parse_markdown, prepare_math, source_dates
 from check_readme_verification import parse_results
 from check_site import Page, search_metadata
@@ -106,6 +106,7 @@ class StatusChecks(unittest.TestCase):
         b, results = self.builder('none', '', '| Frankl generating families | Not formalized | Written proof only. |')
         b.check_authoritative_statuses(results)
         self.assertEqual(results['frankl-generator-families'].checked_scope, 'Written proof only.')
+        self.assertEqual(results['frankl-generator-families'].status_page, LEAN_STATUS_WRITTEN)
         for rows, written_rows, error in [
             ('| Frankl generating families | Not formalized | A |', '', 'Move the .* to docs/lean-status-written.md'),
             ('', '| Frankl generating families | Partial | A |', 'Move the .* to docs/lean-status-partial.md'),
