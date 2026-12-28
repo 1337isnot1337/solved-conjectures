@@ -26,7 +26,7 @@ Two OpenAI Codex sessions that had no part in the argument read the complete pro
 
 Both asked for the word "integers" in Lemma 5, and for the restriction $`r\ge3`$ next to the answer. Both changes are made. The published text also differs from the reviewed one in links, math delimiters and the size commands for brackets.
 
-These are internal readings. There is no external referee report and no Lean proof.
+These are internal readings. There is no external referee report. Theorems 1 and 2 were later [proved in Lean](FORMALIZATION.md).
 
 ## Finite check
 

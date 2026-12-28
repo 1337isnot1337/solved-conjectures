@@ -1,5 +1,7 @@
 # Lean formalization of the harmonic overshoot bounds
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3681) with Claude Opus 5.6.
+
 The Lean development covers every theorem proved in [the harmonic-sum proof](REDUCTION.md) and in
 [the verification of the subspace estimate](EXPONENTIAL.md). No theorem is assumed. The proofs use
 only the axioms `propext`, `Classical.choice` and `Quot.sound`.
