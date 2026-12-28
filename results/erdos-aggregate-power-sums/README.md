@@ -36,7 +36,7 @@ For the **unweighted limsups**, the infimum of the total through $`n`$ is asympt
 ## Review status
 
 OpenAI Codex developed the arguments and checked the source scans. The finite matrix proof arose in a review of the original candidate. Further independent Codex reviews checked the finite and weighted proofs. The finite proof was later [formalized in Lean](FORMALIZATION.md); the weighted theorem has no Lean verification. There is no external referee report. It makes no claim of priority.
-**Lean status:** partial. The finite prefix bound, the limsup lower bound and the rotation upper bound are [proved in Lean](FORMALIZATION.md); the sharp weighted theorem is not. The two mission files below state the theorems with proof placeholders.
+**Lean status:** partial. The finite prefix bound, the limsup lower bound and the rotation upper bound are [proved in Lean](FORMALIZATION.md); the sharp weighted theorem is not. The two mission files below state the theorems with proof placeholders. The shared Lean package covers neither the weighted minimum nor the upper half of the asymptotic for limsups. An [external Lean proof](#external-lean-proof-of-the-mission-goal) of both limsup results is recorded below.
 
 [erdos-maximal-prefix-power-sums](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-maximal-prefix-power-sums) · [erdos-limsup-power-sums](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-limsup-power-sums)
 
@@ -53,3 +53,7 @@ If you use this argument, please cite OpenAI Codex and Cinna Davis, *Erdős’s 
 OpenAI Codex and Cinna Davis, *Erdős’s aggregate inequality for maximal prefix power sums*, 2026. [Paper and review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-aggregate-power-sums/README.md). Please cite the earlier work credited in the paper separately.
 
 </details>
+
+## External Lean proof of the mission goal
+
+[The sharp weighted minimum for limit superiors of prefix power sums](../../integrations/prove2me/missions/erdos-limsup-power-sums/goal.lean) · [Lean proof](../../integrations/mission-proofs/sharp_limsup_extrema.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. This proves both results above for the limsups $`L_k`$. They are the exact weighted minimum for every $`q\ge2`$, and the asymptotic $`n\log n/(2\pi)`$ for the infimum of $`\sum_{k=1}^nL_k`$ over all sequences. The shared Lean package already has the lower bound $`\sum_{k=1}^nL_k>n\log n/(2\pi)`$ for each $`n\ge1`$. This proof adds the weighted minimum and the upper half of the asymptotic for the infimum. The same two results for the disk radii $`C_k`$ in [SHARP.md](SHARP.md) are not part of the statement, and it says nothing about the original suprema. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).

@@ -56,7 +56,7 @@ OpenAI Codex developed the comparison with independent waiting times and wrote t
 
 - Proof · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-ney-random-intervals/PROOF.md>
 - Source comparison and mathematical checks · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-ney-random-intervals/REVIEW.md>
-**Lean status:** none. The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-ney-random-intervals) is a statement with a proof placeholder. The result has a written proof only.
+**Lean status:** none. The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-ney-random-intervals) is a statement with a proof placeholder. The result has a written proof only. The shared Lean package does not cover this result. An [external Lean proof](#external-lean-proof-of-the-mission-goal) of the general test and of the threshold for the critical profile is recorded below.
 
 <details>
 <summary>Citation</summary>
@@ -64,3 +64,7 @@ OpenAI Codex developed the comparison with independent waiting times and wrote t
 If you use the crossing criterion, count or critical profile, please cite OpenAI Codex and Cinna Davis, *Crossings of the origin in the one-sided Erdős–Ney interval model* (2026), <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-ney-random-intervals/PROOF.md>, and <https://itsdavis.com/>. Please credit Erdős and Ney for the question and original bounds, and cite the earlier results used in your argument as identified in the proof. For author context see <https://github.com/1337isnot1337> and <https://x.com/1337isnot1337>.
 
 </details>
+
+## External Lean proof of the mission goal
+
+[The crossing criterion and count for the one-sided Erdős–Ney process](../../integrations/prove2me/missions/erdos-ney-random-intervals/goal.lean) · [Lean proof](../../integrations/mission-proofs/crossings_at_zero.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. This proves the general test above for all probabilities $`u_i`$, zero and one included. Almost surely $`C(t)\to\infty`$ exactly when $`W(t)\to\infty`$, and then $`C(t)\sim2W(t)`$. Otherwise the origin is eventually white if $`\sum_iu_i=\infty`$ and eventually black if not. For $`u_i=(a\log\log i+c\log\log\log i+O(1))/i`$ with $`a>0`$, $`W(t)\to\infty`$ exactly when $`a\lt a_*`$, or $`a=a_*`$ and $`c\le2a_*`$. The asymptotic $`(\log\log t)^2/\log R`$, the criterion (2) in the [written proof](PROOF.md) for $`u_i=O(\log\log i/i)`$, dependent initial colours, the example with powers of two and the comparison with boundary arrivals are not part of the statement. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).

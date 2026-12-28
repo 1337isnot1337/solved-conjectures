@@ -56,7 +56,7 @@ OpenAI Codex developed the inequalities and wrote the proof. Separate OpenAI Cod
 - Proof · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-lovasz-simmons-straus-line-crossings/PROOF.md>
 - Sources and mathematical checks · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-lovasz-simmons-straus-line-crossings/REVIEW.md>
 
-**Lean status:** none. The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-lovasz-simmons-straus-line-crossings) is a statement with a proof placeholder. The result has a written proof only.
+**Lean status:** none. The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-lovasz-simmons-straus-line-crossings) is a statement with a proof placeholder. The result has a written proof only. The shared Lean package does not cover this result. An [external Lean proof](#external-lean-proof-of-the-mission-goal) of Theorem 1 is recorded below.
 
 <details>
 <summary>Citation</summary>
@@ -64,3 +64,7 @@ OpenAI Codex developed the inequalities and wrote the proof. Separate OpenAI Cod
 If you use this result, please cite OpenAI Codex and Cinna Davis, *How many edges can one line cross?* (2026), <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-lovasz-simmons-straus-line-crossings/PROOF.md>, and <https://itsdavis.com/>. Please credit Erdős, Lovász, Simmons and Straus for the questions, Alon and Perles for the geometric graph formulation, partition bound and convex examples, and Ceder for the continuous partition. For author context see <https://github.com/1337isnot1337> and <https://x.com/1337isnot1337>.
 
 </details>
+
+## External Lean proof of the mission goal
+
+[How many edges can one line cross?](../../integrations/prove2me/missions/erdos-lovasz-simmons-straus-line-crossings/goal.lean) · [Lean proof](../../integrations/mission-proofs/line_crossings_thirds.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. This proves Theorem 1 above. For every $`p\ge1`$ and each $`d\in\{1,2\}`$ some line avoiding all the vertices crosses enough edges for the displayed inequality to hold with that number in place of $`C`$. An edge counts as crossed when its endpoints lie on opposite sides of the line. The drawing that attains 43, the sharp guarantee $`k(k+1)+1`$ and its ranges, the case $`d=0`$ of Alon and Perles, the parameter values for which the inequalities fall short of $`k^2`$, and the bounds from six cuts and in the sparse case are not part of the statement. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).

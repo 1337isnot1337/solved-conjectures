@@ -103,6 +103,17 @@ MISSIONS = [
     "erdos-girth-six-literal/goal",
     "erdos-hajnal-ordinal-pentagon/goal",
     "erdos-hajnal-countable-cliques/goal",
+    "erdos-lebesgue-all-orders/goal",
+    "erdos-lebesgue-all-orders/erdos-lebesgue-sharp-length",
+    "erdos-lebesgue-all-orders/erdos-lebesgue-eventual-bound",
+    "erdos-lebesgue-all-orders/erdos-lebesgue-chebyshev",
+    "erdos-hajnal-finite-coloring-number/goal",
+    "erdos-herzog-piranian-univalent-series/goal",
+    "erdos-lemniscate-component-deficit/goal",
+    "erdos-limsup-power-sums/goal",
+    "erdos-lovasz-simmons-straus-line-crossings/goal",
+    "erdos-ney-random-intervals/goal",
+    "erdos-revesz-cube-centres-records/erdos-revesz-cube-centres-uniform-law",
 ]
 
 

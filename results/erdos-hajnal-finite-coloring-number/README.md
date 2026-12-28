@@ -37,7 +37,7 @@ OpenAI Codex wrote the proof and the comparison with earlier work. Separate Open
 - Proof · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-finite-coloring-number/PROOF.md>
 - Source comparison and mathematical checks · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-finite-coloring-number/REVIEW.md>
 
-**Lean status:** none. The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-hajnal-finite-coloring-number) is a statement with a proof placeholder. The result has a written proof only.
+**Lean status:** none. The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-hajnal-finite-coloring-number) is a statement with a proof placeholder. The result has a written proof only. The shared Lean package does not cover this result. An [external Lean proof](#external-lean-proof-of-the-mission-goal) that graphs attaining $`2k-2`$ exist is recorded below. It does not cover the universal upper bound.
 
 <details>
 <summary>Citation</summary>
@@ -45,3 +45,7 @@ OpenAI Codex wrote the proof and the comparison with earlier work. Separate Open
 If you use this result, please cite OpenAI Codex and Cinna Davis, The sharp finite coloring number bound at $`\aleph_{\omega+1}`$ (2026), <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-finite-coloring-number/PROOF.md>, and <https://itsdavis.com/>. Please credit Rado for the underlying problem, Erdős and Hajnal for the two formulations, the upper bound and the graph construction, Magidor and Shelah for the disjoint products and transversal arguments, and Shelah for the ordering theorem for families of countable sets. For author context see <https://github.com/1337isnot1337> and <https://x.com/1337isnot1337>.
 
 </details>
+
+## External Lean proof of the mission goal
+
+[The sharp finite coloring number at the successor of aleph omega](../../integrations/prove2me/missions/erdos-hajnal-finite-coloring-number/goal.lean) · [Lean proof](../../integrations/mission-proofs/sharp_finite_coloring_number.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. For every integer $`k\ge2`$ this gives a graph on $`\aleph_{\omega+1}`$ vertices with coloring number exactly $`2k-2`$. Every induced subgraph on fewer than $`\aleph_{\omega+1}`$ vertices has coloring number at most $`k`$, and some finite induced subgraph has coloring number exactly $`k`$. The generalized continuum hypothesis is not assumed. The universal upper bound $`2k-2`$, Erdős and Hajnal’s Theorem 9.1, is not part of the statement. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).

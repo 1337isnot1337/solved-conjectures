@@ -43,7 +43,7 @@ Their 1991 Theorem 1* gives the logarithmic radius exponent for balls and hence 
 * A companion proof treats coverage by a prescribed deadline and the largest cube covered within a time window. <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-covered-cube-centres/DEADLINE.md>
 
 OpenAI Codex developed the written arguments and checked them in separate review passes. These results have no Lean verification or external referee report.
-**Lean status:** none. The written proofs have separate formalization goals. Each theorem is a statement with a proof placeholder.
+**Lean status:** none. The written proofs have separate formalization goals. Each theorem is a statement with a proof placeholder. The shared Lean package does not cover these statements. An [external Lean proof](#external-lean-proof-of-a-mission-statement) of the joint limit law at a fixed time is recorded below.
 
 [erdos-revesz-cube-centres-records](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-revesz-cube-centres-records) · [erdos-revesz-cube-deadlines](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-revesz-cube-deadlines)
 
@@ -53,3 +53,7 @@ OpenAI Codex developed the written arguments and checked them in separate review
 If you use this proof, please cite OpenAI Codex and Cinna Davis, *Where is the largest cube covered by a transient random walk?*, 26 December 2026, with <https://itsdavis.com/> and <https://github.com/1337isnot1337/solved-conjectures/tree/main/results/erdos-revesz-covered-cube-centres>. Please credit Erdős and Révész for the question and cite the specific earlier probability estimates you use. For author context see <https://github.com/1337isnot1337> and <https://x.com/1337isnot1337>.
 
 </details>
+
+## External Lean proof of a mission statement
+
+[Joint first-hit and position law for a uniformly selected maximizing centre](../../integrations/prove2me/missions/erdos-revesz-cube-centres-records/erdos-revesz-cube-centres-uniform-law.lean) · [Lean proof](../../integrations/mission-proofs/joint_entry_and_uniform_centre_limit.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. This proves the displayed joint limit law of $`(\sigma_n/n,Z_n/\sqrt n)`$ in every dimension $`d\ge3`$, for $`Z_n`$ drawn uniformly from $`\mathcal C_n`$. It is not the statement on escape and record times at the top of the page. That statement, the same limit for the completion time and the last visit, the limit $`1/2`$ of the mean squared distance divided by $`n`$, the limits at $`\mathcal T_r`$, and Theorems A and B are not part of what is proved. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).

@@ -35,7 +35,7 @@ OpenAI Codex developed the argument and wrote the proof. Separate OpenAI Codex r
 
 - Proof · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-herzog-piranian-univalent-series/PROOF.md>
 - Mathematical review and earlier results · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-herzog-piranian-univalent-series/REVIEW.md>
-**Lean status:** none. The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-herzog-piranian-univalent-series) is a statement with a proof placeholder. The result has a written proof only.
+**Lean status:** none. The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-herzog-piranian-univalent-series) is a statement with a proof placeholder. The result has a written proof only. The shared Lean package does not cover this result. An [external Lean proof](#external-lean-proof-of-the-mission-goal) of the bound $`d_E>1/16`$, the divergence of the weighted sum and a set with growing gaps and $`d_E=0`$ is recorded below.
 
 <details>
 <summary>Citation</summary>
@@ -43,3 +43,7 @@ OpenAI Codex developed the argument and wrote the proof. Separate OpenAI Codex r
 If you use this proof, please cite OpenAI Codex and Cinna Davis, *A restriction on the exponents of univalent Taylor series* (2026), <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-herzog-piranian-univalent-series/PROOF.md>, and <https://itsdavis.com/>. Please credit Erdős, Herzog and Piranian for the question and cite the original authors of any earlier results you use. For author context see <https://github.com/1337isnot1337> and <https://x.com/1337isnot1337>.
 
 </details>
+
+## External Lean proof of the mission goal
+
+[A weighted restriction on exponents of nonabsolutely convergent univalent series](../../integrations/prove2me/missions/erdos-herzog-piranian-univalent-series/goal.lean) · [Lean proof](../../integrations/mission-proofs/exponent_obstruction.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. Let $`\sum a_nz^n`$ converge in the open unit disk to a bounded one-to-one function with $`\sum|a_n|=\infty`$, and let $`E`$ be any set of positive integers containing the positive exponents of the series. This proves that $`\sum_{n\in E}1/n=\infty`$, $`d_E>1/16`$ and $`\sum_{J\ge1}2^{-R_J}S_J=\infty`$. It also proves that there is an infinite set $`E`$ of positive integers, not tied to such a series, that contains 1 and has gaps tending to infinity, a divergent reciprocal sum and $`d_E=0`$. The density bound for unbounded functions, the sharper bound $`1/\log_2 64828`$, the example with $`D(J)/J\to1`$ and the results on $`\sum n^s|a_n|`$ are not part of the statement. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).

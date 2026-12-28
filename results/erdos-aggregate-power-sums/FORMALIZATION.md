@@ -9,7 +9,8 @@ limit superior form and the upper bound for the rotation by $`\sqrt2`$. No publi
 assumed. The only axioms used are `propext`, `Classical.choice` and `Quot.sound`.
 
 The sharp weighted minimum and the asymptotic coefficient for limit superiors in
-[SHARP.md](SHARP.md) are **not** formalized.
+[SHARP.md](SHARP.md) are **not** formalized. This describes the shared Lean package.
+An [external Lean proof](README.md#external-lean-proof-of-the-mission-goal) of both, for the limit superiors, is recorded separately.
 
 ## Conventions
 
@@ -97,7 +98,7 @@ Parseval for the sine system and Bessel for the half-integer cosine system.
 [maximal prefix power sums mission](../../integrations/prove2me/missions/erdos-maximal-prefix-power-sums),
 with identical copies of its definitions in the namespace of this module. The
 [limit superior mission](../../integrations/prove2me/missions/erdos-limsup-power-sums) concerns
-SHARP.md and is not covered.
+SHARP.md and is not covered. The [external Lean proof](README.md#external-lean-proof-of-the-mission-goal) of its goal is recorded separately.
 
 ## Check
 
