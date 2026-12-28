@@ -1,5 +1,7 @@
 # Lean formalization: the fractional Erdős–Hajnal conjecture
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3332) with Claude Sonnet 5.6.
+
 Source: [`FractionalErdosHajnal.lean`](../../lean/Conjectures/FractionalErdosHajnal.lean)
 (namespace `FractionalErdosHajnal`). The written argument is in [PROOF.md](PROOF.md).
 
