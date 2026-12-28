@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — The sharp onset of Morse-link periodicity
+
+The first periodic index modulo each power of three is determined exactly. For exponent r ≥ 3 it is max(1, ceil((r−4)/2)). [Publication note](docs/research-results/morse-link-period-onset/README.md).
+
 ## 28 December 2026 — Gao–Gu’s valuation formula fails on the proposed tail
 
 Indices 7, 8 and 2055 rule out the proposed 2-adic valuation formula even after discarding indices below seven, for every positive parameter congruent to 93 modulo 32768. [Publication note](docs/research-results/gao-gu-tail-obstruction/README.md).

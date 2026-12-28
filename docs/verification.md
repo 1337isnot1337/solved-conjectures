@@ -5897,3 +5897,11 @@ Read the [proof and review](../docs/research-results/gao-gu-tail-obstruction/REA
 ```sh
 python3 -I -B docs/research-results/gao-gu-tail-obstruction/verify_tail.py
 ```
+
+## The sharp onset of Morse-link periodicity
+
+Read the [proof and review](../docs/research-results/morse-link-period-onset/README.md). From the repository root
+
+```sh
+python3 -B docs/research-results/morse-link-period-onset/verify_periods.py
+```

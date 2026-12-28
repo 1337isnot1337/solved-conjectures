@@ -124,6 +124,10 @@ jobs:
         if: ${{ !contains(steps.scope.outputs.skip, ',v3709,') }}
         run: |
           python3 -I -B docs/research-results/gao-gu-tail-obstruction/verify_tail.py
+      - name: Check morse-link-period-onset
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3710,') }}
+        run: |
+          python3 -B docs/research-results/morse-link-period-onset/verify_periods.py
       - name: Check Searles flips and comparison walls
         if: ${{ !contains(steps.scope.outputs.skip, ',v558,') }}
         run: |
