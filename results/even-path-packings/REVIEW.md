@@ -18,7 +18,7 @@ One Claude Opus 5.6 session wrote the proof. Three sessions that took no part in
 
 One reader wrote a separate program that listed all paths of the given length in small cases of the counterexample, and found the ends as claimed. All three compared the target with Section 12 of the preprint. The remark that the counterexamples are bipartite came from the readers.
 
-There is no Lean proof and no external refereeing.
+There is no external refereeing. A [Lean proof](FORMALIZATION.md) was added later.
 
 ## Numerical test
 

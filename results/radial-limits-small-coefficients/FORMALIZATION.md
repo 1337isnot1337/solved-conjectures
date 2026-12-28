@@ -1,5 +1,7 @@
 # Lean formalization of the radial limit theorem
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3686) with Claude Opus 5.6.
+
 [`RadialLimitsSmallCoefficients.lean`](../../lean/Conjectures/RadialLimitsSmallCoefficients.lean) proves Theorem 1, Corollary 2 and Corollary 3 of the [written proof](PROOF.md). They answer the question of Ortel and Schneider, Problem 5.78 of Hayman and Lingham. No published theorem is assumed as a hypothesis. The proofs use only the axioms `propext`, `Classical.choice` and `Quot.sound`.
 
 ## Definitions

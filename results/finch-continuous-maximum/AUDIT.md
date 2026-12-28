@@ -24,7 +24,7 @@ If $`i-f(j+t)`$ is positive this dominates $`(j+1)(i-f(j+t))`$. Otherwise use po
 
 ## Independent checks
 
-Two independent internal Codex readers reviewed the full integral argument and its sources. One of them also reviewed the junction argument against p. 5. These are written mathematical checks, without external refereeing or Lean formalization. The reviewed SHA-256 digests are
+Two independent internal Codex readers reviewed the full integral argument and its sources. One of them also reviewed the junction argument against p. 5. These are written mathematical checks, without external refereeing. A [Lean proof](FORMALIZATION.md) was added later. The reviewed SHA-256 digests are
 
 * `PROOF.md` — `30a788fca754c7698415d63da5290f96a234a15b1dc4f5d343dde1457d4e287b`
 * `JUNCTIONS.md` — `33230cb2ce183fde3d05ee37c938df3b4c41bfe5fcda36a3ed09055c6903f22a`
