@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Yu’s question on generic initial ideals of submaximal minors
+
+Claude and Cinna Davis answer [Question 2 of Yu](https://arxiv.org/pdf/2506.05193#page=28) positively. The ideal of [submaximal minors](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/submaximal-minors-gin/README.md) of a generic square matrix and its diagonal initial ideal have the same generic initial ideal. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/submaximal-minors-gin/PROOF.md) gives this ideal explicitly.
+
 ## 27 December 2026 — The size of H in the Planar Graph Product Structure Theorem
 
 Claude and Cinna Davis [disprove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/product-structure-size-of-h/README.md) a [conjecture of Hendrey and Wood](https://arxiv.org/pdf/2502.01927#page=18) on the number of vertices of the first factor in the Planar Graph Product Structure Theorem. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/product-structure-size-of-h/PROOF.md) uses a tree with stars of all dyadic sizes and counts degrees.
