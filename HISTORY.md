@@ -12,6 +12,10 @@ New Lean modules prove [the classification of the continuous rigid functions](re
 
 New Lean modules answer [Zanello’s Question 6](results/zanello-level-unimodality/FORMALIZATION.md). In codimension three, type at most four forces a level Hilbert function to be unimodal, and over infinite fields every larger type has non-unimodal examples.
 
+## 28 December 2026 — Lean proof on fractionally tree-α-fragile graph classes
+
+New Lean modules prove that [every fractionally tree-α-fragile graph class has bounded independence degeneracy](results/tree-alpha-fragile-independence-degeneracy/FORMALIZATION.md), a conjecture of Dallard, Milanič, Munaro and Yang, and the bounds for map graphs.
+
 ## 28 December 2026 — Earlier manuscripts on Erdős 611 and 1194
 
 The [second catalogue review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/second-catalogue-review-20261228.md) located Adam Henriksson’s 8 December drafts claiming both answers to [Erdős 611](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-611-clique-transversals/README.md). We removed the entry from rank 42 pending review, preserved the construction and Lean credits, and advanced each lower entry by one place. The [earlier endpoint estimate](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-1194-perfect-differences/README.md) also improves on the exponent recorded here. The review distinguishes the November Lean contributions of Ali Romman on signed sets and Antoine Nardone and Codex on occupancy from later work.

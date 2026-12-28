@@ -11169,6 +11169,18 @@ modules=(
   Conjectures.HomomorphismThresholdPositivity.Template
   Conjectures.HomomorphismThresholdPositivity.Upper
   Conjectures.HomomorphismThresholdPositivity
+  Conjectures.TreeAlphaFragileIndependenceDegeneracy.Complete
+  Conjectures.TreeAlphaFragileIndependenceDegeneracy.Construct
+  Conjectures.TreeAlphaFragileIndependenceDegeneracy.Counting
+  Conjectures.TreeAlphaFragileIndependenceDegeneracy.Decomposition
+  Conjectures.TreeAlphaFragileIndependenceDegeneracy.Defs
+  Conjectures.TreeAlphaFragileIndependenceDegeneracy.Fragile
+  Conjectures.TreeAlphaFragileIndependenceDegeneracy.MapGraph
+  Conjectures.TreeAlphaFragileIndependenceDegeneracy.Rooted
+  Conjectures.TreeAlphaFragileIndependenceDegeneracy.Separator
+  Conjectures.TreeAlphaFragileIndependenceDegeneracy.Subgraph
+  Conjectures.TreeAlphaFragileIndependenceDegeneracy.Surface
+  Conjectures.TreeAlphaFragileIndependenceDegeneracy
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

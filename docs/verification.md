@@ -5832,6 +5832,10 @@ The Lean module [`RigidFunctions.lean`](../lean/Conjectures/RigidFunctions.lean)
 
 The Lean module [`HomomorphismThresholdPositivity.lean`](../lean/Conjectures/HomomorphismThresholdPositivity.lean) proves that the homomorphism threshold of every non-bipartite graph is positive, also if only graphs of VC-dimension at most 4 are considered. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/homomorphism-threshold-positivity/FORMALIZATION.md).
 
+## Dallard and coauthors on the independence degeneracy of fractionally tree-α-fragile classes
+
+The Lean module [`TreeAlphaFragileIndependenceDegeneracy.lean`](../lean/Conjectures/TreeAlphaFragileIndependenceDegeneracy.lean) proves the conjecture with an explicit bound, and the bounds for map graphs. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/tree-alpha-fragile-independence-degeneracy/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

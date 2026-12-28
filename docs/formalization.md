@@ -1,14 +1,12 @@
 # Full formalization campaign
 
-Farzan Ahmed Hossain and Claude formalized Zanello's bound, rigid functions and homomorphism thresholds.
+Farzan Ahmed Hossain and Claude Opus 5.6 formalized Zanello’s threshold, the classification of continuous rigid functions, positive homomorphism thresholds and bounded independence degeneracy.
 
 On 28 December [eleven proofs](https://github.com/1337isnot1337/solved-conjectures/pull/3756) completed five ranked claims. They also cover the two ovals in odd degrees, two line-crossing bounds and the law for cube centres at a fixed time. The record-time law remains separate.
 
 The [nine mission proofs checked on 28 December](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/README.md#reproduce-the-checks) cover results in analysis, graph theory, set theory and geometry. The [partial proof table](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/lean-status-partial.md) records the remaining gaps.
 
-The [GitHub proof review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/mission-statements-20261226.md) compares the checked mission declarations with the claims in this catalogue.
-
-The [ranked scope review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/prove2me-20261226.md) records which claims have Lean proofs on Prove2Me and which still need a proof or a missing step.
+The [GitHub proof review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/mission-statements-20261226.md) compares mission statements with catalogue claims. The [ranked scope review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/prove2me-20261226.md) lists Prove2Me proofs and gaps.
 
 [Recent Lean proofs and their scope](../HISTORY.md). The [half-rank test](https://github.com/1337isnot1337/solved-conjectures/pull/3109) for ideal clutters now has a shared Lean proof. Prove2Me accepted the [upper-tail bound for restricted two-stamp bases](https://prove2.me/submissions/b85119d8-92c9-40f3-9301-b7fb91e1d0be) and its three supporting lemmas.
 

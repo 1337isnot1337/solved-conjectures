@@ -33,4 +33,4 @@ We do not know whether the bound has to grow faster than linearly in $`k`$ for $
 - [Program](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-alpha-fragile-independence-degeneracy/check.py) that tests every counting step of the main lemma on 10,000 random graphs. The proof does not depend on it. `python3 check.py` takes about 15 seconds.
 - [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-alpha-fragile-independence-degeneracy/REVIEW.md)
 
-**Lean status.** Not formalized. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3481).
+**Lean status:** full. The theorem, its corollary and the results on map graphs are [formalized in Lean](FORMALIZATION.md). See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3481).

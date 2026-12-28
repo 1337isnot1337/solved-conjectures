@@ -19426,7 +19426,18 @@ run_cmd do
     `HomomorphismThresholdPositivity.exists_target,
     `HomomorphismThresholdPositivity.oddCycles_le_homThreshold,
     `HomomorphismThresholdPositivity.vcHomThreshold_le,
-    `HomomorphismThresholdPositivity.homThreshold_oddCycle_pos]
+    `HomomorphismThresholdPositivity.homThreshold_oddCycle_pos,
+    `TreeAlphaFragileIndependenceDegeneracy.conjecture_1_4,
+    `TreeAlphaFragileIndependenceDegeneracy.indepDegeneracy_le,
+    `TreeAlphaFragileIndependenceDegeneracy.indepDegeneracy_le_of_fragile,
+    `TreeAlphaFragileIndependenceDegeneracy.indepDegeneracy_le_of_fragile_at,
+    `TreeAlphaFragileIndependenceDegeneracy.indepDegeneracy_le_of_cover_one,
+    `TreeAlphaFragileIndependenceDegeneracy.half_cover_completeBipartite,
+    `TreeAlphaFragileIndependenceDegeneracy.proposition_3,
+    `TreeAlphaFragileIndependenceDegeneracy.isMapGraph_completeBipartite,
+    `TreeAlphaFragileIndependenceDegeneracy.IsMapGraph.corollary_4,
+    `TreeAlphaFragileIndependenceDegeneracy.IsMapGraph.exists_cliqueSeparator,
+    `TreeAlphaFragileIndependenceDegeneracy.IsMapGraph.cliqueCoverNum_le]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

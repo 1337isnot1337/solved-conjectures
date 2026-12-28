@@ -583,6 +583,7 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 | Zanello’s question on unimodal level Hilbert functions | Complete | [Scope](../results/zanello-level-unimodality/FORMALIZATION.md) |
 | Balka–Elekes on continuous rigid functions of several variables | Complete | [Scope](../results/rigid-functions/FORMALIZATION.md) |
 | Gishboliner–Huang–Liu on positive homomorphism thresholds | Complete | [Scope](../results/homomorphism-threshold-positivity/FORMALIZATION.md) |
+| Dallard and coauthors on the independence degeneracy of fractionally tree-α-fragile classes | Complete | [Scope](../results/tree-alpha-fragile-independence-degeneracy/FORMALIZATION.md) |
 
 The full verification receipts are collected in [Lean verification checkpoints, part 1](lean-checkpoints-1.md), [Lean verification checkpoints, part 2](lean-checkpoints-2.md).
 
