@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 613 ranked results:** ✅ 323 verified · 🟡🟢 75 partial · ⬜ 215 none
+**Lean proofs of the 613 ranked results:** ✅ 324 verified · 🟡🟢 75 partial · ⬜ 214 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -178,7 +178,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **184.** [Balogh–Linz–Patkós on intersecting families with bounded chains](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/deep-intersecting-shadows/README.md) | ⬜ | **466.** [Babson–Steingrímsson’s higher-degree integrality question](results/babson-steingrimsson-integrality/) | ✅ |
 | **185.** [Erdős–Hajnal Problem IV in Komjáth’s countable formulation](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-countable-cliques/README.md) | ⬜ | **467.** [Gravgaard–Lee’s mixed Lüroth sumset conjecture](results/gravgaard-lee-mixed-luroth/) | ✅ |
 | **186.** [Soukup’s complementary graph product problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/soukup-complementary-graph-product/README.md) | ⬜ | **468.** [Gravgaard–Lee’s mixed upper/lower Lüroth conjecture](results/gravgaard-lee-upper-lower-luroth/) | ✅ |
-| **187.** [Soukup’s problem on girth and homomorphisms](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/girth-clique-free-targets/README.md) | ⬜ | **469.** [Gravgaard–Lee’s large-digit Lüroth sumset conjecture](results/gravgaard-lee-large-luroth/) | ✅ |
+| **187.** [Soukup’s problem on girth and homomorphisms](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/girth-clique-free-targets/README.md) | ✅ | **469.** [Gravgaard–Lee’s large-digit Lüroth sumset conjecture](results/gravgaard-lee-large-luroth/) | ✅ |
 | **188.** [Balachandran–Mathew–Mishra’s linear rank question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-rank/README.md) | ⬜ | **470.** [Gravgaard–Lee’s Lüroth diameter question](results/gravgaard-lee-diameter-condition/) | ✅ |
 | **189.** [Kitaev’s half-order bound for word-representable graphs](results/kitaev-word-representation/) | ✅ | **471.** [Frankl–Gehér–Sagdeev–Tóth’s strictly convex coloring conjecture](results/frankl-geher-sagdeev-toth-strict-convexity/) | ✅ |
 | **190.** [de Joannis de Verclos’s projective rigidity conjecture](results/de-verclos-projective-rigidity/) | ✅ | **472.** [Distance graphs with three missing differences](results/distance-graph-densities/) | ✅ |

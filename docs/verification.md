@@ -5538,6 +5538,10 @@ The Lean module [`ErdosReddyReciprocal.lean`](https://github.com/1337isnot1337/s
 
 The Lean module [`CommonUncountableChromatic.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/CommonUncountableChromatic.lean) proves in ZFC that a graph on ω₁, its complement and their product can all have chromatic number ℵ₁ while every common subgraph of the graph and its complement is countably chromatic. The Countryman line is constructed in Lean. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/common-uncountable-chromatic-subgraphs/FORMALIZATION.md).
 
+## Soukup’s problem on girth and homomorphisms
+
+The Lean module [`GirthCliqueFreeTargets.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/GirthCliqueFreeTargets.lean) proves that the statement of the problem holds exactly for l at most 5. It also proves that girth 13 is the optimal bound for homomorphisms to Henson’s triangle-free graph. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/girth-clique-free-targets/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

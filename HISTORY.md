@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on girth and homomorphisms
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3713) with Claude Opus 5.6. New Lean modules answer [Problem 10.1 of D. T. Soukup’s list](results/girth-clique-free-targets/FORMALIZATION.md). The statement is true for girth bounds up to 5 and false from 6 on. The theorem on Henson’s graph is covered too.
+
 ## 28 December 2026 — Lean proof on common uncountably chromatic subgraphs
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3712) with Claude Opus 5.6. A new Lean module answers [Problems 4.2 and 4.3 of D. T. Soukup’s list](results/common-uncountable-chromatic-subgraphs/FORMALIZATION.md) in ZFC, with one graph for both. It also proves that a Countryman line exists.

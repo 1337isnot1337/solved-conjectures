@@ -18867,7 +18867,15 @@ run_cmd do
     `CommonUncountableChromatic.exists_countryman_order,
     `CommonUncountableChromatic.theorem_of_countryman,
     `CommonUncountableChromatic.aronszajn_graph,
-    `CommonUncountableChromatic.sierpinski_graph]
+    `CommonUncountableChromatic.sierpinski_graph,
+    `GirthCliqueFreeTargets.problem_10_1,
+    `GirthCliqueFreeTargets.theorem_1,
+    `GirthCliqueFreeTargets.theorem_2,
+    `GirthCliqueFreeTargets.theorem_3,
+    `GirthCliqueFreeTargets.target_not_isBipartite,
+    `GirthCliqueFreeTargets.target_counterexample,
+    `GirthCliqueFreeTargets.exists_girth_eq_six,
+    `GirthCliqueFreeTargets.clique_condition_necessary]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
