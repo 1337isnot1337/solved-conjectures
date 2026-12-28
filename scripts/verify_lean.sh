@@ -10985,6 +10985,12 @@ modules=(
   Conjectures.RotundSmoothBallTilings.Stage
   Conjectures.RotundSmoothBallTilings.Step
   Conjectures.RotundSmoothBallTilings
+  Conjectures.MendesFrancePisotCantor.Angles
+  Conjectures.MendesFrancePisotCantor.Coeff
+  Conjectures.MendesFrancePisotCantor.Cubic
+  Conjectures.MendesFrancePisotCantor.Reduction
+  Conjectures.MendesFrancePisotCantor.Transfer
+  Conjectures.MendesFrancePisotCantor
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

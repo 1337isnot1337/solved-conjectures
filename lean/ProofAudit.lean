@@ -19256,7 +19256,15 @@ run_cmd do
     `RotundSmoothBallTilings.Stage.lemma4,
     `RotundSmoothBallTilings.rotund_iff_strictConvexSpace,
     `RotundSmoothBallTilings.continuum_le_density_of_disjoint_tiling,
-    `RotundSmoothBallTilings.disjoint_unit_balls_iff]
+    `RotundSmoothBallTilings.disjoint_unit_balls_iff,
+    `MendesFrancePisotCantor.family_cubicPisot,
+    `MendesFrancePisotCantor.family_b_lt_p,
+    `MendesFrancePisotCantor.family_one_div_le_dist_kC,
+    `MendesFrancePisotCantor.family_parameters_close,
+    `MendesFrancePisotCantor.family_dist_k_we,
+    `MendesFrancePisotCantor.uniformPowers_of_ud_G,
+    `MendesFrancePisotCantor.family_uniformPowers_of,
+    `MendesFrancePisotCantor.unbounded_bases_of]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
