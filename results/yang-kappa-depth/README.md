@@ -14,4 +14,8 @@ The very first operation undoes all 168 decreases while retaining the cost of co
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/yang-kappa-depth/PROOF.md) gives the altered entries explicitly and bounds all compensation within a finite interval. It uses the self-recursion in the text below Yang’s equation (2.7). A [separate argument](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/yang-kappa-depth/LITERAL.md) shows what happens if the different subscripted variable in the printed equation is retained. The operation then leaves the class, and even formal iteration gives no improvement.
 
-The result disproves the joint assertion. The $`\kappa_1`$ and $`\kappa_{21}`$ cases and the exact extrema are outside its scope. The example belongs to a relaxation of the sum-free problem. The [sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/yang-kappa-depth/AUDIT.md) explain the distinction and record the independent written reviews. There is no Lean formalization.
+The result disproves the joint assertion. The $`\kappa_1`$ and $`\kappa_{21}`$ cases and the exact extrema are outside its scope. The example belongs to a relaxation of the sum-free problem. The [sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/yang-kappa-depth/AUDIT.md) explain the distinction and record the independent written reviews.
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3708) with Claude Opus 5.6.
+
+**Lean status:** full. The counterexample and the separate argument on the printed equation are [proved in Lean](FORMALIZATION.md).
