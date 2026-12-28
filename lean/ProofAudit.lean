@@ -18787,7 +18787,16 @@ run_cmd do
     `GemHomThreshold.lemma_one_components,
     `GemHomThreshold.lemma_one_edges,
     `GemHomThreshold.lemma_one_odd_walk,
-    `GemHomThreshold.graphVCDim_le_iff]
+    `GemHomThreshold.graphVCDim_le_iff,
+    `KrooNonconvexPolytopes.exists_innerFacet_point_notMem_zeroSet,
+    `KrooNonconvexPolytopes.kroo_problem_six,
+    `KrooNonconvexPolytopes.not_forall_sUnion_innerFacet_subset,
+    `KrooNonconvexPolytopes.zeroSet_mem_nhdsWithin,
+    `KrooNonconvexPolytopes.log_abs_eval_zero_le,
+    `KrooNonconvexPolytopes.mean_log_eq_integral,
+    `KrooNonconvexPolytopes.exists_reentrant_point,
+    `KrooNonconvexPolytopes.zeroSet_not_subset_codim_two,
+    `KrooNonconvexPolytopes.planar_example]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 613 ranked results:** ✅ 315 verified · 🟡🟢 75 partial · ⬜ 223 none
+**Lean proofs of the 613 ranked results:** ✅ 316 verified · 🟡🟢 75 partial · ⬜ 222 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -145,7 +145,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **151.** [Erdős’s interpolation length problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-interpolation-length/README.md) | ⬜ | **433.** [Erdős’s symmetric root count question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-symmetric-root-counts/README.md) | ✅ |
 | **152.** [Erdős–Ney on one-sided random intervals](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-ney-random-intervals/README.md) | ⬜ | **434.** [Erdős–Reddy on rational approximation at a finite limit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-reddy-monotone-rational-approximation/README.md) | ⬜ |
 | **153.** [Erdős and Balog on distinct circumradii](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-balog-distinct-circumradii/README.md) | ⬜ | **435.** [Kroó’s irrational exponent problem for homogeneous approximation](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kroo-l-alpha-spheres/README.md) | ⬜ |
-| **154.** [Erdős’s triangle degree-sum problem](results/erdos-1033-triangle-degree-sums/) | ⬜ | **436.** [Kroó’s question on polytopes that are not convex](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kroo-nonconvex-polytopes/README.md) | ⬜ |
+| **154.** [Erdős’s triangle degree-sum problem](results/erdos-1033-triangle-degree-sums/) | ⬜ | **436.** [Kroó’s question on polytopes that are not convex](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kroo-nonconvex-polytopes/README.md) | ✅ |
 | **155.** [Erdős on cap discrepancy under a distance product bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-spherical-cap-discrepancy/README.md) | ⬜ | **437.** [Klee–Nugent’s conjecture on PS ear decompositions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ps-ear-purity/README.md) | ⬜ |
 | **156.** [Bienvenu–Girard–Lê’s typical order problem for translatable semigroups](results/grekos-group-orders/) | 🟡 | **438.** [Hà–Stokes–Zanello’s shifted-sum conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hsz-shifted-sums/README.md) | 🟡 |
 | **157.** [Plagne’s asymptotic typical order problem](results/grekos-order-growth/) | ✅ | **439.** [Elizalde–Rivera–Zhuang’s big-descent Schur-positivity conjecture](results/erz-big-descent-schur/) | ✅ |

@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on homogeneous approximation on polytopes that are not convex
+
+New Lean modules give the negative answer to [Problem 6 in Kroó’s survey](results/kroo-nonconvex-polytopes/FORMALIZATION.md) in every dimension at least two. They also prove the lower bound for the exceptional zero set.
+
 ## 28 December 2026 — Lean proof on the homomorphism threshold of the gem
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the proof that the homomorphism threshold of the gem is 2/5](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/homomorphism-threshold-gem/FORMALIZATION.md), also for graphs of bounded VC-dimension.
