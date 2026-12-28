@@ -1,5 +1,7 @@
 # Lean formalization of the homomorphism threshold of the gem
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3694) with Claude Opus 5.6.
+
 The Lean development proves every result of the [written proof](PROOF.md): Lemma 1, the upper bound, Proposition 2 and the Theorem. No published theorem is assumed. The triangle removal lemma and the Andrásfai–Erdős–Sós theorem come from Mathlib.
 
 The main module is [GemHomThreshold.lean](../../lean/Conjectures/GemHomThreshold.lean). All names below are in the namespace `GemHomThreshold`.
