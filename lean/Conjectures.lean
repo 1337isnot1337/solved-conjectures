@@ -2726,3 +2726,4 @@ import Conjectures.ErdosFaudreeSubdividedStars
 import Conjectures.ErdosGalvinHajnalStrongValency
 import Conjectures.FractionalErdosHajnal
 import Conjectures.TournamentTrianglesBothSides
+import Conjectures.HarmonicOvershoots

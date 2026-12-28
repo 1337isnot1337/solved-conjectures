@@ -18402,7 +18402,18 @@ run_cmd do
     `TournamentTrianglesBothSides.lemma2,
     `TournamentTrianglesBothSides.lemma3_subset,
     `TournamentTrianglesBothSides.example_chi,
-    `TournamentTrianglesBothSides.example_no_vertex]
+    `TournamentTrianglesBothSides.example_no_vertex,
+    `HarmonicOvershoots.erdos_graham_power_bound,
+    `HarmonicOvershoots.logarithmic_bound,
+    `HarmonicOvershoots.tendsto_rpow_mul_blockDist,
+    `HarmonicOvershoots.tendsto_rpow_mul_overshoot,
+    `HarmonicOvershoots.tendsto_log_mul_blockDist,
+    `HarmonicOvershoots.exists_blockDist_eq,
+    `HarmonicOvershoots.box_theorem,
+    `HarmonicOvershoots.product_theorem,
+    `HarmonicOvershoots.no_second_term,
+    `HarmonicOvershoots.transcendental_exp_one,
+    `HarmonicOvershoots.eventually_forall_lt_abs]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
