@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 588 ranked results:** ✅ 284 verified · 🟡🟢 73 partial · ⬜ 231 none
+**Lean proofs of the 588 ranked results:** ✅ 285 verified · 🟡🟢 73 partial · ⬜ 230 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -195,7 +195,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **201.** [Duren’s Tauberian estimate for coefficients of univalent functions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/duren-tauberian-coefficients/README.md) | ⬜ | **470.** [Kovalev's conjecture](results/kovalev-hardy-duality/) | ✅ |
 | **202.** [Paths of finite length to the boundary of a finely open set](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/finely-open-finite-paths/README.md) | ⬜ | **471.** [Kenkireth–Sajith–Sasidharan’s questions on multi-word-representability](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/multi-word-representability/README.md) | ⬜ |
 | **203.** [Øksendal’s question on curves that end at a non-peak point](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-peak-points-finite-paths/README.md) | ⬜ | **472.** [Cameron–Clow’s 2K₂-free path-perfect conjecture](results/cameron-clow-twok2-free-path-perfect/) | ✅ |
-| **204.** [Murai’s question on deficient values of Hadamard gap series](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hadamard-gap-deficiency/README.md) | ⬜ | **473.** [Cameron–Clow’s co-diamond path-perfect conjecture](results/cameron-clow-co-diamond-path-perfect/) | ✅ |
+| **204.** [Murai’s question on deficient values of Hadamard gap series](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hadamard-gap-deficiency/README.md) | ✅ | **473.** [Cameron–Clow’s co-diamond path-perfect conjecture](results/cameron-clow-co-diamond-path-perfect/) | ✅ |
 | **205.** [The Gnuschke–Pommerenke question on the lower radial growth of Hadamard gap series](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hadamard-gap-lower-growth/README.md) | ⬜ | **474.** [Cameron–Clow’s claw-free path-perfect conjecture](results/cameron-clow-claw-free-path-perfect/) | ✅ |
 | **206.** [An unbranched level curve of infinite length for a bounded analytic function](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unbranched-level-curve/README.md) | ⬜ | **475.** [de Berg–Sadhukhan–Spieksma’s one-stable domination conjecture](results/de-berg-sadhukhan-spieksma-one-stable-domination/) | ✅ |
 | **207.** [Absolutely convergent Taylor series and the choice of the centre](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/taylor-series-centre/README.md) | ⬜ | **476.** [Coffey–Smith conjecture](results/coffey-smith/) | ⬜ |

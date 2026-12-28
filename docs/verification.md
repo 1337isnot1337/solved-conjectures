@@ -5265,6 +5265,10 @@ The Lean module [`SqucoChromaticNumber.lean`](https://github.com/1337isnot1337/s
 
 The Lean module [`AlonErdosHolzmanKrivelevich.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/AlonErdosHolzmanKrivelevich.lean) proves the written theorems and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-erdos-holzman-krivelevich/FORMALIZATION.md).
 
+## Murai’s question on deficient values of Hadamard gap series
+
+The Lean module [`HadamardGapDeficiency.lean`](../lean/Conjectures/HadamardGapDeficiency.lean) proves both theorems, with a bound for the proximity functions that depends only on the gap ratio. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/hadamard-gap-deficiency/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

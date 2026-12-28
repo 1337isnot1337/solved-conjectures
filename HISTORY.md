@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on Hadamard gap series
+
+New Lean modules prove [that Hadamard gap series with unbounded characteristic have no finite deficient value](results/hadamard-gap-deficiency/FORMALIZATION.md).
+
 ## 27 December 2026 — Two problems on differentiable functions and perfect sets
 
 Claude and Cinna Davis answer Problems 6.3 and 6.5 in the [survey](https://arxiv.org/abs/1806.10994) of Ciesielski and Seoane-Sepúlveda. Every differentiable function [agrees with a C² function](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ulam-zahorski-d1-d2/README.md) on a perfect set, which settles the last case of the Ulam–Zahorski interpolation problem. A compact set with at least two points [has no differentiable map onto its square](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/compact-perfect-set-square/README.md).

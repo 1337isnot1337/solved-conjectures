@@ -2735,3 +2735,4 @@ import Conjectures.HszShiftedSums
 import Conjectures.KomornikFeng
 import Conjectures.SqucoChromaticNumber
 import Conjectures.AlonErdosHolzmanKrivelevich
+import Conjectures.HadamardGapDeficiency

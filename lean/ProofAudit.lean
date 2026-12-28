@@ -18459,7 +18459,15 @@ run_cmd do
     `AlonErdosHolzmanKrivelevich.satNumber_bounds,
     `AlonErdosHolzmanKrivelevich.minMaxDegree_bounds,
     `AlonErdosHolzmanKrivelevich.hajnal_inequality,
-    `AlonErdosHolzmanKrivelevich.tendsto_satNumber_div]
+    `AlonErdosHolzmanKrivelevich.tendsto_satNumber_div,
+    `HadamardGapDeficiency.theorem_one,
+    `HadamardGapDeficiency.theorem_two,
+    `HadamardGapDeficiency.tendsto_proximity_div,
+    `HadamardGapDeficiency.deficiency_eq_zero,
+    `HadamardGapDeficiency.characteristic_formula,
+    `HadamardGapDeficiency.zeroCounting_formula,
+    `HadamardGapDeficiency.tendsto_characteristic_iff,
+    `HadamardGapDeficiency.exists_example]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
