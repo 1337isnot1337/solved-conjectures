@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 610 ranked results:** ✅ 294 verified · 🟡🟢 74 partial · ⬜ 242 none
+**Lean proofs of the 610 ranked results:** ✅ 295 verified · 🟡🟢 74 partial · ⬜ 241 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -81,7 +81,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **87.** [Fremlin’s question on liftings that respect coordinates](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/liftings-respect-coordinates/README.md) | ⬜ | **367.** [Blanco–Criado–Santos on cosimple zonotope containment](results/cosimple-zonotope-containment/) | ✅ |
 | **88.** [Fremlin’s question on invariant measures of homogeneous compact spaces](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/homogeneous-compact-two-invariant-measures/README.md) | ⬜ | **368.** [Chen’s parity-free exact-one-marker conjecture](results/chen-parity-free-exact-one-marker/) | ✅ |
 | **89.** [Fremlin’s question on Hausdorff measures of the plane and the line](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hausdorff-measures-plane-line/README.md) | ⬜ | **369.** [Colinot–Newman on domination and the fractional dichromatic number of tournaments](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-domination-fractional-dichromatic/README.md) | ⬜ |
-| **90.** [Fremlin’s question on permutation-invariant lower densities](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/permutation-invariant-lower-density/README.md) | ⬜ | **370.** [Nguyen–Scott–Seymour on cyclic triangles on both sides of a vertex](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-triangles-both-sides/README.md) | ✅ |
+| **90.** [Fremlin’s question on permutation-invariant lower densities](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/permutation-invariant-lower-density/README.md) | ✅ | **370.** [Nguyen–Scott–Seymour on cyclic triangles on both sides of a vertex](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-triangles-both-sides/README.md) | ✅ |
 | **91.** [Asymptotic degree conjecture for path-pairable graphs](results/path-pairable-degree/) | ✅ | **371.** [Ramani’s optimal cost problem for graph-constrained port arrays](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ramani-port-cost/README.md) | 🟡 |
 | **92.** [Erdős–Purdy on isosceles triangles in space](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-isosceles-triangles/README.md) | ⬜ | **372.** [Dallard and coauthors on the independence degeneracy of fractionally tree-α-fragile classes](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-alpha-fragile-independence-degeneracy/README.md) | ⬜ |
 | **93.** [Erdős on bounded loss of lemniscate components](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-lemniscate-component-deficit/README.md) | ⬜ | **373.** [Sivaraman’s question on coloring square-complementary graphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/squco-chromatic-number/README.md) | ✅ |

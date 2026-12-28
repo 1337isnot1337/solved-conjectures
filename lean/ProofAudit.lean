@@ -18540,7 +18540,15 @@ run_cmd do
     `CampbellPrimitiveUnivalent.classS_question_false,
     `CampbellPrimitiveUnivalent.isClassS_fS,
     `CampbellPrimitiveUnivalent.not_normal_primitive_fS,
-    `CampbellPrimitiveUnivalent.hasDerivAt_primitive]
+    `CampbellPrimitiveUnivalent.hasDerivAt_primitive,
+    `PermutationInvariantLowerDensity.no_invariant_lowerDensity,
+    `PermutationInvariantLowerDensity.no_invariant_lowerDensity_completion,
+    `PermutationInvariantLowerDensity.fremlin_question,
+    `PermutationInvariantLowerDensity.fremlin_question_borel,
+    `PermutationInvariantLowerDensity.no_invariant_linearLifting,
+    `PermutationInvariantLowerDensity.no_invariant_linearLifting_completion,
+    `PermutationInvariantLowerDensity.exists_invariant_of_countablyGenerated,
+    `PermutationInvariantLowerDensity.exists_invariant_finite_support]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

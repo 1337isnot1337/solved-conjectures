@@ -19,7 +19,7 @@ Claude wrote the proof. Three separate Claude sessions that did not develop it e
 
 The readers did not check the wording of the question, the cited exercises or earlier work. A small program of the author tested the grouping of Lemma 2 on finitely many levels. It is not part of the proof.
 
-This is an internal mathematical review by AI systems. The proof has not been refereed or formalized.
+This is an internal mathematical review by AI systems. The proof has not been refereed. It was [formalized in Lean](FORMALIZATION.md) after this review.
 
 ## Earlier work
 
