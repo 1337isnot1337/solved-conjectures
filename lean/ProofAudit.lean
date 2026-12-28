@@ -18438,7 +18438,13 @@ run_cmd do
     `HszShiftedSums.principal31_false,
     `HszShiftedSums.degree_four_cubic,
     `HszShiftedSums.principal_four,
-    `HszShiftedSums.least_principal_failure]
+    `HszShiftedSums.least_principal_failure,
+    `KomornikFeng.fengInput,
+    `KomornikFeng.gaps_tendsto_zero_iff,
+    `KomornikFeng.consecutive_gaps_tendsto_zero_iff,
+    `KomornikFeng.exists_enumeration_of_not_pisot,
+    `KomornikFeng.finite_of_separated,
+    `KomornikFeng.isPisot_of_finite]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

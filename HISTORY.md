@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lean proof of Feng’s theorem for the upper gap problem
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Sonnet 5.6 to formalize [the gap equivalence up to the square root of the alphabet size](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/komornik-upper-gaps/FORMALIZATION.md) with no assumed theorem. The full question remains open.
+
 ## 27 December 2026 — A non-elementary group without nontrivial uniformly recurrent subgroups
 
 Claude and Cinna Davis answer the question in the second sentence of [Problem 9.5 of Caprace and Monod](https://arxiv.org/pdf/1801.05187#page=8). A group whose only uniformly recurrent subgroups are the trivial ones [need not be elementary](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-elementary-group-without-urs/README.md). The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-elementary-group-without-urs/PROOF.md) builds a topologically simple example from $`\mathrm{SL}_2(\mathbb Q_p)`$ with repeated wreath powers.

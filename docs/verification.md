@@ -2646,7 +2646,7 @@ python3 -I -B results/komornik-upper-gaps/check-universal.py
 python3 -I -B -O results/komornik-upper-gaps/check-expanding.py
 ```
 
-The Lean module [`KomornikSquarePisot.lean`](../lean/Conjectures/KomornikSquarePisot.lean) proves the square-Pisot theorem and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/komornik-upper-gaps/FORMALIZATION.md).
+The Lean module [`KomornikSquarePisot.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/KomornikSquarePisot.lean) proves the square-Pisot theorem, and [`KomornikFeng.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/KomornikFeng.lean) proves the gap equivalence up to the square root of the alphabet size. Both are part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/komornik-upper-gaps/FORMALIZATION.md).
 
 The [three-digit audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/komornik-upper-gaps/three-digit-review.md) checks the switch interval and both paths at $`3/2`$. The [density audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/komornik-upper-gaps/residual-review.md) records the stationary covering argument and parameter estimates. Both concern written proofs with no executable proof step.
 
