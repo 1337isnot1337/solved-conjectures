@@ -10846,6 +10846,10 @@ modules=(
   Conjectures.RothbergerPropertySorgenfrey.Coding
   Conjectures.RothbergerPropertySorgenfrey.Martin
   Conjectures.RothbergerPropertySorgenfrey
+  Conjectures.WeaklyDisjointOperators.Ansari
+  Conjectures.WeaklyDisjointOperators.Basic
+  Conjectures.WeaklyDisjointOperators.Shifts
+  Conjectures.WeaklyDisjointOperators
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

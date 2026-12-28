@@ -23,4 +23,8 @@ For the second question the same shifts, with $`D`$ the complement of a set in t
 
 The family in the second answer comes from Zorn's lemma, and no explicit example is given. Questions 3.22 and 4.8 of the paper are not answered. The first of them asks whether powers of mildly mixing operators are mildly mixing.
 
-The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/weakly-disjoint-operators/PROOF.md) is short and uses three known facts about hypercyclic operators. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/weakly-disjoint-operators/REVIEW.md) describes two independent internal readings, and the [sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/weakly-disjoint-operators/SOURCES.md) give the exact questions and the literature search. This is a written proof without Lean verification. See [issue 3572](https://github.com/1337isnot1337/solved-conjectures/issues/3572).
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3736) with Claude Opus 5.6.
+
+**Lean status:** full. Both answers are [proved in Lean](FORMALIZATION.md).
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/weakly-disjoint-operators/PROOF.md) is short and uses three known facts about hypercyclic operators. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/weakly-disjoint-operators/REVIEW.md) describes two independent internal readings, and the [sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/weakly-disjoint-operators/SOURCES.md) give the exact questions and the literature search. See also [issue 3572](https://github.com/1337isnot1337/solved-conjectures/issues/3572).

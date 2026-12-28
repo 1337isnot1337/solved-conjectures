@@ -5704,6 +5704,10 @@ The Lean module [`OneIntersectionCocliques.lean`](https://github.com/1337isnot13
 
 The Lean module [`RothbergerPropertySorgenfrey.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/RothbergerPropertySorgenfrey.lean) proves an exact condition for the usual topology and the Sorgenfrey topology of the line to have the same sets with Rothberger’s property. The independence from ZFC is not formalized. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rothberger-property-sorgenfrey/FORMALIZATION.md).
 
+## Li–Liao–Ruan on weakly disjoint operators
+
+The Lean module [`WeaklyDisjointOperators.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/WeaklyDisjointOperators.lean) proves the answers to Questions 3.16 and 4.9 of Li, Liao and Ruan on mildly mixing and weakly disjoint operators. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/weakly-disjoint-operators/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

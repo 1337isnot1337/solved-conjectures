@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on weakly disjoint operators
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize the [answers to Questions 3.16 and 4.9 of Li, Liao and Ruan](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/weakly-disjoint-operators/FORMALIZATION.md) on mildly mixing operators and weak disjointness.
+
 ## 28 December 2026 — Lean proof on Rothberger’s property and the Sorgenfrey line
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize the [exact condition and the implications](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rothberger-property-sorgenfrey/FORMALIZATION.md) behind the answer to Problem 534Z(e) of Fremlin. The consistency results needed to deduce independence from ZFC remain outside the formalization.
