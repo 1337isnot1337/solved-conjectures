@@ -88,7 +88,9 @@ theorem branch_of_continuous_tests [TopologicalSpace A] [TopologicalSpace B]
   refine branch_absolute_continuity κ p R hle (fun m => ?_) hmass
   let : IsFiniteMeasure (p m) := isFiniteMeasure_of_le P (hle m)
   refine le_of_continuous_tests fun f => ?_
-  rw [Measure.lintegral_compProd (measurable_coe_nnreal_ennreal.comp f.continuous.measurable)]
+  have hf : Measurable (fun x => (f x : ℝ≥0∞)) :=
+    measurable_coe_nnreal_ennreal.comp f.continuous.measurable
+  rw [Measure.lintegral_compProd hf]
   exact htest m f
 
 /-- Conditioning on the intercept preserves absolute continuity relative to
