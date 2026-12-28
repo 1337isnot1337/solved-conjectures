@@ -18831,7 +18831,17 @@ run_cmd do
     `UlamZahorskiD1C2.exists_contact,
     `UlamZahorskiD1C2.exists_contact_pair,
     `UlamZahorskiD1C2.exists_whitney_of_nowhere,
-    `UlamZahorskiD1C2.exists_contDiff_eqOn_perfect_second_deriv]
+    `UlamZahorskiD1C2.exists_contDiff_eqOn_perfect_second_deriv,
+    `InverseCliques.cameron_problem_20_false,
+    `InverseCliques.grid_counterexample,
+    `InverseCliques.matrix_counterexample,
+    `InverseCliques.grid_products_counterexample,
+    `InverseCliques.grid_four_inverse,
+    `InverseCliques.Twist.group_regular,
+    `InverseCliques.Twist.inv_not_clique,
+    `InverseCliques.translations_regular_comm,
+    `InverseCliques.inv_isClique_of_other_multiplications,
+    `InverseCliques.IsCounterexample.not_comm]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

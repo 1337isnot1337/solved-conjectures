@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on inverses of cliques in Cayley graphs
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the counterexamples to Cameron’s Problem 20](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/inverse-cliques/FORMALIZATION.md), on square grids and on $`2\times2`$ matrices.
+
 ## 28 December 2026 — Lean proof of the last Ulam–Zahorski case
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the last case of the Ulam–Zahorski problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ulam-zahorski-d1-d2/FORMALIZATION.md): every differentiable function agrees with a $`C^2`$ function on a non-empty perfect set. They include Whitney’s extension theorem for $`C^2`$ functions and compact subsets of the line.
