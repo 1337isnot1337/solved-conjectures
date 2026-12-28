@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 562 ranked results:** ✅ 277 verified · 🟡🟢 72 partial · ⬜ 213 none
+**Lean proofs of the 562 ranked results:** ✅ 278 verified · 🟡🟢 72 partial · ⬜ 212 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -100,7 +100,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **106.** [Gishboliner–Huang–Liu on positive homomorphism thresholds](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/homomorphism-threshold-positivity/README.md) | ⬜ | **362.** [Steinerberger’s closed-geodesic compactness problem](results/steinerberger-closed-geodesic-compactness/) | ✅ |
 | **107.** [Huang–Liu on an interval of blowup thresholds](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/blowup-threshold-interval/README.md) | ⬜ | **363.** [Mauldin’s circle subgroup problem](results/mauldin-circle-origami/) | ✅ |
 | **108.** [Huang–Liu on accumulation points of blowup thresholds](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/blowup-threshold-accumulation-points/README.md) | ⬜ | **364.** [The Steiner triple system sail problem](results/steiner-triple-system-sail/) | ✅ |
-| **109.** [Pilipczuk on weak diameter colorings of bounded treewidth graphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/treewidth-weak-diameter/README.md) | ⬜ | **365.** [Simmons–Weiss’s Hausdorff-measure question](results/simmons-weiss-hausdorff/) | ⬜ |
+| **109.** [Pilipczuk on weak diameter colorings of bounded treewidth graphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/treewidth-weak-diameter/README.md) | ✅ | **365.** [Simmons–Weiss’s Hausdorff-measure question](results/simmons-weiss-hausdorff/) | ⬜ |
 | **110.** [Gyárfás’s nearly bipartite graph conjecture](results/gyarfas-nearly-bipartite/) | ⬜ | **366.** [Bressoud–Goulden’s unimodality conjecture](results/bressoud-goulden-unimodality/) | ✅ |
 | **111.** [Féray’s cycle limits for positive non-power words](results/feray-nonpower-words/) | ✅ | **367.** [Erdős–Loxton’s primorial chain sums](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-loxton-chain-sums/README.md) | 🟡 |
 | **112.** [Aougab–Souto’s conjecture on the number of curve types](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/curve-type-growth/README.md) | ⬜ | **368.** [Erdős–Freud–Hegyvári’s adjacent gcd prediction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-adjacent-gcd-permutations/README.md) | ⬜ |

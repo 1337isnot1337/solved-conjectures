@@ -5129,6 +5129,10 @@ The Lean module [`FractionalErdosHajnal.lean`](https://github.com/1337isnot1337/
 
 The Lean module [`TournamentTrianglesBothSides.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/TournamentTrianglesBothSides.lean) proves the written results and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-triangles-both-sides/FORMALIZATION.md).
 
+## Pilipczuk on weak diameter colorings of bounded treewidth graphs
+
+The Lean module [`TreewidthWeakDiameter.lean`](../lean/Conjectures/TreewidthWeakDiameter.lean) proves the quadratic bound, its versions for dominated bags and weighted graphs, and a linear lower bound. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/treewidth-weak-diameter/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

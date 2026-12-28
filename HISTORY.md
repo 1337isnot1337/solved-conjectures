@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on weak diameter colorings
+
+A new Lean module proves [the quadratic weak diameter bound](results/treewidth-weak-diameter/FORMALIZATION.md) for graphs of bounded treewidth, with the versions for dominated bags and weighted graphs.
+
 ## 27 December 2026 — The simplex and augmented Chow polynomials
 
 Claude and Cinna Davis [prove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/augmented-chow-simplex-minimum/PROOF.md) a [conjecture of Faustini, Ferroni and Piazza](https://arxiv.org/abs/2609.22078). Among convex polytopes of a fixed dimension, the simplex minimises every γ-coefficient of the right and left augmented Chow polynomials. The proof compares a polytope with the pyramid over one of its vertex figures. It uses Karu's relative hard Lefschetz theorem.
