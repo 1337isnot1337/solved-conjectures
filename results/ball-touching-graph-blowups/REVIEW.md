@@ -22,7 +22,7 @@ Claude wrote the proof. An OpenAI Codex session that did not develop it read all
 
 The same session had also read the earlier [proof for minor-closed classes](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/apex-forest-blowups/PROOF.md), whose structure is used here. After the reading, Remark 3 was changed to name all hypotheses of Theorem 2, as the reader asked, and links were added at the top. Nothing else was changed.
 
-This is an internal mathematical review by an AI system. The proof has not been refereed or formalized.
+This is an internal mathematical review by an AI system. The proof has not been refereed. A [Lean proof](FORMALIZATION.md) was added later.
 
 ## Earlier work
 

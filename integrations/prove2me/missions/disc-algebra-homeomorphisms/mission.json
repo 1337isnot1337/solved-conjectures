@@ -1,0 +1,66 @@
+{
+  "name": "Agreement on large closed sets after reparametrizing the circle",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "analysis",
+    "harmonic-analysis"
+  ],
+  "goal": "Prove2MeDiscAlgebraTrace.large_closed_agreement",
+  "additional_goals": [
+    "Prove2MeDiscAlgebraTrace.shapiro_exclusion"
+  ],
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeDiscAlgebraTrace",
+      "title": "Agreement on large closed sets after reparametrizing the circle — definitions",
+      "file": "Definitions/Def_Prove2MeDiscAlgebraTrace.lean",
+      "natural_language_statement": "The reparametrized class takes boundary values of a continuous closed-disc function holomorphic on the interior and changes its angular parameter by an increasing degree-one lift. Shapiro’s series has coefficient 2⁻ⁿ at frequency −2ⁿ for n ≥ 1.",
+      "source": "H. S. Shapiro, Hayman–Lingham Problem 8.12. Theorem 1 and the proposition in the proof. https://arxiv.org/pdf/1809.07200v2#page=193",
+      "tags": [
+        "analysis",
+        "harmonic-analysis",
+        "disc-algebra",
+        "boundary-values"
+      ],
+      "readback_sha256": "a6aa19c37add9311b313413f6d8716ca10b0099f04ed4e2bbd6006d5de7414f5",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "definitions-readback.md"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeDiscAlgebraTrace.large_closed_agreement",
+      "title": "Agreement on large closed sets after reparametrizing the circle",
+      "file": "missions/disc-algebra-homeomorphisms/goal.lean",
+      "natural_language_statement": "Every continuous complex function on the unit circle agrees with a reparametrized disc algebra function on a closed subset of arc length greater than 2π−ε, for every ε > 0. The new function has no larger supremum norm.\n\n[Original source](https://arxiv.org/pdf/1809.07200v2#page=193) · [Published result](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/disc-algebra-homeomorphisms/README.md) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/disc-algebra-homeomorphisms/PROOF.md) · [Source and scope](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/disc-algebra-homeomorphisms/REVIEW.md)",
+      "source": "H. S. Shapiro, Hayman–Lingham Problem 8.12. Theorem 1 and the proposition in the proof. https://arxiv.org/pdf/1809.07200v2#page=193",
+      "tags": [
+        "analysis",
+        "harmonic-analysis",
+        "disc-algebra",
+        "boundary-values"
+      ],
+      "readback_sha256": "789fc88d15eb6b096be338285678188606c5b6fe4c33392910ccca8a2dd77888",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "goal-readback.md"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeDiscAlgebraTrace.shapiro_exclusion",
+      "title": "Shapiro’s lacunary series fails global representability",
+      "file": "missions/disc-algebra-homeomorphisms/goal2.lean",
+      "natural_language_statement": "The series whose coefficient at frequency −2ⁿ is 2⁻ⁿ for n ≥ 1 and whose other coefficients vanish cannot itself be obtained by such a reparametrization.\n\n[Original source](https://arxiv.org/pdf/1809.07200v2#page=193) · [Published result](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/disc-algebra-homeomorphisms/README.md) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/disc-algebra-homeomorphisms/PROOF.md) · [Source and scope](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/disc-algebra-homeomorphisms/REVIEW.md)",
+      "source": "H. S. Shapiro, Hayman–Lingham Problem 8.12. Theorem 1 and the proposition in the proof. https://arxiv.org/pdf/1809.07200v2#page=193",
+      "tags": [
+        "analysis",
+        "harmonic-analysis",
+        "disc-algebra",
+        "boundary-values"
+      ],
+      "readback_sha256": "726e84709e901a491cee6401cb7a748a5ab08363c40b4978d202bcf700ef474a",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "goal2-readback.md"
+    }
+  ],
+  "description": "description.md"
+}

@@ -1,0 +1,62 @@
+{
+  "name": "Tree partitions of optimal order for bounded pathwidth and degree",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "graph-theory"
+  ],
+  "goal": "Prove2MeTreePartitionWidth.upper_bound",
+  "additional_goals": [
+    "Prove2MeTreePartitionWidth.lower_bound"
+  ],
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeTreePartitionWidth",
+      "title": "Tree partitions of optimal order for bounded pathwidth and degree — definitions",
+      "file": "Definitions/Def_Prove2MeTreePartitionWidth.lean",
+      "natural_language_statement": "A path decomposition is a nonempty finite sequence of bags that covers every vertex and edge. The indices carrying a vertex form an interval. A bound k on pathwidth permits bags of at most k + 1 vertices. Containment in a blowup is a map of vertices with bounded fiber sizes taking adjacent vertices to equal or adjacent images.",
+      "source": "David Wood, Section 3, open problem. Theorems 1 and 2 of the linked proof. https://arxiv.org/pdf/2605.27780#page=8",
+      "tags": [
+        "graph-theory",
+        "pathwidth",
+        "tree-partitions"
+      ],
+      "readback_sha256": "ab5ca1946fd751c371aeb1456a63d834b1a0c2e042e9a5be947802f419dd6a17",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "definitions-readback.md"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeTreePartitionWidth.upper_bound",
+      "title": "Tree partitions of optimal order for bounded pathwidth and degree",
+      "file": "missions/tree-partitions-pathwidth/goal.lean",
+      "natural_language_statement": "Every finite graph of pathwidth at most k and maximum degree at most d ≥ 1 has a tree-partition with at most 74d(k + 1) vertices per part. The indexing tree has pathwidth at most (k + 1)(1 + log₂(k + 2)).\n\n[Original source](https://arxiv.org/pdf/2605.27780#page=8) · [Published result](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/tree-partitions-pathwidth/README.md) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/tree-partitions-pathwidth/PROOF.md) · [Source and scope](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/tree-partitions-pathwidth/REVIEW.md)",
+      "source": "David Wood, Section 3, open problem. Theorems 1 and 2 of the linked proof. https://arxiv.org/pdf/2605.27780#page=8",
+      "tags": [
+        "graph-theory",
+        "pathwidth",
+        "tree-partitions"
+      ],
+      "readback_sha256": "806e3d9cf8e1b33ccc8219f4788f5f981cfaca2d32e45f4a25880852b90253a2",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "goal-readback.md"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeTreePartitionWidth.lower_bound",
+      "title": "A matching lower bound even for unrestricted indexing trees",
+      "file": "missions/tree-partitions-pathwidth/goal2.lean",
+      "natural_language_statement": "Some absolute c > 0 works for all k,d ≥ 3. There is a finite graph of pathwidth at most k and maximum degree at most d for which every tree-partition has width at least ckd.\n\n[Original source](https://arxiv.org/pdf/2605.27780#page=8) · [Published result](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/tree-partitions-pathwidth/README.md) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/tree-partitions-pathwidth/PROOF.md) · [Source and scope](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/tree-partitions-pathwidth/REVIEW.md)",
+      "source": "David Wood, Section 3, open problem. Theorems 1 and 2 of the linked proof. https://arxiv.org/pdf/2605.27780#page=8",
+      "tags": [
+        "graph-theory",
+        "pathwidth",
+        "tree-partitions"
+      ],
+      "readback_sha256": "32311a2dbbb784a1cf3628a7b77a21aabb1c9ade4a4da1dbb99896073a023367",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "goal2-readback.md"
+    }
+  ],
+  "description": "description.md"
+}

@@ -31,7 +31,7 @@ The program tests each condition explicitly and stops with exit status 1 at the 
 - The limits `0` and `-1`, a limit that is not a number, and a missing limit are rejected with exit status 1. For `0` this was also tested with `-O`.
 - Three altered copies fail for $`L\le2`$, with and without `-O`. One expects the radius $`2L+2`$, one has larger balls, and one omits some of the contacts.
 
-This is an internal mathematical review by an AI system. The proof has not been refereed or formalized.
+This is an internal mathematical review by an AI system. The proof has not been refereed. A [Lean proof](FORMALIZATION.md) was added later.
 
 ## Earlier work
 
