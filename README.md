@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 629 ranked results:** ✅ 355 verified · 🟡🟢 78 partial · ⬜ 196 none
+**Lean proofs of the 629 ranked results:** ✅ 356 verified · 🟡🟢 78 partial · ⬜ 195 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -211,7 +211,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **217.** [Rubel’s light open criterion for functions homeomorphic to harmonic functions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-light-open-criterion/README.md) | ⬜ | **507.** [de Berg–Sadhukhan–Spieksma’s stable domination threshold](results/de-berg-sadhukhan-spieksma-stable-domination-threshold/) | ✅ |
 | **218.** [Rubel’s question on ranges and bounded univalent perturbations](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-range-univalent-perturbation/README.md) | ⬜ | **508.** [Coulangeon–Lazzarini’s two-shell conjecture](results/coulangeon-lazzarini-two-shells/) | ✅ |
 | **219.** [Farkas–Révész on sums of periodic functions on abelian groups](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/periodic-decomposition-abelian-groups/README.md) | ⬜ | **509.** [Cameron’s question on inverses of cliques in Cayley graphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/inverse-cliques/README.md) | ✅ |
-| **220.** [Farkas–Révész on periodic decomposition for one-parameter semigroups](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/periodic-decomposition-semigroups/README.md) | ⬜ | **510.** [Kovalev's conjecture](results/kovalev-hardy-duality/) | ✅ |
+| **220.** [Farkas–Révész on periodic decomposition for one-parameter semigroups](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/periodic-decomposition-semigroups/README.md) | ✅ | **510.** [Kovalev's conjecture](results/kovalev-hardy-duality/) | ✅ |
 | **221.** [White’s question on Volterra values of holomorphic operator functions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/volterra-values/README.md) | ⬜ | **511.** [Kenkireth–Sajith–Sasidharan’s questions on multi-word-representability](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/multi-word-representability/README.md) | ⬜ |
 | **222.** [Bollobás–Erdős on a fixed irrational parameter](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bollobas-erdos-fixed-irrational/README.md) | ✅ | **512.** [Cameron’s question on Parker vectors of generalised wreath products](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/parker-vectors-wreath/README.md) | ✅ |
 | **223.** [Erdős–Rényi’s singular radii question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-renyi-singular-radii/README.md) | ✅ | **513.** [Cameron–Clow’s 2K₂-free path-perfect conjecture](results/cameron-clow-twok2-free-path-perfect/) | ✅ |

@@ -19181,7 +19181,18 @@ run_cmd do
     `BukhPrimitiveRelations.N_eq_top,
     `BukhPrimitiveRelations.N_le_pow,
     `BukhPrimitiveRelations.example_relation_iff,
-    `BukhPrimitiveRelations.example_quadratic]
+    `BukhPrimitiveRelations.example_quadratic,
+    `PeriodicDecompositionSemigroups.theorem_1,
+    `PeriodicDecompositionSemigroups.lemma_2,
+    `PeriodicDecompositionSemigroups.lemma_3,
+    `PeriodicDecompositionSemigroups.ker_prod_eq_iSup_ker,
+    `PeriodicDecompositionSemigroups.isCompact_closure_orbit,
+    `PeriodicDecompositionSemigroups.group_ker_prod_eq_iSup_ker,
+    `PeriodicDecompositionSemigroups.group_isCompact_closure_orbit,
+    `PeriodicDecompositionSemigroups.prod_apply_eq_zero_iff_exists_sum,
+    `PeriodicDecompositionSemigroups.mem_iSup_ker_of_tendsto,
+    `PeriodicDecompositionSemigroups.remark_2,
+    `PeriodicDecompositionSemigroups.remark_3]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
