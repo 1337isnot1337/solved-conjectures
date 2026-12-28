@@ -164,6 +164,7 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 
 | Note | Status | Checked scope and remaining gap |
 | --- | --- | --- |
+| Gishboliner–Huang–Liu on the homomorphism threshold of the gem | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/homomorphism-threshold-gem/FORMALIZATION.md) |
 | Gishboliner–Huang–Liu on homomorphism thresholds of complete tripartite graphs | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/homomorphism-threshold-k123/FORMALIZATION.md) |
 | Huang–Liu on an interval of blowup thresholds | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/blowup-threshold-interval/FORMALIZATION.md) |
 | Kalai’s generalized upper bound conjecture for Eulerian lattices | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/eulerian-lattice-upper-bound/FORMALIZATION.md) |

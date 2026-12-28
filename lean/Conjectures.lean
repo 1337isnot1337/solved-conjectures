@@ -2767,3 +2767,4 @@ import Conjectures.EulerianLatticeUpperBound
 import Conjectures.FullStarMatching
 import Conjectures.BlowupThresholdInterval
 import Conjectures.K123HomThreshold
+import Conjectures.GemHomThreshold

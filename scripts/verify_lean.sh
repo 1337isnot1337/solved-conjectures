@@ -10618,6 +10618,12 @@ modules=(
   Conjectures.BlowupThresholdInterval.Weights
   Conjectures.BlowupThresholdInterval
   Conjectures.K123HomThreshold
+  Conjectures.GemHomThreshold.Basic
+  Conjectures.GemHomThreshold.Colour
+  Conjectures.GemHomThreshold.Host
+  Conjectures.GemHomThreshold.Upper
+  Conjectures.GemHomThreshold.VC
+  Conjectures.GemHomThreshold
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
