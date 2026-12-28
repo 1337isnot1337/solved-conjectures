@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on thin subsets of groups
+
+New Lean modules give the negative answer to [Problem 6.10 of Banakh and Protasov](results/thin-subsets-aleph-one/FORMALIZATION.md) in ZFC, with one group for all values of n.
+
 ## 28 December 2026 — Lean proof on domination in tournaments
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the proof that Conjectures 4 and 5 of Colinot and Newman are false](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-domination-fractional-dichromatic/FORMALIZATION.md). The formalization includes the explicit tournaments on 114 and 670 vertices.

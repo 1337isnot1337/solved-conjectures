@@ -18815,7 +18815,13 @@ run_cmd do
     `TournamentDominationDichromatic.explicit_114,
     `TournamentDominationDichromatic.explicit_670,
     `TournamentDominationDichromatic.exists_cover_eq,
-    `TournamentDominationDichromatic.isMagicSet_iff]
+    `TournamentDominationDichromatic.isMagicSet_iff,
+    `ThinSubsetsAlephOne.thin_subsets_aleph_one,
+    `ThinSubsetsAlephOne.banakh_protasov_problem_6_10,
+    `ThinSubsetsAlephOne.isNThin_iff_coarse,
+    `ThinSubsetsAlephOne.isUnionOfThin_iff_partition,
+    `ThinSubsetsAlephOne.G_universal,
+    `ThinSubsetsAlephOne.britton]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
