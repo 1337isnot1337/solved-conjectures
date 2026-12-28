@@ -19501,7 +19501,16 @@ run_cmd do
     `AbelianMinimumCovers.abelianCover_unique,
     `AbelianMinimumCovers.isLeast_cover_of_prime,
     `AbelianMinimumCovers.exists_smaller_nonabelian,
-    `AbelianMinimumCovers.exists_minimum_abelian_cover_of_normalization]
+    `AbelianMinimumCovers.exists_minimum_abelian_cover_of_normalization,
+    `SubmaximalMinorsGin.submaximal_minors,
+    `SubmaximalMinorsGin.gin_initialIdeal_eq_gin,
+    `SubmaximalMinorsGin.map_band_initialIdeal,
+    `SubmaximalMinorsGin.hasSLP_initialIdeal_det,
+    `SubmaximalMinorsGin.initialIdeal_eq_diagonalIdeal,
+    `SubmaximalMinorsGin.exists_isDiagonal,
+    `SubmaximalMinorsGin.hasSLP_iff_of_yu,
+    `SubmaximalMinorsGin.hasWLP_iff_of_yu,
+    `SubmaximalMinorsGin.hasSLP_maximal_of_yu]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

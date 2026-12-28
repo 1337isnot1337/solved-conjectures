@@ -5860,6 +5860,10 @@ The Lean module [`IntersectingFamilyDegree.lean`](../lean/Conjectures/Intersecti
 
 The Lean module [`AbelianMinimumCovers.lean`](../lean/Conjectures/AbelianMinimumCovers.lean) proves Theorems 1, 2 and 3 and all stated answers. The remark after Theorem 3 on families of rank at most 5 is conditional on the theorem of Konvisser and Jonah. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/abelian-minimum-covers/FORMALIZATION.md).
 
+## Yu’s question on generic initial ideals of submaximal minors
+
+The Lean module [`SubmaximalMinorsGin.lean`](../lean/Conjectures/SubmaximalMinorsGin.lean) proves the answer to Question 2, the explicit generic initial ideal and the strong Lefschetz property for submaximal minors. The list for all other sizes assumes Yu’s published results. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/submaximal-minors-gin/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

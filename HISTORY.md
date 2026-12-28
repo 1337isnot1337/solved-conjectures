@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Partial Lean proof on generic initial ideals of submaximal minors
+
+New Lean modules answer [Yu’s Question 2](results/submaximal-minors-gin/FORMALIZATION.md) without assumptions, with the explicit generic initial ideal. The classification of all sizes takes Yu’s published results as a hypothesis.
+
 ## 28 December 2026 — Lean proof on groups containing all abelian groups of a given order
 
 New Lean modules answer [Cameron’s question](results/abelian-minimum-covers/FORMALIZATION.md) for all powers of two, for primes larger than the exponent, and for odd primes with exponent at most five.
