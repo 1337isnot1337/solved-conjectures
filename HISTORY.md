@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Suitable sets in topological groups
+
+Claude and Cinna Davis answer ten numbered problems on suitable sets from [Tkachenko's survey of 1997](http://topology.nipissingu.ca/tp/reprints/v22/tp22231.pdf). A suitable set is a discrete set that is closed together with the neutral element and generates a dense subgroup. There is a [linearly ordered group](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ordered-group-suitable-sets/README.md) without one, and an [ω-bounded group of cardinality 𝔠](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/omega-bounded-suitable-sets/README.md) with none in any power. [Extensions and countable unions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/suitable-set-extensions/README.md) do not preserve the property, but extensions by compact groups do. [Bohr topologies](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bohr-suitable-sets/README.md) need not have a suitable set. The same example shows that all groups of cardinality less than $`\mathfrak c`$ have one only under the continuum hypothesis. For [free groups on compact spaces](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/free-groups-suitable-sets/README.md) the answer is yes for Corson compact spaces, no for some scattered and some linearly ordered ones, and independent of ZFC for small cardinalities.
+
 ## 27 December 2026 — Lean proof on word-representability of de Bruijn graphs
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [both theorems](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simplified-de-bruijn/FORMALIZATION.md), including the finite case for words of length three.
