@@ -382,6 +382,17 @@ python3 -I -B results/bounded-degree-complement-rigidity/check_rigidity.py
 
 It compares the dimension counts for all parameters with $`k\le24`$ and proves independence for 300 sample graphs. It does not prove the theorem.
 
+## Kim–Lew on Leray numbers of complexes with tolerance one
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tolerance-one-leray/PROOF.md) and the [proof for collapsibility](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tolerance-one-leray/COLLAPSE.md) are written. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tolerance-one-leray/REVIEW.md) records who read them. The following checks use only the Python standard library.
+
+```sh
+python3 -I -B results/tolerance-one-leray/check_leray.py
+python3 -I -B results/tolerance-one-leray/check_collapse.py
+```
+
+The first computes Leray numbers of random complexes with at most seven points and of the extremal examples for $`d\le3`$. The second carries out the collapses on random examples. They do not prove the theorems.
+
 ## Frankl–Pach’s shattered matchings in maximal intersecting families
 
 The [main proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/shattered-matchings/PROOF.md) and the [proof for sets of size n/2](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/shattered-matchings/SLICE.md) are written. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/shattered-matchings/REVIEW.md) records who read them. The following check uses only the Python standard library.
@@ -5078,6 +5089,26 @@ Run `python3 results/xu-zhou-laplacian-diameter/check.py` for exact rational ine
 
 The [mixed-group threshold proof](../results/ma-tang-random-subset-sums/PROOF.md), its [remainder supplement](../results/ma-tang-random-subset-sums/BOUNDED-REMAINDER.md) and [Han’s simultaneous saturation proof](../results/han-spherical-harmonic-saturation/PROOF.md) are analytic arguments independently checked against their primary sources. No finite-range search or Lean proof is used.
 
+## Lyons–Peres–Schramm on one-ended trees in the wired minimal spanning forest
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/wired-minimal-spanning-forest-ends/PROOF.md) is written. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/wired-minimal-spanning-forest-ends/REVIEW.md) records who read it. The following check uses only the Python standard library.
+
+```sh
+python3 -I -B results/wired-minimal-spanning-forest-ends/check.py
+```
+
+It tests the counting inequality of Lemma 1 with exact arithmetic on small graphs. It does not prove the theorem.
+
+## Lyons–Peres on the uniqueness threshold and invariant spanning trees
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/uniqueness-threshold-invariant-spanning-trees/PROOF.md) is written. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/uniqueness-threshold-invariant-spanning-trees/REVIEW.md) records who read it. The following check uses only the Python standard library.
+
+```sh
+python3 -I -B results/uniqueness-threshold-invariant-spanning-trees/check.py
+```
+
+It tests facts about two free products, the planar duality on finite trees and the constants of the proof. It does not prove the theorem.
+
 ## Benjamini–Schramm on minimal spanning forests and uniqueness
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/benjamini-schramm-minimal-spanning-forests/PROOF.md) is written. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/benjamini-schramm-minimal-spanning-forests/REVIEW.md) records who read it. The following check uses only the Python standard library.
@@ -5350,6 +5381,10 @@ The Lean module [`DistinctSizeFractionalFamilies.lean`](https://github.com/1337i
 ## Partitions of polynomial J-sets
 
 The Lean module [`PolynomialJSets.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/PolynomialJSets.lean) proves the theorems of both written proofs. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polynomial-j-sets/FORMALIZATION.md).
+
+## Ramani’s optimal cost problem for graph-constrained port arrays
+
+The Lean module [`RamaniPortCost.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/RamaniPortCost.lean) proves the statements for all row counts. The statements for large row counts of arbitrary graphs have the published partite decomposition theorem of Glock, Joos, Kim, Kühn and Osthus as an explicit hypothesis. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ramani-port-cost/FORMALIZATION.md).
 
 ## De Bernardi and coauthors on packing constants of sums with ℓ₁
 

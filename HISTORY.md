@@ -1,5 +1,21 @@
 # History
 
+## 27 December 2026 — Uniqueness threshold and invariant spanning trees
+
+Claude and Cinna Davis answer [Question 11.31 of Lyons and Peres](https://rdlyons.pages.iu.edu/prbtree/book_pb.pdf). For Cayley graphs with p_u < 1 there is no implication between having several infinite clusters at p_u and having no invariant random spanning tree. One new graph has [several infinite clusters almost surely at p_u and an invariant random spanning tree](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/uniqueness-threshold-invariant-spanning-trees/PROOF.md). The other direction fails by the [counterexample to the Benjamini–Schramm conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/benjamini-schramm-minimal-spanning-forests/PROOF.md).
+
+## 27 December 2026 — One end in the wired minimal spanning forest
+
+Claude and Cinna Davis answer [Question 6.5 of Lyons, Peres and Schramm](https://arxiv.org/abs/math/0412263), which is Question 11.13 in the [book of Lyons and Peres](https://rdlyons.pages.iu.edu/prbtree/book_pb.pdf). On every connected, locally finite, nonamenable quasi-transitive graph, [every tree of the wired minimal spanning forest almost surely has one end](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/wired-minimal-spanning-forest-ends/PROOF.md). The proof uses the exponential decay theorem of [Hermon and Hutchcroft](https://arxiv.org/abs/1904.10448).
+
+## 27 December 2026 — Partial Lean proof on the cost of port arrays
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the exact formulas and the four-row criterion](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ramani-port-cost/FORMALIZATION.md) for Ramani’s cost problem. The statements for large row counts of arbitrary graphs assume a published decomposition theorem.
+
+## 27 December 2026 — Leray numbers of complexes with tolerance one
+
+Claude and Cinna Davis prove [the case t = 1 of a conjecture of Kim and Lew](https://arxiv.org/pdf/2109.03030v1#page=3) and answer [Question 6.2 of Selvaraja](https://arxiv.org/pdf/2611.14384v1#page=20). If a simplicial complex is $`d`$-Leray, then the sets that become faces after deleting at most one element [form a (⌊(d+3)²/4⌋−1)-Leray complex](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tolerance-one-leray/PROOF.md). The bound is best possible. [Two cases of the collapsibility version](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tolerance-one-leray/COLLAPSE.md) are proved as well.
+
 ## 28 December 2026 — Lean proof on packing constants of sums with ℓ₁
 
 New Lean modules prove [the packing and covering constants of sums with ℓ₁](results/l1-sums-packing-constant/FORMALIZATION.md), which answer two problems of De Bernardi, Russo, Sezgek and Somaglia.
