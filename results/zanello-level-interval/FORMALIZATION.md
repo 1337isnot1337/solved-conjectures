@@ -1,5 +1,7 @@
 # Lean formalization of the level Interval Conjecture
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3759) with Claude Opus 5.6.
+
 The target is [Zanello’s Interval Conjecture 1.1(i)](https://arxiv.org/pdf/0705.0806#page=3) for Hilbert functions of level algebras. The Lean development proves every theorem of the four written proofs: the [first counterexamples](PROOF.md), the [longer quartic gaps](GAPS.md), the [failure in every higher socle degree](SOCLE.md) and the [cubic theorem](CUBIC.md). No published theorem is assumed. The cases of Macaulay’s growth theorem that the written proofs cite are proved.
 
 [Lean source of the main file](../../lean/Conjectures/ZanelloLevelInterval.lean)

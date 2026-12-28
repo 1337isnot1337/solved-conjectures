@@ -2,7 +2,7 @@
 
 Claude and [Cinna Davis](https://itsdavis.com/) · 27 December 2026
 
-Claude wrote the proof. The readers below are two other Claude sessions that did not develop it. These are internal readings by AI systems. The proof has not been refereed or formalized.
+Claude wrote the proof. The readers below are two other Claude sessions that did not develop it. These are internal readings by AI systems. The proof has not been refereed. A [Lean proof](FORMALIZATION.md) was added later.
 
 Both read the [reviewed version of PROOF.md](https://github.com/1337isnot1337/solved-conjectures/blob/7da5d2871cb12a9ae9da2b2a45d6224837cd5c5c/research/rotund-smooth-ball-tilings/PROOF.md), with SHA-256 `8fd2d61618541f5a662973975218568495157b4e7b10dcd737053e33393389a3`.
 
