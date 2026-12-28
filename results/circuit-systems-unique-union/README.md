@@ -29,4 +29,8 @@ The complete argument is in the [proof](https://github.com/1337isnot1337/solved-
 
 ## Verification
 
-This is a written proof without Lean verification. A [program](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/circuit-systems-unique-union/check.py) checks the statements for all matroids of corank at most four and for random ones of corank five and six. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/circuit-systems-unique-union/AUDIT.md) records the sources, the search for earlier answers and the checks.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3718) with Claude Opus 5.6.
+
+**Lean status:** full. All theorems are [proved in Lean](FORMALIZATION.md).
+
+A [program](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/circuit-systems-unique-union/check.py) checks the statements for all matroids of corank at most four and for random ones of corank five and six. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/circuit-systems-unique-union/AUDIT.md) records the sources, the search for earlier answers and the checks.

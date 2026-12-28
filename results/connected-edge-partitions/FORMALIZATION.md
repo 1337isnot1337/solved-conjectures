@@ -1,5 +1,7 @@
 # Lean formalization: connected edge partitions
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3728) with Claude Opus 5.6.
+
 The theorem of [PROOF.md](PROOF.md) is proved in Lean 4 with Mathlib, without hypotheses other than the bound on $`s`$. The fact that the Ellingham–Horton graph has no Hamiltonian cycle is also proved, by a computation that the Lean kernel checks.
 
 ## Main statements
@@ -37,6 +39,7 @@ theorem exists_cubic_graph_without_partition (s : ℕ) (hs : 53868 ≤ s) :
 
 ## Differences from the written proof
 
+- The table in Lean and the [supplementary program](https://github.com/1337isnot1337/solved-conjectures/blob/3843e91c7a3f83564d1595fae91ce896dfbb3f16/results/connected-edge-partitions/check.py#L171-L177) use different matchings to attach the five copies of the Ellingham–Horton graph with one vertex removed. The [substitution in the written proof](https://github.com/1337isnot1337/solved-conjectures/blob/3843e91c7a3f83564d1595fae91ce896dfbb3f16/results/connected-edge-partitions/PROOF.md#L19-L21) allows any perfect matching of the three neighbours on each side. Lean checks the connectivity and degree obstruction for its own table.
 - The hubs are not made from Möbius ladders. Each hub is an ordinary ladder with one more vertex that is joined to both ends of the first rung. It also has $`h`$ edges when it has $`h/3`$ rungs, and the written proof allows any 3-connected cubic graph here.
 - Connectedness is used in the form that a connected set of edges cannot be divided into two nonempty sets without a common vertex. This replaces the arguments with shortest paths and walks in Claims 1 and 2.
 
