@@ -32,4 +32,4 @@ The case of two factors is not new. Gewurz computed the Parker vectors of direct
 - [Review, sources and search for earlier work](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/parker-vectors-wreath/REVIEW.md).
 - [Exact checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/parker-vectors-wreath/check_exact.py) on small factors for partial orders on two to four points.
 
-**Lean status.** Not formalized. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3559).
+**Lean status:** full. The theorem is [proved in Lean](FORMALIZATION.md). See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3559).

@@ -10632,6 +10632,10 @@ modules=(
   Conjectures.UlamZahorskiD1C2.Whitney
   Conjectures.UlamZahorskiD1C2
   Conjectures.InverseCliques
+  Conjectures.ParkerVectorsWreath.Chains
+  Conjectures.ParkerVectorsWreath.Parker
+  Conjectures.ParkerVectorsWreath.Wreath
+  Conjectures.ParkerVectorsWreath
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
