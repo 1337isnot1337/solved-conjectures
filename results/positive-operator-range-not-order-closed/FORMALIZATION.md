@@ -1,5 +1,7 @@
 # Lean formalization of the answer to Fremlin's Problem 375Z
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3677) with Claude Opus 5.6.
+
 The Lean development proves the theorem of the [written proof](PROOF.md), its lemma, both steps of part (b) and the stated consequences. It has no unproved hypotheses. The final statement is about $`L^0`$ of the regular open algebra of $`\mathbb R`$ in Fremlin's own definition, with the operations that he defines on it.
 
 ## Main theorem

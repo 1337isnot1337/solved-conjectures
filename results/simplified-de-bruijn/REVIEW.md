@@ -29,7 +29,7 @@ Two OpenAI Codex sessions that took no part in the work each read the whole [fir
 
 Neither review reran the finite computation or audited priority. Afterwards the opening section was rewritten, because the first version presented the result as a refutation of Petyuk’s conjecture. The orientation, both lemmas and the case analysis did not change. Both sessions then confirmed that the new opening section is accurate and answers the question in full.
 
-These are internal mathematical reviews by AI systems. The proof has not been refereed or formalized.
+These are internal mathematical reviews by AI systems. The proof has not been refereed. It was [formalized in Lean](FORMALIZATION.md) after these reviews.
 
 ## Computation
 
