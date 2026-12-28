@@ -35,11 +35,35 @@ Every continuation within $`o(1/N)`$ of $`R_d(N)`$ must have $`M\equiv1\pmod q`$
  dR_d(N)=\log\frac d{\log d}+
        \log\left(1+\frac{d^2}{N\log d}\right)+O(1).
 ```
-In particular if $`d`$ is the first omitted power of two, the supremum of the **whole** sum is
+The [sharper theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-876-reciprocal-threshold/UNIFORM.md) reduces the supremum to a finite comparison with error $`o(1/d)`$, uniformly for every $`N\ge d`$. One need only consider progressions of step $`d+k-1`$ for $`1\le k\le d`$ and, for each step, at most two starting indices. For one of these choices the first term can be moved up to $`N`$ while shortening the progression.
+
+The [explicit formulas](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-876-reciprocal-threshold/TRANSITION.md) describe the changes in this approximation as $`N`$ grows. For example, put $`K=d/\log d`$. If $`(N-d)/K\to 2.2`$, moving only the first term improves on **every** ordinary arithmetic progression, by at least a positive constant times $`1/d`$ for large $`d`$.
+
+If $`d`$ is the first omitted power of two, the supremum of the **whole** sum is
 ```math
- 2+\frac{2\log d-2\log\log d+O(1)}d .
+ 2+\frac{2\log d-2\log\log d+\gamma-\log 2-4+o(1)}d .
 ```
-The proof finds two nearby subset sums with disjoint supports and controls both the weight spent on them and the size of the smaller sum. It uses the sparse bound from the limiting theorem and can be read independently of the fixed-$`d`$ classification.
+[Near equality](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-876-reciprocal-threshold/RANKS.md) to within $`o(1/d)`$ forces the term of every fixed rank $`i`$ after the powers to be $`i(d+K)+o(K)`$. For every fixed $`0\lt\delta\lt1/2`$, all ranks up to $`(1/2-\delta)K^2`$ are present, with terms asymptotic to $`id`$ uniformly. The reciprocal weight beyond $`(1/2+\delta)dK^2`$ is $`o(1/d)`$.
+
+The [replacement argument](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-876-reciprocal-threshold/REPLACEMENTS.md) finds two subset sums separated by at least a constant times $`d/\log d`$ but less than $`d`$. To get this much separation at small cost, it replaces groups of terms by nearby single terms. Every successful replacement decreases the sum by at least one. A comparison of gaps early and late in the sequence then gives the upper bound. This part uses the sparse bound from the limiting theorem and can be read independently of the fixed-$`d`$ classification.
+
+## After an arbitrary fixed prefix
+
+Let $`P`$ be any finite admissible set, let $`B`$ consist of its subset sums, including zero, and suppose that the next term must exceed $`N`$. As $`N`$ tends to infinity, the supremum of the weight that can be added to $`P`$ tends to a computable number $`H_B`$. There is an [interval formula](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-876-reciprocal-threshold/ESCAPE.md) for this number. Choose a modulus $`q`$ and a finite union of bounded open intervals $`U_r`$ for each residue. For points $`x_j\in U_{r_j}`$, require that
+```math
+ \sum_j x_j\notin U_{b+\sum_j r_j}\qquad(b\in B)
+```
+for any positive number of summands, except one summand with $`b=0`$. Repetitions are allowed. Then
+```math
+ H_B=\sup_{q,U}\frac1q\sum_r\int_{U_r}\frac{dx}{x}
+```
+with rational endpoints at least one. An [explicit bound on the endpoints](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-876-reciprocal-threshold/WINDOW.md) depends only on the sum of $`P`$, after rescaling to start at one.
+
+The [proof and approximation procedure](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-876-reciprocal-threshold/SPECTRUM.md) use the largest Fourier coefficients to forbid sums of two or more terms. A binary sequence recorded at the same time keeps track of which individual differences are forbidden by $`P`$. Enumerating interval patterns supplies lower bounds. A compactness argument gives a terminating search for strict upper bounds. The procedure need not be efficient.
+
+Every fixed positive pattern can be beaten by a legal continuation consisting of a discretization and several translated copies. Hence if no admissible set attains the full supremum in [Levine and O’Sullivan’s question](https://matwbn.icm.edu.pl/ksiazki/aa/aa34/aa3412.pdf#page=9), a maximizing sequence has a subsequence converging on each finite interval to a finite prefix $`P`$ for which approaching $`H_B`$ requires unbounded periods or unbounded numbers of intervals.
+
+The [extension to measurable probabilities](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-876-reciprocal-threshold/REGULAR.md) gives another necessary condition in this case. For any maximizing description in terms of residues and a finite-dimensional torus, the probabilities of the local binary words must vary by at least a constant times $`t\log(1/t)`$ in integrated absolute difference under some translations of size at most $`t`$, for every sufficiently small $`t`$. This rules out probabilities with an integrated translation bound of order $`t`$. It does not guarantee the existence of a maximizing description with that bound.
 
 ## When only the first term is prescribed
 
@@ -67,6 +91,6 @@ For the next coefficient, [the endpoint calculation](https://github.com/1337isno
 
 The [source and review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-876-reciprocal-threshold/AUDIT.md) explains which arguments build on existing work for sequences without a prescribed prefix. [The research issue](https://github.com/1337isnot1337/solved-conjectures/issues/3476) tracks the unrestricted question.
 
-**Scope.** The fixed-$`d`$ expansion gives no explicit cutoff for $`N`$. The uniform estimate has an unspecified absolute constant. Neither yields the numerical bound needed for small omitted powers and small next terms. Yang’s threshold and the full maximum remain open in the sources checked.
+**Scope.** The fixed-$`d`$ expansion gives no explicit cutoff for $`N`$. The uniform approximation has no explicit error for small $`d`$. The arbitrary-prefix results concern a limit or give a conditional obstruction to loss of weight. These results leave the numerical bound open for small omitted powers and small next terms. Yang’s threshold and the full maximum remain open in the sources checked.
 
-**Lean status.** Not formalized. Independent internal readers checked all eleven arguments. The audit records the scope of each reading.
+**Lean status.** Not formalized. Independent internal readers checked all nineteen arguments. The audit records the scope of each reading.

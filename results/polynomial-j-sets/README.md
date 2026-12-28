@@ -25,4 +25,8 @@ The [splitting theorem](https://github.com/1337isnot1337/solved-conjectures/blob
 * In every countably infinite such semigroup each $`J_p`$-set splits into countably many disjoint $`J_p`$-sets and contains $`2^{\aleph_0}`$ almost disjoint ones. This holds under the original positive integer convention as well.
 * In an example of size $`\aleph_2`$ a $`J_p`$-set has no uncountable family of $`J_p`$-subsets with pairwise intersections smaller than $`\aleph_2`$. Every $`J_p`$-subset there must meet each of $`\aleph_2`$ disjoint countable sets.
 
-The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polynomial-j-sets/AUDIT.md) gives the precise conventions, sources, independent internal readings and limits of the search for earlier solutions. The arguments are written proofs without Lean formalization.
+The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polynomial-j-sets/AUDIT.md) gives the precise conventions, sources, independent internal readings and limits of the search for earlier solutions.
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3665) with Claude Opus 5.6.
+
+**Lean status:** full. The theorems of both written proofs are [proved in Lean](FORMALIZATION.md), with no published theorem assumed.
