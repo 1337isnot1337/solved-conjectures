@@ -10515,6 +10515,23 @@ modules=(
   Conjectures.ShatteredMatchings.SliceAsymptotic
   Conjectures.ShatteredMatchings.Separable
   Conjectures.ShatteredMatchings
+  Conjectures.BallTouchingBlowups.Numeric
+  Conjectures.BallTouchingBlowups.Cut
+  Conjectures.BallTouchingBlowups.Split
+  Conjectures.BallTouchingBlowups.Schedule
+  Conjectures.BallTouchingBlowups.State
+  Conjectures.BallTouchingBlowups.Weight
+  Conjectures.BallTouchingBlowups.CutStep
+  Conjectures.BallTouchingBlowups.Round
+  Conjectures.BallTouchingBlowups.Tree
+  Conjectures.BallTouchingBlowups.Levels
+  Conjectures.BallTouchingBlowups.Count
+  Conjectures.BallTouchingBlowups.Core
+  Conjectures.BallTouchingBlowups.Class
+  Conjectures.BallTouchingBlowups.Fat
+  Conjectures.BallTouchingBlowups.Treewidth
+  Conjectures.BallTouchingBlowups.Grid
+  Conjectures.BallTouchingBlowups
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

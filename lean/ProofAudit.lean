@@ -18667,7 +18667,17 @@ run_cmd do
     `ShatteredMatchings.sepNum_formula,
     `ShatteredMatchings.repNum_formula,
     `ShatteredMatchings.isGreatest_kstar,
-    `ShatteredMatchings.isGreatest_kSlice]
+    `ShatteredMatchings.isGreatest_kSlice,
+    `BallTouchingBlowups.fat_body_blowup,
+    `BallTouchingBlowups.ball_blowup,
+    `BallTouchingBlowups.touchingGraph_isContained,
+    `BallTouchingBlowups.nearest_neighbour_blowup,
+    `BallTouchingBlowups.HasCuts.exists_treePartition,
+    `BallTouchingBlowups.HasCuts.exists_blowup,
+    `BallTouchingBlowups.hasCuts_fatGraph,
+    `BallTouchingBlowups.grid_le,
+    `BallTouchingBlowups.ApexForest.treewidthLE_two,
+    `BallTouchingBlowups.isContained_strongProduct_iff]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

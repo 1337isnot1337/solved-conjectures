@@ -2758,3 +2758,4 @@ import Conjectures.TreewidthWeakDiameter
 import Conjectures.HarmonicOvershoots
 import Conjectures.NearestNeighbourProducts
 import Conjectures.ShatteredMatchings
+import Conjectures.BallTouchingBlowups
