@@ -504,6 +504,12 @@ These entries have later solutions, pending claims or earlier work that affects 
 | --- | --- | --- | --- |
 | [Cameron’s question on groups containing all abelian groups of order p^m](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/abelian-minimum-covers/README.md) | The smallest abelian group containing all abelian groups of order $`2^m`$ is smallest among all groups exactly when $`m\in\{1,2,3,5\}`$. So the statement in [Subproblem 2 of Problem 26 on Cameron's page](https://cameroncounts.github.io/web/problems/oldprob_sta.html) is false in general. It is true for primes $`p\gt m`$ and for odd $`p`$ with $`m\le5`$. Odd $`p\le m`$ with $`m\ge6`$ is not settled. The more general Question 7.2 on sets of abelian $`p`$-groups was [answered earlier by others](https://github.com/yachi/lean-playground/commit/7f8fe60817bbf468b6f15fbadc0479735148366a). | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/abelian-minimum-covers/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/abelian-minimum-covers/REVIEW.md) · [Exact checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/abelian-minimum-covers/check_exact.py) |
 
+## Cayley graphs of primitive groups
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Cameron’s question on inverses of cliques in Cayley graphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/inverse-cliques/README.md) | Counterexamples to the statement in [Problem 20 on Cameron's page](https://cameroncounts.github.io/web/problems/oldprob_sta.html), on $`n\times n`$ grids for every even $`n\ge4`$ and on $`2\times2`$ matrices over $`\mathbb F_q`$ for every $`q=2^k\ge4`$. The question whether [synchronizing and separating agree](https://arxiv.org/pdf/1811.12671#page=12) for groups with a regular subgroup is not answered. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/inverse-cliques/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/inverse-cliques/REVIEW.md) · [Exact checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/inverse-cliques/check_exact.py) |
+
 ## Countable colorings and strong valency
 
 | Result | Scope | Lean status | Evidence |
@@ -831,6 +837,12 @@ These entries have later solutions, pending claims or earlier work that affects 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
 | [Erdős on lemniscate area and transfinite diameter](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-continuum-lemniscate-area/README.md) | If all roots of a monic polynomial lie in a continuum of transfinite diameter $`1-c`$, the area of its closed unit lemniscate is at least a constant times $`c^2`$. Roots on a segment give area at most $`16\pi c^2`$ for a suitable degree, for each $`0\lt c\lt1`$. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-continuum-lemniscate-area/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-continuum-lemniscate-area/REVIEW.md) |
+
+## Do kernels of all subdivisions rule out paradoxes?
+
+| Result | Scope | Lean status | Evidence |
+| --- | --- | --- | --- |
+| [Beringer’s Conjecture B on subdivisions and paradoxical reference graphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/beringer-conjecture-b/README.md) | [Conjecture 2.8.8 of Beringer](https://edoc.ub.uni-muenchen.de/35655/) is false. A countable digraph without directed cycles, due to [Zeng](https://arxiv.org/abs/2612.14981), has a Boolean network without a fixed point, although every subdigraph of every subdivision has a kernel. This answers Question (2) of Zeng’s paper. Whether every countable digraph without directed cycles and without a kernel has a finitary Yablo minor remains open. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/beringer-conjecture-b/PROOF.md) · [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/beringer-conjecture-b/REVIEW.md) · [Program](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/beringer-conjecture-b/check_reduction.py) |
 
 ## Common isomorphic pieces for two graphs and for whole families
 
@@ -1448,7 +1460,7 @@ For the separate open question on maximum independent sets see the [fixed-ratio 
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Alon–Erdős–Holzman–Krivelevich clique saturation conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-erdos-holzman-krivelevich/README.md) | For every $`k\ge4`$, the core parameter is $`2(k-2)`$ throughout $`2/3\le c\lt 1`$. For fixed $`k`$ and $`2/3\lt c\lt 1`$ the minimum edge count under the degree cap differs from $`2(k-2)n`$ by a bounded amount. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-erdos-holzman-krivelevich/saturation.md) · [Growing clique sizes](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-erdos-holzman-krivelevich/uniform.md) · [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-erdos-holzman-krivelevich/REVIEW.md) · [Finite checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-erdos-holzman-krivelevich/check_saturation.py) |
+| [Alon–Erdős–Holzman–Krivelevich clique saturation conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-erdos-holzman-krivelevich/README.md) | For every $`k\ge4`$, the core parameter is $`2(k-2)`$ throughout $`2/3\le c\lt 1`$. For fixed $`k`$ and $`2/3\lt c\lt 1`$ the minimum edge count under the degree cap differs from $`2(k-2)n`$ by a bounded amount. | ✅ Complete | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-erdos-holzman-krivelevich/saturation.md) · [Growing clique sizes](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-erdos-holzman-krivelevich/uniform.md) · [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-erdos-holzman-krivelevich/REVIEW.md) · [Finite checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-erdos-holzman-krivelevich/check_saturation.py) · [Lean scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-erdos-holzman-krivelevich/FORMALIZATION.md) |
 
 ## Counting sumsets modulo a prime
 

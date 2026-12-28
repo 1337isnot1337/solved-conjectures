@@ -10343,6 +10343,7 @@ modules=(
   Conjectures.KomornikFeng
   Conjectures.SqucoChromaticNumber.Tables
   Conjectures.SqucoChromaticNumber
+  Conjectures.AlonErdosHolzmanKrivelevich
   Conjectures.FinchContinuousMaximum.Bound
   Conjectures.FinchContinuousMaximum.Improvement
   Conjectures.FinchContinuousMaximum.Recursion

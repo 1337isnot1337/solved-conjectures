@@ -64,6 +64,10 @@ The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/mai
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-treewidth-3d-grids/PROOF.md) is written and self-contained, apart from the remark on maximum degree $`7`$. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-treewidth-3d-grids/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
 
+## Cameron’s question on inverses of cliques in Cayley graphs
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/inverse-cliques/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/inverse-cliques/REVIEW.md) gives the reviewed version and the search for earlier work. As a cross-check, run `python3 -I -B results/inverse-cliques/check_exact.py`. It needs only the standard library and takes a few seconds. It verifies the examples on grids with $`n=4,6,8`$ and on the $`2\times2`$ matrices over $`\mathbb F_4`$. It does not check that the groups are primitive.
+
 ## Two supplements on commutative rings
 
 The proofs on [absorbing numbers](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/absorbing-number-polynomials/README.md) and on [repeated factorials](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/equal-bhargava-factorials/README.md) are written. The review records ([absorbing numbers](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/absorbing-number-polynomials/REVIEW.md), [factorials](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/equal-bhargava-factorials/REVIEW.md)) give the versions that were read. Small programs test the [examples](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/absorbing-number-polynomials/check.py) and the [construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/equal-bhargava-factorials/check.py), and the proofs do not depend on them.
@@ -71,6 +75,10 @@ The proofs on [absorbing numbers](https://github.com/1337isnot1337/solved-conjec
 ## Cameron’s question on groups containing all abelian groups of order p^m
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/abelian-minimum-covers/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/abelian-minimum-covers/REVIEW.md) gives the reviewed version and the search for earlier work. As a cross-check, run `python3 -I -B results/abelian-minimum-covers/check_exact.py`. It needs only the standard library and takes about a second. It lists all abelian subgroups of the groups of order 64, 128 and 256, and checks the embedding for all abelian groups of order $`2^m`$ with $`6\le m\le30`$.
+
+## Beringer’s Conjecture B on subdivisions and paradoxical reference graphs
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/beringer-conjecture-b/PROOF.md) is written and does not rely on computation. Run `python3 -I -B results/beringer-conjecture-b/check_reduction.py` to compare kernels of subdivisions with fixed points of the reduced system on 4,000 random finite cases. It needs only the standard library and takes about a second. The infinite part of the proof has no program. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/beringer-conjecture-b/REVIEW.md) gives the reviewed versions, the points checked and the search for earlier work.
 
 ## Berndtsson’s conjecture on zeros close to the reals
 
@@ -5224,6 +5232,10 @@ The Lean module [`HszShiftedSums.lean`](https://github.com/1337isnot1337/solved-
 ## Sivaraman’s question on coloring square-complementary graphs
 
 The Lean module [`SqucoChromaticNumber.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/SqucoChromaticNumber.lean) proves the written theorems and is part of the `scripts/verify_lean.sh` package gate. Its finite checks for the sixteen small primes are kernel computations in a separate file and take a few minutes. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/squco-chromatic-number/FORMALIZATION.md).
+
+## Alon–Erdős–Holzman–Krivelevich clique saturation conjecture
+
+The Lean module [`AlonErdosHolzmanKrivelevich.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/AlonErdosHolzmanKrivelevich.lean) proves the written theorems and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-erdos-holzman-krivelevich/FORMALIZATION.md).
 
 ## Finch’s continuous convex maximization problem
 
