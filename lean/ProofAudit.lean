@@ -19264,7 +19264,23 @@ run_cmd do
     `MendesFrancePisotCantor.family_dist_k_we,
     `MendesFrancePisotCantor.uniformPowers_of_ud_G,
     `MendesFrancePisotCantor.family_uniformPowers_of,
-    `MendesFrancePisotCantor.unbounded_bases_of]
+    `MendesFrancePisotCantor.unbounded_bases_of,
+    `GorensteinHilbertMinima.possible_entries,
+    `GorensteinHilbertMinima.isLeast_minEntry,
+    `GorensteinHilbertMinima.isGreatest_maxDrop,
+    `GorensteinHilbertMinima.ncard_divisors,
+    `GorensteinHilbertMinima.isGorensteinHilbert_four_iff,
+    `GorensteinHilbertMinima.isGorensteinHilbert_five_iff,
+    `GorensteinHilbertMinima.isGorensteinHilbert_field_independent,
+    `GorensteinHilbertMinima.mnzBound_le_of_isGorensteinHilbert,
+    `GorensteinHilbertMinima.mnzBound_attained_iff,
+    `GorensteinHilbertMinima.isLeast_drop_one,
+    `GorensteinHilbertMinima.testCost_four,
+    `GorensteinHilbertMinima.prefix_ten,
+    `GorensteinHilbertMinima.example_ten,
+    `GorensteinHilbertMinima.example_thirteen,
+    `GorensteinHilbertMinima.example_twentythree,
+    `GorensteinHilbertMinima.IsStandardGorenstein.isGorensteinHilbert]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

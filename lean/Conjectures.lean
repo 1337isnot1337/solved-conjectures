@@ -2819,3 +2819,4 @@ import Conjectures.InfiniteMidpointSets
 import Conjectures.SplittingRichSets
 import Conjectures.RotundSmoothBallTilings
 import Conjectures.MendesFrancePisotCantor
+import Conjectures.GorensteinHilbertMinima

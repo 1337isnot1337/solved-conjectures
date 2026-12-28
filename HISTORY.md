@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on Gorenstein Hilbert functions
+
+New Lean modules prove the [exact range of a later entry of a Gorenstein Hilbert function](results/gorenstein-hilbert-minima/FORMALIZATION.md), given one earlier entry in the first half, over every field. This answers Question 12 of Migliore, Nagel and Zanello.
+
 ## 28 December 2026 — Partial Lean proof on Pisot Cantor sets
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize the [arithmetic of the cubic bases and the reduction to one observable](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mendes-france-pisot-cantor/FORMALIZATION.md) in the counterexample to Mendès France's conjecture. The construction of the uniformly distributed sequence is not formalized.
