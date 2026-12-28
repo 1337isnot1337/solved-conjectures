@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 628 ranked results:** ✅ 378 verified · 🟡🟢 83 partial · ⬜ 167 none
+**Lean proofs of the 628 ranked results:** ✅ 379 verified · 🟡🟢 83 partial · ⬜ 166 none
 ## Results
 
 The table counts results. A single entry can address several questions or strengthen an earlier answer. The symbols describe Lean coverage of the listed result. See [proof credits](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/prior-art-audit-20261214/lean-credit.md), [second catalogue review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/second-catalogue-review-20261228.md) and [priority corrections](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/priority-20261228.md).
@@ -235,7 +235,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **239.** [Billey–Konvalinka–Swanson’s skew-tableau normality conjecture](results/bks-skew-normality/) | ⬜ | **528.** [Plambeck–Siegel infinite quotient conjecture for 0.3312](results/plambeck-siegel-03312/) | ✅ |
 | **240.** [Billey–Konvalinka–Swanson’s tableau local limit conjecture](results/bks-tableau-local-limit/) | ✅ | **529.** [Friman–Nivasch’s Grundy-value-three gap question for i-Mark](results/imark-grundy-three-gap/) | ✅ |
 | **241.** [Zanello on the first half of level Hilbert functions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-first-half/README.md) | ✅ | **530.** [Chandran–Di Stefano–Haritha–Thomas–Tuite general-position conjecture](results/general-position-nordhaus-gaddum/) | ✅ |
-| **242.** [Zanello’s question on unimodal level Hilbert functions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-unimodality/README.md) | ⬜ | **531.** [The lower oriented general position NP-hardness conjecture](results/lower-oriented-general-position-np-hardness/) | 🟡 |
+| **242.** [Zanello’s question on unimodal level Hilbert functions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-unimodality/README.md) | ✅ | **531.** [The lower oriented general position NP-hardness conjecture](results/lower-oriented-general-position-np-hardness/) | 🟡 |
 | **243.** [Zanello’s Interval Conjecture for level algebras](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-interval/README.md) | ✅ | **532.** [Fernandes et al.’s two-token chromatic conjecture](results/fernandes-two-token-chromatic/) | ✅ |
 | **244.** [Zanello’s Gorenstein Interval Conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-gorenstein-interval/README.md) | ⬜ | **533.** [Bonfioli’s double-angle tiling conjecture](results/erdos-634-double-angle/) | ✅ |
 | **245.** [Migliore–Nagel–Zanello on unimodal pure O-sequences](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pure-o-unimodality/README.md) | ⬜ | **534.** [Permutation digraph general position conjecture](results/permutation-digraph-general-position/) | ✅ |

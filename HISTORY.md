@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on unimodal level Hilbert functions
+
+New Lean modules answer [Zanello’s Question 6](results/zanello-level-unimodality/FORMALIZATION.md). In codimension three, type at most four forces a level Hilbert function to be unimodal, and over infinite fields every larger type has non-unimodal examples.
+
 ## 28 December 2026 — Lean proof on fractionally tree-α-fragile graph classes
 
 New Lean modules prove that [every fractionally tree-α-fragile graph class has bounded independence degeneracy](results/tree-alpha-fragile-independence-degeneracy/FORMALIZATION.md), a conjecture of Dallard, Milanič, Munaro and Yang, and the bounds for map graphs.
