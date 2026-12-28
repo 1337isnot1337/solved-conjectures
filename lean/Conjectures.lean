@@ -2846,7 +2846,9 @@ import Conjectures.NonPeakPointsFinitePaths
 import Conjectures.DurenTauberianCoefficients
 import Conjectures.InterleavingConvexCurves
 import Conjectures.CodegreeRigidity
+import Conjectures.PachSelectionConstant
 import Conjectures.SmoothIsosystolic
 import Conjectures.NormalityBeyondPisot
 import Conjectures.HindmanStraussDensityJ
 import Conjectures.HindmanStraussDensity
+import Conjectures.KleeTilings

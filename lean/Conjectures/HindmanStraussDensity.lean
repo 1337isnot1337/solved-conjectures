@@ -45,8 +45,8 @@ theorem dense_color {r : ℕ} (χ : ℕ+ → Fin r) :
   have hle := Nat.mul_lt_mul_of_pos_left hcard hr
   exact (Nat.not_lt_of_ge (Nat.succ_le_of_lt hle)) hlt
 
-theorem dense_residue {d : ℕ} (hd : 0 < d) :
-    PositiveDensity {x | (d : ℤ) ∣ ((x : ℕ) : ℤ) - 1} := by
+theorem dense_of_progression {C : Set ℕ+} {d : ℕ} (hd : 0 < d)
+    (hC : ∀ i : ℕ, point 0 (d * i) ∈ C) : PositiveDensity C := by
   refine ⟨d,hd,fun N => ⟨0,d * (N+1),?_,?_⟩⟩
   · exact lt_of_lt_of_le (Nat.lt_succ_self N) (Nat.le_mul_of_pos_left _ hd)
   · apply Nat.mul_le_mul_left
@@ -55,10 +55,16 @@ theorem dense_residue {d : ℕ} (hd : 0 < d) :
     · intro i hi
       rw [Finset.mem_coe, Finset.mem_filter]
       refine ⟨mem_range.mpr (Nat.mul_lt_mul_of_pos_left (mem_range.mp hi) hd), ?_⟩
-      change (d : ℤ) ∣ ((↑(0 + d * i + 1 : ℕ) : ℤ) - 1)
-      simp
+      exact hC i
     · intro i _ j _ hij
       exact Nat.eq_of_mul_eq_mul_left hd hij
+
+theorem dense_residue {d : ℕ} (hd : 0 < d) :
+    PositiveDensity {x | (d : ℤ) ∣ ((x : ℕ) : ℤ) - 1} := by
+  apply dense_of_progression hd
+  intro i
+  change (d : ℤ) ∣ ((↑(0 + d * i + 1 : ℕ) : ℤ) - 1)
+  simp
 
 theorem density_necessity {ι κ : Type*} [Finite ι] [Fintype κ] {A : Matrix ι κ ℚ}
     (hit : ∀ C : Set ℕ+, PositiveDensity C → (solPNat A C).Nonempty) :
