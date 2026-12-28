@@ -18604,7 +18604,16 @@ run_cmd do
     `OneCrossSetPairs.two_scales,
     `OneCrossSetPairs.maxSize_le_exp_of_const,
     `OneCrossSetPairs.limit_le_of_const,
-    `OneCrossSetPairs.maxSize_le_exp_sqrt]
+    `OneCrossSetPairs.maxSize_le_exp_sqrt,
+    `OptimalTreeDecompositions.exists_optimal_bags_treewidth_le_four,
+    `OptimalTreeDecompositions.four_isLeast,
+    `OptimalTreeDecompositions.four_isLeast_univ,
+    `OptimalTreeDecompositions.TreeDecomposition.Basic.treewidth_bag_le_four,
+    `OptimalTreeDecompositions.TreeDecomposition.adhesion_maxDegree,
+    `OptimalTreeDecompositions.TreeDecomposition.lemma_one_both,
+    `OptimalTreeDecompositions.TreeDecomposition.lemma_two,
+    `OptimalTreeDecompositions.exists_bag_K5,
+    `OptimalTreeDecompositions.treewidth_congr]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
