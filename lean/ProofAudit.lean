@@ -18509,7 +18509,15 @@ run_cmd do
     `DistinctSizeFractionalFamilies.not_isBigO_sqrt,
     `DistinctSizeFractionalFamilies.isLittleO_id,
     `DistinctSizeFractionalFamilies.exceptional_card_le,
-    `DistinctSizeFractionalFamilies.card_le_of_tor_eq_empty]
+    `DistinctSizeFractionalFamilies.card_le_of_tor_eq_empty,
+    `PolynomialJSets.exists_jp_split,
+    `PolynomialJSets.not_strongly_partition_regular,
+    `PolynomialJSets.countable_splitting,
+    `PolynomialJSets.nat_splitting,
+    `PolynomialJSets.uncountable_counterexample,
+    `PolynomialJSets.exists_disjoint_subsets,
+    `PolynomialJSets.exists_jp_cell,
+    `PolynomialJSets.exists_jp_meets_slices]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

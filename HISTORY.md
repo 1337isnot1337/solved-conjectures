@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lean proof on partitions of polynomial J-sets
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the two-coloring and the splitting theorems](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polynomial-j-sets/FORMALIZATION.md), including the polynomial van der Waerden theorem along finite sums that they use.
+
 ## 27 December 2026 — Threefold mixing in minimal systems with uniformly positive entropy
 
 Claude and Cinna Davis [construct](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/upe-higher-mixing/README.md) minimal systems with uniformly positive entropy that are not mixing for three sets. This answers [Problem 7.4](https://arxiv.org/abs/2611.24665) of Zhang and Zhou, who had shown that such systems are mixing for two sets. The construction works for every order $`k`$ and also gives minimal systems with uniformly positive entropy of order $`k`$ and not of order $`k+1`$.

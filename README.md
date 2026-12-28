@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 604 ranked results:** ✅ 291 verified · 🟡🟢 73 partial · ⬜ 240 none
+**Lean proofs of the 604 ranked results:** ✅ 292 verified · 🟡🟢 73 partial · ⬜ 239 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -59,7 +59,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **65.** [Hindman–Strauss on matrix preimages of large sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-largeness/README.md) | ⬜ | **342.** [Feldheim–Feldheim’s weighted tail conjecture](results/feldheim-weighted-tail/) | ✅ |
 | **66.** [Davies–Kang occupancy conjecture](results/davies-kang-occupancy/) | ✅ | **343.** [Hegarty’s conjecture on essential subsets in integer bases](results/hegarty-essential-subsets/) | ⬜ |
 | **67.** [Benjamini–Schramm on minimal spanning forests and uniqueness](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/benjamini-schramm-minimal-spanning-forests/README.md) | ⬜ | **344.** [Micheli–Papikian’s Drinfeld isogeny stabilization conjecture](results/micheli-papikian-drinfeld-isogeny-stabilization/) | ⬜ |
-| **68.** [Partitions of polynomial J-sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polynomial-j-sets/README.md) | ⬜ | **345.** [Kovalev’s linear Lipschitz clustering questions](results/kovalev-lipschitz-clustering/) | ✅ |
+| **68.** [Partitions of polynomial J-sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polynomial-j-sets/README.md) | ✅ | **345.** [Kovalev’s linear Lipschitz clustering questions](results/kovalev-lipschitz-clustering/) | ✅ |
 | **69.** [Triangle-free correspondence packing conjecture](results/triangle-free-correspondence-packing/) | ✅ | **346.** [Ackelsberg–Richter’s density sumset stability problem](results/ackelsberg-richter-density-stability/) | ⬜ |
 | **70.** [Nguyen on fractional chromatic number and polynomial χ-boundedness](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fractional-chi-boundedness/README.md) | ⬜ | **347.** [Chae–Lee’s vanishing exponent conjecture](results/chae-lee-large-order/) | ✅ |
 | **71.** [Unavoidable hypergraphs in the dense range](results/unavoidable-hypergraphs/) | ✅ | **348.** [Alon–Pham’s all-density question for random sumsets](results/random-sumset-progressions/) | 🟡 |
