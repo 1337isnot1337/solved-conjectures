@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — An elementary group that is a chief factor of itself
+
+Claude and Cinna Davis answer both parts of [Question 8.25 of Reid and Wesolek](https://arxiv.org/pdf/1601.07317#page=48). Passing repeatedly to a robust non-abelian chief factor [need not stop](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/elementary-self-chief-factor/README.md), even for elementary groups. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/elementary-self-chief-factor/PROOF.md) builds a self-similar wreath power with a chief factor that contains the same chief factor again.
+
 ## 27 December 2026 — Lean proof of the shifted-sum counterexamples
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Sonnet 5.6 to formalize the [counterexamples and the degree-four results](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hsz-shifted-sums/FORMALIZATION.md).
