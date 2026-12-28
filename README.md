@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 613 ranked results:** ✅ 311 verified · 🟡🟢 74 partial · ⬜ 228 none
+**Lean proofs of the 613 ranked results:** ✅ 312 verified · 🟡🟢 74 partial · ⬜ 227 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -115,7 +115,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **121.** [Chung–Erdős–Graham on common graph decompositions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/chung-erdos-graham-ulam-decompositions/README.md) | ⬜ | **403.** [Beringer’s Conjecture B on subdivisions and paradoxical reference graphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/beringer-conjecture-b/README.md) | ⬜ |
 | **122.** [Bukh’s algebraically independent distance conjecture](results/bukh-independent-distances/) | ✅ | **404.** [Banakh–Protasov on thin subsets of groups of cardinality ℵ₁](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/thin-subsets-aleph-one/README.md) | ⬜ |
 | **123.** [Pach–Raz–Solymosi’s rigidity conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pach-raz-solymosi-rigidity/README.md) | ✅ | **405.** [Keszegh–Pálvölgyi’s Property S conjecture](results/keszegh-palvolgyi-property-s/) | ✅ |
-| **124.** [Kalai’s generalized upper bound conjecture for Eulerian lattices](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/eulerian-lattice-upper-bound/README.md) | ⬜ | **406.** [Carlet’s linear structure question for APN maps](results/carlet-apn-linear-structures/) | ✅ |
+| **124.** [Kalai’s generalized upper bound conjecture for Eulerian lattices](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/eulerian-lattice-upper-bound/README.md) | ✅ | **406.** [Carlet’s linear structure question for APN maps](results/carlet-apn-linear-structures/) | ✅ |
 | **125.** [Jünger–Reinelt–Pulleyblank conjecture on connected edge partitions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/connected-edge-partitions/README.md) | ⬜ | **407.** [Gyárfás–Riasanovsky–Sherman-Bennett’s one-intersection question](results/gyarfas-one-intersection/) | ✅ |
 | **126.** [Żak’s graph packing conjecture for large orders](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-graph-packing/README.md) | ⬜ | **408.** [Ramani’s truncated-plane question for generalized crowns](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ramani-crown-blocks/README.md) | ⬜ |
 | **127.** [Caprace and Monod on topologically simple elementary groups](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simple-elementary-groups-rank/README.md) | ⬜ | **409.** [Best–Marbach–Stones–Wanless on submatrices containing every symbol](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/latin-square-symbol-coverage/README.md) | ⬜ |

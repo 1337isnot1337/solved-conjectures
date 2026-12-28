@@ -5486,6 +5486,10 @@ The Lean module [`IntersectingShadowThreshold.lean`](https://github.com/1337isno
 
 The Lean module [`L1SumsPackingConstant.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/L1SumsPackingConstant.lean) proves all three theorems, the cases in the source problems and the value for the Euclidean plane. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/l1-sums-packing-constant/FORMALIZATION.md).
 
+## Kalai’s generalized upper bound conjecture for Eulerian lattices
+
+The Lean module [`EulerianLatticeUpperBound.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/EulerianLatticeUpperBound.lean) proves that the conjecture fails for d = 5, d = 7 and all d ≥ 9 and holds for d ≤ 4. The Lean kernel does the finite check of the 16-vertex complex. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/eulerian-lattice-upper-bound/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

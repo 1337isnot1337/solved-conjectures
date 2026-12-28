@@ -2763,3 +2763,4 @@ import Conjectures.FinchContinuousMaximum
 import Conjectures.RadialLimitsSmallCoefficients
 import Conjectures.IntersectingShadowThreshold
 import Conjectures.L1SumsPackingConstant
+import Conjectures.EulerianLatticeUpperBound

@@ -164,6 +164,7 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 
 | Note | Status | Checked scope and remaining gap |
 | --- | --- | --- |
+| Kalai’s generalized upper bound conjecture for Eulerian lattices | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/eulerian-lattice-upper-bound/FORMALIZATION.md) |
 | De Bernardi and coauthors on packing constants of sums with ℓ₁ | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/l1-sums-packing-constant/FORMALIZATION.md) |
 | Frankl–Katona on sharp size thresholds for intersecting shadows | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/intersecting-shadow-threshold/FORMALIZATION.md) |
 | Ortel–Schneider on radial limits of power series with bounded coefficients | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/radial-limits-small-coefficients/FORMALIZATION.md) |

@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean disproof of the upper bound conjecture for Eulerian lattices
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the proof that Kalai’s generalized upper bound conjecture fails for Eulerian lattices](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/eulerian-lattice-upper-bound/FORMALIZATION.md) for d = 5, d = 7 and all d ≥ 9, and that it holds for d ≤ 4.
+
 ## 28 December 2026 — Lean proof on packing constants of sums with ℓ₁
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the packing and covering constants of sums with ℓ₁](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/l1-sums-packing-constant/FORMALIZATION.md), which answer two problems of De Bernardi, Russo, Sezgek and Somaglia.
