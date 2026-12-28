@@ -11131,6 +11131,21 @@ modules=(
   Conjectures.ListColourUniversal.Sparse
   Conjectures.ListColourUniversal.Two
   Conjectures.ListColourUniversal
+  Conjectures.ZanelloLevelUnimodality.AddPower
+  Conjectures.ZanelloLevelUnimodality.Codimension
+  Conjectures.ZanelloLevelUnimodality.Curve
+  Conjectures.ZanelloLevelUnimodality.FallRise
+  Conjectures.ZanelloLevelUnimodality.Five
+  Conjectures.ZanelloLevelUnimodality.Four
+  Conjectures.ZanelloLevelUnimodality.General
+  Conjectures.ZanelloLevelUnimodality.Negative
+  Conjectures.ZanelloLevelUnimodality.Plane
+  Conjectures.ZanelloLevelUnimodality.PointElement
+  Conjectures.ZanelloLevelUnimodality.Positive
+  Conjectures.ZanelloLevelUnimodality.Restriction
+  Conjectures.ZanelloLevelUnimodality.Split
+  Conjectures.ZanelloLevelUnimodality.Three
+  Conjectures.ZanelloLevelUnimodality
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

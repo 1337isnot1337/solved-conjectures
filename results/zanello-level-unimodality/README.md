@@ -30,7 +30,7 @@ Suppose the Hilbert function in codimension three falls and later rises, the ris
 
 ## Verification
 
-This is a written proof, with no Lean formalization or external refereeing. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-unimodality/AUDIT.md) records the independent internal reviews and the search for earlier work.
+**Lean status:** full. Both theorems and the answer to Question 6 are [formalized in Lean](FORMALIZATION.md). There has been no external refereeing. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-unimodality/AUDIT.md) records the independent internal reviews and the search for earlier work.
 
 A [short program](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-unimodality/check_types.py) checks the inequalities and confirms the displayed example by exact ranks modulo a prime. It needs Python 3.10 or later and no other packages.
 
