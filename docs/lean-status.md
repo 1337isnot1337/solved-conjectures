@@ -548,6 +548,7 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 | Gilboa–Hefetz comparison for rainbow bicliques | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gilboa-hefetz-degree/FORMALIZATION.md) |
 | Cho–Cummings–Defant–Sonneborn on rainbow rectangles | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cho-rainbow-rectangles/FORMALIZATION.md) |
 | Achour’s saturation conjecture | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/achour-saturation/FORMALIZATION.md) |
+| Best–Marbach–Stones–Wanless on small covers of Latin squares | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/best-marbach-stones-wanless/FORMALIZATION.md) |
 | Abdi–Schwarcz test for ideal clutters | Complete | [Scope](../results/abdi-schwarcz-mfmc-test/FORMALIZATION.md) |
 | Kothari–Vempala–Wein–Xu’s coloring conjecture | Complete | [Scope](../results/kvwx-colorability/FORMALIZATION.md) |
 | Nguyen’s splitting question for induced paths | Complete | [Scope](../results/nguyen-splitting/FORMALIZATION.md) |

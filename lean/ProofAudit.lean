@@ -18427,7 +18427,12 @@ run_cmd do
     `AchourSaturation.theorem_two,
     `AchourSaturation.theorem_three,
     `AchourSaturation.achour_dichotomy,
-    `AchourSaturation.cDelta_bounds]
+    `AchourSaturation.cDelta_bounds,
+    `BestMarbachStonesWanless.latinSquare_covers_congruence,
+    `BestMarbachStonesWanless.card_covers_congruence,
+    `BestMarbachStonesWanless.latinHypercube_covers_congruence,
+    `BestMarbachStonesWanless.card_covers_eq_card_transversals,
+    `BestMarbachStonesWanless.isLatinSquare_add]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

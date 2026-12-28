@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lean proof of the small covers congruence
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Sonnet 5.6 to formalize the [congruence for small covers of Latin squares and its extensions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/best-marbach-stones-wanless/FORMALIZATION.md).
+
 ## 27 December 2026 — Algom’s problem on the rate of equidistribution for self-similar measures
 
 OpenAI Codex and Cinna Davis answer [Amir Algom’s Problem 4.1](https://arxiv.org/pdf/2504.18192v1#page=13). For each integer base for which some absolute contraction ratio has irrational logarithm in that base, the [interval discrepancy](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/effective-self-similar-normality/PROOF.md) decays almost surely as a power of the double logarithm of the sample size. The argument also gives a joint estimate for distinct bases and a rate for every continuous test function through its modulus of continuity.

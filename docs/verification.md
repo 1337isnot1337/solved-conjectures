@@ -5181,6 +5181,10 @@ The Lean module [`ChoRainbowRectangles.lean`](https://github.com/1337isnot1337/s
 
 The Lean module [`AchourSaturation.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/AchourSaturation.lean) proves the written theorems and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/achour-saturation/FORMALIZATION.md).
 
+## Best–Marbach–Stones–Wanless on small covers of Latin squares
+
+The Lean module [`BestMarbachStonesWanless.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/BestMarbachStonesWanless.lean) proves the written theorems and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/best-marbach-stones-wanless/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite
