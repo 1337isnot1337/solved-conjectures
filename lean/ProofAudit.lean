@@ -18654,7 +18654,19 @@ run_cmd do
     `NearestNeighbourProducts.conjecture28_iff,
     `NearestNeighbourProducts.not_openProblem29,
     `NearestNeighbourProducts.not_openProblem29_self,
-    `NearestNeighbourProducts.exists_nnGraph_not_isContained_general]
+    `NearestNeighbourProducts.exists_nnGraph_not_isContained_general,
+    `ErdosReddyReciprocal.error_root_limit,
+    `ErdosReddyReciprocal.complexError_root_limit,
+    `ErdosReddyReciprocal.sInf_error_root_limit,
+    `ErdosReddyReciprocal.erdos_reddy_problem_two,
+    `ErdosReddyReciprocal.perfectlyRegular_iff,
+    `ErdosReddyReciprocal.existsUnique_isBetaMedian,
+    `ErdosReddyReciprocal.isBetaMedian_one,
+    `ErdosReddyReciprocal.isBetaMedian_half,
+    `ErdosReddyReciprocal.rate_half,
+    `ErdosReddyReciprocal.error_exp_root_limit,
+    `ErdosReddyReciprocal.error_lt_of_order_lt,
+    `ErdosReddyReciprocal.problem_ten_fails_without_signs]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

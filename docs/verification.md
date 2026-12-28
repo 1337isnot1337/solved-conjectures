@@ -5462,6 +5462,10 @@ The Lean module [`HarmonicOvershoots.lean`](https://github.com/1337isnot1337/sol
 
 The Lean module [`NearestNeighbourProducts.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/NearestNeighbourProducts.lean) proves the negative answers in dimension three and higher. The planar case of the conjecture is earlier work and is not formalized. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/nearest-neighbour-product-structure/FORMALIZATION.md).
 
+## Erdős–Reddy’s reciprocal approximation problem
+
+The Lean module [`ErdosReddyReciprocal.lean`](../lean/Conjectures/ErdosReddyReciprocal.lean) proves the exact limit of the nth root of the error, which answers Problem 2 of Erdős and Reddy, and both readings of their Problem 10. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-reddy-reciprocal-approximation/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

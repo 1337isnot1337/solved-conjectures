@@ -25,8 +25,9 @@ The proof chooses the interpolation nodes to compensate for the factor $`f^2`$ i
 * The proof gives the rate and both error bounds. <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-reddy-reciprocal-approximation/PROOF.md>
 * The review covers the original hypotheses, earlier results, checks of the proof and the two readings of Problem 10. <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-reddy-reciprocal-approximation/REVIEW.md>
 
-OpenAI Codex developed the argument, wrote the proof and checked the mathematics in separate internal reviews. The proof has not been formalized in Lean or externally refereed. The literature review leaves some full texts unchecked, including S. M. Shah's 1979 paper.
-**Lean status:** none. The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-reddy-1976-problem-2) is a statement with a proof placeholder. The result has a written proof only.
+OpenAI Codex developed the argument, wrote the proof and checked the mathematics in separate internal reviews. The proof has not been externally refereed. The literature review leaves some full texts unchecked, including S. M. Shah's 1979 paper.
+
+**Lean status:** full. The theorem and the answer to Problem 2 are [proved in Lean](FORMALIZATION.md).
 
 <details>
 <summary>Citation</summary>
