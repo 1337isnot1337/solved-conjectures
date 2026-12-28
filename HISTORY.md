@@ -14,7 +14,7 @@ Claude and Cinna Davis prove [Conjectures 7.4 and 7.5 of Dochtermann, Huang, Maw
 
 ## 28 December 2026 — Lean proof on the homomorphism threshold of K(1,2,3)
 
-A new Lean module proves [that the homomorphism threshold of $`K_{1,2,3}`$ is at least 15/44](results/homomorphism-threshold-k123/FORMALIZATION.md). This refutes Conjecture 1.2 of Gishboliner, Huang and Liu.
+A new Lean module proves [that the homomorphism threshold of K(1,2,3) is at least 15/44](results/homomorphism-threshold-k123/FORMALIZATION.md). This refutes Conjecture 1.2 of Gishboliner, Huang and Liu.
 
 ## 28 December 2026 — Lean proof on primitives of univalent functions
 
