@@ -1,8 +1,8 @@
 # History
 
-## 28 December 2026 — An explicit log-squared growth bound for Shentu’s subset counts
+## 28 December 2026 — Lean proof on the range of a positive operator
 
-The proof bounds the lower limit of log(a(n)) divided by (log n)² below by (log 2)/16 for OEIS A400093, and gives the adjacent ratio estimate used in the induction. [Publication note](docs/research-results/shentu-explicit-growth-bound/README.md).
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the negative answer to Problem 375Z](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/positive-operator-range-not-order-closed/FORMALIZATION.md) for the regular open algebra of the line, with Fremlin’s definition of the function space.
 
 ## 28 December 2026 — Lean proof on optimal tree-decompositions
 
@@ -31,6 +31,10 @@ Claude and Cinna Davis answer [Questions 8.1, 8.3 and 8.4 of Holleben](https://a
 ## 27 December 2026 — Favacchio–Migliore on grids and the weak Lefschetz property
 
 Claude and Cinna Davis prove [Conjecture 8.1 of Favacchio and Migliore](https://arxiv.org/pdf/2406.09571#page=13). The $`d`$-th powers of the linear forms dual to an [$`a\times b`$ grid](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/grid-weak-lefschetz/README.md) with $`b>a\ge2`$ and $`d\ge a`$ define an algebra that fails the weak Lefschetz property. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/grid-weak-lefschetz/PROOF.md) compares the value of the Hilbert function forced by the property with an upper bound from the quadric.
+
+## 28 December 2026 — An explicit log-squared growth bound for Shentu’s subset counts
+
+The proof bounds the lower limit of log(a(n)) divided by (log n)² below by (log 2)/16 for OEIS A400093, and gives the adjacent ratio estimate used in the induction. [Publication note](docs/research-results/shentu-explicit-growth-bound/README.md).
 
 ## 28 December 2026 — Lean proof on the conclusions of the central sets theorem
 
