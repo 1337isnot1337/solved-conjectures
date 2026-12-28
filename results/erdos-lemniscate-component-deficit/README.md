@@ -47,13 +47,13 @@ The weaker loss $`o(n)`$ for compact sets of capacity one follows from Jaime Nis
 
 ## Proof and review
 
-OpenAI Codex developed the arguments and wrote the manuscript. Separate OpenAI Codex readings examined the mathematical inputs and earlier sources. This is a written proof without a formal proof or external referee report here.
+OpenAI Codex developed the arguments and wrote the manuscript. Separate OpenAI Codex readings examined the mathematical inputs and earlier sources. There is no external referee report.
 
 - Two ovals and the general obstruction, Theorems 1–2 · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-lemniscate-component-deficit/PROOF.md>
 - The estimate in every degree, Theorem 3 · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-lemniscate-component-deficit/ARITHMETIC.md>
 - Source comparison and checks · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-lemniscate-component-deficit/REVIEW.md>
 
-**Lean status:** none. The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-lemniscate-component-deficit) is a statement with a proof placeholder. The result has a written proof only.
+**Lean status:** partial. Lean proves both bounds for the closed lemniscate on the two specified ovals in odd degrees. The general estimate for all degrees and the open lemniscate remain outside the proof. [Proof and scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-lemniscate-component-deficit/README.md#external-lean-proof-of-the-mission-goal)
 
 <details>
 <summary>Citation</summary>
@@ -63,3 +63,7 @@ If you use the component bounds, please cite OpenAI Codex and Cinna Davis, *The 
 If you use the estimate in every degree, please cite OpenAI Codex and Cinna Davis, *Harmonic measure and the component deficit in every degree* (2026), Theorem 3, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-lemniscate-component-deficit/ARITHMETIC.md>, and <https://itsdavis.com/>.
 
 </details>
+
+## External Lean proof of the mission goal
+
+[The loss of lemniscate components in each degree](../../integrations/prove2me/missions/erdos-lemniscate-component-deficit/goal.lean) · [Lean proof](../../integrations/mission-proofs/odd_degree_component_bounds.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. This proves that $`T_0`$ is compact with transfinite diameter one, and the displayed bounds for odd $`n`$ with the sublevel $`|P|\le1`$. For an absolute $`C>0`$ and every odd $`n`$, each monic $`P`$ of degree $`n`$ with all zeros in $`T_0`$, repetitions allowed, has at most $`n+1-\sqrt n/100`$ closed components. Some such $`P`$ with distinct zeros has at least $`n-C\sqrt n`$. The sublevel $`|P|\lt1`$, even degrees, the component with at least $`\sqrt n/100`$ zeros, and Theorems 2 and 3 are not part of the statement. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).
