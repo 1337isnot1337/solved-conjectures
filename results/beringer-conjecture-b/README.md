@@ -29,4 +29,6 @@ Zeng’s Question (1) asks whether every countable digraph without directed cycl
 - [Program](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/beringer-conjecture-b/check_reduction.py) that compares kernels with solutions of the reduced system (step 2) on 4,000 random finite cases. It does not test step 3.
 - [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/beringer-conjecture-b/REVIEW.md)
 
-**Lean status.** Not formalized. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3497).
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3695) with Claude Opus 5.6.
+
+**Lean status:** full. The counterexample and Zeng’s theorem are [proved in Lean](FORMALIZATION.md). See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3497).

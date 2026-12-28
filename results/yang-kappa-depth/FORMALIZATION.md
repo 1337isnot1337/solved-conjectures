@@ -1,5 +1,7 @@
 # Lean formalization of the counterexample to Yang’s depth conjecture
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3708) with Claude Opus 5.6.
+
 The main module is [YangKappaDepth.lean](../../lean/Conjectures/YangKappaDepth.lean). It proves the results of [the proof](PROOF.md) and of [the supplement on the printed recurrence](LITERAL.md) in full, without assuming any published theorem. The target is [Conjecture 5.1 of Yang (2015)](https://files.sciengine.com/pdfs/1674-7216/3NvsX74oSKhDF8fQo.pdf#page=20).
 
 ## Definitions

@@ -16,4 +16,6 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 
 The result disproves the joint assertion. The $`\kappa_1`$ and $`\kappa_{21}`$ cases and the exact extrema are outside its scope. The example belongs to a relaxation of the sum-free problem. The [sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/yang-kappa-depth/AUDIT.md) explain the distinction and record the independent written reviews.
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3708) with Claude Opus 5.6.
+
 **Lean status:** full. The counterexample and the separate argument on the printed equation are [proved in Lean](FORMALIZATION.md).
