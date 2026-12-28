@@ -1,10 +1,12 @@
 # Bermond–Thomassen conjecture
 
-**Status:** Partial result on an open problem.
+**Related work.** [Ai and Yi](https://arxiv.org/abs/2612.36586) report the full $`2k-1`$ threshold for $`k\ge10^{9000}`$. Their result allows long cycles. This project controls cycle lengths near minimum order.
+
+**Status:** Partial result.
 
 **Lean status:** partial. [`BermondThomassenDigons.lean`](../../lean/Conjectures/BermondThomassenDigons.lean) proves the [main theorem](PROOF.md), its sharpness construction and the triangle-rescue range with no hypotheses and only the standard axioms. The companion notes are not formalized. See the [formalization scope](FORMALIZATION.md).
 
-The exact minimum out-degree threshold gives a sharp digon-only conclusion when the order is near its minimum. A larger order range still gives the desired cycle packing using at most one directed triangle. The unrestricted conjecture remains open.
+The exact minimum out-degree threshold gives a sharp digon-only conclusion when the order is near its minimum. A larger order range still gives the desired cycle packing using at most one directed triangle.
 
 - [Proof](PROOF.md)
 - [Exact degree–order digon threshold](DIGON-DEGREE-ORDER.md)

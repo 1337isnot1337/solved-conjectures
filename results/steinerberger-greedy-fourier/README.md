@@ -1,5 +1,7 @@
 # Steinerberger’s greedy-energy Fourier conjecture
 
+**Related work.** [Antoine Lavault](https://hexagonmath.org/2612.04727v1) gives the same sharp limsup $`1/(6\log 2)`$ for every singleton start and tie-breaking rule. That paper is dated 20 December. The argument here dates to 24 November.
+
 **Disproved.** The original logarithmic Fourier bound fails for an actual infinite sequence satisfying the greedy rule. The existing written proof also gives exact dyadic Fourier magnitudes for every singleton initialization and tie-breaking rule, with a sharp logarithm-squared limsup constant.
 
 **Lean verification: complete for the original conjecture.** The four Lean modules construct the classical base-two van der Corput sequence, prove its greedy admissibility at every index, and show that its actual truncated weighted absolute Fourier sum exceeds every constant multiple of the logarithm arbitrarily far out. The sharp constant and the all-initialization and all-tie-breaking supplements are not in these modules. An [external Lean proof](#external-lean-proof-of-a-mission-statement) of the exact Fourier magnitude at every positive frequency, for every first point and tie-breaking rule, is recorded separately; it does not give the sharp constant.

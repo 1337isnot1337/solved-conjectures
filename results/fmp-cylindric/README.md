@@ -1,5 +1,7 @@
 # Ferroni–Morales–Panova’s cylindric Ehrhart-positivity conjecture
 
+**Related work.** [Tomás Correia](https://www.tomdco.com/research/width2-shifted-cylindric-order-positivity) also distinguishes the relaxed seam condition from the standard periodic one. The counterexamples here concern the relaxed condition. Positivity for the standard condition is a separate conclusion.
+
 **Scope-dependent resolution.** Refutes the relaxed-seam, unpinned reading of Conjecture 7.9 and proves positivity for standard periodic partition boundaries.
 
 - [Complete proof](PROOF.md)

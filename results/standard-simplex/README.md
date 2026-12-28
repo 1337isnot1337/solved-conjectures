@@ -1,6 +1,8 @@
 # Local stability of the Gaussian tetrahedron
 
-**Status:** Partial result on an open problem.
+**Outside results.** [ZeHua Lu](https://arxiv.org/abs/2612.31389) reports counterexamples to both Standard Simplex and Plurality Is Stablest for every fixed positive correlation below one and sufficiently many labels. This does not address the local four-label stability result here.
+
+**Status:** Earlier partial result.
 
 **Lean status:** none.
 
@@ -26,8 +28,7 @@ rule chosen from the coefficients.
 
 This advances the positive Gaussian formulation of
 [Plurality Is Stablest, ProofAtlas 402](https://www.proofatlas.ai/open-problems/#problem-top500-omission-w050054-plurality-is-stablest-balanced-positive-correlation-clause).
-The global inequality for four labels and the unrestricted discrete
-conjecture remain open here. The interface argument also gives a test
+The local result leaves global optimality for four labels undecided. The interface argument also gives a test
 for second-order instability for every label count. It leaves a scalar
 comparison and, from five labels onward, a separate symmetry class.
 

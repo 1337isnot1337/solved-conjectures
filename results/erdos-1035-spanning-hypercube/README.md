@@ -1,5 +1,7 @@
 # Erdős’s spanning hypercube problem
 
+**Related work.** [Kang, Kim and Zhang](https://arxiv.org/pdf/2612.33206#page=2) give a packing theorem for graphs of bounded fractional chromatic number. Applied to the $`d`$-cube and the complement of the host, its degree-product condition allows a missing fraction on the scale of $`(\log d)/d`$. Erdős 1035 asks for a **fixed** positive fraction independent of $`d`$.
+
 **Positive answer to [Erdős 1035](https://www.erdosproblems.com/1035).** There is a constant $`c>0`$, independent of $`d`$, such that every graph on exactly $`2^d`$ vertices with minimum degree greater than $`(1-c)2^d`$ contains a spanning $`d`$-dimensional cube.
 
 **Lean status:** full. [`spanning_hypercube`](../../lean/Conjectures/SpanningCubeMain.lean) proves the theorem in every dimension, with only the standard axioms and no assumed theorem. It follows the argument in [Howe, Huffman, Kohlmeyer and Kruer’s paper](https://github.com/Ghuffy1/erdos-1035/blob/a02763479f438d594f013702d746c251490cf29b/paper/Spanning_Hypercubes.pdf), not the written proof here. [Scope, credit and modules](FORMALIZATION.md)

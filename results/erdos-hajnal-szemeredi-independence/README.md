@@ -1,5 +1,7 @@
 # Erdős–Hajnal–Szemerédi independence-ratio problem
 
+**Related work.** Two restrictions in [Erdős 75](https://www.erdosproblems.com/75) matter. The [earlier near-linear guarantee](https://doi.org/10.4064/fm226-2-6) allows the fraction to tend to zero. The [construction in Appendix A](https://arxiv.org/pdf/2601.22401v3#page=37) allows [more vertices](https://arxiv.org/pdf/2601.22401v3#page=39). The independence claim here concerns a fixed positive fraction on a graph of order $`\aleph_1`$. The shared Lean proof covers the CH construction.
+
 **Lean status:** partial. The [continuum tree graph and its consequence under CH](FORMALIZATION.md) are proved in Lean with the standard axioms, with CH as an explicit hypothesis; the forcing direction is not formalized.
 
 The [1982 question, Problem 2 on page 120](https://users.renyi.hu/~p_erdos/1982-11.pdf#page=4) asks for a graph of order and chromatic number $\aleph_1$ with a uniform positive independence fraction on all finite vertex sets.

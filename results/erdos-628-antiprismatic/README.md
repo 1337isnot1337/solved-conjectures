@@ -1,5 +1,7 @@
 # Erdős–Lovász Tihany splits in claw-free graphs
 
+**Related work.** Adrián Vázquez Velasco’s Kiwi S1284 gives every split for claw-free graphs with no induced four-cycle. The theorem here allows induced four-cycles. See the [archived source identifiers](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/catalogue-review-20261228.md#kiwi-sources).
+
 OpenAI Codex and Cinna Davis · 26 December 2026
 
 **Theorem.** Let $`G`$ be a finite simple claw-free graph with $`k=\chi(G)>\omega(G)`$.

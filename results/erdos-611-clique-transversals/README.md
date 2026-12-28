@@ -1,5 +1,7 @@
 # Bollobás–Erdős–Tuza conjecture and Erdős #611
 
+**Related work.** [21ybv](https://zenodo.org/records/24820859) obtained a lower bound of order $`n/\log n`$ and [Demin](https://zenodo.org/records/25068865) obtained a deterministic near-linear bound. Those estimates did not force a fixed fraction of the vertices. The linear lower bound here does, for each fixed $`0<c<1`$.
+
 **Lean status:** full. For every fixed c strictly between zero and one some graphs require a linear number of vertices to meet their maximal cliques even when each such clique has size at least c times the graph order. The construction works for every sufficiently large order. The threshold has linear order, with its leading constant open. The earlier bounds for special graph classes remain separate. [Lean source](../../lean/Conjectures/Erdos611AllCliques.lean) · [Scope, credit and checks](../../docs/verification/shared-lean-20261218.md#erdos611allcliques)
 
 **Both questions of [Erdős #611](https://www.erdosproblems.com/611).** In a graph $`G`$ let $`q(G)`$ be the smallest size of a maximal clique and $`T(G)`$ the fewest vertices meeting every maximal clique. Here maximality is by inclusion. For every fixed $`0<c<1`$ the following hold.

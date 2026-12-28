@@ -1,5 +1,7 @@
 # Erdős similarity for two summands with one unrestricted
 
+**Related work.** [David Ganz](https://hexagonmath.org/pdf/2612.05234v1#page=4) credits the restricted two-summand construction here and removes the spacing restriction. His theorem allows independent dilations of the two summands. The question about an arbitrary single infinite set is separate.
+
 [Written proof](SUMSETS.md) · [Source and proof audit](AUDIT.md) · [Exact checks](check_sumsets.py) · [Issue 532](https://github.com/1337isnot1337/solved-conjectures/issues/532)
 
 **Partial result on [ProofAtlas rank 500](https://www.proofatlas.ai/open-problems/#problem-erd-s-similarity-conjecture), 14 December 2026.** For any infinite set $`Y\subset\mathbb R`$, there is a compact set of arbitrarily near-full measure in $`[0,1]`$ that avoids all nonconstant affine images of
@@ -26,6 +28,6 @@ The key is to sample frequencies by adding integer multiples of the reciprocal o
 
 [Mora Cuellar, Iosevich, Kulkarni, Rojas Aravena and Yavicoli, Theorem 2](https://arxiv.org/pdf/2607.03584v2) allow an arbitrary infinite summand when the other contains a lacunary sequence of at most exponential decay. The theorem above allows much faster decay and finite configurations at changing scales. The [comparison](AUDIT.md) also treats their two counting criteria.
 
-The [original conjecture](https://users.renyi.hu/~p_erdos/1974-27.pdf#page=8) concerns every infinite set. The two-summand question for arbitrary $`X,Y`$ and the original conjecture remain open here. Avoiding a sumset gives no avoidance conclusion for a summand by itself. In particular we do not settle the reciprocal factorial sequence alone. Written argument with author checks only. No independent review.
+The [original conjecture](https://users.renyi.hu/~p_erdos/1974-27.pdf#page=8) concerns every infinite set. The construction here requires a spacing hypothesis on one summand. Avoiding a sumset gives no avoidance conclusion for a summand by itself. In particular we do not settle the reciprocal factorial sequence alone. Written argument with author checks only. No independent review.
 
 **Lean status:** full. [`Erdos120Sumsets.lean`](../../lean/Conjectures/Erdos120Sumsets.lean) proves the general theorem and both examples above, with only the standard axioms and no assumed theorem. The similarity problem itself remains open. See the [formalization scope](FORMALIZATION.md).

@@ -12,6 +12,10 @@ New Lean modules prove [the criterion for equations that are solvable in every J
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize the [answers to Questions 8.1, 8.3 and 8.4 of Holleben](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/holleben-skeleton-questions/FORMALIZATION.md) on skeleta of simplicial complexes.
 
+## 28 December 2026 — Catalogue credit and status review
+
+The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/catalogue-review-20261228.md) distinguishes Batista’s original congruence from uniqueness of the maximizing triple, documents the overlap on the Tutte limit and updates the status of partial results when outside authors have claimed a general answer. The Tutte entry moves from 28 to 31 and uniqueness in Batista’s problem from 619 to 623. The two circular-index entries now distinguish a single deletion from multiple deletions. All ranked results retain their Lean coverage.
+
 ## 28 December 2026 — Earlier work on Erdős 66, 104 and 158
 
 Epoch AI had already answered the existence question in 66 and the unrestricted question in 104. We moved 66 from fifth to twentieth for its prescribed limits with eventual one-sided bounds. The curve restrictions in 104 give explicit power bounds. In 158, Plasma AI had already obtained the counting exponent. Our construction reduces the loss at that exponent. The [comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/priority-20261228.md) gives the dates, statements and proof sources.

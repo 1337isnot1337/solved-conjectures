@@ -1,13 +1,15 @@
 # Off-diagonal Ramsey numbers for fixed clique size
 
-**Partial result on an open question.** The Ramsey number $r(s,t)$ is the smallest number of vertices forcing either a clique of size $s$ or an independent set of size $t$. For every fixed integer $s\ge4$ and all sufficiently large $t$ we obtain
+**Related work.** [Kaizhe Chen](https://arxiv.org/pdf/2612.25670#page=2) cites the bound here and removes the iterated logarithm for $`s=4`$, giving $`r(4,t)=\Theta(t^3/(\log t)^2)`$. The bound here treats every fixed $`s\ge4`$. The same improvement for every larger clique size does not follow from the four-clique result.
+
+**Partial result.** The Ramsey number $r(s,t)$ is the smallest number of vertices forcing either a clique of size $s$ or an independent set of size $t$. For every fixed integer $s\ge4$ and all sufficiently large $t$ we obtain
 
 ```math
  r(s,t)\ge c_s\frac{t^{s-1}}{(\log t)^{s-2}(\log\log t)^{s-2}},
  \qquad c_s>0 .
 ```
 
-For example, the four-clique denominator is $(\log t)^2(\log\log t)^2$. The upper bound of Ajtai, Komlós and Szemerédi has denominator $(\log t)^2$ in this case. Removing the full factor $(\log\log t)^{s-2}$ for each fixed $s$ remains [open here](https://github.com/1337isnot1337/solved-conjectures/issues/1531).
+For example, the four-clique denominator is $(\log t)^2(\log\log t)^2$. The upper bound of Ajtai, Komlós and Szemerédi has denominator $(\log t)^2$ in this case. Removing the full factor $(\log\log t)^{s-2}$ for all larger fixed $s$ is a [separate question](https://github.com/1337isnot1337/solved-conjectures/issues/1531).
 
 ## Why the rate matters
 
@@ -31,6 +33,6 @@ A random list of independent uniform flags attains this order with high probabil
 * [Ordered pairs](ordered.md) explains why a single projection can be used for many pairs of sets. In smaller dimensions a [smoothed score](short-rows.md) estimates which hyperplanes would be missed in a longer sample. Consecutive tests in opposite orders share the cost of narrowing the domains.
 * [Full sparse-pair estimate](sparse-pairs.md) treats the exceptional sizes. It uses OpenAI's geometric arguments with a change to the high moment. [Sources](sources.md) gives the prior bounds, precise imports and bounded priority search.
 
-**Verification.** The [self-review and reproducible checks](review.md) cover the proof and the scope of three diagnostic scripts. There is no Lean formalization or independent mathematical review of the new bounds. The constant-factor question remains open.
+**Verification.** The [self-review and reproducible checks](review.md) cover the proof and the scope of three diagnostic scripts. There is no Lean formalization or independent mathematical review of the new bounds.
 
 [Research derivation](https://github.com/1337isnot1337/solved-conjectures/blob/306b6f3f4a6139c18d64dd8448257888cc7bc709/research/off-diagonal-ramsey-order/flag-streams.md) · [Smoothing checks](check_smoothing.py) · [Projection checks](check_projection.py) · [Flag checks](check_flags.py)

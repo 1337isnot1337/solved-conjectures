@@ -1,5 +1,7 @@
 # Realizable limit shapes in planar first-passage percolation
 
+**Related work.** [Zhang and Yang](https://hexagonmath.org/pdf/2612.05026v1#page=2) credit this project’s countable support-value criterion. Their subsequent paper describes the planar shapes using boundary normals.
+
 Which compact convex sets can arise when all edges of the square lattice have independent times with the same law? This is the planar case of [Auffinger, Damron and Hanson, (2.12)](https://arxiv.org/pdf/1511.03262v2#page=21), as specified in [ProofAtlas entry 306](https://www.proofatlas.ai/open-problems/#problem-which-compact-convex-sets-are-realizable-as-limit-shapes-in-two-dimensional-first-passage-percolation). Times are nonnegative and finite. The atom at zero must be smaller than one half and the minimum of four independent times must have finite second moment.
 
 **Answer by support inequalities.** Measure the farthest extent of the proposed body in finitely many integer directions at a time. The [theorem and construction](PROOF.md) give finite unions of closed rational boxes for these measurements, computed from two integers alone. A nonempty compact convex body occurs exactly when there is one fixed class index for which it passes every precision level. No law has to be supplied with the body. For each fixed class, every excluded body fails some finite test.
