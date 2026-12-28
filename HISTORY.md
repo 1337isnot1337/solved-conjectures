@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on the disc algebra and homeomorphisms
+
+New Lean modules disprove [Shapiro’s conjecture in Problem 8.12](results/disc-algebra-homeomorphisms/FORMALIZATION.md) of Hayman and Lingham. One direction of the characterisation assumes Stoïlow’s factorisation theorem.
+
 ## 28 December 2026 — Lean proof on thin partitions for permutation groups
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [both implications behind the answer to Problem 6.7 of Banakh and Protasov](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/thin-partitions-on-omega/FORMALIZATION.md). The consistency results needed to deduce independence from ZFC remain outside the formalization.

@@ -19060,7 +19060,18 @@ run_cmd do
     `ThinPartitionsOnOmega.exists_group_of_ch,
     `ThinPartitionsOnOmega.leastBad_le_reaping,
     `ThinPartitionsOnOmega.not_martin_leastBad,
-    `ThinPartitionsOnOmega.exists_edgeColouring]
+    `ThinPartitionsOnOmega.exists_edgeColouring,
+    `DiscAlgebraHomeomorphisms.theorem_one,
+    `DiscAlgebraHomeomorphisms.shapiro_conjecture_false,
+    `DiscAlgebraHomeomorphisms.not_shapiro_conjecture,
+    `DiscAlgebraHomeomorphisms.theorem_two_necessity,
+    `DiscAlgebraHomeomorphisms.theorem_two,
+    `DiscAlgebraHomeomorphisms.mem_of_factorisation,
+    `DiscAlgebraHomeomorphisms.const_mem,
+    `DiscAlgebraHomeomorphisms.exists_extension_notMem,
+    `DiscAlgebraHomeomorphisms.rudin_carleson,
+    `DiscAlgebraHomeomorphisms.fatou,
+    `DiscAlgebraHomeomorphisms.eq_zero_of_radial_zero]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

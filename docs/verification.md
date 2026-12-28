@@ -5696,6 +5696,10 @@ The Lean module [`KrooNonsymmetricBodies.lean`](https://github.com/1337isnot1337
 
 The Lean module [`ThinPartitionsOnOmega.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/ThinPartitionsOnOmega.lean) proves that Martin’s axiom excludes the group in Problem 6.7 of Banakh and Protasov, and that the continuum hypothesis gives one. The consistency of these hypotheses is not formalized. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/thin-partitions-on-omega/FORMALIZATION.md).
 
+## Shapiro’s question on the disc algebra and homeomorphisms of the circle
+
+The Lean module [`DiscAlgebraHomeomorphisms.lean`](../lean/Conjectures/DiscAlgebraHomeomorphisms.lean) disproves Shapiro’s conjecture in Problem 8.12. The sufficiency half of the characterisation assumes Stoïlow’s published factorisation theorem. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/disc-algebra-homeomorphisms/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

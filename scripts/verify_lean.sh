@@ -10835,6 +10835,20 @@ modules=(
   Conjectures.ThinPartitionsOnOmega.Martin
   Conjectures.ThinPartitionsOnOmega.Thin
   Conjectures.ThinPartitionsOnOmega
+  Conjectures.DiscAlgebraHomeomorphisms.Agreement
+  Conjectures.DiscAlgebraHomeomorphisms.ArcConstant
+  Conjectures.DiscAlgebraHomeomorphisms.Basic
+  Conjectures.DiscAlgebraHomeomorphisms.LocalWinding
+  Conjectures.DiscAlgebraHomeomorphisms.Peak
+  Conjectures.DiscAlgebraHomeomorphisms.RadialLimits
+  Conjectures.DiscAlgebraHomeomorphisms.RadialMap
+  Conjectures.DiscAlgebraHomeomorphisms.RudinCarleson
+  Conjectures.DiscAlgebraHomeomorphisms.Shapiro
+  Conjectures.DiscAlgebraHomeomorphisms.Sufficiency
+  Conjectures.DiscAlgebraHomeomorphisms.Sweep
+  Conjectures.DiscAlgebraHomeomorphisms.Uniqueness
+  Conjectures.DiscAlgebraHomeomorphisms.Winding
+  Conjectures.DiscAlgebraHomeomorphisms
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
