@@ -5743,3 +5743,14 @@ python3 -O analyst/certify_G3_D_full_iv.py --part all --workers 4
 ```
 
 For the optional floating-point comparison, run `python3 -O results/bardakov-kozlovskaya-even-coefficients/analyst/verify_G3_empirical_corners.py` from the repository root.
+
+## Root and interlacing bounds for ordinary set partitions
+
+Read the [proof and review](../docs/research-results/set-partition-root-ranges/README.md). From the repository root
+
+```sh
+mkdir -p docs/research-results/set-partition-root-ranges/results
+python3 -I -B docs/research-results/set-partition-root-ranges/verify_quadratic.py
+python3 -B docs/research-results/set-partition-root-ranges/verify_cubic.py
+python3 -B docs/research-results/set-partition-root-ranges/verify_interlacing_strip.py
+```
