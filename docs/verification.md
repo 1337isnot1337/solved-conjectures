@@ -56,6 +56,22 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/large-coarse-structures/PROOF.md) is written and uses only standard facts on the distributivity number. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/large-coarse-structures/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
 
+## Dense systems of curves on surfaces
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/dense-curve-systems/PROOF.md) encodes a random curve of the family by its crossings with a triangulation that has few vertices. The [written checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/dense-curve-systems/REVIEW.md) record the digests that were read and light numerical checks of constants. The computation is not a step of the proof. It has no Lean verification.
+
+## The constant for polynomial curve systems
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polynomial-curve-systems/PROOF.md) uses the two estimates from the record on sparse curve systems, which are named with their exact statements. The [written checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polynomial-curve-systems/REVIEW.md) record the digest that was read and what was not checked again. There is no computation and no Lean verification.
+
+## Hendrey–Wood on the size of H in planar product structure
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/product-structure-size-of-h/PROOF.md) is written and self-contained. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/product-structure-size-of-h/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
+
+## Bastide and coauthors on faithful universal graphs without a complete minor
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/faithful-universal-graphs/PROOF.md) is written. It cites the extremal function for complete minors and a separator theorem. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/faithful-universal-graphs/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
+
 ## Pommerenke’s questions on the discriminants of compact plane sets
 
 The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/discriminants-and-capacity/PROOF.md) covers all compact sets in the first part and all connected compact sets in the second part. It uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/discriminants-and-capacity/REVIEW.md) gives the reviewed version, a numerical check and the search for earlier work.
@@ -256,6 +272,14 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/small-class-universal/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/small-class-universal/REVIEW.md) gives the reviewed versions, the points checked and the limits of the search for earlier work.
 
+## Li–Liao–Ruan on weakly disjoint operators
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/weakly-disjoint-operators/PROOF.md) is written and uses no computation. It cites Ansari’s theorem on powers of hypercyclic operators and a criterion for weak mixing. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/weakly-disjoint-operators/REVIEW.md) gives the reviewed version and the points checked, and the [sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/weakly-disjoint-operators/SOURCES.md) describe the search for earlier work.
+
+## Li–Liao on mixing perturbations of the identity by weighted shifts
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mixing-shift-perturbations/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mixing-shift-perturbations/REVIEW.md) gives the reviewed version and the points checked, and the [sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mixing-shift-perturbations/SOURCES.md) describe the search for earlier work.
+
 ## Gutev’s question on weak selections
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/weak-selections-metrizable/PROOF.md) is written and uses no computation, so there is no checker. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/weak-selections-metrizable/REVIEW.md) gives the reviewed version, the points checked, the theorems used without checking and the search for earlier work.
@@ -281,6 +305,10 @@ For words of length three, `verify.py cnf s135.cnf` writes the finite system. Re
 ## The order of growth of Pach’s selection constant
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pach-selection-constant/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pach-selection-constant/REVIEW.md) gives the reviewed versions, the points checked and the search for earlier work.
+
+## Bukh–Nivasch on the depth of flats in the stretched grid
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stretched-grid-flats/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stretched-grid-flats/REVIEW.md) gives the reviewed versions, the points checked and the search for earlier work.
 
 ## Bukh–Matoušek–Nivasch on flats of codimension two that stab many triangles
 
@@ -413,7 +441,7 @@ It tests the shattering criterion and the lower bound on every maximal intersect
 
 ## Rank of symmetric tournament matrices
 
-The [distinct-label proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-rank/PROOF.md) and its two extensions are written. See the [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-rank/REVIEW.md) for a hand check of the cancellation and a parameter choice giving rank below $`0.42n`$. The following examples use Python 3 with NumPy 2.2.6 for the first script. Run them from the repository root.
+The [distinct-label proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-rank/PROOF.md) and its two extensions are written. The [Lean proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-rank/FORMALIZATION.md) covers the first, and the lower bound for few values. See the [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-rank/REVIEW.md) for a hand check of the cancellation and a parameter choice giving rank below $`0.42n`$. The following examples use Python 3 with NumPy 2.2.6 for the first script. Run them from the repository root.
 
 ```sh
 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python3 -I -B results/tournament-rank/check_few_values.py
@@ -638,6 +666,18 @@ Read the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/r
 
 Read the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-elementary-group-without-simple-sections/PROOF.md). It uses no computation, so there is no program to run. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-elementary-group-without-simple-sections/AUDIT.md) lists the results it takes from the literature and the independent readings.
 
+## Caprace and Monod on closed groups of inner automorphisms
+
+Read the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/inner-automorphisms-not-closed/PROOF.md). It uses no computation, so there is no program to run. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/inner-automorphisms-not-closed/AUDIT.md) lists the results it takes from the literature and the independent readings.
+
+## Barnea, Ershov and Weigel on infinite sticky subgroups
+
+Read the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/sticky-subgroups-not-open/PROOF.md). It uses no computation, so there is no program to run. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/sticky-subgroups-not-open/AUDIT.md) lists the results it takes from the literature and the independent readings.
+
+## Reid on primitive groups with finite suborbits
+
+Read the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/primitive-group-not-well-founded/PROOF.md). It uses no computation, so there is no program to run. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/primitive-group-not-well-founded/AUDIT.md) lists the results it takes from the literature and the independent readings.
+
 ## Caprace and Monod on dense normal subgroups of just infinite groups
 
 Read the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/just-infinite-dense-normal-subgroup/PROOF.md). It uses no computation, so there is no program to run. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/just-infinite-dense-normal-subgroup/AUDIT.md) lists the results it takes from the literature and the independent readings.
@@ -697,6 +737,14 @@ Run `python3 -I -B results/grid-weak-lefschetz/check.py` from the repository roo
 ## Holleben’s questions on skeleta of simplicial complexes
 
 Run `python3 -I -B results/holleben-skeleton-questions/check.py 12 1` from the repository root. It takes about 30 seconds. The [program](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/holleben-skeleton-questions/check.py) tests the theorems of the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/holleben-skeleton-questions/PROOF.md) on random graphs and quasi-forests and computes the first symbolic defects of the sphere. The arguments are the time in seconds for each random part and the seed. With `--control` it tests a false statement and must exit with status 1. The proof does not depend on it. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/holleben-skeleton-questions/AUDIT.md) lists the independent readings.
+
+## Yu’s question on generic initial ideals of submaximal minors
+
+Run `python3 -I -B results/submaximal-minors-gin/check.py` from the repository root. It takes about seven seconds. The [program](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/submaximal-minors-gin/check.py) checks the specialization in the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/submaximal-minors-gin/PROOF.md) for matrices with up to seven rows and both Lefschetz properties for five small cases with random linear forms. With `--control` it tests a wrong exponent and must exit with status 1. The proof does not depend on it. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/submaximal-minors-gin/AUDIT.md) lists the independent readings.
+
+## Holleben’s question on unexpected systems of parameters
+
+Run `python3 -I -B results/unexpected-parameters-acyclic/check.py` from the repository root. It takes about 35 seconds. The [program](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unexpected-parameters-acyclic/check.py) tests the definition for the small examples of the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unexpected-parameters-acyclic/PROOF.md) by linear algebra, all trees with at most five vertices, and the count of chains for barycentric subdivisions. With `--control` it tests a complex that violates the definition and must exit with status 1. The proof does not depend on it. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unexpected-parameters-acyclic/AUDIT.md) lists the independent readings.
 
 ## Migliore–Nagel–Zanello on unimodal pure O-sequences
 
@@ -4627,6 +4675,8 @@ The Lean module [`BapatGurvitsStability.lean`](../lean/Conjectures/BapatGurvitsS
 
 ## Searles’ Fibonacci conjecture
 
+For the [even-dimensional construction](../results/searles-counterexample/EVEN.md), run `python3 -I -B results/searles-counterexample/verify_even.py`. It checks unit-gap counts through 18 atoms and the constructed walls and flipped orders through 12.
+
 Read the [proof](../results/searles-counterexample/PROOF.md) and [review](../results/searles-counterexample/PUBLICATION-REVIEW.md). Run `python3 -I -B results/searles-counterexample/verify.py` to check the translated adjacencies and 35 flipped orders. Then run `python3 -I -B results/searles-counterexample/check_walls.py` to check 3280 oriented comparisons at each of the 35 wall points. Both scripts require assertions enabled and use the [same witness table](../results/searles-counterexample/witnesses.csv). The facet theorem is proved in [`SearlesFacets.lean`](../lean/Conjectures/SearlesFacets.lean), part of the `scripts/verify_lean.sh` package gate.
 
 ## Saxton–Yu’s permanent conjecture
@@ -5546,9 +5596,45 @@ The Lean module [`GirthCliqueFreeTargets.lean`](https://github.com/1337isnot1337
 
 The Lean module [`KrooLAlphaSpheres.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/KrooLAlphaSpheres.lean) proves that the uniform limits are exactly the continuous functions that vanish at the points with a zero coordinate, for every real exponent between 0 and 1. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kroo-l-alpha-spheres/FORMALIZATION.md).
 
+## Banakh–Protasov on closeness and metrizability
+
+The Lean module [`ClosenessCoarseStructures.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/ClosenessCoarseStructures.lean) proves the negative answers to Problems 2.11 and 2.14 of Banakh and Protasov, counts the structures with the same close pairs as the usual metric, and settles the question of Protasov on cellular structures. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/closeness-coarse-structures/FORMALIZATION.md).
+
+## Banakh–Protasov on thin subsets of groups of cardinality ℵ₁
+
+The Lean module [`ThinSubsetsAlephOne.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/ThinSubsetsAlephOne.lean) proves that for every n at least 2 some group of cardinality ℵ₁ has an n-thin subset that is not a union of n thin subsets. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/thin-subsets-aleph-one/FORMALIZATION.md).
+
+## Kroó’s question on polytopes that are not convex
+
+The Lean module [`KrooNonconvexPolytopes.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/KrooNonconvexPolytopes.lean) proves that the exceptional zero set of a symmetric star-like polytope need not be the union of its inner facets, and that for a polytope of this kind that is not convex it is not contained in the inner faces of dimension d − 2. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kroo-nonconvex-polytopes/FORMALIZATION.md).
+
+## Murai’s question on deficient values of Hadamard gap series
+
+The Lean module [`HadamardGapDeficiency.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/HadamardGapDeficiency.lean) proves both theorems, with a bound for the proximity functions that depends only on the gap ratio. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hadamard-gap-deficiency/FORMALIZATION.md).
+
+## Żak’s self-embedding conjecture
+
+The Lean module [`ZakSelfEmbedding.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/ZakSelfEmbedding.lean) proves the counterexamples and both classifications, with the finite search done in the Lean kernel. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-self-embedding/FORMALIZATION.md).
+
+## Unique unions in circuit systems of matroids
+
+The Lean module [`CircuitSystemsUniqueUnion.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/CircuitSystemsUniqueUnion.lean) proves Conjectures 7.4 and 7.5 on circuit systems of matroids, the description by a graph, and the negative answer to Question 7.6. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/circuit-systems-unique-union/FORMALIZATION.md).
+
+## Erdős–Freud–Hegyvári’s adjacent gcd prediction
+
+The Lean module [`ErdosAdjacentGcdPermutations.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/ErdosAdjacentGcdPermutations.lean) proves that some permutation of the positive integers has adjacent gcd liminf 125/248, that 13/24 is a universal upper bound, and that the optimal value is attained. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-adjacent-gcd-permutations/FORMALIZATION.md).
+
+## Sublinear rank with distinct labels
+
+The Lean module [`TournamentRank.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/TournamentRank.lean) proves the counterexample with distinct integer labels, the height criterion and the lower bound for few values. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-rank/FORMALIZATION.md).
+
+## Cameron’s question on Parker vectors of generalised wreath products
+
+The Lean module [`ParkerVectorsWreath.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/ParkerVectorsWreath.lean) proves the formula for the Parker vector of a generalised wreath product, and that this vector is the same for all partial orders if and only if the factors have pairwise coprime orders. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/parker-vectors-wreath/FORMALIZATION.md).
+
 ## Bezdek and Khan on the covering index of convex bodies
 
-The Lean module [`CoveringIndexConvexBodies.lean`](../lean/Conjectures/CoveringIndexConvexBodies.lean) proves that the covering index of convex bodies is not upper semicontinuous, that it can decrease under Minkowski sums, and that the ball does not have the largest index in dimension 26 or higher. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/covering-index-convex-bodies/FORMALIZATION.md).
+The Lean module [`CoveringIndexConvexBodies.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/CoveringIndexConvexBodies.lean) proves that the covering index of convex bodies is not upper semicontinuous, that it can decrease under Minkowski sums, and that the ball does not have the largest index in dimension 26 or higher. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/covering-index-convex-bodies/FORMALIZATION.md).
 
 ## The separable derangement limit
 
@@ -5855,3 +5941,55 @@ python3 -O analyst/certify_G3_D_full_iv.py --part all --workers 4
 ```
 
 For the optional floating-point comparison, run `python3 -O results/bardakov-kozlovskaya-even-coefficients/analyst/verify_G3_empirical_corners.py` from the repository root.
+
+## Gao–Gu’s valuation formula fails on the proposed tail
+
+Read the [proof and review](../docs/research-results/gao-gu-tail-obstruction/README.md). From the repository root
+
+```sh
+python3 -I -B docs/research-results/gao-gu-tail-obstruction/verify_tail.py
+```
+
+## The sharp onset of Morse-link periodicity
+
+Read the [proof and review](../docs/research-results/morse-link-period-onset/README.md). From the repository root
+
+```sh
+python3 -B docs/research-results/morse-link-period-onset/verify_periods.py
+```
+
+## An explicit log-squared growth bound for Shentu’s subset counts
+
+Read the [proof and review](../docs/research-results/shentu-explicit-growth-bound/README.md). From the repository root
+
+```sh
+python3 -I -B docs/research-results/shentu-explicit-growth-bound/verify_seed.py
+```
+
+## Root and interlacing bounds for ordinary set partitions
+
+Read the [proof and review](../docs/research-results/set-partition-root-ranges/README.md). From the repository root
+
+```sh
+mkdir -p docs/research-results/set-partition-root-ranges/results
+python3 -B docs/research-results/set-partition-root-ranges/verify_quadratic.py
+python3 -B docs/research-results/set-partition-root-ranges/verify_cubic.py
+python3 -B docs/research-results/set-partition-root-ranges/verify_interlacing_strip.py
+```
+
+## Real-rooted parking excedances at half density
+
+Read the [proof and review](../docs/research-results/parking-half-density/README.md). From the repository root
+
+```sh
+python3 -I -B docs/research-results/parking-half-density/verify_half_density.py
+```
+
+## A consecutive-width skew Schur interlacing counterexample
+
+Read the [proof and review](../docs/research-results/skew-schur-width-interlacing/README.md). From the repository root
+
+```sh
+python3 -B docs/research-results/skew-schur-width-interlacing/verify_width_interlacing_obstruction.py
+python3 -B docs/research-results/skew-schur-width-interlacing/verify_width_interlacing_roots.py
+```
