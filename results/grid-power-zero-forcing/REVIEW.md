@@ -24,7 +24,7 @@ An OpenAI Codex session that took no part in the work read the whole [proof page
 - One witness for each edge is enough, because the parameter domain is connected and the entries are analytic.
 - The argument covers $`b=1`$, $`k=1`$ and $`k=\ell-1`$.
 
-These are internal mathematical reviews by AI systems. The proof has not been refereed or formalized.
+These are internal mathematical reviews by AI systems. The proof has not been refereed. It was later [formalized in Lean](FORMALIZATION.md).
 
 ## Computer checks
 
