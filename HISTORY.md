@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on Pach’s selection constant
+
+New Lean modules prove [the order of growth of Pach’s selection constant](results/pach-selection-constant/FORMALIZATION.md), with a proof of the known upper bound.
+
 ## 28 December 2026 — Partial Lean proof on digit frequencies and bad approximation
 
 New Lean modules prove [the answer to Bugeaud’s Problem 10.41](results/bugeaud-digit-frequencies/FORMALIZATION.md) without assumptions. The estimates for a specified approximation constant are not formalized.

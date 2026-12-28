@@ -29,7 +29,7 @@ Claude wrote the proof. Three AI sessions that did not take part in the work rea
 
 They then read the changes up to blob `c12c93027de6c0f2af223e35f30431ef21a2aead` at [research commit 83010d3a](https://github.com/1337isnot1337/solved-conjectures/blob/83010d3ac8c49eb9ff554da3d551548e805db3c9/research/pach-selection-constant/PROOF.md). These are two clarifications in Sections 1 and 4 and new versions of Remarks 1 and 3. All three passed them. Both Codex sessions asked for a correct description of the arc weights in Remark 3, and the Claude session asked for sets of distinct points in Remark 1. The published text contains both corrections, links to the sources and no other mathematical change.
 
-This is an internal mathematical review by AI systems. The proof has not been refereed or formalized. The readers did not verify the proofs of the theorems it cites. Theorem 1 uses the theorems of Forster and Gurvits. Corollary 2 also uses the upper estimate of Karasev and coauthors.
+This is an internal mathematical review by AI systems. The proof has not been refereed. A [Lean formalization](FORMALIZATION.md) was added later, and it does not assume the cited theorems. The readers did not verify the proofs of the theorems it cites. Theorem 1 uses the theorems of Forster and Gurvits. Corollary 2 also uses the upper estimate of Karasev and coauthors.
 
 ## Computation
 
