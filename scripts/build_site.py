@@ -405,6 +405,7 @@ STATUS_LABEL_SLUGS = {
     "Bukh–Matoušek–Nivasch on flats of codimension two that stab many triangles": "stabbing-triangles-flats",
     "Berndtsson’s conjecture on zeros close to the reals": "berndtsson-zeros-near-reals",
     "Dvořák and coauthors on nearest-neighbour graphs in products": "nearest-neighbour-product-structure",
+    "Klee–Tricot’s conjecture on flats in convex tilings (“at most” version)": "klee-tricot-flats",
     "Huynh and coauthors on a least graph containing every planar graph": "least-planar-universal",
     "Huynh and coauthors on universal graphs for list colouring": "list-colour-universal",
     "Huynh and coauthors on acyclic colouring and universal graphs for surfaces": "acyclic-genus-universal",
