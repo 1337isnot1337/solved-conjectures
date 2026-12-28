@@ -5514,6 +5514,10 @@ The Lean module [`BeringerConjectureB.lean`](https://github.com/1337isnot1337/so
 
 The Lean module [`TournamentDominationDichromatic.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/TournamentDominationDichromatic.lean) proves that both conjectures are false and that any bound a·χ + b needs a ≥ 3/2. The Lean kernel checks the property of squares modulo 19 and 67 that the two explicit examples need. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-domination-fractional-dichromatic/FORMALIZATION.md).
 
+## Kroó’s logarithmic lower bound for symmetric convex polytopes
+
+The Lean module [`KrooCornerLowerBound.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/KrooCornerLowerBound.lean) proves the lower bound c/log n for every symmetric convex body with a corner, and from it Problems 3 and 4 of Kroó’s survey. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kroo-lower-bound-corners/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

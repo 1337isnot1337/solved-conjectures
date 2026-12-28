@@ -18815,7 +18815,13 @@ run_cmd do
     `TournamentDominationDichromatic.explicit_114,
     `TournamentDominationDichromatic.explicit_670,
     `TournamentDominationDichromatic.exists_cover_eq,
-    `TournamentDominationDichromatic.isMagicSet_iff]
+    `TournamentDominationDichromatic.isMagicSet_iff,
+    `KrooCornerLowerBound.log_lower_bound,
+    `KrooCornerLowerBound.polytope_hasCorner,
+    `KrooCornerLowerBound.kroo_problem_four,
+    `KrooCornerLowerBound.kroo_problem_three,
+    `KrooCornerLowerBound.exists_boundary_point_error,
+    `KrooCornerLowerBound.not_hasCorner_of_dim_one]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
