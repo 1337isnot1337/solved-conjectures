@@ -335,6 +335,10 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-triangles-both-sides/PROOF.md) is written and does not rely on computation. Run `python3 results/tournament-triangles-both-sides/check.py` to verify the eight-vertex example and to test the three parts on random tournaments for about 20 seconds. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-triangles-both-sides/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
 
+## Dallard and coauthors on the independence degeneracy of fractionally tree-α-fragile classes
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-alpha-fragile-independence-degeneracy/PROOF.md) is written and does not rely on computation. Run `python3 results/tree-alpha-fragile-independence-degeneracy/check.py` to test every counting step of the main lemma on 10,000 random graphs. This takes about 15 seconds. The section on map graphs has no program. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-alpha-fragile-independence-degeneracy/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
+
 ## Sivaraman’s question on coloring square-complementary graphs
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/squco-chromatic-number/PROOF.md) is written. It uses no computation for $`q\ge191`$. Run `python3 results/squco-chromatic-number/check.py` to check the explicit sets for the 16 smaller primes. This takes about three seconds. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/squco-chromatic-number/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.

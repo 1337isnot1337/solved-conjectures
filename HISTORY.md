@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Independence degeneracy of fractionally tree-α-fragile classes
+
+Claude and Cinna Davis [prove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-alpha-fragile-independence-degeneracy/README.md) a conjecture of [Dallard, Milanič, Munaro and Yang](https://arxiv.org/abs/2506.12424). If random small parts of the graphs in a class can be deleted so that the rest has bounded tree-independence number, then the class has bounded independence degeneracy. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-alpha-fragile-independence-degeneracy/PROOF.md) puts weights on a tree decomposition and gives an explicit bound. It also shows that map graphs on a fixed surface have bounded clique cover degeneracy, which answers a question from the same paper.
+
 ## 27 December 2026 — Lean disproof of Achour’s saturation conjecture
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Sonnet 5.6 to formalize the [disproof and the classification by maximum degree](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/achour-saturation/FORMALIZATION.md).
