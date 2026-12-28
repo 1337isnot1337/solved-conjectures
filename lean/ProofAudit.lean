@@ -19249,7 +19249,17 @@ run_cmd do
     `SplittingRichSets.question_5_8,
     `SplittingRichSets.question_5_9,
     `SplittingRichSets.pprich_iff_exists_mem,
-    `SplittingRichSets.isDifferenceRing_pnat]
+    `SplittingRichSets.isDifferenceRing_pnat,
+    `CroftRotation.croft_counterexample,
+    `CroftRotation.exists_not_rotationProperty,
+    `CroftRotation.rotationProperty_ballHull,
+    `CroftRotation.ballHull_iff,
+    `CroftRotation.rotationProperty_segment,
+    `CroftRotation.rotationProperty_two_balls,
+    `CroftRotation.rotationProperty_closedBall,
+    `CroftRotation.rotationProperty_ellipsoid,
+    `CroftRotation.exists_rotationProperty,
+    `CroftRotation.RotationProperty.canRotate_of_isCompact]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

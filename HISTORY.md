@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on Croft's rotation question
+
+New Lean modules prove the [answer to Croft's question](results/croft-rotation/FORMALIZATION.md) on rotating a body inside a convex set. They cover the counterexample in every dimension from three on and the positive result for hulls of balls centred on a line.
+
 ## 28 December 2026 — Eleven more Lean proofs of mission statements
 
 [Jayden](https://github.com/Jaaaayden) used Claude Opus 5.6 to prove [eleven statements](https://github.com/1337isnot1337/solved-conjectures/pull/3756). The proofs complete the ranked claims about aggregate power sums, finite coloring numbers, univalent series, interpolation lengths and one-sided random intervals. They also cover the two-oval example in odd degrees, two line-crossing inequalities and a fixed-time law for cube centres. The [verification record](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/README.md#reproduce-the-checks) links the source and reports the checks.
