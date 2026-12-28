@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Nagel–Petrović on random monomial algebras
+
+Claude and Cinna Davis prove [Conjecture 3.9 of Nagel and Petrović](https://arxiv.org/pdf/2402.17618#page=10). [Random monomial algebras](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/random-monomial-lefschetz/README.md) with $`p=1/D^2`$ in at least three variables almost surely fail the weak Lefschetz property. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/random-monomial-lefschetz/PROOF.md) also answers their question on random level algebras. In three variables the Hilbert function is almost surely not unimodal, against another conjecture in the paper.
+
 ## 27 December 2026 — Lean proof on universal graphs for classes with few balls
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [both theorems and the corollary](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/small-class-universal/FORMALIZATION.md) on Lehner’s problem, with an explicit matrix-group construction in place of the counting lemma for matchings.
