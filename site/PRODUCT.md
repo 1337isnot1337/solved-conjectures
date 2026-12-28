@@ -26,7 +26,7 @@ proofs remain readable without JavaScript. GitHub Pages hosts the generated site
 
 ## Source of truth
 
-`README.md`, `CONTENTS.md`, `docs/lean-status.md`, and each result directory contain
+`README.md`, `CONTENTS.md`, the `docs/lean-status*.md` tables, and each result directory contain
 the source content. The build derives result pages and counts from those files.
 Changes to the site must not change a mathematical claim or its quantifiers.
 
