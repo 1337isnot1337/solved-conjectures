@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on primitives of univalent functions
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the negative answer to Campbell’s question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/campbell-primitive-univalent/FORMALIZATION.md), also for functions without zeros and for the class $`S`$.
+
 ## 27 December 2026 — Closeness in coarse structures
 
 Claude and Cinna Davis [show](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/closeness-coarse-structures/README.md) that the usual metric structure on the natural numbers is not determined by its close pairs of sets. This answers [two problems of Banakh and Protasov](https://arxiv.org/pdf/2004.01979v5#page=7) in ZFC. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/closeness-coarse-structures/PROOF.md) uses an ultrafilter from a minimal subsystem of the shift.

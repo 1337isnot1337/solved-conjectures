@@ -18533,7 +18533,14 @@ run_cmd do
     `GriffithsRestrictedSums.question_fails,
     `GriffithsRestrictedSums.question_fails_linearly,
     `GriffithsRestrictedSums.question_fails_range,
-    `GriffithsRestrictedSums.question_negative]
+    `GriffithsRestrictedSums.question_negative,
+    `CampbellPrimitiveUnivalent.counterexample,
+    `CampbellPrimitiveUnivalent.campbell_question_false,
+    `CampbellPrimitiveUnivalent.zeroFree_question_false,
+    `CampbellPrimitiveUnivalent.classS_question_false,
+    `CampbellPrimitiveUnivalent.isClassS_fS,
+    `CampbellPrimitiveUnivalent.not_normal_primitive_fS,
+    `CampbellPrimitiveUnivalent.hasDerivAt_primitive]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
