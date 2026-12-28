@@ -1,5 +1,7 @@
 # Lean formalization of the lower bound for the homomorphism threshold of $`K_{1,2,3}`$
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3693) with Claude Opus 5.6.
+
 The module [K123HomThreshold.lean](../../lean/Conjectures/K123HomThreshold.lean) proves every numbered statement of the [written proof](PROOF.md): Theorem 1, Propositions 2 and 6 and Lemmas 3, 4 and 5. It also proves that the conjecture of Gishboliner, Huang and Liu is false. No published theorem is assumed. All names below are in the namespace `K123HomThreshold`.
 
 ## Definitions

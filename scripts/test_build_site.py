@@ -12,7 +12,7 @@ from unittest.mock import patch
 import zlib
 
 from build_site import Builder, Document, Result, landing_lean_status, pandoc, read_markdown
-from build_site import catalogue_scope, SCOPE_NOTES
+from build_site import catalogue_scope, LEAN_STATUS_WRITTEN, SCOPE_NOTES
 from build_site import nodes, pandoc_pool, parse_markdown, prepare_math, source_dates
 from check_readme_verification import parse_results
 from check_site import Page, search_metadata
@@ -24,7 +24,7 @@ def doc(name, markdown):
 
 
 class StatusChecks(unittest.TestCase):
-    def builder(self, partial_status='partial', rows=None, written_rows=''):
+    def builder(self, partial_status='partial', rows=None, written_rows='', partial_rows=''):
         b = Builder(Path('/tmp/site-status-test'), 'https://example.test/', 1)
         if rows is None:
             rows = '| Frankl generating families | Partial: components checked | Checked components; remaining bridges open. |'
@@ -33,6 +33,9 @@ class StatusChecks(unittest.TestCase):
 | --- | --- | --- |
 | L-solitaire | Complete | Stated result. |
 ''' + rows),
+            'docs/lean-status-partial.md': doc('docs/lean-status-partial.md', '''| Note | Status | Scope |
+| --- | --- | --- |
+''' + partial_rows),
             'docs/lean-status-written.md': doc('docs/lean-status-written.md', '''| Note | Status | Scope |
 | --- | --- | --- |
 ''' + written_rows),
@@ -103,13 +106,32 @@ class StatusChecks(unittest.TestCase):
         b, results = self.builder('none', '', '| Frankl generating families | Not formalized | Written proof only. |')
         b.check_authoritative_statuses(results)
         self.assertEqual(results['frankl-generator-families'].checked_scope, 'Written proof only.')
+        self.assertEqual(results['frankl-generator-families'].status_page, LEAN_STATUS_WRITTEN)
         for rows, written_rows, error in [
             ('| Frankl generating families | Not formalized | A |', '', 'Move the .* to docs/lean-status-written.md'),
-            ('', '| Frankl generating families | Partial | A |', 'Move the .* to docs/lean-status.md'),
+            ('', '| Frankl generating families | Partial | A |', 'Move the .* to docs/lean-status-partial.md'),
+            ('', '| Frankl generating families | Complete | A |', 'Move the .* to docs/lean-status.md'),
         ]:
             with self.subTest(rows=rows, written_rows=written_rows):
                 b, results = self.builder('none', rows, written_rows)
                 with self.assertRaisesRegex(ValueError, error):
+                    b.check_authoritative_statuses(results)
+
+    def test_partial_rows_live_on_the_partial_page_or_with_the_complete_proofs(self):
+        row = '| Frankl generating families | Partial | Checked part. |'
+        for page, rows, partial_rows in [('docs/lean-status-partial.md', '', row), ('docs/lean-status.md', row, '')]:
+            with self.subTest(page=page):
+                b, results = self.builder(rows=rows, partial_rows=partial_rows)
+                b.check_authoritative_statuses(results)
+                self.assertEqual(results['frankl-generator-families'].status_page, page)
+                self.assertEqual(results['frankl-generator-families'].checked_scope, 'Checked part.')
+        b, results = self.builder(rows=row, partial_rows=row)
+        with self.assertRaisesRegex(ValueError, 'Duplicate authoritative'):
+            b.check_authoritative_statuses(results)
+        for status, text in (('full', 'Complete'), ('none', 'Not formalized')):
+            with self.subTest(status=status):
+                b, results = self.builder(status, '', partial_rows=f'| Frankl generating families | {text} | A |')
+                with self.assertRaisesRegex(ValueError, 'Move the .* from docs/lean-status-partial.md'):
                     b.check_authoritative_statuses(results)
 
     def test_a_slug_on_both_pages_or_neither_fails(self):
@@ -120,10 +142,12 @@ class StatusChecks(unittest.TestCase):
         results['frankl-generator-families'].scope = 'result'
         with self.assertRaisesRegex(ValueError, 'summary mismatch'):
             b.check_authoritative_statuses(results)
-        b, results = self.builder()
-        del b.documents['docs/lean-status-written.md']
-        with self.assertRaisesRegex(ValueError, 'Missing Lean status page'):
-            b.check_authoritative_statuses(results)
+        for page in ('docs/lean-status-partial.md', 'docs/lean-status-written.md'):
+            with self.subTest(missing=page):
+                b, results = self.builder()
+                del b.documents[page]
+                with self.assertRaisesRegex(ValueError, 'Missing Lean status page'):
+                    b.check_authoritative_statuses(results)
 
     def test_priority_and_later_work_are_unranked(self):
         b, results = self.builder()

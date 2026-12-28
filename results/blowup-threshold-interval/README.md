@@ -10,7 +10,9 @@ A graph is *maximal $`H`$-free* if it has no subgraph $`H`$, but every new edge 
 
 [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/blowup-threshold-interval/REVIEW.md) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3540) · [Companion result on Conjecture 4.7](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/blowup-threshold-accumulation-points/README.md)
 
-**Lean status.** Not formalized.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3692) with Claude Opus 5.6.
+
+**Lean status:** full. The threshold theorem and the conjecture are [proved in Lean](FORMALIZATION.md).
 
 ## How the proof works
 
