@@ -2,7 +2,11 @@
 
 ## 28 December 2026 — Lean proof on unavoidable equations in J-sets
 
-New Lean modules prove [the criterion for equations that are solvable in every J-set](results/unavoidable-equations-j-sets/FORMALIZATION.md), its polynomial versions and the examples that answer Questions 20, 21 and 22 of Goswami, Luperi Baglini and Patra.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the criterion for equations that are solvable in every J-set](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unavoidable-equations-j-sets/FORMALIZATION.md), its polynomial versions and the examples that answer Questions 20, 21 and 22 of Goswami, Luperi Baglini and Patra.
+
+## 28 December 2026 — Lean proof on the first half of level Hilbert functions
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize that [level Hilbert functions of codimension at most three](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-first-half/FORMALIZATION.md) are flawless and that their first differences through the middle form an O-sequence, for every type and over every field.
 
 ## 28 December 2026 — Lean proof on pure O-sequences of type five
 

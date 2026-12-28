@@ -30,4 +30,8 @@ The answers to Goswami, Luperi Baglini and Patra are as follows.
 * [Question 21](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v30i4p36/pdf#page=11). No, J-sets need not be PP-rich. The set avoiding the parabola gives both answers.
 * [Question 22](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v30i4p36/pdf#page=12). No, a PP-rich set can fail even the ordinary J-set test. A second example has positive differences avoiding all the nonempty finite subsums of a single infinite sequence.
 
-The [source comparison and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unavoidable-equations-j-sets/AUDIT.md) explain the effect on a stated inclusion for C-sets, the earlier linear example and the independent readings. **Lean status:** full. The criterion and the answers to the three questions are [formalized in Lean](FORMALIZATION.md).
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3770) with Claude Opus 5.6.
+
+The [source comparison and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unavoidable-equations-j-sets/AUDIT.md) explain the effect on a stated inclusion for C-sets, the earlier linear example and the independent readings.
+
+**Lean status:** full. The criterion and the answers to the three questions are [formalized in Lean](FORMALIZATION.md).

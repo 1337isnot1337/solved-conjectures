@@ -1,5 +1,7 @@
 # Lean formalization of the criterion for unavoidable equations in J-sets
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3770) with Claude Opus 5.6.
+
 All numbered statements of the [written proof](PROOF.md) are formalized, without unproved hypotheses: the criterion, Lemmas 1 and 2, the ultrafilter step, and the answers to Questions 20, 21 and 22 of Goswami, Luperi Baglini and Patra. The main statements are in [the Lean module](../../lean/Conjectures/UnavoidableEquationsJSets.lean), in the namespace `UnavoidableEquationsJSets`.
 
 ## Definitions
