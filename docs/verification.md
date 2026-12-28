@@ -5732,6 +5732,10 @@ The Lean module [`BeckerSchwarzianConvergence.lean`](https://github.com/1337isno
 
 The Lean module [`RubelBoundedEntire.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/RubelBoundedEntire.lean) proves that a closed set can have a bounded and a bounded-away transcendental entire function without one function that does both. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-bounded-entire/FORMALIZATION.md).
 
+## Dikranjan–Tkachenko–Tkachuk on suitable sets in extensions and countable unions
+
+The Lean module [`SuitableSetExtensions.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/SuitableSetExtensions.lean) proves the answers to Problems 1.4 and 3.1 of Tkachenko’s survey on suitable sets in extensions and countable unions. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/suitable-set-extensions/FORMALIZATION.md).
+
 ## Wood on the width of tree-partitions for given pathwidth
 
 The Lean module [`TreePartitionsPathwidth.lean`](../lean/Conjectures/TreePartitionsPathwidth.lean) proves the upper and lower bounds that answer Wood’s open problem on tree-partitions of graphs with given pathwidth and maximum degree. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/tree-partitions-pathwidth/FORMALIZATION.md).

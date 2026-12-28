@@ -10918,6 +10918,12 @@ modules=(
   Conjectures.RubelBoundedEntire.NoZeros
   Conjectures.RubelBoundedEntire.Set
   Conjectures.RubelBoundedEntire
+  Conjectures.SuitableSetExtensions.Basic
+  Conjectures.SuitableSetExtensions.Compact
+  Conjectures.SuitableSetExtensions.Complete
+  Conjectures.SuitableSetExtensions.Example
+  Conjectures.SuitableSetExtensions.Sparse
+  Conjectures.SuitableSetExtensions
   Conjectures.TreePartitionsPathwidth.Cells
   Conjectures.TreePartitionsPathwidth.Cuts
   Conjectures.TreePartitionsPathwidth.Defs

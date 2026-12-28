@@ -2808,4 +2808,5 @@ import Conjectures.DiscAlgebraHomeomorphisms
 import Conjectures.ErdosPurdyIsoscelesTriangles
 import Conjectures.BeckerSchwarzianConvergence
 import Conjectures.RubelBoundedEntire
+import Conjectures.SuitableSetExtensions
 import Conjectures.TreePartitionsPathwidth
