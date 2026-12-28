@@ -18451,7 +18451,15 @@ run_cmd do
     `SqucoChromaticNumber.chromaticNumber_squco_not_bounded,
     `SqucoChromaticNumber.lemma_one,
     `SqucoChromaticNumber.lemma_four,
-    `SqucoChromaticNumber.inequality_one]
+    `SqucoChromaticNumber.inequality_one,
+    `AlonErdosHolzmanKrivelevich.conjecture_one,
+    `AlonErdosHolzmanKrivelevich.coreParam_eq,
+    `AlonErdosHolzmanKrivelevich.isLeast_coreValues,
+    `AlonErdosHolzmanKrivelevich.satNumber_asymptotic,
+    `AlonErdosHolzmanKrivelevich.satNumber_bounds,
+    `AlonErdosHolzmanKrivelevich.minMaxDegree_bounds,
+    `AlonErdosHolzmanKrivelevich.hajnal_inequality,
+    `AlonErdosHolzmanKrivelevich.tendsto_satNumber_div]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

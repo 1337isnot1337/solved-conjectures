@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 581 ranked results:** ✅ 283 verified · 🟡🟢 73 partial · ⬜ 225 none
+**Lean proofs of the 581 ranked results:** ✅ 284 verified · 🟡🟢 73 partial · ⬜ 224 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -210,7 +210,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **216.** [Campbell’s question on primitives of univalent functions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/campbell-primitive-univalent/README.md) | ⬜ | **482.** [Friman–Nivasch’s Grundy-value-three gap question for i-Mark](results/imark-grundy-three-gap/) | ✅ |
 | **217.** [Alon–Friedgut–Kalai–Kindler’s random independent-set conjecture](results/afkk-random-induced-subgraphs/) | ✅ | **483.** [Chandran–Di Stefano–Haritha–Thomas–Tuite general-position conjecture](results/general-position-nordhaus-gaddum/) | ✅ |
 | **218.** [Chen’s prescribed-parity exact-one-marker conjecture](results/chen-prescribed-parity-exact-one-marker/) | ⬜ | **484.** [The lower oriented general position NP-hardness conjecture](results/lower-oriented-general-position-np-hardness/) | 🟡 |
-| **219.** [Alon–Erdős–Holzman–Krivelevich clique saturation conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-erdos-holzman-krivelevich/README.md) | ⬜ | **485.** [Fernandes et al.’s two-token chromatic conjecture](results/fernandes-two-token-chromatic/) | ✅ |
+| **219.** [Alon–Erdős–Holzman–Krivelevich clique saturation conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-erdos-holzman-krivelevich/README.md) | ✅ | **485.** [Fernandes et al.’s two-token chromatic conjecture](results/fernandes-two-token-chromatic/) | ✅ |
 | **220.** [Weetman’s finiteness conjecture](results/weetman-locally-strongly-regular/) | 🟡 | **486.** [Bonfioli’s double-angle tiling conjecture](results/erdos-634-double-angle/) | ✅ |
 | **221.** [Billey–Konvalinka–Swanson’s skew-tableau normality conjecture](results/bks-skew-normality/) | ⬜ | **487.** [Permutation digraph general position conjecture](results/permutation-digraph-general-position/) | ✅ |
 | **222.** [Billey–Konvalinka–Swanson’s tableau local limit conjecture](results/bks-tableau-local-limit/) | ✅ | **488.** [General position number of oriented trees](results/general-position-oriented-trees/) | ✅ |

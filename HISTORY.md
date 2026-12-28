@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lean proof of the Alon–Erdős–Holzman–Krivelevich saturation conjecture
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Sonnet 5.6 to formalize [the conjecture and the uniform bounds](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-erdos-holzman-krivelevich/FORMALIZATION.md).
+
 ## 27 December 2026 — Inverses of cliques in Cayley graphs
 
 Claude and Cinna Davis [answer](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/inverse-cliques/README.md) [Problem 20 on Peter Cameron's page](https://cameroncounts.github.io/web/problems/oldprob_sta.html) in the negative. A primitive group with a regular subgroup $`H`$ can have an invariant graph with a clique $`A`$ and an independent set $`B`$ such that $`|A|\cdot|B|=|H|`$ and $`A^{-1}`$ is not a clique. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/inverse-cliques/PROOF.md) gives examples on $`n\times n`$ grids for every even $`n\ge4`$ and on the $`2\times2`$ matrices over $`\mathbb F_q`$ for every $`q=2^k\ge4`$. The [related question on synchronizing and separating groups](https://arxiv.org/pdf/1811.12671#page=12) is not answered.
