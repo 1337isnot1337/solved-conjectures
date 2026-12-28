@@ -1,5 +1,7 @@
 # Lean formalization of the orbit counts and the cycle index
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3725) with Claude Opus 5.6.
+
 Theorems 1 and 2, Lemma 1 and the Corollary of the [written proof](PROOF.md) are proved in Lean 4 with Mathlib, for every finite partially ordered set and without assumed theorems. The two known cases of Theorem 1 and the formula for Parker vectors are proved as well. The main file is [WreathCycleIndex.lean](../../lean/Conjectures/WreathCycleIndex.lean), and all names below are in the namespace `WreathCycleIndex`.
 
 ## What the definitions model
