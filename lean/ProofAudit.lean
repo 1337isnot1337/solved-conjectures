@@ -19249,7 +19249,22 @@ run_cmd do
     `SplittingRichSets.question_5_8,
     `SplittingRichSets.question_5_9,
     `SplittingRichSets.pprich_iff_exists_mem,
-    `SplittingRichSets.isDifferenceRing_pnat]
+    `SplittingRichSets.isDifferenceRing_pnat,
+    `ZanelloLevelInterval.interval_conjecture_false,
+    `ZanelloLevelInterval.interval_conjecture_vector_false,
+    `ZanelloLevelInterval.level_15_16_12_2,
+    `ZanelloLevelInterval.level_15_18_12_2,
+    `ZanelloLevelInterval.not_level_15_17_12_2,
+    `ZanelloLevelInterval.quartic_type_two,
+    `ZanelloLevelInterval.quartic_gap_iff,
+    `ZanelloLevelInterval.exists_long_gap,
+    `ZanelloLevelInterval.not_intervalProperty,
+    `ZanelloLevelInterval.quintic_example,
+    `ZanelloLevelInterval.isLevelHilbert_iff,
+    `ZanelloLevelInterval.isLevelHilbert_one_iff,
+    `ZanelloLevelInterval.isLevelHilbert_two_iff,
+    `ZanelloLevelInterval.intervalProperty_three,
+    `ZanelloLevelInterval.intervalProperty_iff]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

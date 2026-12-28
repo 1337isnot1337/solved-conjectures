@@ -30,7 +30,7 @@ The three negative results hold over every field. The [quartic gap theorem](http
 
 ## Verification
 
-These are written proofs, with no Lean formalization or external refereeing. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-interval/AUDIT.md) records the independent internal reviews and the search for earlier work.
+**Lean status:** full. Every theorem of the four written proofs is [formalized in Lean](FORMALIZATION.md). There has been no external refereeing. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-interval/AUDIT.md) records the independent internal reviews and the search for earlier work.
 
 A [short program](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-interval/check_level_gaps.py) builds the forms, contracts them by all monomials and confirms the Hilbert functions that occur, through socle degree six. It needs Python 3.10 or later. The proofs exclude the missing values without computation.
 
