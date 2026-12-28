@@ -2781,3 +2781,4 @@ import Conjectures.KrooLAlphaSpheres
 import Conjectures.ClosenessCoarseStructures
 import Conjectures.ThinSubsetsAlephOne
 import Conjectures.KrooNonconvexPolytopes
+import Conjectures.BohrSuitableSets

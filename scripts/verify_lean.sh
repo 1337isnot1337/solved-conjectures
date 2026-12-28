@@ -10675,6 +10675,13 @@ modules=(
   Conjectures.KrooNonconvexPolytopes.Jensen
   Conjectures.KrooNonconvexPolytopes.Reentrant
   Conjectures.KrooNonconvexPolytopes
+  Conjectures.BohrSuitableSets.Bohr
+  Conjectures.BohrSuitableSets.Commuting
+  Conjectures.BohrSuitableSets.Countable
+  Conjectures.BohrSuitableSets.Functions
+  Conjectures.BohrSuitableSets.PeterWeyl
+  Conjectures.BohrSuitableSets.Space
+  Conjectures.BohrSuitableSets
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

@@ -18906,7 +18906,16 @@ run_cmd do
     `KrooNonconvexPolytopes.mean_log_eq_integral,
     `KrooNonconvexPolytopes.exists_reentrant_point,
     `KrooNonconvexPolytopes.zeroSet_not_subset_codim_two,
-    `KrooNonconvexPolytopes.planar_example]
+    `KrooNonconvexPolytopes.planar_example,
+    `BohrSuitableSets.theorem_1,
+    `BohrSuitableSets.theorem_2,
+    `BohrSuitableSets.corollary_1,
+    `BohrSuitableSets.problem_5_3_false,
+    `BohrSuitableSets.corollary_2,
+    `BohrSuitableSets.lemma_2,
+    `BohrSuitableSets.exists_finset_unitary,
+    `BohrSuitableSets.finite_closure,
+    `BohrSuitableSets.exists_isSuitable_of_countable]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
