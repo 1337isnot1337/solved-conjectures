@@ -549,6 +549,7 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 | Alon’s question on eliminating cycles in the torus | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-torus-spine/FORMALIZATION.md) |
 | King–Van Magnan–Palmer on 1-cross intersecting set pair systems | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-cross-set-pairs/FORMALIZATION.md) |
 | Hendrey–Wood on optimal tree-decompositions for maximum degree four | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/optimal-tree-decompositions-degree-four/FORMALIZATION.md) |
+| Fremlin’s question on the range of a positive operator | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/positive-operator-range-not-order-closed/FORMALIZATION.md) |
 | Guo–Kang–Zwaneveld on vertex-transitive Seymour orientations | Complete | [Scope](../results/transitive-spheres/FORMALIZATION.md) |
 | Hajnal’s singular ordinal threshold | Partial | Theorems 1 and 2. Independence is not formalized. [Scope](../results/hajnal-singular-cardinal-threshold/FORMALIZATION.md) |
 | Bollobás–Erdős on a fixed irrational parameter | Complete | [Scope](../results/bollobas-erdos-fixed-irrational/FORMALIZATION.md) |

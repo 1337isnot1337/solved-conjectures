@@ -10476,6 +10476,10 @@ modules=(
   Conjectures.OneCrossSetPairs.System
   Conjectures.OneCrossSetPairs
   Conjectures.OptimalTreeDecompositions
+  Conjectures.PositiveOperatorRange.Basic
+  Conjectures.PositiveOperatorRange.Circle
+  Conjectures.PositiveOperatorRange.RegularOpen
+  Conjectures.PositiveOperatorRange
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

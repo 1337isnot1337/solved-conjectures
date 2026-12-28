@@ -1,8 +1,8 @@
 # History
 
-## 28 December 2026 — Real-rooted parking excedances at half density
+## 28 December 2026 — Lean proof on the range of a positive operator
 
-For m cars and n spaces with m < n and n ≥ 2m−1, the strict preference excedance polynomial has m simple negative roots. The roots strictly interlace as the number of cars increases with the number of spaces fixed. [Publication note](docs/research-results/parking-half-density/README.md).
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the negative answer to Problem 375Z](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/positive-operator-range-not-order-closed/FORMALIZATION.md) for the regular open algebra of the line, with Fremlin’s definition of the function space.
 
 ## 28 December 2026 — Lean proof on optimal tree-decompositions
 
@@ -47,6 +47,10 @@ OpenAI Codex and Cinna Davis prove the extension proposed in [Chow and Yu, §1.4
 ## 27 December 2026 — Unique unions in circuit systems of matroids
 
 Claude and Cinna Davis prove [Conjectures 7.4 and 7.5 of Dochtermann, Huang, Mawhinney, Oh and Xu](https://arxiv.org/pdf/2609.13361#page=22). In a [circuit system of a matroid](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/circuit-systems-unique-union/README.md) every circuit is the unique union of exactly one subfamily. If the unique union of the whole system is a circuit, then the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/circuit-systems-unique-union/PROOF.md) shows that the system comes from the vertices of a graph.
+
+## 28 December 2026 — Real-rooted parking excedances at half density
+
+For m cars and n spaces with m < n and n ≥ 2m−1, the strict preference excedance polynomial has m simple negative roots. The roots strictly interlace as the number of cars increases with the number of spaces fixed. [Publication note](docs/research-results/parking-half-density/README.md).
 
 ## 28 December 2026 — Lean proof on primitives of univalent functions
 
