@@ -825,7 +825,7 @@ These entries have later solutions, pending claims or earlier work that affects 
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Soukup’s problems on common uncountably chromatic subgraphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/common-uncountable-chromatic-subgraphs/README.md) | Not always, in ZFC. There is a graph $`G`$ on $`\omega_1`$ such that $`G`$, its complement and their categorical product have chromatic number $`\omega_1`$, but every common subgraph of $`G`$ and its complement is countably chromatic. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/common-uncountable-chromatic-subgraphs/PROOF.md) · [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/common-uncountable-chromatic-subgraphs/REVIEW.md) |
+| [Soukup’s problems on common uncountably chromatic subgraphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/common-uncountable-chromatic-subgraphs/README.md) | Not always, in ZFC. There is a graph $`G`$ on $`\omega_1`$ such that $`G`$, its complement and their categorical product have chromatic number $`\omega_1`$, but every common subgraph of $`G`$ and its complement is countably chromatic. | ✅ Complete | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/common-uncountable-chromatic-subgraphs/PROOF.md) · [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/common-uncountable-chromatic-subgraphs/REVIEW.md) · [Lean scope](results/common-uncountable-chromatic-subgraphs/FORMALIZATION.md) |
 
 ## Cellular coarse structures on the natural numbers
 

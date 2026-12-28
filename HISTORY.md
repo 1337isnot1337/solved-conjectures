@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on common uncountably chromatic subgraphs
+
+A new Lean module answers [Problems 4.2 and 4.3 of D. T. Soukup’s list](results/common-uncountable-chromatic-subgraphs/FORMALIZATION.md) in ZFC, with one graph for both. It also proves that a Countryman line exists.
+
 ## 28 December 2026 — Separate page for partial Lean proofs
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to move the 150 rows for partial proofs from the [Lean status page](docs/lean-status.md) to [their own page](docs/lean-status-partial.md), because the page was close to its size limit. No row text or status changed.

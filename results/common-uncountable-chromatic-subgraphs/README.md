@@ -13,7 +13,7 @@ If two graphs have a common subgraph of uncountable chromatic number, then their
 
 [Proof](PROOF.md) · [Review](REVIEW.md) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3516)
 
-**Lean status.** Not formalized.
+**Lean status:** full. The theorem and the answers to both problems are [proved in Lean](FORMALIZATION.md).
 
 ## How the proof works
 

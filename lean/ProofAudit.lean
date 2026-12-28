@@ -18677,7 +18677,14 @@ run_cmd do
     `BallTouchingBlowups.hasCuts_fatGraph,
     `BallTouchingBlowups.grid_le,
     `BallTouchingBlowups.ApexForest.treewidthLE_two,
-    `BallTouchingBlowups.isContained_strongProduct_iff]
+    `BallTouchingBlowups.isContained_strongProduct_iff,
+    `CommonUncountableChromatic.exists_graph,
+    `CommonUncountableChromatic.problem_4_2,
+    `CommonUncountableChromatic.problem_4_3,
+    `CommonUncountableChromatic.exists_countryman_order,
+    `CommonUncountableChromatic.theorem_of_countryman,
+    `CommonUncountableChromatic.aronszajn_graph,
+    `CommonUncountableChromatic.sierpinski_graph]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
