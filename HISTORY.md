@@ -1,8 +1,8 @@
 # History
 
-## 28 December 2026 — Gao–Gu’s valuation formula fails on the proposed tail
+## 28 December 2026 — Lean proof on the range of a positive operator
 
-Indices 7, 8 and 2055 rule out the proposed 2-adic valuation formula even after discarding indices below seven, for every positive parameter congruent to 93 modulo 32768. [Publication note](docs/research-results/gao-gu-tail-obstruction/README.md).
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the negative answer to Problem 375Z](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/positive-operator-range-not-order-closed/FORMALIZATION.md) for the regular open algebra of the line, with Fremlin’s definition of the function space.
 
 ## 28 December 2026 — Lean proof on optimal tree-decompositions
 
@@ -15,6 +15,10 @@ Indices 7, 8 and 2055 rule out the proposed 2-adic valuation formula even after 
 ## 28 December 2026 — Lean proof on eliminating cycles in the torus
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the logarithmic lower bound for vertex spines and the exact order](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-torus-spine/FORMALIZATION.md), with Alon’s upper bound for every side.
+
+## 28 December 2026 — Gao–Gu’s valuation formula fails on the proposed tail
+
+Indices 7, 8 and 2055 rule out the proposed 2-adic valuation formula even after discarding indices below seven, for every positive parameter congruent to 93 modulo 32768. [Publication note](docs/research-results/gao-gu-tail-obstruction/README.md).
 
 ## 28 December 2026 — Lean proof on packings of even paths
 
