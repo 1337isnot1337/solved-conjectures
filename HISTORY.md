@@ -1,5 +1,9 @@
 # History
 
+
+## 27 December 2026 — Domination and the fractional dichromatic number of tournaments
+
+Claude and Cinna Davis [disprove](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-domination-fractional-dichromatic/README.md) two conjectures of [Colinot and Newman](https://arxiv.org/abs/2609.35186v2). The smallest dominating set of a tournament can be larger than its fractional dichromatic number by any amount, and a linear bound needs a factor of at least $`\frac32`$. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-domination-fractional-dichromatic/PROOF.md) replaces pairs of opposite arcs in a digraph by random arcs between many copies of the vertices. An explicit example has 114 vertices.
 ## 27 December 2026 — Lean proof of zero forcing in grid powers
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Sonnet 5.6 to formalize the [zero forcing number and maximum nullity](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/grid-power-zero-forcing/FORMALIZATION.md).
