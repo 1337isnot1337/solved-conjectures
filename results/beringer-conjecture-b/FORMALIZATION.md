@@ -1,5 +1,7 @@
 # Lean formalization of the counterexample to Beringer's Conjecture B
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3695) with Claude Opus 5.6.
+
 The Lean module proves every theorem and lemma of the [written proof](PROOF.md). Zeng's theorem is proved as well, so no published result is assumed. The proofs contain no `sorry` and use only the axioms `propext`, `Classical.choice` and `Quot.sound`.
 
 [Lean source](../../lean/Conjectures/BeringerConjectureB.lean), namespace `BeringerConjectureB`.
