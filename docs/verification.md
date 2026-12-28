@@ -44,6 +44,10 @@ The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/mai
 
 The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/taylor-series-centre/PROOF.md) covers both parts and uses no computation. Its second part uses the [univalent function whose boundary curve has positive area](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/univalent-positive-area-boundary/PROOF.md). The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/taylor-series-centre/REVIEW.md) gives the reviewed version, small numerical checks and the search for earlier work.
 
+## Jünger–Reinelt–Pulleyblank conjecture on connected edge partitions
+
+Run `python3 -I -B results/connected-edge-partitions/check.py` with Python 3 and its standard library. It takes a few seconds. The [program](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/connected-edge-partitions/check.py) checks that the Ellingham–Horton graph is cubic, bipartite, 3-edge-connected and not Hamiltonian, builds the graph $`B`$ of the proof and the skeleton of the counterexample, and checks the arithmetic for a range of part sizes. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/connected-edge-partitions/PROOF.md) uses only the first of these checks, which is also a published theorem. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/connected-edge-partitions/REVIEW.md) gives the reviewed version and the search for earlier work.
+
 ## Hendrey–Wood on optimal tree-decompositions for maximum degree four
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/optimal-tree-decompositions-degree-four/PROOF.md) is written and self-contained. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/optimal-tree-decompositions-degree-four/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.

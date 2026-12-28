@@ -398,6 +398,7 @@ STATUS_LABEL_SLUGS = {
     "Shapiro’s question on the disc algebra and homeomorphisms of the circle": "disc-algebra-homeomorphisms",
     "An unbranched level curve of infinite length for a bounded analytic function": "unbranched-level-curve",
     "Absolutely convergent Taylor series and the choice of the centre": "taylor-series-centre",
+    "Jünger–Reinelt–Pulleyblank conjecture on connected edge partitions": "connected-edge-partitions",
     "Hendrey–Wood on optimal tree-decompositions for maximum degree four": "optimal-tree-decompositions-degree-four",
     "Duren’s Tauberian estimate for coefficients of univalent functions": "duren-tauberian-coefficients",
     "Paths of finite length to the boundary of a finely open set": "finely-open-finite-paths",
