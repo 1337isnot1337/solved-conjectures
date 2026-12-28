@@ -5824,6 +5824,10 @@ The Lean module [`ListColourUniversal.lean`](https://github.com/1337isnot1337/so
 
 The Lean module [`ZanelloLevelUnimodality.lean`](../lean/Conjectures/ZanelloLevelUnimodality.lean) proves that type at most four forces unimodality in codimension three over every field, with non-unimodal examples over every infinite field for larger types and for codimension four from type two on. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/zanello-level-unimodality/FORMALIZATION.md).
 
+## Balka–Elekes on continuous rigid functions of several variables
+
+The Lean module [`RigidFunctions.lean`](../lean/Conjectures/RigidFunctions.lean) proves both classifications for every number of variables. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/rigid-functions/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite
