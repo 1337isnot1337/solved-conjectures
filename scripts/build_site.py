@@ -408,6 +408,7 @@ STATUS_LABEL_SLUGS = {
     "Huynh and coauthors on a least graph containing every planar graph": "least-planar-universal",
     "Huynh and coauthors on universal graphs for list colouring": "list-colour-universal",
     "Huynh and coauthors on acyclic colouring and universal graphs for surfaces": "acyclic-genus-universal",
+    "Faustini–Ferroni–Piazza’s simplex conjecture for augmented Chow polynomials": "augmented-chow-simplex-minimum",
     "Dvořák–Wood on blowups for touching graphs of balls": "ball-touching-graph-blowups",
     "Kalai’s generalized upper bound conjecture for Eulerian lattices": "eulerian-lattice-upper-bound",
     "Murai’s question on deficient values of Hadamard gap series": "hadamard-gap-deficiency",

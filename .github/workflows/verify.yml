@@ -855,6 +855,9 @@ jobs:
       - name: Check the Eulerian lattice counterexample
         if: ${{ !contains(steps.scope.outputs.skip, ',v3347,') }}
         run: python3 -I -B results/eulerian-lattice-upper-bound/check_lattice.py
+      - name: Check the simplex bound for augmented Chow polynomials
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3460,') }}
+        run: python3 -I -B results/augmented-chow-simplex-minimum/check_simplex.py
       - name: Check the examples of non-unimodal level algebras
         if: ${{ !contains(steps.scope.outputs.skip, ',v3211,') }}
         run: python3 -I -B -O results/zanello-level-unimodality/check_types.py
