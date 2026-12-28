@@ -5414,6 +5414,10 @@ The Lean module [`CampbellPrimitiveUnivalent.lean`](https://github.com/1337isnot
 
 The Lean module [`PermutationInvariantLowerDensity.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/PermutationInvariantLowerDensity.lean) proves the written theorem for the product measure and its completion. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/permutation-invariant-lower-density/FORMALIZATION.md).
 
+## Four strictly different conclusions of the central sets theorem
+
+The Lean module [`CentralSetsHierarchy.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/CentralSetsHierarchy.lean) proves the implications and the three separations of both written proofs. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/central-sets-strict-hierarchy/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

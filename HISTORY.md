@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on the conclusions of the central sets theorem
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the strict hierarchy of the four conclusions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/central-sets-strict-hierarchy/FORMALIZATION.md) on the positive integers and the integers, in linear and polynomial versions.
+
 ## 27 December 2026 — Chow and Yu on missing-digit measures in independent bases
 
 OpenAI Codex and Cinna Davis prove the extension proposed in [Chow and Yu, §1.4.1](https://arxiv.org/pdf/2610.28839v2#page=5) and answer their questions about monotonicity and fluctuations in §§1.4.3 and 1.4.4. The [estimates](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/chow-yu-independent-bases/PROOF.md) apply even when the two independent bases have the same prime divisors. For example, with independent digits 0 and 17 in base 18, one can [count close returns to integers at odd powers of 12](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/chow-yu-independent-bases/README.md).

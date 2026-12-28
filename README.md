@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 611 ranked results:** ✅ 295 verified · 🟡🟢 74 partial · ⬜ 242 none
+**Lean proofs of the 611 ranked results:** ✅ 296 verified · 🟡🟢 74 partial · ⬜ 241 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -17,7 +17,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **4.** [Saxton–Yu’s permanent conjecture](results/saxton-yu/) | ✅ | **29.** [Unavoidable polynomial equations in J-sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unavoidable-equations-j-sets/README.md) | ⬜ |
 | **5.** [Erdős’s logarithmic representation problem](results/erdos-66-logarithmic-bases/) | ✅ | **30.** [Mohar–Wu’s fractional Erdős–Hajnal conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fractional-erdos-hajnal/README.md) | 🟡 |
 | **6.** [Expanding generators for arbitrary permutation groups](results/permutation-group-expanders/) | 🟡 | **31.** [Erdős–Freud sumsets and quasi-Sidon sets](results/erdos-819-quasi-sidon/) | ✅ |
-| **7.** [Kostrykin–Makarov–Motovilov subspace perturbation conjectures](results/kmm-subspace-perturbation/) | ✅ | **32.** [Four strictly different conclusions of the central sets theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/central-sets-strict-hierarchy/README.md) | ⬜ |
+| **7.** [Kostrykin–Makarov–Motovilov subspace perturbation conjectures](results/kmm-subspace-perturbation/) | ✅ | **32.** [Four strictly different conclusions of the central sets theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/central-sets-strict-hierarchy/README.md) | ✅ |
 | **8.** [Dong–Mani–Pham–Tidor’s odd-length conjecture](results/odd-linear-equations/) | ✅ | **33.** [Németh–Seberry–Shu conjecture ★](results/nemeth-seberry-shu/) | ✅ |
 | **9.** [Faust–Tait’s fixed-order postage stamp limit](results/faust-tait-postage-limit/) | ✅ | **34.** [Erdős–Rogers on the star number of coverings](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-rogers-star-number/README.md) | ⬜ |
 | **10.** [Gromov’s question on smooth isosystolic surfaces](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/smooth-isosystolic/README.md) | ⬜ | **35.** [Klee’s question on disjoint convex tilings of normed spaces](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/disjoint-convex-tilings/README.md) | ⬜ |

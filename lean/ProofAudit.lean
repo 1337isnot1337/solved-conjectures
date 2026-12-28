@@ -18548,7 +18548,18 @@ run_cmd do
     `PermutationInvariantLowerDensity.no_invariant_linearLifting,
     `PermutationInvariantLowerDensity.no_invariant_linearLifting_completion,
     `PermutationInvariantLowerDensity.exists_invariant_of_countablyGenerated,
-    `PermutationInvariantLowerDensity.exists_invariant_finite_support]
+    `PermutationInvariantLowerDensity.exists_invariant_finite_support,
+    `CentralSetsHierarchy.exists_cond1_not_cond2,
+    `CentralSetsHierarchy.exists_cond2_not_cond3,
+    `CentralSetsHierarchy.exists_cond3_not_cond4,
+    `CentralSetsHierarchy.strictHierarchy,
+    `CentralSetsHierarchy.strictHierarchy_nat_linear,
+    `CentralSetsHierarchy.strictHierarchy_nat_polynomial,
+    `CentralSetsHierarchy.strictHierarchy_int_linear,
+    `CentralSetsHierarchy.strictHierarchy_int_polynomial,
+    `CentralSetsHierarchy.cond1_signed_strict,
+    `CentralSetsHierarchy.splitCond_strict,
+    `CentralSetsHierarchy.exists_block_eval_ne_zero]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
