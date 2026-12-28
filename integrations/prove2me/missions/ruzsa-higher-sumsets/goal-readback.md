@@ -1,0 +1,1 @@
+For all integers $1\le D\le m$, consider all integers $e\ge0$ realized by nonempty finite $A,B\subseteq\mathbb Z$ with $|A|=m$, $|\{a+b:a\in A,b\in B\}|=m+D$ and $|\{a+b+b':a\in A,b,b'\in B\}|=m+D+e$, allowing $b=b'$. There exists an attained greatest such integer $M\ge0$, and it satisfies $D^{3/2}/24\le M\le D\sqrt{(1+2D+D^2/m)/2}$ with real arithmetic.

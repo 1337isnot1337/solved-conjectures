@@ -1,0 +1,7 @@
+**Mass.** For naturals $d,N$ this is the set of all real sums $\sum_{y\in Y}1/y$ over finite sets $Y$ of positive integers at least $N$ for which every $y\in Y$, every subset $F\subseteq Y$ consisting only of elements strictly below $y$, and every natural $r<d$ satisfy $\sum_{t\in F}t+r\ne y$. Empty $Y$ contributes zero and empty $F$ is allowed. Thus for $d>0$ each $y$ must be at least $d$, while for $d=0$ the restriction involving $r$ is vacuous. Even at $N=0$ zero cannot be a denominator.
+
+**price.** For naturals $d,k$ the real value is $\log(k+1)/(d-1+k)$ with real subtraction and natural logarithm. Division by zero gives zero at $(d,k)=(0,1),(1,0)$, and $k=0$ always gives zero.
+
+**firstCoeff.** For naturals $d,k$ the returned real number is $A=k/2+k/(2(k+1))+(d-1)/((d-1+k)(k+1))$, with real subtraction and division. A quotient with zero denominator is zero, so the final term vanishes at $(d,k)=(0,1),(1,0)$.
+
+**correction.** For naturals $d,k$ define $m=\lfloor(k+1)/2\rfloor$, $c=k(k+2)/(2(d-1+k))$, and $C=\log(cm/(k+1))+\gamma-1-\frac{k+1}{k}\left(\sum_{j=1}^m1/j-1\right)$, where $\gamma$ is the Euler–Mascheroni constant. The output is $C$. Apart from the floor, arithmetic is real, division by zero gives zero, and the real logarithm is $\log|x|$ for $x\ne0$ and zero at zero. At $k=0$ the sum is empty and zero, the logarithm and multiplier $(k+1)/k$ are zero, and $C=\gamma-1$. At $(d,k)=(0,1)$ the zero denominator gives $c=0$ and the logarithm is again zero.

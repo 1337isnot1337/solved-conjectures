@@ -1,0 +1,5 @@
+For each natural number $d$, **Space** denotes real Euclidean space with coordinates indexed by $\{0,\ldots,d-1\}$ and the Euclidean norm. For $d=0$ it consists of the unique empty tuple.
+
+For a natural number $q$ and a simple graph $H$ on $\{0,\ldots,q-1\}$, **ApexForest** means there is a vertex $a$ such that the induced graph on all vertices other than $a$ is acyclic. No connectivity or adjacency to $a$ is required. This fails for $q=0$ and holds for $q=1$ by acyclicity of the empty graph.
+
+For a natural number $d$, a real number $\alpha$ and a set $A\subseteq\mathbb R^d$ in Euclidean space, **Fat** means that $A$ is compact and convex over the reals, has nonempty interior, and contains the entire closed ball of radius $\operatorname{diam}(A)/\alpha$ about some $x\in\mathbb R^d$. No positivity of $\alpha$ is imposed. Division by zero gives radius zero, as does zero diameter, in which cases the ball is $\{x\}$. A negative radius gives the empty ball and imposes no restriction on $x$. In dimension zero the full singleton space qualifies for every $\alpha$.

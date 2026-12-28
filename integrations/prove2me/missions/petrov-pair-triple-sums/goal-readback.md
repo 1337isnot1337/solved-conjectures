@@ -1,0 +1,1 @@
+For every finite set $A$ of at least six integers, the number of distinct sums of two distinct members is at most the number of distinct sums of three distinct members. Equality holds if and only if $|A|=6$ and there are integers $x,i,j$ with $i,j>0$ and $A=\{x,x+i,x+i+j,x+3i+j,x+3i+2j,x+4i+2j\}$. The shift $x$ may have any sign or be zero, and $i=j$ is allowed.

@@ -1,0 +1,1 @@
+For each finite set of integers $A$ and nonnegative integer $j$, $W(A,j)$ is the number of distinct values of $\sum_{b\in B}b$ over all $j$-element subsets $B$ of $A$. Different subsets giving the same sum contribute just once. The empty sum gives $W(A,0)=1$ even when $A$ is empty, and $j>|A|$ gives zero.
