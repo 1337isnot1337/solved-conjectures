@@ -19249,7 +19249,15 @@ run_cmd do
     `SplittingRichSets.question_5_8,
     `SplittingRichSets.question_5_9,
     `SplittingRichSets.pprich_iff_exists_mem,
-    `SplittingRichSets.isDifferenceRing_pnat]
+    `SplittingRichSets.isDifferenceRing_pnat,
+    `MendesFrancePisotCantor.family_cubicPisot,
+    `MendesFrancePisotCantor.family_b_lt_p,
+    `MendesFrancePisotCantor.family_one_div_le_dist_kC,
+    `MendesFrancePisotCantor.family_parameters_close,
+    `MendesFrancePisotCantor.family_dist_k_we,
+    `MendesFrancePisotCantor.uniformPowers_of_ud_G,
+    `MendesFrancePisotCantor.family_uniformPowers_of,
+    `MendesFrancePisotCantor.unbounded_bases_of]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
