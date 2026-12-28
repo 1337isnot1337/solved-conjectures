@@ -10532,6 +10532,13 @@ modules=(
   Conjectures.BallTouchingBlowups.Treewidth
   Conjectures.BallTouchingBlowups.Grid
   Conjectures.BallTouchingBlowups
+  Conjectures.FinchContinuousMaximum.Bound
+  Conjectures.FinchContinuousMaximum.Improvement
+  Conjectures.FinchContinuousMaximum.Recursion
+  Conjectures.FinchContinuousMaximum.Contact
+  Conjectures.FinchContinuousMaximum.Discrete
+  Conjectures.FinchContinuousMaximum.Analytic
+  Conjectures.FinchContinuousMaximum
   Conjectures.CommonUncountableChromatic
 )
 # Build proof modules one at a time so independent certificate reductions do
