@@ -10743,6 +10743,10 @@ modules=(
   Conjectures.TournamentRank.Construction
   Conjectures.TournamentRank.Lower
   Conjectures.TournamentRank
+  Conjectures.ParkerVectorsWreath.Chains
+  Conjectures.ParkerVectorsWreath.Parker
+  Conjectures.ParkerVectorsWreath.Wreath
+  Conjectures.ParkerVectorsWreath
   Conjectures.MixingShiftPerturbations.Coefficients
   Conjectures.MixingShiftPerturbations.Criterion
   Conjectures.MixingShiftPerturbations.Dynamics

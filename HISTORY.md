@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on Parker vectors
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3720) with Claude Opus 5.6. New Lean modules give the positive answer to [Problem 28 on Cameron’s page](results/parker-vectors-wreath/FORMALIZATION.md) on generalised wreath products, and show that the condition on the orders is necessary.
+
 ## 28 December 2026 — Lean proof on mixing perturbations of the identity
 
 New Lean modules give the positive answer to [Question 5.9 of Li and Liao](results/mixing-shift-perturbations/FORMALIZATION.md) on the density of mixing operators among perturbations of the identity by weighted shifts.
