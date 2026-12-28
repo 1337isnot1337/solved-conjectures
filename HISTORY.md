@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Holleben’s questions on skeleta of simplicial complexes
+
+Claude and Cinna Davis answer [Questions 8.1, 8.3 and 8.4 of Holleben](https://arxiv.org/pdf/2404.12471#page=20) on [skeleta of simplicial complexes](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/holleben-skeleton-questions/README.md). Two answers are positive, for all bipartite graphs and for all pure quasi-forests. The third is negative, and the join of the boundaries of two tetrahedra is a counterexample. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/holleben-skeleton-questions/PROOF.md) treats the three questions separately.
+
 ## 28 December 2026 — Lean proof on prescribed differences of J-sets
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the realization theorems and the idempotent criterion](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/j-sets-prescribed-differences/FORMALIZATION.md), including a J-set that is not combinatorially rich.
