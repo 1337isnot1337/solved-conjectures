@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 562 ranked results:** ✅ 277 verified · 🟡🟢 72 partial · ⬜ 213 none
+**Lean proofs of the 562 ranked results:** ✅ 278 verified · 🟡🟢 72 partial · ⬜ 212 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -153,7 +153,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **159.** [Huynh and coauthors on universal graphs for list colouring](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/list-colour-universal/README.md) | ⬜ | **415.** [Claesson–Dukes–Steingrímsson’s stack-sorting conjecture](results/claesson-dukes-steingrimsson-stack-sorting/) | ✅ |
 | **160.** [Lehner’s problem on universal graphs for classes with few balls](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/small-class-universal/README.md) | ⬜ | **416.** [Fu–Tang–Han–Zeng’s gamma-positivity conjecture for 123-avoiding derangements](results/fu-tang-han-zeng-gamma/) | ✅ |
 | **161.** [Liu–Norin–Wood on tree-decompositions of 3-dimensional grids](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-treewidth-3d-grids/README.md) | ⬜ | **417.** [Babson–Steingrímsson’s higher-degree integrality question](results/babson-steingrimsson-integrality/) | ✅ |
-| **162.** [Dvořák and coauthors on nearest-neighbour graphs in products](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/nearest-neighbour-product-structure/README.md) | ⬜ | **418.** [Gravgaard–Lee’s mixed Lüroth sumset conjecture](results/gravgaard-lee-mixed-luroth/) | ✅ |
+| **162.** [Dvořák and coauthors on nearest-neighbour graphs in products](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/nearest-neighbour-product-structure/README.md) | ✅ | **418.** [Gravgaard–Lee’s mixed Lüroth sumset conjecture](results/gravgaard-lee-mixed-luroth/) | ✅ |
 | **163.** [Huynh and coauthors on acyclic colouring and universal graphs for surfaces](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/acyclic-genus-universal/README.md) | ⬜ | **419.** [Gravgaard–Lee’s mixed upper/lower Lüroth conjecture](results/gravgaard-lee-upper-lower-luroth/) | ✅ |
 | **164.** [Chen–Liu–Qi–Yang’s star-colored clique conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ordered-star-cliques/README.md) | ⬜ | **420.** [Gravgaard–Lee’s large-digit Lüroth sumset conjecture](results/gravgaard-lee-large-luroth/) | ✅ |
 | **165.** [Gerbner–Tompkins–Zhou on expansions with bounded matching number](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gtz-expansion-matching/README.md) | ⬜ | **421.** [Gravgaard–Lee’s Lüroth diameter question](results/gravgaard-lee-diameter-condition/) | ✅ |
