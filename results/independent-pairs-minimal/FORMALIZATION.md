@@ -1,5 +1,7 @@
 # Lean formalization
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3727) with Claude Opus 5.6.
+
 The theorem of the [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/independent-pairs-minimal/PROOF.md) is proved in Lean 4 with Mathlib, for every $`k\ge3`$ and without unproved hypotheses. The sources are
 
 - [the main module](../../lean/Conjectures/IndependentPairsMinimal.lean) with the example and the final theorems,

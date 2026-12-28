@@ -32,4 +32,6 @@ The sum can have many terms, and we do not study how fast it can be computed. Th
 - [Review, sources and search for earlier work](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/wreath-cycle-index/REVIEW.md).
 - [Exact checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/wreath-cycle-index/check_exact.py) against a list of all group elements for small cases, including the smallest partially ordered set that direct and wreath products do not reach.
 
-**Lean status.** Not formalized. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3575).
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3725) with Claude Opus 5.6.
+
+**Lean status:** full. The theorems are [proved in Lean](FORMALIZATION.md). See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3575).

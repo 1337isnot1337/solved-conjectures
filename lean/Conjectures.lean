@@ -2782,4 +2782,15 @@ import Conjectures.ClosenessCoarseStructures
 import Conjectures.ThinSubsetsAlephOne
 import Conjectures.KrooNonconvexPolytopes
 import Conjectures.HadamardGapDeficiency
+import Conjectures.ZakSelfEmbedding
+import Conjectures.CircuitSystemsUniqueUnion
+import Conjectures.ErdosAdjacentGcdPermutations
+import Conjectures.TournamentRank
+import Conjectures.ParkerVectorsWreath
+import Conjectures.CoveringIndexConvexBodies
+import Conjectures.OrderedGroupSuitableSets
+import Conjectures.OmegaBoundedSuitableSets
+import Conjectures.BohrSuitableSets
+import Conjectures.WreathCycleIndex
+import Conjectures.LargeCoarseStructures
 import Conjectures.IndependentPairsMinimal
