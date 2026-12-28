@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 617 ranked results:** ✅ 330 verified · 🟡🟢 75 partial · ⬜ 212 none
+**Lean proofs of the 617 ranked results:** ✅ 331 verified · 🟡🟢 75 partial · ⬜ 211 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -237,7 +237,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **243.** [Types forcing unimodality for pure O-sequences and level algebras](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pure-o-type-five/README.md) | ⬜ | **527.** [Steinerberger’s greedy-energy Fourier conjecture](results/steinerberger-greedy-fourier/) | ✅ |
 | **244.** [Nagel–Petrović on random monomial algebras](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/random-monomial-lefschetz/README.md) | ⬜ | **528.** [Bevan’s two-coin asymptotic (OEIS A165885)](results/bevan-two-coin-asymptotic/) | ✅ |
 | **245.** [Unique unions in circuit systems of matroids](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/circuit-systems-unique-union/README.md) | ⬜ | **529.** [Chappelon–Ramírez Alfonsín–Stamate’s leaf-type conjecture](results/chappelon-ramirez-stamate-leaf-type/) | ✅ |
-| **246.** [Favacchio–Migliore on grids and the weak Lefschetz property](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/grid-weak-lefschetz/README.md) | ⬜ | **530.** [Gyárfás’s planar degree-repetition problem](results/gyarfas-planar-degree-repetition/) | ✅ |
+| **246.** [Favacchio–Migliore on grids and the weak Lefschetz property](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/grid-weak-lefschetz/README.md) | ✅ | **530.** [Gyárfás’s planar degree-repetition problem](results/gyarfas-planar-degree-repetition/) | ✅ |
 | **247.** [Holleben’s questions on skeleta of simplicial complexes](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/holleben-skeleton-questions/README.md) | ⬜ | **531.** [Steinerberger’s quantitative Feldheim-tail conjecture](results/steinerberger-feldheim-tail/) | ✅ |
 | **248.** [Metsch’s conjecture on lines blocking the planes of PG(5,q)](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/metsch-plane-blockers/README.md) | ⬜ | **532.** [Achour’s saturation conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/achour-saturation/README.md) | ✅ |
 | **249.** [Erdős’s arbitrary-cardinal bipartization conjecture](results/erdos-arbitrary-cardinal-bipartization/) | ✅ | **533.** [Mallik–Diwan–Kothari degree-count conjecture](results/mallik-diwan-kothari-degree-count/) | ✅ |

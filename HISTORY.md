@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on grids and the weak Lefschetz property
+
+New Lean modules prove [Conjecture 8.1 of Favacchio and Migliore](results/grid-weak-lefschetz/FORMALIZATION.md) and decide the weak Lefschetz property for all grids on a smooth quadric.
+
 ## 28 December 2026 — A consecutive-width skew Schur interlacing counterexample
 
 For the shapes (2,2,1)/(1) and (3,3,2)/(2) over nine letters, both degree-15 Ehrhart numerators have real roots, and those roots fail to alternate. [Publication note](docs/research-results/skew-schur-width-interlacing/README.md).

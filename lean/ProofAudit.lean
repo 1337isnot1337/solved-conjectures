@@ -18922,7 +18922,17 @@ run_cmd do
     `ZakSelfEmbedding.selfPacks_of_card_le_ten,
     `ZakSelfEmbedding.isLeast_counterexample_order,
     `ZakSelfEmbedding.selfPacks_of_subcubic,
-    `ZakSelfEmbedding.selfPacks_iff_exists_hom]
+    `ZakSelfEmbedding.selfPacks_iff_exists_hom,
+    `GridWeakLefschetz.not_hasWLP_of_lt,
+    `GridWeakLefschetz.not_isLefschetz_of_lt,
+    `GridWeakLefschetz.hasWLP_iff,
+    `GridWeakLefschetz.exists_isLefschetz_iff,
+    `GridWeakLefschetz.sum_finrank_ker_ge,
+    `GridWeakLefschetz.sum_finrank_ker_add_finrank,
+    `GridWeakLefschetz.sum_finrank_ker_eq_square,
+    `GridWeakLefschetz.forcedValue_square,
+    `GridWeakLefschetz.exists_matching,
+    `GridWeakLefschetz.isGrid_gridPt]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
