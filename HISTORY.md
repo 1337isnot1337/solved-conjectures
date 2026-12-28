@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on compact sets and their squares
+
+New Lean modules prove that [no compact perfect set has a differentiable map onto its square](results/compact-perfect-set-square/FORMALIZATION.md), which answers a question of Ciesielski and Jasinski.
+
 ## 28 December 2026 — Lean proof on Żak’s self-embedding conjecture
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the counterexamples and the classifications](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-self-embedding/FORMALIZATION.md) for clique unions, subcubic graphs and all orders through fourteen. The Lean kernel performs the finite search.

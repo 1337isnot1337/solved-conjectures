@@ -10722,6 +10722,10 @@ modules=(
   Conjectures.ZakSelfEmbedding.Subcubic
   Conjectures.ZakSelfEmbedding.Levels
   Conjectures.ZakSelfEmbedding
+  Conjectures.CompactPerfectSetSquare.Cells
+  Conjectures.CompactPerfectSetSquare.SelfConsistent
+  Conjectures.CompactPerfectSetSquare.SmoothFixedPoint
+  Conjectures.CompactPerfectSetSquare
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

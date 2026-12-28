@@ -5582,6 +5582,10 @@ The Lean module [`HadamardGapDeficiency.lean`](https://github.com/1337isnot1337/
 
 The Lean module [`ZakSelfEmbedding.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/ZakSelfEmbedding.lean) proves the counterexamples and both classifications, with the finite search done in the Lean kernel. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-self-embedding/FORMALIZATION.md).
 
+## Ciesielski–Jasinski on differentiable maps of a compact set onto its square
+
+The Lean module [`CompactPerfectSetSquare.lean`](../lean/Conjectures/CompactPerfectSetSquare.lean) proves that a compact set with at least two points in a finite-dimensional space has no pointwise Lipschitz map onto its square. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/compact-perfect-set-square/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

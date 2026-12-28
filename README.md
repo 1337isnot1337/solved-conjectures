@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 617 ranked results:** ✅ 330 verified · 🟡🟢 75 partial · ⬜ 212 none
+**Lean proofs of the 617 ranked results:** ✅ 331 verified · 🟡🟢 75 partial · ⬜ 211 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -194,7 +194,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **200.** [Han’s simultaneous spherical-harmonic saturation question](results/han-spherical-harmonic-saturation/) | ✅ | **484.** [Erdős–Faudree–Gyárfás–Schelp girth-six question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-girth-six/README.md) | ⬜ |
 | **201.** [Steinerberger’s small-average eigenfunction norm question](results/steinerberger-small-average-eigenfunction-norms/) | 🟡 | **485.** [Horňák–Woźniak conjecture](results/hornak-wozniak/) | ✅ |
 | **202.** [Berndtsson’s conjecture on zeros close to the reals](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/berndtsson-zeros-near-reals/README.md) | ⬜ | **486.** [Alavi and coauthors on path irregular hosts](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-irregular-path-hosts/README.md) | ✅ |
-| **203.** [Ciesielski–Jasinski on differentiable maps of a compact set onto its square](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/compact-perfect-set-square/README.md) | ⬜ | **487.** [Żak’s self-embedding conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-self-embedding/README.md) | ✅ |
+| **203.** [Ciesielski–Jasinski on differentiable maps of a compact set onto its square](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/compact-perfect-set-square/README.md) | ✅ | **487.** [Żak’s self-embedding conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-self-embedding/README.md) | ✅ |
 | **204.** [Ortel–Schneider on radial limits of power series with bounded coefficients](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/radial-limits-small-coefficients/README.md) | ✅ | **488.** [Searles’ Fibonacci conjecture for comparative probability orders](results/searles-counterexample/) | ✅ |
 | **205.** [Erdős–Herzog–Piranian on exponents of univalent series](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-herzog-piranian-univalent-series/README.md) | ⬜ | **489.** [Dyer–Payne–Shalaby–Wicks’s Skolem pivot questions](results/rosa-skolem-pivots/) | 🟡 |
 | **206.** [Pommerenke’s questions on the discriminants of compact plane sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/discriminants-and-capacity/README.md) | ⬜ | **490.** [Erdős–Purdy–Straus triangle area ratio](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-straus-areas/README.md) | ⬜ |
