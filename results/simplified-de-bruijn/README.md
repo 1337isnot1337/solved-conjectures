@@ -28,4 +28,6 @@ With this rule every directed path first shifts forward and then backward. Long 
 - [Checker](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simplified-de-bruijn/rup.cpp) for the refutation of that system, with its [controls](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simplified-de-bruijn/test_rup.py).
 - [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simplified-de-bruijn/REVIEW.md).
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3661) with Claude Opus 5.6.
+
 **Lean status:** full. Both theorems are [proved in Lean](FORMALIZATION.md). The proof for $`n\ge4`$ does not depend on any computation. The case $`n=3`$ uses a finite refutation that the Lean kernel checks. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3246).

@@ -1,5 +1,7 @@
 # Lean formalization: word-representability of simplified de Bruijn graphs
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3661) with Claude Opus 5.6.
+
 Both theorems of [the written proof](PROOF.md) are proved in Lean. The main module is [SimplifiedDeBruijn.lean](../../lean/Conjectures/SimplifiedDeBruijn.lean), in namespace `SimplifiedDeBruijn`.
 
 ## Statements

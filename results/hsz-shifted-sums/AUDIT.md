@@ -30,7 +30,7 @@ This bounded review found the prior resolution of (B), but no earlier resolution
 
 Two other Codex sessions checked the complete proof at Git blob `7824efd5ca4010e494b727a21e6e6499f64a0000` against both numerical conditions. They checked the three centered summands, the alternative support sizes, the gcd counts, the two numerical contradictions and the first-difference construction. Both reported no gap. I then credited the prior result on assumption (B) and added the degree-four boundary argument. One of the same readers separately checked the degree-four construction and the comparison with the earlier example at blob `dd9b82e6cca3ac02fd017369b28dc5e95e5b2fa4`. The divisors and counts, including the exceptional quintuple of cubic divisors, agreed. On that reader’s advice I described (b) as a separate assumption, avoiding any implication between its hypothesis and the two domination conditions.
 
-These are internal written reviews. No external peer review or formal proof is claimed.
+These are internal written reviews. No external peer review is claimed. A [partial Lean formalization](FORMALIZATION.md) was added after these reviews.
 
 ## Reproducible checks
 

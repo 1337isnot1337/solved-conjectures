@@ -1,0 +1,43 @@
+{
+  "name": "Separated real zeros in products of right half-planes",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "analysis"
+  ],
+  "goal": "Prove2MeSeparatedRealZeros.separated_divergence",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeSeparatedRealZeros",
+      "title": "Separated real zeros in products of right half-planes — definitions",
+      "file": "Definitions/Def_Prove2MeSeparatedRealZeros.lean",
+      "natural_language_statement": "The tube over the positive orthant consists of complex vectors with strictly positive real parts in every coordinate. Real vectors embed coordinatewise.",
+      "source": "Berndtsson, p. 258. Theorem 1 and its construction for the positive orthant in Section 1 of the proof. https://doi.org/10.1007/BF02385999",
+      "tags": [
+        "analysis",
+        "several-complex-variables",
+        "zero-sets"
+      ],
+      "readback_sha256": "0c8180c7128a8996be06d827fef20a16da1fd92762bf6c185ee9527e6f63b8ba",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "definitions-readback.md"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeSeparatedRealZeros.separated_divergence",
+      "title": "Separated real zeros in products of right half-planes",
+      "file": "missions/berndtsson-zeros-near-reals/goal.lean",
+      "natural_language_statement": "For every n ≥ 2 there is a nonzero holomorphic function of modulus at most one on the product of n right half-planes, real on the positive orthant, with a set E of real zeros whose coordinates are within a factor two of each other. All but one fixed coordinate are integral, distinct zeros in E are at least one apart and the sum over E of the inverse nth powers of their norms diverges.\n\n[Original source](https://doi.org/10.1007/BF02385999) · [Published result](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/berndtsson-zeros-near-reals/README.md) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/berndtsson-zeros-near-reals/PROOF.md) · [Source and scope](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/berndtsson-zeros-near-reals/REVIEW.md) · [Problem 7.19](https://arxiv.org/pdf/1809.07200)",
+      "source": "Berndtsson, p. 258. Theorem 1 and its construction for the positive orthant in Section 1 of the proof. https://doi.org/10.1007/BF02385999",
+      "tags": [
+        "analysis",
+        "several-complex-variables",
+        "zero-sets"
+      ],
+      "readback_sha256": "5d8f59ae4b5fe88b7f0a59af23c685b852c44008cda32437f4df8bc1626b316d",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "goal-readback.md"
+    }
+  ],
+  "description": "description.md"
+}
