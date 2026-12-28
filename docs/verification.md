@@ -56,6 +56,14 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/large-coarse-structures/PROOF.md) is written and uses only standard facts on the distributivity number. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/large-coarse-structures/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
 
+## Dense systems of curves on surfaces
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/dense-curve-systems/PROOF.md) encodes a random curve of the family by its crossings with a triangulation that has few vertices. The [written checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/dense-curve-systems/REVIEW.md) record the digests that were read and light numerical checks of constants. The computation is not a step of the proof. It has no Lean verification.
+
+## The constant for polynomial curve systems
+
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polynomial-curve-systems/PROOF.md) uses the two estimates from the record on sparse curve systems, which are named with their exact statements. The [written checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polynomial-curve-systems/REVIEW.md) record the digest that was read and what was not checked again. There is no computation and no Lean verification.
+
 ## Pommerenke’s questions on the discriminants of compact plane sets
 
 The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/discriminants-and-capacity/PROOF.md) covers all compact sets in the first part and all connected compact sets in the second part. It uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/discriminants-and-capacity/REVIEW.md) gives the reviewed version, a numerical check and the search for earlier work.
@@ -5557,6 +5565,10 @@ The Lean module [`ThinSubsetsAlephOne.lean`](https://github.com/1337isnot1337/so
 ## Kroó’s question on polytopes that are not convex
 
 The Lean module [`KrooNonconvexPolytopes.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/KrooNonconvexPolytopes.lean) proves that the exceptional zero set of a symmetric star-like polytope need not be the union of its inner facets, and that for a polytope of this kind that is not convex it is not contained in the inner faces of dimension d − 2. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kroo-nonconvex-polytopes/FORMALIZATION.md).
+
+## Murai’s question on deficient values of Hadamard gap series
+
+The Lean module [`HadamardGapDeficiency.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/HadamardGapDeficiency.lean) proves both theorems, with a bound for the proximity functions that depends only on the gap ratio. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hadamard-gap-deficiency/FORMALIZATION.md).
 
 ## Dikranjan–Tkachenko–Tkachuk on suitable sets in Bohr topologies and in small groups
 
