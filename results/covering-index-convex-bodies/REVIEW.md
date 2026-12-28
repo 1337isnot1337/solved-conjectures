@@ -29,7 +29,7 @@ One reader also ran a separate small program on the pairs in Lemma 2, on random 
 
 The published version differs from the version they read in two ways. The operator names are typed differently, so that GitHub shows them. One remark in Section 5 now says that a cited bound concerns the illumination number, as one reader suggested.
 
-There is no Lean proof and no external refereeing.
+There is no external refereeing. A [Lean proof](FORMALIZATION.md) was added later.
 
 ## Numerical test
 

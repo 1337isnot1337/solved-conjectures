@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 613 ranked results:** ✅ 323 verified · 🟡🟢 75 partial · ⬜ 215 none
+**Lean proofs of the 613 ranked results:** ✅ 324 verified · 🟡🟢 75 partial · ⬜ 214 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -73,7 +73,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **79.** [Pairs of Gorenstein Hilbert function entries over every field](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gorenstein-hilbert-minima/README.md) | ⬜ | **361.** [Edel–Pott’s APN switching invariant problem](results/inverse-apn-switching/) | 🟡 |
 | **80.** [Alon–Bucić–Sudakov’s fixed-power conjecture for locally Ramsey graphs](results/erdos-805-local-ramsey/) | ✅ | **362.** [Prescribed dice tournaments and recurring ties](results/jeffries-dice-tournaments/) | ✅ |
 | **81.** [Algom’s question on Rajchman measures in Pisot bases](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pisot-rajchman-normality/README.md) | ⬜ | **363.** [Botsford’s interval-difference and cycle-spectrum conjectures](results/botsford-cycle-spectra/) | 🟡 |
-| **82.** [Mendès France on uniform distribution in Pisot Cantor sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mendes-france-pisot-cantor/README.md) | ⬜ | **364.** [Bezdek and Khan on the covering index of convex bodies](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/covering-index-convex-bodies/README.md) | ⬜ |
+| **82.** [Mendès France on uniform distribution in Pisot Cantor sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mendes-france-pisot-cantor/README.md) | ⬜ | **364.** [Bezdek and Khan on the covering index of convex bodies](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/covering-index-convex-bodies/README.md) | ✅ |
 | **83.** [Erdős–Hajnal on finite coloring numbers](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-finite-coloring-number/README.md) | ⬜ | **365.** [Lángi–Wang’s disk-average question for convex tilings](results/langi-wang-convex-tiling/) | 🟡 |
 | **84.** [Erdős’s one-third pinned-distance conjecture](results/erdos-general-position-pinned-distances/) | ✅ | **366.** [De Bernardi–Russo–Somaglia on tiling by rotund and smooth balls](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rotund-smooth-ball-tilings/README.md) | ⬜ |
 | **85.** [Aharoni–Korman’s fish bone conjecture for bounded width](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/aharoni-korman-fish-bone/README.md) | ⬜ | **367.** [Arista–Rivero's uniqueness conjecture](results/arista-rivero-uniqueness/) | ✅ |

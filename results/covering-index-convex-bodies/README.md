@@ -27,4 +27,4 @@ In the plane the disc does have the largest index, by Bezdek and Khan. For $`3\l
 - [Full proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/covering-index-convex-bodies/PROOF.md). It uses no computation.
 - [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/covering-index-convex-bodies/REVIEW.md).
 
-**Lean status.** Not formalized. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3581).
+**Lean status:** full. Both theorems are [proved in Lean](FORMALIZATION.md). See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3581).

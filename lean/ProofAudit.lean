@@ -18867,7 +18867,17 @@ run_cmd do
     `CommonUncountableChromatic.exists_countryman_order,
     `CommonUncountableChromatic.theorem_of_countryman,
     `CommonUncountableChromatic.aronszajn_graph,
-    `CommonUncountableChromatic.sierpinski_graph]
+    `CommonUncountableChromatic.sierpinski_graph,
+    `CoveringIndexConvexBodies.not_upperSemicontinuous_banachMazur,
+    `CoveringIndexConvexBodies.not_upperSemicontinuousOn_hausdorff,
+    `CoveringIndexConvexBodies.coin_jump_banachMazur,
+    `CoveringIndexConvexBodies.exists_coin_add_neg_lt,
+    `CoveringIndexConvexBodies.exists_coin_sum_lt,
+    `CoveringIndexConvexBodies.coin_discPow,
+    `CoveringIndexConvexBodies.coin_discPow_prod_interval,
+    `CoveringIndexConvexBodies.ball_not_maximizer,
+    `CoveringIndexConvexBodies.quotient_growth_even,
+    `CoveringIndexConvexBodies.quotient_growth_odd]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

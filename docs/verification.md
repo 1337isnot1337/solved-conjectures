@@ -5538,6 +5538,10 @@ The Lean module [`ErdosReddyReciprocal.lean`](https://github.com/1337isnot1337/s
 
 The Lean module [`CommonUncountableChromatic.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/CommonUncountableChromatic.lean) proves in ZFC that a graph on ω₁, its complement and their product can all have chromatic number ℵ₁ while every common subgraph of the graph and its complement is countably chromatic. The Countryman line is constructed in Lean. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/common-uncountable-chromatic-subgraphs/FORMALIZATION.md).
 
+## Bezdek and Khan on the covering index of convex bodies
+
+The Lean module [`CoveringIndexConvexBodies.lean`](../lean/Conjectures/CoveringIndexConvexBodies.lean) proves that the covering index of convex bodies is not upper semicontinuous, that it can decrease under Minkowski sums, and that the ball does not have the largest index in dimension 26 or higher. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/covering-index-convex-bodies/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

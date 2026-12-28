@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on the covering index of convex bodies
+
+New Lean modules give the negative answers to [three questions of Bezdek and Khan](results/covering-index-convex-bodies/FORMALIZATION.md), the last one in dimension 26 and higher.
+
 ## 28 December 2026 — Lean proof on common uncountably chromatic subgraphs
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3712) with Claude Opus 5.6. A new Lean module answers [Problems 4.2 and 4.3 of D. T. Soukup’s list](results/common-uncountable-chromatic-subgraphs/FORMALIZATION.md) in ZFC, with one graph for both. It also proves that a Countryman line exists.

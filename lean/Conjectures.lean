@@ -2776,3 +2776,4 @@ import Conjectures.InverseCliques
 import Conjectures.YangKappaDepth
 import Conjectures.ErdosReddyReciprocal
 import Conjectures.CommonUncountableChromatic
+import Conjectures.CoveringIndexConvexBodies
