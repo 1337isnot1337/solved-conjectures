@@ -16,7 +16,7 @@ The three readers checked the following points.
 - Step 1: Jensen’s formula on the circle around $`x_n`$, that the scaled discs do not meet the two fixed domains, and the two uses of Harnack’s inequality.
 - Step 2: the minimum principle on the discs without zeros, the conformal map to the half-plane, the representation of nonnegative harmonic functions there, and the conclusion that $`k=0`$.
 
-These are internal mathematical reviews by AI systems. The proof has not been refereed or formalized.
+These are internal mathematical reviews by AI systems. The proof has not been refereed. A [Lean proof](FORMALIZATION.md) was added later.
 
 ## Earlier work
 

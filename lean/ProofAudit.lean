@@ -19137,7 +19137,13 @@ run_cmd do
     `BeckerSchwarzianConvergence.limitMap_no_quasiconformal_extension_sphere,
     `BeckerSchwarzianConvergence.limitMap_laurent_zero,
     `BeckerSchwarzianConvergence.approximant_laurent_zero,
-    `BeckerSchwarzianConvergence.tendsto_weighted_preSchwarzian_testPoint]
+    `BeckerSchwarzianConvergence.tendsto_weighted_preSchwarzian_testPoint,
+    `RubelBoundedEntire.rubel_counterexample,
+    `RubelBoundedEntire.rubel_question_false,
+    `RubelBoundedEntire.E_eq,
+    `RubelBoundedEntire.disjoint_discs,
+    `RubelBoundedEntire.disjoint_sector_disc,
+    `RubelBoundedEntire.harnack]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
