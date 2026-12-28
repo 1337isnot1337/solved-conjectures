@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on paths that end at a non-peak point
+
+New Lean modules answer [Øksendal’s question](results/non-peak-points-finite-paths/FORMALIZATION.md). Every non-peak point of a compact plane set is the end of a simple arc of finite length in the set.
+
 ## 28 December 2026 — Lean proof on codegree and rigidity
 
 New Lean modules prove [that many common neighbours make a graph rigid](results/codegree-rigidity/FORMALIZATION.md), with the constant 1/16 for all graphs and the best possible dimension for large graphs. This answers a question of Krivelevich, Lew and Michaeli.

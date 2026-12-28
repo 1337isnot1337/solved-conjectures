@@ -11274,6 +11274,11 @@ modules=(
   Conjectures.StabbingTrianglesFlats.Scales
   Conjectures.StabbingTrianglesFlats.Signs
   Conjectures.StabbingTrianglesFlats
+  Conjectures.NonPeakPointsFinitePaths.Algebra
+  Conjectures.NonPeakPointsFinitePaths.Distance
+  Conjectures.NonPeakPointsFinitePaths.Field
+  Conjectures.NonPeakPointsFinitePaths.Transport
+  Conjectures.NonPeakPointsFinitePaths
   Conjectures.CodegreeRigidity.Basic
   Conjectures.CodegreeRigidity.Cone
   Conjectures.CodegreeRigidity.Contraction
