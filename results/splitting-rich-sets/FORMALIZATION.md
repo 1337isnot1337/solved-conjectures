@@ -1,5 +1,7 @@
 # Lean formalization of the splitting theorems for rich sets
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3755) with Claude Opus 5.6.
+
 Every numbered statement of the [proof for combinatorially rich sets](PROOF.md) and of the [proof for PP-rich sets](POLYNOMIALS.md) is proved in Lean, with no assumed theorem. The proofs use only the axioms `propext`, `Classical.choice` and `Quot.sound`.
 
 The main statements are in [SplittingRichSets.lean](../../lean/Conjectures/SplittingRichSets.lean). All names below are in the namespace `SplittingRichSets`.
@@ -57,7 +59,7 @@ theorem question_5_9 [IsDomain D] [Infinite S] (hι : IsDifferenceRing ι) {A : 
 
 ## Differences from the written proofs
 
-* The written proof cites a theorem of Bergelson, Johnson and Moreira for the finite set of formal polynomials. The Lean proof uses the [polynomial van der Waerden theorem](../../lean/Conjectures/PolynomialJSets/VanDerWaerden.lean) already proved in this repository. It is applied in the polynomial ring over `D` to the constant sequence $`X`$, so no finitely generated subgroup is needed. The result is `exists_formal_patterns`.
+* The written proof cites a theorem of Bergelson, Johnson and Moreira for the finite set of formal polynomials. The Lean proof uses the [polynomial van der Waerden theorem](https://github.com/1337isnot1337/solved-conjectures/blob/d484bf3304c38ab417d7d73572f4e023a8709da6/lean/Conjectures/PolynomialJSets/VanDerWaerden.lean#L352-L355) that [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) formalized with Claude Opus 5.6 in [PR 3665](https://github.com/1337isnot1337/solved-conjectures/pull/3665). It is applied in the polynomial ring over `D` to the constant sequence $`X`$, so no finitely generated subgroup is needed. The result is `exists_formal_patterns`.
 * For an optimum above $`\mu`$, Section 6 treats countable cofinality in successive stages. The Lean proof uses one transfinite recursion for all cofinalities. At each step it takes a row bound that is valid after deleting any set no larger than the part already used.
 * In Section 7 the disjoint sets of labels of increasing size are replaced by a function from the labels to the natural numbers for which each initial range of values has fewer than $`\tau`$ labels.
 

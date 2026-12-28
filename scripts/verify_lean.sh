@@ -10970,6 +10970,10 @@ modules=(
   Conjectures.KleeTricotFlats.Products
   Conjectures.KleeTricotFlats.Smooth
   Conjectures.KleeTricotFlats
+  Conjectures.InfiniteMidpointSets.Finite
+  Conjectures.InfiniteMidpointSets.Points
+  Conjectures.InfiniteMidpointSets.SmoothNorm
+  Conjectures.InfiniteMidpointSets
   Conjectures.SplittingRichSets.Families
   Conjectures.SplittingRichSets.Finite
   Conjectures.SplittingRichSets.Optimum
