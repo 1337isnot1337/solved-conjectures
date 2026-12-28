@@ -307,6 +307,8 @@ These entries have later solutions, pending claims or earlier work that affects 
 
 ## Supplements and corrections
 
+- [Real-rooted parking excedances at half density](../docs/research-results/parking-half-density/README.md). For m cars and n spaces with m < n and n ≥ 2m−1, the strict preference excedance polynomial has m simple negative roots. The roots strictly interlace as the number of cars increases with the number of spaces fixed.
+
 - [Two-set permutations, Erdős 197](../results/erdos-197-two-set-permutations/). A full Lean claim posted on 3 December predates this collection’s 12 December argument. The entry is unranked pending review.
 
 - [Signed sets with heterogeneous and biased labels](../results/borg-signed-set-strictness/). [thriller1982’s 10 December theorem](https://github.com/thriller1982/borg-signed-sets-chang-liu-liu-equality/blob/fac5524540503b24a46cf8ed17f02a3d74d998d4/PREPRINT.md#1-statement) proves the common-alphabet strictness criterion and classifies equality. The supplements treat coordinate-specific alphabets, biased labels and a restricted higher-intersection template.

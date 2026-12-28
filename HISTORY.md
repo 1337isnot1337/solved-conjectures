@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Real-rooted parking excedances at half density
+
+For m cars and n spaces with m < n and n ≥ 2m−1, the strict preference excedance polynomial has m simple negative roots. The roots strictly interlace as the number of cars increases with the number of spaces fixed. [Publication note](docs/research-results/parking-half-density/README.md).
+
 ## 28 December 2026 — Lean proof on optimal tree-decompositions
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the theorem for maximum degree four](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/optimal-tree-decompositions-degree-four/FORMALIZATION.md). The proof defines tree-decompositions and treewidth and shows that the complete graph on five vertices forces the bound of four.
