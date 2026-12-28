@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 546 ranked results:** ✅ 276 verified · 🟡🟢 71 partial · ⬜ 199 none
+**Lean proofs of the 546 ranked results:** ✅ 277 verified · 🟡🟢 71 partial · ⬜ 198 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -149,7 +149,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **155.** [Alon’s question on eliminating cycles in the torus](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-torus-spine/README.md) | ⬜ | **403.** [Sonntag–Teichert conjecture](results/sonntag-teichert/) | ✅ |
 | **156.** [Bukh–Matoušek–Nivasch on flats of codimension two that stab many triangles](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stabbing-triangles-flats/README.md) | ⬜ | **404.** [Erdős–Faudree–Gyárfás–Schelp girth-six question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-girth-six/README.md) | ⬜ |
 | **157.** [Myroshnychenko–Ryabogin–Saroglou on symmetric projections](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/symmetric-projections/README.md) | ⬜ | **405.** [Alavi and coauthors on path irregular hosts](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-irregular-path-hosts/README.md) | ✅ |
-| **158.** [Erdős’s prescribed critical point problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-prescribed-critical-points/README.md) | 🟡 | **406.** [Żak’s self-embedding conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-self-embedding/README.md) | ⬜ |
+| **158.** [Erdős’s prescribed critical point problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-prescribed-critical-points/README.md) | 🟡 | **406.** [Żak’s self-embedding conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-self-embedding/README.md) | ✅ |
 | **159.** [Erdős–Saks–Sós on induced trees at fixed excess](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-saks-sos-induced-trees/README.md) | ✅ | **407.** [Searles’ Fibonacci conjecture for comparative probability orders](results/searles-counterexample/) | ✅ |
 | **160.** [Berndtsson’s conjecture on zeros close to the reals](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/berndtsson-zeros-near-reals/README.md) | ⬜ | **408.** [Dyer–Payne–Shalaby–Wicks’s Skolem pivot questions](results/rosa-skolem-pivots/) | 🟡 |
 | **161.** [Ortel–Schneider on radial limits of power series with bounded coefficients](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/radial-limits-small-coefficients/README.md) | ⬜ | **409.** [Erdős–Purdy–Straus triangle area ratio](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-straus-areas/README.md) | ⬜ |
