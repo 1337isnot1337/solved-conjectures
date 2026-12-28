@@ -1,0 +1,46 @@
+{
+  "name": "How many disjoint blocks must a maximal intersecting family shatter?",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "extremal-set-theory",
+    "combinatorics"
+  ],
+  "goal": "Prove2MeShatteredSystems.two_sided_bound",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeShatteredSystems",
+      "title": "How many disjoint blocks must a maximal intersecting family shatter? — definitions",
+      "file": "Definitions/Def_Prove2MeShatteredSystems.lean",
+      "natural_language_statement": "A maximal intersecting family is inclusion-maximal among those in which every two members meet, including equal members. An r-system consists of disjoint r-sets. Shattering requires that all choices of one point per block occur as traces.",
+      "source": "Frankl and Pach, Problem 15. Theorem 1 in the proof for arbitrary block size. https://arxiv.org/pdf/2005.04880v1#page=10",
+      "tags": [
+        "extremal-set-theory",
+        "combinatorics",
+        "shattering",
+        "matchings"
+      ],
+      "readback_sha256": "bbceb368ca521146177ee532223fc13220fc4878ae28ad3accfea98c90b96a4b",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "definitions-readback.md"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeShatteredSystems.two_sided_bound",
+      "title": "How many disjoint blocks must a maximal intersecting family shatter?",
+      "file": "missions/shattered-matchings/goal.lean",
+      "natural_language_statement": "For each r ≥ 2 and every n ≥ 2, every maximal intersecting family on n points shatters at least ⌊n/(2r−1)⌋ disjoint r-element blocks. Some maximal intersecting family shatters no more than n/(2r−1) + Cᵣ n(log n/n)^((r−1)/(2(2r−1))) such blocks for a constant depending only on r.\n\n[Original source](https://arxiv.org/pdf/2005.04880v1#page=10) · [Published result](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/shattered-matchings/README.md) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/shattered-matchings/PROOF.md) · [Source and scope](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/shattered-matchings/REVIEW.md)",
+      "source": "Frankl and Pach, Problem 15. Theorem 1 in the proof for arbitrary block size. https://arxiv.org/pdf/2005.04880v1#page=10",
+      "tags": [
+        "extremal-set-theory",
+        "combinatorics",
+        "shattering",
+        "matchings"
+      ],
+      "readback_sha256": "54ce1cf4cece09f182ce385b7217573aefdb7c4bc28cb43fe89da9c29820821d",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "goal-readback.md"
+    }
+  ],
+  "description": "description.md"
+}

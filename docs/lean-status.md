@@ -154,11 +154,11 @@ proofs are documented separately in the catalogue and result package.
 
 The [Searles counterexample](../results/searles-counterexample/) uses an exact integer certificate. The [two checks](../results/searles-counterexample/PUBLICATION-REVIEW.md) are separate from the contributor's external formal work. The shared package has a [Lean proof](../results/searles-counterexample/FORMALIZATION.md) of both counts.
 
-The [Gilboa–Hefetz comparison, rainbow rectangles and Latin square congruence](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/lean-receipts-20261227.md#three-written-proofs) have written proofs and finite checks. None has a Lean proof.
+The [three written proofs](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/lean-receipts-20261227.md#three-written-proofs) noted on 27 December 2026 are the Gilboa–Hefetz comparison, rainbow rectangles and the Latin square congruence. Any later Lean proof of one has its own row in this file.
 
 The [shifted-sum counterexamples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hsz-shifted-sums/README.md) have a written proof and an exhaustive check in degree five for the displayed six-variable example. They have no Lean verification.
 
-Results without Lean formalization are listed in [Written results without Lean formalization](lean-status-written.md). These include the graph packing results for [Żak](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-graph-packing/README.md) and [Kaul–Reiniger](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kaul-reiniger-graph-packing/README.md). The [self-embedding counterexamples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-self-embedding/README.md) have a written proof and a [separate computational classification](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-self-embedding/SUBCUBIC.md).
+Results without Lean formalization are listed in [Written results without Lean formalization](lean-status-written.md). These include the graph packing results for [Żak](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-graph-packing/README.md). The [self-embedding counterexamples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-self-embedding/README.md) have a written proof and a [separate computational classification](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-self-embedding/SUBCUBIC.md).
 
 The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pythagorean-averages/REVIEW.md) have independently checked written proofs without Lean formalization.
 
@@ -534,6 +534,19 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 | Harary’s edge reconstruction conjecture (partial) | Partial | `EdgeReconstructionMinDegree.layers_after_stripping` proves parts 1–3 of the written result for a hypothetical pair of nonisomorphic graphs with the same edge deck and at least four edges, after stripping isolated vertices: both graphs have the same minimum degree $`d`$, no two degree-$`d`$ vertices are adjacent, and two adjacent vertices of remaining degree $`d`$ force the induced four-vertex path with the stated external neighbourhoods (`four_path`). The Laplacian eigenvalue conditions and the five-position cancellation are not formalized. [Scope](../results/edge-reconstruction/FORMALIZATION.md) |
 | Zhu’s vertex coloring game questions | Complete | Palette reversal on connected graphs for all 6 ≤ k < L. The vertex count and optional searches lie outside the statement. [Details](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/lean-status-receipts-20261226.md#receipt-38) |
 | Chae–Lee’s dense sumset conjecture | Partial | `ChaeLeeThreefoldSumsets.chaeLee_conjecture_5_1_false` disproves [Conjecture 5.1](../results/chae-lee-threefold-sumsets/) through binary vector spaces and odd summand counts. Other groups and even counts are not covered. [Scope](../results/chae-lee-threefold-sumsets/FORMALIZATION.md) |
+| Guo–Kang–Zwaneveld on vertex-transitive Seymour orientations | Complete | [Scope](../results/transitive-spheres/FORMALIZATION.md) |
+| Hajnal’s singular ordinal threshold | Partial | Theorems 1 and 2. Independence is not formalized. [Scope](../results/hajnal-singular-cardinal-threshold/FORMALIZATION.md) |
+| Bollobás–Erdős on a fixed irrational parameter | Complete | [Scope](../results/bollobas-erdos-fixed-irrational/FORMALIZATION.md) |
+| Kaul–Reiniger graph packing questions | Complete | [Scope](../results/kaul-reiniger-graph-packing/FORMALIZATION.md) |
+| Erdős–Kleitman on maximal unions of intersecting families | Complete | [Scope](../results/erdos-kleitman-maximal-unions/FORMALIZATION.md) |
+| Erdős–Moser on bilevel subgraphs | Partial | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-moser-bilevel-subgraphs/FORMALIZATION.md) |
+| Matching size Ramsey numbers for stars with a subdivided edge | Partial | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-faudree-subdivided-stars/FORMALIZATION.md) |
+| Erdős–Galvin–Hajnal’s strong-valency problem | Partial | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-galvin-hajnal-strong-valency/FORMALIZATION.md) |
+| Mohar–Wu’s fractional Erdős–Hajnal conjecture | Partial | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fractional-erdos-hajnal/FORMALIZATION.md) |
+| Nguyen–Scott–Seymour on cyclic triangles on both sides of a vertex | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-triangles-both-sides/FORMALIZATION.md) |
+| Zero forcing in powers of grids | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/grid-power-zero-forcing/FORMALIZATION.md) |
+| Gilboa–Hefetz comparison for rainbow bicliques | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gilboa-hefetz-degree/FORMALIZATION.md) |
+| Cho–Cummings–Defant–Sonneborn on rainbow rectangles | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cho-rainbow-rectangles/FORMALIZATION.md) |
 | Abdi–Schwarcz test for ideal clutters | Complete | [Scope](../results/abdi-schwarcz-mfmc-test/FORMALIZATION.md) |
 | Kothari–Vempala–Wein–Xu’s coloring conjecture | Complete | [Scope](../results/kvwx-colorability/FORMALIZATION.md) |
 | Nguyen’s splitting question for induced paths | Complete | [Scope](../results/nguyen-splitting/FORMALIZATION.md) |
