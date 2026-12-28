@@ -1,5 +1,7 @@
 # Lean formalization
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3450) with Claude Sonnet 5.6.
+
 The written theorems of this result are proved in Lean 4. The sources are
 [SqucoChromaticNumber.lean](../../lean/Conjectures/SqucoChromaticNumber.lean) and
 [SqucoChromaticNumber/Tables.lean](../../lean/Conjectures/SqucoChromaticNumber/Tables.lean),

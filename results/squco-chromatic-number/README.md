@@ -28,4 +28,6 @@ The vertices are the vectors of $`\mathbb F_q^3`$. Choose a set $`S`$ of points 
 - [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/squco-chromatic-number/REVIEW.md).
 - [Checker](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/squco-chromatic-number/check.py) for the explicit halves with $`43\le q\le179`$.
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3450) with Claude Sonnet 5.6.
+
 **Lean status:** full. The written theorems are [proved in Lean](FORMALIZATION.md). See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3259).
