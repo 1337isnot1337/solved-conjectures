@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 613 ranked results:** ✅ 309 verified · 🟡🟢 74 partial · ⬜ 230 none
+**Lean proofs of the 613 ranked results:** ✅ 310 verified · 🟡🟢 74 partial · ⬜ 229 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -280,7 +280,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **286.** [Sharp Fourier rank for plateaued spectra and the dimension of bent families](results/plateaued-fourier-rank/) | ✅ | **568.** [Benfield–Lippard’s stable Waring-gap symmetry conjecture](results/benfield-lippard-waring-gap-symmetry/) | ✅ |
 | **287.** [Hou–Wang’s expanded trees with shared minimum-degree neighbors](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hou-wang-shared-neighbors/README.md) | ⬜ | **569.** [Heim–Neuhauser–Tröger’s plane-partition polynomial Turán conjecture](results/heim-neuhauser-troeger-plane-partition-turan/) | ✅ |
 | **288.** [Aljohani–Bamberg–Cameron on forbidden single-point intersections](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-intersection-cocliques/README.md) | ⬜ | **570.** [Heim–Neuhauser’s plane-partition polynomization conjecture](results/heim-neuhauser-plane-partition-polynomization/) | ✅ |
-| **289.** [Frankl–Katona on sharp size thresholds for intersecting shadows](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/intersecting-shadow-threshold/README.md) | ⬜ | **571.** [Charlton et al.’s distinct D’Arcais zeros question](results/darcais-distinct-right-half-plane-zeros/) | ✅ |
+| **289.** [Frankl–Katona on sharp size thresholds for intersecting shadows](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/intersecting-shadow-threshold/README.md) | ✅ | **571.** [Charlton et al.’s distinct D’Arcais zeros question](results/darcais-distinct-right-half-plane-zeros/) | ✅ |
 | **290.** [Huang–Rao on the largest degrees in intersecting families](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/intersecting-family-degree/README.md) | ⬜ | **572.** [Rossi’s permutohedron characteristic-polynomial conjecture](results/rossi-permutohedron-roots/) | ✅ |
 | **291.** [Chen–Liu–Qi–Yang on full stars with bounded matching number](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/full-star-matching/README.md) | ⬜ | **573.** [Ferroni–Higashitani’s first-three interior Ehrhart question](results/ferroni-higashitani-early-interior-ehrhart/) | ✅ |
 | **292.** [Haslegrave–Michaeli–Nixon on the rigidity of complements](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bounded-degree-complement-rigidity/README.md) | ⬜ | **574.** [Ferroni–Morales–Panova’s cylindric Ehrhart-positivity conjecture](results/fmp-cylindric/) | 🟡 |

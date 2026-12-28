@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on intersecting shadows
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the sharp size thresholds in the intersecting shadow inequality](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/intersecting-shadow-threshold/FORMALIZATION.md), which answer Problem 7.4 of Frankl and Katona.
+
 ## 28 December 2026 — Lean proof on radial limits of power series
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the theorem on prescribed radial limits with small coefficients](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/radial-limits-small-coefficients/FORMALIZATION.md) and its corollaries.
