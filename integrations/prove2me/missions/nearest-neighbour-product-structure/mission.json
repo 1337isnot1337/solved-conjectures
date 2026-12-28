@@ -1,0 +1,46 @@
+{
+  "name": "Nearest-neighbour graphs beyond products with a bounded-treewidth factor",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "discrete-geometry",
+    "graph-theory"
+  ],
+  "goal": "Prove2MeNearestNeighbourProducts.no_product_bound",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeNearestNeighbourProducts",
+      "title": "Nearest-neighbour graphs beyond products with a bounded-treewidth factor — definitions",
+      "file": "Definitions/Def_Prove2MeNearestNeighbourProducts.lean",
+      "natural_language_statement": "A tree decomposition covers every edge in a bag. The tree nodes carrying any one vertex induce a nonempty connected graph. A width bound k permits at most k + 1 vertices per bag. Every selected point is at least as close as any eligible unselected point. A point may not choose itself.",
+      "source": "Dvořák, Huynh, Joret, Liu and Wood, Conjecture 28. Theorem 1 of the linked proof. https://arxiv.org/pdf/2001.08860#page=14",
+      "tags": [
+        "discrete-geometry",
+        "graph-theory",
+        "nearest-neighbors",
+        "graph-products"
+      ],
+      "readback_sha256": "e0448daebdf4802c525e1636315fb7c1f02e2c209b6dab79ef01beaab098c1af",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "definitions-readback.md"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeNearestNeighbourProducts.no_product_bound",
+      "title": "Nearest-neighbour graphs beyond products with a bounded-treewidth factor",
+      "file": "missions/nearest-neighbour-product-structure/goal.lean",
+      "natural_language_statement": "Fix a dimension d ≥ 3, a neighbor count k ≥ 2, a positive number m of paths and a treewidth bound t ≥ 0. Some finite k-nearest-neighbor graph in Euclidean d-space fails to embed into the strong product of any graph of treewidth at most t with m two-way infinite paths.\n\n[Original source](https://arxiv.org/pdf/2001.08860#page=14) · [Published result](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/nearest-neighbour-product-structure/README.md) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/nearest-neighbour-product-structure/PROOF.md) · [Source and scope](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/nearest-neighbour-product-structure/REVIEW.md)",
+      "source": "Dvořák, Huynh, Joret, Liu and Wood, Conjecture 28. Theorem 1 of the linked proof. https://arxiv.org/pdf/2001.08860#page=14",
+      "tags": [
+        "discrete-geometry",
+        "graph-theory",
+        "nearest-neighbors",
+        "graph-products"
+      ],
+      "readback_sha256": "958689d5674cd2ceec6d1541fc691837848e9a36565ebf25084c9522bbce22d1",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "goal-readback.md"
+    }
+  ],
+  "description": "description.md"
+}

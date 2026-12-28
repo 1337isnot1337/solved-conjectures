@@ -2,7 +2,7 @@
 
 **Theorem.** In every finite tree other than $K_2$, one choice of vertex signs makes **all** adjacency eigenvalues with rational square main simultaneously. In particular the switching conjecture holds for every tree whose eigenvalues all have integral squares, including all integral trees. No diameter bound is needed.
 
-The other eigenvalues can be arbitrary. This is a partial answer to [Akbari, Kumar, Mohar and Pragada, Problem 1.6](https://arxiv.org/pdf/2609.27046#page=4) and [issue #306](https://github.com/1337isnot1337/solved-conjectures/issues/306). A [second criterion](#a-consequence-for-the-other-eigenvalues) below sometimes covers the remaining eigenvalues as well.
+The other eigenvalues can be arbitrary. This is a partial answer to [Akbari, Kumar, Mohar and Pragada, Problem 1.6](https://arxiv.org/pdf/2609.27046#page=5) and [issue #306](https://github.com/1337isnot1337/solved-conjectures/issues/306). A [second criterion](#a-consequence-for-the-other-eigenvalues) below sometimes covers the remaining eigenvalues as well.
 
 ## Groups and a support bound
 
@@ -144,4 +144,4 @@ Start with all distinct rational factors. While there are $m$ left, discard any 
 
 [Akbari, França, Ghasemian, Javarsineh and de Lima](https://doi.org/10.1016/j.laa.2020.04.029) posed the switching conjecture. See also [the later formulation and asymptotic theorems](https://arxiv.org/abs/2609.27046), the [diameter-four tree result](https://github.com/Horace-Maxwell/ai4math-results/blob/main/papers/switching-diam4/note.pdf), and the [earlier research here](https://github.com/1337isnot1337/solved-conjectures/blob/c4de2be0cd812830d22ab6d7217967eeafef4d06/research/switching-main-eigenvalues/README.md). The arguments above cover arbitrary diameters under the indicated spectral restriction. The [search record](https://github.com/1337isnot1337/solved-conjectures/issues/306#issuecomment-7650859560) and later searches on integral trees, eigenvalues with integer squares and simultaneous switching gave no earlier proof of this statement. The searches have finite coverage.
 
-This AI-assisted written proof has author checks and two finite calculations. No Lean verification or independent review is claimed. General trees, regular graphs and the unrestricted conjecture remain outside the conclusion.
+This AI-assisted written proof has author checks and two finite calculations. No Lean verification or independent review is claimed. General trees, regular graphs and the unrestricted conjecture remain outside the conclusion. A [later Lean proof by wispiANt](https://github.com/wispiANt/lean-proofs/tree/afef918cc1b99b5afaacbb2136f565436ee8ea82/tree-switching-zero), published on December 21, 2026, covers all eigenvalues of every tree with at least three vertices.

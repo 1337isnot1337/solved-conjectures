@@ -1365,4 +1365,3 @@ theorem no_dominated_inputs_136 (h h' : ℕ → ℕ) (hh : IsOSequence h) (h'0 :
   omega
 
 end HszShiftedSums
-

@@ -1,8 +1,10 @@
 # Lean formalization
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3403) with Claude Sonnet 5.6.
+
 Source: [HszShiftedSums.lean](../../lean/Conjectures/HszShiftedSums.lean), namespace `HszShiftedSums`.
 
-This covers the theorems of the [written proof](PROOF.md). Only the allowed axioms are used: `propext`, `Classical.choice` and `Quot.sound`.
+**The formalization is partial.** The counterexamples and the degree-four theorem in the [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hsz-shifted-sums/PROOF.md) use only `propext`, `Classical.choice` and `Quot.sound`. The statement that five is the first failing degree for a principal second input takes Theorem 3.9 of Hà, Stokes and Zanello as an explicit hypothesis.
 
 ## Model
 

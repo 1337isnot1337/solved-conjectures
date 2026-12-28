@@ -1,0 +1,43 @@
+{
+  "name": "Square-root blowups of graphs of pathwidth four",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "graph-theory"
+  ],
+  "goal": "Prove2MePathwidthFourBlowups.square_root_blowup",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MePathwidthFourBlowups",
+      "title": "Square-root blowups of graphs of pathwidth four — definitions",
+      "file": "Definitions/Def_Prove2MePathwidthFourBlowups.lean",
+      "natural_language_statement": "A clique minor consists of nonempty connected branch sets, pairwise disjoint with an edge between each two. A path decomposition is a nonempty finite sequence of bags that covers every vertex and edge. The indices carrying a vertex form an interval. A bound k on pathwidth permits bags of at most k + 1 vertices. Containment in a blowup is a map of vertices with bounded fiber sizes taking adjacent vertices to equal or adjacent images.",
+      "source": "Distel and coauthors, question on bounded pathwidth in graph blowups. https://arxiv.org/pdf/2212.08739#page=15",
+      "tags": [
+        "graph-theory",
+        "graph-minors",
+        "blowups"
+      ],
+      "readback_sha256": "fdcc52e3aced8197279af8e97c067187293327f34004f4a288f891b591336f71",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "definitions-readback.md"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MePathwidthFourBlowups.square_root_blowup",
+      "title": "Square-root blowups of graphs of pathwidth four",
+      "file": "missions/pathwidth-four-blowups/goal.lean",
+      "natural_language_statement": "For each fixed positive r there is C > 0 such that every n-vertex graph excluding the complete graph of order r as a minor is a subgraph of a blowup of a graph of pathwidth at most four in which each vertex is replaced by a clique of size at most C√n.\n\n[Original source](https://arxiv.org/pdf/2212.08739#page=15) · [Published result](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/pathwidth-four-blowups/README.md) · [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/pathwidth-four-blowups/PROOF.md) · [Source and scope](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/pathwidth-four-blowups/REVIEW.md)",
+      "source": "Distel and coauthors, question on bounded pathwidth in graph blowups. https://arxiv.org/pdf/2212.08739#page=15",
+      "tags": [
+        "graph-theory",
+        "graph-minors",
+        "blowups"
+      ],
+      "readback_sha256": "41f5390cf5ab715b4de861913504232724ab9a40e21ee1b625585ee7b0f7788e",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "goal-readback.md"
+    }
+  ],
+  "description": "description.md"
+}
