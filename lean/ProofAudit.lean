@@ -18540,7 +18540,16 @@ run_cmd do
     `CampbellPrimitiveUnivalent.classS_question_false,
     `CampbellPrimitiveUnivalent.isClassS_fS,
     `CampbellPrimitiveUnivalent.not_normal_primitive_fS,
-    `CampbellPrimitiveUnivalent.hasDerivAt_primitive]
+    `CampbellPrimitiveUnivalent.hasDerivAt_primitive,
+    `GemHomThreshold.homThreshold_gem,
+    `GemHomThreshold.homThreshold_gem_ne,
+    `GemHomThreshold.large_gem_free_colorable,
+    `GemHomThreshold.proposition_two,
+    `GemHomThreshold.host_not_colorable,
+    `GemHomThreshold.lemma_one_components,
+    `GemHomThreshold.lemma_one_edges,
+    `GemHomThreshold.lemma_one_odd_walk,
+    `GemHomThreshold.graphVCDim_le_iff]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

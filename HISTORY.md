@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on the homomorphism threshold of the gem
+
+New Lean modules prove [that the homomorphism threshold of the gem is 2/5](results/homomorphism-threshold-gem/FORMALIZATION.md), also for graphs of bounded VC-dimension.
+
 ## 28 December 2026 — Lean proof on primitives of univalent functions
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the negative answer to Campbell’s question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/campbell-primitive-univalent/FORMALIZATION.md), also for functions without zeros and for the class $`S`$.

@@ -12,7 +12,7 @@ The *homomorphism threshold* $`\delta_{\hom}(H)`$ is the smallest number with th
 
 [Review](REVIEW.md) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3386)
 
-**Lean status.** Not formalized.
+**Lean status:** full. Both thresholds of the gem are [proved in Lean](FORMALIZATION.md) to be $`\frac25`$.
 
 ## How the proof works
 
