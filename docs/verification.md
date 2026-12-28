@@ -5129,6 +5129,10 @@ The Lean module [`FractionalErdosHajnal.lean`](https://github.com/1337isnot1337/
 
 The Lean module [`TournamentTrianglesBothSides.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/TournamentTrianglesBothSides.lean) proves the written results and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-triangles-both-sides/FORMALIZATION.md).
 
+## Zero forcing in powers of grids
+
+The Lean module [`GridPowerZeroForcing.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/GridPowerZeroForcing.lean) proves the written results and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/grid-power-zero-forcing/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

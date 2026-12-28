@@ -544,6 +544,7 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 | Erdős–Galvin–Hajnal’s strong-valency problem | Partial | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-galvin-hajnal-strong-valency/FORMALIZATION.md) |
 | Mohar–Wu’s fractional Erdős–Hajnal conjecture | Partial | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fractional-erdos-hajnal/FORMALIZATION.md) |
 | Nguyen–Scott–Seymour on cyclic triangles on both sides of a vertex | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-triangles-both-sides/FORMALIZATION.md) |
+| Zero forcing in powers of grids | Complete | [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/grid-power-zero-forcing/FORMALIZATION.md) |
 | Abdi–Schwarcz test for ideal clutters | Complete | [Scope](../results/abdi-schwarcz-mfmc-test/FORMALIZATION.md) |
 | Kothari–Vempala–Wein–Xu’s coloring conjecture | Complete | [Scope](../results/kvwx-colorability/FORMALIZATION.md) |
 | Nguyen’s splitting question for induced paths | Complete | [Scope](../results/nguyen-splitting/FORMALIZATION.md) |

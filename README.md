@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 562 ranked results:** ✅ 277 verified · 🟡🟢 72 partial · ⬜ 213 none
+**Lean proofs of the 562 ranked results:** ✅ 278 verified · 🟡🟢 72 partial · ⬜ 212 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -191,7 +191,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **197.** [An unbranched level curve of infinite length for a bounded analytic function](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unbranched-level-curve/README.md) | ⬜ | **453.** [Merlini–Sala–Sala conjecture](results/merlini-sala-sala/) | ✅ |
 | **198.** [Absolutely convergent Taylor series and the choice of the centre](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/taylor-series-centre/README.md) | ⬜ | **454.** [Chaudhary–Khmiri–Mazhouda conjecture](results/chaudhary-khmiri-mazhouda/) | ⬜ |
 | **199.** [Rubel’s question on ranges and bounded univalent perturbations](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-range-univalent-perturbation/README.md) | ⬜ | **455.** [Welton–Khudairi–Tuite terminal-set conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/welton-khudairi-tuite-terminal-set/README.md) | ⬜ |
-| **200.** [White’s question on Volterra values of holomorphic operator functions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/volterra-values/README.md) | ⬜ | **456.** [Zero forcing in powers of grids](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/grid-power-zero-forcing/README.md) | ⬜ |
+| **200.** [White’s question on Volterra values of holomorphic operator functions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/volterra-values/README.md) | ⬜ | **456.** [Zero forcing in powers of grids](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/grid-power-zero-forcing/README.md) | ✅ |
 | **201.** [Bollobás–Erdős on a fixed irrational parameter](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bollobas-erdos-fixed-irrational/README.md) | ✅ | **457.** [Fractional general position conjecture for square grids](results/fractional-general-position-square-grids/) | ✅ |
 | **202.** [Erdős–Rényi’s singular radii question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-renyi-singular-radii/README.md) | ✅ | **458.** [Cioba–Savvas shutout number conjecture](results/cioba-savvas-shutout-number/) | ✅ |
 | **203.** [Constantinescu’s question on the stability of hyperbolic sewings](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/constantinescu-sewing-stability/README.md) | ⬜ | **459.** [Mobile general position complexity](results/mobile-general-position-complexity/) | 🟡 |
