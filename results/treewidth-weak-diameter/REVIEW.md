@@ -20,7 +20,7 @@ Claude wrote the proof. Two OpenAI Codex sessions that did not take part in deve
 
 One reader suggested two clarifications in Section 4, on the distance modulo 4 and on the second color. They are in Git blob `ed44fadaf227c530846df8b8415c461b437e2a21`. The present text, Git blob `00862e03fed7c2d21b6e76b4cace864620a32c05`, differs from that version in one place: display (4) writes `\lt` for a less-than sign so that GitHub renders it. The argument is unchanged. The readers did not search for earlier work, run a program or check the remarks in Section 5.
 
-There is no Lean proof and no external refereeing.
+There is no external refereeing. A [Lean proof](FORMALIZATION.md) was added later.
 
 ## Numerical tests
 

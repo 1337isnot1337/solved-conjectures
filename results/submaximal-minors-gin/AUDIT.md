@@ -18,7 +18,15 @@ The source is [Yu, *On the weak and strong Lefschetz properties for initial idea
 
 ## Mathematical readings
 
-An OpenAI Codex session that took no part in the work read the whole [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/submaximal-minors-gin/PROOF.md), compared the statements with the paper, and found no gap. Two references in the text follow its suggestions. A second independent reading has been requested.
+An OpenAI Codex session that took no part in the work read the whole [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/submaximal-minors-gin/PROOF.md), compared the statements with the paper, and found no gap. Two references in the text follow its suggestions.
+
+On 28 December 2026 a second OpenAI Codex session, independent of the author and the first reader, read the full [submitted proof](https://github.com/1337isnot1337/solved-conjectures/blob/4b9eacff7104d1b2046583638164cbbab74c1f52/results/submaximal-minors-gin/PROOF.md) and found no gap. Its SHA-256 digest is `8cd6d020a86343853b0c90997161515994b114d2b38dec822bee5b972ba4b976`. This was an internal review.
+
+The reader checked the specialization for both orders of the deleted row and column. At a fixed distance from the diagonal, reduction modulo the first linear factor with a nonzero coefficient proves independence, including the case of a single constant. The quotient is finite dimensional, so the kernel of the specialization supplies the required number of parameters.
+
+The shifted two-variable summands have the same middle degree. For a map ending above the middle degree, the bijection from the reflected degree factors through that map whenever the reflected degree is at most the starting degree. This gives the surjectivity assertion. In [Yu’s Lemma 2.4](https://arxiv.org/pdf/2506.05193v2#page=5), place the Lefschetz element first, followed by the parameters. The resulting power is a power of the fourth variable. The lower bounds for the lengths of the monomial chains add up to the full dimension, so no chain can be longer and none can start in a higher degree.
+
+The reader compared [Question 2](https://arxiv.org/pdf/2506.05193v2#page=28) and checked the classification in Corollary 2 against [Yu’s main theorem](https://arxiv.org/pdf/2506.05193v2#page=2) and the three rectangular exceptions on [pages 27 and 28](https://arxiv.org/pdf/2506.05193v2#page=27). The cited results, including Yu’s computations, were taken as inputs.
 
 ## Computer check
 

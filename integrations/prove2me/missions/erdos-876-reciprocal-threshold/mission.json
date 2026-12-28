@@ -1,0 +1,44 @@
+{
+  "name": "A sharp asymptotic expansion for reciprocal tails after powers of two",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "number-theory",
+    "analysis"
+  ],
+  "goal": "Prove2MeReciprocalTail.fixed_gap_expansion",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeReciprocalTail",
+      "title": "A sharp asymptotic expansion for reciprocal tails after powers of two — definitions",
+      "file": "Definitions/Def_Prove2MeReciprocalTail.lean",
+      "natural_language_statement": "A finite tail has no term equal to a subset sum of smaller terms plus a remainder below d. Write q = d−1+k, c = k(k+2)/(2q) and m = ⌈k/2⌉. The price is log(k+1)/q, b₁ = k/2 + k/(2(k+1)) + (d−1)/(q(k+1)), and Bₖ = log(cm/(k+1)) + γ − 1 − (k+1)(Hₘ−1)/k with Euler’s constant and the harmonic number.",
+      "source": "Erdős problem 876 and Yang’s Problem 5.3. Fixed-d expansion (1) in the third-term theorem. https://www.erdosproblems.com/876",
+      "tags": [
+        "number-theory",
+        "analysis",
+        "reciprocal-sums"
+      ],
+      "readback_sha256": "db61b574fc9ca22cf1845c8a8d80a824898e1a7f9fbb02420e8f0c278f9e7301",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "definitions-readback.md"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeReciprocalTail.fixed_gap_expansion",
+      "title": "A sharp asymptotic expansion for reciprocal tails after powers of two",
+      "file": "missions/erdos-876-reciprocal-threshold/goal.lean",
+      "natural_language_statement": "Fix d ≥ 2. For admissible sets with minimum at least N let R(N) be the supremum of their reciprocal mass. There is a unique positive integer k maximizing log(k+1)/(d−1+k), with value C. Then N(R(N)−C) − b₁ − 2(log N−log log N+Bₖ)/(k+2) tends to zero, with b₁ and Bₖ as in the definition bundle.\n\n[Original source](https://www.erdosproblems.com/876) · [Published result](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/erdos-876-reciprocal-threshold/README.md) · [Proof 1](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/erdos-876-reciprocal-threshold/PROOF.md) · [Proof 2](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/erdos-876-reciprocal-threshold/SHARP.md) · [Source and scope](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/erdos-876-reciprocal-threshold/AUDIT.md) · [Original question](https://users.renyi.hu/~p_erdos/1977-27.pdf#page=10)",
+      "source": "Erdős problem 876 and Yang’s Problem 5.3. Fixed-d expansion (1) in the third-term theorem. https://www.erdosproblems.com/876",
+      "tags": [
+        "number-theory",
+        "analysis",
+        "reciprocal-sums"
+      ],
+      "readback_sha256": "9133fd1556a6bb12471edea75e5ff8ffdeedd4a5d913556789f12cb9d1f40f96",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "goal-readback.md"
+    }
+  ],
+  "description": "description.md"
+}
