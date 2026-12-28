@@ -4,6 +4,14 @@
 
 New Lean modules answer [Yu’s Question 2](results/submaximal-minors-gin/FORMALIZATION.md) without assumptions, with the explicit generic initial ideal. The classification of all sizes takes Yu’s published results as a hypothesis.
 
+## 28 December 2026 — Lean proof on groups containing all abelian groups of a given order
+
+New Lean modules answer [Cameron’s question](results/abelian-minimum-covers/FORMALIZATION.md) for all powers of two, for primes larger than the exponent, and for odd primes with exponent at most five.
+
+## 28 December 2026 — Lean proof on dense normal subgroups of just infinite groups
+
+New Lean modules construct [a hereditarily just infinite profinite group with a proper dense normal subgroup](results/just-infinite-dense-normal-subgroup/FORMALIZATION.md) that is not virtually abelian. This answers a problem of Caprace and Monod.
+
 ## 28 December 2026 — Lean proof on fractional chromatic number and χ-boundedness
 
 New Lean modules give [negative answers to both questions of Nguyen](results/fractional-chi-boundedness/FORMALIZATION.md), with a construction from shift graphs that replaces the digraph on a sphere.
@@ -11,6 +19,10 @@ New Lean modules give [negative answers to both questions of Nguyen](results/fra
 ## 28 December 2026 — Lean proof on unexpected systems of parameters
 
 New Lean modules answer [Holleben’s Question 7.2](results/unexpected-parameters-acyclic/FORMALIZATION.md). Collapsible balls with an unexpected system of parameters exist in every dimension from two on, and acyclic complexes of smaller dimension have none.
+
+## 28 December 2026 — Lean proof on degrees in intersecting families
+
+New Lean modules prove [the sharp bound for the (k+2)-nd largest degree of an intersecting family](results/intersecting-family-degree/FORMALIZATION.md) for all large ranks, and an absolute additive gap for all ranks. This answers a question of Huang and Rao.
 
 ## 28 December 2026 — Lean proof on stretched exponential frequencies
 
