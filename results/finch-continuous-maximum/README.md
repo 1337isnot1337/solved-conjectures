@@ -20,4 +20,8 @@ Finch [conjectured](https://arxiv.org/pdf/math/9912036#page=5) that his proposed
 ```
 The [junction argument](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/finch-continuous-maximum/JUNCTIONS.md) gives three explicit sequences of such points. A supporting line shared by the continuous graph and the discrete points produces another shared line at a larger integer.
 
-See the [sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/finch-continuous-maximum/AUDIT.md) for the independent written reviews and the distinction from the earlier solution of the discrete maximization problem. There is no Lean formalization of these continuous results.
+See the [sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/finch-continuous-maximum/AUDIT.md) for the independent written reviews and the distinction from the earlier solution of the discrete maximization problem.
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3685) with Claude Opus 5.6.
+
+**Lean status:** full. The integral bound, the counterexample and the integer coincidences are [proved in Lean](FORMALIZATION.md). The exact supremum stays open.

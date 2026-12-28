@@ -1,5 +1,7 @@
 # Lean formalization of the blowup threshold interval
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3692) with Claude Opus 5.6.
+
 Theorem 1 and Corollary 2 of the [written proof](PROOF.md) are fully proved in Lean, with no assumed theorem. The main file is [BlowupThresholdInterval.lean](../../lean/Conjectures/BlowupThresholdInterval.lean), and all names below are in the namespace `BlowupThresholdInterval`.
 
 ## Definitions

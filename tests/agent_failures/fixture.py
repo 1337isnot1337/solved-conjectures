@@ -124,7 +124,9 @@ def write(root, files):
 
 def catalogue_files(rs):
     files = {"README.md": readme(rs), "CONTENTS.md": contents(rs),
-             "docs/lean-status.md": status_page(rs, "Lean verification status", {"full", "partial"}),
+             "docs/lean-status.md": status_page(rs, "Lean verification status", {"full"},
+                                                "[Partial proofs](lean-status-partial.md) have their own page.\n\n"),
+             "docs/lean-status-partial.md": status_page(rs, "Partial Lean proofs", {"partial"}),
              "docs/lean-status-written.md": status_page(rs, "Written results without a shared Lean proof", {"none"})}
     for r in rs:
         files[f"results/{r.slug}/README.md"] = landing(r)
