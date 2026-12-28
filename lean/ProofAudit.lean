@@ -19249,7 +19249,14 @@ run_cmd do
     `SplittingRichSets.question_5_8,
     `SplittingRichSets.question_5_9,
     `SplittingRichSets.pprich_iff_exists_mem,
-    `SplittingRichSets.isDifferenceRing_pnat]
+    `SplittingRichSets.isDifferenceRing_pnat,
+    `RotundSmoothBallTilings.theorem1,
+    `RotundSmoothBallTilings.corollary2,
+    `RotundSmoothBallTilings.Stage.lemma3,
+    `RotundSmoothBallTilings.Stage.lemma4,
+    `RotundSmoothBallTilings.rotund_iff_strictConvexSpace,
+    `RotundSmoothBallTilings.continuum_le_density_of_disjoint_tiling,
+    `RotundSmoothBallTilings.disjoint_unit_balls_iff]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
