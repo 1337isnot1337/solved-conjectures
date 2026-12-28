@@ -19577,7 +19577,9 @@ run_cmd do
     `NormalityBeyondPisot.branch_of_continuous_tests,
     `NormalityBeyondPisot.conditional_tail,
     `NormalityBeyondPisot.branch_atomless,
-    `HindmanStraussDensityJ.jset_counterexample]
+    `HindmanStraussDensityJ.jset_counterexample,
+    `HindmanStraussDensityJ.fails_preservation,
+    `HindmanStraussDensity.density_necessity]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

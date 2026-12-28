@@ -393,7 +393,7 @@ open Classical in
 /-- Enumerate all finite sets directly, without subtracting their minima.
 A rejected pattern contributes an empty block. -/
 noncomputable def place (e : ℕ → Finset ℕ) (k : ℕ) : Finset ℕ :=
-  let past := fun i => if h : i < k then place e i else ∅
+  let past := fun i => if _h : i < k then place e i else ∅
   let T := 1 + 10 * ((e k).sup id + (range k).sup fun i => (past i).sup id)
   if GoodPattern (earlier past k) (e k) then (e k).image (T + ·) else ∅
 termination_by k
@@ -404,7 +404,7 @@ theorem place_spec (e : ℕ → Finset ℕ) (k : ℕ) :
       place e k = if GoodPattern (earlier (place e) k) (e k) then
         (e k).image (T + ·) else ∅ := by
   let past := fun i => if i < k then place e i else ∅
-  have he (i : ℕ) (hi : i < k) : past i = place e i := if_pos hi
+  have he (i : ℕ) (hi : i < k) : past i = place e i := ite_eq_left hi
   let M := (range k).sup fun i => (past i).sup id
   refine ⟨1 + 10 * ((e k).sup id + M), by omega, by omega, ?_, ?_⟩
   · intro i hi a ha
@@ -432,7 +432,7 @@ theorem place_rules (e : ℕ → Finset ℕ) : Rules (place e) := by
     rw [he] at ha hb
     split at ha
     · rename_i hg
-      rw [if_pos hg] at hb
+      rw [ite_eq_left hg] at hb
       obtain ⟨u,_,rfl⟩ := mem_image.mp ha
       obtain ⟨v,hv,rfl⟩ := mem_image.mp hb
       have hv' : v ≤ (e k).sup id := Finset.le_sup (f := id) hv
@@ -457,7 +457,7 @@ theorem place_contains {e : ℕ → Finset ℕ} {k : ℕ} (hg : GoodPattern (cro
     ⟨hg.1, fun a ha b hb hab c hc d hd hcd hmem =>
       hg.2 a ha b hb hab c hc d hd hcd ⟨k,hmem⟩⟩
   refine ⟨T,hT,fun a ha => ?_⟩
-  rw [he, if_pos h]
+  rw [he, ite_eq_left h]
   exact mem_image_of_mem _ ha
 
 /-- An admissible sequence of blocks whose union is a J-set. -/
@@ -472,9 +472,9 @@ theorem exists_blocks_j : ∃ B : ℕ → Finset ℕ, Rules B ∧
   obtain ⟨T,hT,hmem⟩ := place_contains hg
   let t : ℕ+ := ⟨T,hT⟩
   refine ⟨t,H,hH,fun j => ⟨n,?_⟩⟩
-  have hsum : (shiftSum t (fun i => x i j) H : ℕ) = T + ∑ i ∈ H, (x i j : ℕ) := by
+  have hsum : ((shiftSum t (fun i => x i j) H : ℕ+) : ℕ) = T + ∑ i ∈ H, (x i j : ℕ) := by
     have h := toInt_shiftSum t (fun i => x i j) H
-    change ((shiftSum t (fun i => x i j) H : ℕ) : ℤ) =
+    change (((shiftSum t (fun i => x i j) H : ℕ+) : ℕ) : ℤ) =
       (T : ℤ) + ∑ i ∈ H, ((x i j : ℕ) : ℤ) at h
     exact_mod_cast h
   rw [hsum]

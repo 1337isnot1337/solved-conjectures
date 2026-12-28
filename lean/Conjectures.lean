@@ -2849,3 +2849,4 @@ import Conjectures.CodegreeRigidity
 import Conjectures.SmoothIsosystolic
 import Conjectures.NormalityBeyondPisot
 import Conjectures.HindmanStraussDensityJ
+import Conjectures.HindmanStraussDensity
