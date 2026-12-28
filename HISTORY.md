@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — An explicit log-squared growth bound for Shentu’s subset counts
+
+The proof bounds the lower limit of log(a(n)) divided by (log n)² below by (log 2)/16 for OEIS A400093, and gives the adjacent ratio estimate used in the induction. [Publication note](docs/research-results/shentu-explicit-growth-bound/README.md).
+
 ## 28 December 2026 — The sharp onset of Morse-link periodicity
 
 The first periodic index modulo each power of three is determined exactly. For exponent r ≥ 3 it is max(1, ceil((r−4)/2)). [Publication note](docs/research-results/morse-link-period-onset/README.md).

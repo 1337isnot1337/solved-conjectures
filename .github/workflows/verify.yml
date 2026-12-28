@@ -128,6 +128,10 @@ jobs:
         if: ${{ !contains(steps.scope.outputs.skip, ',v3710,') }}
         run: |
           python3 -B docs/research-results/morse-link-period-onset/verify_periods.py
+      - name: Check shentu-explicit-growth-bound
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3708,') }}
+        run: |
+          python3 -I -B docs/research-results/shentu-explicit-growth-bound/verify_seed.py
       - name: Check Searles flips and comparison walls
         if: ${{ !contains(steps.scope.outputs.skip, ',v558,') }}
         run: |

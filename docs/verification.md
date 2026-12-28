@@ -5905,3 +5905,11 @@ Read the [proof and review](../docs/research-results/morse-link-period-onset/REA
 ```sh
 python3 -B docs/research-results/morse-link-period-onset/verify_periods.py
 ```
+
+## An explicit log-squared growth bound for Shentu’s subset counts
+
+Read the [proof and review](../docs/research-results/shentu-explicit-growth-bound/README.md). From the repository root
+
+```sh
+python3 -I -B docs/research-results/shentu-explicit-growth-bound/verify_seed.py
+```
