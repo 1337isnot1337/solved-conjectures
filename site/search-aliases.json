@@ -155,6 +155,7 @@
   "erdos-purdy-triangle-shapes": ["Erdős", "Erdos", "Purdy", "1971", "1975", "triangle shapes", "six dimensions", "congruence", "similarity", "Lenz configurations"],
   "erdos-faudree-subdivided-stars": ["Erdős", "Erdos", "Faudree", "size Ramsey numbers", "subdivided stars", "matching", "double stars", "1984"],
   "erdos-revesz-partial-cube-profiles": ["Erdős", "Erdos", "Révész", "Revesz", "1987", "Question 18", "transient random walk", "partial coverage", "occupation profiles"],
+  "benjamini-schramm-minimal-spanning-forests": ["Itai Benjamini", "Oded Schramm", "Russell Lyons", "Yuval Peres", "Conjecture 11.18", "Conjecture 6.9", "Probability on Trees and Networks", "FMSF", "free minimal spanning forest", "minimum spanning forest", "uniqueness threshold", "p_u", "Bernoulli percolation", "Cayley graph", "nonamenable", "Hutchcroft–Pan", "2409.12283", "math/0412263"],
   "erdos-moser-bilevel-subgraphs": ["Erdős", "Erdos", "Moser", "1964", "bilevel subgraphs", "disjoint bicliques", "exact sizes"],
   "erdos-purdy-isosceles-triangles": ["Erdős", "Erdos", "Purdy", "isosceles triangles", "noncollinear triples", "ordinary triangles", "1957", "1971", "circle and axis"],
   "erdos-balog-distinct-circumradii": ["Erdős", "Erdos", "Balog", "Elekes", "circumradius", "circumradii", "regular polygon", "1975"],

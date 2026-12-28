@@ -556,6 +556,7 @@ STATUS_LABEL_SLUGS = {
     "Erdős–Purdy triangle maxima in even dimensions": "erdos-purdy-triangle-shapes",
     "Matching size Ramsey numbers for stars with a subdivided edge": "erdos-faudree-subdivided-stars",
     "Erdős–Révész on partial coverage and escape in transient dimensions": "erdos-revesz-partial-cube-profiles",
+    "Benjamini–Schramm on minimal spanning forests and uniqueness": "benjamini-schramm-minimal-spanning-forests",
     "Erdős–Moser on bilevel subgraphs": "erdos-moser-bilevel-subgraphs",
     "Erdős–Purdy on isosceles triangles in space": "erdos-purdy-isosceles-triangles",
     "Erdős and Balog on distinct circumradii": "erdos-balog-distinct-circumradii",

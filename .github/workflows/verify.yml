@@ -2617,6 +2617,9 @@ jobs:
       - name: Check finite-field templates and binary slice for Frederickson–Yepremyan Q8.2
         if: ${{ !contains(steps.scope.outputs.skip, ',v3178,') }}
         run: python3 -I -B results/frederickson-yepremyan-odd-affine/verify_question_8_2.py
+      - name: Check Farey tessellation and inequalities for minimal spanning forests and uniqueness
+        if: ${{ !contains(steps.scope.outputs.skip, ',v3538,') }}
+        run: python3 -I -B results/benjamini-schramm-minimal-spanning-forests/check.py
       - name: Check intersecting families with distinct set sizes
         if: ${{ !contains(steps.scope.outputs.skip, ',v3270,') }}
         run: python3 -I -B results/distinct-size-fractional-families/check_construction.py

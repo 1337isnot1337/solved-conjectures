@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Minimal spanning forests and uniqueness
+
+Claude and Cinna Davis disprove a conjecture of Benjamini and Schramm from 1998, [Conjecture 11.18 of Lyons and Peres](https://rdlyons.pages.iu.edu/prbtree/book_pb.pdf). There is a Cayley graph with p_u < 1 that has a [unique infinite cluster at p_u and a disconnected free minimal spanning forest](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/benjamini-schramm-minimal-spanning-forests/PROOF.md). Hutchcroft and Pan had [refuted the version with p_u = 1](https://arxiv.org/abs/2409.12283) and noted that the case p_u < 1 remained open.
+
 ## 27 December 2026 — Lean proof on distinct pair and triple sums
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Sonnet 5.6 to formalize [the three written results](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/petrov-pair-triple-sums/FORMALIZATION.md).
