@@ -8,6 +8,8 @@ The binary Erdős–Szekeres order-type limit has convex-subset probability $`2^
 
 The density estimate first lets the number of planar points tend to infinity at fixed subset size. [Howe, Huffman, Kohlmeyer and Kruer](https://github.com/Ghuffy1/erdos-838) proved that the total-count limit asked for by Erdős and J. Hammer exists and is positive. [Qin Zhao’s formalization](https://github.com/Drag0ndddd1118/jsp-000694-formalization/blob/1c3a5374356c07bbdb8499d75fa7e12dd324e2fb/JSP694/Main.lean#L622-L650) has a [passing build](https://github.com/Drag0ndddd1118/jsp-000694-formalization/actions/runs/49285846091). The lower bound below improves on the coefficient in that formalization. The finite upper coefficient of one half and its size profile were already in the repository on 24 November. [Earlier proof and attribution](https://github.com/1337isnot1337/solved-conjectures/tree/9d2f8f10/research/erdos-hammer-838) [Erdős problem 838 and its original reference](https://www.erdosproblems.com/838)
 
+**Formalizations of the count problem.** The [Open Math Agents file for part (i)](https://github.com/lefttosolve2/open-math-agents/blob/6f4821596c99a2d13fe9a782681ad4d7bd0c7bec/proofs/Erdos838.erdos_838.parts.i.lean#L7-L22) compares logarithms using a finite table and adapts Qin Zhao’s formalization. The [file for part (ii)](https://github.com/lefttosolve2/open-math-agents/blob/6f4821596c99a2d13fe9a782681ad4d7bd0c7bec/proofs/Erdos838.erdos_838.parts.ii.lean#L4-L21) credits Zhao, names the paper by Howe, Huffman, Kohlmeyer and Kruer as its mathematical source, and lists Davis’s chain bound as prior work. These credits concern different steps.
+
 **Lower bound for the total count.** With $`f(N)`$ the minimum number of nonempty convex subsets, we obtain
 
 ```math

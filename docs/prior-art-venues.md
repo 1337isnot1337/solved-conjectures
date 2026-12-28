@@ -6,6 +6,8 @@ The audits behind this list are the [26 November audit](https://github.com/1337i
 
 The [14 December review](verification/prior-art-audit-20261214/README.md) includes a [per-record ledger of queries, matches and scope decisions](prior-art-screen-20261214.tsv).
 
+The [third catalogue review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/third-catalogue-review-20261228.md) found an earlier preprint through a closed issue. Search comments and review threads as well as titles and opening descriptions. Follow links to attachments. Compare the theorem in the earliest available version with the exact project statement.
+
 ## Venues where earlier resolutions were found
 
 **[Epoch AI](https://github.com/epoch-research/LeanOpenProblems-results) and [Plasma AI](https://github.com/plasma-ai/erdos).** Read the passing declarations and any lemmas supplying witnesses. Check research notes as well as claim summaries. Compare GitHub branch activity with the files at each revision. A force push can hide an earlier public proof. See the [examples for Erdős 66, 104 and 158](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/priority-20261228.md).

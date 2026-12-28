@@ -1,5 +1,7 @@
 # Gyárfás–Sumner for edge-stable graphs and shift subgraphs
 
+[Hodor, Illingworth, Micek and Steiner](https://github.com/RaphaelSteiner21/gyarfas-sumner/blob/403d60e417e1c7c0c7c25b18bb2e7962ab4c2104/Solution.lean#L9-L14) give the general qualitative theorem for all finite graphs. The results here concern restricted classes. In particular, the edge-stable argument gives polynomial dependence on the clique bound for a fixed forest and fixed dimension.
+
 **Lean status:** partial. [`GyarfasSumnerSetDefined.lean`](../../lean/Conjectures/GyarfasSumnerSetDefined.lean) proves the [theorem for arbitrary set-defined classes](PROOF.md) with no hypotheses and only the standard axioms. The shift-subgraph, edge-stable, algebraic and comb-or-ladder results are not formalized. See the [formalization scope](FORMALIZATION.md).
 
 **Polynomial bound for every edge-stable class.** Fix a finite forest

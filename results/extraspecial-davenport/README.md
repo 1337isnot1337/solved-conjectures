@@ -2,7 +2,7 @@
 
 **Andreas Volkmann independently disproved his all-rank formula.** His [arXiv submission history](https://doi.org/10.5281/zenodo.25220790) records a counterexample at rank 1,831 on 4 December 2026 and a revision at rank 166 on 5 December. This project [published its rank-1,673 construction](https://github.com/1337isnot1337/solved-conjectures/pull/1695) on 12 December. Volkmann made [both manuscripts and their verification files](https://doi.org/10.5281/zenodo.25151812) public on Zenodo on 13 December.
 
-On 15 December, Volkmann published [two rank-31 certificates](https://doi.org/10.5281/zenodo.25222814). Each gives a list of 73 terms and proves $`d(E_2\times C_3^r)=2r+11`$ for every $`r\ge31`$. Since [his earlier theorem](https://arxiv.org/abs/2609.37262) verifies the conjecture through rank 3, the first failure lies between ranks 4 and 31 inclusive. The exact rank remains open.
+On 15 December, Volkmann published [two rank-31 certificates](https://doi.org/10.5281/zenodo.25222814). Each gives a list of 73 terms and proves $`d(E_2\times C_3^r)=2r+11`$ for every $`r\ge31`$. [Theorem 1.1 of his 22 December paper](https://zenodo.org/records/25518743/files/Volkmann73.pdf#page=1) extends the [previous verification through rank 3](https://arxiv.org/abs/2609.37262) to every $`0\le r\le8`$, where $`d(E_2\times C_3^r)=2r+10`$. Thus the first failure for $`E_2`$ lies **between ranks 9 and 31 inclusive**. [Theorem 1.2](https://zenodo.org/records/25518743/files/Volkmann73.pdf#page=2) gives exactly four equivalence classes of admissible height assignments over the two fixed spatial lists.
 
 ## This project’s proposed disproof
 

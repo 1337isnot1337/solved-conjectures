@@ -12,6 +12,8 @@ n+1+\#\{1,2,3,5,8,13,21,\ldots\text{ up to }n\}.
 
 Here the count $z(n)$ includes each distinct positive Fibonacci number once. Equivalently, the least **surplus** above $n$ is $h_5(n)=z(n)+1$. A counterexample at $n=12$ makes the cutoff sharp. This resolves [John Erlbacher's conjecture C3, §9.3](https://github.com/demonstrandum-research/artifacts/blob/ec4b50507451094cd0e3710ceb9d9f1838aa58a0/problems/p4-erdos866/paper/draft-866.pdf) in the positive variant of the Choi–Erdős–Szemerédi problem. [Erdős problem 866](https://www.erdosproblems.com/866) also considers unrestricted integers and other numbers of summands. Those questions have different answers or remain open.
 
+**Distinct sums.** [Bennet Luis Koch, Theorem 1](https://zenodo.org/records/25692206/files/Koch-866.pdf#page=1) treats the harder requirement that the ten pair sums themselves be distinct. His 27 December version obtains the same maximum size of an avoiding set for $`n\ge46368`$ and classifies the extremizers. It credits the proof here for the case allowing equal sums.
+
 For example, among the numbers from 1 through 200, take all 100 odds and the ten even numbers obtained by doubling the Fibonacci numbers through 89. This set of 110 labels avoids the configuration. **Every** set of 111 labels contains it.
 
 ## Why Fibonacci numbers occur

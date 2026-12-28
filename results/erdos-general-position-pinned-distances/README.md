@@ -4,6 +4,8 @@ The average number of distinct positive distances seen from a point of a suffici
 
 **Other bounds for the no-four-concyclic case.** [Adam Henriksson’s 10 December argument](https://doi.org/10.5281/zenodo.25052894) builds on the November work here. A [27 December construction](https://github.com/palmentropyc/erdos-654/blob/4d6897668f4bf7cfc8fbf20881d23a96f23563d8/PROOF.md) reports an upper coefficient of $`13/18`$ for the extremal maximum over pins. The proof below concerns a lower bound for the average.
 
+**External port.** [GusEllerm’s source note](https://github.com/lefttosolve2/open-math-agents/blob/6f4821596c99a2d13fe9a782681ad4d7bd0c7bec/proofs/Erdos654.erdos_654.parts.ii.lean#L14-L27) identifies the proof and the Lean files used for [part (ii) of Erdős 654](https://github.com/lefttosolve2/open-math-agents/blob/6f4821596c99a2d13fe9a782681ad4d7bd0c7bec/proofs/Erdos654.erdos_654.parts.ii.lean#L11723-L11726). It ports this project’s no-four-concyclic argument and allows arbitrary collinearity. The condition on circles centered at sites below is weaker.
+
 - If no three points lie on a line, any number may lie on a circle. [General-position proof](PROOF.md) · [Review](REVIEW.md)
 - If no four points lie on a circle, any number may lie on a line. This answers the weaker asymptotic question in Erdős Problem 654. [Arbitrary-collinearity proof](ARBITRARY-COLLINEARITIES.md) · [Independent review](UNRESTRICTED-REVIEW.md) · [Sources and prior results](UNRESTRICTED-SOURCES.md)
 

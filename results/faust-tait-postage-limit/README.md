@@ -6,6 +6,8 @@
 
 The [Lean proof](../../lean/Conjectures/PostageMain.lean) establishes convergence for every fixed order at least two in both conventions. It starts from a finite basis and transfers it to larger ranges. The identities for the constants and the restricted version below use the written argument.
 
+**Later use in cyclic groups.** [Xingde Jia and Jian Shen, Theorem 2](https://arxiv.org/pdf/2612.35261v1#page=2) prove that the smallest size of a basis of fixed order $`d\ge2`$ for the cyclic group of order $`N`$ is asymptotic to $`(d!N)^{1/d}`$. They explain how they adapt the sparse differences, the two levels of labels and the replacement of vertices by sets of integers. Their [references 2 and 3](https://arxiv.org/pdf/2612.35261v1#page=22) cite both the [discussion of Green’s Problem 33](https://github.com/1337isnot1337/solved-conjectures/issues/1556#issuecomment-7639060704) and the interval construction here.
+
 ## The theorem
 
 For $`S=[0,1]`$ or $`\mathbb R`$, define

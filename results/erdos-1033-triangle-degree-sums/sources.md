@@ -31,6 +31,18 @@ The lower-bound claim is $`h(n)\gt yn`$ for **every** $`n\ge3`$, at the algebrai
 * I repeated the source and catalogue checks with the number, author names, source identifiers, degree-sum and clique formulations, the butterfly example and the decimal coefficient. The 1993 article also supplied [Erdős 1035](https://www.erdosproblems.com/1035), on spanning subgraphs of the hypercube. That is a different problem. In this collection the direct matches were the [same research campaign](https://github.com/1337isnot1337/solved-conjectures/tree/918aa375d061d3bc34c03c9e80b769509662dbc5/research/erdos-1033-triangle-degree-sums) and [PR 1459](https://github.com/1337isnot1337/solved-conjectures/pull/1459) for its cut and local theorems. Those theorems are retained here within the single result.
 * The refreshed search included DataCite, the Semantic Scholar citing lists, arXiv, aiXiv, the named problem trackers, GitHub and the registries listed above. The Ulam URL was still missing, and the OpenAlex citation lists were still rate-limited. I found no earlier unrestricted matching lower bound. This is a bounded search, with the possibility of unindexed or differently worded work.
 
+## Dated versions of the flag bounds
+
+The identifier carries the first registration date throughout. In the record by ukniusanqian-alt the constants change between versions.
+
+| Registered in December 2026 | Lower coefficient | Additional result |
+| --- | --- | --- |
+| [11th](https://data.palomar-registry.org/entries/PALOMAR-2026-12-11-000012-v1.json) | $`99/68`$ | Six-vertex certificate |
+| [12th](https://data.palomar-registry.org/entries/PALOMAR-2026-12-11-000012-v2.json) | $`4574/3125`$ | Seven-vertex certificate |
+| [14th](https://data.palomar-registry.org/entries/PALOMAR-2026-12-11-000012-v3.json) | $`4574/3125`$ | $`h(3682)=5390`$ and an upper example at each multiple of 3,682 |
+
+In the last row $`5390/3682=385/263`$, slightly **above** the optimized butterfly coefficient. The [separate written bound](https://github.com/ukniusanqian-alt/erdos1033-bounds/blob/c7eac1df7981a196ad3f021c6d706a7f6287471e/k3/RESULTS.md) of $`11711/8000`$ is closer to the target from below. Neither lower estimate reaches $y$. The [cut inequality proved for a mission](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/prove2me-20261226.md) requires an extra hypothesis. It is separate from the project’s sharp theorem and from Stephen White’s external Lean proof.
+
 ## Development
 
 The finite optimization is the continuation of [the repository's two-measure criterion](https://github.com/1337isnot1337/solved-conjectures/commit/a184abe7f). The minimum-vertex argument adapts [Worker 02's graphon reduction](https://github.com/1337isnot1337/solved-conjectures/commit/83fb913f7c63edfcda75dc455fe52c40af9469a3) to that finite setting. The [partition theorem](https://github.com/1337isnot1337/solved-conjectures/commit/a653d03cb), [equal endpoint exclusion](https://github.com/1337isnot1337/solved-conjectures/commit/47a38070c) and [full estimate](https://github.com/1337isnot1337/solved-conjectures/commit/918aa375d061d3bc34c03c9e80b769509662dbc5) were developed by OpenAI Codex in Cinna Davis's project. All displayed certificates and finite exclusions here are part of that work.

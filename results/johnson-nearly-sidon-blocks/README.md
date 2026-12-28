@@ -8,6 +8,8 @@ Here $`b_d(S)=|\{x\in S:x-d\notin S\}|`$ for a finite integer set $`S`$ and a po
 
 [Erdős, Sárközy and Sós, Problem 5 on p. 346](https://real.mtak.hu/110604/1/1-s2.0-S0022314X84710407-main.pdf#page=18), asked how large the block count must be for nearly Sidon sets and suggested a quadratic bound. [Jamar Johnson, version 2](https://doi.org/10.5281/zenodo.24808802), proved uniform divergence, disproved the quadratic bound and constructed examples with at most $`n f(n)`$ blocks. His final question asks for $`Cn`$ with an absolute constant. He also proved this impossible for separated progression layers. We use his progressions at a coarser scale and allow sums of the new digits to pass between consecutive layers.
 
+**What changes with a quantitative error?** [Johnson, Theorem 1 and discussion](https://zenodo.org/records/25173018/files/fourier-gap-v2.pdf#page=1) credits the construction here and treats a stronger assumption. If the deficit from the maximum sumset size is $`O(n^{2-\eta})`$ for a fixed $`\eta>0`$, one needs at least a constant times $`\log n/\log\log n`$ progressions, even with varying steps and a comparable number of edits. The construction here gives a deficit of $`o(n^2)`$ without a fixed power saving.
+
 ## The full statement
 
 Write $`rA-sA`$ for sums with $`r`$ plus signs and $`s`$ minus signs, with repetitions allowed, and put $`0A=\{0\}`$. Fix $`h\ge 2`$. The following statements hold for nonnegative integers $`r,s`$ with $`r+s=h`$.

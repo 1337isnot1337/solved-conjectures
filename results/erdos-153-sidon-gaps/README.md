@@ -32,6 +32,10 @@ with an absolute $c>0$. Its mean square is comparable to $`\log n`$. For the sam
 
 The [same paper's Problem 5](../johnson-nearly-sidon-blocks/README.md) concerns block counts for nearly Sidon sets. Those examples allow repeated sums. Here every unordered sum has exactly one representation.
 
+**Other families.** Adam Henriksson’s two 3 November drafts warn of possible errors. One reports [logarithmic lower bounds](https://zenodo.org/records/23902595/files/153-quantitative-v1.pdf#page=1) even for positive-density subsets of near-extremal parents. The other reports [mean square](https://zenodo.org/records/23902672/files/turan-sidon-gaps-v1.pdf#page=1) of order $`\sqrt p`$ for the classical Erdős–Turán set of size $p$. See also [Yu’s estimates near maximal density](https://doi.org/10.5281/zenodo.24701351) and the [comparison with Liu, Kapoor and Johnson](transfer-review.md). Our construction controls the whole gap tail for one family of each large size. The question asks for divergence for **every** family.
+
+**Unrestricted lower bound.** The [Erdős Frontier Atlas draft](https://github.com/techno-optimist/erdos-frontier-atlas/blob/362293db4abfcb2fae1de5ec56234acab7062928/experiments/codex-153-sidon-20261214/README.md) uses the same normalization, including doubles. Its [three-shift argument](https://github.com/techno-optimist/erdos-frontier-atlas/blob/362293db4abfcb2fae1de5ec56234acab7062928/experiments/codex-153-sidon-20261214/triangle.md) reports $`Q(A)\ge 30.062-160n^{-1/4}`$ for every integer Sidon set of size $`n\ge2`$. This tends to a constant. Our divergence results need extra hypotheses.
+
 ## Verification and credit
 
 [Reproduction commands](../../docs/verification.md#sidon-sumset-gaps) · [Research history](https://github.com/1337isnot1337/solved-conjectures/blob/7e151056b364e90b2e51eb04faaea5e29559e904/research/erdos-153-sidon-gaps/README.md) · [Tracking issue 783](https://github.com/1337isnot1337/solved-conjectures/issues/783)

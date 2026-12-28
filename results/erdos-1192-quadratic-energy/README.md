@@ -10,6 +10,8 @@ The proof counts simultaneous splitting conditions for interpolating polynomials
 
 [Signed translates proof](SIGNED.md) · [Sources and checks](SIGNED-REVIEW.md) · [Finite tests](check_signed.py) · [Larger counts](signed_counts.cpp)
 
+**A later use of the construction.** [Carlos Ibáñez Sánchez](https://zenodo.org/records/25484960/files/Casibus_Erdos_1192.pdf#page=1) bounds simultaneous residue collisions using additive energy. His [Appendix B](https://zenodo.org/records/25484960/files/Erdos_1192_Sharpness.pdf#page=1) adapts this project’s random prefix tables to show sharpness of a finite exception exponent under size and energy hypotheses alone. Those examples need not form bases. The existence question remains separate.
+
 ## How much nonlinearity is necessary?
 
 How many nonquadratic coordinates does a finite-field construction need to meet the square-mean bound for an additive basis?

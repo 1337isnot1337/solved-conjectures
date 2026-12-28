@@ -18,4 +18,6 @@ Two independent Codex sessions checked the written argument. The [review](https:
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3396) with Claude Sonnet 5.6.
 
+[Valentin Strach’s 27 December release](https://zenodo.org/records/25693932) credits [this project’s proof](https://github.com/1337isnot1337/solved-conjectures/pull/3082) and Claude Opus 5.6 for the Lean code. Its [transversal theorem](https://github.com/ValentinStrach/latin-transversals-covers/blob/c0f88d631675b95751e2c6408a7c16a3cb86acdc/LatinCovers/Main.lean#L759-L805) proves both congruences for Latin squares. The higher-dimensional result lies outside that release.
+
 **Lean status:** full. The written theorems are [proved in Lean](FORMALIZATION.md). The [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/best-marbach-stones-wanless/COVER-SOURCES.md) credits earlier work on parity for diagonals and minors.

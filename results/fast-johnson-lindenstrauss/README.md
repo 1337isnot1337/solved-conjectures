@@ -24,6 +24,8 @@ for all pairs in the set. All constants are universal. The time is the arithmeti
 
 This answers the unrestricted fast application question discussed by [Fandina, Høgsgaard and Larsen, ICML 2023, p. 9690](https://proceedings.mlr.press/v202/fandina23a/fandina23a.pdf#page=2). The construction uses Walsh transforms on blocks of increasing size with permutations and signs between layers. It also gives the usual restricted isometry dimension for all sparsities, addressing the parameter range raised by [Jain, Pillai, Sah, Sawhney and Smith, Section 5](https://arxiv.org/pdf/2003.10069#page=20). It uses a different algorithm from their two specific walks. The proof has no independent mathematical review or refereeing.
 
+**Dimension and speed.** [Vishesh Jain, Theorem 1.1](https://arxiv.org/pdf/2608.13782v2#page=2) gives the sharp dimension bound for a given set of points, with a linear embedding. The dimension can be smaller than the bound above when $`\varepsilon`$ is small. The additional requirement here is a distribution fixed before seeing the points with application cost $`O(d\log(2k))`$.
+
 ## Proof in two steps
 
 These steps describe the written construction. The [Lean proof](../../docs/verification/shared-lean-20261218.md#fastjlmain) chooses a single rotation that satisfies every support bound before drawing the block signs. It uses a different sequence of scales. Both costs count the arithmetic to apply the resulting map to one vector and exclude setup.

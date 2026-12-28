@@ -12,6 +12,12 @@ Erdős and Graham ask question (iii) on [printed page 526](https://users.renyi.h
 
 The new ingredient is a finite-product dimension estimate with **vertex-dependent costs**. It uses only a normalization of partial trace, a norm inequality for tensor products, and a factorization that must hold on edges. It avoids replacing the finite product by a bound on an asymptotic capacity. The required factors come from signed distance weights in the bipartite double cover. The Clifford matrices implement half-rank projections. The theorem uses no assumption about a solution of any other open problem.
 
+## Subsequent comparisons
+
+The proof of $`23k^2`$ in [Clear1nsight’s contribution](https://github.com/1337isnot1337/solved-conjectures/blob/92864e25e2ce336f153ccfb7366cc1602ef5e851/research/erdos-609-short-odd-cycles/coefficient.md) sharpens the moment estimate and changes the cutoff in the dimension argument. Both bounds are quadratic. Their order of growth could still be improved.
+
+[Tomar, p. 2](https://zenodo.org/records/25716062/files/Tomar-2026-good-box-expansions-shannon-capacity.pdf#page=2) credits Davis’s [11 December expansion](https://github.com/1337isnot1337/solved-conjectures/blob/3b89b5afbe4fcb9efadc402045f52a2634e04b31/research/erdos-609-short-odd-cycles/README.md#L21-L36) and its optimal last coordinate for the specified earlier columns. This credit concerns a good-box construction for Shannon capacity. The quadratic upper bound on odd girth comes from a different argument.
+
 ## Search limits
 
 The [Erdős Problems page](https://www.erdosproblems.com/609), [discussion](https://www.erdosproblems.com/forum/thread/609), [Erdős Problems AI](https://erdosproblems.ai/problems/609), [Erdős Problem a Day](https://erdosproblemaday.com/report/609), [aiXiv](https://aixiv.online/problems/erdos-609) and the [Justin Sun catalogue](https://github.com/TheJustinSunPrize/awards/blob/main/problems/catalog-0401-0500.md#JSP-000495) were checked. [Formal Conjectures PR 8839](https://github.com/google-deepmind/formal-conjectures/pull/8839) and the [four-colour result](https://doi.org/10.5281/zenodo.25062632) concern fixed small cases. The aiXiv work on near-binary or prefix-restricted colourings imposes additional hypotheses.

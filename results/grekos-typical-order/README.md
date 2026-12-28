@@ -2,6 +2,8 @@
 
 **Theorem.** $`S(3)=5`$.
 
+**Earlier claim.** [Xiao-Hui Yan, Theorem 1.1](https://www.researchgate.net/publication/418987456_The_exact_value_of_Grekos%27_S_function) states $`S(h)=2h-1`$ for every positive integer $`h`$ and explicitly gives $`S(3)=5`$. ResearchGate dates the upload to 8 December 2026. Our [written proof](https://github.com/1337isnot1337/solved-conjectures/issues/1575#issuecomment-7638095992) followed on 11 December. Yan’s [13 December notice](https://github.com/1337isnot1337/solved-conjectures/issues/1575#issuecomment-7664348763) linked the preprint. This entry is unranked pending review of the earlier proof. Our quantitative assertion about the number of exceptional deletions is a separate statement.
+
 Let $`A`$ be a set of integers bounded below. Write $`hA`$ for sums of exactly $`h`$ elements, allowing repetitions. Write $`G(A)`$ for the least positive $`h`$ for which $`hA`$ contains all sufficiently large integers, or infinity if no such order exists.
 
 [Grekos, Sections 5 and 6](https://doi.org/10.5281/zenodo.8346384) asks for the value of

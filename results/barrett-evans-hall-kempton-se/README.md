@@ -4,6 +4,8 @@
 
 **Status: proved.** For every weighted graph on at least five vertices, with edge weights between zero and one, let $`x`$ and $`y`$ be the algebraic connectivities of the graph and its weighted complement. Then $`x+y-2xy/n\ge1`$. When both connectivities are less than one, equality holds exactly for the authors’ $`SE(s)`$ graphs.
 
+**Which conjecture?** The result here is [Conjecture 6](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/barrett-evans-hall-kempton-se/AUDIT.md) of Barrett, Evans, Hall and Kempton. [Scott Brown’s Lean result](https://data.palomar-registry.org/entries/PALOMAR-2026-12-24-000023-v1.json) concerns their Conjecture 1, a lower bound on the connectivity of a simple graph in terms of the number of vertices of eccentricity at least three.
+
 The proof reduces arbitrary real weights to endpoints of a one-edge interpolation. It uses an analytic estimate for all orders at least 36 and reproducible integer certificates below that threshold. This is a computer-assisted proof of the full conjecture, not a finite-order confirmation. There is no external referee report.
 
 [Proof](PROOF.md) · [Audit and reproduction](AUDIT.md) · [Original conjecture](https://arxiv.org/pdf/2201.04225#page=24) · [Research issue](https://github.com/1337isnot1337/solved-conjectures/issues/954)

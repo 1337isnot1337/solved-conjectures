@@ -4,6 +4,8 @@ Disproof of [Conjecture 7.3](https://arxiv.org/html/2605.28474v1#S7.SS2) and its
 
 **External Lean proof.** [unbowedgod’s Lean disproof](https://github.com/lefttosolve2/open-math-agents/blob/d8f429c8914ceb7073e941ab6688fb1620932456/proofs/arxiv-2609.13417.lean#L4-L16) explicitly adapts this collection’s formal matroid construction and credits Davis for the rank-five witness at 17. It settles the universal question in the [first-index supplement](FIRST-INDEX.md). The full prime-power family and asymptotic remain separate. [Source comparison](../../docs/verification/prior-art-audit-20261214/lean-credit.md). [Statement](../../integrations/mission-proofs/open-math-agents/OMAStatements/S_arxiv_2609_13417.lean) · [Lean proof](../../integrations/mission-proofs/open-math-agents/OMAProofs/P_arxiv_2609_13417.lean) · [Sources and checks](../../integrations/mission-proofs/OTHER-SOURCES.md#open-math-agents)
 
+**Later work on the construction.** [Robert Stefanowicz, Theorem 1.1](https://zenodo.org/records/24573345/files/Lieb-Stefanowicz-Root-Order-Thresholds-v2.1.pdf#page=2) varies the number of retained labels in the rank-five example while keeping every block on those labels. In one range both dual polynomials have only simple negative roots, yet their roots fail even to interlace weakly. This separates the loss of interlacing from the loss of real-rootedness.
+
 - [Complete proof](PROOF.md)
 - [Lean theorem](../../lean/Conjectures/CaioloFerroniHoster.lean)
 - [Lean review and replay](LEAN_REVIEW.md)
