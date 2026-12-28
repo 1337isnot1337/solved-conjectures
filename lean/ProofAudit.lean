@@ -18957,7 +18957,18 @@ run_cmd do
     `ParkerVectorsWreath.card_mul_parker,
     `ParkerVectorsWreath.card_cycleProduct,
     `ParkerVectorsWreath.parker_C2_wreath_C2,
-    `ParkerVectorsWreath.parker_C2_prod_C2]
+    `ParkerVectorsWreath.parker_C2_prod_C2,
+    `LaneMorrisonIsolated.lane_morrison_question_5_7,
+    `LaneMorrisonIsolated.isolated_edge,
+    `LaneMorrisonIsolated.exists_disjoint_edge,
+    `LaneMorrisonIsolated.satNumber_linear,
+    `LaneMorrisonIsolated.extension_theorem,
+    `LaneMorrisonIsolated.exists_coloring,
+    `LaneMorrisonIsolated.exists_clique_after_deletion,
+    `LaneMorrisonIsolated.forcingOrder_bounds,
+    `LaneMorrisonIsolated.matching_threshold,
+    `LaneMorrisonIsolated.not_forces_matching,
+    `LaneMorrisonIsolated.exists_not_forces_of_degree_le]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

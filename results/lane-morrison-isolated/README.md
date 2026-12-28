@@ -12,4 +12,6 @@ The reason is that every host forcing a rainbow $`K_k`$ in all proper edge-color
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/lane-morrison-isolated/PROOF.md) first gives the short argument for one isolated edge. It then allows any added graph whose components have at most $`h`$ vertices each, up to a total of $`b_h k^3/\log k`$ added vertices for some $`b_h>0`$ and all sufficiently large $`k`$ depending on $`h`$. The order of this bound is sharp even for matchings.
 
-The [source record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/lane-morrison-isolated/SOURCES.md) compares the proper-coloring question with the version in which a coloring is fixed before a missing edge is added. The [independent reviews](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/lane-morrison-isolated/REVIEW.md) cover both the isolated-edge argument and the stronger extension. This is a written proof without a Lean formalization.
+The [source record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/lane-morrison-isolated/SOURCES.md) compares the proper-coloring question with the version in which a coloring is fixed before a missing edge is added. The [independent reviews](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/lane-morrison-isolated/REVIEW.md) cover both the isolated-edge argument and the stronger extension.
+
+**Lean status:** full. Every theorem of the note is [proved in Lean](FORMALIZATION.md).

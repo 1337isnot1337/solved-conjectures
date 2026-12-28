@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 625 ranked results:** ✅ 334 verified · 🟡🟢 75 partial · ⬜ 216 none
+**Lean proofs of the 625 ranked results:** ✅ 335 verified · 🟡🟢 75 partial · ⬜ 215 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -328,7 +328,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **334.** [Erdős–Harary–Klawe on connected residual graphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-harary-klawe-residual-graphs/README.md) | ✅ | **622.** [Eleven through fourteen lonely runners, all equality cases](results/tight-eleven-to-fourteen/) | 🟢 |
 | **335.** [Van Doorn–Liu–Tang’s eventual uniqueness question](results/eventual-additive-complements/) | ✅ | **623.** [Ten lonely runners, unique equality case](results/tight-nine-speeds/) | 🟢 |
 | **336.** [Minimal bases of orders four and five](results/erdos-nathanson-simultaneous-orders/) | ⬜ | **624.** [Nine lonely runners, unique equality case](results/tight-eight-speeds/) | 🟢 |
-| **337.** [Lane–Morrison on isolated edges in proper rainbow saturation](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/lane-morrison-isolated/README.md) | ⬜ | **625.** [Fiscus–Hurlbert–Myzelev–Pence grid conjecture](results/fiscus-grid-game/) | ✅ |
+| **337.** [Lane–Morrison on isolated edges in proper rainbow saturation](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/lane-morrison-isolated/README.md) | ✅ | **625.** [Fiscus–Hurlbert–Myzelev–Pence grid conjecture](results/fiscus-grid-game/) | ✅ |
 | **338.** [Nguyen’s splitting question for induced paths](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/nguyen-splitting/README.md) | ✅ |  |  |
 
 </details>

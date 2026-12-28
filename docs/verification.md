@@ -5632,6 +5632,10 @@ The Lean module [`TournamentRank.lean`](https://github.com/1337isnot1337/solved-
 
 The Lean module [`ParkerVectorsWreath.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/ParkerVectorsWreath.lean) proves the formula for the Parker vector of a generalised wreath product, and that this vector is the same for all partial orders if and only if the factors have pairwise coprime orders. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/parker-vectors-wreath/FORMALIZATION.md).
 
+## Lane–Morrison on isolated edges in proper rainbow saturation
+
+The Lean module [`LaneMorrisonIsolated.lean`](../lean/Conjectures/LaneMorrisonIsolated.lean) proves the negative answer to Question 5.7 of Lane and Morrison and the sharp extension theorem for proper rainbow saturation. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/lane-morrison-isolated/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite
