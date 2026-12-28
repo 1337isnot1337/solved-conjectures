@@ -28,4 +28,4 @@ Part 3 of the problem asks what can be said if the semigroup is continuous only 
 - [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/periodic-decomposition-semigroups/REVIEW.md).
 - Related result from the same survey: [Farkas–Révész on sums of periodic functions on abelian groups](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/periodic-decomposition-abelian-groups/README.md).
 
-**Lean status.** Not formalized. The proof uses no computation. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3621).
+**Lean status:** full. The whole written proof is [formalized in Lean](FORMALIZATION.md). The proof uses no computation. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3621).

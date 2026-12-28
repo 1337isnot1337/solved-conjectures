@@ -19157,7 +19157,18 @@ run_cmd do
     `SuitableSetExtensions.question_5_10_false,
     `SuitableSetExtensions.not_completelyMetrizable,
     `SuitableSetExtensions.inS_of_compact,
-    `SuitableSetExtensions.inS_of_firstCountable]
+    `SuitableSetExtensions.inS_of_firstCountable,
+    `PeriodicDecompositionSemigroups.theorem_1,
+    `PeriodicDecompositionSemigroups.lemma_2,
+    `PeriodicDecompositionSemigroups.lemma_3,
+    `PeriodicDecompositionSemigroups.ker_prod_eq_iSup_ker,
+    `PeriodicDecompositionSemigroups.isCompact_closure_orbit,
+    `PeriodicDecompositionSemigroups.group_ker_prod_eq_iSup_ker,
+    `PeriodicDecompositionSemigroups.group_isCompact_closure_orbit,
+    `PeriodicDecompositionSemigroups.prod_apply_eq_zero_iff_exists_sum,
+    `PeriodicDecompositionSemigroups.mem_iSup_ker_of_tendsto,
+    `PeriodicDecompositionSemigroups.remark_2,
+    `PeriodicDecompositionSemigroups.remark_3]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
