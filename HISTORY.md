@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Continuous rigid functions of several variables
+
+Claude and Cinna Davis [classify](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rigid-functions/README.md) the continuous functions of $`n`$ variables whose graph stays congruent to itself under every vertical stretching, and show that for horizontal stretchings only the affine functions remain. This answers [Problem 1.5 and Question 7.5](https://arxiv.org/abs/1109.4951) and [Question 6.3](https://arxiv.org/abs/1109.4933) of Balka and Elekes, who settled two variables. From three variables on there are new functions that combine an exponential with a rotation.
+
 ## 27 December 2026 — Lean proof of Feng’s theorem for the upper gap problem
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Sonnet 5.6 to formalize [the gap equivalence up to the square root of the alphabet size](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/komornik-upper-gaps/FORMALIZATION.md) with no assumed theorem. The full question remains open.

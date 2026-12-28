@@ -435,6 +435,7 @@ STATUS_LABEL_SLUGS = {
     "White’s question on Volterra values of holomorphic operator functions": "volterra-values",
     "Ortel–Schneider on radial limits of power series with bounded coefficients": "radial-limits-small-coefficients",
     "Myroshnychenko–Ryabogin–Saroglou on symmetric projections": "symmetric-projections",
+    "Balka–Elekes on continuous rigid functions of several variables": "rigid-functions",
     "Kenkireth–Sajith–Sasidharan’s questions on multi-word-representability": "multi-word-representability",
     "Alon and coauthors on interleaving points on convex curves": "interleaving-convex-curves",
     "Lehner’s problem on universal graphs for classes with few balls": "small-class-universal",
