@@ -10617,6 +10617,7 @@ modules=(
   Conjectures.BlowupThresholdInterval.Triangles
   Conjectures.BlowupThresholdInterval.Weights
   Conjectures.BlowupThresholdInterval
+  Conjectures.K123HomThreshold
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

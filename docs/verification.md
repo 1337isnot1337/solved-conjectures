@@ -5498,6 +5498,10 @@ The Lean module [`FullStarMatching.lean`](https://github.com/1337isnot1337/solve
 
 The Lean module [`BlowupThresholdInterval.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/BlowupThresholdInterval.lean) proves that every rational number from 2/5 up to but not including 1/2 is the blowup threshold of a connected graph with chromatic number 3. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/blowup-threshold-interval/FORMALIZATION.md).
 
+## Gishboliner–Huang–Liu on homomorphism thresholds of complete tripartite graphs
+
+The Lean module [`K123HomThreshold.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/K123HomThreshold.lean) proves that the homomorphism threshold of the complete tripartite graph with parts of sizes 1, 2 and 3 is at least 15/44, also for bounded VC-dimension, and that the conjecture is false. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/homomorphism-threshold-k123/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

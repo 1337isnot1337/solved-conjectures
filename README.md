@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 613 ranked results:** ✅ 313 verified · 🟡🟢 75 partial · ⬜ 225 none
+**Lean proofs of the 613 ranked results:** ✅ 314 verified · 🟡🟢 75 partial · ⬜ 224 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -295,7 +295,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **301.** [Unavoidable hypergraphs near complete density](results/unavoidable-near-complete/) | ✅ | **583.** [Pantone–Bóna’s second-smallest-terminal asymptotic conjecture](results/pantone-bona-second-smallest-terminal/) | ✅ |
 | **302.** [Tyomkyn–Uzzell’s twin threshold in strong Turán stability](results/tyomkyn-uzzell-twins/) | ✅ | **584.** [Kauers–Koutschan recurrence conjecture](results/kauers-koutschan-recurrence/) | ✅ |
 | **303.** [Caccetta–Erdős–Vijayan’s triangle degree triples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-triangle-degree-triples/README.md) | ✅ | **585.** [Currie's conjecture on complexity 2n+1 and critical exponent](results/currie-conjecture-19/) | ✅ |
-| **304.** [Gishboliner–Huang–Liu on homomorphism thresholds of complete tripartite graphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/homomorphism-threshold-k123/README.md) | ⬜ | **586.** [Ekhad–Zeilberger’s most unfair bet conjecture](results/ekhad-zeilberger-unfair-bet/) | 🟡 |
+| **304.** [Gishboliner–Huang–Liu on homomorphism thresholds of complete tripartite graphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/homomorphism-threshold-k123/README.md) | ✅ | **586.** [Ekhad–Zeilberger’s most unfair bet conjecture](results/ekhad-zeilberger-unfair-bet/) | 🟡 |
 | **305.** [Gishboliner–Huang–Liu on the homomorphism threshold of the gem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/homomorphism-threshold-gem/README.md) | ⬜ | **587.** [López Pouso–Segura's node conjecture](results/lopez-pouso-segura-quadrature/) | ✅ |
 | **306.** [King–Van Magnan–Palmer on 1-cross intersecting set pair systems](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-cross-set-pairs/README.md) | ✅ | **588.** [Lyon's conjecture](results/lyon-gamma-median/) | ⬜ |
 | **307.** [Erdős–Gyárfás–Ordman–Zalcstein on threshold subgraphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-threshold-subgraphs/README.md) | ✅ | **589.** [Ferreira–Simon's diagonal Mittag–Leffler conjecture](results/ferreira-simon-diagonal/) | ✅ |

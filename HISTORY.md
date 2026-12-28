@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on the homomorphism threshold of K(1,2,3)
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the proof that the homomorphism threshold of K(1,2,3) is at least 15/44](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/homomorphism-threshold-k123/FORMALIZATION.md). This refutes Conjecture 1.2 of Gishboliner, Huang and Liu.
+
 ## 28 December 2026 — Lean proof on an interval of blowup thresholds
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the proof of Conjecture 4.8 of Huang and Liu](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/blowup-threshold-interval/FORMALIZATION.md). Every rational number in $`[\frac25,\frac12)`$ is a blowup threshold.

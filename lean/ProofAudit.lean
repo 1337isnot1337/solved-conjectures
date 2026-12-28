@@ -18765,7 +18765,20 @@ run_cmd do
     `BlowupThresholdInterval.maximalFree_iff,
     `BlowupThresholdInterval.blowupThreshold_mem_Icc,
     `BlowupThresholdInterval.H_connected,
-    `BlowupThresholdInterval.H_chromaticNumber]
+    `BlowupThresholdInterval.H_chromaticNumber,
+    `K123HomThreshold.theorem_one,
+    `K123HomThreshold.conjecture_false,
+    `K123HomThreshold.proposition_two,
+    `K123HomThreshold.proposition_six,
+    `K123HomThreshold.proposition_six_K123,
+    `K123HomThreshold.known_lower_bound,
+    `K123HomThreshold.vcHomThreshold_le,
+    `K123HomThreshold.lemma_three,
+    `K123HomThreshold.lemma_four,
+    `K123HomThreshold.lemma_five,
+    `K123HomThreshold.mem_homSet_of_lt,
+    `K123HomThreshold.one_third_lt,
+    `K123HomThreshold.one_third_lt_vc]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
