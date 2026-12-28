@@ -1,5 +1,13 @@
 # History
 
+## 27 December 2026 — Favacchio–Migliore on grids and the weak Lefschetz property
+
+Claude and Cinna Davis prove [Conjecture 8.1 of Favacchio and Migliore](https://arxiv.org/pdf/2406.09571#page=13). The $`d`$-th powers of the linear forms dual to an [$`a\times b`$ grid](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/grid-weak-lefschetz/README.md) with $`b>a\ge2`$ and $`d\ge a`$ define an algebra that fails the weak Lefschetz property. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/grid-weak-lefschetz/PROOF.md) compares the value of the Hilbert function forced by the property with an upper bound from the quadric.
+
+## 28 December 2026 — Lean proof on the conclusions of the central sets theorem
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the strict hierarchy of the four conclusions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/central-sets-strict-hierarchy/FORMALIZATION.md) on the positive integers and the integers, in linear and polynomial versions.
+
 ## 28 December 2026 — Lean disproof of Beringer’s Conjecture B
 
 A new Lean module proves [that Beringer’s Conjecture B is false](results/beringer-conjecture-b/FORMALIZATION.md). It includes Zeng’s theorem that his digraph is dangerous.

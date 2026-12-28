@@ -10436,6 +10436,12 @@ modules=(
   Conjectures.GriffithsRestrictedSums
   Conjectures.CampbellPrimitiveUnivalent
   Conjectures.PermutationInvariantLowerDensity
+  Conjectures.CentralSetsHierarchy.Defs
+  Conjectures.CentralSetsHierarchy.Tree
+  Conjectures.CentralSetsHierarchy.Finite
+  Conjectures.CentralSetsHierarchy.Countable
+  Conjectures.CentralSetsHierarchy.Blocks
+  Conjectures.CentralSetsHierarchy
   Conjectures.BeringerConjectureB
 )
 # Build proof modules one at a time so independent certificate reductions do
