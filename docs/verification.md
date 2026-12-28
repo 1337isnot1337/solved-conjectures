@@ -5470,6 +5470,14 @@ The Lean module [`ShatteredMatchings.lean`](https://github.com/1337isnot1337/sol
 
 The Lean module [`BallTouchingBlowups.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/BallTouchingBlowups.lean) proves the theorem for balls and for fat convex bodies of bounded ply in every dimension $`d\ge2`$, and that the order is best possible. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ball-touching-graph-blowups/FORMALIZATION.md).
 
+## Finch’s continuous convex maximization problem
+
+The Lean module [`FinchContinuousMaximum.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/FinchContinuousMaximum.lean) proves the bound 4, the counterexample to the proposed maximizer and the infinitely many integer coincidences. The exact supremum stays open. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/finch-continuous-maximum/FORMALIZATION.md).
+
+## Ortel–Schneider on radial limits of power series with bounded coefficients
+
+The Lean module [`RadialLimitsSmallCoefficients.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/RadialLimitsSmallCoefficients.lean) proves the theorem, both corollaries and that square summable coefficients are not enough. The remark on the whole sequence of partial sums is not formalized. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/radial-limits-small-coefficients/FORMALIZATION.md).
+
 ## Soukup’s problem on girth and homomorphisms
 
 The Lean module [`GirthCliqueFreeTargets.lean`](../lean/Conjectures/GirthCliqueFreeTargets.lean) proves that the statement of the problem holds exactly for l at most 5. It also proves that girth 13 is the optimal bound for homomorphisms to Henson’s triangle-free graph. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/girth-clique-free-targets/FORMALIZATION.md).

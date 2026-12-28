@@ -10532,6 +10532,22 @@ modules=(
   Conjectures.BallTouchingBlowups.Treewidth
   Conjectures.BallTouchingBlowups.Grid
   Conjectures.BallTouchingBlowups
+  Conjectures.FinchContinuousMaximum.Bound
+  Conjectures.FinchContinuousMaximum.Improvement
+  Conjectures.FinchContinuousMaximum.Recursion
+  Conjectures.FinchContinuousMaximum.Contact
+  Conjectures.FinchContinuousMaximum.Discrete
+  Conjectures.FinchContinuousMaximum.Analytic
+  Conjectures.FinchContinuousMaximum
+  Conjectures.RadialLimitsSmallCoefficients.CircleMeasure
+  Conjectures.RadialLimitsSmallCoefficients.HalfPlane
+  Conjectures.RadialLimitsSmallCoefficients.Factor
+  Conjectures.RadialLimitsSmallCoefficients.Product
+  Conjectures.RadialLimitsSmallCoefficients.Step
+  Conjectures.RadialLimitsSmallCoefficients.Construction
+  Conjectures.RadialLimitsSmallCoefficients.Oscillation
+  Conjectures.RadialLimitsSmallCoefficients.Hardy
+  Conjectures.RadialLimitsSmallCoefficients
   Conjectures.GirthCliqueFreeTargets.Filtration
   Conjectures.GirthCliqueFreeTargets.GirthSix
   Conjectures.GirthCliqueFreeTargets.Henson
