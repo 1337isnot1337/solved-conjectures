@@ -1,8 +1,12 @@
 # Lean formalization of the result on bodies that are not symmetric
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3731) with Claude Opus 5.6.
+
 The module proves the three theorems and Proposition 4 of the [written proof](PROOF.md), the answers to Problems 7, 8 and 9 of Kroó's survey, and the remarks about quadrics, ellipsoids, triangles and half balls. It has no unproved hypotheses. All names below are in the namespace `KrooNonsymmetricBodies`.
 
 Lean source: [main file](../../lean/Conjectures/KrooNonsymmetricBodies.lean), [definitions and gauge identities](../../lean/Conjectures/KrooNonsymmetricBodies/Basic.lean), [balls and ellipsoids](../../lean/Conjectures/KrooNonsymmetricBodies/Balls.lean), [limits opposite to a kink](../../lean/Conjectures/KrooNonsymmetricBodies/Corner.lean), [polytopes](../../lean/Conjectures/KrooNonsymmetricBodies/Polytopes.lean), [series of rational functions](../../lean/Conjectures/KrooNonsymmetricBodies/RationalSeries.lean), [smoothness](../../lean/Conjectures/KrooNonsymmetricBodies/Smooth.lean), [examples](../../lean/Conjectures/KrooNonsymmetricBodies/Examples.lean)
+
+The argument uses two of Farzan Ahmed Hossain’s earlier formalizations, the [limit class on a compact set](https://github.com/1337isnot1337/solved-conjectures/pull/3714) and the [scaling identity for homogeneous polynomials](https://github.com/1337isnot1337/solved-conjectures/pull/3717). The proof for polytopes uses [finiteness of the extreme points of a polyhedron](https://github.com/1337isnot1337/solved-conjectures/blob/ceededce8dbcc240cc8bc32bfc0df2930b3c65a3/lean/Conjectures/CyrusianKaplanPolyhedronVertices.lean#L67) from [Cinna Davis’s work on ordinarization](https://github.com/1337isnot1337/solved-conjectures/pull/764).
 
 ## Definitions
 
