@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Cycle index and Parker vectors of generalised wreath products
+
+Claude and Cinna Davis [count the orbits on $`n`$-tuples and calculate the cycle index](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/wreath-cycle-index/README.md) of a generalised wreath product over an arbitrary finite partially ordered set. This is the main problem posed by [Cameron, Gewurz and Merola](https://doi.org/10.1016/j.disc.2006.11.054) in 2008. The [answer](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/wreath-cycle-index/PROOF.md) is a finite sum over order-preserving maps into a partition lattice. A related [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/parker-vectors-wreath/PROOF.md) answers [Problem 28 on Peter Cameron's page](https://cameroncounts.github.io/web/problems/oldprob_sta.html): the Parker vector does not depend on the partial order if the factors have pairwise coprime orders. The case of two factors was known from the 1998 thesis of Gewurz. OpenAI Codex sessions reviewed the proofs, and one of them contributed the argument for oligomorphic groups and the general formula for Parker vectors.
+
 ## 27 December 2026 — Lean proof on minors and the κ-Erdős–Pósa property
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the answer to Krill’s Problem 1.20](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/krill-minor-class-erdos-posa/FORMALIZATION.md), including the part of Komjáth’s theorem that the construction uses.

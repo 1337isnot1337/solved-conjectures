@@ -398,6 +398,8 @@ STATUS_LABEL_SLUGS = {
     "Banakh–Protasov on thin partitions for permutation groups": "thin-partitions-on-omega",
     "Banakh–Protasov on thin subsets of groups of cardinality ℵ₁": "thin-subsets-aleph-one",
     "Nagel–Petrović on random monomial algebras": "random-monomial-lefschetz",
+    "Cameron–Gewurz–Merola on the cycle index of generalised wreath products": "wreath-cycle-index",
+    "Cameron’s question on Parker vectors of generalised wreath products": "parker-vectors-wreath",
     "Pommerenke’s questions on the discriminants of compact plane sets": "discriminants-and-capacity",
     "Shapiro’s question on the disc algebra and homeomorphisms of the circle": "disc-algebra-homeomorphisms",
     "An unbranched level curve of infinite length for a bounded analytic function": "unbranched-level-curve",
