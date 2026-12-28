@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on permutation-invariant lower densities
+
+A new Lean module proves [the negative answer to Fremlin’s Problem 346Z(b)](results/permutation-invariant-lower-density/FORMALIZATION.md) for all infinite products, before and after completion.
+
 ## 27 December 2026 — Lean proofs for the strong-valency problem
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) formalized the [ZFC implications](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-galvin-hajnal-strong-valency/FORMALIZATION.md) with Claude Sonnet 5.6. The consistency and independence statements are not formalized.
