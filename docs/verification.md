@@ -5744,9 +5744,13 @@ The Lean module [`TreePartitionsPathwidth.lean`](https://github.com/1337isnot133
 
 The Lean module [`BukhPrimitiveRelations.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/BukhPrimitiveRelations.lean) proves that a primitive linear relation on the allowed entries gives quadratic growth, and that the growth is linear without one. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-primitive-relations/FORMALIZATION.md).
 
+## Farkas–Révész on periodic decomposition for one-parameter semigroups
+
+The Lean module [`PeriodicDecompositionSemigroups.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/PeriodicDecompositionSemigroups.lean) proves the periodic decomposition for all bounded strongly continuous semigroups and groups on Banach spaces, with any number of periods. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/periodic-decomposition-semigroups/FORMALIZATION.md).
+
 ## Kroó on the rate of homogeneous approximation on smooth convex bodies
 
-The Lean module [`KrooRateSmoothBodies.lean`](../lean/Conjectures/KrooRateSmoothBodies.lean) proves the rate O(1/n) for the approximation of Lipschitz functions by two homogeneous polynomials on symmetric convex bodies with smooth boundary. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/kroo-rate-smooth-bodies/FORMALIZATION.md).
+The Lean module [`KrooRateSmoothBodies.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/KrooRateSmoothBodies.lean) proves the rate O(1/n) for the approximation of Lipschitz functions by two homogeneous polynomials on symmetric convex bodies with smooth boundary. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kroo-rate-smooth-bodies/FORMALIZATION.md).
 
 ## The separable derangement limit
 

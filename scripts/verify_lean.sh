@@ -10943,6 +10943,12 @@ modules=(
   Conjectures.BukhPrimitiveRelations.Tables
   Conjectures.BukhPrimitiveRelations.Upper
   Conjectures.BukhPrimitiveRelations
+  Conjectures.PeriodicDecompositionSemigroups.Classes
+  Conjectures.PeriodicDecompositionSemigroups.Examples
+  Conjectures.PeriodicDecompositionSemigroups.Main
+  Conjectures.PeriodicDecompositionSemigroups.Mean
+  Conjectures.PeriodicDecompositionSemigroups.Scalar
+  Conjectures.PeriodicDecompositionSemigroups
   Conjectures.KrooRateSmoothBodies.Boundary
   Conjectures.KrooRateSmoothBodies.Chebyshev
   Conjectures.KrooRateSmoothBodies.Homogeneous

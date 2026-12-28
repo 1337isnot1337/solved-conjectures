@@ -1,5 +1,7 @@
 # Lean formalization of the rate on smooth convex bodies
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3751) with Claude Opus 5.6.
+
 The Lean development proves the theorem of the [written proof](PROOF.md) in full, without assumed results. It also proves that the order $`1/n`$ is optimal, for which the written proof quotes a theorem of S. Bernstein. The main file is [KrooRateSmoothBodies.lean](../../lean/Conjectures/KrooRateSmoothBodies.lean). All names below are in the namespace `KrooRateSmoothBodies`.
 
 ## Statements

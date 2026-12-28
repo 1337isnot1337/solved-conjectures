@@ -2811,4 +2811,5 @@ import Conjectures.RubelBoundedEntire
 import Conjectures.SuitableSetExtensions
 import Conjectures.TreePartitionsPathwidth
 import Conjectures.BukhPrimitiveRelations
+import Conjectures.PeriodicDecompositionSemigroups
 import Conjectures.KrooRateSmoothBodies
