@@ -5872,6 +5872,10 @@ The Lean module [`AbelianMinimumCovers.lean`](../lean/Conjectures/AbelianMinimum
 
 The Lean module [`SubmaximalMinorsGin.lean`](../lean/Conjectures/SubmaximalMinorsGin.lean) proves the answer to Question 2, the explicit generic initial ideal and the strong Lefschetz property for submaximal minors. The list for all other sizes assumes Yu’s published results. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/submaximal-minors-gin/FORMALIZATION.md).
 
+## Øksendal’s question on curves that end at a non-peak point
+
+The Lean module [`NonPeakPointsFinitePaths.lean`](../lean/Conjectures/NonPeakPointsFinitePaths.lean) proves both theorems for every compact plane set, with the cited facts on peak points and Gleason parts. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/non-peak-points-finite-paths/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite
