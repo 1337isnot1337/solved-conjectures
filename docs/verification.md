@@ -539,6 +539,10 @@ Read the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/r
 
 Read the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/just-infinite-dense-normal-subgroup/PROOF.md). It uses no computation, so there is no program to run. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/just-infinite-dense-normal-subgroup/AUDIT.md) lists the results it takes from the literature and the independent readings.
 
+## Reid and Wesolek on sequences of chief factors
+
+Read the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/elementary-self-chief-factor/PROOF.md). It uses no computation, so there is no program to run. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/elementary-self-chief-factor/AUDIT.md) lists the results it takes from the literature and the independent readings.
+
 ## Caprace and Monod on topologically simple elementary groups
 
 Read the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simple-elementary-groups-rank/PROOF.md). It uses no computation, so there is no program to run. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simple-elementary-groups-rank/AUDIT.md) lists the results it takes from the literature and the independent readings.
@@ -5192,6 +5196,10 @@ The Lean module [`AchourSaturation.lean`](https://github.com/1337isnot1337/solve
 ## Best–Marbach–Stones–Wanless on small covers of Latin squares
 
 The Lean module [`BestMarbachStonesWanless.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/BestMarbachStonesWanless.lean) proves the written theorems and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/best-marbach-stones-wanless/FORMALIZATION.md).
+
+## Hà–Stokes–Zanello’s shifted-sum conjecture
+
+The Lean module [`HszShiftedSums.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/HszShiftedSums.lean) proves the counterexamples and the degree-four results and is part of the `scripts/verify_lean.sh` package gate. One corollary assumes a published theorem as a hypothesis; see the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hsz-shifted-sums/FORMALIZATION.md).
 
 ## Frankl–Pach’s shattered matchings in maximal intersecting families
 

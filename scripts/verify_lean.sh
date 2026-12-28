@@ -10339,6 +10339,7 @@ modules=(
   Conjectures.ChoRainbowRectangles
   Conjectures.AchourSaturation
   Conjectures.BestMarbachStonesWanless
+  Conjectures.HszShiftedSums
   Conjectures.ShatteredMatchings.Basic
   Conjectures.ShatteredMatchings.Prob
   Conjectures.ShatteredMatchings.Selection
