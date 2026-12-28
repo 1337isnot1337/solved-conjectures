@@ -5430,6 +5430,10 @@ The Lean module [`CentralSetsHierarchy.lean`](https://github.com/1337isnot1337/s
 
 The Lean module [`JSetsPrescribedDifferences.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/JSetsPrescribedDifferences.lean) proves the theorems of both written proofs, including partition regularity of J-sets and CR sets. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/j-sets-prescribed-differences/FORMALIZATION.md).
 
+## Füredi, Riet and Tyomkyn on packings of even paths
+
+The Lean module [`EvenPathPackings.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/EvenPathPackings.lean) proves the counterexamples for k ≥ 6, the conjecture for k ≤ 4 and the negative answer on trees. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/even-path-packings/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite
