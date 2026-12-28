@@ -685,7 +685,7 @@ These entries have later solutions, pending claims or earlier work that affects 
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Erdős on stretched exponential frequencies](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-stretched-exponential-frequencies/README.md) | The normalized cosine sums with frequencies $`\lfloor c^{k^\alpha}\rfloor`$ have a standard normal limit for every $`c>1`$ and $`\alpha>0`$. The conclusion allows polynomial frequency errors and arbitrary fixed phases. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-stretched-exponential-frequencies/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-stretched-exponential-frequencies/REVIEW.md) |
+| [Erdős on stretched exponential frequencies](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-stretched-exponential-frequencies/README.md) | The normalized cosine sums with frequencies $`\lfloor c^{k^\alpha}\rfloor`$ have a standard normal limit for every $`c>1`$ and $`\alpha>0`$. The conclusion allows polynomial frequency errors and arbitrary fixed phases. | ✅ Complete | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-stretched-exponential-frequencies/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-stretched-exponential-frequencies/REVIEW.md) · [Lean scope](results/erdos-stretched-exponential-frequencies/FORMALIZATION.md) |
 
 ## Maximum multiplicity of a visit count
 

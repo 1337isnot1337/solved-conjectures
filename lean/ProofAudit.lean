@@ -19437,7 +19437,17 @@ run_cmd do
     `TreeAlphaFragileIndependenceDegeneracy.isMapGraph_completeBipartite,
     `TreeAlphaFragileIndependenceDegeneracy.IsMapGraph.corollary_4,
     `TreeAlphaFragileIndependenceDegeneracy.IsMapGraph.exists_cliqueSeparator,
-    `TreeAlphaFragileIndependenceDegeneracy.IsMapGraph.cliqueCoverNum_le]
+    `TreeAlphaFragileIndependenceDegeneracy.IsMapGraph.cliqueCoverNum_le,
+    `ErdosStretchedExponentialFrequencies.gaussian_limit,
+    `ErdosStretchedExponentialFrequencies.gaussian_limit_cdf,
+    `ErdosStretchedExponentialFrequencies.floor_cosine_limit,
+    `ErdosStretchedExponentialFrequencies.floor_cosine_sine_limit,
+    `ErdosStretchedExponentialFrequencies.unit_cosine_limit,
+    `ErdosStretchedExponentialFrequencies.floor_cosine_sine_norm,
+    `ErdosStretchedExponentialFrequencies.floor_cosine_sine_mean_square,
+    `ErdosStretchedExponentialFrequencies.pair_bound,
+    `ErdosStretchedExponentialFrequencies.dyadic_growth,
+    `ErdosStretchedExponentialFrequencies.signed_relations_littleO]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

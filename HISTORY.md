@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on stretched exponential frequencies
+
+New Lean modules prove [the Gaussian limit for cosine sums with stretched exponential frequencies](results/erdos-stretched-exponential-frequencies/FORMALIZATION.md), a problem of Erdős, for every base above one and every positive exponent.
+
 ## 28 December 2026 — Lean proof on positive homomorphism thresholds
 
 New Lean modules prove that [the homomorphism threshold of every non-bipartite graph is positive](results/homomorphism-threshold-positivity/FORMALIZATION.md), also with VC-dimension at most 4. This answers a problem of Gishboliner, Huang and Liu.
