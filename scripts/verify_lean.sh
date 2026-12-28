@@ -11279,6 +11279,25 @@ modules=(
   Conjectures.NonPeakPointsFinitePaths.Field
   Conjectures.NonPeakPointsFinitePaths.Transport
   Conjectures.NonPeakPointsFinitePaths
+  Conjectures.HindmanStraussDensityJ.Blocks
+  Conjectures.HindmanStraussDensityJ.BoxMeans
+  Conjectures.HindmanStraussDensityJ.Cubes
+  Conjectures.HindmanStraussDensityJ.DSets
+  Conjectures.HindmanStraussDensityJ.Density
+  Conjectures.HindmanStraussDensityJ.DensityHalesJewett
+  Conjectures.HindmanStraussDensityJ.GrahamRothschild
+  Conjectures.HindmanStraussDensityJ.Insensitive
+  Conjectures.HindmanStraussDensityJ.JSetExample
+  Conjectures.HindmanStraussDensityJ.Lemmas
+  Conjectures.HindmanStraussDensityJ.Means
+  Conjectures.HindmanStraussDensityJ.PiecewiseSyndetic
+  Conjectures.HindmanStraussDensityJ.Recurrence
+  Conjectures.HindmanStraussDensityJ.Residues
+  Conjectures.HindmanStraussDensityJ.Shifts
+  Conjectures.HindmanStraussDensityJ.Signs
+  Conjectures.HindmanStraussDensityJ.Stages
+  Conjectures.HindmanStraussDensityJ.Translate
+  Conjectures.HindmanStraussDensityJ
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

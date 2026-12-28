@@ -5876,6 +5876,10 @@ The Lean module [`SubmaximalMinorsGin.lean`](../lean/Conjectures/SubmaximalMinor
 
 The Lean module [`NonPeakPointsFinitePaths.lean`](../lean/Conjectures/NonPeakPointsFinitePaths.lean) proves both theorems for every compact plane set, with the cited facts on peak points and Gleason parts. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/non-peak-points-finite-paths/FORMALIZATION.md).
 
+## Hindman–Strauss on images in dense sets and J-sets
+
+The Lean module [`HindmanStraussDensityJ.lean`](../lean/Conjectures/HindmanStraussDensityJ.lean) proves the characterization for positive upper Banach density, the J-set counterexample and the results on translates, with a proof of the density Hales–Jewett theorem. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/hindman-strauss-density-j/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

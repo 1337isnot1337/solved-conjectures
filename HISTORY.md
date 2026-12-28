@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on images in dense sets and J-sets
+
+New Lean modules prove [the answers to Question 5.7 of Hindman and Strauss](results/hindman-strauss-density-j/FORMALIZATION.md) for positive upper Banach density and for J-sets, and the note on translates. They include a proof of the density Hales–Jewett theorem.
+
 ## 28 December 2026 — Lean proof on paths that end at a non-peak point
 
 New Lean modules answer [Øksendal’s question](results/non-peak-points-finite-paths/FORMALIZATION.md). Every non-peak point of a compact plane set is the end of a simple arc of finite length in the set.
