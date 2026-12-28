@@ -5840,6 +5840,10 @@ The Lean module [`TreeAlphaFragileIndependenceDegeneracy.lean`](../lean/Conjectu
 
 The Lean module [`ErdosStretchedExponentialFrequencies.lean`](../lean/Conjectures/ErdosStretchedExponentialFrequencies.lean) proves the Gaussian limit for every base above one and every positive exponent, with the variance normalization. The stronger 1962 counting problem remains separate. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-stretched-exponential-frequencies/FORMALIZATION.md).
 
+## Holleben’s question on unexpected systems of parameters
+
+The Lean module [`UnexpectedParametersAcyclic.lean`](../lean/Conjectures/UnexpectedParametersAcyclic.lean) proves Theorems 1, 2 and 3 over every field. The remark that every triangulated ball of dimension 5 satisfies the condition of Theorem 2 is not formalized. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/unexpected-parameters-acyclic/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

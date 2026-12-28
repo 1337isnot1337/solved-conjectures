@@ -19447,7 +19447,18 @@ run_cmd do
     `ErdosStretchedExponentialFrequencies.floor_cosine_sine_mean_square,
     `ErdosStretchedExponentialFrequencies.pair_bound,
     `ErdosStretchedExponentialFrequencies.dyadic_growth,
-    `ErdosStretchedExponentialFrequencies.signed_relations_littleO]
+    `ErdosStretchedExponentialFrequencies.signed_relations_littleO,
+    `UnexpectedParametersAcyclic.theorem_one_disc,
+    `UnexpectedParametersAcyclic.theorem_one_join,
+    `UnexpectedParametersAcyclic.theorem_one,
+    `UnexpectedParametersAcyclic.theorem_two,
+    `UnexpectedParametersAcyclic.theorem_three,
+    `UnexpectedParametersAcyclic.exists_hasUnexpected_iff,
+    `UnexpectedParametersAcyclic.exists_contractible_hasUnexpected,
+    `UnexpectedParametersAcyclic.isUnexpected_classSum,
+    `UnexpectedParametersAcyclic.natDegree_hPolynomial_subdivision,
+    `UnexpectedParametersAcyclic.faceCount_subdivision_sub,
+    `UnexpectedParametersAcyclic.IsUnexpected.natDegree_le]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
