@@ -1,5 +1,7 @@
 # Sources and direct audit of the logarithmic limit
 
+**28 December correction.** [Epoch AI’s 10 December Lean proofs](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/priority-20261228.md#logarithmic-representations) already give nonzero limits, including 1. The result here prescribes any positive limit and an eventual side of approach. The 11 December search below missed the earlier fixed limits.
+
 **14 December update.** The [11 December result credited to JenW1N](https://conjectures.io/results/dd63ba31-a22e-425a-a036-5f8318fd39ee) covers existence of a nonzero limit. Its date alone leaves the order within that day uncertain. [MathLab’s full prescribed-limit release](https://github.com/F1Justin/MathLab/releases/tag/erdos-66-limit-v1.0.0) followed on 12 December. [Chronology and scope](../../docs/verification/prior-art-audit-20261214/lean-credit.md#other-overlapping-work).
 
 [Theorem and proof guide](README.md) · [Issue 1382](https://github.com/1337isnot1337/solved-conjectures/issues/1382)

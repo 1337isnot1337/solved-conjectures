@@ -2,6 +2,8 @@
 
 [Question](README.md) · [Source comparison and self-review](power-review.md) · [Integer checks](check_power.py) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1136)
 
+[Plasma AI’s October construction](https://github.com/plasma-ai/erdos/blob/bdb2d5d5baaee57fc2dfe588810e501d6063c745/wiki/research/leads/balanced_auxiliary_prime_density/loss_refinement.md#L13-L31) already gives the exponent $`\sqrt6-2`$ at every sufficiently large cutoff. The [improvement here](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/priority-20261228.md#two-representations) replaces the factor $`\exp(-C\sqrt{\log x\log\log x})`$ by $`\exp(-C\sqrt{\log x})`$.
+
 **Theorem.** Put $`\alpha=\sqrt6-2=0.4494897\ldots`$. There is a set $A$ of positive integers such that every integer has at most two representations as $a+b$ with $`a,b\in A`$ and $`a\le b`$, and for all sufficiently large real $x$,
 
 ```math
