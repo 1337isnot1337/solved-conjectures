@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Root and interlacing bounds for ordinary set partitions
+
+The package proves real-rootedness through degree three for size cutoff at least four, gives an additional analytic range of unbounded degree, and supplies interlacing results at large cutoffs. [Publication note](docs/research-results/set-partition-root-ranges/README.md).
+
 ## 28 December 2026 — An explicit log-squared growth bound for Shentu’s subset counts
 
 The proof bounds the lower limit of log(a(n)) divided by (log n)² below by (log 2)/16 for OEIS A400093, and gives the adjacent ratio estimate used in the induction. [Publication note](docs/research-results/shentu-explicit-growth-bound/README.md).

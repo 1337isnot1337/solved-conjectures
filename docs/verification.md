@@ -5913,3 +5913,14 @@ Read the [proof and review](../docs/research-results/shentu-explicit-growth-boun
 ```sh
 python3 -I -B docs/research-results/shentu-explicit-growth-bound/verify_seed.py
 ```
+
+## Root and interlacing bounds for ordinary set partitions
+
+Read the [proof and review](../docs/research-results/set-partition-root-ranges/README.md). From the repository root
+
+```sh
+mkdir -p docs/research-results/set-partition-root-ranges/results
+python3 -B docs/research-results/set-partition-root-ranges/verify_quadratic.py
+python3 -B docs/research-results/set-partition-root-ranges/verify_cubic.py
+python3 -B docs/research-results/set-partition-root-ranges/verify_interlacing_strip.py
+```
