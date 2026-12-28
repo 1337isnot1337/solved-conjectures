@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on the rate of homogeneous approximation
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize the [rate O(1/n) on smooth convex bodies](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kroo-rate-smooth-bodies/FORMALIZATION.md) that Kroó asked for in Problem 2 of the 2023 survey.
+
 ## 28 December 2026 — Lean proof on periodic decomposition for semigroups
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3750) with Claude Opus 5.6. New Lean modules give the positive answers to [parts 1 and 2 of Problem 3.33](results/periodic-decomposition-semigroups/FORMALIZATION.md) of Farkas and Révész on bounded one-parameter semigroups.

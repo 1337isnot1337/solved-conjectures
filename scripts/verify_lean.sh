@@ -10949,6 +10949,14 @@ modules=(
   Conjectures.PeriodicDecompositionSemigroups.Mean
   Conjectures.PeriodicDecompositionSemigroups.Scalar
   Conjectures.PeriodicDecompositionSemigroups
+  Conjectures.KrooRateSmoothBodies.Boundary
+  Conjectures.KrooRateSmoothBodies.Chebyshev
+  Conjectures.KrooRateSmoothBodies.Homogeneous
+  Conjectures.KrooRateSmoothBodies.Integral
+  Conjectures.KrooRateSmoothBodies.Kernel
+  Conjectures.KrooRateSmoothBodies.Near
+  Conjectures.KrooRateSmoothBodies.Sharp
+  Conjectures.KrooRateSmoothBodies
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
