@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Partial Lean proof on the cost of port arrays
+
+New Lean modules prove [the exact formulas and the four-row criterion](results/ramani-port-cost/FORMALIZATION.md) for Ramani’s cost problem. The statements for large row counts of arbitrary graphs assume a published decomposition theorem.
+
 ## 27 December 2026 — Lean proofs for the strong-valency problem
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) formalized the [ZFC implications](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-galvin-hajnal-strong-valency/FORMALIZATION.md) with Claude Sonnet 5.6. The consistency and independence statements are not formalized.

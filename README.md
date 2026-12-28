@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 546 ranked results:** ✅ 276 verified · 🟡🟢 71 partial · ⬜ 199 none
+**Lean proofs of the 546 ranked results:** ✅ 276 verified · 🟡🟢 72 partial · ⬜ 198 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -53,7 +53,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **59.** [Unavoidable hypergraphs in the dense range](results/unavoidable-hypergraphs/) | ✅ | **307.** [Bétermin’s FCC/BCC cold-spot conjecture](results/betermin-fcc-bcc-cold-spots/) | ✅ |
 | **60.** [Clique-free correspondence packing conjecture](results/clique-free-correspondence-packing/) | ✅ | **308.** [Blanco–Criado–Santos on cosimple zonotope containment](results/cosimple-zonotope-containment/) | ✅ |
 | **61.** [Distel and coauthors on treewidth-two blowups of minor-closed classes](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/apex-forest-blowups/README.md) | ⬜ | **309.** [Nguyen–Scott–Seymour on cyclic triangles on both sides of a vertex](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tournament-triangles-both-sides/README.md) | ⬜ |
-| **62.** [Yan–Peng’s linear hypergraph conjecture](results/yan-peng-linear-perfection/) | ⬜ | **310.** [Ramani’s optimal cost problem for graph-constrained port arrays](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ramani-port-cost/README.md) | ⬜ |
+| **62.** [Yan–Peng’s linear hypergraph conjecture](results/yan-peng-linear-perfection/) | ⬜ | **310.** [Ramani’s optimal cost problem for graph-constrained port arrays](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ramani-port-cost/README.md) | 🟡 |
 | **63.** [Erdős–Freud sumsets and quasi-Sidon sets](results/erdos-819-quasi-sidon/) | ✅ | **311.** [Sivaraman’s question on coloring square-complementary graphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/squco-chromatic-number/README.md) | ⬜ |
 | **64.** [Erdős on stretched exponential frequencies](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-stretched-exponential-frequencies/README.md) | ⬜ | **312.** [Kotrbčík et al.’s double-torus coloring question](results/grunbaum-even-double-torus/) | 🟡 |
 | **65.** [Mendès France on uniform distribution in Pisot Cantor sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mendes-france-pisot-cantor/README.md) | ⬜ | **313.** [Alladi–Erdős–Hoggatt on unique partitions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alladi-erdos-hoggatt-additive-partitions/README.md) | ✅ |

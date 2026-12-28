@@ -10332,6 +10332,25 @@ modules=(
   Conjectures.ErdosMoserBilevelSubgraphs
   Conjectures.ErdosFaudreeSubdividedStars
   Conjectures.ErdosGalvinHajnalStrongValency
+  Conjectures.RamaniPortCost.Basic
+  Conjectures.RamaniPortCost.Auxiliary
+  Conjectures.RamaniPortCost.Minima
+  Conjectures.RamaniPortCost.Product
+  Conjectures.RamaniPortCost.Formula
+  Conjectures.RamaniPortCost.Equitable
+  Conjectures.RamaniPortCost.Sparse
+  Conjectures.RamaniPortCost.FourRows
+  Conjectures.RamaniPortCost.Decomposition
+  Conjectures.RamaniPortCost.Random
+  Conjectures.RamaniPortCost.Switching
+  Conjectures.RamaniPortCost.HostPair
+  Conjectures.RamaniPortCost.Host
+  Conjectures.RamaniPortCost.HostGraph
+  Conjectures.RamaniPortCost.Large
+  Conjectures.RamaniPortCost.Crown
+  Conjectures.RamaniPortCost.Examples
+  Conjectures.RamaniPortCost.Geometry
+  Conjectures.RamaniPortCost
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
