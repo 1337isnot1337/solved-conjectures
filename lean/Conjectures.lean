@@ -2743,3 +2743,4 @@ import Conjectures.SmallClassUniversal
 import Conjectures.KrillMinorClass
 import Conjectures.DistinctSizeFractionalFamilies
 import Conjectures.PolynomialJSets
+import Conjectures.L1SumsPackingConstant

@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on packing constants of sums with ℓ₁
+
+New Lean modules prove [the packing and covering constants of sums with ℓ₁](results/l1-sums-packing-constant/FORMALIZATION.md), which answer two problems of De Bernardi, Russo, Sezgek and Somaglia.
+
 ## 27 December 2026 — Lean proof on partitions of polynomial J-sets
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize [the two-coloring and the splitting theorems](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polynomial-j-sets/FORMALIZATION.md), including the polynomial van der Waerden theorem along finite sums that they use.

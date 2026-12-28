@@ -10399,6 +10399,13 @@ modules=(
   Conjectures.PolynomialJSets.Forbidden
   Conjectures.PolynomialJSets.Uncountable
   Conjectures.PolynomialJSets
+  Conjectures.L1SumsPackingConstant.Basic
+  Conjectures.L1SumsPackingConstant.HilbertStep
+  Conjectures.L1SumsPackingConstant.HilbertSum
+  Conjectures.L1SumsPackingConstant.Quadrant
+  Conjectures.L1SumsPackingConstant.Recursion
+  Conjectures.L1SumsPackingConstant.TwoCopies
+  Conjectures.L1SumsPackingConstant
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
