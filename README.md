@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 546 ranked results:** ✅ 276 verified · 🟡🟢 71 partial · ⬜ 199 none
+**Lean proofs of the 546 ranked results:** ✅ 277 verified · 🟡🟢 71 partial · ⬜ 198 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -146,7 +146,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **152.** [Erdős on contracted orthogonal zeros](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-contracted-zeros/README.md) | ⬜ | **400.** [Bardakov–Kozlovskaya’s even-order multivalued-group conjecture](results/bardakov-kozlovskaya-even-coefficients/) | ⬜ |
 | **153.** [Croft’s question on rotating a body inside a convex set](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/croft-rotation/README.md) | ⬜ | **401.** [Liu–Zhu packing and Natalchenko–Sagdeev covering](results/symmetric-four-point-density/) | ✅ |
 | **154.** [The order of growth of Pach’s selection constant](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pach-selection-constant/README.md) | ⬜ | **402.** [Two-difference Motzkin density](results/two-difference-motzkin/) | ✅ |
-| **155.** [Alon’s question on eliminating cycles in the torus](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-torus-spine/README.md) | ⬜ | **403.** [Sonntag–Teichert conjecture](results/sonntag-teichert/) | ✅ |
+| **155.** [Alon’s question on eliminating cycles in the torus](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-torus-spine/README.md) | ✅ | **403.** [Sonntag–Teichert conjecture](results/sonntag-teichert/) | ✅ |
 | **156.** [Bukh–Matoušek–Nivasch on flats of codimension two that stab many triangles](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stabbing-triangles-flats/README.md) | ⬜ | **404.** [Erdős–Faudree–Gyárfás–Schelp girth-six question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-girth-six/README.md) | ⬜ |
 | **157.** [Myroshnychenko–Ryabogin–Saroglou on symmetric projections](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/symmetric-projections/README.md) | ⬜ | **405.** [Alavi and coauthors on path irregular hosts](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-irregular-path-hosts/README.md) | ✅ |
 | **158.** [Erdős’s prescribed critical point problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-prescribed-critical-points/README.md) | 🟡 | **406.** [Żak’s self-embedding conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-self-embedding/README.md) | ⬜ |

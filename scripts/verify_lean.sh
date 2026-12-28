@@ -10332,6 +10332,15 @@ modules=(
   Conjectures.ErdosMoserBilevelSubgraphs
   Conjectures.ErdosFaudreeSubdividedStars
   Conjectures.ErdosGalvinHajnalStrongValency
+  Conjectures.AlonTorusSpine.Defs
+  Conjectures.AlonTorusSpine.Lift
+  Conjectures.AlonTorusSpine.Isoperimetry
+  Conjectures.AlonTorusSpine.Level
+  Conjectures.AlonTorusSpine.Kernel
+  Conjectures.AlonTorusSpine.Lower
+  Conjectures.AlonTorusSpine.Upper
+  Conjectures.AlonTorusSpine.Slice
+  Conjectures.AlonTorusSpine
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
