@@ -330,6 +330,8 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/interleaving-convex-curves/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/interleaving-convex-curves/REVIEW.md) gives the reviewed versions, the points checked and a comparison with the [earlier proof](https://github.com/Infinilux/xiaoti-kuangzuo/blob/ffd6b5af11c4795eabe5f95abfca265468159486/adjacent-math/alternating-tverberg/paper/UniversalLinearBound.md).
 
+The Lean module [`InterleavingConvexCurves.lean`](../lean/Conjectures/InterleavingConvexCurves.lean) proves the bound of $`13d+1`$ points on every convex curve for $`d\ge1`$, the lower bound on the moment curve and both corollaries. The linear bound is due to Infinilux, who also has an earlier Lean proof of the theorem on blocks with the constant 32. The package checks the constant-13 proof in `scripts/verify_lean.sh`. See the [formalization scope](../results/interleaving-convex-curves/FORMALIZATION.md).
+
 ## Croft’s question on rotating a body inside a convex set
 
 The [counterexample](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/croft-rotation/PROOF.md) and the [theorem on hulls of balls centred on a line](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/croft-rotation/BALLS-ON-A-LINE.md) have written proofs that use no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/croft-rotation/REVIEW.md) gives the reviewed versions, the points checked, a numerical cross-check of the counterexample and the search for earlier work.
@@ -5872,9 +5874,13 @@ The Lean module [`AbelianMinimumCovers.lean`](../lean/Conjectures/AbelianMinimum
 
 The Lean module [`SubmaximalMinorsGin.lean`](../lean/Conjectures/SubmaximalMinorsGin.lean) proves the answer to Question 2, the explicit generic initial ideal and the strong Lefschetz property for submaximal minors. The list for all other sizes assumes Yu’s published results. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/submaximal-minors-gin/FORMALIZATION.md).
 
-## Alon and coauthors on interleaving points on convex curves
+## Duren’s Tauberian estimate for coefficients of univalent functions
 
-The Lean module [`InterleavingConvexCurves.lean`](../lean/Conjectures/InterleavingConvexCurves.lean) proves that 13d+1 points are enough on every convex curve, the lower bound on the moment curve and both corollaries. The linear bound is due to Infinilux, who also has an earlier Lean proof of the theorem on blocks with the constant 32. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/interleaving-convex-curves/FORMALIZATION.md).
+The Lean module [`DurenTauberianCoefficients.lean`](../lean/Conjectures/DurenTauberianCoefficients.lean) proves the estimate for every rate on the radius and that the exponent is best possible. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/duren-tauberian-coefficients/FORMALIZATION.md).
+
+## Øksendal’s question on curves that end at a non-peak point
+
+The Lean module [`NonPeakPointsFinitePaths.lean`](../lean/Conjectures/NonPeakPointsFinitePaths.lean) proves both theorems for every compact plane set, with the cited facts on peak points and Gleason parts. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/non-peak-points-finite-paths/FORMALIZATION.md).
 
 ## The separable derangement limit
 

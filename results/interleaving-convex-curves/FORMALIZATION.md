@@ -1,5 +1,7 @@
 # Lean formalization of the results on interleaving points
 
+Farzan Ahmed Hossain contributed this Lean formalization with Claude Opus 5.6. It covers the constant 13 and the lower bound on the moment curve. The later bound with constant 6 remains outside this development.
+
 All numbered results of the [written proof](PROOF.md) are proved in Lean 4 with Mathlib: the Lemma of Section 1, Theorems 1, 2 and 3, and Corollaries 4 and 5. No theorem has an unproved result as a hypothesis. The proofs use only the axioms `propext`, `Classical.choice` and `Quot.sound`.
 
 **Earlier work.** The linear bound was first proved by Infinilux, and that author also published a [Lean proof](https://github.com/Infinilux/xiaoti-kuangzuo/blob/91cba26b4065aa9e30a14266a05f8ec37e453b7a/adjacent-math/alternating-tverberg/lean/Tverberg32.lean) of a theorem on blocks with the constant 32 on 27 December 2026. The [review record](REVIEW.md#earlier-answer) gives the dates. The Lean files here were written from our written proof, without opening or using that code. They have the constant 13.
@@ -24,7 +26,7 @@ All numbered results of the [written proof](PROOF.md) are proved in Lean 4 with 
 
 ## Theorems
 
-**The Lemma.** `sign_lemma` is the Lemma of Section 1 for independent standard Cauchy variables, with the exact constant $`\delta`$. `delta_gt` proves $`\delta\gt0.0798`$.
+**The Lemma.** `sign_lemma` is the Lemma of Section 1 for a nonempty family of independent standard Cauchy variables, with the exact constant $`\delta`$. `delta_gt` proves $`\delta\gt0.0798`$.
 
 **Theorem 3.** Let $`q\ge1`$ and let $`m\ge13q`$. If a sequence of order at most $`q`$ is divided into $`m`$ consecutive blocks, the convex hulls of all subfamilies with an index from every block have a common point. The monotone map `β` gives the block of an index.
 
@@ -49,7 +51,7 @@ theorem convex_curve_common_point {d : ℕ} (hd : 1 ≤ d) {T : Set ℝ}
       ∀ B ⊆ γ '' T, MeetsArcs T γ A B → x ∈ convexHull ℝ B
 ```
 
-`convex_curve_interleaving` is the same conclusion for every set `B` interleaving with `A`, finite or not. `moment_curve_interleaving` states it for the moment curve, the setting of the question. `CurveOfOrder.exists_common_point` is the version for curves that meet every hyperplane in at most $`q\ge1`$ points, with $`13q+1`$ points (Remark 1). The hypothesis $`d\ge1`$ is implicit in the written text. For $`d=0`$ the empty set would be a counterexample.
+`convex_curve_interleaving` is the same conclusion for every set `B` interleaving with `A`, finite or not. `moment_curve_interleaving` states it for the moment curve, the setting of the question. `CurveOfOrder.exists_common_point` is the version for curves in a finite-dimensional real normed space that meet every hyperplane in at most $`q\ge1`$ points, with $`13q+1`$ points (Remark 1). Theorem 1 assumes $`d\ge1`$. For $`d=0`$, $`B=\varnothing`$ meets the arc condition but has empty convex hull.
 
 **Theorem 2.** `moment_curve_lower_bound` gives, for every $`d\ge1`$, a set $`A`$ of $`\lfloor3d/2\rfloor-1`$ points on the moment curve and three sets of $`\lfloor3d/2\rfloor`$ points. Each of them interleaves with $`A`$ and has a point in every arc into which $`A`$ cuts the curve, and the three convex hulls have no common point. `moment_curve_lower_bound_param` states this with the parameters, with exactly one point in each arc.
 
