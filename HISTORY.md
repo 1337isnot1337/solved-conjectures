@@ -1,5 +1,13 @@
 # History
 
+## 27 December 2026 — Two problems on differentiable functions and perfect sets
+
+Claude and Cinna Davis answer Problems 6.3 and 6.5 in the [survey](https://arxiv.org/abs/1806.10994) of Ciesielski and Seoane-Sepúlveda. Every differentiable function [agrees with a C² function](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ulam-zahorski-d1-d2/README.md) on a perfect set, which settles the last case of the Ulam–Zahorski interpolation problem. A compact set with at least two points [has no differentiable map onto its square](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/compact-perfect-set-square/README.md).
+
+## 27 December 2026 — Kroó’s problems on homogeneous polynomials
+
+Claude and Cinna Davis answer Problems 2 to 9 in the [survey](https://drna.padovauniversitypress.it/system/files/papers/KrooSurvey2023.pdf) of A. Kroó on sums of two homogeneous polynomials of consecutive degrees. The results are the [rate 1/n](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kroo-rate-smooth-bodies/README.md) on smooth symmetric convex bodies, a [logarithmic lower bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kroo-lower-bound-corners/README.md) for symmetric convex bodies with corners, the answers for [bodies without symmetry](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kroo-nonsymmetric-bodies/README.md), the [exceptional set](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kroo-l-alpha-spheres/README.md) for irrational exponents and a [counterexample](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kroo-nonconvex-polytopes/README.md) for polytopes that are not convex. Problem 1 was solved by [M. J. Colbrook](https://arxiv.org/abs/2610.38877) in October 2026.
+
 ## 27 December 2026 — Lean proof of the Alon–Erdős–Holzman–Krivelevich saturation conjecture
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Sonnet 5.6 to formalize [the conjecture and the uniform bounds](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-erdos-holzman-krivelevich/FORMALIZATION.md).
