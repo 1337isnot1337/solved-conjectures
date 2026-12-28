@@ -19192,7 +19192,17 @@ run_cmd do
     `PeriodicDecompositionSemigroups.prod_apply_eq_zero_iff_exists_sum,
     `PeriodicDecompositionSemigroups.mem_iSup_ker_of_tendsto,
     `PeriodicDecompositionSemigroups.remark_2,
-    `PeriodicDecompositionSemigroups.remark_3]
+    `PeriodicDecompositionSemigroups.remark_3,
+    `RubelLightOpenCriterion.rubel_light_open_theorem,
+    `RubelLightOpenCriterion.not_analytic_after_homeomorph,
+    `RubelLightOpenCriterion.not_harmonic_after_local_homeomorph,
+    `RubelLightOpenCriterion.not_harmonic_from_domain,
+    `RubelLightOpenCriterion.not_harmonic_after_homeomorph,
+    `RubelLightOpenCriterion.rubel_criterion_not_sufficient,
+    `RubelLightOpenCriterion.criterion_not_necessary_for_const,
+    `RubelLightOpenCriterion.eventually_eq_of_fderiv_eq_zero,
+    `RubelLightOpenCriterion.weierstrass_division,
+    `RubelLightOpenCriterion.analyticAt_of_harmonicAt]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

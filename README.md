@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 629 ranked results:** ✅ 356 verified · 🟡🟢 78 partial · ⬜ 195 none
+**Lean proofs of the 629 ranked results:** ✅ 357 verified · 🟡🟢 78 partial · ⬜ 194 none
 ## Results
 
 Ranks reflect mathematical significance, breadth and consequences. Every result has its own rank. Close calls are editorial judgments. Read each table down the left half, then the right.
@@ -208,7 +208,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **214.** [The Gnuschke–Pommerenke question on the lower radial growth of Hadamard gap series](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hadamard-gap-lower-growth/README.md) | ⬜ | **504.** [Cho–Cummings–Defant–Sonneborn on rainbow rectangles](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cho-rainbow-rectangles/README.md) | ✅ |
 | **215.** [An unbranched level curve of infinite length for a bounded analytic function](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unbranched-level-curve/README.md) | ⬜ | **505.** [Buratti–Galici–Montinaro–Nakić–Wassermann’s cyclic additive (511, 7, 1)-design question](results/cyclic-additive-steiner-511/) | ✅ |
 | **216.** [Absolutely convergent Taylor series and the choice of the centre](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/taylor-series-centre/README.md) | ⬜ | **506.** [Pula–Song–Wanless conjecture](results/pula-song-wanless/) | 🟡 |
-| **217.** [Rubel’s light open criterion for functions homeomorphic to harmonic functions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-light-open-criterion/README.md) | ⬜ | **507.** [de Berg–Sadhukhan–Spieksma’s stable domination threshold](results/de-berg-sadhukhan-spieksma-stable-domination-threshold/) | ✅ |
+| **217.** [Rubel’s light open criterion for functions homeomorphic to harmonic functions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-light-open-criterion/README.md) | ✅ | **507.** [de Berg–Sadhukhan–Spieksma’s stable domination threshold](results/de-berg-sadhukhan-spieksma-stable-domination-threshold/) | ✅ |
 | **218.** [Rubel’s question on ranges and bounded univalent perturbations](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-range-univalent-perturbation/README.md) | ⬜ | **508.** [Coulangeon–Lazzarini’s two-shell conjecture](results/coulangeon-lazzarini-two-shells/) | ✅ |
 | **219.** [Farkas–Révész on sums of periodic functions on abelian groups](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/periodic-decomposition-abelian-groups/README.md) | ⬜ | **509.** [Cameron’s question on inverses of cliques in Cayley graphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/inverse-cliques/README.md) | ✅ |
 | **220.** [Farkas–Révész on periodic decomposition for one-parameter semigroups](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/periodic-decomposition-semigroups/README.md) | ✅ | **510.** [Kovalev's conjecture](results/kovalev-hardy-duality/) | ✅ |

@@ -10949,6 +10949,15 @@ modules=(
   Conjectures.PeriodicDecompositionSemigroups.Mean
   Conjectures.PeriodicDecompositionSemigroups.Scalar
   Conjectures.PeriodicDecompositionSemigroups
+  Conjectures.RubelLightOpenCriterion.Critical
+  Conjectures.RubelLightOpenCriterion.Extension
+  Conjectures.RubelLightOpenCriterion.Flat
+  Conjectures.RubelLightOpenCriterion.Harmonic
+  Conjectures.RubelLightOpenCriterion.HarmonicAnalytic
+  Conjectures.RubelLightOpenCriterion.Mapping
+  Conjectures.RubelLightOpenCriterion.Obstruction
+  Conjectures.RubelLightOpenCriterion.Weierstrass
+  Conjectures.RubelLightOpenCriterion
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

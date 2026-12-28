@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on Rubel’s light open criterion
+
+New Lean modules prove that [Rubel’s light open criterion is not sufficient](results/rubel-light-open-criterion/FORMALIZATION.md) in any dimension from three.
+
 ## 28 December 2026 — Lean proof on periodic decomposition for semigroups
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3750) with Claude Opus 5.6. New Lean modules give the positive answers to [parts 1 and 2 of Problem 3.33](results/periodic-decomposition-semigroups/FORMALIZATION.md) of Farkas and Révész on bounded one-parameter semigroups.

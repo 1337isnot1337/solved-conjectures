@@ -22,4 +22,4 @@ This answers the question whether the criterion is sufficient. We do not treat t
 
 ## Verification
 
-The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-light-open-criterion/PROOF.md) is complete and uses no computation. There is no Lean formalization. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-light-open-criterion/REVIEW.md) describes the independent readings and the search for earlier answers. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3588).
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-light-open-criterion/PROOF.md) is complete and uses no computation. **Lean status:** full. The complete theorem is [proved in Lean](FORMALIZATION.md), with a different argument for the second part. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-light-open-criterion/REVIEW.md) describes the independent readings and the search for earlier answers. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3588).
