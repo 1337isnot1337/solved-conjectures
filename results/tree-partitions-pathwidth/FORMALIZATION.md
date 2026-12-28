@@ -1,5 +1,7 @@
 # Lean formalization
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3748) with Claude Opus 5.6.
+
 The [written proof](PROOF.md) answers a question of David Wood on tree-partitions of graphs with given pathwidth. Theorem 1, Theorem 2, the answer to the open problem and the remarks that are listed below are proved in Lean 4 with Mathlib. No published theorem is assumed. The proofs use only the axioms `propext`, `Classical.choice` and `Quot.sound`.
 
 The main file is [TreePartitionsPathwidth.lean](../../lean/Conjectures/TreePartitionsPathwidth.lean). The namespace is `TreePartitionsPathwidth`.

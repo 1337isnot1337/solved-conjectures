@@ -320,7 +320,7 @@ lemma exists_side (h : ∀ v, lo v ≤ hi v) (hadj : ∀ u v, G.Adj u v → lo u
         ∀ i, x < i → i < y → t s ≤ (bag lo hi T i).card := fun s hs =>
       (hΞ (t s)).2.2 x y hx hy fun z hz' => hz z (mem_union_left _
         (mem_biUnion.2 ⟨s, by rw [mem_range]; omega, hz'⟩))
-    have key : ∀ s ≤ b, (∀ i, x < i → i < y → (bag lo hi T i).card < t s) → 
+    have key : ∀ s ≤ b, (∀ i, x < i → i < y → (bag lo hi T i).card < t s) →
         ((∀ i, x < i → i < y → bag lo hi T i = ∅) ∧
           ((S ∩ nb G T).filter fun v => x < lo v ∧ hi v < y).card = 0) ∨
         (∃ τ, 1 ≤ τ ∧ (∀ i, x < i → i < y → τ ≤ (bag lo hi T i).card) ∧
