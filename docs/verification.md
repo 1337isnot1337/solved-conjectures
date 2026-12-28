@@ -5884,6 +5884,10 @@ The Lean module [`DurenTauberianCoefficients.lean`](../lean/Conjectures/DurenTau
 
 The Lean module [`NonPeakPointsFinitePaths.lean`](../lean/Conjectures/NonPeakPointsFinitePaths.lean) proves both theorems for every compact plane set, with the cited facts on peak points and Gleason parts. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/non-peak-points-finite-paths/FORMALIZATION.md).
 
+## Bugeaud’s digit frequencies and the dimension of badly approximable sets
+
+The Lean module [`BugeaudDigitFrequencies.lean`](../lean/Conjectures/BugeaudDigitFrequencies.lean) proves the dimension formula that answers Problem 10.41 and all of Theorem 1. The estimates for a specified approximation constant, Theorems 2 to 4 and Corollary 5, are not formalized. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/bugeaud-digit-frequencies/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite
