@@ -1,0 +1,44 @@
+{
+  "name": "A range of counterexamples for consecutive restricted sums",
+  "mission_type": "ResearchPaper",
+  "fields": [
+    "number-theory",
+    "combinatorics"
+  ],
+  "goal": "Prove2MeGriffithsRestricted.range_counterexamples",
+  "items": [
+    {
+      "kind": "definition",
+      "name": "Prove2MeGriffithsRestricted",
+      "title": "A range of counterexamples for consecutive restricted sums — definitions",
+      "file": "Definitions/Def_Prove2MeGriffithsRestricted.lean",
+      "natural_language_statement": "W(A,j) counts different sums of subsets of A with exactly j members. A value with several representations counts once. P divides W by the binomial coefficient counting the available subsets.",
+      "source": "Simon Griffiths, Integers 12 (2012), A55, Question 1.2. Range theorem in the extension. https://math.colgate.edu/~integers/m55/m55.pdf#page=2",
+      "tags": [
+        "number-theory",
+        "combinatorics",
+        "restricted-sums"
+      ],
+      "readback_sha256": "d960115b3285a1de5c3df90165dfd17e070ead9dfb1a321f6383b812c9a54edd",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "definitions-readback.md"
+    },
+    {
+      "kind": "theorem",
+      "name": "Prove2MeGriffithsRestricted.range_counterexamples",
+      "title": "A range of counterexamples for consecutive restricted sums",
+      "file": "missions/griffiths-restricted-sums/goal.lean",
+      "natural_language_statement": "There are positive absolute constants δ < 1/2 and c such that for every sufficiently large even n and every integer j between (1/2 − δ)n and n/2, some set of n positive integers has Pⱼ − Pⱼ₋₁ ≥ c/√n. Here Pⱼ is the number of different j-term restricted sums divided by the number of j-subsets.\n\n[Original source](https://math.colgate.edu/~integers/m55/m55.pdf#page=2) · [Published result](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/griffiths-restricted-sums/README.md) · [Proof 1](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/griffiths-restricted-sums/PROOF.md) · [Proof 2](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/griffiths-restricted-sums/RANGE.md) · [Source and scope](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/griffiths-restricted-sums/REVIEW.md) · [Earlier results](https://github.com/1337isnot1337/solved-conjectures/blob/f51a6f97710bf1bf11f33e3e73e798e889a05e74/results/griffiths-restricted-sums/SCREEN.md)",
+      "source": "Simon Griffiths, Integers 12 (2012), A55, Question 1.2. Range theorem in the extension. https://math.colgate.edu/~integers/m55/m55.pdf#page=2",
+      "tags": [
+        "number-theory",
+        "combinatorics",
+        "restricted-sums"
+      ],
+      "readback_sha256": "5ef66ea117472286b6dcaaf1d62f79d1b86599557e56b548928df00f57bf2996",
+      "readback_model": "gpt-6.3-astra (independent blind read-back)",
+      "readback": "goal-readback.md"
+    }
+  ],
+  "description": "description.md"
+}
