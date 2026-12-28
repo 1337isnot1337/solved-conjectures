@@ -11219,6 +11219,26 @@ modules=(
   Conjectures.JustInfiniteDenseNormalSubgroup.Monomial
   Conjectures.JustInfiniteDenseNormalSubgroup.Step
   Conjectures.JustInfiniteDenseNormalSubgroup
+  Conjectures.IntersectingFamilyDegree.Deficit
+  Conjectures.IntersectingFamilyDegree.Examples
+  Conjectures.IntersectingFamilyDegree.ExceptionCounts
+  Conjectures.IntersectingFamilyDegree.Exceptions
+  Conjectures.IntersectingFamilyDegree.FixedRank
+  Conjectures.IntersectingFamilyDegree.Hyper
+  Conjectures.IntersectingFamilyDegree.Influence
+  Conjectures.IntersectingFamilyDegree.Large
+  Conjectures.IntersectingFamilyDegree.Layers
+  Conjectures.IntersectingFamilyDegree.Limits
+  Conjectures.IntersectingFamilyDegree.Linear
+  Conjectures.IntersectingFamilyDegree.Numeric
+  Conjectures.IntersectingFamilyDegree.Profile
+  Conjectures.IntersectingFamilyDegree.Shadow
+  Conjectures.IntersectingFamilyDegree.Shift
+  Conjectures.IntersectingFamilyDegree.Slice
+  Conjectures.IntersectingFamilyDegree.Spectral
+  Conjectures.IntersectingFamilyDegree.Stability
+  Conjectures.IntersectingFamilyDegree.Upper
+  Conjectures.IntersectingFamilyDegree
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

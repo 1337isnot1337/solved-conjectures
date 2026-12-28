@@ -19476,7 +19476,18 @@ run_cmd do
     `JustInfiniteDenseNormalSubgroup.exists_hereditarilyJustInfinite_strong,
     `JustInfiniteDenseNormalSubgroup.JustInfinite.exists_finite_dense,
     `JustInfiniteDenseNormalSubgroup.JustInfinite.eq_bot_of_le_dense,
-    `JustInfiniteDenseNormalSubgroup.padicInt_example]
+    `JustInfiniteDenseNormalSubgroup.padicInt_example,
+    `IntersectingFamilyDegree.degree_bound,
+    `IntersectingFamilyDegree.nthDegree_fullStar,
+    `IntersectingFamilyDegree.bound_fails,
+    `IntersectingFamilyDegree.bound_fails_of_three_le,
+    `IntersectingFamilyDegree.bound_fails_eventually,
+    `IntersectingFamilyDegree.exists_absolute_constant,
+    `IntersectingFamilyDegree.designFamily_exceeds,
+    `IntersectingFamilyDegree.three_le_of_absolute_constant,
+    `IntersectingFamilyDegree.lt_nthDegree_iff,
+    `IntersectingFamilyDegree.degree_gapFamily,
+    `IntersectingFamilyDegree.degree_gapFamily_center]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

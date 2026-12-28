@@ -1464,7 +1464,7 @@ For the separate open question on maximum independent sets see the [fixed-ratio 
 
 | Problem | Result | Formalization | Evidence |
 | --- | --- | --- | --- |
-| [Huang–Rao on the largest degrees in intersecting families](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/intersecting-family-degree/README.md) | [Question 5.1](https://arxiv.org/pdf/2602.01692v3#page=12). An absolute additive gap suffices. For all sufficiently large $`k`$ the sharp threshold for the $`(k+2)`$-nd largest degree is $`2k+2`$. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/intersecting-family-degree/PROOF.md) · [Sources and review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/intersecting-family-degree/REVIEW.md) |
+| [Huang–Rao on the largest degrees in intersecting families](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/intersecting-family-degree/README.md) | [Question 5.1](https://arxiv.org/pdf/2602.01692v3#page=12). An absolute additive gap suffices. For all sufficiently large $`k`$ the sharp threshold for the $`(k+2)`$-nd largest degree is $`2k+2`$. | ✅ Complete | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/intersecting-family-degree/PROOF.md) · [Sources and review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/intersecting-family-degree/REVIEW.md) · [Lean scope](results/intersecting-family-degree/FORMALIZATION.md) |
 
 ## Star-colored cliques and triples with bounded matching number
 
