@@ -1,5 +1,9 @@
 # History
 
+## 27 December 2026 — Lean disproof of the fractional Erdős–Hajnal conjecture of Mohar and Wu
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Sonnet 5.6 to formalize the [disproof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fractional-erdos-hajnal/FORMALIZATION.md). One direction of the characterization assumes Steiner’s theorem.
+
 ## 27 December 2026 — Lean proofs for the strong-valency problem
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) formalized the [ZFC implications](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-galvin-hajnal-strong-valency/FORMALIZATION.md) with Claude Sonnet 5.6. The consistency and independence statements are not formalized.
