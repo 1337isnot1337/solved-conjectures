@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on dense normal subgroups of just infinite groups
+
+New Lean modules construct [a hereditarily just infinite profinite group with a proper dense normal subgroup](results/just-infinite-dense-normal-subgroup/FORMALIZATION.md) that is not virtually abelian. This answers a problem of Caprace and Monod.
+
 ## 28 December 2026 — Partial Lean proof on stabbing triangles by flats
 
 New Lean modules prove [the sharp upper bound for flats of codimension two that stab triangles](results/stabbing-triangles-flats/FORMALIZATION.md) in every dimension. The published lower bound of Bukh, Matoušek and Nivasch is a hypothesis of the equality.

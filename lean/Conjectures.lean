@@ -2837,4 +2837,5 @@ import Conjectures.TreeAlphaFragileIndependenceDegeneracy
 import Conjectures.ErdosStretchedExponentialFrequencies
 import Conjectures.UnexpectedParametersAcyclic
 import Conjectures.FractionalChiBoundedness
+import Conjectures.JustInfiniteDenseNormalSubgroup
 import Conjectures.StabbingTrianglesFlats

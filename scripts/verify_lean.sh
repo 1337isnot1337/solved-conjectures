@@ -11213,6 +11213,12 @@ modules=(
   Conjectures.FractionalChiBoundedness.Primes
   Conjectures.FractionalChiBoundedness.Shift
   Conjectures.FractionalChiBoundedness
+  Conjectures.JustInfiniteDenseNormalSubgroup.Count
+  Conjectures.JustInfiniteDenseNormalSubgroup.Layers
+  Conjectures.JustInfiniteDenseNormalSubgroup.Limit
+  Conjectures.JustInfiniteDenseNormalSubgroup.Monomial
+  Conjectures.JustInfiniteDenseNormalSubgroup.Step
+  Conjectures.JustInfiniteDenseNormalSubgroup
   Conjectures.StabbingTrianglesFlats.Count
   Conjectures.StabbingTrianglesFlats.Diagonal
   Conjectures.StabbingTrianglesFlats.Minors
