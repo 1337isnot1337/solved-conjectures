@@ -37,9 +37,13 @@ The [marked test](https://github.com/1337isnot1337/solved-conjectures/blob/resea
 
 The [edge-deletion argument](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/henning-joos-lowenstein-sasse-induced-cycles/GAP.md) gives a second formulation of the bridge case. It is equivalent to requiring an induced union of cycles of size at least the cycle rank in each connected noncubic graph of maximum degree at most three. Assuming that case, any connected cubic counterexample of order $2h$ has optimum $h-1$, but deleting any edge raises the optimum to at least $h+2$. Such a graph must be 3-edge-connected with girth at least five.
 
+## Cutwidth at most six
+
+The [width-six argument](CUTWIDTH-SIX.md) proves the half-order bound for every finite simple cubic graph of cutwidth at most six. Equality can occur. The same [finite induction](check_cutwidth_six.cpp) gives an equality criterion for rings of two-terminal fragments and a substitution rule for rooted pieces. A [separate check](check_cutwidth_six.py) compares the transitions with explicit assignments.
+
 ## Strict bound for cutwidth at most five
 
-The [cutwidth saturation proof](CUTWIDTH.md) uses the uncapped grouped-port transfer [`check_cutwidth.cpp`](check_cutwidth.cpp) to show that every finite simple cubic graph $G$ of cutwidth at most $5$ with $r$ connected components satisfies $c_{\rm ind}(G)\ge |V(G)|/2+r$ (strictly exceeding half the order on every component). It also shows that every connected one-terminal graph $H$ admitting a cutwidth-$5$ ordering ending at its root satisfies $a(H)+m(H)\ge |V(H)|+1$, and that the 12-vertex tight cubic graph has exact cutwidth $6$.
+The [cutwidth saturation proof](CUTWIDTH.md) uses the uncapped grouped-port transfer [`check_cutwidth.cpp`](check_cutwidth.cpp) to show that every finite simple cubic graph $G$ of cutwidth at most $5$ with $r$ connected components satisfies $c_{\rm ind}(G)\ge |V(G)|/2+r$ (strictly exceeding half the order on every component). It also shows that every connected one-terminal graph $H$ admitting a cutwidth-$`5`$ ordering ending at its root satisfies $a(H)+m(H)\ge |V(H)|+1$, and that the 12-vertex tight cubic graph has exact cutwidth $6$.
 
 ## Exact test of the original extremal mechanism
 
