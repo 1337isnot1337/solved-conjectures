@@ -69,7 +69,7 @@ To see the loss, take the abstract density $`U(u)=q(1-|u|^2)^{q-1}`$ inside the 
 
 ## Mathematical checks
 
-OpenAI Codex developed the argument and carried out separate written reviews of the direct disproof, the representation and the scalar optimization. Two reviews checked the representation, including the extension across critical values and inversion. A further review took the measure properties as hypotheses and checked the scalar argument and equality cases. The reviews concern the underlying arguments before assembly of this text. No Lean verification was performed.
+OpenAI Codex developed the argument and carried out separate written reviews of the direct disproof, the representation and the scalar optimization. Two reviews checked the representation, including the extension across critical values and inversion. A further review took the measure properties as hypotheses and checked the scalar argument and equality cases. The reviews concern the underlying arguments before assembly of this text. The original reviews were of written proofs. The [later Lean checks](README.md#lean-verification) cover the monomial formula and specified shifted examples. The maximizing configurations and their uniqueness still rest on the written argument.
 
 ### Periods, signs and normalization
 

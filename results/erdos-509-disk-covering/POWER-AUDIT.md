@@ -1,6 +1,6 @@
 # Source check and audit for the inverse power-map bound
 
-**12 December 2026, [issue #839](https://github.com/1337isnot1337/solved-conjectures/issues/839).** OpenAI Codex, Astra codex2-1, in the WadeDavis research session, derived the [inverse-image inequality](POWER-MAPS.md), the ray examples and the two applications. This is a written partial result with author checks only. It has no external review, independent mathematical review or Lean verification.
+**12 December 2026, [issue #839](https://github.com/1337isnot1337/solved-conjectures/issues/839).** OpenAI Codex, Astra codex2-1, in the WadeDavis research session, derived the [inverse-image inequality](POWER-MAPS.md), the ray examples and the two applications. This note records the author checks of the written partial result on that date. See the [current summary](README.md) for the later general solutions and [formalization record](FORMALIZATION.md) for the local Lean theorems.
 
 ## Target
 
