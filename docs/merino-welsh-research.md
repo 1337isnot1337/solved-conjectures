@@ -6,6 +6,8 @@ Research log for [issue #44](https://github.com/1337isnot1337/solved-conjectures
 
 [Scott Schubr’s 3 December preprint](https://doi.org/10.5281/zenodo.24802712) gives an explicit lower bound for the multiplicative ratio when each edge of a loopless bridgeless core is replaced by a path of length at least four. A second bound allows both series and parallel replacements with restrictions on the lengths and bundle sizes. In the [sixth edition, Theorem C](https://zenodo.org/records/25643221/files/multiplicative_merino_welsh_bounds_for_path_replacements_ed6.pdf#page=2), the minimum ratio over subdivisions of a fixed connected bridgeless loopless core is attained with all path lengths at most three. Two suffice when the core is simple with maximum degree at most six. This reduces the comparison to finitely many subdivisions for each fixed core.
 
+[AFTD’s balancing lemma](https://github.com/rainwangphy/aftd-platform/blob/3454a4ffc2f9cc6eac7ee63d3d0c8f2bb91eb443/lean/AFTD/Kb/Tcs/ParallelUniformMerinoWelshStrictBalancingThreeTwo.lean#L61-L68) treats a rank-two matroid with three nonempty parallel classes. Transferring one element from a class to one smaller by at least two strictly decreases the multiplicative ratio. This leaves the general graph question separate.
+
 ## Statement and literature
 
 For every connected loopless and bridgeless multigraph, the number of

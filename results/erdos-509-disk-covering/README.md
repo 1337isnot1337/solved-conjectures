@@ -10,6 +10,8 @@
 
 ## Two connected components
 
+**Two-component follow-up.** The [Erdős Frontier Atlas draft](https://github.com/techno-optimist/erdos-frontier-atlas/blob/362293db4abfcb2fae1de5ec56234acab7062928/experiments/codex-509-capacity-20261214/two.md#L1-L17) cites our two-interval comparison and proposes the sharp constant for arbitrary pairs of nondegenerate continua. The archive also contains [a 2.05 estimate](https://github.com/techno-optimist/erdos-frontier-atlas/blob/362293db4abfcb2fae1de5ec56234acab7062928/experiments/codex-509-capacity-20261214/uniform.md) and a separate [regular-polygon capacity comparison](https://github.com/techno-optimist/erdos-frontier-atlas/blob/362293db4abfcb2fae1de5ec56234acab7062928/experiments/codex-509-capacity-20261214/polygon.md). The general proofs linked above cover lemniscates with any number of components.
+
 Suppose $E,F$ are nondegenerate plane continua, $a\in E$, $b\in F$, and $c$ denotes logarithmic capacity. The [two-interval comparison](TWO-CONTINUA.md) implies
 
 ```math
