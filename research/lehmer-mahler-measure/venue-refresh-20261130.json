@@ -1,0 +1,1094 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-11-30T01:46:58.034065+00:00",
+  "task": "Bounded eligibility refresh, full Lehmer/Mahler gap",
+  "exact_target": "There exists an absolute mu>1 such that every nonzero P in Z[z] with M(P)>1 has M(P)>=mu. Includes arbitrary reciprocal complex-trace inputs, not only Salem.",
+  "policy_source": "origin/main:docs/prior-art-venues.md",
+  "policy_ref": "bd3edc30a2fd955d88d34f2732efa49d30d74b70",
+  "research_HEAD_at_start": "0de4a766a0d8f2d585483acdcc9976ffd050a180",
+  "conclusion": "No verified resolution of the exact full target located in this bounded refresh. This is an eligibility/search receipt, not proof that the target is unresolved or a novelty claim. Continue the existing full-target effort, reuse restricted results as appropriate.",
+  "venues": [
+    {
+      "venue": "DataCite: Zenodo, figshare, ResearchGate, Valency",
+      "checked_scope": {
+        "queries": [
+          "Lehmer AND Mahler",
+          "\"Lehmer\"",
+          "Lehmer AND (prefix:10.13140 OR prefix:10.6084 OR prefix:10.83295)"
+        ],
+        "records": {
+          "conjunction": 37,
+          "all_Lehmer_pages": 1162,
+          "prefix_query": 19
+        },
+        "pages": "All 12 pages of the quoted Lehmer query fetched; initial page-4/page-6 timeouts recovered with compressed requests."
+      },
+      "finding": "No verified full Mahler-gap resolution located. Full-proof announcements, a retracted record claim, and bounded-level or other restricted results were separated.",
+      "limits": [
+        "Metadata and title/abstract screening, followed by source inspection for plausible exact-target hits; not independent full proof audits of every deposit. DataCite registration date is not original arXiv submission date."
+      ],
+      "evidence": [
+        {
+          "doi": "10.5281/zenodo.24662277",
+          "title": "Salem's construction at a bounded level: limit points and the gap at 1",
+          "created": "2026-11-29T20:27:42Z",
+          "url": "https://zenodo.org/doi/10.5281/zenodo.24662277",
+          "relatedIdentifiers": [
+            {
+              "relationType": "HasVersion",
+              "relatedIdentifier": "10.5281/zenodo.24662700",
+              "relatedIdentifierType": "DOI"
+            },
+            {
+              "relationType": "HasVersion",
+              "relatedIdentifier": "10.5281/zenodo.24662278",
+              "relatedIdentifierType": "DOI"
+            }
+          ]
+        },
+        {
+          "doi": "10.5281/zenodo.24662700",
+          "title": "Salem's construction at a bounded level: limit points and the gap at 1",
+          "created": "2026-11-29T20:41:05Z",
+          "url": "https://zenodo.org/doi/10.5281/zenodo.24662700",
+          "relatedIdentifiers": [
+            {
+              "relationType": "IsVersionOf",
+              "relatedIdentifier": "10.5281/zenodo.24662277",
+              "relatedIdentifierType": "DOI"
+            }
+          ]
+        },
+        {
+          "doi": "10.5281/zenodo.24662278",
+          "title": "Salem's construction at a bounded level: limit points and the gap at 1",
+          "created": "2026-11-29T20:27:41Z",
+          "url": "https://zenodo.org/doi/10.5281/zenodo.24662278",
+          "relatedIdentifiers": [
+            {
+              "relationType": "IsVersionOf",
+              "relatedIdentifier": "10.5281/zenodo.24662277",
+              "relatedIdentifierType": "DOI"
+            }
+          ]
+        },
+        {
+          "doi": "10.5281/zenodo.24612571",
+          "title": "An unconditional classification of length-six Salem polynomials",
+          "created": "2026-11-27T23:11:34Z",
+          "url": "https://zenodo.org/doi/10.5281/zenodo.24612571",
+          "relatedIdentifiers": [
+            {
+              "relationType": "IsSupplementTo",
+              "resourceTypeGeneral": "Software",
+              "relatedIdentifier": "https://github.com/mxym/math/tree/length-six-salem-classification-v1.0.0",
+              "relatedIdentifierType": "URL"
+            },
+            {
+              "relationType": "IsVersionOf",
+              "relatedIdentifier": "10.5281/zenodo.23248304",
+              "relatedIdentifierType": "DOI"
+            }
+          ]
+        },
+        {
+          "doi": "10.5281/zenodo.24270830",
+          "title": "Algebraic Resonances, Topological Duality, and Modular Spectra: A Unified Formalism from Convex Polytopes to the Monster Group",
+          "created": "2026-11-16T06:27:35Z",
+          "url": "https://zenodo.org/doi/10.5281/zenodo.24270830",
+          "relatedIdentifiers": [
+            {
+              "relationType": "References",
+              "resourceTypeGeneral": "Preprint",
+              "relatedIdentifier": "10.5281/zenodo.15750787",
+              "relatedIdentifierType": "DOI"
+            },
+            {
+              "relationType": "HasVersion",
+              "relatedIdentifier": "10.5281/zenodo.24448773",
+              "relatedIdentifierType": "DOI"
+            },
+            {
+              "relationType": "HasVersion",
+              "relatedIdentifier": "10.5281/zenodo.24270831",
+              "relatedIdentifierType": "DOI"
+            }
+          ]
+        },
+        {
+          "doi": "10.5281/zenodo.24448773",
+          "title": "Algebraic Resonances, Topological Duality, and Modular Spectra: A Unified Formalism from Convex Polytopes to the Monster Group",
+          "created": "2026-11-22T21:09:04Z",
+          "url": "https://zenodo.org/doi/10.5281/zenodo.24448773",
+          "relatedIdentifiers": [
+            {
+              "relationType": "References",
+              "resourceTypeGeneral": "Preprint",
+              "relatedIdentifier": "10.5281/zenodo.15750787",
+              "relatedIdentifierType": "DOI"
+            },
+            {
+              "relationType": "IsVersionOf",
+              "relatedIdentifier": "10.5281/zenodo.24270830",
+              "relatedIdentifierType": "DOI"
+            }
+          ]
+        },
+        {
+          "doi": "10.5281/zenodo.24270831",
+          "title": "Algebraic Resonances, Topological Duality, and Modular Spectra: A Unified Formalism from Convex Polytopes to the Monster Group",
+          "created": "2026-11-16T06:27:34Z",
+          "url": "https://zenodo.org/doi/10.5281/zenodo.24270831",
+          "relatedIdentifiers": [
+            {
+              "relationType": "References",
+              "resourceTypeGeneral": "Preprint",
+              "relatedIdentifier": "10.5281/zenodo.15750787",
+              "relatedIdentifierType": "DOI"
+            },
+            {
+              "relationType": "IsVersionOf",
+              "relatedIdentifier": "10.5281/zenodo.24270830",
+              "relatedIdentifierType": "DOI"
+            }
+          ]
+        },
+        {
+          "doi": "10.5281/zenodo.24034639",
+          "title": "On Lehmer's Conjecture and the E10 Lattice: Loxodromic Isometries, Lorentzian Manifolds, and the Universal Mahler Gap",
+          "created": "2026-11-07T11:47:54Z",
+          "url": "https://zenodo.org/doi/10.5281/zenodo.24034639",
+          "relatedIdentifiers": [
+            {
+              "relationType": "HasVersion",
+              "relatedIdentifier": "10.5281/zenodo.24034640",
+              "relatedIdentifierType": "DOI"
+            }
+          ]
+        },
+        {
+          "doi": "10.5281/zenodo.24034640",
+          "title": "On Lehmer's Conjecture and the E10 Lattice: Loxodromic Isometries, Lorentzian Manifolds, and the Universal Mahler Gap",
+          "created": "2026-11-07T11:47:54Z",
+          "url": "https://zenodo.org/doi/10.5281/zenodo.24034640",
+          "relatedIdentifiers": [
+            {
+              "relationType": "IsVersionOf",
+              "relatedIdentifier": "10.5281/zenodo.24034639",
+              "relatedIdentifierType": "DOI"
+            }
+          ]
+        },
+        {
+          "doi": "10.48550/arxiv.2509.21402",
+          "title": "Nombres de Pisot, nombres de Salem et la conjecture de Lehmer",
+          "created": "2025-09-29T02:06:31Z",
+          "url": "https://arxiv.org/abs/2509.21402",
+          "relatedIdentifiers": []
+        },
+        {
+          "doi": "10.5281/zenodo.17532063",
+          "title": "From Xeno-Theoretic Gesture to a Topological Mahler Measure: A LIA v33 Architecture Report",
+          "created": "2025-11-05T11:07:30Z",
+          "url": "https://zenodo.org/doi/10.5281/zenodo.17532063",
+          "relatedIdentifiers": [
+            {
+              "relationType": "HasVersion",
+              "relatedIdentifier": "10.5281/zenodo.17532064",
+              "relatedIdentifierType": "DOI"
+            }
+          ]
+        },
+        {
+          "doi": "10.5281/zenodo.17532064",
+          "title": "From Xeno-Theoretic Gesture to a Topological Mahler Measure: A LIA v33 Architecture Report",
+          "created": "2025-11-05T11:07:30Z",
+          "url": "https://zenodo.org/doi/10.5281/zenodo.17532064",
+          "relatedIdentifiers": [
+            {
+              "relationType": "IsVersionOf",
+              "relatedIdentifier": "10.5281/zenodo.17532063",
+              "relatedIdentifierType": "DOI"
+            }
+          ]
+        },
+        {
+          "doi": "10.5281/zenodo.21456693",
+          "title": "Wieferich phenomena of algebraic units",
+          "created": "2026-07-20T14:05:48Z",
+          "url": "https://zenodo.org/doi/10.5281/zenodo.21456693",
+          "relatedIdentifiers": [
+            {
+              "relationType": "HasVersion",
+              "relatedIdentifier": "10.5281/zenodo.21456694",
+              "relatedIdentifierType": "DOI"
+            }
+          ]
+        },
+        {
+          "doi": "10.5281/zenodo.21456694",
+          "title": "Wieferich phenomena of algebraic units",
+          "created": "2026-07-20T14:05:47Z",
+          "url": "https://zenodo.org/doi/10.5281/zenodo.21456694",
+          "relatedIdentifiers": [
+            {
+              "relationType": "IsVersionOf",
+              "relatedIdentifier": "10.5281/zenodo.21456693",
+              "relatedIdentifierType": "DOI"
+            }
+          ]
+        },
+        {
+          "doi": "10.48550/arxiv.2403.02851",
+          "title": "Quaternionic Mahler measure",
+          "created": "2024-03-06T02:43:06Z",
+          "url": "https://arxiv.org/abs/2403.02851",
+          "relatedIdentifiers": []
+        },
+        {
+          "doi": "10.14288/1.0300095",
+          "title": "The method of asymptotic expansions of Poincaré and Mahler measures of univariate polynomials in the Conjecture of Lehmer",
+          "created": "2016-06-08T03:39:05Z",
+          "url": "https://doi.library.ubc.ca/10.14288/1.0300095",
+          "relatedIdentifiers": []
+        },
+        {
+          "doi": "10.71781/15472",
+          "title": "A Generalization of a Theorem of Boyd and Lawton",
+          "created": "2025-11-08T06:36:26Z",
+          "url": "https://umontreal.scholaris.ca/handle/1866/8745",
+          "relatedIdentifiers": [
+            {
+              "relationType": "IsVersionOf",
+              "relatedIdentifier": "10.71781/15472",
+              "relatedIdentifierType": "DOI"
+            }
+          ]
+        },
+        {
+          "doi": "10.48550/arxiv.2603.19554",
+          "title": "Parry order of Parry numbers",
+          "created": "2026-03-23T01:53:55Z",
+          "url": "https://arxiv.org/abs/2603.19554",
+          "relatedIdentifiers": []
+        },
+        {
+          "doi": "10.5281/zenodo.18874126",
+          "title": "A family of Salem polynomials breaking the Lehmer record",
+          "created": "2026-03-05T16:31:32Z",
+          "url": "https://zenodo.org/doi/10.5281/zenodo.18874126",
+          "relatedIdentifiers": [
+            {
+              "relationType": "HasVersion",
+              "relatedIdentifier": "10.5281/zenodo.18874127",
+              "relatedIdentifierType": "DOI"
+            }
+          ]
+        },
+        {
+          "doi": "10.17863/cam.35131",
+          "title": "Entropy of Bernoulli convolutions and uniform exponential growth for linear groups",
+          "created": "2019-01-11T07:45:57Z",
+          "url": "https://www.repository.cam.ac.uk/handle/1810/287816",
+          "relatedIdentifiers": []
+        },
+        {
+          "doi": "10.48550/arxiv.2310.15619",
+          "title": "Spanning trees in $\\mathbb{Z}$-covers of a finite graph and Mahler measures",
+          "created": "2023-10-25T01:51:23Z",
+          "url": "https://arxiv.org/abs/2310.15619",
+          "relatedIdentifiers": [
+            {
+              "relationType": "IsVersionOf",
+              "relatedIdentifier": "10.1017/s1446788724000144",
+              "relatedIdentifierType": "DOI"
+            }
+          ]
+        },
+        {
+          "doi": "10.48550/arxiv.2105.14837",
+          "title": "Hedgehogs in Lehmer's problem",
+          "created": "2022-02-22T06:40:20Z",
+          "url": "https://arxiv.org/abs/2105.14837",
+          "relatedIdentifiers": [
+            {
+              "relationType": "IsVersionOf",
+              "relatedIdentifier": "10.1017/s0004972721000654",
+              "relatedIdentifierType": "DOI"
+            }
+          ]
+        },
+        {
+          "doi": "10.48550/arxiv.2201.03233",
+          "title": "On a class of lacunary almost Newman polynomials modulo p and density theorems",
+          "created": "2022-01-11T02:43:26Z",
+          "url": "https://arxiv.org/abs/2201.03233",
+          "relatedIdentifiers": []
+        },
+        {
+          "doi": "10.48550/arxiv.1510.04043",
+          "title": "Entropy of Bernoulli convolutions and uniform exponential growth for linear groups",
+          "created": "2022-03-07T22:12:12Z",
+          "url": "https://arxiv.org/abs/1510.04043",
+          "relatedIdentifiers": [
+            {
+              "relationType": "IsVersionOf",
+              "relatedIdentifier": "10.1007/s11854-020-0100-0",
+              "relatedIdentifierType": "DOI"
+            }
+          ]
+        },
+        {
+          "doi": "10.48550/arxiv.2207.06990",
+          "title": "On Lehmer's question for integer-valued polynomials",
+          "created": "2022-07-15T01:07:51Z",
+          "url": "https://arxiv.org/abs/2207.06990",
+          "relatedIdentifiers": []
+        },
+        {
+          "doi": "10.48550/arxiv.math/0204040",
+          "title": "Lehmer's Problem, McKay's Correspondence, and $2,3,7$",
+          "created": "2022-03-19T05:38:44Z",
+          "url": "https://arxiv.org/abs/math/0204040",
+          "relatedIdentifiers": []
+        },
+        {
+          "doi": "10.48550/arxiv.math/0303279",
+          "title": "Lehmer's Problem for compact abelian groups",
+          "created": "2022-03-18T16:25:30Z",
+          "url": "https://arxiv.org/abs/math/0303279",
+          "relatedIdentifiers": []
+        },
+        {
+          "doi": "10.48550/arxiv.0905.2396",
+          "title": "The third smallest Salem number in automorphisms of K3 surfaces",
+          "created": "2022-03-15T12:43:06Z",
+          "url": "https://arxiv.org/abs/0905.2396",
+          "relatedIdentifiers": []
+        },
+        {
+          "doi": "10.48550/arxiv.0911.1975",
+          "title": "Orthogonal decomposition of the space of algebraic numbers and Lehmer's problem",
+          "created": "2022-03-15T12:01:36Z",
+          "url": "https://arxiv.org/abs/0911.1975",
+          "relatedIdentifiers": []
+        },
+        {
+          "doi": "10.48550/arxiv.1007.0533",
+          "title": "Entropy on abelian groups",
+          "created": "2022-03-14T09:16:40Z",
+          "url": "https://arxiv.org/abs/1007.0533",
+          "relatedIdentifiers": []
+        },
+        {
+          "doi": "10.48550/arxiv.1006.5503",
+          "title": "Norms extremal with respect to the Mahler measure",
+          "created": "2022-03-13T20:34:28Z",
+          "url": "https://arxiv.org/abs/1006.5503",
+          "relatedIdentifiers": []
+        },
+        {
+          "doi": "10.48550/arxiv.1106.1834",
+          "title": "Geodesics, volumes and Lehmer's conjecture",
+          "created": "2022-03-13T18:13:58Z",
+          "url": "https://arxiv.org/abs/1106.1834",
+          "relatedIdentifiers": []
+        },
+        {
+          "doi": "10.48550/arxiv.1308.4019",
+          "title": "Topological Entropy and Algebraic Entropy for group endomorphisms",
+          "created": "2022-03-10T16:41:18Z",
+          "url": "https://arxiv.org/abs/1308.4019",
+          "relatedIdentifiers": []
+        },
+        {
+          "doi": "10.48550/arxiv.1310.1910",
+          "title": "On the Mahler measure of the Coxeter polynomials of algebras",
+          "created": "2022-03-10T15:25:50Z",
+          "url": "https://arxiv.org/abs/1310.1910",
+          "relatedIdentifiers": []
+        },
+        {
+          "doi": "10.48550/arxiv.1709.03771",
+          "title": "A Proof of the Conjecture of Lehmer and of the Conjecture of Schinzel-Zassenhaus",
+          "created": "2022-03-03T16:53:54Z",
+          "url": "https://arxiv.org/abs/1709.03771",
+          "relatedIdentifiers": []
+        },
+        {
+          "doi": "10.48550/arxiv.1805.05450",
+          "title": "The Lind-Lehmer Constant for $\\mathbb Z_2^r \\times \\mathbb Z_{4}^s$",
+          "created": "2022-03-02T04:27:49Z",
+          "url": "https://arxiv.org/abs/1805.05450",
+          "relatedIdentifiers": [
+            {
+              "relationType": "IsVersionOf",
+              "relatedIdentifier": "10.2140/moscow.2019.8.151",
+              "relatedIdentifierType": "DOI"
+            }
+          ]
+        },
+        {
+          "doi": "10.48550/arxiv.1911.10590",
+          "title": "A proof of the Conjecture of Lehmer",
+          "created": "2022-02-27T12:05:28Z",
+          "url": "https://arxiv.org/abs/1911.10590",
+          "relatedIdentifiers": []
+        }
+      ]
+    },
+    {
+      "venue": "Omega tracker, Problems/dev, trureturing.org",
+      "checked_scope": {
+        "github_searches": {
+          "Lehmer": 38,
+          "Mahler": 22
+        },
+        "search_incomplete": false,
+        "Problems_subtree_entries": 2421,
+        "Problems_tree_truncated": false,
+        "web_query": "\"Lehmer\" \"Mahler\" site:trureturing.org"
+      },
+      "finding": "No exact full-gap result located. Search bodies and relevant titles concern totients, Lehmer transforms, binary-digit squares, Stankov root ratios or other problems.",
+      "limits": [
+        "Initial gh client connection failed; public GitHub API subsequently succeeded. Whole-repository recursive tree was truncated, so the complete Problems subtree was queried separately. Problems filenames were screened; all 2421 contents were not downloaded."
+      ],
+      "evidence": []
+    },
+    {
+      "venue": "PrincipiaMathOrg/math-solutions",
+      "checked_scope": {
+        "method": "Downloaded current main archive and searched all .lean/.tex/.md texts",
+        "text_files": 1251,
+        "keyword_matching_files": 8
+      },
+      "finding": "Relevant MathDB353931 source is Stankov limiting nonunimodular-root ratio, not a Mahler gap; other hits unrelated. No full-gap claim found.",
+      "limits": [
+        "Archive snapshot rather than a git clone; no claim of reviewing all mathematical proofs. Server push/activity dating unnecessary for unrelated matches."
+      ],
+      "evidence": []
+    },
+    {
+      "venue": "LeeMarshall1113/ai-math-results",
+      "checked_scope": {
+        "recursive_tree_entries": 970,
+        "truncated": false,
+        "releases_inspected": 7,
+        "latest_release": "2026-10-31T18:28:47Z",
+        "readme_keywords": "Lehmer/Mahler/Salem"
+      },
+      "finding": "Release titles/bodies, result paths and README contain no relevant full-gap claim.",
+      "limits": [],
+      "evidence": []
+    },
+    {
+      "venue": "google-deepmind/formal-conjectures",
+      "checked_scope": {
+        "issue_PR_searches": {
+          "Lehmer": 26,
+          "Mahler": 35
+        },
+        "raw_statement": "FormalConjectures/Wikipedia/LehmerMahlerMeasureProblem.lean"
+      },
+      "finding": "Current exact general gap and sharp minimum statements are marked research open. PR8665 and related entries concern Smyth and odd nonreciprocal bounds; correction PR6499 fixes antireciprocity hypothesis.",
+      "limits": [],
+      "evidence": [
+        "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/LehmerMahlerMeasureProblem.lean"
+      ]
+    },
+    {
+      "venue": "Personal Lean/proof repositories",
+      "checked_scope": {
+        "public_searches": [
+          "Lehmer Mahler proof GitHub",
+          "Lehmer Mahler recent proof"
+        ],
+        "direct_read": "lefttosolve2/open-math-agents best.R1 reduction and H1 proof; dillon-11/lehmer-E10 public README; munimtechnologies/lehmer-problem public exposition"
+      },
+      "finding": "The best.R1 proof only proves H1=Smyth. H3 retains the unrestricted high-degree reciprocal claim. E10 repo explicitly does not claim Lehmer. No verified exact resolution located.",
+      "limits": [
+        "No exhaustive search of private/unindexed repositories."
+      ],
+      "evidence": []
+    },
+    {
+      "venue": "Authors and specialist sites",
+      "checked_scope": {
+        "read": [
+          "Chris Smyth current home and linked papers page",
+          "original target DOI and current primary papers 2610.30277,2610.33631",
+          "Verger-Gaugry 1709.03771,1911.10590,2401.05843 landing/version records",
+          "Amoroso1809.10600"
+        ]
+      },
+      "finding": "Current primary literature retains the general problem. Amoroso directly identifies an error in the 2017 claim; that critique was not extrapolated into an independent audit of the later revisions.",
+      "limits": [
+        "D.H. Lehmer is deceased; specialist/source-paper sites used in place of an active original-author problem list."
+      ],
+      "evidence": []
+    },
+    {
+      "venue": "Forward citations: OpenAlex and Semantic Scholar",
+      "checked_scope": {
+        "primary": "10.2307/1968172",
+        "openalex_work": "W2334368756",
+        "openalex_returned": 478,
+        "openalex_pages": [
+          200,
+          200,
+          78
+        ],
+        "semantic_scholar_returned": 523,
+        "semantic_scholar_next": null
+      },
+      "finding": "Retrieved citation metadata; screened titles and relevant available abstracts, then opened recent plausible exact-scope papers. Amoeba rigidity2611.07181 concerns measure zero; Borwein2611.18323 concerns multiples of fixed Lehmer polynomial. Neither is a uniform gap.",
+      "limits": [
+        "Not every citing paper full text was read. Metadata coverage differs between indices; no inference of exhaustive world literature."
+      ],
+      "evidence": []
+    },
+    {
+      "venue": "hexagonmath.org",
+      "checked_scope": {
+        "queries": {
+          "Lehmer": 5,
+          "Mahler": 5
+        },
+        "metadata": "createdAt/publishedAt and abstracts read"
+      },
+      "finding": "Group Lehmer gaps for nonabelian groups, elliptic bounds, areal/absolute totally-positive bounds and other scoped work; none states the exact full univariate integer-polynomial gap.",
+      "limits": [],
+      "evidence": []
+    },
+    {
+      "venue": "Palomar",
+      "checked_scope": {
+        "queries": {
+          "Lehmer": 5,
+          "Mahler": 19
+        },
+        "metadata": "published_at, abstracts and repository links"
+      },
+      "finding": "Smyth/odd-coefficient formalizations, finite-degree minima, E_m Coxeter factors and Salem approximation; no exact full-gap resolution.",
+      "limits": [],
+      "evidence": []
+    },
+    {
+      "venue": "TheJustinSunPrize/awards",
+      "checked_scope": {
+        "Lehmer_issue_PR_hits": 11,
+        "catalogue": "JSP-000025"
+      },
+      "finding": "PR596/1487 concern Schinzel real-rooted bounds. Catalogue exact problem remains open. Other hits concern totients or finite-field residue patterns.",
+      "limits": [],
+      "evidence": [
+        "https://github.com/TheJustinSunPrize/awards/pull/596",
+        "https://github.com/TheJustinSunPrize/awards/pull/1487"
+      ]
+    },
+    {
+      "venue": "Erdosproblems forum, Ulam PDFs, formal-conjectures/ErdosProblems",
+      "checked_scope": {
+        "queries": [
+          "\"Lehmer\" \"Mahler\" site:erdosproblems.com",
+          "\"Lehmer\" \"Mahler\" site:ulam.ai"
+        ],
+        "formal_coverage": "issue/PR searches above and open-math-agents path screen"
+      },
+      "finding": "No exact Erdos catalogue number for this 1933 target identified. Nearby Lehmer/totient and Mahler-digit/3/2 entries are different problems.",
+      "limits": [
+        "erdosproblems.com web fetch was blocked by robots.txt; not circumvented. No corresponding Ulam PDF located, so no invented PDF review."
+      ],
+      "evidence": []
+    },
+    {
+      "venue": "OpenAI math collection",
+      "checked_scope": {
+        "index": "https://raw.githubusercontent.com/openai/math/main/CONTENTS.md",
+        "bytes": 646223,
+        "screen": "Lehmer/Mahler/Salem"
+      },
+      "finding": "Mahler entries resolve geometric volume-product conjectures; Salem/Bernoulli-convolution entry concerns singularity. No algebraic full Mahler-gap resolution located.",
+      "limits": [],
+      "evidence": []
+    },
+    {
+      "venue": "lefttosolve2/open-math-agents",
+      "checked_scope": {
+        "tree_entries": 63757,
+        "tree_truncated": false,
+        "direct_files": [
+          "proofs/LehmerMahlerMeasureProblem.lehmer_mahler_measure_problem.variants.best.R1.H1.lean",
+          "reductions/LehmerMahlerMeasureProblem.lehmer_mahler_measure_problem.variants.best.R1.lean"
+        ]
+      },
+      "finding": "Exact target reduction retains H3 high-degree reciprocal lower bound. Completed H1 is Smyth only. No full target closure.",
+      "limits": [
+        "Initial tree transfer timed out; compressed retry succeeded. No proof compilation run."
+      ],
+      "evidence": []
+    },
+    {
+      "venue": "mathdiscoveries.org",
+      "checked_scope": {
+        "homepage_bytes": 112092,
+        "keyword_search": "Lehmer/Mahler/Salem, plus public indexed search"
+      },
+      "finding": "No relevant match located.",
+      "limits": [
+        "Homepage and indexed search only, not a hidden/internal database enumeration."
+      ],
+      "evidence": []
+    },
+    {
+      "venue": "graph-theory-AI/graph-conjectures and Graph-Theory-LLM-Proofs",
+      "checked_scope": {
+        "complete_tree_entries": [
+          15416,
+          8477
+        ],
+        "readmes": "read and keyword screened; public site-restricted search"
+      },
+      "finding": "No relevant Mahler/Salem target located.",
+      "limits": [
+        "Content of every graph-proof artifact not read; topical registries checked at catalogue/path level."
+      ],
+      "evidence": []
+    },
+    {
+      "venue": "10m-u/open-problems-catalog",
+      "checked_scope": {
+        "tree_entries": 2033,
+        "truncated": false,
+        "readme": "read and keyword screened; public site-restricted search"
+      },
+      "finding": "No relevant full-gap result located.",
+      "limits": [
+        "All individual solution bodies not read."
+      ],
+      "evidence": []
+    },
+    {
+      "venue": "suvrit/count-ex-machina",
+      "checked_scope": {
+        "tree_entries": 200,
+        "truncated": false,
+        "readme": "read and keyword screened; public site-restricted search"
+      },
+      "finding": "No relevant full-gap result located.",
+      "limits": [],
+      "evidence": []
+    },
+    {
+      "venue": "Valency Hub",
+      "checked_scope": {
+        "method": "DataCite prefix10.83295 targeted with Lehmer"
+      },
+      "finding": "No relevant match returned. Included in completed19-result combined prefix query.",
+      "limits": [
+        "Only registered DataCite records/search terms, not private or unindexed deposits."
+      ],
+      "evidence": []
+    },
+    {
+      "venue": "Original source, later versions and journal work",
+      "checked_scope": {
+        "original": "D.H.Lehmer1933,10.2307/1968172",
+        "recent": [
+          "2610.30277v1",
+          "2610.33631v1",
+          "2611.07181v1",
+          "2611.18323v1"
+        ],
+        "reused": "Existing README primary-source checks and cited standard reductions"
+      },
+      "finding": "Full uniform-gap statement remains distinct from sharp minimum, Salem-only, house, geometric Mahler, group and elliptic variants. No verified exact resolution found in this bounded refresh.",
+      "limits": [],
+      "evidence": []
+    },
+    {
+      "venue": "Wikipedia named-conjecture solved-since2015 list",
+      "checked_scope": {
+        "url": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics",
+        "checked": "Lehmer occurrences and solved-since2015 section"
+      },
+      "finding": "Lehmer Mahler measure remains in the open analysis list; no solved-since2015 exact-target listing located.",
+      "limits": [
+        "Secondary status index used only as a lead, not as mathematical proof."
+      ],
+      "evidence": []
+    },
+    {
+      "venue": "Social media X",
+      "checked_scope": {
+        "queries": [
+          "\"Lehmer\" \"Mahler\" site:x.com",
+          "\"Lehmer\" \"Mahler\" site:x.com proof"
+        ]
+      },
+      "finding": "No exact public primary proof hit returned by the indexed search.",
+      "limits": [
+        "No authenticated X search; coverage is weak and cannot rule out an unindexed announcement."
+      ],
+      "evidence": []
+    }
+  ],
+  "claim_triage": [
+    {
+      "id": "10.5281/zenodo.18874127",
+      "title": "A family of Salem polynomials breaking the Lehmer record",
+      "author": "Emma Helmdach",
+      "created": "2026-03-05T16:31:32Z (concept DOI)",
+      "classification": "retracted record claim, not a verified counterexample",
+      "source": "https://zenodo.org/api/records/18874127",
+      "evidence": {
+        "status": 410,
+        "message": "Record deleted",
+        "tombstone": {
+          "note": "",
+          "removed_by": {
+            "user": "1565348"
+          },
+          "removal_date": "2026-03-06T10:57:50.302608",
+          "citation_text": "Helmdach, E. (2026). A family of Salem polynomials breaking the Lehmer record. Zenodo. https://doi.org/10.5281/zenodo.18874127",
+          "is_visible": true,
+          "removal_reason": {
+            "id": "retracted"
+          },
+          "deletion_policy": {
+            "id": "grace-period-v1"
+          }
+        }
+      },
+      "scope": "Even a verified single lower record would not disprove existence of some uniform gap. Deleted text/polynomial not retrieved; no numerical validation claimed."
+    },
+    {
+      "id": "10.5281/zenodo.24662700",
+      "title": "Salem’s construction at a bounded level: limit points and the gap at 1",
+      "created": "2026-11-29T20:41:05Z",
+      "classification": "relevant restricted preprint, not full resolution",
+      "source_file": "/private/tmp/mahler-boundedlevel-source-20261130.tex",
+      "inspected": "Abstract, Theorems main/tame/gap, hypotheses and scope discussion; no independent full proof audit.",
+      "scope": "Fixed bounded level / fixed total Fourier-Stieltjes variation; source explicitly says all Salem numbers form the union over unbounded C and calls its preprint unrefereed. Relevant dependency/overlap for future variation work."
+    },
+    {
+      "id": "10.5281/zenodo.24612571",
+      "classification": "length-six Salem classification; explicitly not unrestricted Lehmer",
+      "scope": "Metadata/abstract read; no full proof audit."
+    },
+    {
+      "id": "10.5281/zenodo.24034640",
+      "classification": "E10/Lorentz finite-family computation and conjectural universal extension",
+      "scope": "Reuses parent earlier actual-source check: universal dimension-independent gap is Conjecture5.2, not proved. Current metadata alone not used to upgrade status."
+    },
+    {
+      "id": "arXiv:1709.03771; arXiv:1911.10590; arXiv:2401.05843",
+      "classification": "existing full/Salem proof announcements, not verified resolutions",
+      "scope": "2017 has direct critique1809.10600. Later records rechecked for versions and exact claims; current primary literature and formal-conjectures retain general problem as open. No assertion that the 2018 critique independently audits every later revision."
+    }
+  ],
+  "global_limits": [
+    "No Lean proof compilation or external proof verification performed.",
+    "Public indexed/API coverage only; explicit inaccessible/incomplete venue scopes above.",
+    "No messages posted to third-party trackers; no repository mathematical files changed.",
+    "Some API metadata includes author-set publication fields; server-created/release times retained when used.",
+    "No bot-protection bypass; the Zenodo retracted item was identified through its public tombstone."
+  ],
+  "artifacts": [
+    {
+      "path": "/private/tmp/mahler-boundedlevel-record-20261130.json",
+      "bytes": 6602,
+      "sha256": "755f58b6ee49252834319b3fc242ac6976e607a9d3d597bb91eaeb556ab6f983"
+    },
+    {
+      "path": "/private/tmp/mahler-boundedlevel-source-20261130.tex",
+      "bytes": 83584,
+      "sha256": "12c938fbf0b129c66584ebc89414cf22463c550cc6d05f959725d7ca76ccee78"
+    },
+    {
+      "path": "/private/tmp/mahler-catalog-readme-20261130.md",
+      "bytes": 6921,
+      "sha256": "680e6282b4a07e757c7f33f7636ea4ba034fa507fc7c0154f4211ed7d8f0b616"
+    },
+    {
+      "path": "/private/tmp/mahler-catalog-tree-20261130.json",
+      "bytes": 704386,
+      "sha256": "ad22c5f9bf0be6632261d572614f107195d611c9ad4d1c41d2cf0e26cc59ef35"
+    },
+    {
+      "path": "/private/tmp/mahler-compact-curve-20261130.hashes.json",
+      "bytes": 247,
+      "sha256": "89ee81d9592fc099917d931ef808b47ed4b92d9776cd4d52d2b86f4c9a010587"
+    },
+    {
+      "path": "/private/tmp/mahler-compact-curve-20261130.html",
+      "bytes": 299358,
+      "sha256": "0aa877c86fe959682b44a6b5b31d3fd80b689da6b89da77ae42ba4dab14bc557"
+    },
+    {
+      "path": "/private/tmp/mahler-compact-curve-20261130.receipt.json",
+      "bytes": 698,
+      "sha256": "74bafebdc9daf0b7b8df9758279155f4e0b0d6a5fa1800f07a4d5cddaf97a9f0"
+    },
+    {
+      "path": "/private/tmp/mahler-compact-curve-20261130.request.json",
+      "bytes": 130185,
+      "sha256": "1694ff9bd8c1c9daccfcf60d6165f5410d363e509cfcab10f5e44000c0464bc4"
+    },
+    {
+      "path": "/private/tmp/mahler-compact-curve-20261130.source.md",
+      "bytes": 125779,
+      "sha256": "3903436fca3bd72e71f7e1fb93afdca742ef5ef8e9aa6e1a00dca977d24c2975"
+    },
+    {
+      "path": "/private/tmp/mahler-count-readme-20261130.md",
+      "bytes": 20937,
+      "sha256": "169c2377b9f76396b5de4a6fa440139eb9febc43fc42aa76a4b15d988d6f933f"
+    },
+    {
+      "path": "/private/tmp/mahler-count-tree-20261130.json",
+      "bytes": 62055,
+      "sha256": "fde50d16fb1119feb52afbd830c0d9c2106ac843cfe6e4aa2f24d7c9bac450e0"
+    },
+    {
+      "path": "/private/tmp/mahler-datacite-20261130.json",
+      "bytes": 234905,
+      "sha256": "a98b895119cea5a83d503af90f525032436b28884a67913db2ee288b1b763010"
+    },
+    {
+      "path": "/private/tmp/mahler-datacite-lehmer-20261130.json",
+      "bytes": 2453186,
+      "sha256": "9adf3f31577e50f85d714ac442d60368affa64c0939afb219bf469eeb41ca8f2"
+    },
+    {
+      "path": "/private/tmp/mahler-datacite-lehmer-page10-20261130.json",
+      "bytes": 429847,
+      "sha256": "e543df1d6eef1b335a2750209cf426cabca33c72ddd2c4c5a3c10efee6887fce"
+    },
+    {
+      "path": "/private/tmp/mahler-datacite-lehmer-page11-20261130.json",
+      "bytes": 438620,
+      "sha256": "d11dc4e0e8924099706c8ef6119abde65c177b8d4e0928a6bb1be436da10d23d"
+    },
+    {
+      "path": "/private/tmp/mahler-datacite-lehmer-page12-20261130.json",
+      "bytes": 252886,
+      "sha256": "5c7888e6a4abf50fb96d7ab443bd08b1da5c1a613a83bc824c4a498e430b689a"
+    },
+    {
+      "path": "/private/tmp/mahler-datacite-lehmer-page2-20261130.json",
+      "bytes": 1697855,
+      "sha256": "4d991b47f5e486561f5b010a2f2f264585f17e51258f4ec32e427a364c7a7a5f"
+    },
+    {
+      "path": "/private/tmp/mahler-datacite-lehmer-page3-20261130.json",
+      "bytes": 958548,
+      "sha256": "d6f3131a39d2f6d679f83a1dcaed74d5ef94299fc43bb209d398c88a14b127a0"
+    },
+    {
+      "path": "/private/tmp/mahler-datacite-lehmer-page4-20261130.json",
+      "bytes": 3590103,
+      "sha256": "44c69698ef6ce04f465575818e1762cac807f24803504f5290904d1b98b6f820"
+    },
+    {
+      "path": "/private/tmp/mahler-datacite-lehmer-page5-20261130.json",
+      "bytes": 670140,
+      "sha256": "6810a12d747bc59e034978c72b262fedadef5cc4b484f51613e4e0011cb13a49"
+    },
+    {
+      "path": "/private/tmp/mahler-datacite-lehmer-page6-20261130.json",
+      "bytes": 9126517,
+      "sha256": "86719e64ac1ad7607547e879775cf15f74a7919342b3dc6cdbb0958a3d61bd14"
+    },
+    {
+      "path": "/private/tmp/mahler-datacite-lehmer-page7-20261130.json",
+      "bytes": 441958,
+      "sha256": "e5623d66db22e069fcc4ad50ee429098ba473b6a6b270a13a009803520c40eff"
+    },
+    {
+      "path": "/private/tmp/mahler-datacite-lehmer-page8-20261130.json",
+      "bytes": 474293,
+      "sha256": "94140882efc9acd681242afafb2aceb1bb2d7d8c93f5ab58c4ba1989c9670b7f"
+    },
+    {
+      "path": "/private/tmp/mahler-datacite-lehmer-page9-20261130.json",
+      "bytes": 400518,
+      "sha256": "3a772861ca484c66714ae9f85b6e9e3775e0719063647afc08415dc7bd88d086"
+    },
+    {
+      "path": "/private/tmp/mahler-datacite-prefixes-20261130.json",
+      "bytes": 54546,
+      "sha256": "e260239b564b2a75e442e722fc44317ebfcd7da99d66b94d0ecc0ced6654a580"
+    },
+    {
+      "path": "/private/tmp/mahler-formal-mahler-20261130.json",
+      "bytes": 207713,
+      "sha256": "d178c5fe0bb4d4843301cb2420aea93ffeebc814c9c987594724ad8b7a85db94"
+    },
+    {
+      "path": "/private/tmp/mahler-formal-search-20261130.json",
+      "bytes": 154808,
+      "sha256": "dec9d320912fff07f6e0852b051d4541b039987c68963f75925c66ea6ca43547"
+    },
+    {
+      "path": "/private/tmp/mahler-formal-statement-20261130.lean",
+      "bytes": 3530,
+      "sha256": "7d2f495998f9238b0f27eca2786144245b014da62a2feef6d25898770522d721"
+    },
+    {
+      "path": "/private/tmp/mahler-graph-conjectures-readme-20261130.md",
+      "bytes": 32233,
+      "sha256": "d143433ef8dcdcb0f9d6abb06aed0f29303b3ceb9a08e70d8b2ee921269aedc3"
+    },
+    {
+      "path": "/private/tmp/mahler-graph-conjectures-tree-20261130.json",
+      "bytes": 5667215,
+      "sha256": "e64ba9009aaec29c933541b823e14fdd0cfa4e97c8a64c8417896231da4e7459"
+    },
+    {
+      "path": "/private/tmp/mahler-graph-proofs-readme-20261130.md",
+      "bytes": 21041,
+      "sha256": "e2c736eaac15f98f7dcb79db8c54dfbd00aa0303bb1146a31aa399be39291059"
+    },
+    {
+      "path": "/private/tmp/mahler-graph-proofs-tree-20261130.json",
+      "bytes": 2777232,
+      "sha256": "98cebe8fe6affe054796a62d46c3609e6726f30cf5b555b34be46b7f94b305ce"
+    },
+    {
+      "path": "/private/tmp/mahler-helmdach-record-20261130.json",
+      "bytes": 404,
+      "sha256": "ea2614ac392ff02d97d528d7d065bb33fe1e81e32ff40bcbaca0cbb9572c803e"
+    },
+    {
+      "path": "/private/tmp/mahler-hexagon-20261130.json",
+      "bytes": 13387,
+      "sha256": "a6eb0206b56654d8072575a6367cccdd0be68c83e51d75c1452bdc3f1d8681bc"
+    },
+    {
+      "path": "/private/tmp/mahler-hexagon-mahler-20261130.txt",
+      "bytes": 12187,
+      "sha256": "f1ffc709235b67ae7cfd719ae8ff7d90e1e8642cc2fa975d3f0ca7bfb823a7e2"
+    },
+    {
+      "path": "/private/tmp/mahler-jsp-search-20261130.json",
+      "bytes": 80847,
+      "sha256": "54a25c6c2db086b59b6d0229b1cc26a12aa06eedf5d3fd0a1513e427437864be"
+    },
+    {
+      "path": "/private/tmp/mahler-lee-readme-20261130.md",
+      "bytes": 9544,
+      "sha256": "8fe2e6e97952da4f69c3fdfed0b67ff24e548166a19fc053e9de9eacc5520b27"
+    },
+    {
+      "path": "/private/tmp/mahler-lee-releases-20261130.json",
+      "bytes": 17442,
+      "sha256": "6b1797535dc607ff2ebc2acdec9299bee4f5229170ba469fd67d2843fd54fabc"
+    },
+    {
+      "path": "/private/tmp/mahler-lee-tree-20261130.json",
+      "bytes": 313355,
+      "sha256": "913bcaec7dd272842e3c68b890cdace1b5420dc2da8fe53a850738dfe7545fb2"
+    },
+    {
+      "path": "/private/tmp/mahler-mathdiscoveries-20261130.html",
+      "bytes": 112718,
+      "sha256": "c908984243111f395e9048fcb3caf1338e1a0b6aff2b240aca4ca8c7868b7baa"
+    },
+    {
+      "path": "/private/tmp/mahler-omega-mahler-20261130.json",
+      "bytes": 428720,
+      "sha256": "ade560765ff4d43920ae315c6c9e327cb0bfdbdf8d9c7613fdb89b23080474e6"
+    },
+    {
+      "path": "/private/tmp/mahler-omega-problems-20261130.json",
+      "bytes": 790434,
+      "sha256": "6d794db0347390ceb7d1fdf5c4aec9f3e981b75a02778190c9d72946b5ffbecb"
+    },
+    {
+      "path": "/private/tmp/mahler-omega-root-20261130.json",
+      "bytes": 8928,
+      "sha256": "b0c2d77fa65938be7329f441764d24ea6d123cc8a41eb9db48596a810fb477ff"
+    },
+    {
+      "path": "/private/tmp/mahler-omega-search-20261130.json",
+      "bytes": 819845,
+      "sha256": "ac8a308a0fbe2b88ddb72db8811dfc1844b835e57ab2751dbb84a56add1e355a"
+    },
+    {
+      "path": "/private/tmp/mahler-omega-tree-20261130.json",
+      "bytes": 19715590,
+      "sha256": "cbce9f157208f992d0e212b3f9f7155718bb7995a2597a994ec6166637af16fd"
+    },
+    {
+      "path": "/private/tmp/mahler-open-agents-readme-20261130.md",
+      "bytes": 11206,
+      "sha256": "904909c97a75d748550ed98a1b9c0686c599f361b9d997ab086640e43d1f5b8d"
+    },
+    {
+      "path": "/private/tmp/mahler-open-agents-tree-20261130.json",
+      "bytes": 20378401,
+      "sha256": "61f09e4f5fd1d17261a001e8de27b6df29e8fee20cd626ca9406a5432e1ff467"
+    },
+    {
+      "path": "/private/tmp/mahler-open-best-proof-20261130.txt",
+      "bytes": 50836,
+      "sha256": "ad060e3aa3a881ce2f11b974018e9ff140f89bdbc710469aa5ce8feb64c9e91b"
+    },
+    {
+      "path": "/private/tmp/mahler-open-best-reduction-20261130.txt",
+      "bytes": 27227,
+      "sha256": "e20bf475bc519add08edd54ded5ce57fe3a046ecd9ffa2b5292a3c7d798d0151"
+    },
+    {
+      "path": "/private/tmp/mahler-openai-contents-20261130.md",
+      "bytes": 648672,
+      "sha256": "568e79e5c9d7bd33dc8ab33d3ad841de84109735d8fdcc9a41f29459705f3410"
+    },
+    {
+      "path": "/private/tmp/mahler-openalex-cites1-20261130.json",
+      "bytes": 3133380,
+      "sha256": "c07275e620068f1e55b1e402431d7722d19badd15c976f88358ed4a188966faf"
+    },
+    {
+      "path": "/private/tmp/mahler-openalex-cites2-20261130.json",
+      "bytes": 2957856,
+      "sha256": "db9b04a71e169a85fedce02d22f94324e66b9ff6f0681578f84ceadfae850915"
+    },
+    {
+      "path": "/private/tmp/mahler-openalex-cites3-20261130.json",
+      "bytes": 1013888,
+      "sha256": "26e056c8f4d1373d4a8c990bacd6066bf380fcd75df3877d3479aaf72879e2b2"
+    },
+    {
+      "path": "/private/tmp/mahler-openalex-primary-20261130.json",
+      "bytes": 7876,
+      "sha256": "9d9e4aeef2b49cd97e0e8661ca29b7938b3cc50079290b13e7a70cc02c3832d6"
+    },
+    {
+      "path": "/private/tmp/mahler-palomar-20261130.json",
+      "bytes": 14184,
+      "sha256": "49141a7367a37551b0f99fb0057d9b0e9ce1940a0f88b9721677af5343aa04f5"
+    },
+    {
+      "path": "/private/tmp/mahler-palomar-mahler-20261130.txt",
+      "bytes": 78757,
+      "sha256": "f732d5ef9c333d89dcc7f7f36a2bf1976eff1e239ed500e6f041adc4c5b97d4c"
+    },
+    {
+      "path": "/private/tmp/mahler-principia-20261130.tgz",
+      "bytes": 27719283,
+      "sha256": "12eec1fcb628ac57595ece56d141e5ccbbd01d12ba9d9ed3387dbcc705502733"
+    },
+    {
+      "path": "/private/tmp/mahler-reposearch-20261130.json",
+      "bytes": 129676,
+      "sha256": "c4fd092217d9e82109c37ef8b9051a46a42c571e122793c2b043d782a49a1c2a"
+    },
+    {
+      "path": "/private/tmp/mahler-semantic-cites-20261130.json",
+      "bytes": 581037,
+      "sha256": "3db41d8e763fd7c13ef93602b6242dd211e9833abdfdcf7ce71b3b71f6197817"
+    }
+  ]
+}
