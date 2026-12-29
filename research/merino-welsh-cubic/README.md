@@ -1,5 +1,7 @@
 # Merino–Welsh for arbitrary edge replacements of locally tree-like cubic graphs
 
+**Two matroid bounds.** [Péter Csikvári, Theorems 1.3 and 1.4](https://arxiv.org/pdf/2502.19196v2#page=2) proves $`T_M(a,0)T_M(0,a)\ge T_M(1,1)^2`$ for every matroid without loops or coloops and $`a\ge2.355`$. At $`a=2`$ he proves the inequality if every circuit and cocircuit has size between $`\ell`$ and $`(\ell-2)^2(\ell^2-4\ell+2)`$ for some $`\ell\ge4`$. In particular this condition excludes a pair of parallel edges.
+
 **Later work.** See the [comparison with Chen and with da Fonseca and Goyal](AUDIT.md#subsequent-results) for the scope of the qualitative inequality.
 
 **Partial theorem for [issue 44](https://github.com/1337isnot1337/solved-conjectures/issues/44).** For a connected loopless multigraph write $A,C,T$ for its numbers of acyclic orientations, totally cyclic orientations and spanning trees. These are $T_G(2,0),T_G(0,2),T_G(1,1)$, respectively. In a connected graph a totally cyclic orientation is exactly a strongly connected orientation. Parallel edges are distinguishable, and a directed digon is a cycle.

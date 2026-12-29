@@ -4,6 +4,8 @@
 
 ## Statement and sources
 
+**Two different polynomials.** [Xie and Zhang, Theorem 1.2](https://arxiv.org/pdf/2504.17567v1#page=2) prove log-concavity without internal zeros for the inverse Kazhdan–Lusztig polynomial $`Q_M(t)`$ of a paving matroid. The conjecture below concerns its inverse $`Z`$-polynomial $`Y_M(t)`$. The same class of matroids occurs in both statements.
+
 The inverse Z-polynomial of a matroid is denoted $`Y_M(t)`$. Gao, Ruan and Xie, [The inverse Z-polynomial of a matroid](https://arxiv.org/abs/2507.01332), Conjecture 1.5, conjecture that its coefficients are log-concave with no internal zeros. Their Theorem 1.6 proves this for sparse paving matroids. Gao, Li and Xie, [Equivariant inverse Z-polynomials of matroids](https://arxiv.org/abs/2601.17314), Theorem 1.7, give a general paving relaxation formula. We use these published coefficient formulas, not a new definition of the polynomial. Searches through 2026-11-23 located neither a general resolution of Conjecture 1.5 nor a previous proof of the following all-paving result. This is a provisional literature assessment.
 
 **Theorem.** For every paving matroid $`M`$, the coefficients of $`Y_M(t)`$ are positive and strictly log-concave at every internal index.

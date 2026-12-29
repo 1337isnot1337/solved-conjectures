@@ -1,5 +1,7 @@
 # Density of the classical Ulam sequence
 
+**Small relative gaps.** [Clément and Steinerberger, Theorem 2](https://arxiv.org/pdf/2501.16285v1#page=2) find, for each $`n\ge2`$, some $`1\le k\le n`$ with $`a_{k+1}/a_k\le1+c(\log n)/n`$ for an absolute $`c`$. Even very close consecutive terms can occur in a sparse sequence. The density estimates here bound how many terms fit in long intervals.
+
 **Open problem with a verified partial upper bound.** Tracked in
 [#913](https://github.com/1337isnot1337/solved-conjectures/issues/913).
 

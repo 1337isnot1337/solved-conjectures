@@ -1,5 +1,7 @@
 # Three marked vertices in Fox’s trapezoidal conjecture
 
+**Earlier link results.** [Azarpendar, Juhász and Kálmán, Theorem 2.20](https://arxiv.org/pdf/2406.08662v1#page=24) prove the trapezoidal conjecture for a diagrammatic plumbing of two special alternating links. [Theorems 2.22 and 2.23](https://arxiv.org/pdf/2406.08662v1#page=33) include iterated plumbings and diagrammatic Murasugi sums of special alternating links with each sum of length less than three. Their length condition concerns the link diagrams. The hypotheses here describe a coupling of directed graphs. Log-concavity of coefficients is stronger than trapezoidality in this setting.
+
 Research for https://github.com/1337isnot1337/solved-conjectures/issues/3039, ProofAtlas rank 491 at <https://www.proofatlas.ai/open-problems/#problem-fox-strict-trapezoid-alternating-knot-alexander-polynomial>.
 The question asks whether the absolute Alexander coefficients of every alternating knot rise strictly to one central plateau and then fall strictly. The constant case is included. This is the shape question attached to Problem 12 in R. H. Fox, *Some problems in knot theory* (1962). See the historical statement at <https://www.mdpi.com/2073-8994/16/4/495> and Conjecture 1.1 at <https://arxiv.org/pdf/2612.39215>.
 
