@@ -19,4 +19,4 @@ The proof gives a lower bound for the linear Turán number of the corresponding 
 
 [Proof and classification](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ramani-crown-blocks/PROOF.md) · [Sources and reviews](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ramani-crown-blocks/REVIEW.md) · [Research issue](https://github.com/1337isnot1337/solved-conjectures/issues/3229)
 
-Two independent internal readers checked the written argument. It has no Lean formalization or external referee report.
+**Lean status:** full. The [Lean proof](FORMALIZATION.md) rules out the truncated plane as optimal for every prime power $`q`$ and $`2\le h\lt q`$. It proves the classification in the stated range, including the exception at order eight. Two independent internal readers checked the written argument. It has no external referee report.

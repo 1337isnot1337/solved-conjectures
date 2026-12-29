@@ -37,6 +37,6 @@ On 12 December 2026 I reviewed the searches for the same family at [#1666](https
 
 The venue checks included DataCite, the Omega tracker, records and research pages, Principia, personal proof repositories, formal-conjectures, Mathlib, open-math-agents, Lee Marshall’s collection, Justin Sun Prize submissions, Hexagon, Palomar, the OpenAI manuscript index, mathdiscoveries.org, the graph-theory-AI repositories, open problem and AI-result catalogues, aiXiv and indexed web and social results. I checked the changed Omega files against the prior search and found the same Principia head. The citation search included Semantic Scholar records for Terwilliger’s paper. OpenAlex throttled citation queries. Some sources yielded metadata, excerpts or titles only. A graph-theory-AI listing timed out on refresh and I used the previous check.
 
-I found no prior proof of the positive bound in this range in the material checked. This does not establish priority. These are author checks. There is no independent mathematical review, Lean verification or external refereeing.
+I found no prior proof of the positive bound in this range in the material checked. This does not establish priority. These are author checks. There is no independent mathematical review or external refereeing. A [Lean formalization](FORMALIZATION.md) was added later.
 
 [Proof](PROOF.md) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1775)

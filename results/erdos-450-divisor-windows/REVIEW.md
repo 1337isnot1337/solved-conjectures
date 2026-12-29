@@ -1,6 +1,6 @@
 # Review of the uniform divisor-window estimates for Erdős 450
 
-**26 December 2026.** A project reviewer independent of the original proof checked equations (1) and (2), including the analytical inputs, the stopping prime and inversion. A separate source review compared the dated proof with earlier and later work. Both estimates pass as written mathematics in their stated range. No Lean check of these estimates or external peer review is recorded here.
+**26 December 2026.** A project reviewer independent of the original proof checked equations (1) and (2), including the analytical inputs, the stopping prime and inversion. A separate source review compared the dated proof with earlier and later work. Both estimates pass as written mathematics in their stated range. No external peer review is recorded here. A [Lean formalization](FORMALIZATION.md) that assumes two theorems of Ford was added later.
 
 ## Statement and source
 

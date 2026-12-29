@@ -114,7 +114,7 @@ in the finite commutative source model and the hook coefficient
 deduction from the source's stable ordinary expansion. The
 existence and stability of that expansion, general LLT symmetry,
 the noncommutative lift, Conjecture 5.4, and trace assertions are not
-independently formalized here. An
+proved in the shared module. An
 [external Lean proof](README.md#external-lean-proof-of-the-mission-goal)
 of the existence and stability of the Schur expansion, for the filling
 formula at positive parameters, is recorded separately. Its statement

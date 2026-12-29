@@ -8,7 +8,7 @@
 
 **Contributor:** [@aadrianvv](https://github.com/aadrianvv).
 
-**Lean status:** partial. Lean checks all 32 labelled colourings, including 14 exact indices, six strict upper-half examples and the counterexample on 11 vertices. The other exclusions and the general single-edge theorem are separate. [Sources and verification](FORMALIZATION.md). An [external Lean proof](#external-lean-proof-of-the-mission-goal) outside the shared package gives the exact index $`32/3`$ for one labelled copy of $`K_{11}-2K_2`$. Its statement covers no other row of the table below.
+**Lean status:** partial. The shared package checks all 32 labelled colourings, including 14 exact indices, six strict upper-half examples and the counterexample on 11 vertices. The other exclusions and the general single-edge theorem are separate. [Sources and verification](FORMALIZATION.md). An [external Lean proof](#external-lean-proof-of-the-mission-goal) outside the shared package gives the exact index $`32/3`$ for one labelled copy of $`K_{11}-2K_2`$. Its statement covers no other row of the table below.
 
 Primary source: J. Mazák and F. Zrubák, *Circular chromatic index of small graphs*, [arXiv:2603.08822](https://arxiv.org/abs/2603.08822), Conjecture 2 and the remark in the open-problems section on graphs with $`\chi'_c\in(\Delta+1/2,\Delta+1)`$.
 

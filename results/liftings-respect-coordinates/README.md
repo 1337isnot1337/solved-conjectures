@@ -26,4 +26,4 @@ Fremlin proved this for spaces with a homogeneous measure algebra, such as fair 
 
 The proof uses no computation.
 
-**Lean status.** Not formalized. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3489).
+**Lean status:** full. The [Lean proof](FORMALIZATION.md) covers the theorem, both propositions, the example and Remark 1. It constructs a coupling directly, avoiding the appeal to Maharam’s theorem. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3489).

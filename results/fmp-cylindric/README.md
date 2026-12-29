@@ -2,10 +2,12 @@
 
 **Related work.** [Tomás Correia](https://www.tomdco.com/research/width2-shifted-cylindric-order-positivity) also distinguishes the relaxed seam condition from the standard periodic one. The counterexamples here concern the relaxed condition. Positivity for the standard condition is a separate conclusion.
 
+**Lean status:** full. The two proofs cover order polynomials for acyclic shapes under the standard and relaxed boundary conventions.
+
 **Scope-dependent resolution.** Refutes the relaxed-seam, unpinned reading of Conjecture 7.9 and proves positivity for standard periodic partition boundaries.
 
 - [Complete proof](PROOF.md)
-- [Lean verification of both relaxed-seam unpinned counterexamples](FORMALIZATION.md) (standard-boundary positivity is not formalized)
+- [Lean verification of both relaxed-seam unpinned counterexamples](FORMALIZATION.md)
 - [External Lean proof of standard-boundary positivity](#external-lean-proof-of-the-mission-goal), outside the module above. Its statement does not include the counterexamples or the consequences for order polytopes
 - [Independent audit and earlier work](AUDIT.md)
 - [Discovery issue #460](https://github.com/1337isnot1337/solved-conjectures/issues/460)

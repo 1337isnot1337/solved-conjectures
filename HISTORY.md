@@ -1,5 +1,145 @@
 # History
 
+## 29 December 2026 — Eleven mission proofs
+
+[Jayden](https://github.com/Jaaaayden) contributed [eleven Lean proofs](https://github.com/1337isnot1337/solved-conjectures/pull/3845) written by Claude Opus 5.6. Three complete ranked results together with earlier proofs. These cover the factorial sequence counterexample, the two boundary conventions for cylindric order polynomials and the growth of block counts in signed sumsets. The fan-gain obstruction now has a partial verification and remains unranked. The other seven proofs extend existing checks.
+
+## 29 December 2026 — Partial Lean proof on suitable sets in free topological groups
+
+New Lean modules prove [the answers to Problems 4.1 to 4.3 of Tkachenko’s survey](results/free-groups-suitable-sets/FORMALIZATION.md), except for one forcing step. For compact spaces of cardinality less than the continuum, the negative answer is proved from a combinatorial principle whose consistency has no Lean proof.
+
+## 29 December 2026 — Lean proof on the terminal-set conjecture
+
+New Lean modules prove that [some connected graphs of diameter four have no terminal set](results/welton-khudairi-tuite-terminal-set/FORMALIZATION.md), which disproves a conjecture of Welton, Khudairi and Tuite. At every sufficiently large order there is a graph where every general-position set leaves a fixed positive fraction of the vertices unwitnessed.
+
+## 29 December 2026 — Partial Lean proof on distinct circumradii
+
+New Lean modules derive [the minimum number of distinct circumradii and all minimizers](results/erdos-balog-distinct-circumradii/FORMALIZATION.md) for large point sets from the subquadratic bound for unit circles in Erdős Problem 104. That bound is an explicit hypothesis, and every other step is proved.
+
+## 29 December 2026 — Lean proof on commensurators of just infinite groups
+
+New Lean modules prove [the answers to Questions 4, 5 and 6 of Barnea, Ershov and Weigel](results/just-infinite-commensurator-types/FORMALIZATION.md). A hereditarily just infinite profinite group can have mysterious type. One of simple type need not be of Lie type and can have two topologically simple envelopes.
+
+## 29 December 2026 — Partial Lean proof of the quantitative bounds for Erdős 450
+
+New Lean modules derive [both quantitative bounds for Erdős 450](results/erdos-450-divisor-windows/FORMALIZATION.md) from two published theorems of Ford on integers with a divisor in a short interval. These two theorems are explicit hypotheses, and every other step is proved.
+
+## 29 December 2026 — Partial Lean proof on Hegarty’s essential subsets
+
+New Lean modules prove [the combinatorial part of the argument on Hegarty’s conjecture](results/hegarty-essential-subsets/FORMALIZATION.md). They bound the number of essential subsets from both sides by the largest number of primes whose minimum diameters have a bounded sum, with a power saving in the error. The asymptotic formula has no Lean proof.
+
+## 29 December 2026 — Lean proof on unequal approximation exponents in the Cantor set
+
+New Lean modules prove [the answer to Bugeaud’s Problem 10.38 on the middle-third Cantor set](results/cantor-mahler-koksma/FORMALIZATION.md). They cover the theorem with prescribed exponents in finitely many degrees and the theorem for all degrees at once, with the stated dimensions.
+
+## 29 December 2026 — Lean proof on liftings that respect coordinates
+
+New Lean modules prove that [every product of probability spaces has a lifting that respects coordinates](results/liftings-respect-coordinates/FORMALIZATION.md). This answers Problem 346Z(a) of Fremlin’s *Measure Theory*. The Lean proof does not use Maharam’s theorem.
+
+## 29 December 2026 — Lean proof on the lower radial growth of Hadamard gap series
+
+New Lean modules prove [the answer to the question of Gnuschke and Pommerenke](results/hadamard-gap-lower-growth/FORMALIZATION.md). For a Hadamard gap series whose largest term tends to infinity, the lower limit of the modulus divided by the largest term is zero on almost every radius.
+
+## 29 December 2026 — Lean proof on the depth of flats in the stretched grid
+
+New Lean modules prove [the conjecture of Bukh and Nivasch on the stretched grid](results/stretched-grid-flats/FORMALIZATION.md) for $`0\le k\lt d`$. A single point set works for all these dimensions in the second theorem. The upper bound shows that the proposed constant in the centerflat conjecture cannot be increased.
+
+## 29 December 2026 — Partial Lean proof on self-normal numbers from the Cantor set
+
+New Lean modules derive [the answer to Bugeaud’s Problem 10.60](results/bugeaud-cantor-self-normal/FORMALIZATION.md) and both general theorems from Shmerkin’s convolution theorem. That published theorem is an explicit hypothesis, and every other step is proved.
+
+## 29 December 2026 — Partial Lean proof on missing-digit measures in independent bases
+
+New Lean modules prove [several components of the argument on independent bases](results/chow-yu-independent-bases/FORMALIZATION.md), among them the product bound for the Fourier transform and the second moment of orbit sums. The three main results have no Lean proof.
+
+## 29 December 2026 — Lean proof on Cameron’s extremal problem related to biplanes
+
+New Lean modules prove that [the least number of blocks is asymptotic to the number of points](results/cameron-biplane-extremal/FORMALIZATION.md) for every fixed $`\lambda\ge2`$. For $`\lambda=2`$ this is Problem BCC17.4 of Gutin and Cameron.
+
+## 29 December 2026 — Partial Lean proof on non-bent components of quadratic APN maps
+
+New Lean modules prove [the preliminary part of the argument on non-bent components](results/quadratic-apn-mask-bound/FORMALIZATION.md): the Walsh square formula, the partition by radicals, the degree bound for the set of masks and the count of at least $`2^m-1`$ non-bent components. The main theorem, with the extra factor $`m`$, has no Lean proof.
+
+## 29 December 2026 — Lean proof of Żak’s graph packing conjecture for large orders
+
+New Lean modules prove [the large-order form of Żak’s graph packing conjecture](results/zak-graph-packing/FORMALIZATION.md), with the unique failure at the next integer. They also prove the sharp size theorem, the square theorem and the large-order self-packing theorem.
+
+## 29 December 2026 — Lean proof on the rate of equidistribution for self-similar measures
+
+New Lean modules prove [a discrepancy rate for self-similar measures without atoms](results/effective-self-similar-normality/FORMALIZATION.md) in every integer base for which some contraction ratio has irrational logarithm. This answers Problem 4.1 of Algom. The joint and power-saving versions are included.
+
+## 29 December 2026 — Lean proof on matrix preimages of large sets
+
+New Lean modules prove [which rational matrices preserve D-sets, quasi-central sets and strongly central sets](results/hindman-strauss-largeness/FORMALIZATION.md). This gives the affirmative answer to Question 4.11 of Hindman and Strauss.
+
+## 29 December 2026 — Lean proof on uniformly positive entropy and threefold mixing
+
+New Lean modules construct [minimal subshifts with uniformly positive entropy of order k and not of order k + 1](results/upe-higher-mixing/FORMALIZATION.md), for every k at least two. For k = 2 this gives the negative answer to Problem 7.4 of Zhang and Zhou.
+
+## 29 December 2026 — Lean proof on expansions of edge-critical trees
+
+New Lean modules prove [the counterexample to a question of Liu, Song and Yuan on triple expansions of edge-critical trees](results/edge-critical-tree-triples/FORMALIZATION.md) for every n ≥ 21. For sufficiently large n, they prove the exact maximum n² − 41 and uniqueness up to relabeling. They also prove both stability theorems and the eventual quadratic formulas.
+
+## 29 December 2026 — Lean proof on commensurators of free pro-p groups
+
+New Lean modules prove [when the commensurators of two free pro-p groups of finite rank at least two are isomorphic](results/free-pro-p-commensurator-rank/FORMALIZATION.md). Every abstract isomorphism is induced by an isomorphism of open subgroups, and every abstract automorphism is inner.
+
+## 29 December 2026 — Partial Lean proof on noncommuting sets in unitriangular groups
+
+New Lean modules answer [both questions of Anil Kumar and Prajapati on noncommuting sets in unitriangular groups](results/unitriangular-cliques/FORMALIZATION.md): the leading term in each fixed dimension at least five and the failure of a single polynomial for all sufficiently large prime powers. The sharper inequality on odd orders is derived from a written theorem on partial ovoids that has no Lean proof.
+
+## 29 December 2026 — Partial Lean proof on wired minimal spanning forests
+
+New Lean modules prove [a condition under which every tree of the wired minimal spanning forest has one end](results/wired-minimal-spanning-forest-ends/FORMALIZATION.md), without any symmetry of the graph. The answer for nonunimodular transitive graphs is derived from two published percolation theorems, which are not proved in Lean.
+
+## 29 December 2026 — Partial Lean proof on nonnegative numerators
+
+New Lean modules prove [cases of the conjecture of Banerjee, Bringmann and Keith on nonnegative numerators](results/bbk-nonnegative-numerators/FORMALIZATION.md): all pairs with n at most 15 or k at most 17, and the pairs in which one parameter is large compared with the other. The general statement is derived from a finite computation and the estimates of an earlier written proof, which are not proved in Lean.
+
+## 29 December 2026 — Lean proof on automorphisms of free pro-p groups
+
+New Lean modules prove that [the automorphisms of determinant 1 of a free pro-p group do not form a perfect group](results/free-pro-p-perfect-automorphisms/FORMALIZATION.md), and determine the quotient of the commensurator by the subgroup that they generate. Free pro-p groups of finite rank are constructed as well.
+
+## 29 December 2026 — Lean proof on blowups of graphs of pathwidth four
+
+New Lean modules prove that [every proper minor-closed class lies in blowups of graphs of pathwidth four](results/pathwidth-four-blowups/FORMALIZATION.md) with parts of the order of the square root of the number of vertices. Spreading weights, padded partitions and a weighted separator theorem for graphs without a fixed minor are proved as well.
+
+## 29 December 2026 — Lean proof on orders of random conjugacy classes
+
+New Lean modules prove [the limit law asked for by Erdős and Turán](results/erdos-turan-conjugacy-class-orders/FORMALIZATION.md) for the first prime power that does not divide the order of a random conjugacy class, with both total variation theorems. The prime number theorem with a remainder term is proved as well.
+
+## 29 December 2026 — Lean proof on metric completions and dimension
+
+New Lean modules answer [Kulesza’s question on completions](results/metric-completions-ind/FORMALIZATION.md): some metric spaces with small inductive dimension zero have only completions of infinite dimension. The theorems of Lavrentieff, Poincaré–Miranda and Menger–Nöbeling are proved as well.
+
+## 29 December 2026 — Lean proof of the diameter bound for neighbor counts
+
+New Lean modules prove [the linear and logarithmic diameter bounds](results/chen-diameter-conjecture/FORMALIZATION.md) for graphs with two local intersection numbers, with explicit constants.
+
+## 29 December 2026 — Lean proof on Rajchman measures in Pisot bases
+
+New Lean modules prove [joint normality in finitely many Pisot bases](results/pisot-rajchman-normality/FORMALIZATION.md) for self-similar Rajchman measures without atoms, which answers Algom's Problem 4.3. The Pisot numbers are the only bases with this property.
+
+## 29 December 2026 — Lean proof of the bounds for zero-sum triples on the sphere
+
+New Lean modules prove [the asymptotic bound and the nine fixed bounds](results/bukh-zero-sum-sphere/FORMALIZATION.md) for the area of a set on the sphere without three points of sum zero. Bukh's question about one half stays open.
+
+## 29 December 2026 — Lean proof of the skew-tableau normality conjecture
+
+New Lean modules prove [the Gaussian criterion for the major index on skew tableaux](results/bks-skew-normality/FORMALIZATION.md), which is Conjecture 8.6 of Billey, Konvalinka and Swanson, and the limit laws at the boundary. The hook formula for straight shapes is adapted from the mission proof by Jaaaayden.
+
+## 29 December 2026 — Partial Lean proof on tree-decompositions of three-dimensional grids
+
+New Lean modules prove [that triangulated grids have unbounded tree-treewidth](results/tree-treewidth-3d-grids/FORMALIZATION.md), with both bounds. The published graphs of maximum degree seven are covered through their quoted properties. A second, explicit family of maximum degree seven is treated in full.
+
+## 29 December 2026 — Lean proof of a universal graph for each Euler genus
+
+New Lean modules prove [that one countable graph contains every finite or countable graph of Euler genus at most g and has a small acyclic chromatic number](results/acyclic-genus-universal/FORMALIZATION.md). The upper bound of Alon, Mohar and Sanders is proved as well, with an explicit constant.
+
+## 29 December 2026 — Lean proof on blocks for generalized crowns
+
+New Lean modules prove [the lower bound and the exact ratio for Ramani's crown blocks](results/ramani-crown-blocks/FORMALIZATION.md), with the classification of optimal pairs and the exception of order eight. Ramani's transfer to the linear Turán number is proved as well.
+
 ## 29 December 2026 — Lean proof of Bukh's conjecture on graph eigenvalue multiplicity
 
 New Lean modules prove [the limiting multiplicity of every totally real algebraic integer](results/bukh-graph-multiplicity/FORMALIZATION.md), the error estimate and the results on the size of the second term. No published theorem is assumed.

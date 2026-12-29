@@ -66,4 +66,4 @@ The Jack side follows the source definition literally. In [§2.3](https://arxiv.
 ## Remaining scope
 
 - **Source generators.** The final formalization now proves the concrete generator comparison directly from equations (2.8)–(2.10) in all degrees required for the witness. The argument allows arbitrary homogeneous extensions in higher degrees.
-- **Parameter family.** The written extension to every $`n\ge5`$ and every $`1\lt\tau\lt2`$ remains unformalized.
+- **Parameter family.** The written extension to every $`n\ge5`$ and every $`1\lt\tau\lt2`$ is verified separately on the mission definitions. The proof asserts existence of the target family. Its uniqueness and the coefficient formula remain outside that theorem.

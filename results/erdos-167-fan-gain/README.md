@@ -24,7 +24,7 @@ Every example has a triangle cover as small as the packing itself. The obstructi
 
 The [review of the extensions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-167-fan-gain/EXTENSION-REVIEW.md) describes the comparison with earlier work, the endpoint counts and the new bound for random pairings.
 
-OpenAI Codex developed the construction and the ratio estimate. An independent Codex reviewer checked both and suggested the observations about the unique independent set and the exact cost. Those observations were cross-checked in the addendum. The proofs are written arguments. No external refereeing or Lean verification is claimed.
+OpenAI Codex developed the construction and the ratio estimate. An independent Codex reviewer checked both and suggested the observations about the unique independent set and the exact cost. Those observations were cross-checked in the addendum. Those reviews concerned the written arguments. The Lean verification below covers one obstruction. No external refereeing is claimed.
 
 ## Proof and checks
 
@@ -35,7 +35,7 @@ OpenAI Codex developed the construction and the ratio estimate. An independent C
 * [Source interpretation, prior work and search limits](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-167-fan-gain/SOURCES.md)
 * [Small-case predictions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-167-fan-gain/CHECKS.md) and [Python verifier](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-167-fan-gain/check_fan.py)
 
-**Lean status:** none. The written proofs have separate formalization goals. Each theorem is a statement with a proof placeholder. An [external Lean proof](#external-lean-proof-of-the-mission-goal) of the obstruction with at most 46 colors per list is recorded below. Its statement does not include the equality of the packing and cover numbers or the positive result for six colors.
+**Lean status:** partial. The mission statements are separate from their proofs. An [external Lean proof](#external-lean-proof-of-the-mission-goal) of the obstruction with at most 46 colors per list is recorded below. Its statement does not include the equality of the packing and cover numbers or the positive result for six colors.
 
 [jandhyala-bounded](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/jandhyala-bounded) · [jandhyala-six-lists](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/jandhyala-six-lists)
 

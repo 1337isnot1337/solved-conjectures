@@ -34,7 +34,7 @@ So it is enough to split each $`P_{a,b}`$. The [proof](https://github.com/1337is
 
 ## Verification
 
-The proof is written and depends on the computations below and on those of the proof of Conjecture 5.2. There is no Lean formalization. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bbk-nonnegative-numerators/REVIEW.md) names the parts that independent readers checked, the outputs of the programs and the search for earlier work.
+The proof is written and depends on the computations below and on those of the proof of Conjecture 5.2. **Lean status:** partial. The [Lean formalization](FORMALIZATION.md) proves the conjecture for positive $`k`$ when $`n\le15`$ or $`k\le17`$. It also covers two ranges where one parameter is large relative to the other. The general statement still assumes the finite check for $`16\le a\le80`$ and estimates from the first proof for $`a\ge81`$. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bbk-nonnegative-numerators/REVIEW.md) names the parts that independent readers checked, the outputs of the programs and the search for earlier work.
 
 ```sh
 cd results/bbk-nonnegative-numerators

@@ -32,4 +32,4 @@ The [D-set and quasi-central proof](https://github.com/1337isnot1337/solved-conj
 
 The [strong centrality proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-largeness/STRONG.md) uses an irrational rotation. On widely separated intervals, prescribe which side of zero a return must approach. Every minimal left ideal can realize either sign. A relation among the rows lets us choose the signs so that a weighted sum of returns must be an integer strictly between zero and one.
 
-The [sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-largeness/AUDIT.md) give the exact published questions and the scope of the independent internal readings. Both proofs are written. Neither has been formalized in Lean.
+The [sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-largeness/AUDIT.md) give the exact published questions and the scope of the independent internal readings. **Lean status:** full. Lean [verifies both classifications](FORMALIZATION.md) and their consequences for Schur pairs.

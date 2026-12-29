@@ -68,7 +68,7 @@ refereeing.
 and its submodules prove the multiplier and catalyst criteria, the
 counterexamples and the Dini and holomorphic cases, with only the
 standard axioms and no assumed theorem. The [catalyst entropy
-note](catalysts.md) is not formalized. See the
+note](catalysts.md) now has a partial formalization. See the
 [formalization scope](FORMALIZATION.md). An [external Lean proof](#external-lean-proof-of-the-mission-goal)
 outside the shared package proves the criterion for a catalyst of finite
 entropy in §1 of that note. Its statement does not include the pair whose

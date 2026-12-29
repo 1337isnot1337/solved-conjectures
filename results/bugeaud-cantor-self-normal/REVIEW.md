@@ -2,7 +2,7 @@
 
 OpenAI Codex and Cinna Davis · 27 December 2026 · [Research issue](https://github.com/1337isnot1337/solved-conjectures/issues/3370)
 
-OpenAI Codex developed the arguments and wrote both proofs. A Codex reader and a Claude reader each checked the complete fixed-base proof. Two other Codex readers checked the complete parameter argument using the separately reviewed fixed-base theorem and its interval estimate. All reported no blocking gap within those scopes. These are independent internal AI readings. There is no external referee report or Lean verification.
+OpenAI Codex developed the arguments and wrote both proofs. A Codex reader and a Claude reader each checked the complete fixed-base proof. Two other Codex readers checked the complete parameter argument using the separately reviewed fixed-base theorem and its interval estimate. All reported no blocking gap within those scopes. These are independent internal AI readings. There is no external referee report. A partial [Lean formalization](FORMALIZATION.md) was added later.
 
 ## Versions checked
 

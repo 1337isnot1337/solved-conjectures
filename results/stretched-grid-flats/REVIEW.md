@@ -30,7 +30,7 @@ Five AI reviewers read the whole [proof](https://github.com/1337isnot1337/solved
 
 The readers rechecked the gluing lemma with all cases and margins, the residue field and the reduction of good systems, both cases of the induction, the count of layers, the passage between the internal sets and the layers, and the transfer to the real numbers. Three of them also compared the statement and the grid with the paper of Bukh and Nivasch.
 
-This is an internal mathematical review by AI systems. The proof has not been refereed or formalized.
+This is an internal mathematical review by AI systems. The proof has not been refereed. A [Lean formalization](FORMALIZATION.md) was added later.
 
 ## Computation
 
