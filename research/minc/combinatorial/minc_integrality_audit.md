@@ -1,5 +1,7 @@
 # Minc's integrality conjecture: source and transformation audit
 
+**Large line sums.** [Tian Xia, 18 December, Theorem 1.1](https://zenodo.org/records/25396604/files/Minc_Conjecture_24_for_Large_Degrees.pdf#page=1) claims that, for some absolute $`K_0`$ and every $`n\ge k\ge K_0`$, every permanent minimizer among nonnegative integer matrices of order $`n`$ with line sums $`k`$ is a zero–one matrix. The threshold is on the line sum. Even arbitrarily large order need not put a fixed small line sum in this range. The [reported formal proof](https://zenodo.org/records/25396604/files/Minc_Conjecture_24_for_Large_Degrees.pdf#page=2) has not been replayed here.
+
 Research checkpoint, 20 November 2026 (America/Chicago). The full conjecture remains
 unresolved in this investigation. No new order is claimed and no item is
 added to the resolved-conjecture count.

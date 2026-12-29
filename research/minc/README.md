@@ -13,6 +13,8 @@ The assignment table preserves the 24 entries marked open when the November inve
 
 [Sidhartha Mani and Pranjal Mittal, Theorem 1.1](https://hexagonmath.org/pdf/2612.02252v1#page=2) settle the line sum $`k=n-1`$ in Minc’s Conjecture 24. The minimum permanent among nonnegative integer matrices of order $`n`$ is then the derangement number $`D_n`$, attained exactly by $`J-P`$ for a permutation matrix $`P`$. The argument for this line sum does not settle all $`k`$.
 
+**Large line sums.** [Tian Xia, 18 December, Theorem 1.1](https://zenodo.org/records/25396604/files/Minc_Conjecture_24_for_Large_Degrees.pdf#page=1) claims that, for some absolute $`K_0`$ and every $`n\ge k\ge K_0`$, every permanent minimizer among nonnegative integer matrices of order $`n`$ with line sums $`k`$ is a zero–one matrix. The threshold is on the line sum. Even arbitrarily large order need not put a fixed small line sum in this range. The [reported formal proof](https://zenodo.org/records/25396604/files/Minc_Conjecture_24_for_Large_Degrees.pdf#page=2) has not been replayed here.
+
 ## Scope of the original investigation
 
 Only full open entries on [Yair Lavi’s Minc list](https://yair-lavi.com/mincs-list/) are eligible. The source marked 24 entries open at the start of this investigation. A finite-order extension, a conditional implication, a bound, an algorithm that merely enumerates the definition, or a renamed subproblem is not a completed entry. No Lean verification is in scope.

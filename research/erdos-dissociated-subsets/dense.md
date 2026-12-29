@@ -1,5 +1,7 @@
 # An unbounded additive gain for dissociated subsets
 
+**Small sets.** [Alper Ferudun, 15 October, Theorem 1.2](https://zenodo.org/records/23396928/files/EP-963-paper.pdf#page=2) reports a computer-assisted proof that seven positive reals suffice for four dissociated elements, with six insufficient. He also gives the sharp obstruction size thirteen for arbitrary reals. These are exact thresholds for finding four elements. The growth estimate here concerns a subset size tending to infinity.
+
 **Research manuscript, 11 December 2026.** The question is [Erdős 963(ii)](https://www.erdosproblems.com/963), discussed in [issue 1101](https://github.com/1337isnot1337/solved-conjectures/issues/1101). This is a written argument with no independent review or formal verification.
 
 Let $d(A)$ denote the maximum size of a subset of $A$ whose subset sums are all distinct. Equivalently the subset has no nonzero ternary relation, a zero sum with coefficients in $`\{-1,0,1\}`$. Write $f(n)$ for the minimum of $d(A)$ over $n$-element sets of real numbers. All logarithms below are to base two.

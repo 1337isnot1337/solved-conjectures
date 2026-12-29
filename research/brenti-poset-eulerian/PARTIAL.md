@@ -1,5 +1,7 @@
 # Brenti's poset Eulerian log-concavity conjecture: nonnaturally labeled boundary extensions
 
+**Another sufficient condition.** [Kevin Fathi, 8 October](https://zenodo.org/records/23248202/files/brenti_research_note.pdf#page=1) proves log-concavity for every labeling when some chain misses at most three points. He also treats naturally labeled posets of Eulerian degree at most five. The boundary extensions here place restrictions on the labeling of a central part but allow chains missing more than three points.
+
 ## Statement
 
 For a finite poset $P$ and a bijective labeling $\omega$, let $W_{P,\omega}(t)$ count its linear extensions by the number of descents in their label words. A cover $x\lessdot y$ is **strict** if $\omega(x)>\omega(y)$ and **weak** otherwise.
