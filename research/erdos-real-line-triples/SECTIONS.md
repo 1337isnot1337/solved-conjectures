@@ -2,6 +2,8 @@
 
 **Another sufficient condition.** [Yi Yu’s Fubini-ideal criterion](https://zenodo.org/records/24766454/files/ext_erdosproblems_70_erdos_70_sc_ext2.pdf#page=1) allows a sigma-ideal containing the countable sets and imposes a local finite-partition condition on exceptional red tuples. The section argument here works with meagre blue links on a perfect set. Both address special classes of colourings in problem 70.
 
+**A regularity assumption on real triples.** [Yi Yu, Theorem 1](https://zenodo.org/records/24733408/files/ext_erdosproblems_70_omega_one_sc.pdf#page=1) assumes that after fixing any two distinct points the colour as a function of the third has only countably many discontinuities. For each finite $`n\ge3`$ the theorem gives a blue $`n`$-set or a red set of size continuum containing a copy of every countable ordinal in the usual real order. The hypothesis below concerns a meagre set of pairs after fixing just one point.
+
 This gives a different full-parameter positive class for [Erdős #70](https://www.erdosproblems.com/70), not a general solution. It does not require that the colouring itself have the Baire property. It does not even require a hypothesis excluding blue finite cliques.
 
 **Theorem.** Let P⊆ℝ be nonempty and perfect. Suppose for each x∈P outside a fixed meagre exceptional set, the blue link B_x={ (y,z)∈P² : x,y,z are distinct and {x,y,z} is blue } is meagre in P². Then there is a red-homogeneous set X⊆P meeting every nonempty relatively open subset of P in ℵ₁ points. Thus X contains every countable linear order.
