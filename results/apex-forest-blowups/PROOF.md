@@ -10,7 +10,7 @@ For a proper minor-closed class $`\mathcal G`$ let $`f(\mathcal G)`$ be the leas
 
 **Corollary.** $`f(\mathcal G)\le2`$ for every proper minor-closed class $`\mathcal G`$, and $`f(\mathcal G)=2`$ if and only if $`\mathcal G`$ has unbounded treewidth.
 
-The corollary follows because $`f(\mathcal G)\le1`$ if and only if $`\mathcal G`$ has bounded treewidth, by [Proposition 1 of the same paper](https://arxiv.org/pdf/2212.08739#page=4). The corollary also answers [Question 6.2 of a December 2026 paper](https://arxiv.org/pdf/2612.21399#page=15), which asks for $`f\le2`$ for graphs without a $`K_t`$ minor.
+The corollary follows because $`f(\mathcal G)\le1`$ if and only if $`\mathcal G`$ has bounded treewidth, by [Proposition 1 of the same paper](https://arxiv.org/pdf/2212.08739#page=4). The corollary also answers [Question 6.2 of Lan, Liu and Wu](https://arxiv.org/pdf/2612.21399#page=15), which asks for $`f\le2`$ for graphs without a $`K_t`$ minor.
 
 A *tree-partition* of a graph is a partition of its vertices into sets, called bags, that are indexed by the nodes of a tree, such that the ends of each edge are in the same bag or in bags of adjacent nodes. Its *width* is the size of a largest bag. Theorem 1 is equivalent to the following statement. The set $`X`$ goes to the apex of $`H`$.
 

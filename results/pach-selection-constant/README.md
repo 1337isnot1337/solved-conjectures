@@ -9,6 +9,8 @@ Two estimates were known.
 - Roman Karasev, Jan Kynčl, Pavel Paták, Zuzana Patáková and Martin Tancer [proved](https://arxiv.org/pdf/1403.8147#page=2) that $`c_d^{\sup}\le e^{-(1/2-o(1))d\ln d}`$.
 - Jacob Fox, János Pach and Andrew Suk [proved](https://arxiv.org/pdf/1502.01730#page=5) that $`c_d^{\sup}\ge2^{-O(d^2\log d)}`$.
 
+[Jonathan Tidor and Hung-Hsun Hans Yu, Corollary 1.5](https://arxiv.org/pdf/2407.20221#page=4) make the product bound for dense semialgebraic hypergraphs explicit in the total degree. The bounds for the first $`k-1`$ parts allow constants depending on dimension and uniformity. The last part has an absolute constant. Pach’s question needs quantitative dependence on the dimension for every colour at once.
+
 **The upper estimate has the right order.** With $`D=d+1`$, for every $`d\ge1`$,
 
 ```math

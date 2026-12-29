@@ -129,4 +129,4 @@ Along a subsequence with $`m/B\to c>0`$, pass to a further subsequence with $`M/
 
 Thus $`x\le c/(c+1)`$, including when $x=0$. It follows that $`c^2-c-1\le0`$. This proves the asserted coefficient. $\square$
 
-The proof is written and author-checked. No numerical search, independent review or Lean verification is used. The [full problem](https://github.com/1337isnot1337/solved-conjectures/issues/1401) remains open here.
+The proof is written and author-checked. No numerical search, independent review or Lean verification is used. The [full problem](https://github.com/1337isnot1337/solved-conjectures/issues/1401) has a negative answer according to [the counterexamples reported by Chalmers and Ziegler](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kusner-l1/README.md).

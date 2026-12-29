@@ -7,7 +7,7 @@ asks for unimodality of the Coxeter length counts **in the parity of the
 class**, for each involution class in types A and B. This note treats the
 type B question. A history and bounded prior-resolution search are in
 [#1641](https://github.com/1337isnot1337/solved-conjectures/issues/1641).
-The type A case follows from the [proposed proof for Kurşungöz's Conjecture 4](https://github.com/1337isnot1337/solved-conjectures/blob/cf249ff037cedc786a45d7a0e90f3eb0ade44dc9/research/kursungoz-generalized-q-bessel/PROOF.md).
+The type A case follows from the [proposed proof for Kurşungöz's Conjecture 4](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kursungoz-generalized-q-bessel/PROOF.md).
 As explained on [pp. 6–7](https://eprints.bbk.ac.uk/id/eprint/49281/1/1-s2.0-S0022404922001864-main.pdf#page=7),
 the two entries on a transposition have equal signs. Both choices give
 a **positive** signed cycle, so the choices belong to the same class.
@@ -54,7 +54,7 @@ Two boundary reductions are useful.
   [Sylvester's theorem](https://math.ucla.edu/~pak/papers/StrictCR.pdf#page=1).
 * For $`b=0`$, use $`[2n-2]=(1+q)[n-1]_{q^2}`$ in (1) to obtain
   $`P_{m,a,0}=(1+q)^m C_{2^m1^a}(q^2)`$, with $`C`$ as in equation (1)
-  of the [type A argument](https://github.com/1337isnot1337/solved-conjectures/blob/cf249ff037cedc786a45d7a0e90f3eb0ade44dc9/research/kursungoz-generalized-q-bessel/PROOF.md).
+  of the [type A argument](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kursungoz-generalized-q-bessel/PROOF.md).
   For $`m\ge1`$ the first factor $`1+q`$ repeats each entry of the
   unimodal profile twice. Each subsequent multiplication preserves
   unimodality, since the new first differences are $`c_i-c_{i-2}`$ for

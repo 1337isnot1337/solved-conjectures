@@ -42,7 +42,7 @@ Archive paths and issue titles can miss a result stored under another name. The 
 
 ## Decision and claim boundary
 
-No earlier full resolution of the explicit v2 Conjecture 1 was found in the sources and searches above. The package is admitted as a complete proposed disproof, subject to correction if earlier work is identified.
+The initial searches above missed the construction of Jin, Li, Hara and Chen. As the opening correction explains, their construction already implies a disproof of v2 Conjecture 1. This entry is now unranked.
 
 The mathematical conclusion is the failure of the proposed sparse optimality assertion. No separate universal claim about implementable communication codes or stabilization is counted. The rational example and its continuous family form one resolution, not multiple parameter-case results.
 

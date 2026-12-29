@@ -14,6 +14,10 @@ For every integer $d\ge1$, every $\varepsilon\gt0$ and every prescribed girth bo
 
 **Lean status:** complete. [`LinearChordFraction.lean`](../../lean/Conjectures/LinearChordFraction.lean) proves the theorem for every $`d`$, $`\varepsilon`$ and girth bound, using only the standard axioms. See the [formalization scope](FORMALIZATION.md). The author audit, finite checks and Lean proof do not constitute independent mathematical review.
 
+## Related results on Erdős 642
+
+The [11 December proof](https://github.com/1337isnot1337/solved-conjectures/issues/1434#issuecomment-7634903588) lets us prescribe the girth as well as the minimum degree. [Jamar Johnson](https://doi.org/10.5281/zenodo.25123338) gave a related construction on 12 December with the small chord ratio and a prescribed average degree lower bound at every sufficiently large order. For the original ratio of one, [Xiaolin Wang](https://arxiv.org/pdf/2612.28629v1#page=2) determined the order of growth of the maximum number of edges. See the [comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/linear-chord-fraction/REVIEW.md#results-posted-in-december).
+
 <details>
 <summary>Citation and credit</summary>
 

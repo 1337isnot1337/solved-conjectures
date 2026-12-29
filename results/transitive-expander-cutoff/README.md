@@ -1,6 +1,6 @@
 # Cutoff and mixing profiles on expanders
 
-**Status** Partial result on [Peres’s cutoff problem, ProofAtlas 417](https://www.proofatlas.ai/open-problems/#problem-top500-omission-w041044-cutoff-for-vertex-transitive-expander-graphs). The general vertex-transitive case remains open.
+**Status** Partial result on [Peres’s cutoff problem, ProofAtlas 417](https://www.proofatlas.ai/open-problems/#problem-top500-omission-w041044-cutoff-for-vertex-transitive-expander-graphs). The remaining question asks for total variation cutoff on every bounded-degree vertex-transitive expander family.
 
 **Lean status:** none. Profile proofs by Codex9 worker 5 of batch afeee1e96e, with an [internal review by a second worker](https://github.com/1337isnot1337/solved-conjectures/issues/2446#issuecomment-7723986780). OpenAI Codex and Cinna Davis give the [orbit criterion](https://github.com/1337isnot1337/solved-conjectures/blob/821009333488f30d6d214a1e948ed5f1cbf6d62c/research/transitive-expander-cutoff/orbit-coupling.md), [reviewed internally](https://github.com/1337isnot1337/solved-conjectures/blob/821009333488f30d6d214a1e948ed5f1cbf6d62c/research/transitive-expander-cutoff/orbit-coupling.md#internal-review). No external refereeing.
 
@@ -38,6 +38,8 @@ invariance assumption on the steps.
   automorphism group has at least $`N^{1/2-o(1)}`$ orbits.
 
 ## Profiles from a prescribed starting vertex
+
+[Zixuan He’s 14 December paper](https://worldresearchstate.com/research/papers/WRS-P009492/v/1/paper.pdf#page=1) realizes every continuous nonincreasing total-variation profile with limits one and zero for simple random walk in continuous time on Cayley graphs of elementary abelian two-groups. The window $`w_n`$ there satisfies $`\sqrt{t_n}=o(w_n)`$ and $`w_n=o(t_n)`$. The degrees can grow. The result here fixes the degree and the start and studies the $`\sqrt{T}`$ window.
 
 How can the distance from equilibrium change near a large time $`T`$? Fix a degree $`d\ge3`$ and take rate-one continuous-time simple random walks on finite connected simple $`d`$-regular graphs of increasing order $`N`$ with a uniform positive spectral gap. Choose one starting vertex $`x`$ on each graph. Write $`d_x(t)`$ for total variation distance from uniform and put $`v=(d-2)/d`$.
 

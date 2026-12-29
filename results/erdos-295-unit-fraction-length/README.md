@@ -16,6 +16,8 @@ The proof compares the sums left after removing denominators above $`N^2`$ at tw
 
 [Theorems and proof](short-intervals.md) · [Sources, scope and checks](short-intervals-audit.md) · [Finite verifier](check_short_intervals.py)
 
+**Finite certificates.** [Kyunghan Bae, October 2026](https://zenodo.org/records/23305279/files/erdos295-extension.pdf#page=1) gives $`k(18)\le34`$, $`k(19)\le36`$, $`k(20)\le38`$ and $`k(21)\le39`$. These are upper bounds for individual inputs. The estimate above counts inputs where very short expansions are possible.
+
 ## Subsequent work
 
 [Juan Soriano and OpenAI Codex](https://github.com/juankysoriano/erdos-295-crossing/tree/669c60fac9e1e7bfc6d9dd7a38411740debeae72) report on 20 December that $`k(N)\ge h(N)+2`$ for all sufficiently large starts. On 28 December [Juan Camilo Osorio Oviedo](https://github.com/osvo/erdos-295-short-intervals/tree/e7222b154cbd2b926a631e399b54f642ed797d36) extended the separation argument to a third length, reporting $`O(X^{3/7})`$ starts with $`k(N)\le h(N)+2`$ up to $`X`$. The two claims concern different cutoffs. Neither gives divergence of the excess.

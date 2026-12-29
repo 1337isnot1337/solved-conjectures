@@ -1,6 +1,6 @@
 # Mixed-shore and fractional endpoint transfers: scope and audit
 
-The target is the unrestricted [Chvátal toughness conjecture](https://doi.org/10.1016/0012-365X(73)90138-6), #468 in [ProofAtlas v36](https://www.proofatlas.ai/open-problems/#problem-chvatal-s-toughness-conjecture-for-hamiltonicity), still open. The result folder remains unranked and no result count changes.
+The target is the unrestricted [Chvátal toughness conjecture](https://doi.org/10.1016/0012-365X(73)90138-6), #468 in [ProofAtlas v36](https://www.proofatlas.ai/open-problems/#problem-chvatal-s-toughness-conjecture-for-hamiltonicity). [Chen, Folz and Shan](https://arxiv.org/abs/2612.22466v3) report a proof of Chvátal’s toughness conjecture for general graphs. The result folder remains unranked and no result count changes.
 
 - [Mixed-shore theorem](MIXED-CLIQUE-SEPARATOR-SHORES.md): integral Hamiltonicity at toughness two with a clique separator, complete shore interfaces and chordal or induced-2K2-free shores. Integral Hamilton-connectedness at toughness strictly greater than two in the same class, with specified endpoint cases at equality. Distinct shore types may be mixed. There is no claim that arbitrary tough graphs have such a separator.
 - [Fractional endpoint theorem](FRACTIONAL-PRESCRIBED-PATHS.md): arbitrary 2-tough graphs admit a fractional spanning path at any two prescribed ends. Additional short prescribed paths or prefixes may have weight one under the stated toughness and deletion budgets. This is a cut-LP certificate, not an integral spanning path.

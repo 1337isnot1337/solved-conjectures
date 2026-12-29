@@ -8,6 +8,8 @@ n\ge 1224,
 
 with equality requiring $`g=95`$. Combining this with [Reimbayev’s order-six count](https://arxiv.org/pdf/2508.03377v2#page=6) ($`209{,}286+n`$ induced hexagons) and the opposite-side square identity $`4158=n+3P`$ gives **at least 210,510 induced hexagons and at most 978 triangular prisms**. Existence and attainability remain open; there is no Lean verification.
 
+**Subsequent work.** [Hohyeon Song’s 21 December preprint](https://zenodo.org/records/25487004/files/paper.pdf#page=1) reports a stronger bound of 1,245 for the number of unordered pairs of disjoint triangles joined by exactly two edges. It cites the 1,224 bound above and describes a computer-assisted argument through 1,242 and exclusion of equality. This is a necessary condition on a putative graph. We have not checked all reductions or replayed the certificates.
+
 ## Prior bounds improved
 
 - **1,188 bound (`210,474` induced hexagons):** Cinna Davis, [`1337isnot1337/conway-99`](https://github.com/1337isnot1337/conway-99/blob/483b97d5f3799a25b64244ab7a628b11eacfd485/research/grids-and-triangles/grid_intersections.md#strengthening-the-count-to-1188), `research/grids-and-triangles/grid_intersections.md` (commit `483b97d5f3799a25b64244ab7a628b11eacfd485`), section `## Strengthening the count to 1,188` (line 63): proves $`m_p\ge 4e_p-24`$, giving $`n\ge 2079-9g\ge 1188`$ for $`g\le 99`$ and $`n\ge 36g-2376\ge 1224`$ for $`g\ge 100`$.

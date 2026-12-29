@@ -10,6 +10,8 @@ In fact $`0.5969`$ can be replaced by any fixed $`\theta\lt 1/\alpha=0.596968\ld
 
 **Scope.** This is partial progress on [Erdős 84](https://www.erdosproblems.com/84). For even $`n\ge4`$ take a path labelled $`1,\ldots,n`$ and connect $`1`$ to any subset of the vertices $`n/2+1,\ldots,n`$. The cycle lengths above $`n/2`$ recover the subset. A cycle using two added edges has length at most $`n/2+1`$, with equality possible only when $`n/2+1`$ itself was chosen. Thus there are at least $`2^{n/2}`$ distinct cycle sets. [Erdős and Faudree](https://doi.org/10.1016/S0012-365X(96)00044-1) asked whether $`f(n)/2^{n/2}`$ tends to infinity. That question remains open. The upper bound here applies to arbitrary graphs, including those outside the [previously analyzed families](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/botsford-cycle-spectra/README.md).
 
+**Finite count.** [Zachary Roth’s September archive](https://zenodo.org/records/22308104) reports $`f(11)=247`$ and supplies witnesses for all 247 sets. The two classifiers share the graph generator. The asymptotic estimate here does not use that enumeration.
+
 ## Why isolated lengths matter
 
 Think of a long cycle as a rim. If a few additional edges already force many cycle lengths, we can describe those edges and save one bit for each length they force. The previous argument encoded the full graph when this test failed. For the stronger bound it is enough to retain a much smaller graph that detects some of the cycle lengths.

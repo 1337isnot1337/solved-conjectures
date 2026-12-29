@@ -10,7 +10,7 @@ The conjecture is recent and appeared as a note on Zenodo. We found no earlier w
 
 ## How the proof was found
 
-Google Gemini found the first counterexample, a connected graph of maximum degree 3 with 176 vertices, $`i=44`$ and $`s=67`$ against a bound of 66. Claude checked that argument, then found the smaller graphs in the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/achour-saturation/PROOF.md), which work for every maximum degree from three. The published proof does not use the first example.
+Google Gemini found the team’s initial counterexample, a connected graph of maximum degree 3 with 176 vertices, $`i=44`$ and $`s=67`$ against a bound of 66. Claude checked that argument, then found the smaller graphs in the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/achour-saturation/PROOF.md), which work for every maximum degree from three. The published proof uses only the smaller graphs.
 
 ## Proof review
 

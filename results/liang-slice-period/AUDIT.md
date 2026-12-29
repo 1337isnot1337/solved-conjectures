@@ -22,7 +22,7 @@ c++ -std=c++17 -O2 -Wall -Wextra check_independent.cpp -o /tmp/check-03102
 /tmp/check-03102
 ```
 
-The independent implementation uses labeled positions and a bottom-up total-counter order, with no sorted lookup or periodic folding. It computes 390,963 positions, checks 121,801 bulk outcomes against the explicit formula, checks 351 horizontal translations, and sees 342 violations of period five at gap two (including both label orders). This is a second implementation check of the formulas, not the reason the witness extends indefinitely. No Lean or external peer review is claimed.
+The independent implementation uses labeled positions and a bottom-up total-counter order, with no sorted lookup or periodic folding. It computes 390,963 positions, checks 121,801 bulk outcomes against the explicit formula, checks 351 horizontal translations, and sees 342 violations of period five at gap two (including both label orders). This is a second implementation check of the formulas, not the reason the witness extends indefinitely. This audit concerned the written proof. There is no external referee report. [Lean now covers the slice theorem](README.md). The all-three-heap supplement remains a written argument.
 
 ## All three-heap slices
 

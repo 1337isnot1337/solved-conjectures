@@ -38,7 +38,7 @@ For the integral, [two earlier neighbours suffice](BINARY.md) when their directi
 
 ## Scope and checks
 
-The growth of the integral exponent as a function of $n$ is still unknown. These results leave the classical gap between upper and lower growth bounds open. We make no claim that the formulas settle the intended estimation problem.
+The growth of the integral exponent as a function of $n$ is still unknown. The [OpenAI counterexample explained by Alon and coauthors](https://arxiv.org/abs/2605.20695) disproves the prediction $`F(n)=n^{1+o(1)}`$ in [Erdős 90](https://www.erdosproblems.com/90). The [upper and lower bounds](SOURCES.md#which-results-are-close) still leave a gap in the growth exponent. Our formulas do not close it.
 
 OpenAI Codex developed the arguments. A separate Codex session reviewed the proofs. There is no external referee report. The [source and review record](SOURCES.md) explains the scope of the search and the [moment checks](verify_moments.py), [geometric checks](verify_jacobian.py), [anchor checks](verify_anchors.py), [ternary overlap checks](verify_trees.py) and [binary overlap checks](verify_binary.py) on small examples.
 

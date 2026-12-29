@@ -44,7 +44,7 @@ theorem exists_counterexample :
 | Zeng's theorem | `not_safe_zeng` |
 | Lemma 2 for gates that learn a finite amount from each child fibre | `exists_isFixedPoint_of_finiteInformation` |
 | Converse of Conjecture B | `Safe.stronglyKernelPerfect_of_isSubdivision` |
-| Safety passes to subdigraphs and subdivisions (Beringer, Propositions 2.7.3 and 2.8.9) | `Safe.toDigraph`, `IsSubdivision.safe_iff`, `not_safe_of_isSubdivision` |
+| Safety under subdigraphs and subdivisions, and danger from a kernelless subdivision (Beringer, Proposition 2.6.4, Corollary 2.7.4 and Proposition 2.8.9) | `Safe.toDigraph`, `IsSubdivision.safe_iff`, `not_safe_of_isSubdivision` |
 
 Three points differ from the text.
 

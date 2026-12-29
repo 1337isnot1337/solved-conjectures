@@ -15,6 +15,8 @@ This graph is connected and contains **exactly one cycle**, which is odd. Every 
 
 [Cambie, Decadt, Dong, Hu and Tang](https://arxiv.org/abs/2603.07088v1) ask for much more. At every even $`n\ge6`$ must the cycle have length exactly $`n-3`$ with three pendant edges? Must there be reflection symmetry, and also threefold rotational symmetry when $`6\mid n`$? Version 1 phrases the conjecture for even orders without an explicit exception. Its $`n-3`$ cycle description requires $`n\ge6`$. The four-point case falls outside that description. [Hu's eventual theorem](https://github.com/Rogerhu12/Erdos1045/blob/278303faeaad3d74b9e6eac8a82e2fe51e390a28/paper/Erdos1045.pdf) gives the stronger conclusions for sufficiently large even orders. On 28 December [Brian Yu](https://hexagonmath.org/pdf/2612.09875v2#page=1) reported a classification for all orders, including the cycle of length $`n-3`$ with three leaves for all even $`n\ge6`$. His [account of the argument](https://hexagonmath.org/pdf/2612.09875v2#page=3) credits the structural result here and Hu’s eventual classification. We have not independently checked the new claim.
 
+[Yu’s Theorem 5](https://hexagonmath.org/pdf/2612.09875v2#page=7) also extends the structural result here. For every $`n\ge3`$ it gives exactly $`n`$ diameter pairs and strictly positive multipliers at every local maximum with nonzero product. The graph consists of one odd cycle with every other vertex attached directly to the cycle. Yu credits the graph argument and the two-motion test here.
+
 ## Proof
 
 1. [Diameter graph and multipliers](graph.md). The graph is either a tree or has one odd cycle. Bridge multipliers are positive.
@@ -22,6 +24,8 @@ This graph is connected and contains **exactly one cycle**, which is odd. Every 
 3. [Fourier comparison](fourier.md). Align the sites with a regular polygon, then move the origin until the squared radii have zero first harmonic in polygon order. From 1,600 points onward a polynomial in the angles contradicts the strict inequality.
 
 The last step uses [Puniru's chord-layer entropy estimate, version 1](https://github.com/Puniru01/erdos-1045-note/blob/52b7221ac5943e292fd88cf5100aac5f829e3bb0/Note.tex#L90-L121), including its computer-assisted bounds. The [external result on odd orders](https://github.com/Puniru01/erdos-1045-note/blob/52b7221ac5943e292fd88cf5100aac5f829e3bb0/Note.tex#L122-L145) is credited separately.
+
+[Yuxuan Zhou’s paper](https://aixiv.online/pdf/2612.04400#page=1) gives the perimeter and chord-layer entropy inequalities. On [page 26](https://aixiv.online/pdf/2612.04400#page=26) Zhou describes the same results and certificates in the 12 December release.
 
 ## Verification
 

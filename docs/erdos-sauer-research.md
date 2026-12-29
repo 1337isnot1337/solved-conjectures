@@ -8,6 +8,15 @@ The conjecture is $D(G)\le\mathop{\mathrm{ex}}\nolimits_r(n,K)$ for every $r\ge2
 
 Searches by author, title, problem number and the packing and covering formulations found no proof of the exact unrestricted statement. The July 2026 working report proves a range near $n=r$ by complementing edges and identifies a connection to the Aharoni–Zerbib conjecture. Pikhurko and Sousa establish an asymptotic decomposition theorem for ordinary graphs with a fixed piece graph. The argument below obtains a hypergraph bound with a strict saving proportional to the clique packing number before the approximation error. [Problem 719 working report](https://www.erdosproblemaday.com/report/719) · [Pikhurko–Sousa](https://opikhurko.warwick.ac.uk/E/PikhurkoSousa07jctb.pdf) · [Parker on generalized Tuza](https://doi.org/10.37236/13355)
 
+## Subsequent results on the exact bound
+
+Javi Lopez removed the multiplicity restriction in two ranges.
+
+- **All orders in high rank.** The [Lean theorem of 17 December 2026](https://github.com/Javilop/erdos-719-large-rank/blob/126dbd6f2eb681180f7837d8fc80ca2bd547385a/formal/Explicit.lean#L49-L56) assumes $`r+1\ge 2^{1024}`$. [Erdős Problem a Day](https://erdosproblemaday.com/day/719-erdos-sauer-every-order-large-rank-lean-rebuilt) reports a rebuild and comparison with the formal statement. The [written Corollary 2](https://github.com/Javilop/erdos-719/blob/69bb43f8622b1102a768cbc9881cd54a67a9cbc0/supplements/marked-pairs/paper.pdf) brings this down to $`r\ge16\,383`$. The Lean theorem linked here has the larger threshold.
+- **Rank three.** [Persistence of active points, Theorem 1](https://github.com/Javilop/erdos-719-active-points/blob/85f60db9339614b4ae4e3e0ee00d597688df08da/paper.pdf) proves the bound on 27 vertices. Together with the cases cited there, this covers $`n\le27`$.
+
+The written papers credit the [link reduction](https://github.com/1337isnot1337/solved-conjectures/blob/a2e82bf3b8651c8f4e4e7252f50cbedd465f929d/research/erdos-719-clique-decomposition/LINK-REDUCTION.md) from this project. [Lopez’s discussion of the high-rank proof](https://github.com/Javilop/erdos-719/blob/69bb43f8622b1102a768cbc9881cd54a67a9cbc0/supplements/marked-pairs/paper.pdf) also credits Yu and this project for the observation about private rows. The results below still apply at smaller ranks under multiplicity restrictions. The general problem remains open.
+
 ## Exact results at bounded multiplicity
 
 The [multiplicity supplement](research-results/erdos-sauer-multiplicity/MULTIPLICITY.md) proves the exact decomposition bound for any $`r\ge3`$ when each edge belongs to at most three simplices. For any fixed $`0<c\lt1/2`$ and all sufficiently large $`r`$, it allows up to $`c\,r\log r`$ simplices through each edge. It includes a finite test, a direct linear range and a sufficient condition on a maximum packing without a multiplicity restriction. In the supplement the letter $`D`$ denotes a multiplicity bound, separate from the decomposition number $`D(G)`$ on this page.

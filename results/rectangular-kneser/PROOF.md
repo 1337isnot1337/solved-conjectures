@@ -1,6 +1,6 @@
 # A two-dimensional obstruction to Kneser’s inverse theorem
 
-We answer [Question 16.4 of Ackelsberg and Richter, pp. 112–113](https://arxiv.org/pdf/2604.12864v1#page=112) in the negative. The obstruction occupies positive proportions of large squares, well inside the quadrant.
+[Open Math’s 27 November Lean source](https://github.com/kolinhuang0427/open-math-results/blob/5697c5af6a422ea6ded896ee2808414308178443/lean/OpenMath/Ackelsberg260412864Ques164.lean#L621-L643) already refutes [Question 16.4 of Ackelsberg and Richter, pp. 112–113](https://arxiv.org/pdf/2604.12864v1#page=112), which allows finitely many exceptions. Here the obstruction occupies positive proportions of large squares, well inside the quadrant. It survives the removal of any set of upper rectangular density zero.
 
 For a set $`E\subseteq\mathbb N^2`$ put
 

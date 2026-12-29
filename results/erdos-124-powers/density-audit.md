@@ -38,6 +38,8 @@ powers. Results with exponent zero and [Melfi's infinite families](https://arxiv
 have different quantifiers. Bounds on gaps alone and cancellation at
 each individual nonzero frequency do not imply the theorem.
 
+**A subcritical pair.** [Hasler and Melfi, pp. 141–142](https://doi.org/10.2140/cnt.2024.13.141) give $`P_{\{3,4\}}(x)\gg x^{0.97777}`$ for sums of distinct positive powers of three and four. See the [paper, Section 3](https://libra.unine.ch/server/api/core/bitstreams/66082c0f-9f01-4e86-a176-1bebb27e3a83/content#page=2). Those two bases have reciprocal sum $`1/2+1/3=5/6`$, outside the density-one hypothesis here. Adjoining base seven raises the sum to one.
+
 ## Proof checks
 
 * The density lemma applies to entire prefix intervals, including

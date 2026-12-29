@@ -1,6 +1,6 @@
 # Novelty and prior-art audit (17 November 2026)
 
-This file records **what the sources establish**, not a claim of exhaustive publication priority. No prior explicit **non-spider** positive-coefficient example was located in the searches below. Independent expert review could identify earlier implicit examples.
+The initial search on 17 November missed an earlier non-spider witness to the sign question. The correction below separates that question from the partition count and the number of leaf neighbors.
 
 ## Correction to the sign priority, 28 November 2026
 
@@ -11,6 +11,8 @@ Use the three-color specialization from the [31-vertex proof](PROOF.md#exact-ele
 The unique degree-four vertex of $G_{10}$ has two leaf neighbors and $G_{10}$ has only one partition into a triple and pairs. The 31-vertex tree in this repository gives a separate non-caterpillar witness with eight such partitions and a unique degree-four vertex adjacent to just one leaf. [The distinct 31-vertex witness](README.md).
 
 ## Li's precise questions (2026)
+
+[Foster Tom, Theorem 1.5](https://arxiv.org/pdf/2409.12934v2#page=2) gives a sharp lower bound here. If deleting a cut vertex leaves four components of size at least two, some connected partition type is missing. In a tree with all types, every degree-four vertex must therefore have a leaf neighbor. The unique degree-four vertex of the 31-vertex tree has exactly one. This attains the bound and answers the first part of Li’s Problem 4.6. This example realizes every partition type even though no degree-four vertex has two leaf neighbors.
 
 Ethan Y. H. Li, [*A quantitative way to e-positivity of trees*](https://arxiv.org/abs/2503.09484), version 2 dated 10 February 2026, Section 4 (printed p. 16):
 

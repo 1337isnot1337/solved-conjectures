@@ -74,4 +74,4 @@ Global GitHub code searches were rate-limited repeatedly. One successful search 
 
 ## Priority assessment
 
-The exact assertion remains expressly open in a primary source submitted eleven days before this audit. The checked prior literature, repository history, matching issues, and available archive indexes revealed no earlier resolution. The proposed result therefore passes the searches completed so far, subject to the stated limitations and any later-discovered prior work. Mathematical correctness is reviewed separately from this priority assessment.
+The primary source submitted eleven days before the original audit listed the assertion as open. The [updated overview](README.md) links See Hai Ong’s proof and distinguishes He’s result for Form C. The checked prior literature, repository history, matching issues, and available archive indexes revealed no earlier resolution. The proposed result therefore passes the searches completed so far, subject to the stated limitations and any later-discovered prior work. Mathematical correctness is reviewed separately from this priority assessment.

@@ -4,6 +4,14 @@
 
 **The general conjecture remains open.** Start with any of the Goddyn–Wong simultaneous accelerations of the consecutive speeds $1,\ldots,p-1$, with $p\ge3$. Adjoin any two positive integer speeds. There is a time between $1/(p+2)$ and $1/p$ at which all the speeds are at least $1/(p+2)$ from the nearest integer after multiplication by that time. The two added speeds can be arbitrarily large. A three-speed example shows the limit of this prescribed-interval method. [Proof](PROOF.md) · [Goddyn and Wong, Theorems 2.3 and 3.1](https://www.sfu.ca/~goddyn/Papers/063tight_lonely_runner.pdf)
 
+**Related extensions.** [Jaan Olev, 28 December 2026](https://zenodo.org/records/25719776/files/Olev_2026_LRC_General_AP_Plus_Two.pdf#page=1) treats $`n\ge11`$ distinct speeds consisting of a positive arithmetic progression of length $`n-2`$ and two arbitrary extra speeds. This includes the unaccelerated consecutive base for those sizes. The result here allows simultaneous accelerations and specifies an interval for the witnessing time.
+
+[Alejandro Alvarez’s 13 December registration](https://data.palomar-registry.org/entries/PALOMAR-2026-12-13-000014-v1.json) concerns replacements at a fixed size. His [Lean classification](https://github.com/Gusanidas/lonely-runner-classification/blob/05bdb432f9f07084948ce632e833b5ee309d1049/Reduction/Bridge.lean#L177-L183) characterizes tightness by the Goddyn–Wong condition after $`r`$ replacements in $`\{1,\ldots,N-1\}`$ with $`256r\le N`$. The two insertions here increase the size.
+
+Alvarez’s [version 2 candidate](https://github.com/Gusanidas/lonely-runner-classification/blob/b77cb0f06523976f3d42c71545c3163dce3c2b1d/README.md#L3-L15) allows $`29r\le N`$ at fixed size. The [exported Lean theorem](https://github.com/Gusanidas/lonely-runner-classification/blob/b77cb0f06523976f3d42c71545c3163dce3c2b1d/Solution.lean#L8-L13) has this larger range. We read the declaration and did not rebuild it.
+
+[Luca Pezzullo](https://hexagonmath.org/pdf/2612.11205v1#page=1) treats $r$ replacements in the dilated progression $`D\{1,\ldots,N-1\}`$ for $`700r\le N`$. The two-insertion theorem here allows an accelerated initial set, gives a prescribed interval in the undilated case and includes small sizes.
+
 Run `python3 two_additions.py`. The verifier exhausts the finite cases left by the analytic bound using rational endpoints. It also checks the three-speed obstruction. No priority is claimed.
 
 ## Lean verification

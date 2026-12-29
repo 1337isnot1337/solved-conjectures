@@ -14,7 +14,7 @@ These problems arose while studying how to remove the last conflicting edge in [
 
 ## Independent written reviews
 
-OpenAI Codex derived the classifications, constructed the examples and wrote the proofs. Separate Codex sessions checked the following drafts on 27 December 2026. Each digest is SHA-256 of a draft before conversion of the math delimiters and editorial changes. There was no reported mathematical objection to these versions. The reviews concern the mathematics, without a formal proof or a determination of priority.
+OpenAI Codex derived the classifications, constructed the examples and wrote the proofs. Separate Codex sessions checked the following drafts on 27 December 2026. Each digest is SHA-256 of a draft before conversion of the math delimiters and editorial changes. There was no reported mathematical objection to these versions. These reviews addressed the written proofs and left priority undetermined. Farzan Ahmed Hossain later [formalized the results in Lean](FORMALIZATION.md).
 
 * **General degree-sum equality.** Two independent readers checked draft `f596f67f2eb9cbda45972d3d5450d7ff4b4307b30119ba5f28d887f475365c28` against Theorem 5 and Question 6, assuming the forest lemma. They checked the support reduction, the use of all components in the Tutte–Berge count, exchanges when a position initially belongs to the neighbors’ images, invariance under permutations, the degree-two exception to the disjointness argument and the final reversal.
 * **Forest lemma.** A separate read of draft `b2c59d6d0a88d9f265bc5099669d93cb2ee8b4d7827f8afd89a5834e8547ef09` covered both ranges of the number of nonleaves, the bipartite double cover, the displaced labels, isolated edges, residual cliques and restoration after edge deletion.

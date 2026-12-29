@@ -1,6 +1,6 @@
 # Bermond–Thomassen: the exact degree–order threshold for digons
 
-**Status: exact theorem for the all-digon restriction only.** It is not the degree-only Bermond–Thomassen conjecture, which allows longer directed cycles and remains open. Direct written self-audit; no independent review, formalization, or priority claim.
+**Status: exact theorem for the all-digon restriction only.** It is not the degree-only Bermond–Thomassen conjecture, which allows longer directed cycles and remains open. The written proof has an author check only. A separate [research module](https://github.com/1337isnot1337/solved-conjectures/blob/208d0bf9d53a0646fe021e3204fcd2ee4e784e59/research/bermond-thomassen-digons/ExtremalDigons.lean) gives both directions of the degree–order threshold for digons. See the [scope and verification procedure](https://github.com/1337isnot1337/solved-conjectures/blob/208d0bf9d53a0646fe021e3204fcd2ee4e784e59/research/bermond-thomassen-digons/ENDPOINTS.md). No priority claim.
 
 Let $`n\ge2k\ge2`$ and $`0\le d\le n-1`$ be integers. All digraphs here are finite, simple and loopless, and opposite arcs are allowed. Put $`p_0=2k-1`$, $`R=n-p_0`$ and $`h=d-p_0`$. Every $`n`$-vertex digraph with minimum out-degree at least $`d`$ has $`k`$ vertex-disjoint directed two-cycles if and only if
 ```math

@@ -1,8 +1,10 @@
 # Gyárfás–Lehel tree packing conjecture: nested labels
 
-**Status:** Partial result on an open problem.
+**Partial result on [Erdős 743](https://www.erdosproblems.com/743).** Can a complete graph on $`n`$ vertices be decomposed into any prescribed trees of orders $`2,\ldots,n`$?
 
 **Lean status:** none. Direct written self-audit only; no independent review or priority claim.
+
+**Finite checks.** [Paweł Kwaczyński’s September archive](https://zenodo.org/records/22658988) reports exhaustive verification through $`n=12`$. [Ahmet Koç’s 28 December archive](https://zenodo.org/records/25725914) supplies placements and a checker through $`n=15`$. The structural results below concern families of unbounded order. We have not replayed those enumerations.
 
 Parity constraints exactly recognize translated nested labelings, and give a packing for a largest broom with all smaller trees paths. A packable infinite family rules out the method even when either caterpillar spine direction is allowed. The unrestricted conjecture remains open.
 

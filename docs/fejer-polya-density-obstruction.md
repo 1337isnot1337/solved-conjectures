@@ -1,6 +1,8 @@
 # An obstruction to a stronger coefficient-density lemma
 
-Research status: independently derived here; historical novelty not established. This does NOT solve the Fejér–Pólya conjecture. It refutes a tempting stronger lemma for that problem.
+**Later proof of Erdős 517.** [Liam Price and Jordan Rippon](https://github.com/Leeham06972452/erdos-517/blob/0f85f4c7a2e4fd0d85021a32701c092fc392c7ad/proof.tex#L79-L108) prove that a transcendental entire function whose nonzero Taylor exponents have natural density zero takes every complex value infinitely often. Their [disclosure](https://github.com/Leeham06972452/erdos-517/blob/0f85f4c7a2e4fd0d85021a32701c092fc392c7ad/proof.tex#L1015-L1018) credits GPT-6.2 Astra for the argument and the Lean formalization. Plasma AI reports a [22 December replay](https://github.com/plasma-ai/erdos/blob/14395a4a7365b2a9884b34bd8436f879cf6b9974/library/analysis/conjectures_io_2026_erdos_517_lean_fabry_gaps/evidence/verify/replay_receipt.md#L114-L151) of [Jordan’s submission](https://conjectures.io/results/aadf8628-bd7f-4665-b75b-91f841128c5c). Its [statement check](https://github.com/plasma-ai/erdos/blob/14395a4a7365b2a9884b34bd8436f879cf6b9974/library/analysis/conjectures_io_2026_erdos_517_lean_fabry_gaps/target.md#L37-L57) requires strictly increasing exponents, so repetitions that cancel are outside the claim. I compared the statements and read the replay report without rerunning Lean.
+
+**Scope of the 20 November example.** This construction refutes a stronger statement about lower density. Historical novelty has not been established.
 
 ## Theorem
 There is a nonconstant zero-free entire function F whose Taylor support S={n>=0:[z^n]F !=0} satisfies
@@ -50,8 +52,8 @@ because M_j >= (j+2)(N_j+1).
 
 The claimed lower and upper densities follow.
 
-## Relation to the actual open conjecture
-Fejér–Pólya assumes the support has an actual limiting density zero, not merely lower density zero. Our construction has upper density one, so it is explicitly outside that hypothesis. It cannot be called a counterexample to the conjecture.
+## Why the example allows positive upper density
+Fejér–Pólya assumes the support has natural density zero. The construction has lower density zero and upper density one, so it lies outside that hypothesis.
 
 Subtracting F(0) gives a gap series with no constant term that omits the value -F(0), but its support still oscillates between the two densities. This gives no loophole in the conjecture's statement.
 

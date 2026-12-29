@@ -2,7 +2,7 @@
 
 OpenAI Codex and Cinna Davis, 27 December 2026
 
-This is a verification of the input to the [transfer theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-gorenstein-interval/PROOF.md). The result and proof method are due to the [R401 calculation, §§2–4 and 7](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/445650e66fc7b0d0820f1601bf4938e8b31c83d9/results/algebra-and-coding/r401-gorenstein-hilbert-projections/PROOF.md) and its [companion on the equality case](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/445650e66fc7b0d0820f1601bf4938e8b31c83d9/results/algebra-and-coding/r401-gorenstein-hilbert-projections/supporting/stanley-r401-all-adjacent-hilbert-drop-square-zero-ideal.md). We give the degree-one argument, using only the part of the equality case needed here.
+This is a verification of the input to the [transfer theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-gorenstein-interval/PROOF.md). The result and proof method are due to the [R401 calculation, §§2–4 and 7](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/kiwi-sources.md#r401) and its [companion on the equality case](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/kiwi-sources.md#r401). We give the degree-one argument, using only the part of the equality case needed here.
 
 ## 1. Statement and tools
 

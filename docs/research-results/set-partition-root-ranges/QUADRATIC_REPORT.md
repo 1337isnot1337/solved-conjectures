@@ -1,12 +1,14 @@
 # Real-rootedness in the quadratic range
 
+**Source update, 29 December 2026.** The literature discussion below records the original search. See the [comparison of Li and Fang](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/research-results/set-partition-root-ranges/README.md#review-and-attribution) for later information about all rows at fixed cutoff, including the counterexample at cutoff nine.
+
 26 November 2026
 
 **Result.** For every integer $`j\ge4`$ and $`2j\le n<3j`$, the polynomial $`P_{n,j}(t)`$ counting ordinary set partitions of $`[n]`$ by the number of blocks of size at least $`j`$ has two distinct negative roots. The proof applies a published Bell-number estimate for $`j\ge1024`$ and verifies the remaining 523,770 parameter pairs with exact integer and rational arithmetic. For $`n<2j`$ the polynomial is constant or linear. The result therefore establishes real-rootedness up to $`n<3j`$ for every $`j\ge4`$. Higher degrees and consecutive interlacing remain outside the result.
 
 ## Literature check
 
-The author's January 2024 question and current catalog give the same unrestricted block statistic. The catalog reports a proof for cutoff 3 and proofs for two variants that restrict the allowed sizes of blocks. Those results have different hypotheses from the quadratic range considered here. Searches for the original title, the cutoff statistic, and the quadratic or discriminant case did not locate a proof of this exact range. The literature check does not establish priority. [Original question](https://mathoverflow.net/questions/462360/set-partitions-with-big-blocks-real-rooted-polynomials) · [Author’s catalog](https://www.symmetricfunctions.com/realRootedOpenProblems.htm)
+The author's January 2024 question and the catalog consulted for this report give the same unrestricted block statistic. At the time the catalog reported a proof for cutoff 3 and proofs for two variants that restrict the allowed sizes of blocks. Those results have different hypotheses from the quadratic range considered here. Searches for the original title, the cutoff statistic, and the quadratic or discriminant case did not locate a proof of this exact range. The literature check does not establish priority. [Original question](https://mathoverflow.net/questions/462360/set-partitions-with-big-blocks-real-rooted-polynomials) · [Author’s catalog](https://www.symmetricfunctions.com/realRootedOpenProblems.htm)
 
 The proof uses two established results about ordinary Bell numbers. Asai, Kubo and Kuo prove log-concavity of $`B_m/m!`$ in Lemma 2 by applying Bender–Canfield with weights $`1/(m-1)!`$. Grunwald and Serafin give the explicit ratio estimate in Theorem 5.2. We use it only for indices at least 769, within the range $`m\ge743`$ handled analytically in their proof. [Asai, Kubo and Kuo, Lemma 2](https://arxiv.org/pdf/math/0104137) · [Grunwald and Serafin, Theorem 5.2](https://arxiv.org/html/2408.14182v1#S5.Thmtheorem2)
 

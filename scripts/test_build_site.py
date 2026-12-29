@@ -149,6 +149,11 @@ class StatusChecks(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, 'Missing Lean status page'):
                     b.check_authoritative_statuses(results)
 
+    def test_later_proofs_of_previously_answered_questions(self):
+        for slug in ('beringer-conjecture-b', 'fpp-limit-shapes', 'mixing-shift-perturbations'):
+            with self.subTest(slug=slug):
+                self.assertEqual(catalogue_scope(slug), 'supplement')
+
     def test_priority_and_later_work_are_unranked(self):
         b, results = self.builder()
         self.assertEqual(catalogue_scope('circuit-systems-unique-union'), 'priority')
@@ -178,6 +183,21 @@ class StatusChecks(unittest.TestCase):
             self.assertIn(f'<meta http-equiv="refresh" content="0; url={target}">', html)
             self.assertIn(f'href="{target}"', html)
 
+    def test_written_partial_results_receive_their_own_verification_notes(self):
+        rows = (
+            ('Erdős Matching Conjecture for matroid bases and covers', 'erdos-matching-matroid-bases', 'Matroid bases'),
+            ('Reed’s ω, Δ, χ conjecture: substitution surplus', 'reed-chromatic-substitution-surplus', 'Connected quotients'),
+            ("Tuza's conjecture", 'tuza-conjecture', 'Triangle packings'),
+        )
+        written = '\n'.join(f'| {label} | Not formalized | {note}. |' for label, _, note in rows)
+        b, results = self.builder(written_rows=written)
+        for label, slug, _ in rows:
+            results[slug] = Result(slug, label, 'Combinatorics', 'none', 'Claim', scope='partial')
+        b.check_authoritative_statuses(results)
+        for _, slug, note in rows:
+            self.assertEqual(results[slug].status_page, LEAN_STATUS_WRITTEN)
+            self.assertEqual(results[slug].checked_scope, note + '.')
+
     def test_written_supplements_do_not_inherit_overview_badges(self):
         with TemporaryDirectory() as directory:
             b = Builder(Path(directory), 'https://example.test/', 1)
@@ -188,10 +208,15 @@ class StatusChecks(unittest.TestCase):
                 ('efx-additive-goods', 'partial', 'ROUNDING.md'),
                 ('erdos-357-distinct-consecutive-sums', 'partial', 'power-prefix.md'),
                 ('erdos-general-position-pinned-distances', 'full', 'LOCAL-AXES.md'),
+                ('erdos-hammer-838', 'partial', 'CLUSTERS.md'),
+                ('erdos-hammer-838', 'partial', 'LOWER.md'),
+                ('erdos-hammer-838', 'partial', 'LOWER-REVIEW.md'),
                 ('erdos-local-transversals', 'partial', 'fixed-seven/INTEGRAL.md'),
                 ('green-12-abelian-mobius-ladder', 'partial', 'ORDERINGS.md'),
                 ('green-12-abelian-mobius-ladder', 'partial', 'DISTINCT.md'),
                 ('green-12-abelian-mobius-ladder', 'partial', 'MOMENT.md'),
+                ('lambie-hanson-uhrik-disjoint-type-guessing', 'partial', 'COUNTABLE-FORCING.md'),
+                ('lambie-hanson-uhrik-disjoint-type-guessing', 'partial', 'TAIL-REVIEW.md'),
                 ('moore-fixed-radius', 'full', 'diameter-three/SEQUENCES-AUDIT.md'),
                 ('searles-counterexample', 'full', 'EVEN.md'),
             ):

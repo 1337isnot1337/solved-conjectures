@@ -10,6 +10,8 @@ Distel, Dujmović, Eppstein, Hickingbotham, Joret, Micek, Morin, Seweryn and Woo
 
 **Yes, and pathwidth four is enough for every class.** Only the constant $`c`$ depends on the class.
 
+**Treewidth and pathwidth.** [Marc Distel’s 2025 theorem](https://arxiv.org/pdf/2510.09063v1#page=1) already gives blowups of order $`O(\sqrt n)`$ for each proper minor-closed class with a host of treewidth at most three. A bound on treewidth does not by itself bound pathwidth. The host here has pathwidth at most four.
+
 [Distel, Dujmović, Joret, Micek, Morin and Wood](https://arxiv.org/abs/2407.05936v3) studied planar graphs in blowups of fans. [Marc Distel’s 2024 preprint](https://arxiv.org/abs/2409.13248) extends the bound to each proper minor-closed class. The fan has pathwidth two and the parts have order $`O(\sqrt n\log^2 n)`$. The proof here removes the logarithms and uses their theorem on small pieces.
 
 ## Idea

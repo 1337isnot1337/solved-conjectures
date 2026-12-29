@@ -267,7 +267,7 @@ python3 scripts/verify_lean_target.py --root Conjectures.Erdos611AllCliques --ou
 
 **[Erdős’s nine-color critical graph conjecture](../../results/erdos-917-critical-graphs/) · Complete** · [Source](../../lean/Conjectures/Erdos917Critical.lean) · [Record #1372](https://github.com/1337isnot1337/solved-conjectures/issues/1372)
 
-For every k at least seven, all sufficiently large orders admit edge-critical graphs with the stated quadratic lower coefficient and an explicit error of order three halves. At nine colors this gives 2/5 and disproves the predicted limit 1/3. A separate sequence realizes the coefficient with every proper subgraph colorable in fewer colors. The optimum and the six-color problem remain open.
+For every k at least seven, all sufficiently large orders admit edge-critical graphs with the stated quadratic lower coefficient and an explicit error of order three halves. At nine colors this gives 2/5 and disproves the predicted limit 1/3. A separate sequence realizes the coefficient with every proper subgraph colorable in fewer colors. The [later upper bound reported by Nistal](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-917-critical-graphs/REVIEW.md#comparison-with-later-work) and the six-color problem lie outside this proof.
 
 The [written proof](../../results/erdos-917-critical-graphs/PROOF.md) uses odd cycles. The [formal construction](../../lean/Conjectures/Erdos917Grids.lean) uses two paths with incompatible endpoint colors, so either parity works. Every cross edge survives [critical extraction](../../lean/Conjectures/Erdos917Edges.lean). For grid count t equal to the number of colors minus four, the [explicit error constant](../../lean/Conjectures/Erdos917Bounds.lean) is 10t + 5.
 
@@ -599,7 +599,7 @@ python3 scripts/verify_lean_target.py --root Conjectures.CoDiamondPathPerfect --
 
 **[Erdős–Sós on gaps between triangle Ramsey numbers](../../results/erdos-544-ramsey-gaps/) · Complete** · [Source](../../lean/Conjectures/RamseyGapFour.lean) · [Record #1486](https://github.com/1337isnot1337/solved-conjectures/issues/1486)
 
-The four-vertex construction proves R(3, k + 1) − R(3, k) ≥ 4 for every k ≥ 4. This is the published lower bound. Unbounded gaps remain open here.
+The four-vertex construction proves R(3, k + 1) − R(3, k) ≥ 4 for every k ≥ 4. This is the published lower bound. Whether the gaps tend to infinity lies beyond this theorem.
 
 The two cases use the four-cycle replacement from the written proof and a separated-neighborhood construction. See also the [related Open Math Agents proof](https://github.com/lefttosolve2/open-math-agents/blob/62d8b7544649e3f637e1d869b1c4a46bed2f9795/proofs/Erdos544.erdos_544.parts.i.R2.H2.lean).
 

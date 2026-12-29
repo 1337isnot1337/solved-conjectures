@@ -6,7 +6,7 @@
 2. $`D\le r-r/\lfloor r/2\rfloor`$.
 3. For any fixed $`0<c\lt1/2`$, all sufficiently large $`r`$ and $`D\le c\,r\log r`$. The logarithm is natural.
 
-The bounds are exact at every ground-set order in their ranges. In particular the last result also holds without a multiplicity assumption when $`n\le r+c\,r\log r`$, since each copy needs a distinct extra vertex at a fixed edge. [Problem 719](https://www.erdosproblems.com/719) remains open here for unrestricted multiplicities.
+The bounds are exact at every ground-set order in their ranges. In particular the last result also holds without a multiplicity assumption when $`n\le r+c\,r\log r`$, since each copy needs a distinct extra vertex at a fixed edge. For [Problem 719](https://www.erdosproblems.com/719), Lopez subsequently removed the multiplicity condition at every order for $`r\ge16\,383`$ in a [written proof](https://github.com/Javilop/erdos-719/blob/69bb43f8622b1102a768cbc9881cd54a67a9cbc0/supplements/marked-pairs/paper.pdf). See [the comparison](../../erdos-sauer-research.md#subsequent-results-on-the-exact-bound) for the different Lean threshold and the finite rank-three range.
 
 [Yu, 3 December 2026](https://zenodo.org/records/24766617) proves the sufficient range $`D\le1+\lfloor r/2\rfloor`$. We use the same idea of deleting faces from the cover of a maximum packing and repairing private neighbors in pairs. The new ingredients are a cover of whole families of alternatives, a three-color assignment in rank four, and a count of how many members are required to block single deletions. The last count can be compared with a local sparsity estimate on a **different** graph. See the [audit and source comparison](MULTIPLICITY-AUDIT.md).
 

@@ -1,6 +1,8 @@
 # Gyires ratio inequality: discovery and analytic reduction
 
-20 November 2026. Full conjecture remains open. No novelty or resolution claim.
+20 November 2026. This log records a partial approach.
+
+**Update, 29 December 2026.** [The project’s three partial results](../results/gyires-rank-two/README.md) cover rank at most two, a moment condition and a spectral bound. See the [comparison with Dev D. Goyal’s rank-two cases and other work](../results/gyires-rank-two/audit.md), including [Jon McBee’s order-four and neighborhood results](https://hexagonmath.org/pdf/2612.00116v1#page=1). The general question ranges over all doubly stochastic matrices.
 
 ## Status and scope
 

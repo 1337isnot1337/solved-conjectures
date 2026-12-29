@@ -449,7 +449,7 @@ is below .077911.
 
 ### Arithmetic conventions
 
-The interval primitives are adapted from [the Kurşungöz verifier](https://github.com/1337isnot1337/solved-conjectures/blob/cf249ff037cedc786a45d7a0e90f3eb0ade44dc9/research/kursungoz-generalized-q-bessel/fourier.cpp).
+The interval primitives are adapted from [the Kurşungöz verifier](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kursungoz-generalized-q-bessel/fourier.cpp).
 Use IEEE 754 binary64, round to nearest, gradual underflow, no excess
 precision, no reassociation or fused contractions, and correctly rounded
 square root. The compiler commands in [the guide](VERIFICATION.md)

@@ -1,5 +1,7 @@
 # Nemeth–Seberry–Shu conjecture: candidate asymptotic disproof
 
+**Historical record.** See the [published disproof and Lean scope](../results/nemeth-seberry-shu/README.md). The [original written disproof](nss/original-disproof.md) used a different argument. The verification status of the current proof does not carry over to this November document.
+
 Date: 2026-11-20. **Research proof draft. Independent internal AI-assisted checks found no flaw; external review remains outstanding.**
 
 ## Statement and attribution

@@ -12,6 +12,8 @@ The proof counts simultaneous splitting conditions for interpolating polynomials
 
 **A later use of the construction.** [Carlos Ibáñez Sánchez](https://zenodo.org/records/25484960/files/Casibus_Erdos_1192.pdf#page=1) bounds simultaneous residue collisions using additive energy. His [Appendix B](https://zenodo.org/records/25484960/files/Erdos_1192_Sharpness.pdf#page=1) adapts this project’s random prefix tables to show sharpness of a finite exception exponent under size and energy hypotheses alone. Those examples need not form bases. The existence question remains separate.
 
+**A constraint on integer bases.** [C. M. Hong, Theorem 4](https://zenodo.org/records/25606644/files/Signed_Sums_and_the_Square_Mean_of_Additive_Bases.pdf#page=4) gives a lower bound greater than $`60.01`$ for the upper mean square of ordered representation counts at order three. A finite lower bound still permits the finite upper mean square sought in [Erdős #1192](https://www.erdosproblems.com/1192).
+
 ## How much nonlinearity is necessary?
 
 How many nonquadratic coordinates does a finite-field construction need to meet the square-mean bound for an additive basis?

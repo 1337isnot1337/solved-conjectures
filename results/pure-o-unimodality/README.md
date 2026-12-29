@@ -13,6 +13,8 @@ Take finitely many monomials of degree $`e`$ in $`r`$ variables, each variable b
 | --- | --- | --- | --- | --- | --- | --- |
 | $`e(r)`$ | no limit | $`11`$ | $`6`$ | $`5`$ | $`4`$ | $`3`$ |
 
+The values for three and four variables rely on external finite computations. In three variables, [alinamuliak’s submission for degrees 10 and 11](https://github.com/Okidoki9903/unsolved-science/pull/4880) was still open on 29 December. For four variables, [Chuang](https://doi.org/10.5281/zenodo.24052129) reports degrees 5 and 6. The separate Lean result below covers degree 5.
+
 In every socle degree above $`e(r)`$ there are nonunimodal ones.
 
 ## What is new

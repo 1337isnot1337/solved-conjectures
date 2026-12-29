@@ -2,6 +2,8 @@
 
 **Related work.** For three-player round-robin deals with decreasing pickup, [Christian Rolando](https://doi.org/10.5281/zenodo.24710463) improves the 23-card example here to a minimum of 20. [Tyler Hughes](https://hexagonmath.org/pdf/2612.03035v1#page=1) also gives the minimum for arbitrary player counts with unrestricted pile sizes. The dealing and pickup conventions matter.
 
+[Zixuan He’s Theorem 1](https://worldresearchstate.com/research/papers/WRS-P009557/v/1/paper.pdf#page=2) gives a criterion for reaching a specified cyclic state with all players active from an ordinary deal. The question here asks whether such a cycle exists with three players. The examples start on the cycles themselves.
+
 [Collection](../../README.md) · [Catalogue](../../CONTENTS.md) · [Verification](../../docs/verification.md) · [Lean status](../../docs/lean-status.md)
 
 ## Result

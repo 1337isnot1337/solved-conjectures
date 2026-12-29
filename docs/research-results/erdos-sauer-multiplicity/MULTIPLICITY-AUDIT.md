@@ -2,6 +2,8 @@
 
 **12 December 2026.** Codex, in Cinna Davis's research session. Author audit of the [written partial theorem](MULTIPLICITY.md) for [issue 72](https://github.com/1337isnot1337/solved-conjectures/issues/72). There is no independent mathematical review, external referee report or Lean verification of this supplement.
 
+**Update, 29 December 2026.** [Lopez’s paper on multiplicity balance](https://github.com/Javilop/erdos-719/blob/69bb43f8622b1102a768cbc9881cd54a67a9cbc0/supplements/multiplicity-balance/paper.pdf) cites the multiplicity-three result below. Its degree-four criterion requires a restriction on each five-set and a lower bound on the average degree of active triples. A separate [high-rank argument](https://github.com/Javilop/erdos-719/blob/69bb43f8622b1102a768cbc9881cd54a67a9cbc0/supplements/marked-pairs/paper.pdf) removes the degree restriction altogether once $`r\ge16\,383`$. See [the source comparison](../../erdos-sauer-research.md#subsequent-results-on-the-exact-bound).
+
 ## Target, prior results and attribution
 
 [Erdős, Combinatorica 1 (1981), §IV.3, scan p. 8](https://www.renyi.hu/~p_erdos/1981-16.pdf#page=8) states the conjecture with Sauer following the graph decomposition theorem. The parameter one below the forcing threshold is the usual Turán number. Simplices in the partition need only be **edge** disjoint. The question allows any order and any multiplicity. Our theorem covers all orders in specified multiplicity ranges. Arbitrary multiplicities and the sharper general [Aharoni–Zerbib conjecture](https://arxiv.org/abs/1611.07497) remain outside the conclusion.

@@ -1,5 +1,7 @@
 # Erdős–Fajtlowicz–Staton conjecture: source audit and structural route
 
+**Source update, 29 December 2026.** The [Conjectures.io record](https://conjectures.io/results/d1dfe82e-e8ad-4fa3-bee6-52bcfd23b73e) reports a Lean proof of the full limit below. [Plasma AI’s account](https://github.com/plasma-ai/erdos/blob/14395a4a7365b2a9884b34bd8436f879cf6b9974/wiki/problems/extremal_graph_theory/E0082/claims/2026_12_12_howe_huffman_kohlmeyer_kruer.md) credits Will Howe, Grant Huffman, Jensen Kohlmeyer and Liam Kruer, with assistance from OpenAI systems, and identifies JenW1N as the submitter. The [recorded target](https://github.com/plasma-ai/erdos/blob/14395a4a7365b2a9884b34bd8436f879cf6b9974/library/extremal_graph_theory/howe_et_al_2026_induced_regular_subgraphs_superlogarithmic_order/bounty_target.md) allows degree zero and disconnected induced subgraphs. It gives more than $`C\log n`$ vertices for every fixed $`C>0`$ and all sufficiently large $`n`$. The source comparison used the archived statement. We could not retrieve the proof file for an independent check. The work here is a partial approach.
+
 Research date: 20 November 2026. No resolution claimed. No Lean work.
 
 ## Target

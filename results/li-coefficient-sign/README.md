@@ -18,6 +18,8 @@ The result does **not** refute the Dahlberg--She--van Willigenburg conjecture th
 [e_2^8e_3^5]X_T=-6304.
 ```
 
+[Foster Tom, Theorem 1.5](https://arxiv.org/pdf/2409.12934v2#page=2) gives a sharp lower bound here. If deleting a cut vertex leaves four components of size at least two, some connected partition type is missing. In a tree with all types, every degree-four vertex must therefore have a leaf neighbor. The unique degree-four vertex of the 31-vertex tree has exactly one. This attains the bound and answers the first part of Li’s Problem 4.6. This example realizes every partition type even though no degree-four vertex has two leaf neighbors.
+
 ## The explicit tree
 
 The vertex set is `{0, 1, ..., 30}`. Consecutive vertices along the following five paths are adjacent:
@@ -77,3 +79,9 @@ The Lean proofs use leaf elimination, exact interpolation, graph-component certi
 **Do not claim that Li's Problems 4.6 and 4.9 had no counterexamples at all.** Older spider examples already falsify the unrestricted coefficient-sign assertion; older arbitrarily vertex-decomposable examples also contradict the one-degree-four-vertex expectation. The contribution here is an explicit **non-spider, non-caterpillar** 31-vertex counterexample with exact coefficient `+29` and eight connected triple-plus-pairs partitions.
 
 Tang, Wang and Wang’s earlier non-spider CPET caterpillar gives a positive sign with coefficient $+5$. The 31-vertex result addresses the separate non-spider count and leaf-neighbor assertions. [Earlier witness and coefficient calculation](NOVELTY.md#correction-to-the-sign-priority-28-november-2026). For Li's exact wording, cite [Section 4, Problems 4.6 and 4.9](https://arxiv.org/pdf/2503.09484v2).
+
+## Prove2Me verification on 28 December 2026
+
+[Statement](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/prove2me/missions/li-coefficient-sign/goal.lean) · [@vincentmele](https://prove2.me/submissions/b8316f31-e52f-456a-aeec-16293527a3e0) · [Lean proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/live/li-coefficient-sign.lean) · [Scope and source](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/GOALS-20261229.md#li-tree)
+
+The 31-vertex tree realizes every connected partition type. Eight partitions have one triple and fourteen pairs. The two elementary coefficients in the statement are 29 and $`-6304`$. The port uses the [original Lean tree and coefficient proofs](https://github.com/1337isnot1337/solved-conjectures/tree/63769c6281f5d47c3a71d7af4c062648b277f25b/results/li-coefficient-sign).

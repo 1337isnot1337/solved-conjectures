@@ -1,5 +1,7 @@
 # Which planar bodies occur in i.i.d. first-passage percolation?
 
+[Li and ChatGPT’s earlier radial answer and the scope of the support tests](AUDIT.md#the-earlier-radial-criterion)
+
 ## A characterization by rational inequalities
 
 Write $`s_B(u)=\max_{x\in B} u\cdot x`$ for the support function of a nonempty compact convex set in the plane. For each pair of integers $`j\ge 3`$, $`r\ge 1`$, the algorithm below produces a **finite nonempty list of rational polygons** $`\mathcal P_{j,r}`$. Its inputs are just the two integers. Put $`\delta=2^{-r}`$ and $`U_r=\{u\in\mathbb Z^2:0\lt\lVert u\rVert_\infty\le r\}`$.

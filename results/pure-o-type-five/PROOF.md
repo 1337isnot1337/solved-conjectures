@@ -14,7 +14,7 @@ An order ideal of monomials is a finite set closed under taking divisors. It is 
 
 *Proof of the corollary.* [Weiss](https://arxiv.org/pdf/0708.3354#page=152) constructed level algebras of codimension three with non-unimodal Hilbert functions for every type $`t\ge5`$. So no type larger than four forces unimodality for level algebras of codimension three. Type five does so for pure O-sequences by Theorem 1. ∎
 
-[Types up to four force unimodality for all level algebras of codimension three](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-unimodality/PROOF.md), so there the largest type is exactly four. For pure O-sequences it is at least five by Theorem 1, and at most twelve by [examples of type thirteen](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/bb866afeefe7afbbde7af0769469b76014a8c250/results/algebra-and-coding/s0527-random-pure-o-sequence-nonunimodality/boij-migliore-miro-roig-nagel-zanello-positive-density-nonunimodal-pure-o-sequences.md).
+[Types up to four force unimodality for all level algebras of codimension three](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-unimodality/PROOF.md), so there the largest type is exactly four. For pure O-sequences it is at least five by Theorem 1, and at most twelve by [examples of type thirteen](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/kiwi-sources.md#s0527).
 
 We write $`P(n)=\binom{n+2}2`$ and $`\Phi_d(n)=d(n+1)-\binom d2`$.
 

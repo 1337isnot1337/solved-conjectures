@@ -6,4 +6,4 @@ The exact [Conjecture 15](https://arxiv.org/html/2608.27583v1#S7) asks for a van
 
 Independent internal audit checked the exact finite-record limit, lattice characteristic function, square-root Fourier asymptotic, child-disjointness and second moment, tail-event argument, and the finite-level transfer. The proof covers both root signs and every sufficiently large length, not a sampling statement.
 
-No Lean, outside review or absolute priority claim is made.
+This audit concerns the written argument. We make no claim of outside review or priority. The [subsequent partial formalization](README.md) checks finite identities and recurrences. The limiting assertion remains a written proof.

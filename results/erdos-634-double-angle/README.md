@@ -20,6 +20,8 @@ Vico Bonfioli conjectured that there is no such tiling for positive integral $`g
 
 The question concerns the specified tile and target. We do not claim that any numerical count here was previously unknown for other shapes. The full classification of counts in [Erdős Problem 634](https://www.erdosproblems.com/634) remains outside the result.
 
+**Prime counts and double angles.** [Bonfioli’s 22 October paper, Theorem 1](https://zenodo.org/records/23556247) excludes a prime number of congruent tiles in a non-equilateral isosceles triangle when the tile angles are $`\alpha,\pi/3-\alpha,2\pi/3`$ and $`\alpha/\pi`$ is irrational. That theorem and the later double-angle conjecture have different hypotheses. For example, our first count is $`5577=3\cdot1859`$.
+
 **Later extension.** [Ahraz Arifuddin](https://github.com/Foundation-0/incentre-lattices/pull/136) starts from the seven-triangle dissection here and gives a construction for every $`g\ge v+2\lceil u/(v-u)\rceil`$ in this family.
 
 ## The family

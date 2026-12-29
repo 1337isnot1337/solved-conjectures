@@ -13,6 +13,8 @@ proved the lower bound and conjectured it was sharp. The matching upper
 bound determines the order for every fixed block length. A leading constant
 and bounds uniform in growing $k$ are outside this result.
 
+In [Section 2.1](https://hexagonmath.org/pdf/2612.05319v1#page=3), C. M. Hong also compares sifted counts with their model values for one or two shifts. That paper studies block maxima and tails of ratios. The estimate here concerns the mean minimum over every fixed number of consecutive shifts.
+
 For example, for two consecutive integers the mean of the smaller divisor
 count has order $`(\log x)^{2\sqrt 2-2}/\sqrt{\log\log x}`$. The square root
 in the denominator comes from forcing two independently tilted prime-factor counts

@@ -12,6 +12,8 @@ This resolves both assertions of [Conjecture 5.38 of Ullas Chandran, Klavžar an
 
 **Verification:** Complete written proof and an exact rational regression independent of any optimizer. There is no external referee report.
 
+**Rectangular grids.** [Zixuan He](https://worldresearchstate.com/research/papers/WRS-P011134/v/1/paper.pdf#page=1) cites this project’s parity formulas for squares. [Theorem 1](https://worldresearchstate.com/research/papers/WRS-P011134/v/1/paper.pdf#page=2) gives an exact finite procedure on rectangles and a closed formula for sufficiently long rectangles of each fixed width.
+
 ## External Lean proof of the mission goal
 
 [Exact values for even side lengths at least four and odd side lengths at least three](../../integrations/prove2me/missions/fractional-general-position-square-grids/goal.lean) · [Lean proof](../../integrations/mission-proofs/exact_fractional_value.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).

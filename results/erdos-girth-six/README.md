@@ -6,6 +6,8 @@ OpenAI Codex and Cinna Davis · 26 December 2026
 
 This answers the unnumbered infinitude question on p. 199 of *Cycles in graphs without proper subgraphs of minimum degree 3* (1988), <https://users.renyi.hu/~p_erdos/1988-06.pdf#page=5>. The authors had already excluded $`2n-6`$ edges and stated existence for infinitely many orders at $`2n-8`$. Their Example 5 on p. 198 explains why we read “proper subgraph” as a subgraph on fewer vertices, equivalently a proper induced subgraph for this purpose. See <https://users.renyi.hu/~p_erdos/1988-06.pdf#page=4>. The separate cycle-length conjecture on p. 195 has $`2n-2`$ edges.
 
+**Further cases.** A [separate research draft](https://github.com/1337isnot1337/solved-conjectures/blob/d9d3c7f083df716248450d807279cc8b880a0fb3/research/erdos-girth-six/FINITE.md) gives a proposed classification for the induced condition from order ten. It reports attainment of $`2n-7`$ at orders 14, 20, 22 and every order from 24. The additional orders 20, 22 and 25 and the full classification under the induced condition lie outside the proof and Lean coverage on this page.
+
 ## What changes if deleting edges alone is allowed?
 
 For finite simple graphs of girth at least six, forbid every nonempty proper subgraph of minimum degree at least three, including a proper spanning one. The sharp maximum for $`n\ge 10`$ is then

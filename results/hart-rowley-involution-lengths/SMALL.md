@@ -93,7 +93,7 @@ mode is below $`ba`$.
 
 ## 3. Rational expansion with a variable positive fixed point count
 
-We adapt the method of [the small-excess calculation for Kurşungöz](https://github.com/1337isnot1337/solved-conjectures/blob/cf249ff037cedc786a45d7a0e90f3eb0ade44dc9/research/kursungoz-generalized-q-bessel/SMALL.md)
+We adapt the method of [the small-excess calculation for Kurşungöz](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kursungoz-generalized-q-bessel/SMALL.md)
 to the signed recurrence. The variable called $`s`$ in the checker
 is $`a`$ in this note. For fixed $`m,b`$ and arbitrary $`a\ge0`$ compute
 

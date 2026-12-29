@@ -42,7 +42,7 @@ The script does not prove the theorem.
 
 ## Search for earlier results, 27 December 2026
 
-No earlier proof of these statements was found.
+The search on that date found no earlier proof in the full ranges above. The comparison below adds an earlier special case.
 
 - **Preprints and deposits.** arXiv, and DataCite with Zenodo, by title, authors, arXiv numbers and the terms *generic rigidity*, *Maxwell-sharp* and *complement*. The earlier results on the minimum degree conjecture are by its authors and by [Jordán, Liu and Villányi](https://arxiv.org/abs/2510.25689).
 - **Citing papers.** OpenAlex listed none that proves one of the conjectures.
@@ -52,3 +52,11 @@ No earlier proof of these statements was found.
 - **Not checked.** GitHub code search was rate limited. The results page of conjectures.io did not answer.
 
 These searches cannot show that every relevant source was indexed.
+
+## Earlier special case
+
+[Haslegrave, Michaeli and Nixon, Theorem 1.4](https://arxiv.org/pdf/2609.05058v1#page=2), treat complements of graphs of maximum degree two with **no** triangle or four-cycle component. [Xiaojian Zeng’s manuscript](https://github.com/ArtificialZeng/AI-Has-Taste/blob/f3ae144b74f238f22c2b84b5283cb14ce912fd33/reproducible_source_code/BigWIN2/BW2-B65-P04/source/manuscript/main.tex#L35-L52), committed on 16 September 2026, treats graphs made **entirely** of those components. For $`F=sC_3\sqcup tC_4`$ on $`n=3s+4t\ge4`$ vertices, his formula is $`n-a-1`$ with $`a`$ the least integer satisfying $`\binom{a+1}{2}\ge n`$.
+
+Corollary 4 gives the same value on this family for $`n\ge6`$. At $`n=6`$ the graph $`F=2C_3`$ falls under its boundary case $`n=4D-2`$ with $`D=2`$. Zeng also covers $`F=C_4`$ at $`n=4`$. The two earlier results alone leave mixtures of exceptional components and longer cycles untreated.
+
+The overlap extends to the method. [Zeng’s argument](https://github.com/ArtificialZeng/AI-Has-Taste/blob/f3ae144b74f238f22c2b84b5283cb14ce912fd33/reproducible_source_code/BigWIN2/BW2-B65-P04/source/manuscript/main.tex#L281-L313) tests linear independence of symmetric products by bounding the dimensions of rank strata for the supported matrix equation and normalizing a Gale matrix. The manuscript [credits OpenAI Codex](https://github.com/ArtificialZeng/AI-Has-Taste/blob/f3ae144b74f238f22c2b84b5283cb14ce912fd33/reproducible_source_code/BigWIN2/BW2-B65-P04/source/manuscript/main.tex#L393-L403). Its theorem concerns the specified degree-two family. The uniform result for $`D(n)=o(n)`$ and the broader regular-graph estimates here require bounds for other support graphs.

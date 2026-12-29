@@ -5,7 +5,7 @@ Claude and Cinna Davis · 27 December 2026 · [Tracking issue](https://github.co
 ## Exact target
 
 - [Marc Distel, Vida Dujmović, David Eppstein, Robert Hickingbotham, Gwenaël Joret, Piotr Micek, Pat Morin, Michał Seweryn and David Wood, *Product structure extension of the Alon–Seymour–Thomas theorem*, Section 5](https://arxiv.org/pdf/2212.08739#page=14), published in the SIAM Journal on Discrete Mathematics (2024). The first two problems there ask to determine $`f(\mathcal G)`$ for a given proper minor-closed class, and whether every $`n`$-vertex planar graph is contained in $`H\boxtimes K_m`$ for some apex-forest $`H`$ and $`m\in O(\sqrt n)`$. Page 2 of the paper defines $`f`$.
-- *Product structure of* $`K_5`$*-minor-free graphs*, [Question 6.2](https://arxiv.org/pdf/2612.21399#page=15), 14 December 2026, asks for treewidth at most two for graphs without a $`K_t`$ minor, for every $`t\ge6`$.
+- Kaiyang Lan, Zhen Liu and Chuanshu Wu, *Product structure of* $`K_5`$*-minor-free graphs*, [Question 6.2](https://arxiv.org/pdf/2612.21399#page=15), 14 December 2026, asks for treewidth at most two for graphs without a $`K_t`$ minor, for every $`t\ge6`$.
 
 The [theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/apex-forest-blowups/PROOF.md) answers all three. It gives an apex-forest for every proper minor-closed class. With Proposition 1 of the first paper, $`f(\mathcal G)`$ is at most one for bounded treewidth and exactly two otherwise.
 
@@ -31,7 +31,7 @@ These are internal mathematical reviews by AI systems. The proof has not been re
 ## Earlier work
 
 - The first source proves $`f(\mathcal G)\le4`$ in general and $`f\le2`$ for graphs without a $`K_{3,t}`$ minor, which includes planar graphs. [Distel](https://arxiv.org/abs/2510.09063) proves $`f(\mathcal G)\le3`$ in general. The second source proves $`f\le2`$ for graphs without a $`K_5`$ minor.
-- A [2026 paper](https://link.springer.com/article/10.1007/s40840-026-02106-5) proves the apex-forest statement for planar graphs with $`O(\sqrt{kn})`$ in place of $`O(\sqrt n)`$, where $`k`$ is the greatest length of a cycle inside a layer of a breadth-first search. We saw only its abstract.
+- [Lingyu Lv and Huayue Liu](https://link.springer.com/article/10.1007/s40840-026-02106-5) prove the apex-forest statement for planar graphs with $`O(\sqrt{kn})`$ in place of $`O(\sqrt n)`$, where $`k`$ is the greatest length of a cycle inside a layer of a breadth-first search. We consulted the abstract only.
 - [Fans](https://arxiv.org/abs/2407.05936) are special apex-forests. They work for all proper minor-closed classes with an extra factor $`\log^2n`$ ([source](https://arxiv.org/abs/2409.13248)).
 - [Treewidth 2 in the planar graph product structure theorem](https://arxiv.org/abs/2411.00343) uses products of two apex-forests. It concerns a different statement without a bound of order $`\sqrt n`$.
 - The tools are circle packings, the spreading weights of Kelner, Lee, Price and Teng, the padded partitions of Klein, Plotkin and Rao, and the separator theorem of Alon, Seymour and Thomas.

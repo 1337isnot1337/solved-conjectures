@@ -10,6 +10,8 @@ The *homomorphism threshold* $`\delta_{\hom}(H)`$ is the smallest number with th
 
 **What was known.** [Theorem 1.1 of the paper](https://arxiv.org/pdf/2608.24623#page=2) proves the lower bound in the formula for all $`s`$ and $`t`$, and equality if $`(t-s+1)^2\le s`$ and $`3s\ge2+2t`$. This range is not affected. The exact threshold of $`K_{1,2,3}`$ and the conjecture for other pairs stay open.
 
+**Related exact family.** [Huang, Rong and Shangguan, Theorem 1.1](https://arxiv.org/pdf/2607.28241v1#page=2) determine the thresholds for copies of a clique glued on a common subclique, with all other vertices disjoint. The graph $`K_{1,2,3}`$ contains triangles and no larger clique, so such a description would require triangles. Gluing triangles this way leaves vertices of degree two, whereas $`K_{1,2,3}`$ has minimum degree three.
+
 [Review](REVIEW.md) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3430)
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3693) with Claude Opus 5.6.

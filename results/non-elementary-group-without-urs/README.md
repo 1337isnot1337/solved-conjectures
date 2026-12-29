@@ -10,6 +10,8 @@ In [Problem 9.5](https://arxiv.org/pdf/1801.05187#page=8) of their problem list 
 
 The characterisation is not given here. The group $`S`$ is not compactly generated, so the question whether a compactly generated group of this kind has to be discrete stays open.
 
+**Compact subgroups.** [Caprace, Goffer, Lederle and Tsankov, Corollary 1.3](https://arxiv.org/pdf/2210.16297v2#page=2) show that the union of any uniformly recurrent subgroup consisting of compact subgroups lies in a compact normal subgroup. In a noncompact topologically simple group this leaves only the trivial subgroup in the compact case. The construction here also has to rule out proper nontrivial uniformly recurrent subgroups with noncompact members.
+
 ## Idea of the proof
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-elementary-group-without-urs/PROOF.md) builds $`S`$ from $`\mathrm{SL}_2(\mathbb Q_p)`$ by repeated infinite wreath powers whose levels are the dyadic rationals between 0 and 1, as in [the answer to the question on simple elementary groups](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simple-elementary-groups-rank/README.md) from the same list.

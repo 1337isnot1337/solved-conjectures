@@ -12,7 +12,9 @@ A [strong-guessing supplement](STRONG-GUESSING.md) shows that every coloring adm
 
 The sharp condition for a cofinal tail also depends on which ladder plays which role. For types normalized to end in one, requiring the earlier ladder to play the zero role needs bounded widths in the restricted forcing-axiom models. Allowing either role requires only bounded depth and lower reach. In this case even the earlier ladder’s point at the depth index can be made arbitrarily high below stationarily many later vertices, and this is the first possible index. For a literal family with mixed orientations, the width restriction applies to words ending in one and the two interleaving bounds apply to the others. [Forward tail bound](TAIL-COORDINATE.md) · [Role exchange and mixed orientations](ROLE-EXCHANGE-TAIL.md) · [Proof review and finite checks](TAIL-REVIEW.md)
 
-**Lean status:** none in the shared package. The result has a written proof and internal mathematical review. The finite script checks the identities for flags and model cuts. [Independent review](REVIEW.md) · [Finite checks](check_flags.py)
+**Lean status:** partial. Prove2Me verified @vincentmele’s port of Jaaaayden’s proof of [strong guessing](https://github.com/1337isnot1337/solved-conjectures/blob/660f80b8aa75a573f1bc283cbe1c57db55e24dbc/integrations/mission-proofs/GOALS-20261226.md#L11) with bounds on both depth and lower reach. The independence argument for Question 6.1 and the forcing extensions remain outside that proof.
+
+**Checks.** The result has a written proof and internal mathematical review. The finite script checks the identities for flags and model cuts. [Independent review](REVIEW.md) · [Finite checks](check_flags.py)
 
 ## External Lean proof of the mission goal
 

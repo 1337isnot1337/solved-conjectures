@@ -1,6 +1,6 @@
 # Linial’s path-partition conjecture: semicomplete quotients
 
-**Partial theorem.** A semicomplete substitution of modules satisfying the weak Linial inequality with concave packing profiles again satisfies the weak inequality and has a concave packing profile. This extends the [acyclic-quotient transfer](MODULE-REPLACEMENT.md). Direct written audit only; no independent review, formal verification, or priority claim. Unrestricted Linial remains open.
+**Partial theorem.** A semicomplete substitution of modules satisfying the weak Linial inequality with concave packing profiles again satisfies the weak inequality and has a concave packing profile. This extends the [acyclic-quotient transfer](MODULE-REPLACEMENT.md). Direct written audit only; no independent review, formal verification, or priority claim. [Lei, Shi and Yang](https://arxiv.org/abs/2612.28170) report proofs of both Linial inequalities for all digraphs.
 
 For a loopless quotient $`R`$, write $`Q=R[D_i]`$ for complete directed interfaces, $`\lambda_t`$ for maximum cover by at most $`t`$ disjoint directed paths, and $`\pi_k`$ for the minimum path cost truncated at $`k`$. A semicomplete quotient has at least one arc in one of the two directions between each pair. All digraphs are finite, with both directions permitted; a directed cycle may have length two.
 

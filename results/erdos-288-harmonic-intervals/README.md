@@ -12,6 +12,8 @@ For example take $`\theta=7/8`$. The bound eventually exceeds $`M(\log b)^\kappa
 
 [Separation theorem and proof](proof.md) · [Sources and audit](audit.md) · [Exact examples](check.py) · [Erdős 288](https://www.erdosproblems.com/288) · [Issue 1132](https://github.com/1337isnot1337/solved-conjectures/issues/1132)
 
+**Later results.** [Jason He’s project](https://github.com/jasonjche/erdos-288/blob/9d532440a87cbc6b9e407305c593a08a34629967/results/moment-separation/MomentCase.lean#L40-L50) gives a Lean theorem restricting the endpoints instead of the integer total. [Gao and Yuan, 25 December](https://github.com/AOZHIER/erdos-288-log-bounds/blob/e508a616b1cac39b558ec2a605777626738bb9f9/manuscript/singleton-complete-classification.tex#L218-L230), report exactly six triples when the second interval is a single reciprocal. Their [Lean theorem](https://github.com/AOZHIER/erdos-288-log-bounds/blob/e508a616b1cac39b558ec2a605777626738bb9f9/erdos288-singleton/Erdos288/Statement.lean#L10-L19) proves finiteness in that case. The [comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-288-harmonic-intervals/audit.md#other-restrictions) gives the precise ranges.
+
 ## How the two bounds fit together
 
 The [proof](proof.md) keeps the endpoint corrections to the logarithmic approximation of a harmonic sum. It expands many monomials in the two endpoints at once. Copies with different exponential factors let us impose many vanishing derivatives while controlling the size of the integer coefficients. A separate determinant argument prevents a small polynomial relation between the endpoints from invalidating the conclusion.

@@ -37,6 +37,8 @@ The bound holds on every Vega template and all homomorphic preimages, for all te
 - [Independent AI review and sources for the Vega theorem](REVIEW.md)
 - [Exact rational arithmetic checks](verify.py)
 
+**Other weighted certificates.** [Manoel Ferreira de Oliveira Neto, Theorem A](https://zenodo.org/records/23987647/files/Nota_Cientifica_Erdos23_v1_2.pdf#page=2) proves the bound for a region of weights on the circulant $`C_{21}(1,3,8)`$. The five specified vertices have equal weight and the other sixteen range independently over $`[24/25,26/25)`$, up to common scaling. [Jinji Li’s September archive](https://zenodo.org/records/22876896) reports a finite exchange check for 3,436 classes on 15 vertices. Neither calculation covers arbitrary triangle-free graphs.
+
 ## External Lean proofs
 
 [@Nickrobbins95](https://prove2.me/submissions/d715108a-1ed7-4287-a3c8-4cfa0c0a5f7c) proved the [weighted bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/prove2me/missions/erdos-23-vega/goal.lean) for every ordered crown. Prove2Me accepted the [Lean proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/live/erdos-23-vega.lean) and its [two supporting proofs](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/SUPPORT.md#ordered-crowns) on 26 December 2026. The dense case covers every triangle-free graph with normalized edge mass at least 19/100. The low-density argument requires the crown structure.

@@ -1,6 +1,6 @@
 # Erdős–Woods conjecture
 
-Research log for [issue #46](https://github.com/1337isnot1337/solved-conjectures/issues/46). The conjecture is open.
+**Updated 29 December 2026.** The existence of some fixed block length follows from the abc theorem. [Issue 46](https://github.com/1337isnot1337/solved-conjectures/issues/46#issuecomment-8014281633) now concerns length three. The argument for existence leaves that question open.
 
 Write $\mathop{\mathrm{rad}}(n)$ for the product of the distinct primes
 dividing a positive integer $n$. The conjecture asserts that an absolute
@@ -15,7 +15,25 @@ A matching block means these equalities for positive $x\lt y$.
 [Erdős Problem 850](https://www.erdosproblems.com/history/850)
 asks for the stronger statement that $k=3$ suffices.
 
-## Literature
+## What the abc theorem gives
+
+[Shorey and Tijdeman, §9](https://arxiv.org/abs/1612.05438) discuss the implication from abc. See the [Lean proof of ordinary abc](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/OAI/NumberTheory/ABC/Main.lean#L63-L91) and Andrew Sutherland’s verification reports for [OpenAI](https://math.mit.edu/~drew/abc/) and [Alpöge, Anonymous and Claude](https://math.mit.edu/~drew/alpoge-anon-claude/).
+
+Suppose the three positions starting at $`x\lt y`$ match. Every prime dividing $`y(y+1)(y+2)`$ then divides $`y-x`$. In the coprime triple
+
+```math
+1+y(y+2)=(y+1)^2
+```
+
+the radical is at most $`y-x\lt y`$. The square exceeds the radical to the power $`3/2`$. By abc with $`\epsilon=1/2`$ only finitely many such triples exist. This bounds $`y`$, hence there are only finitely many pairs of starts. For each pair choose a prime $`p\gt y-x`$ and an offset $`0\le i\lt p`$ for which $`p\mid y+i`$. Then $`p\nmid x+i`$. A common length of at least three extending past all these offsets rules out every pair.
+
+## Five, four and three terms
+
+[Mingze Gao’s Lean theorem](https://github.com/JonahGao786/erdos-woods-lean/blob/52ae783c03156ce69982fb866ed52228b8ebf476/ErdosWoods/ErdosWoods.lean#L27-L29) gives injectivity for **five** consecutive terms. For **four**, [justin, version 2, Theorem 1](https://hexagonmath.org/pdf/2612.04228v2#page=1) reports a stronger one-sided statement. For $`1\le x\lt y`$, at some offset from zero through three a prime dividing $`y+i`$ fails to divide $`x+i`$.
+
+For **three**, [Gao’s range results](https://github.com/JonahGao786/erdos-woods-lean/blob/52ae783c03156ce69982fb866ed52228b8ebf476/Sol850/RESULTS.md) exclude a match if $`x\le 100\,000`$ or $`y\le 10^{15}`$, with $`x\lt y`$. Separately, [justin, Corollary 2](https://hexagonmath.org/pdf/2612.05329v1#page=1) reports that a match requires $`\log(y+1)\lt 2^{31\,403\,743}`$, using the fixed-parameter comparison in Section 5. Here $`y+1`$ is the middle of the larger triple. These ranges leave a gap. We read the statements without rebuilding the Lean project or checking the two preprints in full.
+
+## Literature checked in November 2026
 
 - [Erdős, 1963, Problem 60](https://static.renyi.hu/~p_erdos/1963-14.pdf)
   gives the two-term family with starts $2^h-2$ and $2^h(2^h-2)$,
@@ -43,8 +61,7 @@ asks for the stronger statement that $k=3$ suffices.
   equality does not provide the termwise equalities above.
 
 The primary sources, recent preprints, problem discussion and related
-claims were checked in November 2026. No unconditional proof of a
-universal length and no family with unbounded matching length were found.
+claims were checked in November 2026, before the abc releases above.
 
 ## Every fixed algebraic curve contains finitely many matches
 
@@ -110,14 +127,9 @@ degree of $f-g$ is at most $\deg f + \deg g -1\le2d-1$.
 A nonzero rational function cannot have more distinct zeros than
 its pole degree. This contradicts the shared-fiber count.
 
-### Consequence
+### Scope
 
-If there are infinitely many length-three matches, their pairs are
-Zariski dense in the affine plane. The proof also gives a sufficient
-route to finiteness: an unconditional algebraic constraint placing
-all but finitely many matches on a proper closed subset would finish
-that step. The existing radical divisibility argument gives
-congruence constraints and does not establish such a containment.
+This curve argument proves finiteness on each fixed curve without invoking abc. The abc argument above proves global finiteness. Neither step rules out a single length-three match.
 
 ## Multiplicative dependence is excluded at every aligned position
 
@@ -204,5 +216,5 @@ $O(\eta^{-2}/\log^2(1/\eta))$. Taking
 $`\eta=(\log Y\,(\log\log Y)^2)^{-1/3}`$ proves the estimate.
 
 This bound controls the number of candidates below a height cutoff.
-A proof of an absolute upper bound on matching length still requires
-an argument covering arbitrarily sparse, unbounded pairs.
+The estimate alone allows sparse matches. The abc argument above gives
+a finite bound on matching length without establishing that three suffices.

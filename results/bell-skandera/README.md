@@ -1,6 +1,6 @@
 # Bell–Skandera conjecture
 
-**Related work.** The [all-degree argument here](https://github.com/1337isnot1337/solved-conjectures/issues/342#issuecomment-7650635192) dates to 12 December. [Liu and Zhang](https://arxiv.org/abs/2612.23850), submitted 15 December, give a stronger conclusion. The realizing simplicial complex can be chosen **balanced**. The present proof asserts ordinary simplicial realizability.
+**Related work.** [Vadim Genkin, Theorem 1.2](https://doi.org/10.5281/zenodo.24827064), proved the claim through degree 12 on 4 December. The [all-degree argument here](https://github.com/1337isnot1337/solved-conjectures/issues/342#issuecomment-7650635192) dates to 12 December. [Liu and Zhang](https://arxiv.org/abs/2612.23850), submitted 15 December, give a stronger conclusion. The realizing simplicial complex can be chosen **balanced**. The present proof asserts ordinary simplicial realizability.
 
 **Written proof in all degrees.** If a polynomial has only real roots, nonnegative integer coefficients and constant term one, then its coefficients count the faces of a finite simplicial complex. The coefficient of degree $j$ counts sets of size $j$, including the empty set at degree zero. The complex is closed under taking subsets.
 

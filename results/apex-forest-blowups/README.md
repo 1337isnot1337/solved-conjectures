@@ -9,7 +9,7 @@ How simple can $`H`$ be? For a proper minor-closed class $`\mathcal G`$ let $`f(
 1. "It is an intriguing open problem to determine" $`f(\mathcal G)`$. Is it at most two for every minor-closed class?
 2. For planar graphs, can $`H`$ be an *apex-forest*, a graph that becomes a forest when one vertex is deleted?
 
-A [December 2026 paper](https://arxiv.org/pdf/2612.21399#page=15) proves $`f\le2`$ for graphs without a $`K_5`$ minor and asks the first question again for $`K_t`$ with $`t\ge6`$ (Question 6.2).
+[Kaiyang Lan, Zhen Liu and Chuanshu Wu](https://arxiv.org/pdf/2612.21399#page=15) prove $`f\le2`$ for graphs without a $`K_5`$ minor and ask the first question again for $`K_t`$ with $`t\ge6`$ (Question 6.2).
 
 **Both answers are yes, and one theorem covers them.** For every proper minor-closed class $`\mathcal G`$ there is a constant $`c`$ such that every $`n`$-vertex graph in $`\mathcal G`$ is contained in $`H\boxtimes K_m`$ for some apex-forest $`H`$ and some $`m\le c\sqrt n`$. So $`f(\mathcal G)\le2`$ always. Since $`f(\mathcal G)\le1`$ holds exactly for classes of bounded treewidth, $`f(\mathcal G)=2`$ for all other proper minor-closed classes.
 
