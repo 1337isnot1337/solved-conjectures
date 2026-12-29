@@ -26,6 +26,7 @@ curve from a chosen vertex of a regular expander, without transitivity.
 gives cutoff if an abelian group of automorphisms has $`N^{o(1)}`$
 orbits on the $`N`$ vertices. It also gives a window bound for
 nonabelian actions in terms of orbit entropy and conjugacy class size.
+[The finite step from varentropy to total variation](window/README.md) is formalized in Lean.
 A [second example](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/transitive-expander-cutoff/abelian-obstruction.md)
 has conjugacy classes of size at most two in the chosen action,
 yet every abelian automorphism group needs at least the square root
