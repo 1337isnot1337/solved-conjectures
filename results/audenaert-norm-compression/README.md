@@ -14,7 +14,7 @@ We prove
 There is no restriction on block ranks, dimensions or singular values.
 The new interval relative to the
 [previous results](interval-audit.md) is $`1<p<398/299`$.
-[Trung Dung Vuong’s 14 December manuscript, Theorem 1.1](https://zenodo.org/records/25179211/files/Schatten%20norm%20compression.pdf#page=1), reports both comparisons in [Audenaert’s Conjecture 1](https://arxiv.org/pdf/math/0702186v2#page=2) for arbitrary compatible complex blocks. This includes the lower inequality for $`3/2<p<2`$ and the reverse inequality for $`2<p<3`$, the ranges left open in the 12 December audit. The proof here remains partial. This update compares statements only.
+[Trung Dung Vuong’s 14 December manuscript, Theorem 1.1](https://zenodo.org/records/25179211/files/Schatten%20norm%20compression.pdf#page=1) reports both comparisons in [Audenaert’s Conjecture 1](https://arxiv.org/pdf/math/0702186v2#page=2) for arbitrary compatible complex blocks. This includes the lower inequality for $`3/2<p<2`$ and the reverse inequality for $`2<p<3`$, the ranges left open in the 12 December audit. The proof here remains partial. This update compares statements only.
 
 ## The uniform bound
 

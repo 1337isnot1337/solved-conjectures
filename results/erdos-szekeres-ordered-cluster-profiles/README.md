@@ -6,7 +6,7 @@
 
 Exact cap, cup, and convex-position profiles transfer through ordered clusters with uniform mixed orientations. Compatible convex quotients with locally decomposable profiles satisfy the sharp conjectured threshold. The unrestricted conjecture remains open.
 
-**Unrestricted problem.** [Tomás Correia, Theorem 1](https://zenodo.org/records/25154297/files/erdos-szekeres-fourth-root.pdf#page=2), gives the general upper bound $`2^{n+O(n^{1/4})}`$. [Palomar](https://delphi.science/r/palomar/PALOMAR-2026-12-15-000033) reports a Lean check. The exact threshold here uses compatibility of the ordered clusters.
+**Unrestricted problem.** [Tomás Correia, Theorem 1](https://zenodo.org/records/25154297/files/erdos-szekeres-fourth-root.pdf#page=2) gives the general upper bound $`2^{n+O(n^{1/4})}`$. [Palomar](https://delphi.science/r/palomar/PALOMAR-2026-12-15-000033) reports a Lean check. The exact threshold here uses compatibility of the ordered clusters.
 
 [Proof and audit](PROOF.md) · [Research record](https://github.com/1337isnot1337/solved-conjectures/issues/394)
 

@@ -2,7 +2,7 @@
 
 **Scope.** This refutes the published auxiliary assertion about arbitrary binary matrices and the printed Algorithm A2. The matrix is not closed under bitwise OR. It does not refute Frankl's conjecture or rule out a stronger theorem that uses union closure directly. Direct written audit only; no independent review, formal verification, or priority claim.
 
-**Source of the example.** [Nelson Daniel Spence, June 2026](https://github.com/Fieldnote-Echo/frankl-conjecture-audit/blob/e86880271babdeab1eae75e467431d94b08d6145/frankl-conjecture-audit.tex#L113-L171), gives this matrix and the obstruction to Algorithm A2. Reading his rows in the order 5, 2, 4, 3, 1 gives the display below.
+**Source of the example.** [Nelson Daniel Spence, June 2026](https://github.com/Fieldnote-Echo/frankl-conjecture-audit/blob/e86880271babdeab1eae75e467431d94b08d6145/frankl-conjecture-audit.tex#L113-L171) gives this matrix and the obstruction to Algorithm A2. Reading his rows in the order 5, 2, 4, 3, 1 gives the display below.
 
 In [J. K. Abdurakhmanov, *An Algorithmic Proof of Frankl's Union-Closed Sets Conjecture*](https://www.researchgate.net/publication/400159567_AN_ALGORITHMIC_PROOF_OF_FRANKL%27S_UNION-CLOSED_SETS_CONJECTURE), January 2026, pp. 3–4, Theorem 1 asserts that a binary matrix with distinct rows, distinct nonzero columns, and A2 output True must have a column containing at least half ones. The application on pp. 6–8 uses this implication.
 

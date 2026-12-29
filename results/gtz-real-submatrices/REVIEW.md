@@ -1,6 +1,6 @@
 # Scope and checks for the sharp constant
 
-**Update on the unrestricted case.** [Abdul-Hadi, 16 December 2026](https://zenodo.org/records/25299746/files/real-gtz-6-3.pdf#page=1), reports the sharp $`1/6`$ squared bound and four equality classes for arbitrary row norms in the real six-by-three problem. We compared the statements without rerunning the [external interval computation](https://github.com/nazeeh111/open-mathematics/blob/a74b35411980e7a84a0ff5a30eed9ea5ec312ae7/problems/31-real-gtz/README.md). The review here covers the sharper equal-row-norm result.
+**Update on the unrestricted case.** [Abdul-Hadi, 16 December 2026](https://zenodo.org/records/25299746/files/real-gtz-6-3.pdf#page=1) reports the sharp $`1/6`$ squared bound and four equality classes for arbitrary row norms in the real six-by-three problem. We compared the statements without rerunning the [external interval computation](https://github.com/nazeeh111/open-mathematics/blob/a74b35411980e7a84a0ff5a30eed9ea5ec312ae7/problems/31-real-gtz/README.md). The review here covers the sharper equal-row-norm result.
 
 **11 December 2026.** This is a self-checked written result. There has been no independent mathematical review of the new argument. A later [Lean formalization](FORMALIZATION.md) covers the sharp bound and its attainment, not the equality classification. [The proof](sharp.md) and [paired block calculation](blocks.md) address the precise minimax question for six equal-norm rows and three orthonormal columns over the reals.
 

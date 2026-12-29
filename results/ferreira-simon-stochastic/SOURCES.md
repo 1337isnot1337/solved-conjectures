@@ -16,7 +16,7 @@ No earlier full resolution of the exact stochastic-order assertion was found in 
 
 ## Later and adjacent sources screened
 
-**December update.** [Kenier Castillo, Rui A. C. Ferreira and Thomas Simon, *On the parameter dependency of Mittag-Leffler functions*, version 2](https://arxiv.org/pdf/2512.04940v2#page=10), give a proof in Remark 3(b), pp. 10–11. They express the normalized variable through a sum over gamma arrival times and compare powers on one probability space. The earlier search below concerns the period before this revision.
+**December update.** [Kenier Castillo, Rui A. C. Ferreira and Thomas Simon, *On the parameter dependency of Mittag-Leffler functions*, version 2](https://arxiv.org/pdf/2512.04940v2#page=10) give a proof in Remark 3(b), pp. 10–11. They express the normalized variable through a sum over gamma arrival times and compare powers on one probability space. The earlier search below concerns the period before this revision.
 
 - [Thomas Simon's university publication list](https://pro.univ-lille.fr/thomas-simon/publications), displaying an update date of 29 August 2026, still lists arXiv:2512.04940 as a preprint. The listed later papers concern autoregressive persistence and beta-weighted nonlocal operators.
 - **Beghin, Leonenko, Simon and Vaz, *Beta-weighted non-local differential operators and related stochastic processes*, arXiv:2606.03661v1, 2 June 2026.** [PDF](https://arxiv.org/pdf/2606.03661). Introduction, main scope and searchable full text screened. It treats beta-weighted derivatives and inverse stable subordinators; no occurrence of “stochastic order” or “2512.04940” was found. No resolution of the present conjecture was located.
