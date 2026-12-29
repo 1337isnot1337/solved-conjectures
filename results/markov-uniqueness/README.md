@@ -21,7 +21,7 @@ $`M`$. Uniqueness holds if any of the following conditions is met.
 
 **Earlier exponent.** [Hu Tan and Ying Zhang](https://doi.org/10.5281/zenodo.23376954) had already obtained the exponent $`12/41`$ on 14 October 2026. The first test here increases the constant. The other two tests concern the companion numbers $`3M\pm2`$. See the [comparison of constants](power-audit.md#earlier-exponent-and-comparison-of-constants). The full conjecture remains open.
 
-**Bounds on the size of an exception.** Write $`T_0(x)=x`$ and $`T_{j+1}(x)=2^{T_j(x)}`$. [Fang, Li, Liao, Lu and Tang, version 5](https://hexagonmath.org/pdf/2612.05259v5#page=1) claim uniqueness whenever $`M\le T_3(8.741850290809137075237011365)`$ or $`M\ge T_2(8987)`$. [Webster Heffern](https://hexagonmath.org/pdf/2612.09821v1#page=1) separately reports a computational proof through $`\operatorname{arcosh}(3M/2)\le 2^{447}`$. These size tests leave an interval where the factorization tests here can still apply.
+**Bounds on the size of an exception.** Write $`T_0(x)=x`$ and $`T_{j+1}(x)=2^{T_j(x)}`$. [Fang, Li, Liao, Lu and Tang, version 5](https://hexagonmath.org/pdf/2612.05259v5#page=1) claim uniqueness whenever $`M\le T_3(8.741850290809137075237011365)`$ or $`M\ge T_2(8987)`$. [Webster Heffern](https://hexagonmath.org/pdf/2612.09821v1#page=1) separately reports a computational proof through $`\mathop{\mathrm{arcosh}}(3M/2)\le 2^{447}`$. These size tests leave an interval where the factorization tests here can still apply.
 
 The proof uses elementary integer arithmetic. The
 [interpolation checks](check_power.py) test identities and constants.

@@ -40,7 +40,7 @@ The [same paper's Problem 5](../johnson-nearly-sidon-blocks/README.md) concerns 
 
 ```math
 Q(A)\ge8\log\frac{1}{(\kappa-1)_++6n^{-1/2}}-45,
-\qquad \kappa=\frac{\operatorname{diam}(A)}{n^2}.
+\qquad \kappa=\frac{\mathop{\mathrm{diam}}(A)}{n^2}.
 ```
 
 The leading logarithmic coefficient $`8`$ agrees with the one in the [November profile note](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-153-sidon-gaps/PROFILES.md#a-leading-logarithmic-coefficient-near-the-minimal-diameter). We have not replayed Bendkule’s numerical certificate.

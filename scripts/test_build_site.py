@@ -183,6 +183,21 @@ class StatusChecks(unittest.TestCase):
             self.assertIn(f'<meta http-equiv="refresh" content="0; url={target}">', html)
             self.assertIn(f'href="{target}"', html)
 
+    def test_written_partial_results_receive_their_own_verification_notes(self):
+        rows = (
+            ('Erdős Matching Conjecture for matroid bases and covers', 'erdos-matching-matroid-bases', 'Matroid bases'),
+            ('Reed’s ω, Δ, χ conjecture: substitution surplus', 'reed-chromatic-substitution-surplus', 'Connected quotients'),
+            ("Tuza's conjecture", 'tuza-conjecture', 'Triangle packings'),
+        )
+        written = '\n'.join(f'| {label} | Not formalized | {note}. |' for label, _, note in rows)
+        b, results = self.builder(written_rows=written)
+        for label, slug, _ in rows:
+            results[slug] = Result(slug, label, 'Combinatorics', 'none', 'Claim', scope='partial')
+        b.check_authoritative_statuses(results)
+        for _, slug, note in rows:
+            self.assertEqual(results[slug].status_page, LEAN_STATUS_WRITTEN)
+            self.assertEqual(results[slug].checked_scope, note + '.')
+
     def test_written_supplements_do_not_inherit_overview_badges(self):
         with TemporaryDirectory() as directory:
             b = Builder(Path(directory), 'https://example.test/', 1)

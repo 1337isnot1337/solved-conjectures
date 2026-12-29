@@ -28,9 +28,9 @@ For this comparison take $`g_y,h_p,c_y`$ in [Sections 2 and 4 of the proof](http
 
 ```math
 \begin{aligned}
-D_p(t)&=T_p(t)-T_{p-1}(t)-T_p(t/p)\\
-      &=g_{p-1}(t)+g_p(t/p)-g_p(t)\\
-      &=h_p(t)-h_p(t/p).
+D_p(t)&=T_p(t)-T_{p-1}(t)-T_p(t/p)
+    \\&=g_{p-1}(t)+g_p(t/p)-g_p(t)
+    \\&=h_p(t)-h_p(t/p).
 \end{aligned}
 ```
 
