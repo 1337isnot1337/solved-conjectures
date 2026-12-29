@@ -2,6 +2,8 @@
 
 **Disproved.** OpenAI Codex and Cinna Davis constructed a [finite metric without a terminal set](https://github.com/1337isnot1337/solved-conjectures/blob/1e1b67f40c01a78743fbddb031d38b8e5a240acb/research/welton-khudairi-tuite-terminal-set/METRICS.md) and [transferred the obstruction to a finite graph of diameter four](https://github.com/1337isnot1337/solved-conjectures/blob/bdd4ac9df994095afd10bc3cce94ecb5c9fd437e/research/welton-khudairi-tuite-terminal-set/GRAPH.md). The [quantitative consequence](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/welton-khudairi-tuite-terminal-set/ROBUST.md) holds at every sufficiently large order. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/welton-khudairi-tuite-terminal-set/AUDIT.md) records the internal mathematical reviews and scope. No Lean verification or external refereeing is claimed.
 
+**Diameter three.** [Zixuan He, Section 2](https://worldresearchstate.com/research/papers/WRS-P013038/v/1/paper.pdf#page=2) points out a gap in the printed selection rule for Theorem 5 and gives a repair. Choose the least distance vector over the entire candidate pool before taking a maximal clique in that class. The existence statement survives. The diameter-four construction here is independent of this repair.
+
 ## Earlier positive results
 
 Terminal sets lift through gated subgraphs. For an arbitrary substitution into a connected quotient, terminal sets are characterized exactly by their quotient and module choices. In particular a smallest counterexample is prime for modular decomposition and has no proper gated subgraph with at least two vertices.

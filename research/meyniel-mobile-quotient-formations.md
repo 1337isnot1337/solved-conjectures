@@ -2,6 +2,8 @@
 
 **Status: finite structural partial. The unrestricted square-root conjecture remains open.** Direct written self-audit only; no independent mathematical review, formalization, or claim of priority.
 
+**A different quotient hypothesis.** [Yi Yu’s Theorem 1](https://zenodo.org/records/24812168/files/ext_wikipedia_meynielconjecture_meyniel_conjecture_sc_ext1.pdf#page=2) gives a bound in terms of the Euler genus of the bag quotient and the local costs. For $m$ bags inducing ambient geodesic paths and quotient genus at most $g$ in the Euler convention, the bound is $`1+2\sqrt{(2g+3)m}`$. The theorem here has separate mobility and reserve conditions.
+
 ## Statement
 
 Let $`G`$ be a finite connected graph partitioned into nonempty fibers $`R_q`$. The simple quotient $`Q`$ has one vertex per fiber and an edge for each pair of fibers joined by at least one edge of $`G`$. Write $`\partial^+ R_q`$ for vertices outside $`R_q`$ with a neighbor in $`R_q`$. Fix an integer $`p\ge1`$. A formation $`F_q`$ is a multiset of $`p`$ ambient positions; it need not lie in $`R_q`$. Assume:

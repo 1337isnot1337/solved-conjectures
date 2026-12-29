@@ -2,6 +2,8 @@
 
 **Source update, 29 December 2026.** [Zixuan He, Theorem 1](https://worldresearchstate.com/research/papers/WRS-P009420/v/1/paper.pdf#page=2) gives examples without relative-entropy or separation cutoff. The degrees grow with the graphs. [Section 5](https://worldresearchstate.com/research/papers/WRS-P009420/v/1/paper.pdf#page=8) distinguishes total variation and leaves the bounded-degree question open in that paper. This project studies total variation under a fixed degree bound.
 
+[Zixuan He’s 14 December paper](https://worldresearchstate.com/research/papers/WRS-P009492/v/1/paper.pdf#page=1) realizes every continuous nonincreasing total-variation profile with limits one and zero for simple random walk in continuous time on Cayley graphs of elementary abelian two-groups. The window $`w_n`$ there satisfies $`\sqrt{t_n}=o(w_n)`$ and $`w_n=o(t_n)`$. The degrees can grow. The bounded-degree question remains separate.
+
 [Issue #2446](https://github.com/1337isnot1337/solved-conjectures/issues/2446) ·
 [ProofAtlas 461, v36 correction 5](https://www.proofatlas.ai/open-problems/#problem-top500-omission-w041044-cutoff-for-vertex-transitive-expander-graphs) · 14 December 2026
 
