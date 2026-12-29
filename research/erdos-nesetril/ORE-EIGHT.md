@@ -50,8 +50,8 @@ For $`e=xy\in Q`$ use $`X=(N_P(x)\cup N_P(y))\setminus\{x,y\}`$. Vertices omitte
 \begin{aligned}
 d_H(e)
  &\le\sum_{z\in X}d_z-|E(P[X])|
-    +\sum_{u\in\{x,y\}}(d_u-p_u)(8-d_u)\\
- &\le 4|X|-|E(P[X])|+\sum_{u\in\{x,y\}}4(4-p_u)
+    +\sum_{u\in\{x,y\}}(d_u-p_u)(8-d_u)
+ \\ &\le 4|X|-|E(P[X])|+\sum_{u\in\{x,y\}}4(4-p_u)
  =d_{L(F)^2}(e).
 \end{aligned}
 ```
@@ -84,8 +84,8 @@ Write $`R`$ for the current graph of known edges, including any forced connector
 ```math
 U(e)=\sum_{z\in X}c_z-|E(R[X])|+
 \begin{cases}
-(c_y-d_R(y))(8-c_y),&y\in C,\\
-0,&y\notin C.
+(c_y-d_R(y))(8-c_y),&y\in C,
+\\ 0,&y\notin C.
 \end{cases}
 ```
 
