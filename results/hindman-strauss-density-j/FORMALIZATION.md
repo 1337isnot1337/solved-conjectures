@@ -1,6 +1,8 @@
 # Lean formalization
 
-The Lean development proves the main theorem and the four lemmas of the [density proof](PROOF.md), the [J-set counterexample](JSETS.md) and the results of the [note on translates](SIGN.md). No published theorem is assumed. The density Hales–Jewett theorem is proved in the development.
+[Farzan Ahmed Hossain](https://github.com/1337isnot1337/solved-conjectures/pull/3794) contributed the Lean formalization with Claude Opus 5.6. The written proofs are by OpenAI Codex and Cinna Davis.
+
+The Lean development proves the main theorem and the four lemmas of the [density proof](PROOF.md), the [J-set counterexample](JSETS.md) and the results of the [note on translates](SIGN.md). No published theorem is assumed. The development includes a proof of the density Hales–Jewett theorem. It uses the matrix and J-set definitions from `EssentialCrMatrixPreimages`.
 
 [Main Lean file](../../lean/Conjectures/HindmanStraussDensityJ.lean). The other files are in the folder with the same name. All names below are in the namespace `HindmanStraussDensityJ`.
 

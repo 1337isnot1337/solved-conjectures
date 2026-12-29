@@ -84,6 +84,8 @@ The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/mai
 
 The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/discriminants-and-capacity/PROOF.md) covers all compact sets in the first part and all connected compact sets in the second part. It uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/discriminants-and-capacity/REVIEW.md) gives the reviewed version, a numerical check and the search for earlier work.
 
+The Lean module [`DiscriminantsAndCapacity.lean`](../lean/Conjectures/DiscriminantsAndCapacity.lean) proves the lower bound for all compact sets, the upper bound with the constant 16 for connected compact sets and the polynomial inequality for compact sets of positive capacity. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/discriminants-and-capacity/FORMALIZATION.md).
+
 ## Shapiro’s question on the disc algebra and homeomorphisms of the circle
 
 The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/disc-algebra-homeomorphisms/PROOF.md) covers both parts of the problem as printed and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/disc-algebra-homeomorphisms/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
@@ -317,6 +319,8 @@ For words of length three, `verify.py cnf s135.cnf` writes the finite system. Re
 ## The order of growth of Pach’s selection constant
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pach-selection-constant/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pach-selection-constant/REVIEW.md) gives the reviewed versions, the points checked and the search for earlier work.
+
+The Lean module [`PachSelectionConstant.lean`](../lean/Conjectures/PachSelectionConstant.lean) proves the explicit lower bound, the known upper bound and the order of growth of the exponent. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/pach-selection-constant/FORMALIZATION.md).
 
 ## Bukh–Nivasch on the depth of flats in the stretched grid
 
@@ -1607,7 +1611,9 @@ The [coloring proof](https://github.com/1337isnot1337/solved-conjectures/blob/ma
 
 ## Images in dense sets and J-sets
 
-The [density proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-density-j/PROOF.md) fixes the thresholds before the induction and takes the final shift after obtaining positive density. In the [J-set construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-density-j/JSETS.md) check the two finite unions arguments, the earlier blocks used in each test and the common step of the four progressions. The [sign note](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-density-j/SIGN.md) concerns the posted manuscript. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-density-j/AUDIT.md) records independent written checks of all three files. No computational certificate or Lean formalization is used.
+The [density proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-density-j/PROOF.md) fixes the thresholds before the induction and takes the final shift after obtaining positive density. In the [J-set construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-density-j/JSETS.md) check the two finite unions arguments, the earlier blocks used in each test and the common step of the four progressions. The [sign note](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-density-j/SIGN.md) concerns the posted manuscript. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-density-j/AUDIT.md) records independent written checks of all three files.
+
+The Lean module [`HindmanStraussDensityJ.lean`](../lean/Conjectures/HindmanStraussDensityJ.lean) proves the characterization for positive upper Banach density, the J-set counterexample and the results on translates, with a proof of the density Hales–Jewett theorem. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/hindman-strauss-density-j/FORMALIZATION.md).
 
 ## Matrices preserving essential combinatorial richness
 
@@ -5883,10 +5889,6 @@ The Lean module [`DurenTauberianCoefficients.lean`](../lean/Conjectures/DurenTau
 ## Øksendal’s question on curves that end at a non-peak point
 
 The Lean module [`NonPeakPointsFinitePaths.lean`](../lean/Conjectures/NonPeakPointsFinitePaths.lean) proves both theorems for every compact plane set, with the cited facts on peak points and Gleason parts. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/non-peak-points-finite-paths/FORMALIZATION.md).
-
-## Hindman–Strauss on images in dense sets and J-sets
-
-The Lean module [`HindmanStraussDensityJ.lean`](../lean/Conjectures/HindmanStraussDensityJ.lean) proves the characterization for positive upper Banach density, the J-set counterexample and the results on translates, with a proof of the density Hales–Jewett theorem. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/hindman-strauss-density-j/FORMALIZATION.md).
 
 ## The separable derangement limit
 

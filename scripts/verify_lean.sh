@@ -11317,6 +11317,31 @@ modules=(
   Conjectures.CodegreeRigidity.Limits
   Conjectures.CodegreeRigidity.Order
   Conjectures.CodegreeRigidity
+  Conjectures.PachSelectionConstant.Asymptotics
+  Conjectures.PachSelectionConstant.Cells
+  Conjectures.PachSelectionConstant.Core
+  Conjectures.PachSelectionConstant.Cyclic
+  Conjectures.PachSelectionConstant.Defs
+  Conjectures.PachSelectionConstant.Gurvits
+  Conjectures.PachSelectionConstant.Lower
+  Conjectures.PachSelectionConstant.Measures
+  Conjectures.PachSelectionConstant.Position
+  Conjectures.PachSelectionConstant.Prekopa
+  Conjectures.PachSelectionConstant.Scaling
+  Conjectures.PachSelectionConstant.Upper
+  Conjectures.PachSelectionConstant
+  Conjectures.DiscriminantsAndCapacity.Area
+  Conjectures.DiscriminantsAndCapacity.Basic
+  Conjectures.DiscriminantsAndCapacity.Consequences
+  Conjectures.DiscriminantsAndCapacity.Constant
+  Conjectures.DiscriminantsAndCapacity.Determinant
+  Conjectures.DiscriminantsAndCapacity.Energy
+  Conjectures.DiscriminantsAndCapacity.ExteriorMap
+  Conjectures.DiscriminantsAndCapacity.Faber
+  Conjectures.DiscriminantsAndCapacity.LowerBound
+  Conjectures.DiscriminantsAndCapacity.Parseval
+  Conjectures.DiscriminantsAndCapacity.UpperBound
+  Conjectures.DiscriminantsAndCapacity
   Conjectures.HindmanStraussDensityJ.Blocks
   Conjectures.HindmanStraussDensityJ.BoxMeans
   Conjectures.HindmanStraussDensityJ.Cubes
