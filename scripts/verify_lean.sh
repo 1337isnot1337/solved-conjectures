@@ -11871,6 +11871,17 @@ modules=(
   Conjectures.CameronBiplaneExtremal.Traces
   Conjectures.CameronBiplaneExtremal.TypeTwo
   Conjectures.CameronBiplaneExtremal
+  Conjectures.ChowYuIndependentBases.AlmostSure
+  Conjectures.ChowYuIndependentBases.Basic
+  Conjectures.ChowYuIndependentBases.Correlation
+  Conjectures.ChowYuIndependentBases.DigitFactor
+  Conjectures.ChowYuIndependentBases.Dyadic
+  Conjectures.ChowYuIndependentBases.Fourier
+  Conjectures.ChowYuIndependentBases.Matveev
+  Conjectures.ChowYuIndependentBases.Variance
+  Conjectures.ChowYuIndependentBases.Visits
+  Conjectures.ChowYuIndependentBases.Words
+  Conjectures.ChowYuIndependentBases
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

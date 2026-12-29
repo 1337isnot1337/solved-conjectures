@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Partial Lean proof on missing-digit measures in independent bases
+
+New Lean modules prove [several components of the argument on independent bases](results/chow-yu-independent-bases/FORMALIZATION.md), among them the product bound for the Fourier transform and the second moment of orbit sums. The three main results have no Lean proof.
+
 ## 29 December 2026 — Lean proof on Cameron’s extremal problem related to biplanes
 
 New Lean modules prove that [the least number of blocks is asymptotic to the number of points](results/cameron-biplane-extremal/FORMALIZATION.md) for every fixed $`\lambda\ge2`$. For $`\lambda=2`$ this is Problem BCC17.4 of Gutin and Cameron.
