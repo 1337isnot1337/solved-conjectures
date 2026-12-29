@@ -1,5 +1,7 @@
 # Lean formalization of the Gaussian criterion for skew tableaux
 
+[Farzan Ahmed Hossain](https://github.com/1337isnot1337/solved-conjectures/pull/3813) contributed the Lean formalization with Claude Opus 5.6.
+
 The [Lean module](../../lean/Conjectures/BksSkewNormality.lean) proves the criterion of [PROOF.md](PROOF.md), which is Conjecture 8.6 of Billey, Konvalinka and Swanson, and the boundary limit. No theorem is assumed: the results that the written proof cites (Greene's theorem, the tableau correspondence, the skew Schur expansion, the hook formula for the major index, and the two limit theorems for straight shapes) are proved in the submodules in the form needed.
 
 ## Final theorems

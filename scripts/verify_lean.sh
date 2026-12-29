@@ -11497,6 +11497,31 @@ modules=(
   Conjectures.RamaniCrownBlocks.Range
   Conjectures.RamaniCrownBlocks.Turan
   Conjectures.RamaniCrownBlocks
+  Conjectures.AcyclicGenusUniversal.Bound
+  Conjectures.AcyclicGenusUniversal.Bridge
+  Conjectures.AcyclicGenusUniversal.Chord
+  Conjectures.AcyclicGenusUniversal.Defs
+  Conjectures.AcyclicGenusUniversal.Degree
+  Conjectures.AcyclicGenusUniversal.Genus
+  Conjectures.AcyclicGenusUniversal.Gluing
+  Conjectures.AcyclicGenusUniversal.Order
+  Conjectures.AcyclicGenusUniversal.Product
+  Conjectures.AcyclicGenusUniversal.Ring
+  Conjectures.AcyclicGenusUniversal.Sparse
+  Conjectures.AcyclicGenusUniversal
+  Conjectures.TreeTreewidthGrids.Chains
+  Conjectures.TreeTreewidthGrids.DegreeSeven
+  Conjectures.TreeTreewidthGrids.Filling
+  Conjectures.TreeTreewidthGrids.FixedPoint
+  Conjectures.TreeTreewidthGrids.Gadget
+  Conjectures.TreeTreewidthGrids.Glue
+  Conjectures.TreeTreewidthGrids.Hitting
+  Conjectures.TreeTreewidthGrids.Induced
+  Conjectures.TreeTreewidthGrids.Overlap
+  Conjectures.TreeTreewidthGrids.Planes
+  Conjectures.TreeTreewidthGrids.Realization
+  Conjectures.TreeTreewidthGrids.Theorems
+  Conjectures.TreeTreewidthGrids
   Conjectures.BksSkewNormality.Count
   Conjectures.BksSkewNormality.Coupling
   Conjectures.BksSkewNormality.Defs
