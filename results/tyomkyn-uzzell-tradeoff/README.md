@@ -2,7 +2,7 @@
 
 **Partial result.** We determine the integer minimum for triangle-free graphs and the asymptotic proportion for every fixed forbidden clique size. The general integer minimum is open.
 
-**Lean status:** none. Written proofs with finite checks and no independent mathematical review. [Sources, scope and review](REVIEW.md).
+**Lean status:** none. Written proofs with finite checks and no independent mathematical review. The [research branch](https://github.com/1337isnot1337/solved-conjectures/blob/d825eca65bffcf4a2584d44b7a1743f1e0d5d7c1/research/tyomkyn-uzzell-tradeoff/README.md) also has Lean files for a [representative lemma](https://github.com/1337isnot1337/solved-conjectures/blob/d825eca65bffcf4a2584d44b7a1743f1e0d5d7c1/research/tyomkyn-uzzell-tradeoff/TwinRepresentatives.lean) and [inequalities for recipient maps](https://github.com/1337isnot1337/solved-conjectures/blob/d825eca65bffcf4a2584d44b7a1743f1e0d5d7c1/research/tyomkyn-uzzell-tradeoff/TwinRecipients.lean) used in further estimates. Those files do not verify the threshold formulas here. [Sources, scope and review](REVIEW.md).
 
 [Tyomkyn and Uzzell, Question 5.3, p. 22](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v22i3p9/pdf#page=22) asks about equal open neighborhoods in maximal $`K_{r+1}`$-free graphs on $`n`$ vertices with at least $`t_r(n)-cn\log_2 n`$ edges. Here $`t_r(n)`$ is the balanced Turán edge count. We write $`T_r(n,c)`$ for the minimum number of vertices with a twin and $`S=n-T_r(n,c)`$ for the largest number without a twin. The preprint calls this [Question 3.14](https://arxiv.org/pdf/1409.8665v1#page=11).
 

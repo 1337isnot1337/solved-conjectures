@@ -13,10 +13,10 @@ A subset $`T`$ of a group is *$`n`$-thin* if for every finite set $`F`$ of group
 **What was known.**
 
 - The answer is yes for [countable groups](https://arxiv.org/abs/1308.1497) and for abelian groups of cardinality $`\aleph_1`$ ([Theorem 4.4](https://doi.org/10.4995/agt.2015.3584)), both in papers of I. Protasov and S. Slobodianiuk.
-- In every group of cardinality $`\aleph_1`$, $`n^2`$ thin sets are enough.
+- Protasov and Slobodianiuk’s earlier bound at $`\aleph_1`$ was $`n^2`$ thin sets.
 - G. Bergman found a group of cardinality $`\aleph_2`$ with a 2-thin subset that is not a union of two thin sets.
 
-**What it does not say.** We do not know the least number of thin sets that is always enough at $`\aleph_1`$. It is more than $`n`$ and at most $`n^2`$.
+**Number of pieces.** The counterexample here gives a lower bound of $`n+1`$. With Infinilux’s upper bound the ZFC range is $`n+1`$ through $`2n-1`$, so three pieces are optimal for $`n=2`$. Under CH, Infinilux gives the matching lower bound $`2n-1`$ for each $`n\ge2`$.
 
 [Proof](PROOF.md) · [Review](REVIEW.md) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3550)
 
