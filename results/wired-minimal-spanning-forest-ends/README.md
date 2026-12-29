@@ -28,7 +28,7 @@ Such chains do not exist if $`q`$ is close to $`M`$. For a finite set $`W`$ of v
 
 ## Verification
 
-The [proof](PROOF.md) is written, about two pages, and is not Lean verified. It uses the theorem of Hermon and Hutchcroft and the absence of infinite clusters at the critical value ([Timár 2006](https://doi.org/10.1214/009117906000000494), [Hutchcroft 2016](https://arxiv.org/abs/1605.05301)). The [review record](REVIEW.md) says who read it and what was checked. A [small program](check.py) tests the counting inequality exactly on small graphs. The proof does not depend on it. It uses only the Python standard library. From this directory, run
+The [proof](PROOF.md) is written, about two pages. **Lean status:** partial. The [Lean formalization](FORMALIZATION.md) proves Theorem 2 under its stated percolation hypotheses, without a symmetry assumption. Theorem 1 for nonamenable quasi-transitive graphs relies on two results that Lean takes as hypotheses. Hutchcroft’s theorem rules out infinite clusters at criticality. Hermon and Hutchcroft’s theorem gives the exponential tail estimate above criticality. The written proof uses the theorem of Hermon and Hutchcroft and the absence of infinite clusters at the critical value ([Timár 2006](https://doi.org/10.1214/009117906000000494), [Hutchcroft 2016](https://arxiv.org/abs/1605.05301)). The [review record](REVIEW.md) says who read it and what was checked. A [small program](check.py) tests the counting inequality exactly on small graphs. The proof does not depend on it. It uses only the Python standard library. From this directory, run
 
 ```sh
 python3 -I -B check.py

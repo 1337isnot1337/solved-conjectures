@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Partial Lean proof on wired minimal spanning forests
+
+New Lean modules prove [a condition under which every tree of the wired minimal spanning forest has one end](results/wired-minimal-spanning-forest-ends/FORMALIZATION.md), without any symmetry of the graph. The answer for nonunimodular transitive graphs is derived from two published percolation theorems, which are not proved in Lean.
+
 ## 29 December 2026 — Partial Lean proof on nonnegative numerators
 
 New Lean modules prove [cases of the conjecture of Banerjee, Bringmann and Keith on nonnegative numerators](results/bbk-nonnegative-numerators/FORMALIZATION.md): all pairs with n at most 15 or k at most 17, and the pairs in which one parameter is large compared with the other. The general statement is derived from a finite computation and the estimates of an earlier written proof, which are not proved in Lean.

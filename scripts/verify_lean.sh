@@ -11700,6 +11700,17 @@ modules=(
   Conjectures.BbkNonnegativeNumerators.Sumset
   Conjectures.BbkNonnegativeNumerators.Unmixed
   Conjectures.BbkNonnegativeNumerators
+  Conjectures.WiredMinimalSpanningForestEnds.Amenability
+  Conjectures.WiredMinimalSpanningForestEnds.Basic
+  Conjectures.WiredMinimalSpanningForestEnds.Behind
+  Conjectures.WiredMinimalSpanningForestEnds.Counting
+  Conjectures.WiredMinimalSpanningForestEnds.Cylinders
+  Conjectures.WiredMinimalSpanningForestEnds.Forest
+  Conjectures.WiredMinimalSpanningForestEnds.Intervals
+  Conjectures.WiredMinimalSpanningForestEnds.Joining
+  Conjectures.WiredMinimalSpanningForestEnds.Lines
+  Conjectures.WiredMinimalSpanningForestEnds.OneEnd
+  Conjectures.WiredMinimalSpanningForestEnds
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

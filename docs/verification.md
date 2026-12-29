@@ -5319,6 +5319,8 @@ python3 -I -B results/wired-minimal-spanning-forest-ends/check.py
 
 It tests the counting inequality of Lemma 1 with exact arithmetic on small graphs. It does not prove the theorem.
 
+The Lean module [`WiredMinimalSpanningForestEnds.lean`](../lean/Conjectures/WiredMinimalSpanningForestEnds.lean) proves Theorem 2, its lemmas and the general condition of Remark 2. For Theorem 1, Lean assumes Hutchcroft’s result on critical percolation and Hermon and Hutchcroft’s exponential tail estimate. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/wired-minimal-spanning-forest-ends/FORMALIZATION.md).
+
 ## Lyons–Peres on the uniqueness threshold and invariant spanning trees
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/uniqueness-threshold-invariant-spanning-trees/PROOF.md) is written. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/uniqueness-threshold-invariant-spanning-trees/REVIEW.md) records who read it. The following check uses only the Python standard library.
