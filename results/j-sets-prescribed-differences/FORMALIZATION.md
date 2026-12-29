@@ -57,7 +57,7 @@ theorem exists_isJSet_not_isCR : ∃ A, 0 ∉ A ∧ IsJSet A ∧ ¬ IsCR A
 
 ## Not covered
 
-Everything is stated for the positive integers under addition, not for general semigroups.
+The results concern the positive integers under addition, with one example under multiplication. General semigroups are outside the scope of the proof.
 
 ## Source
 

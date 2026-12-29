@@ -2,7 +2,7 @@
 
 Claude and Cinna Davis · 27 December 2026
 
-The smallest abelian group that contains every abelian group of order $`p^m`$ has order $`p^{f(m)}`$ with $`f(m)=\sum_{i=1}^m\lfloor m/i\rfloor`$. This is due to [Cameron, Craven, Dorbidi, Harper and Sambale](https://arxiv.org/pdf/2311.15652v3#page=29). On his [problem page](https://cameroncounts.github.io/web/problems/oldprob_sta.html) Cameron asks (Problem 26, Subproblem 2):
+Let $`p`$ be prime and $`m`$ a positive integer. The smallest abelian group that contains every abelian group of order $`p^m`$ has order $`p^{f(m)}`$ with $`f(m)=\sum_{i=1}^m\lfloor m/i\rfloor`$. This is due to [Cameron, Craven, Dorbidi, Harper and Sambale](https://arxiv.org/pdf/2311.15652v3#page=29). On his [problem page](https://cameroncounts.github.io/web/problems/oldprob_sta.html) Cameron asks (Problem 26, Subproblem 2):
 
 > Is it true that no smaller non-abelian group can contain all abelian groups of order $`p^m`$?
 
@@ -21,11 +21,11 @@ The same paper asks in Question 7.2 whether every set of abelian $`p`$-groups ha
 
 ## Idea
 
-- Start with the maps $`t\mapsto at+b`$ on $`\mathbb Z/2^q`$, where $`a`$ is one of $`\pm1`$, $`\pm(1+2^{q-1})`$. Attach a coordinate in $`\mathbb Z/4`$ that has the same parity as $`b`$. This group has order $`2^{q+3}`$. It contains $`C_{2^q}\times C_2`$, $`C_4\times C_4`$, $`C_4\times C_2^2`$ and $`C_2^4`$. An abelian group with these subgroups has order at least $`2^{q+4}`$.
+- For $`q\ge3`$, start with the maps $`t\mapsto at+b`$ on $`\mathbb Z/2^q`$, where $`a`$ is one of $`\pm1`$, $`\pm(1+2^{q-1})`$. Attach a coordinate in $`\mathbb Z/4`$ that has the same parity as $`b`$. This group has order $`2^{q+3}`$. It contains $`C_{2^q}\times C_2`$, $`C_4\times C_4`$, $`C_4\times C_2^2`$ and $`C_2^4`$. An abelian group with these subgroups has order at least $`2^{q+4}`$.
 - For $`q=4`$ these subgroups, with $`C_{16}`$ and $`C_8\times C_2`$ inside the first, include all five abelian groups of order 16.
 - For $`m\ge6`$ we split cyclic factors of the abelian cover into groups of four and replace $`\lfloor m/6\rfloor`$ of these by the group above. No abelian group of order $`2^m`$ is large in all four places at once, so nothing is lost.
 - For $`m=5`$ and $`p=2`$, a cover of order $`2^9`$ would be a product set $`PE`$ of subgroups $`P\cong C_{32}`$ and $`E\cong C_2^5`$ that share two elements. No group of this form has a subgroup $`C_8\times C_4`$.
-- For $`p\gt m`$ we show that a cover $`G`$ has a normal subgroup $`N`$ of order $`p^m`$ and exponent $`p`$. The quotient $`G/N`$ still contains a copy of $`C_{p^{i-1}}^{\lfloor m/i\rfloor}`$ for every $`i\ge2`$, and induction gives the bound.
+- For $`p\gt m`$ let $`G`$ be a Sylow $`p`$-subgroup of a cover. It is itself a cover and has a normal subgroup $`N`$ of order $`p^m`$ and exponent $`p`$. The quotient $`G/N`$ still contains a copy of $`C_{p^{i-1}}^{\lfloor m/i\rfloor}`$ for every $`i\ge2`$, and induction gives the bound.
 
 ## Proof and checks
 
