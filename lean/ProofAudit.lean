@@ -20358,7 +20358,25 @@ run_cmd do
     `CantorMahlerKoksma.dimH_cantor_unequal_pos,
     `CantorMahlerKoksma.prescribed_all_degrees,
     `CantorMahlerKoksma.cantor_all_degrees,
-    `CantorMahlerKoksma.radical_form_lower]
+    `CantorMahlerKoksma.radical_form_lower,
+    `WeltonKhudairiTuiteTerminalSet.exists_metric_no_terminal,
+    `WeltonKhudairiTuiteTerminalSet.transfer_metric,
+    `WeltonKhudairiTuiteTerminalSet.exists_graph_no_terminal,
+    `WeltonKhudairiTuiteTerminalSet.exists_graph_no_terminal_of_large,
+    `WeltonKhudairiTuiteTerminalSet.terminal_set_conjecture_false,
+    `WeltonKhudairiTuiteTerminalSet.positive_fraction_unwitnessed,
+    `WeltonKhudairiTuiteTerminalSet.positive_fraction_no_shortest_path,
+    `WeltonKhudairiTuiteTerminalSet.exists_isTerminal_of_diam_le_three,
+    `WeltonKhudairiTuiteTerminalSet.four_le_diam_of_no_terminal,
+    `WeltonKhudairiTuiteTerminalSet.isTerminal_univ_top,
+    `WeltonKhudairiTuiteTerminalSet.exists_square_no_layer,
+    `WeltonKhudairiTuiteTerminalSet.no_maximal_in_layer,
+    `WeltonKhudairiTuiteTerminalSet.maximal_layer_iff,
+    `WeltonKhudairiTuiteTerminalSet.isTerminal_iff,
+    `WeltonKhudairiTuiteTerminalSet.generalPosition_iff,
+    `WeltonKhudairiTuiteTerminalSet.witnesses_iff,
+    `WeltonKhudairiTuiteTerminalSet.exists_ramsey,
+    `WeltonKhudairiTuiteTerminalSet.exists_small_clusters]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
