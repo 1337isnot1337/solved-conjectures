@@ -2,7 +2,7 @@
 
 **Erdős–Gyárfás ([#296](https://github.com/1337isnot1337/solved-conjectures/issues/296)).** Extension of the [paired-overlap obstruction](OVERLAPPING-CENTER-END-OBSTRUCTION.md); direct self-audit only. No priority or general-resolution claim.
 
-**Theorem.** In the four-isolated-center branch with a nontrivial tight-cut decomposition, neither leaf factor can hold an overlapping two-center cluster. Thus every such survivor has its four isolated degree-two centers in disjoint stars. The proof uses only finitely many fixed boundary templates derived from the planar cap; it does not enumerate whole graphs or conjecture instances by order.
+**Theorem.** Suppose the physical graph has no cycle of length 4, 8 or 16. In the four-isolated-center branch with a nontrivial tight-cut decomposition, neither leaf factor can hold an overlapping two-center cluster. Thus every such survivor has its four isolated degree-two centers in disjoint stars. The proof uses only finitely many fixed boundary templates derived from the planar cap; it does not enumerate whole graphs or conjecture instances by order.
 
 ## 1. The two remaining end types
 
@@ -23,5 +23,7 @@ In all three cases the non-cap vertices on the two-edge square paths (the corner
 ## 3. Exact boundary gluing
 
 The [standalone replay](verify_mixed_overlap_end.py) forms the hexagon-plus-pendant on the left, with or without the single possible opposite-color thin block. In the latter case the incoming joins must be at the pendant and opposite hexagon position, as already proved. To the right it places each necessary retained-square template: one missing square in the five-ordinary-port case, five retained squares in the adjacent-root/no-duplicate case, and one missing square in the four-position duplicate case. It checks every bijection of five free incidences, deduplicating repeated destination labels. It rejects loops, parallel edges, or any addition closing a simple 4-, 8-, or 16-cycle. The incremental test is exact: a newly created cycle must use the new edge, with the remaining old path having length three, seven or fifteen. Any surviving physical end would have a subgraph in this list, and no added cycle relies on discarded edges. The replay gives zero survivors in all 40 template-and-step combinations: ten ordinary-port cases, six adjacent-root/no-duplicate cases, and 24 duplicate cases.
+
+**Check on the boundary test.** Replacing the path lengths `(3,7,15)` by `(3,7)` in `survivor_count` gives the same 40 zero counts. Thus the last gluing test alone never needs to reject a 16-cycle. This comparison starts with the same boundary templates and leaves the hypotheses of the preceding reductions unchanged.
 
 This eliminates the one-overlap end. For disjoint short stars, the [tight-leaf argument](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-gyarfas-abelian-covers/TWO-SHORT-STARS-IN-A-TIGHT-LEAF.md) excludes the tight cut under the disjoint doubled-pair condition. If two literal doubles shared a root, the [collision argument for literal edges](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-gyarfas-abelian-covers/TWO-ONE-ONE-ONE-ONE-PARALLEL-COLLISIONS.md) would give an 8-cycle. The general conjecture remains open.

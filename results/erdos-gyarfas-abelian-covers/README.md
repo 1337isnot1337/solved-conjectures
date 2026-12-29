@@ -20,7 +20,7 @@ The unranked [four-port residue theorem](FOUR-PORT-RESIDUES.md) and [matched-sho
 
 The [isolated-center tight-cut path](ISOLATED-CENTER-DECOMPOSITION-BOUND.md) is a separate unranked theorem: in the stated four-isolated-center case a nontrivial decomposition is a path with a bounded clean interior and order at most 214. See [two-cap classification](CLEAN-TWO-CAP-BRACES.md) and [thin-run replay](CLEAN-TIGHT-CUT-CHAIN-BOUND.md). No independent review, priority claim, or general resolution.
 
-The [four-defect allowed-component restriction](NO-ADJACENT-UNMARKED-CENTERS.md) excludes adjacent degree-two vertices; the [brace refinement](SHARPER-ISOLATED-BRACE-BOUND.md) and [overlap-end obstruction](MIXED-OVERLAP-END-OBSTRUCTION.md) give the stated component bound and exclude overlapping terminal stars in the nontrivial path case. Unranked partials, no general resolution or independent mathematical review.
+The [four-defect allowed-component restriction](NO-ADJACENT-UNMARKED-CENTERS.md) excludes adjacent degree-two vertices. The [brace refinement](SHARPER-ISOLATED-BRACE-BOUND.md) gives the stated component bound. In the nontrivial path case the [overlap-end obstruction](MIXED-OVERLAP-END-OBSTRUCTION.md) excludes overlapping terminal stars when the physical graph has no 4-, 8- or 16-cycle. These unranked partial results have no independent mathematical review. The general question remains open.
 
 The separate [mixed-seam ring certificate](RING-WINDOW.md) is an unranked, conditional partial theorem about terminal path intervals. It has a written proof and finite arithmetic replay, but no independent review or Lean formalization. It is not part of the checked abelian-cover theorem.
 
