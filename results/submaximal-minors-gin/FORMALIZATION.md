@@ -1,5 +1,7 @@
 # Lean formalization: generic initial ideals of submaximal minors
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3783) with Claude Opus 5.6.
+
 The module [SubmaximalMinorsGin](../../lean/Conjectures/SubmaximalMinorsGin.lean) proves Theorem 1 of the [written proof](PROOF.md) without any assumption beyond its hypotheses. This includes the positive answer to Question 2 of [Yu](https://arxiv.org/abs/2506.05193). Corollary 2 is proved under one explicit assumption, `YuResults K`, which contains Yu's results for the other matrix sizes. The formalization is therefore partial.
 
 ## Main statements

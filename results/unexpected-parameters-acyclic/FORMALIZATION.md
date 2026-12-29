@@ -1,5 +1,7 @@
 # Lean formalization of unexpected systems of parameters of acyclic complexes
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3778) with Claude Opus 5.6.
+
 All three theorems of the [written proof](PROOF.md) are proved in Lean, without assumed results. They answer Question 7.2 of [Holleben's paper](https://arxiv.org/abs/2510.10884). The final statements are in the [main module](../../lean/Conjectures/UnexpectedParametersAcyclic.lean), in the namespace `UnexpectedParametersAcyclic`.
 
 ## Results

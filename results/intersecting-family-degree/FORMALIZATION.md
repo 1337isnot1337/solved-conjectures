@@ -1,5 +1,7 @@
 # Lean formalization of the degree bound for intersecting families
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3781) with Claude Opus 5.6.
+
 The theorem of the [written proof](PROOF.md), the example at $`n=2k+1`$ and the absolute constant for all ranks are proved in Lean, with no unproved hypothesis. The [main module](../../lean/Conjectures/IntersectingFamilyDegree.lean) contains the definitions of the degree sequence and the final theorems. The steps of the proof are in the submodules listed below. All declarations are in the namespace `IntersectingFamilyDegree`.
 
 ## Definitions
