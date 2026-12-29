@@ -11906,6 +11906,14 @@ modules=(
   Conjectures.BugeaudCantorSelfNormal.Translates
   Conjectures.BugeaudCantorSelfNormal.Words
   Conjectures.BugeaudCantorSelfNormal
+  Conjectures.StretchedGridFlats.Basis
+  Conjectures.StretchedGridFlats.Depth
+  Conjectures.StretchedGridFlats.Glue
+  Conjectures.StretchedGridFlats.Induction
+  Conjectures.StretchedGridFlats.Statements
+  Conjectures.StretchedGridFlats.Step
+  Conjectures.StretchedGridFlats.Transfer
+  Conjectures.StretchedGridFlats
   Conjectures.CantorMahlerKoksma.Compete
   Conjectures.CantorMahlerKoksma.Criterion
   Conjectures.CantorMahlerKoksma.Defs

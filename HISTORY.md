@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Lean proof on the depth of flats in the stretched grid
+
+New Lean modules prove [the conjecture of Bukh and Nivasch on the stretched grid](results/stretched-grid-flats/FORMALIZATION.md) in every dimension and for flats of every dimension. They also prove that the constant in the centerflat conjecture cannot be larger than conjectured.
+
 ## 29 December 2026 — Lean proof on unequal approximation exponents in the Cantor set
 
 New Lean modules prove [the answer to Bugeaud’s Problem 10.38 on the middle-third Cantor set](results/cantor-mahler-koksma/FORMALIZATION.md). They cover the theorem with prescribed exponents in finitely many degrees and the theorem for all degrees at once, with the stated dimensions.
