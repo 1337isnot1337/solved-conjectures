@@ -98,10 +98,11 @@ Boolean term orders, flippable pairs and variants of the Fibonacci prediction.
   Zenodo, figshare and ResearchGate records. The two indexed citation
   matches concern [weak order polytopes](https://arxiv.org/abs/2008.03799)
   and [stable belief revision](https://arxiv.org/abs/2509.02495).
-  [He’s capacity bound](https://doi.org/10.5281/zenodo.25147433)
-  and [result on flip components](https://doi.org/10.5281/zenodo.25148063)
-  were deposited on 13 December. They address an upper estimate and
-  connectivity, respectively.
+  He’s two registrations on 13 December cover a [capacity bound](https://doi.org/10.5281/zenodo.25147433)
+  and [flip components](https://doi.org/10.5281/zenodo.25148063).
+  [Theorem 1](https://worldresearchstate.com/research/papers/WRS-P008962/v/1/paper.pdf#page=2) in the first paper gives an upper estimate and leaves the Fibonacci conjecture open.
+  In the second paper, [Theorem 2](https://worldresearchstate.com/research/papers/WRS-P009181/v/1/paper.pdf#page=5) gives a disconnected flip graph for every $`n\ge135`$.
+  The counterexample here uses eight atoms.
 * I checked indexed code and discussions in the Omega Institute tracker,
   Principia Math, Lee Marshall's collection and releases, formal-conjectures,
   Mathlib, open-math-agents, Formalpedia, the Justin Sun Prize, graph-theory-AI,

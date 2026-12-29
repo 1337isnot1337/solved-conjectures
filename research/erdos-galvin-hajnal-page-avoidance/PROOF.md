@@ -2,7 +2,7 @@
 
 **Status:** A short four-tuple realization of an existence result already implied by Komjáth (2020). This is not counted as a newly resolved problem.
 
-**Related work.** [Zixuan He’s 3 December 2026 abstract](https://api.datacite.org/dois/10.5281/zenodo.24793738) discusses which finite patterns must occur in every uncountably chromatic host of arbitrary size. It credits [Li’s three-uniform classification](https://arxiv.org/abs/2606.24882). The construction here fixes the size and chromatic number simultaneously. The [deposit](https://zenodo.org/records/24793739) was removed on 18 December. This comparison uses only the surviving abstract.
+**Related work.** [Zixuan He’s Theorem 1](https://worldresearchstate.com/research/papers/WRS-P001992/v/1/paper.pdf#page=2) classifies the finite uniform patterns that must occur in every uncountably chromatic host of unrestricted size. He credits [Li’s three-uniform classification](https://arxiv.org/abs/2606.24882). [Corollary 4](https://worldresearchstate.com/research/papers/WRS-P001992/v/1/paper.pdf#page=5) controls the chromatic number of the avoiding host. The construction here prescribes its size and chromatic number simultaneously. The [3 December 2026 registration](https://api.datacite.org/dois/10.5281/zenodo.24793738) survives [removal of the deposit](https://zenodo.org/records/24793739).
 
 **Theorem (ZFC).** For every infinite cardinal $`\kappa`$ there is a triple system on exactly $`\kappa`$ vertices with chromatic number exactly $`\kappa`$ such that, for any pair $`u,v`$, no two distinct completions of $`u,v`$ belong together to any triple. It therefore simultaneously avoids $`T_9`$ and $`T_3`$.
 

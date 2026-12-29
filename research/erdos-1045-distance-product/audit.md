@@ -19,6 +19,8 @@ regular-polygon answer.
   through 15 by a window argument. The [order 17 paper](https://doi.org/10.5281/zenodo.24664002)
   relies on that reduction. Other deposits concern [orders 6–9](https://doi.org/10.5281/zenodo.23433568)
   or [local maximality](https://doi.org/10.5281/zenodo.24797805).
+  [He’s Theorem 1](https://worldresearchstate.com/research/papers/WRS-P002293/v/1/paper.pdf#page=2) gives quadratic stability near the regular polygon for every
+  odd $`n\ge5`$. Global maximality requires control outside that neighborhood.
   The [Open Math Agents estimate](https://github.com/lefttosolve2/open-math-agents/pull/9568)
   gives Pommerenke's exponential factor, which is insufficient for the exact answer.
 - Classical mean-chord inequalities impose other normalizations.
