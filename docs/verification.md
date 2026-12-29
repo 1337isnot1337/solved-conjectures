@@ -6155,6 +6155,10 @@ The Lean module [`PolynomialRemovalThresholdsDense.lean`](../lean/Conjectures/Po
 
 Farzan Ahmed Hossain and Claude Opus 5.6 contributed [#3863](https://github.com/1337isnot1337/solved-conjectures/pull/3863). [Run 52562164736](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52562164736/job/162632181421) checked the 16 modules and audited 21 declarations.
 
+## Pointwise normality in arbitrary real bases
+
+The Lean module [`NormalityBeyondPisot.lean`](../lean/Conjectures/NormalityBeyondPisot.lean) proves the theorem for measures of positive entropy in an independent base, the scenery theorem with its spectral form, the theorem for self-similar measures with overlaps, and the three common steps. No published theorem is assumed. The self-similar case uses a disintegration by independent coin flips instead of the cited one. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/normality-beyond-pisot/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

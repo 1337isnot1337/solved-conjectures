@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Lean proof on pointwise normality in arbitrary real bases
+
+New Lean modules prove that [greedy orbits in any fixed real base are normal at almost every point](results/normality-beyond-pisot/FORMALIZATION.md) for ergodic measures of positive entropy in an independent base, for measures with a suitable scenery distribution, and for self-similar measures with an incommensurable contraction.
+
 ## 29 December 2026 — Lean proof on Hou–Wang’s even linear stars and expanded trees
 
 New Lean modules prove [the exact maximum and all extremal families for linear stars with an even number of petals and for expanded trees](results/hou-wang-even-linear-stars/FORMALIZATION.md) for large orders. Direct arguments replace the theorems of Chung–Frankl and Füredi–Jiang.

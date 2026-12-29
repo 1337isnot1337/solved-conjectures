@@ -12199,6 +12199,73 @@ modules=(
   Conjectures.HouWangEvenLinearStars.Spread
   Conjectures.HouWangEvenLinearStars.Upper
   Conjectures.HouWangEvenLinearStars
+  Conjectures.NormalityBeyondPisot.BranchCount
+  Conjectures.NormalityBeyondPisot.BranchLemma
+  Conjectures.NormalityBeyondPisot.BranchLimit
+  Conjectures.NormalityBeyondPisot.BranchMain
+  Conjectures.NormalityBeyondPisot.BranchMap
+  Conjectures.NormalityBeyondPisot.BranchTests
+  Conjectures.NormalityBeyondPisot.BranchTight
+  Conjectures.NormalityBeyondPisot.Branches
+  Conjectures.NormalityBeyondPisot.CellLaw
+  Conjectures.NormalityBeyondPisot.CellLimit
+  Conjectures.NormalityBeyondPisot.CellSampling
+  Conjectures.NormalityBeyondPisot.Concentration
+  Conjectures.NormalityBeyondPisot.CondLaw
+  Conjectures.NormalityBeyondPisot.Criterion
+  Conjectures.NormalityBeyondPisot.Entropy
+  Conjectures.NormalityBeyondPisot.ErgodicComponents
+  Conjectures.NormalityBeyondPisot.Examples
+  Conjectures.NormalityBeyondPisot.Extension
+  Conjectures.NormalityBeyondPisot.Fiber
+  Conjectures.NormalityBeyondPisot.FibreScene
+  Conjectures.NormalityBeyondPisot.Frostman
+  Conjectures.NormalityBeyondPisot.GreedyCount
+  Conjectures.NormalityBeyondPisot.GreedyEntropy
+  Conjectures.NormalityBeyondPisot.GreedyIdentify
+  Conjectures.NormalityBeyondPisot.GreedyLaw
+  Conjectures.NormalityBeyondPisot.GridLaw
+  Conjectures.NormalityBeyondPisot.GridSampling
+  Conjectures.NormalityBeyondPisot.History
+  Conjectures.NormalityBeyondPisot.Host
+  Conjectures.NormalityBeyondPisot.HostLimit
+  Conjectures.NormalityBeyondPisot.HostSampling
+  Conjectures.NormalityBeyondPisot.HostStep
+  Conjectures.NormalityBeyondPisot.InfoTransfer
+  Conjectures.NormalityBeyondPisot.IntervalLaw
+  Conjectures.NormalityBeyondPisot.KSEntropy
+  Conjectures.NormalityBeyondPisot.Kernel
+  Conjectures.NormalityBeyondPisot.LawSpace
+  Conjectures.NormalityBeyondPisot.Normalize
+  Conjectures.NormalityBeyondPisot.OrthLLN
+  Conjectures.NormalityBeyondPisot.PastInfo
+  Conjectures.NormalityBeyondPisot.PeriodicSet
+  Conjectures.NormalityBeyondPisot.Phase
+  Conjectures.NormalityBeyondPisot.Resample
+  Conjectures.NormalityBeyondPisot.Rigidity
+  Conjectures.NormalityBeyondPisot.Scenery
+  Conjectures.NormalityBeyondPisot.SceneryAtomless
+  Conjectures.NormalityBeyondPisot.SceneryAverage
+  Conjectures.NormalityBeyondPisot.SceneryFlow
+  Conjectures.NormalityBeyondPisot.SceneryJoint
+  Conjectures.NormalityBeyondPisot.SceneryMain
+  Conjectures.NormalityBeyondPisot.ScenerySampling
+  Conjectures.NormalityBeyondPisot.SceneryStep
+  Conjectures.NormalityBeyondPisot.Schedule
+  Conjectures.NormalityBeyondPisot.SelfSimilar
+  Conjectures.NormalityBeyondPisot.SignedRigidity
+  Conjectures.NormalityBeyondPisot.Source
+  Conjectures.NormalityBeyondPisot.SparseAverage
+  Conjectures.NormalityBeyondPisot.Spectral
+  Conjectures.NormalityBeyondPisot.SpectralScenery
+  Conjectures.NormalityBeyondPisot.Stationary
+  Conjectures.NormalityBeyondPisot.StationaryInfo
+  Conjectures.NormalityBeyondPisot.Suspension
+  Conjectures.NormalityBeyondPisot.TimeLimit
+  Conjectures.NormalityBeyondPisot.TimeTests
+  Conjectures.NormalityBeyondPisot.Twist
+  Conjectures.NormalityBeyondPisot.TwistedScenery
+  Conjectures.NormalityBeyondPisot
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

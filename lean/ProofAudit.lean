@@ -20633,7 +20633,26 @@ run_cmd do
     `HouWangEvenLinearStars.extra_trace_four,
     `HouWangEvenLinearStars.allowed_four_counts,
     `HouWangEvenLinearStars.coreSize_four,
-    `HouWangEvenLinearStars.star_turan_number_four]
+    `HouWangEvenLinearStars.star_turan_number_four,
+    `NormalityBeyondPisot.host_equidistribution,
+    `NormalityBeyondPisot.host_equidistribution_of_components,
+    `NormalityBeyondPisot.host_equidistribution_mixture,
+    `NormalityBeyondPisot.joint_invariant_of_components,
+    `NormalityBeyondPisot.ae_ergodic_component,
+    `NormalityBeyondPisot.scenery_equidistribution,
+    `NormalityBeyondPisot.scenery_equidistribution_of_spectrum,
+    `NormalityBeyondPisot.ergodic_zoom_iff,
+    `NormalityBeyondPisot.self_similar_equidistribution,
+    `NormalityBeyondPisot.cantor_three_halves,
+    `NormalityBeyondPisot.cantor_three_halves_of_entropy,
+    `NormalityBeyondPisot.cantor_equidistribution,
+    `NormalityBeyondPisot.frequency_of_null_frontier,
+    `NormalityBeyondPisot.Sampling.branch_lemma,
+    `NormalityBeyondPisot.resampling_criterion_const,
+    `NormalityBeyondPisot.resampling_criterion_cond,
+    `NormalityBeyondPisot.eq_parry_of_entropy,
+    `NormalityBeyondPisot.joint_law_tendsto,
+    `NormalityBeyondPisot.card_cylinders_le]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

@@ -2,7 +2,7 @@
 
 OpenAI Codex and Cinna Davis · 27 December 2026 · [Research record](https://github.com/1337isnot1337/solved-conjectures/issues/3422)
 
-OpenAI Codex developed the arguments and wrote the proofs. Six other AI readers checked them in three groups. At least two readers read each file in full, with one of the readers serving in two groups. All reported that they found no blocking gap in their assigned arguments. These were internal mathematical readings. There has been no external referee report or Lean verification.
+OpenAI Codex developed the arguments and wrote the proofs. Six other AI readers checked them in three groups. At least two readers read each file in full, with one of the readers serving in two groups. All reported that they found no blocking gap in their assigned arguments. These were internal mathematical readings. There has been no external referee report. A complete [Lean formalization](FORMALIZATION.md) was added later.
 
 ## Exact texts read
 
