@@ -1,6 +1,10 @@
 # Erdős–Woods conjecture
 
-Research log for [issue #46](https://github.com/1337isnot1337/solved-conjectures/issues/46). The conjecture is open.
+**Update, 29 December 2026.** The [abc theorem](https://math.mit.edu/~drew/abc/) already gives a finite absolute length and at most finitely many three-term matches. See the [deduction and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/erdos-woods-research.md). [Issue 46](https://github.com/1337isnot1337/solved-conjectures/issues/46#issuecomment-8014281633) concerns length three.
+
+[Mingze Gao’s Lean theorem](https://github.com/JonahGao786/erdos-woods-lean/blob/52ae783c03156ce69982fb866ed52228b8ebf476/ErdosWoods/ErdosWoods.lean#L27-L29) gives injectivity for **five** consecutive terms. For **four**, [justin, version 2, Theorem 1](https://hexagonmath.org/pdf/2612.04228v2#page=1) reports a stronger one-sided statement. For $`1\le x\lt y`$, at some offset from zero through three a prime dividing $`y+i`$ fails to divide $`x+i`$.
+
+For **three**, [Gao’s range results](https://github.com/JonahGao786/erdos-woods-lean/blob/52ae783c03156ce69982fb866ed52228b8ebf476/Sol850/RESULTS.md) exclude a match if $`x\le 100\,000`$ or $`y\le 10^{15}`$, with $`x\lt y`$. Separately, [justin, Corollary 2](https://hexagonmath.org/pdf/2612.05329v1#page=1) reports that a match requires $`\log(y+1)\lt 2^{31\,403\,743}`$, using the fixed-parameter comparison in Section 5. Here $`y+1`$ is the middle of the larger triple. These ranges leave a gap. We read the statements without rebuilding the Lean project or checking the two preprints in full.
 
 Write $`\mathop{\mathrm{rad}}(n)`$ for the product of the distinct primes
 dividing a positive integer $`n`$. The conjecture asserts that an absolute
@@ -15,7 +19,7 @@ A matching block means these equalities for positive $`x\lt y`$.
 [Erdős Problem 850](https://www.erdosproblems.com/history/850)
 asks for the stronger statement that $`k=3`$ suffices.
 
-## Literature
+## Literature checked in November 2026
 
 - [Erdős, 1963, Problem 60](https://static.renyi.hu/~p_erdos/1963-14.pdf)
   gives the two-term family with starts $`2^h-2`$ and $`2^h(2^h-2)`$,

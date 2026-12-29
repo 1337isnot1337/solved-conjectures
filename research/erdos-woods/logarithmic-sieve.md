@@ -1,6 +1,8 @@
 # A logarithmic saving with partners of unrestricted height
 
-Let $`E_k(X)`$ count positive starts $`x\le X`$ admitting a positive partner $`y\ne x`$ with the same radicals at offsets $`0,\ldots,k-1`$. The partner has no height bound. The following are partial results for the full conjecture:
+**Update, 29 December 2026.** [Mingze Gao’s Lean theorem](https://github.com/JonahGao786/erdos-woods-lean/blob/52ae783c03156ce69982fb866ed52228b8ebf476/ErdosWoods/ErdosWoods.lean#L27-L29) gives injectivity for **five** consecutive terms. For **four**, [justin, version 2, Theorem 1](https://hexagonmath.org/pdf/2612.04228v2#page=1) reports a stronger one-sided statement. For $`1\le x\lt y`$, at some offset from zero through three a prime dividing $`y+i`$ fails to divide $`x+i`$. Thus the six-term sum below is empty. The argument here records what the sieve alone gives, including at length three. See the [comparison for length three](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/erdos-woods-research.md).
+
+Let $`E_k(X)`$ count positive starts $`x\le X`$ admitting a positive partner $`y\ne x`$ with the same radicals at offsets $`0,\ldots,k-1`$. The partner has no height bound. The sieve gives the following estimates.
 
 ```math
 E_3(X)\ll X/(\log X)^{1/30},\qquad

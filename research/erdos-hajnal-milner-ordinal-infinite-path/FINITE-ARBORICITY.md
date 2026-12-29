@@ -1,5 +1,7 @@
 # Erdős–Hajnal–Milner’s ordinal infinite-path problem
 
+**Source update, 29 December 2026.** [atharva’s Palomar registration](https://data.palomar-registry.org/entries/PALOMAR-2026-12-18-000054-v1.json) of 18 December gives a characterization of the unrestricted path-or-independent-set property at nonzero limit ordinals. The [Lean theorem](https://github.com/atharva4567/erdos-601-ordinal-graphs/blob/74b3a2afa682f9a23c1fda89417dd4e661d6fcae/Solution.lean#L58-L76) uses the absence of specified Katětov reductions involving an ideal on finite words. At singular cardinality it reduces the question to a zero remainder or the same property for the remainder modulo the initial ordinal. The sufficient condition below concerns a graph of finite arboricity, even if the graph has a ray. We matched the challenge and solution files to the registered hashes without a Lean rebuild.
+
 Research record for [Erdős #601](https://www.erdosproblems.com/601) and issue #1084. This proves a structural sufficient condition at **every limit ordinal**, and gives a warning about clean-column reductions. It does not classify the ordinals for unrestricted rayless graphs.
 
 ## Finite arboricity

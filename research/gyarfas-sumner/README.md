@@ -2,16 +2,18 @@
 
 Tracking issue: [#320](https://github.com/1337isnot1337/solved-conjectures/issues/320).
 
-**Status: open; proof-method note, not a resolution.** We give a sufficient condition for an induced tree in dense blocks that need not be bipartite, extending the shape of the embedding lemma in the recent polylogarithmic bound. We also show why a coarse forward-block version of the failed-flow certificate cannot imply bounded ordinary chromatic number on its own. We make no priority claim for either observation.
+**Update, 29 December 2026.** [Hodor, Illingworth, Micek and Steiner](https://github.com/RaphaelSteiner21/gyarfas-sumner/blob/403d60e417e1c7c0c7c25b18bb2e7962ab4c2104/Solution.lean#L9-L14) give the general qualitative theorem in Lean. The [project’s separate result](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gyarfas-sumner-set-defined/README.md) includes a polynomial bound for edge-stable graphs at fixed dimension and fixed forbidden forest.
 
-## Target and current literature
+**Earlier proof-method note.** We give a sufficient condition for an induced tree in dense blocks that need not be bipartite, extending the shape of the embedding lemma in the recent polylogarithmic bound. We also show why a coarse forward-block version of the failed-flow certificate cannot imply bounded ordinary chromatic number on its own. We make no priority claim for either observation.
+
+## Target and earlier literature
 
 For every fixed tree $`T`$ and integer $`k`$, is there a constant $`C(T,k)`$ such that a finite graph with clique number at most $`k`$ and without an induced $`T`$ always has chromatic number at most $`C(T,k)`$? This is Gyárfás and Sumner's conjecture, independently made in the early literature; the equivalent version forbids an arbitrary fixed forest.
 
 - Scott and Seymour, [*A survey of $`\chi`$-boundedness*](https://doi.org/10.1002/jgt.22601), describe the conjecture and known tree families.
 - Nguyen, Scott and Seymour, [*A note on the Gyárfás–Sumner conjecture*](https://arxiv.org/abs/2302.08922), give a path-induced rooted-tree theorem, not a theorem about all unwanted edges between different branches.
 - Nguyen, Scott and Seymour, [*Trees and near-linear stable sets*](https://doi.org/10.1007/s00493-025-00177-9), give a general near-linear stable-set bound and a fractional coloring result for multibrooms, not the unrestricted conjecture.
-- Bierbaumer and Bucić, [*Polylogarithmic bound for the Gyárfás–Sumner conjecture*](https://arxiv.org/html/2611.06699v1), posted November 4, 2026, prove $`\chi(G)\le C_{T,k}(\log |V(G)|)^{14k}`$ and explicitly leave the constant bound open. Their Lemma 6 supplies the starting point below; their Lemma 7 uses the failure of a flow followed by random block selection to find a stable set. Searches for a subsequent general solution and for the nonbipartite variant below did not yield a verified earlier result. Absence from these searches is not proof of novelty.
+- Bierbaumer and Bucić, [*Polylogarithmic bound for the Gyárfás–Sumner conjecture*](https://arxiv.org/html/2611.06699v1), posted November 4, 2026, prove $`\chi(G)\le C_{T,k}(\log |V(G)|)^{14k}`$ and explicitly leave the constant bound open. Their Lemma 6 supplies the starting point below; their Lemma 7 uses the failure of a flow followed by random block selection to find a stable set. The initial searches predated the general Lean theorem above.
 
 ## Dense-block embedding without internal bipartiteness
 
