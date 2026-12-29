@@ -2880,3 +2880,4 @@ import Conjectures.HindmanStraussLargeness
 import Conjectures.EffectiveSelfSimilarNormality
 import Conjectures.ZakGraphPacking
 import Conjectures.QuadraticApnMaskBound
+import Conjectures.CameronBiplaneExtremal
