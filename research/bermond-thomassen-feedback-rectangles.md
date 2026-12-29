@@ -1,6 +1,8 @@
 # Bermond–Thomassen: an exact threshold from feedback rectangles
 
-**Status:** completed structural theorem for all packing targets, with arbitrary integer vertex capacities. The unrestricted conjecture remains open. Direct written self-audit only; no independent mathematical review, formal certification, or priority claim.
+**Source update, 29 December 2026.** [Jiangdong Ai and Xiangjie Yi](https://arxiv.org/abs/2612.36586) report the degree threshold $`2k-1`$ for all $`k\ge10^{9000}`$, allowing cycles of any length. Their theorem leaves smaller values of $k$ to separate arguments.
+
+**Status:** completed structural theorem for all packing targets, with arbitrary integer vertex capacities. Direct written self-audit only; no independent mathematical review, formal certification, or priority claim.
 
 A directed rectangle consists of ordered pairs from a set A to a disjoint set B. The two parts may be arbitrarily large. The following assume finite simple loopless digraphs.
 

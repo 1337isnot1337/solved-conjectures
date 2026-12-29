@@ -1,6 +1,8 @@
 # Boundary positivity with multiple common predecessors
 
-**Status:** completed scoped extension of the arc-dominated boundary criterion. Direct written self-audit only; the full conjecture remains open.
+**Source update, 29 December 2026.** [Jiangdong Ai and Xiangjie Yi](https://arxiv.org/abs/2612.36586) report the degree threshold $`2k-1`$ for all $`k\ge10^{9000}`$, allowing cycles of any length. Their theorem leaves smaller values of $k$ to separate arguments.
+
+**Status:** completed scoped extension of the arc-dominated boundary criterion. The authors checked the argument in writing.
 
 Let $`H=D[X]`$ be an induced patch of an oriented graph and $`q\ge1`$. Assume every arc of $`D`$ has at least $`q`$ common predecessors of its two ends. For each $`y\in X`$ and integer $`p\ge1`$, write $`R_y(p)`$ for the largest induced subset of $`H-y`$ of minimum in-degree at least $`p`$, or the empty set. Repeated deletion of vertices of smaller in-degree gives this set: no deleted vertex can be in any qualifying set, and the process ends at a qualifying set or the empty set. Define $`\beta(H)`$ as the largest $`p\ge1`$ such that some $`y`$ receives at least $`p`$ arcs from $`R_y(p)`$; use zero if none does.
 

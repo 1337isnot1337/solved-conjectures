@@ -1,6 +1,8 @@
 # When does a minimum out-degree force disjoint digons?
 
-The [degree–order theorem](../bermond-thomassen-digon-degree-order.md) now has a Lean proof in both directions. A digon consists of two opposite arcs. The [Bermond–Thomassen conjecture](https://doi.org/10.1002/jgt.3190050102) asserts that minimum out-degree at least $`2k-1`$ gives $`k`$ vertex-disjoint directed cycles of any lengths. It remains open.
+**Source update, 29 December 2026.** [Jiangdong Ai and Xiangjie Yi](https://arxiv.org/abs/2612.36586) report the degree threshold $`2k-1`$ for all $`k\ge10^{9000}`$, allowing cycles of any length. Their theorem leaves smaller values of $k$ to separate arguments.
+
+The [degree–order theorem](../bermond-thomassen-digon-degree-order.md) now has a Lean proof in both directions. A digon consists of two opposite arcs. The [Bermond–Thomassen conjecture](https://doi.org/10.1002/jgt.3190050102) asserts that minimum out-degree at least $`2k-1`$ gives $`k`$ vertex-disjoint directed cycles of any lengths.
 
 ## Exact statement
 

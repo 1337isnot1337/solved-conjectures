@@ -1,6 +1,8 @@
 # Packing-safe completion: sharp missing-degree complexity
 
-**Status:** completed scoped algorithm and obstruction for a sufficient Bermond–Thomassen certificate. The general conjecture remains open. Direct written self-audit only, with no independent review, formalization, or priority claim.
+**Source update, 29 December 2026.** [Jiangdong Ai and Xiangjie Yi](https://arxiv.org/abs/2612.36586) report the degree threshold $`2k-1`$ for all $`k\ge10^{9000}`$, allowing cycles of any length. Their theorem leaves smaller values of $k$ to separate arguments.
+
+**Status:** completed scoped algorithm and obstruction for a sufficient Bermond–Thomassen certificate. Direct written self-audit only, with no independent review, formalization, or priority claim.
 
 A **packing-safe completion** adds one arc per missing pair, leaves every original arc in place, and creates no directed triangle unless its three vertices contain an original digon. Such a triangle can be replaced by the digon inside its vertex set. Thus this completion preserves the full maximum disjoint directed-cycle count, also on every induced vertex set: in a semicomplete graph every cycle contains, on its vertex set, either a digon or a triangle; all finished digons were original, and all finished triangles can be kept or shrunk. At minimum out-degree $`2k-1`$, this yields $`k`$ cycles by the [tournament theorem](https://doi.org/10.1002/jgt.21740) and successive digon deletion. It is weaker than requiring all original triangle sets to be unchanged.
 

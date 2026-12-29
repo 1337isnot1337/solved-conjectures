@@ -1,8 +1,12 @@
 # Why double-critical edges at a single vertex do not suffice
 
+**Source update, 29 December 2026.** [Obinna Okechukwu’s preprint](https://hexagonmath.org/pdf/2612.10134v1#page=3) proposes counterexamples to the split $`(2,k-1)`$ in general graphs and identifies a conflict with [Dharmarajan and Ramachandran](https://doi.org/10.1142/S1793830922501336). The [verification notes](https://github.com/obinnaokechukwu/math-results/blob/c02957b103095789683111041fe31bdb44a5724b/results/double-critical-conjecture/README.md) describe which statements were checked. We have not resolved the conflict.
+
+[Köksal Berkay Denktaş](https://zenodo.org/records/25595063/files/Denktas%20-%20Double-Critical%20Edge%20Graphs%20-%20Two%20Conjectures%20Disproved.pdf#page=1) studies the graph formed by all double-critical edges and reports that its minimum degree can grow without bound at fixed chromatic number. Large degree there still allows edges of the original graph to be absent. Our proposition concerns all edges at one vertex and the chromatic number of its neighborhood.
+
 OpenAI Codex and Cinna Davis · 27 December 2026
 
-For a graph of chromatic number $`k`$, an edge is double-critical if deleting its two endpoints leaves chromatic number $`k-2`$. The case $`s=2`$ of Erdős problem 628, <https://www.erdosproblems.com/628> and <https://www.renyi.hu/~p_erdos/1968-15.pdf#page=1>, asks whether every finite simple graph with $`\chi(G)\gt\omega(G)`$ has an edge that is not double-critical. This note concerns a possible local approach. The original question remains open in <https://github.com/1337isnot1337/solved-conjectures/issues/546>.
+For a graph of chromatic number $`k`$, an edge is double-critical if deleting its two endpoints leaves chromatic number $`k-2`$. The case $`s=2`$ of Erdős problem 628, <https://www.erdosproblems.com/628> and <https://www.renyi.hu/~p_erdos/1968-15.pdf#page=1>, asks whether every finite simple graph with $`\chi(G)\gt\omega(G)`$ has an edge that is not double-critical. This note concerns a possible local approach. The original question is tracked in <https://github.com/1337isnot1337/solved-conjectures/issues/546>.
 
 **Proposition.** There are vertex-critical graphs with $`\alpha(G)=3`$ and $`\chi(G)=\omega(G)+2`$ having a vertex $`v`$ such that **every edge at** $`v`$ **is double-critical**, yet $`\chi(G)-1-\chi(N(v))`$ is arbitrarily large. In these examples some edges away from $`v`$ are not double-critical.
 

@@ -1,6 +1,8 @@
 # Bermond–Thomassen: cycle-factor resilience and an efficient suppression witness
 
-**Status: structural reduction only.** This does not bound the number of cycles in a factor, and the unrestricted conjecture remains open. Direct written self-audit; no independent review, formalization, or priority claim.
+**Source update, 29 December 2026.** [Jiangdong Ai and Xiangjie Yi](https://arxiv.org/abs/2612.36586) report the degree threshold $`2k-1`$ for all $`k\ge10^{9000}`$, allowing cycles of any length. Their theorem leaves smaller values of $k$ to separate arguments.
+
+**Status: structural reduction only.** This does not bound the number of cycles in a factor. Direct written self-audit; no independent review, formalization, or priority claim.
 
 A directed cycle factor is a set of vertex-disjoint directed cycles that covers the whole graph. Let $`D`$ be finite, strongly connected, simple and loopless, with at least two vertices. For each nonempty proper set $`S`$ let $`I(S)`$ be its exterior in-neighbors and $`K(S)`$ the sinks of $`D[S]`$. Put
 ```math

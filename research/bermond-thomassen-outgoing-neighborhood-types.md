@@ -1,6 +1,8 @@
 # Bermond–Thomassen: exact high-degree packing with few outgoing neighborhood types
 
-**Status:** completed structural theorem for arbitrary incoming neighborhoods, with integer vertex capacities and a graph-input algorithm in the ordinary unweighted case. The unrestricted conjecture remains open. Direct self-audit only; no independent mathematical review, formalization, or priority claim.
+**Source update, 29 December 2026.** [Jiangdong Ai and Xiangjie Yi](https://arxiv.org/abs/2612.36586) report the degree threshold $`2k-1`$ for all $`k\ge10^{9000}`$, allowing cycles of any length. Their theorem leaves smaller values of $k$ to separate arguments.
+
+**Status:** completed structural theorem for arbitrary incoming neighborhoods, with integer vertex capacities and a graph-input algorithm in the ordinary unweighted case. Direct self-audit only; no independent mathematical review, formalization, or priority claim.
 
 ## Statement
 

@@ -1,6 +1,8 @@
 # Bermond–Thomassen: ordered completion and exact two-request repair
 
-**Status: structural partial only.** The unrestricted conjecture remains open. Direct written self-audit; no independent review, Lean formalization, or priority claim.
+**Source update, 29 December 2026.** [Jiangdong Ai and Xiangjie Yi](https://arxiv.org/abs/2612.36586) report the degree threshold $`2k-1`$ for all $`k\ge10^{9000}`$, allowing cycles of any length. Their theorem leaves smaller values of $k$ to separate arguments.
+
+**Status: structural partial only.** Direct written self-audit; no independent review, Lean formalization, or priority claim.
 
 Let $`D`$ be an oriented graph. Set aside a vertex reservoir $`Z`$ and complete the core to a tournament by orienting all missing pairs consistently with a chosen total order. Suppose we have obtained $`t`$ disjoint directed triangles in this tournament. A repair of a triangle replaces each of its artificial arcs $`u\to v`$ by a genuine path $`u\to z\to v`$ through its own vertex of $`Z`$, retaining the triangle's original vertices. The ordered completion implies that a directed triangle cannot have three artificial arcs; it can have zero, one or two. Two artificial arcs in a directed triangle form a directed two-edge path and ask for different reserve vertices.
 

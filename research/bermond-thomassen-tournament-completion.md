@@ -1,6 +1,8 @@
 # Bermond–Thomassen: tournament completion with a missing-pair matching charge
 
-**Status: structural partial.** The exact unrestricted conjecture remains open. Direct written self-audit; no independent review, formalization, or priority claim.
+**Source update, 29 December 2026.** [Jiangdong Ai and Xiangjie Yi](https://arxiv.org/abs/2612.36586) report the degree threshold $`2k-1`$ for all $`k\ge10^{9000}`$, allowing cycles of any length. Their theorem leaves smaller values of $k$ to separate arguments.
+
+**Status: structural partial.** Direct written self-audit; no independent review, formalization, or priority claim.
 
 Let $`D`$ be a nonempty finite simple loopless digraph. Let $`M`$ be its undirected graph of missing pairs (neither arc is present), and write $`\mu`$ for the matching number of $`M`$. Let $`a(v)`$ be the number of outgoing arcs at $`v`$ whose opposite arc is absent. Let $`F`$ be the undirected graph consisting of all missing pairs and all reciprocal pairs. The following transfer can be applied after keeping aside any collection of $`b`$ disjoint digons: compute every parameter below in the remaining digraph and add the $`b`$ saved digons at the end. If the remaining digraph is empty, only the saved digons are used.
 

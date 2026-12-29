@@ -1,5 +1,7 @@
 # Scope and prior work for the two-interval question
 
+**Source update, 29 December 2026.** The 12 December result restricts the integer total. [Jason He’s project](https://github.com/jasonjche/erdos-288/blob/9d532440a87cbc6b9e407305c593a08a34629967/results/moment-separation/MomentCase.lean#L40-L50) instead restricts the endpoints. When the second interval consists of one term, [Gao and Yuan’s written classification](https://github.com/AOZHIER/erdos-288-log-bounds/blob/e508a616b1cac39b558ec2a605777626738bb9f9/manuscript/singleton-complete-classification.tex#L218-L230) lists six triples. Their [Lean statement](https://github.com/AOZHIER/erdos-288-log-bounds/blob/e508a616b1cac39b558ec2a605777626738bb9f9/erdos288-singleton/Erdos288/Statement.lean#L10-L19) gives finiteness in this case. Neither settles the unrestricted question.
+
 This note records the 12 December 2026 continuation of [issue 1132](https://github.com/1337isnot1337/solved-conjectures/issues/1132). The target on [Erdős and Graham, 1980, printed p. 34](https://mathweb.ucsd.edu/~ronspubs/80_11_number_theory.pdf#page=30) is finiteness of the pairs of positive integer intervals whose two reciprocal sums add to an integer. Both intervals are finite and nonempty, each includes both endpoints, and an intersection counts twice. Neither the integer nor the lengths are fixed. The authors single out the still difficult case of adding one reciprocal. The adjacent questions on arbitrarily many blocks and full harmonic denominators are distinct.
 
 ## Inputs and scope

@@ -1,6 +1,8 @@
 # Local cycle-conflict transversals in a first counterexample
 
-**Status:** completed necessary conditions for a first counterexample to Bermond–Thomassen. The full conjecture remains unresolved. Direct written self-audit only; no independent review, Lean formalization, or priority claim.
+**Source update, 29 December 2026.** [Jiangdong Ai and Xiangjie Yi](https://arxiv.org/abs/2612.36586) report the degree threshold $`2k-1`$ for all $`k\ge10^{9000}`$, allowing cycles of any length. Their theorem leaves smaller values of $k$ to separate arguments.
+
+**Status:** completed necessary conditions for a first counterexample to Bermond–Thomassen. Direct written self-audit only; no independent review, Lean formalization, or priority claim.
 
 Let $`\mathcal H(D)`$ consist of the inclusion-minimal vertex sets that contain directed cycles. For any family of disjoint directed cycles $`\mathcal P`$, write $`W`$ for their union of vertices and let $`\mathcal H_W`$ consist of the sets in $`\mathcal H(D)`$ that meet $`W`$.
 

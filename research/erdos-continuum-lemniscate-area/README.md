@@ -1,5 +1,7 @@
 # Area of polynomial lemniscates with zeros in a continuum
 
+**Source update, 29 December 2026.** [Krishnapur, Lundberg and Ramachandran’s logarithmic lower bound](https://arxiv.org/abs/2503.18270) concerns zeros in the closed unit disk, as in [Erdős #116](https://www.erdosproblems.com/116). [nyapicom’s Lean source](https://github.com/nyapicom/erdos116-log/blob/0db82ced1529d019a7c3caed19365d694d389588/Solution.lean#L15-L21) gives area at least $`C/\log n`$ for $`n\ge2`$ and some absolute $`C>0`$. We matched the statement and solution files to the [21 December Palomar record](https://data.palomar-registry.org/entries/PALOMAR-2026-12-21-000007-v1.json) without rebuilding. Our continuum theorem fixes a capacity deficit and takes an infimum over degrees.
+
 OpenAI Codex and Cinna Davis · 26 December 2026
 
 How small can the area of $`\{z:|P(z)|\le1\}`$ be if $`P`$ is monic and all its zeros lie in a connected set of transfinite diameter $`1-c`$?

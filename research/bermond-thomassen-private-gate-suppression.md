@@ -1,6 +1,8 @@
 # Bermond–Thomassen: simultaneous suppression by private gate paths
 
-**Status: reduction for hypothetical counterexamples.** The universal cycle-packing conjecture remains open. Direct written self-audit only; no independent review, formalization, or priority claim.
+**Source update, 29 December 2026.** [Jiangdong Ai and Xiangjie Yi](https://arxiv.org/abs/2612.36586) report the degree threshold $`2k-1`$ for all $`k\ge10^{9000}`$, allowing cycles of any length. Their theorem leaves smaller values of $k$ to separate arguments.
+
+**Status: reduction for hypothetical counterexamples.** Direct written self-audit only; no independent review, formalization, or priority claim.
 
 ## Private-gate suppression
 
