@@ -20533,7 +20533,20 @@ run_cmd do
     `QueffelecContinuedFractionNormal.NormalCF.irrational,
     `QueffelecContinuedFractionNormal.exists_decimal,
     `QueffelecContinuedFractionNormal.mu_cyl,
-    `QueffelecContinuedFractionNormal.exists_not_allowed]
+    `QueffelecContinuedFractionNormal.exists_not_allowed,
+    `ApexForestBlowups.apex_forest_blowups,
+    `ApexForestBlowups.exists_treePartition,
+    `ApexForestBlowups.blowupTreewidth_le_two,
+    `ApexForestBlowups.blowupTreewidth_eq_two_iff,
+    `ApexForestBlowups.blowupTreewidth_le_one_iff,
+    `ApexForestBlowups.blowupTreewidth_noMinor_le_two,
+    `ApexForestBlowups.blowupTreewidth_noMinor_eq_two,
+    `ApexForestBlowups.lemma_one,
+    `ApexForestBlowups.hasCuts_noMinor,
+    `ApexForestBlowups.forest_blowup_lower,
+    `ApexForestBlowups.excluded_grid,
+    `ApexForestBlowups.Linked.exists_linkage,
+    `ApexForestBlowups.ncard_edgeSet_le]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

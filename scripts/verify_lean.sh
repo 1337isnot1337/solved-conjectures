@@ -12072,6 +12072,15 @@ modules=(
   Conjectures.QueffelecContinuedFractionNormal.WordLemma
   Conjectures.QueffelecContinuedFractionNormal.Words
   Conjectures.QueffelecContinuedFractionNormal
+  Conjectures.ApexForestBlowups.Cross
+  Conjectures.ApexForestBlowups.Edges
+  Conjectures.ApexForestBlowups.Grid
+  Conjectures.ApexForestBlowups.GridTheorem
+  Conjectures.ApexForestBlowups.Host
+  Conjectures.ApexForestBlowups.LemmaOne
+  Conjectures.ApexForestBlowups.Paths
+  Conjectures.ApexForestBlowups.Web
+  Conjectures.ApexForestBlowups
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
