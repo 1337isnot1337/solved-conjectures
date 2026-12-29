@@ -19666,7 +19666,22 @@ run_cmd do
     `PlanarFanBlowups.k5_minor_free_fans,
     `PlanarFanBlowups.exists_small_image,
     `PlanarFanBlowups.isContained_of_bandwidth,
-    `PlanarFanBlowups.exists_bandwidth_le]
+    `PlanarFanBlowups.exists_bandwidth_le,
+    `ConstantWeightStrongWom.efficient_code,
+    `ConstantWeightStrongWom.messageBits_bounds,
+    `ConstantWeightStrongWom.rate_tendsto,
+    `ConstantWeightStrongWom.rate_optimal,
+    `ConstantWeightStrongWom.isStrongCode,
+    `ConstantWeightStrongWom.card_message_le,
+    `ConstantWeightStrongWom.messageBits_endpoints,
+    `ConstantWeightStrongWom.local_labeling,
+    `ConstantWeightStrongWom.efficient_cooling_code,
+    `ConstantWeightStrongWom.isCoolingCode,
+    `ConstantWeightStrongWom.setCoolingEncode_eq,
+    `ConstantWeightStrongWom.coolingWeight_min,
+    `ConstantWeightStrongWom.card_cooling_message_le,
+    `ConstantWeightStrongWom.cooling_rate_tendsto,
+    `ConstantWeightStrongWom.cooling_rate_optimal]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

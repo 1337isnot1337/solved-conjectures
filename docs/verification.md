@@ -3711,6 +3711,8 @@ Run `python3 results/steiner-triple-system-sail/verify.py` to enumerate all 4,22
 
 Run `python3 results/constant-weight-strong-wom/verify.py` to construct the local labels by exact conditional expectations and test the encoder and decoder. The checker covers 7,252 state–message pairs exhaustively across three examples, all 51 endpoint states in its check, and 12 further round trips with 78-bit messages. A second researcher checked the all-length proof and separately tested the label covering property on 92,159 layer/state pairs. [Proof](../results/constant-weight-strong-wom/PROOF.md) · [Independent review and audit](../results/constant-weight-strong-wom/AUDIT.md).
 
+The Lean module [`ConstantWeightStrongWom.lean`](../lean/Conjectures/ConstantWeightStrongWom.lean) proves the efficient code, its rate, the matching upper bound and the result on cooling codes. The time bound counts operations on finite binary trees with unary inputs. The proof does not include a simulation on Turing machines. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/constant-weight-strong-wom/FORMALIZATION.md).
+
 ## Nathanson’s linear-form Sidon systems conjecture
 
 Run `python3 results/nathanson-sidon-systems/verify.py` to enumerate outputs in 119 signed, bilinear and higher-arity fixtures. The [proof](../results/nathanson-sidon-systems/PROOF.md) is for every nonzero integer coefficient vector, independently of the finite checks. [Source and audit](../results/nathanson-sidon-systems/AUDIT.md).

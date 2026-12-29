@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Lean proof on constant-weight strong write-once memory codes
+
+New Lean modules prove [that an explicit code attains the capacity in polynomial time](results/constant-weight-strong-wom/FORMALIZATION.md), with programs for construction, encoding and decoding in a small language with counted cost. They also cover low-power cooling codes.
+
 ## 29 December 2026 — Lean proof on fan blowups of planar graphs
 
 New Lean modules prove [that planar graphs need fan blowups of order larger than √n](results/planar-fan-blowups/FORMALIZATION.md). A finite construction replaces the published theorem on Lipschitz images that the written proof uses.
