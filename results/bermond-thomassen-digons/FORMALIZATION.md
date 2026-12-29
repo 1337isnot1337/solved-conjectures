@@ -1,6 +1,6 @@
 # Lean formalization of the digon threshold and triangle rescue
 
-The module `BermondThomassenDigons` formalizes both numbered statements of [the written proof](PROOF.md), along with the sharpness construction for the first. All three theorems are proved without conditions. Mathlib's Tutte theorem enters only through `SimpleGraph.exists_isTutteViolator`. No Tutte–Berge hypothesis is assumed.
+The module `BermondThomassenDigons` formalizes both numbered statements of [the written proof](PROOF.md), along with the sharpness construction for the first. The proofs use the stated assumptions on the digraphs and parameters. Mathlib's Tutte theorem enters only through `SimpleGraph.exists_isTutteViolator`. No Tutte–Berge hypothesis is assumed.
 
 ## Model
 

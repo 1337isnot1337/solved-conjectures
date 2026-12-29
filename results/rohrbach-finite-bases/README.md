@@ -36,6 +36,8 @@ This gives range ratio at least $`\pi/8`$, about $`0.39270`$. The rational witne
 
 [Rohrbach (1937)](https://doi.org/10.1007/BF01160061) introduced the problem. See [Erdős, printed pp. 130–131](https://users.renyi.hu/~p_erdos/1973-21.pdf) and [Bloom's entry](https://www.erdosproblems.com/791). Mrose had already disproved the proposed $`g(N)\sim2\sqrt N`$. [Kohonen, arXiv v2](https://arxiv.org/abs/1606.04770v2) gives a constructive range ratio of $`85/294`$. The target here is the leading asymptotic and the passage from continuous domination to **complete** integer coverage.
 
+The [28 November screening entry](https://github.com/1337isnot1337/solved-conjectures/blob/2a072e9972af8fd609e0eba57bddfec4482f4bd5/research/erdos-open-problem-screening/verdicts.tsv#L175) marked the proposed constant as settled by Mrose. It also noted that the constant problem remained. The theorem above proves convergence for ordinary bases and identifies the limit by a continuous optimization. It does not give a closed form for the optimum.
+
 ### Ford’s proposed value
 
 [Sultan Alzahrani, printed pp. 1–3](https://etd.ohiolink.edu/acprod/odb_etd/ws/send_file/send?accession=kent1479595346428957&disposition=inline#page=6) records an unpublished conjecture of Kevin Ford that
@@ -46,7 +48,7 @@ This gives range ratio at least $`\pi/8`$, about $`0.39270`$. The rational witne
 
 The thesis counts zero in the cardinality. The [certificate](witness.md) and the theorem give $`\sigma=\beta/2\gt0.40316\gt\pi/8`$, disproving the stated equality. For example, $`\pi\lt22/7`$ suffices for the comparison. We have not seen Ford's unpublished note.
 
-The [Discovery Lab manuscript by GPT Astra, version 1.1.0](https://github.com/yukari-C-byte/restricted-additive-2-bases/blob/7e6d7095bf8c2e5163e844cbd27347dd651d3528/README.md) already gives the restricted single-row limit and an ordinary lower limit at least $`\pi/8`$. Its restricted result requires all sums through twice the largest allowed element. It explicitly leaves the ordinary limit open. The [source audit](REVIEW.md) discusses the relation between the constructions.
+Discovery Lab gave the ordinary lower limit $`\liminf R(k)/k^2\ge\pi/8`$ in its [30 November release](https://github.com/yukari-C-byte/restricted-additive-2-bases/releases/tag/v1.0.0) ([corollary](https://github.com/yukari-C-byte/restricted-additive-2-bases/blob/67b8542f7452ec9ed3fb3269e972d467c9b1060e/paper/sections/postage.tex#L11-L16)). The [3 December release](https://github.com/yukari-C-byte/restricted-additive-2-bases/releases/tag/v1.1.0) makes the [restricted single-row limit](https://github.com/yukari-C-byte/restricted-additive-2-bases/blob/e8da321f8ee2505bd352d2613b3c4c3cf797f0ca/paper/sections/limits.tex#L19-L30) explicit. The ordinary limit remained open there. The [source audit](REVIEW.md) discusses the relation between the constructions.
 
 ## Necessity
 

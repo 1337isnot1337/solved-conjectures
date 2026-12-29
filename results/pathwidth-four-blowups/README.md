@@ -10,7 +10,7 @@ Distel, Dujmović, Eppstein, Hickingbotham, Joret, Micek, Morin, Seweryn and Woo
 
 **Yes, and pathwidth four is enough for every class.** Only the constant $`c`$ depends on the class.
 
-The closest earlier result is by [Distel, Dujmović, Joret, Micek, Morin and Wood](https://arxiv.org/abs/2407.05936). Their $`H`$ is a fan, which has pathwidth two, and the parts have order $`O(\sqrt n\log^2n)`$. The proof here removes the logarithms and uses their theorem on small pieces.
+[Distel, Dujmović, Joret, Micek, Morin and Wood](https://arxiv.org/abs/2407.05936v3) studied planar graphs in blowups of fans. [Marc Distel’s 2024 preprint](https://arxiv.org/abs/2409.13248) extends the bound to each proper minor-closed class. The fan has pathwidth two and the parts have order $`O(\sqrt n\log^2 n)`$. The proof here removes the logarithms and uses their theorem on small pieces.
 
 ## Idea
 

@@ -12,7 +12,7 @@ For seven distinct integer summands, all sufficiently large extremal sets contai
 
 [Integer stability proof](rigidity.md) · [Verification and scope](REVIEW.md) · [Finite checks](verify.py). Written proof.
 
-**Lean status:** partial. [`Erdos866PairwiseSums.lean`](../../lean/Conjectures/Erdos866PairwiseSums.lean) proves the reduction for both summand conventions from the published lower bound for seven summands, an explicit hypothesis, and the general comparisons with no hypotheses. It uses only the standard axioms. The rigidity and logarithmic estimates are not formalized. See the [formalization scope](FORMALIZATION.md).
+**Lean status:** partial. [`Erdos866PairwiseSums.lean`](../../lean/Conjectures/Erdos866PairwiseSums.lean) proves the reduction for both summand conventions from the published lower bound for seven summands, an explicit hypothesis, and the general comparisons for $`s\ge4`$ without that lower-bound assumption. It uses only the standard axioms. The rigidity and logarithmic estimates are not formalized. See the [formalization scope](FORMALIZATION.md).
 
 ## Definitions and results
 

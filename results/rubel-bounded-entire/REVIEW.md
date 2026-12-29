@@ -4,7 +4,9 @@ Claude and Cinna Davis · 27 December 2026 · [Tracking issue](https://github.co
 
 ## Exact target
 
-W. K. Hayman and E. F. Lingham, [*Research Problems in Function Theory*](https://arxiv.org/pdf/1809.07200) (2018), Problem 2.54, by L. A. Rubel. The proof quotes the question in full. The update of 2018 says that no progress has been reported. The theorem of the proof answers the question in the negative, and it covers all entire functions with both properties, not only transcendental ones.
+W. K. Hayman and E. F. Lingham, [*Research Problems in Function Theory*](https://arxiv.org/pdf/1809.07200) (2018), Problem 2.54, by L. A. Rubel. The proof quotes the question in full. The 2018 update reports no progress. It missed [Sakari Toppila, Theorem 2 (1983)](https://www.acadsci.fi/mathematica/Vol08/vol08pp369-370.pdf#page=1), *Solutions of problems of Miller and Rubel*, Ann. Acad. Sci. Fenn. Ser. A I Math. 8, 369–370.
+
+Toppila states Problem 2.54 as Problem A. For the union of the positive real axis with unit discs centered at $`e^{4k}`$, $`k=1,2,\ldots`$, his Theorem 2 gives two separate transcendental witnesses and proves that every entire function satisfying both bounds is constant. This includes the full conclusion of the present note. The two constructions differ in the sets used. The 2026 reviews below concern the sector example.
 
 ## Proof review
 

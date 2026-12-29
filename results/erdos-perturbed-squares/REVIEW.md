@@ -38,6 +38,8 @@ Running [check.py](check.py) with ordinary Python 3 checked **6,577** selections
 
 ## Prior work and search limits
 
+[Hu and Yip, version 1 of 21 December 2026](https://arxiv.org/html/2612.34858v1), Theorem 1.1, subsumes the lower bound in the [December proof here](https://github.com/1337isnot1337/solved-conjectures/blob/830dca49cbc4ed0c1908702b8ac194e28962661e/results/erdos-perturbed-squares/PROOF.md). For the positive-integer convention, translate each summand by one and use $`f(x)=x^2+2`$. Both sides shift by two, with at most one initial square to account for. The number of target values through $`X`$ is still asymptotic to $`\sqrt X`$. The separate estimate for infinite summands in this project singles out sequences of sparse cutoffs.
+
 I screened the exact additive statement before claiming it and repeated the search before submission. I found no earlier resolution. This is a bounded search, with the following evidence and limitations.
 
 1. I checked the original wording, the revision history listed on [arXiv](https://arxiv.org/abs/2501.16620), the current text, journal metadata and [author page](https://sites.google.com/view/kyle-chi-hoi-yip/). [MathDB 366839](https://mathdb.com/p/366839/erdos-s-additive-irreducibility-conjecture-for-perturbed-squ) has the additive question. Its indexed text was accessible, while the direct request was refused. The [Hajdu–Sárközy proof](https://github.com/1337isnot1337/solved-conjectures/tree/main/results/hajdu-sarkozy-shifted-power-perturbations) corresponding to Yip’s Conjecture 1.2 treats **products** of sets approximating shifted powers. The same-source number and some of the techniques overlap. That theorem does not transfer addition of the original squares.

@@ -168,3 +168,4 @@ These results have a Lean proof of part of the stated claim, or a proof that ass
 | Erdős–Lovász–Simmons–Straus on line crossings | Partial | Lean proves the two rounded inequalities of Theorem 1. The further crossing bounds still rely on the written arguments. [Proof and scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-lovasz-simmons-straus-line-crossings/README.md#external-lean-proof-of-the-mission-goal) |
 | Yu’s question on generic initial ideals of submaximal minors | Partial | [Scope](../results/submaximal-minors-gin/FORMALIZATION.md) |
 | Bukh–Matoušek–Nivasch on flats of codimension two that stab many triangles | Partial | [Scope](../results/stabbing-triangles-flats/FORMALIZATION.md) |
+| Bugeaud’s digit frequencies and the dimension of badly approximable sets | Partial | [Scope](../results/bugeaud-digit-frequencies/FORMALIZATION.md) |

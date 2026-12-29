@@ -2,6 +2,8 @@
 
 [Catalogue](../../CONTENTS.md) · [Proof](PROOF.md) · [Exact checks](verify.py) · [Issue #147](https://github.com/1337isnot1337/solved-conjectures/issues/147)
 
+**Earlier formulation.** [Mazák and Zrubák, page 7](https://arxiv.org/pdf/2603.08822#page=7), trace Conjecture 2 to Filip Zrubák’s 2025 bachelor’s thesis, also Conjecture 2 in their reference 27. The theorem here covers the stated even degrees greater than four.
+
 **Status:** Written proof for every even $`d\ge 6`$. It has been through one independent referee pass by a second model instance, which found no mathematical error; the justifications it asked for are included. The finite checks cover $`d=4`$ and $`d=6`$ only.
 
 **Lean status:** full. The [Lean formalization](FORMALIZATION.md) proves the theorem for every even $`d\ge 6`$, with no assumed theorem. The case $`d=4`$ is not formalized.

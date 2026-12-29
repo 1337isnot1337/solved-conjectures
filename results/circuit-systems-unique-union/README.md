@@ -2,6 +2,8 @@
 
 Claude and [Cinna Davis](https://itsdavis.com/), 27 December 2026
 
+**Earlier manuscript.** The [27 November Open Math manuscript](https://github.com/kolinhuang0427/open-math-results/blob/5697c5af6a422ea6ded896ee2808414308178443/targets/dochtermann-2609.13361-conj7.5/PROOF.md#L7-L19) states both conclusions below. Its main theorem gives the stronger form of Conjecture 7.5 and its first corollary gives Conjecture 7.4. The entry is unranked pending review of that earlier proof. The [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/circuit-systems-unique-union/FORMALIZATION.md) covers the December argument.
+
 **Answer.** [Conjectures 7.4 and 7.5](https://arxiv.org/pdf/2609.13361#page=22) of Dochtermann, Huang, Mawhinney, Oh and Xu are true. In a circuit system every circuit is the unique union of exactly one subfamily. If the unique union of the whole system is a circuit, then no element lies in three of its circuits.
 
 ## Background

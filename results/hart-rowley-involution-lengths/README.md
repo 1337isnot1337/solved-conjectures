@@ -28,6 +28,8 @@ restriction open here.
 
 ## Part (i) has a proposed affirmative solution
 
+[Scott Schubr, edition 12, 12 December](https://research.luminaryoddities.org/LO-2026-0395/v/12) reports all multiplicity vectors for cycle lengths at most six, including all involution classes in type A. He credits the method of Davis and contributors and gives separate certificates. This covers the symmetric-group case of part (i).
+
 For each individual conjugacy class of involutions in the symmetric
 or signed permutation groups, read the length counts in the parity
 of that class. The proposed proof shows that the counts rise weakly

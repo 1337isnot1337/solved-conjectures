@@ -11330,6 +11330,75 @@ modules=(
   Conjectures.PachSelectionConstant.Scaling
   Conjectures.PachSelectionConstant.Upper
   Conjectures.PachSelectionConstant
+  Conjectures.DiscriminantsAndCapacity.Area
+  Conjectures.DiscriminantsAndCapacity.Basic
+  Conjectures.DiscriminantsAndCapacity.Consequences
+  Conjectures.DiscriminantsAndCapacity.Constant
+  Conjectures.DiscriminantsAndCapacity.Determinant
+  Conjectures.DiscriminantsAndCapacity.Energy
+  Conjectures.DiscriminantsAndCapacity.ExteriorMap
+  Conjectures.DiscriminantsAndCapacity.Faber
+  Conjectures.DiscriminantsAndCapacity.LowerBound
+  Conjectures.DiscriminantsAndCapacity.Parseval
+  Conjectures.DiscriminantsAndCapacity.UpperBound
+  Conjectures.DiscriminantsAndCapacity
+  Conjectures.HindmanStraussDensityJ.Blocks
+  Conjectures.HindmanStraussDensityJ.BoxMeans
+  Conjectures.HindmanStraussDensityJ.Cubes
+  Conjectures.HindmanStraussDensityJ.DSets
+  Conjectures.HindmanStraussDensityJ.Density
+  Conjectures.HindmanStraussDensityJ.DensityHalesJewett
+  Conjectures.HindmanStraussDensityJ.GrahamRothschild
+  Conjectures.HindmanStraussDensityJ.Insensitive
+  Conjectures.HindmanStraussDensityJ.JSetExample
+  Conjectures.HindmanStraussDensityJ.Lemmas
+  Conjectures.HindmanStraussDensityJ.Means
+  Conjectures.HindmanStraussDensityJ.PiecewiseSyndetic
+  Conjectures.HindmanStraussDensityJ.Recurrence
+  Conjectures.HindmanStraussDensityJ.Residues
+  Conjectures.HindmanStraussDensityJ.Shifts
+  Conjectures.HindmanStraussDensityJ.Signs
+  Conjectures.HindmanStraussDensityJ.Stages
+  Conjectures.HindmanStraussDensityJ.Translate
+  Conjectures.HindmanStraussDensityJ
+  Conjectures.BugeaudDigitFrequencies.Basic
+  Conjectures.BugeaudDigitFrequencies.Counting
+  Conjectures.BugeaudDigitFrequencies.Folding
+  Conjectures.BugeaudDigitFrequencies.Lower
+  Conjectures.BugeaudDigitFrequencies.OneDigit
+  Conjectures.BugeaudDigitFrequencies.Tree
+  Conjectures.BugeaudDigitFrequencies.Upper
+  Conjectures.BugeaudDigitFrequencies
+  Conjectures.WeakSelectionsMetrizable.Cuts
+  Conjectures.WeakSelectionsMetrizable.Dimension
+  Conjectures.WeakSelectionsMetrizable.Example
+  Conjectures.WeakSelectionsMetrizable.Selections
+  Conjectures.WeakSelectionsMetrizable.Suborderable
+  Conjectures.WeakSelectionsMetrizable.Transversal
+  Conjectures.WeakSelectionsMetrizable.Upper
+  Conjectures.WeakSelectionsMetrizable
+  Conjectures.Erdos954RosenSequence.Basic
+  Conjectures.Erdos954RosenSequence.Digits
+  Conjectures.Erdos954RosenSequence.Growth
+  Conjectures.Erdos954RosenSequence.Prefix
+  Conjectures.Erdos954RosenSequence.Table
+  Conjectures.Erdos954RosenSequence.TableFacts
+  Conjectures.Erdos954RosenSequence.Weighted
+  Conjectures.Erdos954RosenSequence.Windows
+  Conjectures.Erdos954RosenSequence
+  Conjectures.PlanarFanBlowups.Cantor
+  Conjectures.PlanarFanBlowups.Cover
+  Conjectures.PlanarFanBlowups.Good
+  Conjectures.PlanarFanBlowups.Minors
+  Conjectures.PlanarFanBlowups.Planar
+  Conjectures.PlanarFanBlowups.Tree
+  Conjectures.PlanarFanBlowups
+  Conjectures.ConstantWeightStrongWom.Algorithm
+  Conjectures.ConstantWeightStrongWom.Code
+  Conjectures.ConstantWeightStrongWom.Labeling
+  Conjectures.ConstantWeightStrongWom.PolyTime
+  Conjectures.ConstantWeightStrongWom.Rate
+  Conjectures.ConstantWeightStrongWom
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

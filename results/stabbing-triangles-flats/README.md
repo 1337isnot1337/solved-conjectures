@@ -22,9 +22,9 @@ c_{d,d-2}\ =\ \frac1{24}\Bigl(1-\frac1{(2d-1)^2}\Bigr).
 | --- | --- | --- | --- |
 | 2 | point | 1/27 | yes, planar First Selection Lemma |
 | 3 | line | 1/25 | yes, by [Daum-Sadon and Nivasch](https://arxiv.org/abs/2001.00782) with analytical software |
-| 4 | plane | 2/49 | no |
-| 5 | 3-flat | 10/243 | no |
-| $`d`$ | $`(d-2)`$-flat | $`\frac{d(d-1)}{6(2d-1)^2}`$ | only the order $`d^{-2}`$ of $`\frac1{24}-c_{d,d-2}`$, from a [note of December 2026](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/445650e66fc7b0d0820f1601bf4938e8b31c83d9/results/discrete-geometry-and-tilings/s0305-triangle-stabbing-dimension-deficit/PROOF.md) |
+| 4 | plane | 2/49 | no earlier exact value located |
+| 5 | 3-flat | 10/243 | no earlier exact value located |
+| $`d`$ | $`(d-2)`$-flat | $`\frac{d(d-1)}{6(2d-1)^2}`$ | only the order $`d^{-2}`$ of $`\frac1{24}-c_{d,d-2}`$, attributed to Kiwi S0305 ([December citation in the earlier comparison](https://github.com/1337isnot1337/solved-conjectures/blob/224024a1a81fea56b5c10dfa42e00c4cf0fab582/results/stabbing-triangles-flats/README.md#L27), source inaccessible during this check) |
 
 The same point set also shows that a depth bound for $`(d-2)`$-flats from the 2010 paper is best possible. Bukh and Nivasch [conjectured](https://arxiv.org/abs/1107.3421) this with a sketch of a proof and proved it for lines.
 

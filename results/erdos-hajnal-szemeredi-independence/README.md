@@ -1,10 +1,10 @@
 # Erdős–Hajnal–Szemerédi independence-ratio problem
 
-**Related work.** Two restrictions in [Erdős 75](https://www.erdosproblems.com/75) matter. The [earlier near-linear guarantee](https://doi.org/10.4064/fm226-2-6) allows the fraction to tend to zero. The [construction in Appendix A](https://arxiv.org/pdf/2601.22401v3#page=37) allows [more vertices](https://arxiv.org/pdf/2601.22401v3#page=39). The independence claim here concerns a fixed positive fraction on a graph of order $`\aleph_1`$. The shared Lean proof covers the CH construction.
+**Related work.** Two restrictions in [Erdős 75](https://www.erdosproblems.com/75) matter. The [finite coloring estimate in the proof of Theorem 2.3 by Avart, Łuczak and Rödl](https://www.impan.pl/shop/en/publication/transaction/download/product/88526#page=5) gives a near-linear guarantee that allows the fraction to tend to zero. The [construction in Appendix A](https://arxiv.org/pdf/2601.22401v3#page=37) allows [more vertices](https://arxiv.org/pdf/2601.22401v3#page=39). The independence claim here concerns a fixed positive fraction on a graph of order $`\aleph_1`$. The shared Lean proof covers the CH construction.
 
 [Yi Yu’s 3 December criterion](https://doi.org/10.5281/zenodo.24766677) concerns the chromatic number of induced type graphs, extending [the Specker case](https://doi.org/10.5281/zenodo.24733797). The criterion does not estimate independent sets in finite subgraphs.
 
-[Adam Henriksson’s 9 December draft](https://zenodo.org/records/25021901/files/Erdos_075.pdf#page=1) gives an independent set of size at least $`n/(2(1+\lfloor\log_2 n\rfloor))`$ and a weighted version. [The Open Math Agents proof](https://github.com/lefttosolve2/open-math-agents/blob/6f4821596c99a2d13fe9a782681ad4d7bd0c7bec/proofs/Erdos75.erdos_75.lean#L274-L297) treats the near-linear question using the Specker graph. In both bounds the guaranteed fraction can tend to zero. The 1982 question asks for a single positive lower bound valid at every size.
+[Adam Henriksson’s 9 December draft](https://zenodo.org/records/25021901/files/Erdos_075.pdf#page=1) gives an independent set of size at least $`n/(2(1+\lfloor\log_2 n\rfloor))`$ and a weighted version. [Przemek Chojecki reported on 12 April](https://www.erdosproblems.com/forum/thread/75#post-5344) that he obtained the [Specker graph argument](https://www.ulam.ai/research/erdos75.pdf) with GPT-5.4 Pro. [The Open Math Agents proof](https://github.com/lefttosolve2/open-math-agents/blob/6f4821596c99a2d13fe9a782681ad4d7bd0c7bec/proofs/Erdos75.erdos_75.lean#L274-L297) treats the near-linear question using the Specker graph. In both bounds the guaranteed fraction can tend to zero. The 1982 question asks for a single positive lower bound valid at every size.
 
 **Lean status:** partial. The [continuum tree graph and its consequence under CH](FORMALIZATION.md) are proved in Lean with the standard axioms, with CH as an explicit hypothesis; the forcing direction is not formalized.
 
@@ -42,11 +42,11 @@ If you use these results, please credit the authors of the original problem and 
 
 ## Prove2Me submissions
 
-A uniform bound on finite vector chromatic numbers gives countable colorability. This stronger hypothesis leaves both sides of the independence result for bounded Hall ratio open in Lean.
+A uniform bound on finite vector chromatic numbers gives countable colorability. This obstruction uses a stronger hypothesis than a uniform bound on the Hall ratio.
 
 - [Countable coloring for graphs injecting into the reals](../../integrations/prove2me/missions/erdos-hajnal-szemeredi-independence/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_7f/hex_22/Sol_Prove2MeErdosHajnalVectorColoring_finite_vector_bound.lean) · [@N3thunt3r69](https://prove2.me/submissions/b656fa4f-549e-4fa3-b6d9-53e6a88ccd6f) · 2026-12-18. @N3thunt3r69 formalized the repository’s continuum obstruction argument using countably many sign tests on finite approximants. [Source](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/results/erdos-hajnal-szemeredi-independence/PROOF.md)
 
-The submitted goal is the countable-coloring theorem under a vector-coloring hypothesis. It covers only part of the independence result.
+The submitted proof establishes the vector-coloring obstruction. The [shared Lean module](FORMALIZATION.md) separately proves the construction assuming CH. Neither relative consistency argument is formalized here.
 
 The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.
 

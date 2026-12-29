@@ -946,7 +946,7 @@ python3 scripts/verify_lean_target.py --root Conjectures.EGHHalfOverlap --out "$
 
 ## RectangularKneser
 
-**[Kneser’s theorem for rectangular lower density](../../results/rectangular-kneser/) · Complete** · [Source](../../lean/Conjectures/RectangularKneser.lean) · [Record #1419](https://github.com/1337isnot1337/solved-conjectures/issues/1419)
+**[Rectangular sumsets beyond density-zero errors](../../results/rectangular-kneser/) · Complete** · [Source](../../lean/Conjectures/RectangularKneser.lean) · [Record #1419](https://github.com/1337isnot1337/solved-conjectures/issues/1419)
 
 A single set in the positive quadrant has the stated lower-density gap, full upper sumset density and arbitrarily large filled squares. Both conclusions of Question 16.4 fail, even allowing errors of zero upper rectangular density.
 

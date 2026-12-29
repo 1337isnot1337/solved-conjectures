@@ -8,6 +8,8 @@ L. A. Rubel asked the following. It is Problem 2.54 in [*Research Problems in Fu
 
 ## Answer
 
+[Sakari Toppila, Theorem 2 (1983)](https://www.acadsci.fi/mathematica/Vol08/vol08pp369-370.pdf#page=1) gave a negative answer. We give another construction.
+
 **Theorem.** There is a closed set $`E\subset\mathbb C`$ with the properties (1) and (2) such that every entire function that is bounded on $`E`$ and bounded away from 0 on $`\mathbb C\setminus E`$ is constant.
 
 So the answer is no. The set $`E`$ is a closed sector together with a sequence of extremely small discs on the opposite half-line.
@@ -91,4 +93,5 @@ By Liouville’s theorem $`h`$ is constant. This proves the theorem. ∎
 
 ## Source
 
-- W. K. Hayman and E. F. Lingham, [*Research Problems in Function Theory*](https://arxiv.org/pdf/1809.07200), 2018, Problem 2.54. The update there says that no progress has been reported.
+- W. K. Hayman and E. F. Lingham, [*Research Problems in Function Theory*](https://arxiv.org/pdf/1809.07200), 2018, Problem 2.54. The survey’s update overlooks the earlier solution.
+- Sakari Toppila, [*Solutions of problems of Miller and Rubel*, Theorem 2](https://www.acadsci.fi/mathematica/Vol08/vol08pp369-370.pdf#page=1), Ann. Acad. Sci. Fenn. Ser. A I Math. 8 (1983), 369–370.
