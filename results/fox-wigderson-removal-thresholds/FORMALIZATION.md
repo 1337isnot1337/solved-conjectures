@@ -1,5 +1,8 @@
 # Lean formalization of the results on removal thresholds
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed [the Lean proofs](https://github.com/1337isnot1337/solved-conjectures/pull/3874) with Claude Opus 5.6.
+Claude wrote the [two proofs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fox-wigderson-removal-thresholds/REVIEW.md) for Cinna Davis’s project.
+
 The module [FoxWigdersonRemovalThresholds](../../lean/Conjectures/FoxWigdersonRemovalThresholds.lean) proves every numbered statement of [PROOF.md](PROOF.md) and [SPECTRUM.md](SPECTRUM.md). There are no assumed theorems: of the published results that the two texts cite, everything that the Lean proofs need is proved in the module; see the last section. All names below are in the namespace `FoxWigdersonRemovalThresholds`.
 
 ## Definitions
