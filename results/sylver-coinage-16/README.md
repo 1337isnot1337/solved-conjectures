@@ -43,6 +43,8 @@ At $8,12$ add the pairs $4,6$ and $8j+2,8j+6$ for $j\ge1$. To see that this cove
 
 Thus only whole pairs disappear. Playing one member cannot take away its partner. Their differences are $1,2,4$, absent for the corresponding pairs still available, and the larger member of each pair is less than twice the smaller. This proves the strategy.
 
+**Finite position after 16.** [Tyler B. Hughes, edition 5](https://mathdiscoveries.org/static/papers/sylver-coinage-openings/2026-12-29-v5/sylver-coinage-openings-2026-12-29-v5-paper.pdf#page=1) reports a Lean proof that $`\langle10,11,14,16,24\rangle`$ is a losing position for the next player. This fixes several moves beyond the opening. The winner after the single opening move 16 is a different question.
+
 ## Scope and sources
 
 The claim, source versions and bounded literature search are recorded in [issue 1769](https://github.com/1337isnot1337/solved-conjectures/issues/1769). The [December work on replies 42 and 70](https://github.com/Winston6399/sylver-coinage-16-42-70/blob/f52080c1b68e85e092f3793c4f7620bc1eb8da69/paper/main.tex) proves winning responses on particular branches. Its paired moves and comparisons between winning moves at a single position do not require a common response function through successive rounds. We found no previous classification of the fixed-reply property in the sources checked.

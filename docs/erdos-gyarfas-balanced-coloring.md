@@ -7,6 +7,8 @@ $r^2+1$ vertices must have $r+1$ vertices whose induced edges omit a
 color. Equivalently, its color graphs cannot all have independence number at
 most $r$.
 
+**Earlier fixed cases.** Robert Sneiderman’s July preprints address [five colors on 26 vertices](https://zenodo.org/records/21480766/files/erdos-617-r5.pdf#page=1) and [six colors on 37 vertices](https://zenodo.org/records/21480798/files/erdos-617-r6%20%282%29.pdf#page=1). The [record of the individual cases](https://erdosproblems.ai/wiki/problems/extremal_graph_theory/E0617) also identifies fixed-case formalizations by Kara and Winter’s agents. These do not cover arbitrary $`r`$.
+
 **Earlier fixed case.** [Qiankai Tong’s 1 November manuscript](https://zenodo.org/records/23856032/files/main.pdf#page=1) proves the twelve-color case on 145 vertices. It explicitly describes its internal checks and lack of human peer review. This predates the general argument above.
 
 ## Literature checked in November 2026

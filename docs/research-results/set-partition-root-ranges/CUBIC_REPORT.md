@@ -11,6 +11,8 @@ Let $`P_{n,j}(t)`$ count the set partitions of $`[n]`$ by their number of blocks
 
 **Cubic theorem.** For every $`j\ge4`$ and $`3j\le n<4j`$, the polynomial has three distinct negative roots. The analytic theorem covers all $`j\ge1024`$ in this range. An exact finite certificate covers the remaining cutoffs. Together with the [quadratic proof](QUADRATIC_REPORT.md), this gives real-rootedness whenever $`j\ge4`$ and $`n<4j`$. Consecutive interlacing remains unresolved by these arguments.
 
+**Growing cutoffs.** [Chengyi Fang’s 9 December paper, Theorem 1](https://hexagonmath.org/pdf/2612.00873v1#page=1) gives simple negative zeros for every integer $`n^\alpha\le j\le n`$ once $`n`$ is sufficiently large for a fixed $`\alpha>0`$. This includes the asymptotic range of the analytic theorem in the 26 November draft. [Theorem 6](https://hexagonmath.org/pdf/2612.00873v1#page=7) puts the largest cutoff admitting a nonreal zero at $`(1/2+o(1))W(n)^{3/2}`$, where $`W(n)e^{W(n)}=n`$. The explicit finite thresholds here require a separate comparison.
+
 ## Exact marked-block coefficients
 
 Write $`c_m=B_m/m!`$, where $`B_m`$ is the ordinary Bell number. Put $`A_j(z)=\sum_{r\ge j}z^r/r!`$ and $`H_j(z)=j!z^{-j}A_j(z)`$. If $`P_{n,j}(1+x)=\sum_k M_k x^k`$, counting partitions with an unordered choice of $`k`$ marked large blocks gives

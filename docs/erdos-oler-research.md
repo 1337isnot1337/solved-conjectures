@@ -17,6 +17,8 @@ The [iimizu project’s 1 December 2026 release](https://github.com/iimizu/ai-ma
 
 [Guoqing Wang, Jun Yue and Xiangneng Zeng, Theorem 1.1](https://arxiv.org/pdf/2612.21789v1#page=1) also state the full bound. The [15 December withdrawal](https://arxiv.org/abs/2612.21789v2) cites the earlier Japanese manuscript. It identifies no mathematical error. See [issue 62](https://github.com/1337isnot1337/solved-conjectures/issues/62#issuecomment-8111698663) for the source comparison. The lattice and rigidity results below cover restricted cases.
 
+**Equality cases.** [Zi-Ning Ye, version 2, Theorem 1](https://zenodo.org/records/25303249/files/erdos-oler-equality.pdf#page=1) states that for every $`k\ge1`$, each packing of $`n_k-1`$ centers at side $`k`$ is the aligned triangular array with one site removed. Ye uses results from the archived first version of Wang, Yue and Zeng. This is an all-orders classification claim, beyond the minimum-side statement. We have not independently verified the argument or the inputs from the withdrawn paper.
+
 ## Literature
 
 - [Oler (1961)](https://doi.org/10.4153/CMB-1961-018-7)
