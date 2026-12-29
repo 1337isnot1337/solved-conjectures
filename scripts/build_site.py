@@ -744,7 +744,7 @@ STATUS_LABEL_SLUGS = {
     "Overlap-one permutation packings": "blitvic-kammoun-steingrimsson-overlap-one",
     "Erdős–Sárközy squarefree sumsets": "erdos-1109-squarefree-sumsets",
     "Volkmann’s small Davenport conjecture": "extraspecial-davenport",
-    "Kneser’s theorem for rectangular lower density": "rectangular-kneser",
+    "Rectangular sumsets beyond density-zero errors": "rectangular-kneser",
     "Erdős–Hajnal–Tuza local transversal problem": "erdos-616-local-transversals",
     "Square-free cubes with three endpoint labels": "erdos-86-ternary",
     "Exclude multiplicities of plateaued APN maps": "plateaued-apn-exclude-multiplicities",
