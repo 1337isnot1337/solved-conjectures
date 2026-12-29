@@ -37,7 +37,9 @@ The [3 November construction by ukniusanqian-alt](https://data.palomar-registry.
 
 ## Dated versions of the flag bounds
 
-The identifier carries the first registration date throughout. In the record by ukniusanqian-alt the constants change between versions.
+[Mathfell dates the six-vertex bound to 10 December](https://mathfell.com/claims/erdos-1033-triangle-degree-sum-99-over-68-2026-12-10). The [Lean source from that day](https://github.com/ukniusanqian-alt/erdos1033-k3-lean/blob/e30c25c28cbf5b9243bbd66c2b534daa934f74ed/Solution.lean#L26-L39) proves the $`99/68`$ bound. Its [authors credit Lluis Eriksson](https://github.com/ukniusanqian-alt/erdos1033-k3-lean/blob/e30c25c28cbf5b9243bbd66c2b534daa934f74ed/formalization.yaml#L44-L51) for the certificate formulation and describe [Claude Fable 5.2’s role](https://github.com/ukniusanqian-alt/erdos1033-k3-lean/blob/e30c25c28cbf5b9243bbd66c2b534daa934f74ed/formalization.yaml#L121-L131) in computing the certificates and writing the proof.
+
+Palomar registered that version on 11 December. The identifier keeps this date as the constants change.
 
 | Registered in December 2026 | Lower coefficient | Additional result |
 | --- | --- | --- |
@@ -45,7 +47,7 @@ The identifier carries the first registration date throughout. In the record by 
 | [12th](https://data.palomar-registry.org/entries/PALOMAR-2026-12-11-000012-v2.json) | $`4574/3125`$ | Seven-vertex certificate |
 | [14th](https://data.palomar-registry.org/entries/PALOMAR-2026-12-11-000012-v3.json) | $`4574/3125`$ | $`h(3682)=5390`$ and an upper example at each multiple of 3,682 |
 
-In the last row $`5390/3682=385/263`$, slightly **above** the optimized butterfly coefficient. The [separate written bound](https://github.com/ukniusanqian-alt/erdos1033-bounds/blob/c7eac1df7981a196ad3f021c6d706a7f6287471e/k3/RESULTS.md) of $`11711/8000`$ is closer to the target from below. Neither lower estimate reaches $y$. The [cut inequality proved for a mission](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/prove2me-20261226.md) requires an extra hypothesis. It is separate from the project’s sharp theorem and from Stephen White’s external Lean proof.
+The [third Lean version](https://github.com/ukniusanqian-alt/erdos1033-k3-lean/blob/342e35ca5ffd6d5c2a92985eca8f077caa6f3c1b/Solution.lean#L36-L76) gives the same ratio in the exact case and the infinite family. It is $`5390/3682=385/263`$, slightly **above** the optimized butterfly coefficient. The [separate written bound](https://github.com/ukniusanqian-alt/erdos1033-bounds/blob/c7eac1df7981a196ad3f021c6d706a7f6287471e/k3/RESULTS.md) of $`11711/8000`$ is closer to the target from below. Neither lower estimate reaches $y$. The [cut inequality proved for a mission](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/prove2me-20261226.md) requires an extra hypothesis. It is separate from the project’s sharp theorem and from Stephen White’s external Lean proof.
 
 ## Bounds after the written candidate
 
