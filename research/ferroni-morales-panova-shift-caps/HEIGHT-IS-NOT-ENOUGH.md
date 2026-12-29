@@ -1,6 +1,6 @@
 # The shift cap cannot depend on poset height alone
 
-**Related work.** [Zixuan He’s 30 November 2026 abstract](https://api.datacite.org/dois/10.5281/zenodo.24668474) derives the necessary shift bound $`h-1`$ from the longest chain size $`h`$ and gives rectangular and skew counterexamples to Conjecture 6.9. The fence argument here keeps the height fixed while the required cap grows. The [deposit](https://zenodo.org/records/24668475) was removed on 18 December. This comparison uses only the surviving abstract.
+**Related work.** [Zixuan He’s Theorem 1](https://worldresearchstate.com/research/papers/WRS-P000404/v/1/paper.pdf#page=3) derives the necessary shift bound $`h-1`$ from the longest chain size $`h`$ and gives counterexamples to Conjecture 6.9. [Theorem 2](https://worldresearchstate.com/research/papers/WRS-P000404/v/1/paper.pdf#page=4) finds the optimal cap for rectangles. The fence argument here keeps the height fixed while the required cap grows. See the [30 November registration](https://api.datacite.org/dois/10.5281/zenodo.24668474).
 
 This companion strengthens the obstruction to Conjecture 6.9 from [Ferroni–Morales–Panova, *Skew shapes, Ehrhart positivity, and beyond*](https://doi.org/10.1112/plms.70204). Sign evaluation at negative integers merely forces a maximum shift of at least `H−1`, where `H` is the longest chain size. In contrast, the alternating fences `Z_n` are connected skew cell posets with `H=2`, yet every positive product expansion whose shifts are nonnegative has maximum shift at least
 

@@ -325,13 +325,13 @@ class gives a cutoff depending on $`K`$ alone.
 
 The rank description and the long chains behind the factorial comparison
 are consistent with [Schubr's rank and separator work](https://doi.org/10.5281/zenodo.24793270)
-and [He's factorial and exponential growth theorem](https://doi.org/10.5281/zenodo.24799303).
+and [He’s factorial and exponential growth theorems](https://worldresearchstate.com/research/papers/WRS-P002427/v/1/paper.pdf#page=3).
 He uses finite transfers for strongly connected components and entropy
 for their interaction. See also [Chan on periodic P-partitions](https://arxiv.org/abs/1803.05594).
 The purpose here is an exact finite-window comparison. The active
 lengths implement the boundary conditions, and the completion and
 start events give a counter for a pair of components. The resulting
-cutoffs allow comparisons beyond the [all-one test](https://doi.org/10.5281/zenodo.24668488)
+cutoffs allow comparisons beyond the [all-one test](https://worldresearchstate.com/research/papers/WRS-P000407/v/1/paper.pdf#page=8)
 and [geometric-sequence criterion](https://github.com/palvimaki/permutation-power-classes).
 
 Run `python3 transfer.py` alongside [the literal enumerator](check.py).
