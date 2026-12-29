@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on discriminants and capacity
+
+New Lean modules prove [both bounds for the discriminants of compact plane sets](results/discriminants-and-capacity/FORMALIZATION.md). They answer both questions in Problem 7.1 of Hayman and Lingham with the exponents in Pommerenke’s paper.
+
 ## 29 December 2026 — Lean proof on weak selections for metrizable spaces
 
 New Lean modules answer [Questions 14, 15 and 16 of Gutev’s survey](results/weak-selections-metrizable/FORMALIZATION.md) in the negative with one zero-dimensional metrizable space that is not strongly zero-dimensional.

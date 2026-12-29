@@ -11330,6 +11330,18 @@ modules=(
   Conjectures.PachSelectionConstant.Scaling
   Conjectures.PachSelectionConstant.Upper
   Conjectures.PachSelectionConstant
+  Conjectures.DiscriminantsAndCapacity.Area
+  Conjectures.DiscriminantsAndCapacity.Basic
+  Conjectures.DiscriminantsAndCapacity.Consequences
+  Conjectures.DiscriminantsAndCapacity.Constant
+  Conjectures.DiscriminantsAndCapacity.Determinant
+  Conjectures.DiscriminantsAndCapacity.Energy
+  Conjectures.DiscriminantsAndCapacity.ExteriorMap
+  Conjectures.DiscriminantsAndCapacity.Faber
+  Conjectures.DiscriminantsAndCapacity.LowerBound
+  Conjectures.DiscriminantsAndCapacity.Parseval
+  Conjectures.DiscriminantsAndCapacity.UpperBound
+  Conjectures.DiscriminantsAndCapacity
   Conjectures.WeakSelectionsMetrizable.Cuts
   Conjectures.WeakSelectionsMetrizable.Dimension
   Conjectures.WeakSelectionsMetrizable.Example

@@ -84,6 +84,8 @@ The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/mai
 
 The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/discriminants-and-capacity/PROOF.md) covers all compact sets in the first part and all connected compact sets in the second part. It uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/discriminants-and-capacity/REVIEW.md) gives the reviewed version, a numerical check and the search for earlier work.
 
+The Lean module [`DiscriminantsAndCapacity.lean`](../lean/Conjectures/DiscriminantsAndCapacity.lean) proves the lower bound for all compact sets, the upper bound with the constant 16 for connected compact sets and the polynomial inequality for compact sets of positive capacity. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/discriminants-and-capacity/FORMALIZATION.md).
+
 ## Shapiro’s question on the disc algebra and homeomorphisms of the circle
 
 The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/disc-algebra-homeomorphisms/PROOF.md) covers both parts of the problem as printed and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/disc-algebra-homeomorphisms/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
