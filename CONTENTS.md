@@ -1318,7 +1318,7 @@ These entries have later solutions, pending claims or earlier work that affects 
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Anil Kumar–Prajapati on noncommuting sets in unitriangular groups](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unitriangular-cliques/README.md) | For every fixed $`n\ge5`$ the maximum size of a pairwise noncommuting subset of $`U_n(q)`$ is asymptotic to $`q^{\binom{n-1}{2}}`$. No single polynomial gives the exact answer for all sufficiently large prime powers. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unitriangular-cliques/proof.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unitriangular-cliques/audit.md) |
+| [Anil Kumar–Prajapati on noncommuting sets in unitriangular groups](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unitriangular-cliques/README.md) | For every fixed $`n\ge5`$ the maximum size of a pairwise noncommuting subset of $`U_n(q)`$ is asymptotic to $`q^{\binom{n-1}{2}}`$. No single polynomial gives the exact answer for all sufficiently large prime powers. | 🟡 Partial | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unitriangular-cliques/proof.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unitriangular-cliques/audit.md) · [Lean scope](results/unitriangular-cliques/FORMALIZATION.md) |
 
 ## Partial ovoids in symplectic three-space
 
