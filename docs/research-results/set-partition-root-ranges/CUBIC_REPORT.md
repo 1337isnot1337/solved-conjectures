@@ -1,5 +1,7 @@
 # Cubic real-rootedness and a range of unbounded degree
 
+**Source update, 29 December 2026.** The literature discussion below records the original search. See the [comparison of Li and Fang](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/research-results/set-partition-root-ranges/README.md#review-and-attribution) for later information about all rows at fixed cutoff, including the counterexample at cutoff nine.
+
 
 26 November 2026
 
@@ -93,7 +95,7 @@ Reproduce from this directory with `.venv/bin/python verify_cubic.py`. The recor
 
 A separate replay checked all 4,100 interval inequalities by integer cross multiplication. It used SymPy to confirm the discriminant and count three negative roots in each of the 51 direct cases. It also checked complete coverage and the source hash.
 
-The unrestricted conjecture and its known cases are described in the author's catalog. The analytic range here is derived from the cited Bell bounds and the marked-block argument. The literature search has not established priority for this extension. [Author's open-problem catalog](https://www.symmetricfunctions.com/realRootedOpenProblems.htm)
+The author's catalog was the source for the unrestricted conjecture and the cases known at the time of this report. The analytic range here is derived from the cited Bell bounds and the marked-block argument. The literature search has not established priority for this extension. [Author's open-problem catalog](https://www.symmetricfunctions.com/realRootedOpenProblems.htm)
 
 ## Contribution and review
 

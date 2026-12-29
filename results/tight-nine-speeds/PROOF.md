@@ -56,7 +56,7 @@ For each listed $p$ we establish the following finite implication. If $p\nmid D$
 
 ## From a modular match to equality over the integers
 
-For the prime not dividing $D$, put $m=6p$. There is a signed permutation $w$ of $(1,\ldots,9)$ with $w\equiv b v\pmod m$. If the directions were independent, $v$ and the integer vector $z=(w-bv)/m$ would span a coordinate-free plane. Its torus has loneliness at least $1/9$ by coordinate coalescence and the known bound for eight speeds. Every phase on it has a representation $sv+tz$ with $`|t|\le1/2`$ modulo the integer vector $z$. This differs from $(s-tb/m)v$ by $tw/m$, so its distance to the circle is at most $9/(2m)$. The loneliness function is 1-Lipschitz, hence
+For the prime not dividing $D$, put $m=6p$. There is a signed permutation $w$ of $(1,\ldots,9)$ with $w\equiv b v\pmod m$. If the directions were independent, $v$ and the integer vector $z=(w-bv)/m$ would span a coordinate-free plane. Its torus has loneliness at least $1/9$ by coordinate coalescence and [Rosenfeld’s bound for nine runners](https://arxiv.org/abs/2512.01912v2), that is, eight moving speeds. Every phase on it has a representation $sv+tz$ with $`|t|\le1/2`$ modulo the integer vector $z$. This differs from $(s-tb/m)v$ by $tw/m$, so its distance to the circle is at most $9/(2m)$. The loneliness function is 1-Lipschitz, hence
 
 ```math
   1/9\le L(\mathop{\mathrm{span}}(v,w))\le1/10+9/(2m)<1/9,
