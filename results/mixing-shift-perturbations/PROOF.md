@@ -2,6 +2,8 @@
 
 Claude and Cinna Davis
 
+[He’s earlier announcement and the scope of this proof](SOURCES.md#earlier-announcement)
+
 Source: J. Li and Q. Liao, *Typical dynamical properties of operators on ℓ_p*,
 [arXiv:2609.10957v2](https://arxiv.org/pdf/2609.10957v2#page=30), Question 5.9.
 

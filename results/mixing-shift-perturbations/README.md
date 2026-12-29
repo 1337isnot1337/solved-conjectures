@@ -6,6 +6,8 @@ A bilateral weighted shift $`B_w`$ moves each basis vector of $`\ell^p(\mathbb Z
 
 J. Li and Q. Liao study which behaviour is typical in the family of all $`I+B_w`$ with weights in $`c_0(\mathbb Z)`$, measured by the operator norm. Their results show that the mixing operators form a meager set, which is small in the sense of Baire category. In Question 5.9 they ask whether they are still dense for $`1\lt p<\infty`$.
 
+**Unranked.** [Zixuan He’s 3 December announcement](https://api.datacite.org/dois/10.5281/zenodo.24767525) answers Question 5.9 for the full range $`1\lt p\lt\infty`$ asked by Li and Liao. The [deposit was removed](https://zenodo.org/records/24767526) before our search. Our later proof includes $`p=1`$ and $`c_0(\mathbb Z)`$. See the [comparison](SOURCES.md#earlier-announcement).
+
 ## The result
 
 **Yes.** Every sequence of weights in $`c_0(\mathbb Z)`$ can be changed by an arbitrarily small amount so that $`I+B_w`$ becomes mixing. This holds on $`\ell^p(\mathbb Z)`$ for $`1\le p<\infty`$ and on $`c_0(\mathbb Z)`$.
