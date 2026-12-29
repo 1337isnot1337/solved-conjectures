@@ -306,6 +306,8 @@ The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/mai
 
 The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hadamard-gap-lower-growth/PROOF.md) covers every Hadamard gap series with unbounded coefficients and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hadamard-gap-lower-growth/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
 
+The Lean module [`HadamardGapLowerGrowth.lean`](../lean/Conjectures/HadamardGapLowerGrowth.lean) proves that the lower limit is zero for almost every angle when the largest term tends to infinity. It also verifies the two lemmas and an example in which the ratio tends to infinity along the positive real axis. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/hadamard-gap-lower-growth/FORMALIZATION.md).
+
 ## The last case of the Ulam–Zahorski interpolation problem
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ulam-zahorski-d1-d2/PROOF.md) is written and uses no computation, so there is no checker. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ulam-zahorski-d1-d2/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.

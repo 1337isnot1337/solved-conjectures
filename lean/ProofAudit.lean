@@ -20312,7 +20312,23 @@ run_cmd do
     `StretchedGridFlats.exists_family,
     `StretchedGridFlats.dep_siz_eq,
     `StretchedGridFlats.dep_siz_boundary,
-    `StretchedGridFlats.exists_halfspace_eq_depth]
+    `StretchedGridFlats.exists_halfspace_eq_depth,
+    `HadamardGapLowerGrowth.liminf_eq_zero,
+    `HadamardGapLowerGrowth.ae_frequently_lt,
+    `HadamardGapLowerGrowth.exceptional_set_null,
+    `HadamardGapLowerGrowth.exists_maxTerm,
+    `HadamardGapLowerGrowth.liminf_eq_zero_const_add,
+    `HadamardGapLowerGrowth.tendsto_maxTerm_iff,
+    `HadamardGapLowerGrowth.lastMax_spec,
+    `HadamardGapLowerGrowth.lastMax_mono,
+    `HadamardGapLowerGrowth.doubling_iff,
+    `HadamardGapLowerGrowth.Example.isGapSeries,
+    `HadamardGapLowerGrowth.Example.tendsto_maxTerm,
+    `HadamardGapLowerGrowth.Example.tendsto_ratio,
+    `HadamardGapLowerGrowth.Example.lowerLimit_zero,
+    `HadamardGapLowerGrowth.lemma_one,
+    `HadamardGapLowerGrowth.lemma_two,
+    `HadamardGapLowerGrowth.ae_not_tendsto]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

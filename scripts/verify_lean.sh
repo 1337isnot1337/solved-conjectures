@@ -11914,6 +11914,16 @@ modules=(
   Conjectures.StretchedGridFlats.Step
   Conjectures.StretchedGridFlats.Transfer
   Conjectures.StretchedGridFlats
+  Conjectures.HadamardGapLowerGrowth.Density
+  Conjectures.HadamardGapLowerGrowth.Final
+  Conjectures.HadamardGapLowerGrowth.Finite
+  Conjectures.HadamardGapLowerGrowth.Levels
+  Conjectures.HadamardGapLowerGrowth.Limit
+  Conjectures.HadamardGapLowerGrowth.LogStep
+  Conjectures.HadamardGapLowerGrowth.Moments
+  Conjectures.HadamardGapLowerGrowth.Rescale
+  Conjectures.HadamardGapLowerGrowth.Variance
+  Conjectures.HadamardGapLowerGrowth
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
