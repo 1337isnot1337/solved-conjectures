@@ -2850,3 +2850,4 @@ import Conjectures.PachSelectionConstant
 import Conjectures.DiscriminantsAndCapacity
 import Conjectures.HindmanStraussDensityJ
 import Conjectures.BugeaudDigitFrequencies
+import Conjectures.WeakSelectionsMetrizable

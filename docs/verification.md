@@ -302,7 +302,9 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 
 ## Gutev’s question on weak selections
 
-The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/weak-selections-metrizable/PROOF.md) is written and uses no computation, so there is no checker. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/weak-selections-metrizable/REVIEW.md) gives the reviewed version, the points checked, the theorems used without checking and the search for earlier work.
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/weak-selections-metrizable/PROOF.md) is a written argument that uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/weak-selections-metrizable/REVIEW.md) gives the reviewed version, the points checked, the theorems used without checking and the search for earlier work.
+
+The Lean module [`WeakSelectionsMetrizable.lean`](../lean/Conjectures/WeakSelectionsMetrizable.lean) constructs one space that answers Questions 14, 15 and 16 of Gutev’s survey in the negative, and proves the general theorem on dimension. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/weak-selections-metrizable/FORMALIZATION.md).
 
 ## Banerjee–Bringmann–Keith’s q-product positivity conjectures
 

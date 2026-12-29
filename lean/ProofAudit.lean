@@ -19628,7 +19628,20 @@ run_cmd do
     `BugeaudDigitFrequencies.dimH_freqSet,
     `BugeaudDigitFrequencies.dimH_bad_clusterSet,
     `BugeaudDigitFrequencies.dimH_bad_simply_normal,
-    `BugeaudDigitFrequencies.tendsto_dimH_bad_const]
+    `BugeaudDigitFrequencies.tendsto_dimH_bad_const,
+    `WeakSelectionsMetrizable.theorem_1,
+    `WeakSelectionsMetrizable.theorem_2,
+    `WeakSelectionsMetrizable.question_14,
+    `WeakSelectionsMetrizable.question_14_general,
+    `WeakSelectionsMetrizable.question_15,
+    `WeakSelectionsMetrizable.question_16,
+    `WeakSelectionsMetrizable.question_16_example,
+    `WeakSelectionsMetrizable.single_example,
+    `WeakSelectionsMetrizable.remark_1,
+    `WeakSelectionsMetrizable.remark_2,
+    `WeakSelectionsMetrizable.covDim_eq_zero_of_partitions,
+    `WeakSelectionsMetrizable.exists_zeroDim_not_separated,
+    `WeakSelectionsMetrizable.Suborderable.covDim_eq_zero]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

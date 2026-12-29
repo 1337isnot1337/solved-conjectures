@@ -11369,6 +11369,14 @@ modules=(
   Conjectures.BugeaudDigitFrequencies.Tree
   Conjectures.BugeaudDigitFrequencies.Upper
   Conjectures.BugeaudDigitFrequencies
+  Conjectures.WeakSelectionsMetrizable.Cuts
+  Conjectures.WeakSelectionsMetrizable.Dimension
+  Conjectures.WeakSelectionsMetrizable.Example
+  Conjectures.WeakSelectionsMetrizable.Selections
+  Conjectures.WeakSelectionsMetrizable.Suborderable
+  Conjectures.WeakSelectionsMetrizable.Transversal
+  Conjectures.WeakSelectionsMetrizable.Upper
+  Conjectures.WeakSelectionsMetrizable
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
