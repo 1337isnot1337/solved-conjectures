@@ -2856,3 +2856,4 @@ import Conjectures.PlanarFanBlowups
 import Conjectures.ConstantWeightStrongWom
 import Conjectures.PsEarPurity
 import Conjectures.HouWangSharedNeighbors
+import Conjectures.DisjointConvexTilings

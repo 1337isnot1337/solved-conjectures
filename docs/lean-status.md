@@ -607,6 +607,7 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 | En Gad–Yaakobi–Jiang–Bruck constant-weight strong WOM coding problem | Complete | [Scope](../results/constant-weight-strong-wom/FORMALIZATION.md). Polynomial time is proved for programs with counted cost in a small language, not for Turing machines. |
 | Klee–Nugent’s conjecture on PS ear decompositions | Complete | [Scope](../results/ps-ear-purity/FORMALIZATION.md) |
 | Hou–Wang’s expanded trees with shared minimum-degree neighbors | Complete | [Scope](../results/hou-wang-shared-neighbors/FORMALIZATION.md) |
+| Klee’s question on disjoint convex tilings of normed spaces | Complete | [Scope](../results/disjoint-convex-tilings/FORMALIZATION.md) |
 
 The full verification receipts are collected in [Lean verification checkpoints, part 1](lean-checkpoints-1.md), [Lean verification checkpoints, part 2](lean-checkpoints-2.md).
 
