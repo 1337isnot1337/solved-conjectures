@@ -1,5 +1,9 @@
 # Verification
 
+## Scope and attribution on 29 December
+
+The [follow-up review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/third-catalogue-review-20261228.md#further-comparisons-on-29-december) distinguishes the earlier answers to Rubel and the circuit-system questions from the separate Lean proofs here. The [register](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/third-catalogue-screen-20261228.tsv) lists the rank, scope, proof coverage and source comparisons for each of the 887 entries.
+
 ## Wood on the width of tree-partitions for given pathwidth
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-partitions-pathwidth/PROOF.md) is written. It cites the existence of cubic expanders and standard facts on pathwidth. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-partitions-pathwidth/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
@@ -248,6 +252,8 @@ The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/mai
 
 ## Rubel’s question on entire functions bounded on a set and bounded away from zero off it
 
+This is an unranked supplement to [Sakari Toppila, Theorem 2 (1983)](https://www.acadsci.fi/mathematica/Vol08/vol08pp369-370.pdf#page=1). The Lean proof covers the alternative example in this repository.
+
 The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-bounded-entire/PROOF.md) uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-bounded-entire/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
 
 ## White’s question on Volterra values of holomorphic operator functions
@@ -296,7 +302,9 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 
 ## Gutev’s question on weak selections
 
-The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/weak-selections-metrizable/PROOF.md) is written and uses no computation, so there is no checker. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/weak-selections-metrizable/REVIEW.md) gives the reviewed version, the points checked, the theorems used without checking and the search for earlier work.
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/weak-selections-metrizable/PROOF.md) is a written argument that uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/weak-selections-metrizable/REVIEW.md) gives the reviewed version, the points checked, the theorems used without checking and the search for earlier work.
+
+The Lean module [`WeakSelectionsMetrizable.lean`](../lean/Conjectures/WeakSelectionsMetrizable.lean) constructs one space that answers Questions 14, 15 and 16 of Gutev’s survey in the negative, and proves the general theorem on dimension. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/weak-selections-metrizable/FORMALIZATION.md).
 
 ## Banerjee–Bringmann–Keith’s q-product positivity conjectures
 
@@ -590,7 +598,9 @@ The [parameter proof](https://github.com/1337isnot1337/solved-conjectures/blob/m
 
 ## Bugeaud’s digit frequencies and the dimension of badly approximable sets
 
-The [elementary proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/PROOF.md) combines counts of digit blocks with the spacing of reduced fractions and continued fraction folding. The [fractal theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/LAW.md) uses effective equidistribution on the space of lattices and a two-scale bound for simultaneous exclusions. The [joint law](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/DIMENSIONS.md) adds a Brownian confinement estimate for count errors. The [covering argument](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/LOCAL.md) treats packing and Assouad dimensions. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/REVIEW.md) identifies the independently checked versions and their dependencies. See the [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/SOURCES.md) for earlier results. These are written proofs with no Lean verification.
+The [elementary proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/PROOF.md) combines counts of digit blocks with the spacing of reduced fractions and continued fraction folding. The [fractal theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/LAW.md) uses effective equidistribution on the space of lattices and a two-scale bound for simultaneous exclusions. The [joint law](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/DIMENSIONS.md) adds a Brownian confinement estimate for count errors. The [covering argument](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/LOCAL.md) treats packing and Assouad dimensions. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/REVIEW.md) identifies the independently checked versions and their dependencies. See the [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/SOURCES.md) for earlier results.
+
+The Lean module [`BugeaudDigitFrequencies.lean`](../lean/Conjectures/BugeaudDigitFrequencies.lean) proves the dimension formula that answers Problem 10.41 and all of Theorem 1. The proof includes convergence along the approximation constants $`1/(n+1)`$. The sharp rate, Theorems 2 to 4 and Corollary 5 remain outside the formalization. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/bugeaud-digit-frequencies/FORMALIZATION.md).
 
 ## Pointwise normality in arbitrary real bases
 
@@ -1296,6 +1306,8 @@ python3 -I -B results/erdos-954-rosen-sequence/src/check_rosen_rows.py
 
 The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-954-rosen-sequence/AUDIT.md) gives the output, hashes and scope of the two independent mathematical reviews.
 
+The Lean module [`Erdos954RosenSequence.lean`](../lean/Conjectures/Erdos954RosenSequence.lean) proves the bound with the factor 5/4 for every n and the upper bound $`\limsup_{n\to\infty}R(n)/n\le 1.247`$. The finite checks run in the Lean kernel. The fourth-root estimate stays open. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-954-rosen-sequence/FORMALIZATION.md).
+
 ## Erdős’s primitive sets at prescribed scales
 
 Run `python3 results/erdos-primitive-sequence/check_transport.py` for the matching and averaging identities and `python3 results/erdos-primitive-sequence/check_divisors.py` for the second moment and nested cutoffs. Run `python3 results/erdos-primitive-sequence/check_intervals.py` for the [interval theorem](../results/erdos-primitive-sequence/intervals.md) identities. All three scripts use only the standard library. The [counting theorem](../results/erdos-primitive-sequence/counting-test.md) and [transport proof](../results/erdos-primitive-sequence/transport.md) are mathematical arguments. The [audit](../results/erdos-primitive-sequence/REVIEW.md) gives the exact scope and limitations of these checks.
@@ -1611,7 +1623,9 @@ The [coloring proof](https://github.com/1337isnot1337/solved-conjectures/blob/ma
 
 ## Images in dense sets and J-sets
 
-The [density proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-density-j/PROOF.md) fixes the thresholds before the induction and takes the final shift after obtaining positive density. In the [J-set construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-density-j/JSETS.md) check the two finite unions arguments, the earlier blocks used in each test and the common step of the four progressions. The [sign note](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-density-j/SIGN.md) concerns the posted manuscript. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-density-j/AUDIT.md) records independent written checks of all three files. No computational certificate or Lean formalization is used.
+The [density proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-density-j/PROOF.md) fixes the thresholds before the induction and takes the final shift after obtaining positive density. In the [J-set construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-density-j/JSETS.md) check the two finite unions arguments, the earlier blocks used in each test and the common step of the four progressions. The [sign note](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-density-j/SIGN.md) concerns the posted manuscript. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-density-j/AUDIT.md) records independent written checks of all three files.
+
+The Lean module [`HindmanStraussDensityJ.lean`](../lean/Conjectures/HindmanStraussDensityJ.lean) proves the characterization for positive upper Banach density, the J-set counterexample and the results on translates, with a proof of the density Hales–Jewett theorem. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/hindman-strauss-density-j/FORMALIZATION.md).
 
 ## Matrices preserving essential combinatorial richness
 
@@ -1693,7 +1707,7 @@ The Lean module [`WeetmanLocalFinite.lean`](../lean/Conjectures/WeetmanLocalFini
 
 Run `python3 -I -B results/eventual-additive-complements/checks.py`. It enumerates finite prefixes and tests the reflected triple count. The [audit](../results/eventual-additive-complements/REVIEW.md) explains the finite scope. The [proof](../results/eventual-additive-complements/PROOF.md) does not require the script.
 
-## Kneser’s theorem for rectangular lower density
+## Rectangular sumsets beyond density-zero errors
 
 Run from the repository root.
 
@@ -5646,6 +5660,8 @@ The Lean module [`ZakSelfEmbedding.lean`](https://github.com/1337isnot1337/solve
 
 ## Unique unions in circuit systems of matroids
 
+This unranked entry has an [earlier written proof claim](https://github.com/kolinhuang0427/open-math-results/blob/5697c5af6a422ea6ded896ee2808414308178443/targets/dochtermann-2609.13361-conj7.5/PROOF.md#L7-L19). The statements below describe the project’s formalization.
+
 The Lean module [`CircuitSystemsUniqueUnion.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/CircuitSystemsUniqueUnion.lean) proves Conjectures 7.4 and 7.5 on circuit systems of matroids, the description by a graph, and the negative answer to Question 7.6. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/circuit-systems-unique-union/FORMALIZATION.md).
 
 ## Erdős–Freud–Hegyvári’s adjacent gcd prediction
@@ -5741,6 +5757,8 @@ The Lean module [`ErdosPurdyIsoscelesTriangles.lean`](https://github.com/1337isn
 The Lean module [`BeckerSchwarzianConvergence.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/BeckerSchwarzianConvergence.lean) proves that convergence of the Schwarzian derivatives of normalised univalent functions does not imply convergence of the pre-Schwarzian derivatives. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/becker-schwarzian-convergence/FORMALIZATION.md).
 
 ## Rubel’s question on entire functions bounded on a set and bounded away from zero off it
+
+The checked set is a sector with shrinking discs. [Toppila’s earlier example](https://www.acadsci.fi/mathematica/Vol08/vol08pp369-370.pdf#page=1) uses unit discs and a ray.
 
 The Lean module [`RubelBoundedEntire.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/RubelBoundedEntire.lean) proves that a closed set can have a bounded and a bounded-away transcendental entire function without one function that does both. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-bounded-entire/FORMALIZATION.md).
 
@@ -5887,10 +5905,6 @@ The Lean module [`DurenTauberianCoefficients.lean`](../lean/Conjectures/DurenTau
 ## Øksendal’s question on curves that end at a non-peak point
 
 The Lean module [`NonPeakPointsFinitePaths.lean`](../lean/Conjectures/NonPeakPointsFinitePaths.lean) proves both theorems for every compact plane set, with the cited facts on peak points and Gleason parts. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/non-peak-points-finite-paths/FORMALIZATION.md).
-
-## Rosen’s greedy pair count (Erdős 954)
-
-The Lean module [`Erdos954RosenSequence.lean`](../lean/Conjectures/Erdos954RosenSequence.lean) proves the bound with the factor 5/4 for every n and the limiting factor 1.247. The finite checks run in the Lean kernel. The fourth-root estimate stays open. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-954-rosen-sequence/FORMALIZATION.md).
 
 ## The separable derangement limit
 

@@ -7,7 +7,9 @@ E_{\alpha,\alpha}(-1)\lt E_{\beta,\beta}(-1)
 \qquad(0<\alpha<\beta<1).
 ```
 
-This proves the full conjecture in Remark 5(b) of Ferreira and Simon, [*Mittag-Leffler functions and convex ordering*, arXiv:2512.04940v1](https://arxiv.org/pdf/2512.04940), printed page 14. The argument minus one is part of the original statement; the proof covers the whole real parameter interval.
+This proves the full conjecture in Remark 5(b) of Ferreira and Simon, [*Mittag-Leffler functions and convex ordering*, arXiv:2512.04940v1](https://arxiv.org/pdf/2512.04940v1), printed page 14. The argument minus one is part of the original statement; the proof covers the whole real parameter interval.
+
+**Later proof.** In [version 2, Remark 6(c), page 20](https://arxiv.org/pdf/2512.04940v2#page=20), Castillo, Ferreira and Simon derive this strict increase from a comparison valid for all positive $x$. Setting $x=1$ removes the first term and leaves the negative of the diagonal value. The [first version](https://arxiv.org/pdf/2512.04940v1#page=14) is the source of the question.
 
 The classical Pollard integral expresses the diagonal value as an expectation. Its classical sine quantile has a logarithm whose absolute value strictly decreases with the parameter. Pairing reciprocal quantiles gives a bounded integrand with a definite derivative sign. The resulting pointwise comparison proves strict monotonicity, the endpoint limits zero and $`1/e`$, and the source's proposed bound on a crossing point.
 

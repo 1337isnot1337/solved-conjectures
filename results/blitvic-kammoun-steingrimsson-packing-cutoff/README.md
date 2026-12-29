@@ -2,7 +2,7 @@
 
 **Lean status:** full. For every L at least two, two patterns of length 3L + 1 agree in the first L packing counts and differ at L + 1. This rules out an absolute cutoff. Whether a length-dependent cutoff suffices remains open. [Proofs and attribution](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/mission-statements-20261226.md#permutation-packing-cutoff).
 
-For every $`L\ge2`$, two patterns of length $`3L+1`$ at the same overlap have identical packing counts through $`L`$ occurrences and different counts at $`L+1`$. This rules out every absolute cutoff. Whether a small cutoff depending on pattern length suffices remains open. [Part I, §7, item 8](https://arxiv.org/pdf/2610.29846v1)
+For every $`L\ge2`$, two patterns of length $`3L+1`$ at the same overlap have identical packing counts through $`L`$ occurrences and different counts at $`L+1`$. This rules out every absolute cutoff. Whether a small cutoff depending on pattern length suffices remains open. [Part I, §7, item 8](https://arxiv.org/pdf/2610.29846v1#page=48)
 
 [Delayed-divergence proof](PROOF.md) · [Independent review and sources](AUDIT.md) · [Window-count verifier](check.py) · [Tracking issue #374](https://github.com/1337isnot1337/solved-conjectures/issues/374)
 

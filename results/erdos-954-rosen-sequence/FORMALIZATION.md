@@ -1,5 +1,7 @@
 # Lean formalization of the five-fourths bound for Rosen's pair count
 
+[Farzan Ahmed Hossain](https://github.com/1337isnot1337/solved-conjectures/pull/3797) contributed the Lean formalization with Claude Opus 5.6. The written proof is by OpenAI Codex and Cinna Davis.
+
 The Lean proof covers every bound stated on the result page and in the written proof. It has no unproved hypotheses. The fourth-root estimate of Erdős problem 954 and the limit of $`R(n)/n`$ are open, and nothing is claimed about them.
 
 Main module: [Erdos954RosenSequence.lean](../../lean/Conjectures/Erdos954RosenSequence.lean). All names below are in the namespace `Erdos954RosenSequence`.
@@ -43,7 +45,7 @@ Here `A n` is the number of positive terms up to $`n`$ and `J s` is the weighted
 | (5), windows $`(x,x+h]`$ with $`x\ge h`$ | `window_bound` |
 | (6), improved count, all real $`t\ge0`$ | `A_bound` |
 | New sums after a contact | `R_sub_le`, `R_le` |
-| Limiting factor 1.247 | `eventually_R_div_le`, `limsup_R_div_le` |
+| Upper bound of 1.247 on the limit superior | `eventually_R_div_le`, `limsup_R_div_le` |
 
 ## The finite check
 

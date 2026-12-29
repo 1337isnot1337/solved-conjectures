@@ -4,6 +4,8 @@
 
 **Status:** Seven explicit graphs, checked by `verify.py` (standard library only) and an independent exact replay. The combined all-degree statement also uses the three earlier notes, not just these seven certificates. The original independent review is recorded below.
 
+**Degree nine.** [Charles O’Neill, Max Kirkby and Astra](https://charlesponeill.com/maths-releases/circular-index-denominators/circular-index-denominators.pdf#page=1) realize every rational in $`[19/2,29/3]`$ as the circular chromatic index of a connected 9-regular simple graph. In particular this gives the endpoint $`29/3`$ attained by the first certificate here. Their paper and the [project record](https://github.com/1337isnot1337/solved-conjectures/blob/69afeafb58653df1bc6db81c2535936fdb43aff8/results/circular-index-upper-half-remaining-deltas/README.md) are both dated 25 November. The interval theorem concerns degree nine. The seven specific witnesses here are credited below.
+
 **Lean status:** full. Lean proves the bounds for all seven submitted graphs and the combined existence assertion for every integer maximum degree from eight. [Combined theorem and receipt](FORMALIZATION.md).
 
 **Attribution:** [tomdif](https://github.com/tomdif) supplied the graphs,

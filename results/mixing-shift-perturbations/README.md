@@ -20,7 +20,7 @@ The weights on the left are now chosen one after another. The time from which st
 
 ## Scope
 
-The proof does not describe which weights give a mixing or a hypercyclic operator. Shkarin asked for such a description in [Problem 13.24](https://arxiv.org/abs/0810.1192v2), and that problem stays open here.
+Shkarin’s [Problem 13.24](https://arxiv.org/abs/0810.1192v2) asks for a characterization of hypercyclicity and supercyclicity of $`I+T`$ for bilateral weighted shifts on $`\ell^p(\mathbb Z)`$, including dependence on $p$. The mixing density result leaves that classification open.
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3737) with Claude Opus 5.6.
 

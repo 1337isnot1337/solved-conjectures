@@ -6,6 +6,8 @@ The [proof](PROOF.md) covers the remaining case $`\mu=1`$ and $`\lambda>0`$ of [
 
 [Kaizhe Chen, Conjecture 1.14 and Theorem 1.15](https://arxiv.org/pdf/2610.36620v2#page=7) records the earlier cases due to Weetman and solves $`\mu>1`$. Whether a strongly regular graph with $`\mu=1`$ and $`\lambda>0`$ exists is a separate problem.
 
+**Subsequent revision.** [Chen’s version 3, Theorem 1.16](https://arxiv.org/pdf/2610.36620v3#page=7), covers all local parameters and gives a diameter bound. Chen cites this project in reference 26 as independently proving finiteness for $`\mu=1`$.
+
 [Sources and self-audit](REVIEW.md) · [Exact algebra check](check.py) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1636)
 
 Developed with OpenAI Codex in Cinna Davis’s solved-conjectures project. Written proof with a self-audit and supplementary rational checks. No independent mathematical review or external refereeing.

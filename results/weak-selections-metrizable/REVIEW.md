@@ -18,7 +18,7 @@ Claude wrote the proof. A separate Codex session that did not develop it read th
 - Both inequalities for the covering dimension.
 - That the lexicographic order is open, and the proof that $`E`$ is a CWS-space.
 
-It used the cited theorems of dimension theory and the theorems of Roy and Purisch without checking them, and it did not search for earlier work. The published proof differs from that version in the author line, in Remark 3, which now states only an upper bound for the weight and mentions a related open question, and in one source. This is an internal mathematical review by an AI system. The proof has not been refereed or formalized.
+It used the cited theorems of dimension theory and the theorems of Roy and Purisch without checking them, and it did not search for earlier work. The published proof differs from that version in the author line, in Remark 3, which now states only an upper bound for the weight and mentions a related open question, and in one source. This is an internal mathematical review by an AI system. The proof has not been refereed. A [Lean formalization](FORMALIZATION.md) was added later.
 
 ## Earlier work
 

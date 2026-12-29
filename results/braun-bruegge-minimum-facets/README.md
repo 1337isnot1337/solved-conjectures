@@ -1,6 +1,8 @@
 # Braun–Bruegge’s minimum facet conjecture
 
-**Proved.** Proves both global minimum clauses and a stronger sharp bound at fixed maximum matching size, with unique complete-bipartite minimizers.
+**Proved.** The global minimum has a unique balanced complete bipartite minimizer. A stronger sharp bound holds at each fixed maximum matching size.
+
+**Another proof of the minimum.** [Mori, Mori and Ohsugi, Theorem 1.1](https://arxiv.org/pdf/2612.21463v1#page=2) give the same lower bound and equality characterization for every connected graph on at least two vertices. Their restrictions on blocks apply to the upper bound. This [December preprint](https://arxiv.org/abs/2612.21463v1) goes beyond the earlier special cases cited in the proof. The [November argument here](https://github.com/1337isnot1337/solved-conjectures/blob/716b4bac8ad32e3a03e0238e1600d9b90587b1dd/results/braun-bruegge-minimum-facets/PROOF.md) also gives a bound at each fixed maximum matching size.
 
 - [Complete proof](PROOF.md)
 - [Lean formalization of both global minimum clauses](FORMALIZATION.md)

@@ -2,7 +2,15 @@
 
 ## 29 December 2026 — Lean proof of the bounds for Rosen’s greedy pair count
 
-New Lean modules prove [the bound with the factor 5/4](results/erdos-954-rosen-sequence/FORMALIZATION.md) for the pair count of Rosen’s sequence (Erdős problem 954) and the limiting factor 1.247. The question of Erdős stays open.
+New Lean modules prove [the bound with the factor 5/4](results/erdos-954-rosen-sequence/FORMALIZATION.md) for the pair count of Rosen’s sequence (Erdős problem 954) and the upper bound $`\limsup_{n\to\infty}R(n)/n\le 1.247`$. The question of Erdős stays open.
+
+## 29 December 2026 — Lean proof on weak selections for metrizable spaces
+
+New Lean modules answer [Questions 14, 15 and 16 of Gutev’s survey](results/weak-selections-metrizable/FORMALIZATION.md) in the negative with one zero-dimensional metrizable space that is not strongly zero-dimensional.
+
+## 29 December 2026 — Earlier answers to Rubel and the circuit-system questions
+
+[Toppila’s Theorem 2](https://www.acadsci.fi/mathematica/Vol08/vol08pp369-370.pdf#page=1) answered Rubel in 1983. The project’s sector example remains available as a formalized supplement. An [earlier manuscript](https://github.com/kolinhuang0427/open-math-results/blob/5697c5af6a422ea6ded896ee2808414308178443/targets/dochtermann-2609.13361-conj7.5/PROOF.md#L7-L19) states both circuit-system conclusions, so that proof is unranked pending review. Removing the former ranks 227 and 248 leaves 624 results in the same relative order. We retained the [rectangular sumset result](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rectangular-kneser/README.md) for its stronger conclusion allowing density-zero errors. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/third-catalogue-review-20261228.md#further-comparisons-on-29-december) gives the comparison and the [register](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/third-catalogue-screen-20261228.tsv) records the changes by entry.
 
 ## 28 December 2026 — Lean proof on discriminants and capacity
 
@@ -12,9 +20,17 @@ New Lean modules prove [both bounds for the discriminants of compact plane sets]
 
 New Lean modules prove [the order of growth of Pach’s selection constant](results/pach-selection-constant/FORMALIZATION.md), with a proof of the known upper bound.
 
+## 28 December 2026 — Partial Lean proof on digit frequencies and bad approximation
+
+New Lean modules prove [the answer to Bugeaud’s Problem 10.41](results/bugeaud-digit-frequencies/FORMALIZATION.md) without assumptions. The estimates for a specified approximation constant are not formalized.
+
 ## 28 December 2026 — Lean proof on interleaving points on convex curves
 
 Farzan Ahmed Hossain and Claude Opus 5.6 formalized [the bound with the constant 13](results/interleaving-convex-curves/FORMALIZATION.md), the lower bound on the moment curve and the corollaries on weak nets and alternating Tverberg partitions. The linear bound was first proved by Infinilux, and the entry stays unranked.
+
+## 28 December 2026 — Lean proof on images in dense sets and J-sets
+
+New Lean modules prove [the answers to Question 5.7 of Hindman and Strauss](results/hindman-strauss-density-j/FORMALIZATION.md) for positive upper Banach density and for J-sets, and the note on translates. They include a proof of the density Hales–Jewett theorem.
 
 ## 28 December 2026 — Lean proof on paths that end at a non-peak point
 
@@ -190,7 +206,7 @@ Epoch AI had already answered the existence question in 66 and the unrestricted 
 
 ## 28 December 2026 — Lean proof on Rubel’s question
 
-[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize the [negative answer to Problem 2.54](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-bounded-entire/FORMALIZATION.md) of Hayman and Lingham on entire functions that are bounded on a closed set and bounded away from zero off it.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize the [sector example for Problem 2.54](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-bounded-entire/FORMALIZATION.md) of Hayman and Lingham on entire functions that are bounded on a closed set and bounded away from zero off it.
 
 ## 28 December 2026 — Lean proof on Becker’s question
 
@@ -542,7 +558,7 @@ OpenAI Codex and Cinna Davis prove the extension proposed in [Chow and Yu, §1.4
 
 ## 27 December 2026 — Unique unions in circuit systems of matroids
 
-Claude and Cinna Davis prove [Conjectures 7.4 and 7.5 of Dochtermann, Huang, Mawhinney, Oh and Xu](https://arxiv.org/pdf/2609.13361#page=22). In a [circuit system of a matroid](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/circuit-systems-unique-union/README.md) every circuit is the unique union of exactly one subfamily. If the unique union of the whole system is a circuit, then the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/circuit-systems-unique-union/PROOF.md) shows that the system comes from the vertices of a graph.
+Following an [earlier public manuscript](https://github.com/kolinhuang0427/open-math-results/blob/5697c5af6a422ea6ded896ee2808414308178443/targets/dochtermann-2609.13361-conj7.5/PROOF.md#L7-L19), Claude and Cinna Davis give proofs of [Conjectures 7.4 and 7.5 of Dochtermann, Huang, Mawhinney, Oh and Xu](https://arxiv.org/pdf/2609.13361#page=22). In a [circuit system of a matroid](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/circuit-systems-unique-union/README.md) every circuit is the unique union of exactly one subfamily. If the unique union of the whole system is a circuit, then the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/circuit-systems-unique-union/PROOF.md) shows that the system comes from the vertices of a graph.
 
 ## 28 December 2026 — Lean proof on primitives of univalent functions
 
@@ -1104,7 +1120,7 @@ Claude and Cinna Davis answer [Problem 6.52](https://github.com/1337isnot1337/so
 
 ## 27 December 2026 — Entire functions bounded on a set and bounded away from zero off it
 
-Claude and Cinna Davis answer [Problem 2.54](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-bounded-entire/README.md) of [Hayman and Lingham](https://arxiv.org/pdf/1809.07200), a question of L. A. Rubel. For a closed sector together with a sequence of extremely small discs, every entire function that is bounded on the set and bounded away from 0 off it is constant. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-bounded-entire/PROOF.md) uses Jensen’s formula and Harnack’s inequality.
+Claude and Cinna Davis give a second construction after [Toppila (1983)](https://www.acadsci.fi/mathematica/Vol08/vol08pp369-370.pdf#page=1) for [Problem 2.54](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-bounded-entire/README.md) of [Hayman and Lingham](https://arxiv.org/pdf/1809.07200), a question of L. A. Rubel. For a closed sector together with a sequence of extremely small discs, every entire function that is bounded on the set and bounded away from 0 off it is constant. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-bounded-entire/PROOF.md) uses Jensen’s formula and Harnack’s inequality.
 
 ## 27 December 2026 — Multiplicity of a fixed graph eigenvalue
 

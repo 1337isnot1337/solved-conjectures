@@ -1,10 +1,12 @@
-# Kneser’s inverse theorem fails for rectangular lower density
+# Rectangular sumsets beyond density-zero errors
 
 How much can a sumset shrink without acquiring a periodic pattern? In the positive integers, Kneser’s theorem forces eventual periodicity when the lower density of a sumset falls strictly below the sum of the two lower densities.
 
 **Lean status:** full. A single set in the positive quadrant has the stated lower-density gap, full upper sumset density and arbitrarily large filled squares. Both conclusions of Question 16.4 fail, even allowing errors of zero upper rectangular density. [Lean source](../../lean/Conjectures/RectangularKneser.lean) · [Scope, credit and checks](../../docs/verification/shared-lean-20261218.md#rectangularkneser)
 
 [Ethan Ackelsberg and Florian K. Richter, Question 16.4](https://arxiv.org/pdf/2604.12864v1#page=112), ask for the corresponding statement on the positive integer lattice, measuring density in rectangles anchored at the origin. Both sides tend to infinity independently.
+
+**Earlier counterexample.** The [27 November Open Math source](https://github.com/kolinhuang0427/open-math-results/blob/5697c5af6a422ea6ded896ee2808414308178443/lean/OpenMath/Ackelsberg260412864Ques164.lean#L621-L643) in kolinhuang0427’s repository already refutes Question 16.4, even with equal summands. Its sumset agrees with the even columns away from a few boundary rows and columns. Those exceptions can be infinite but have rectangular density zero. The [11 December construction here](https://github.com/1337isnot1337/solved-conjectures/commit/6a8f9cdb5a9c2874859beef5a2688340debbe21a) still rules out periodicity when any error of upper rectangular density zero is allowed.
 
 **The answer is no, even for two copies of the same set.** The [construction and proof](PROOF.md) give a set $`A`$ for which
 

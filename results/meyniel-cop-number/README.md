@@ -6,6 +6,8 @@
 
 Capacitated staging gives a cop-number bound for already guarded territories, with square-root capture for a common stage and uniformly cheaply dominated residual balls. The unrestricted conjecture remains open.
 
+**General bound.** [Sebastian Siebertz and Alexandra Wesolek, Theorem 1](https://zenodo.org/records/25604552/files/Siebertz-Wesolek-Meyniel.pdf#page=1) report $`\sqrt n\ln n+O((\ln n)^2)`$ cops for every connected graph on $`n`$ vertices. The two-turn argument here starts from guarded territories and gives a square-root bound under additional structural conditions.
+
 - [Guarded staging proof](PROOF.md)
 - [Mobile quotient formations](MOBILE-FORMATIONS.md)
 - [Residual-component endgames and clique-supported patches](MOBILE-RESIDUAL-COMPONENTS.md)

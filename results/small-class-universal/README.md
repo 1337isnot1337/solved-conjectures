@@ -6,9 +6,9 @@ A *host* for a class of graphs is one countable graph that contains every member
 
 > Is there a small graph class $`\mathcal G`$ such that $`\Delta(G)\le3`$ for every $`G\in\mathcal G`$ which does not admit a universal graph of finite maximum degree?
 
-Here *small* means that the number of non-isomorphic balls of radius $`r`$ is bounded above by some exponential function of $`r`$.
+We consider finite or countably infinite graphs. Here *small* means that the number of non-isomorphic balls of radius $`r`$ is bounded above by some exponential function of $`r`$.
 
-**No. Every small class has a host of finite maximum degree**, and that host contains the members even as induced subgraphs.
+**No. Every small class of locally finite graphs has a host of finite maximum degree**, and that host contains the members even as induced subgraphs.
 
 **The exponential bound is exactly the right one.** Let $`f(r)\ge2^r`$ be nondecreasing and larger than every exponential function for infinitely many $`r`$. Then some class of connected graphs of maximum degree 3 has at most $`f(r)`$ balls of radius $`r`$ for all large $`r`$ and has no host of finite maximum degree.
 
