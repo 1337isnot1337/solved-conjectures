@@ -1,8 +1,10 @@
 # Lean formalization of the self-normality theorems
 
+[Farzan Ahmed Hossain](https://github.com/1337isnot1337/solved-conjectures/pull/3844) contributed the Lean formalization with Claude Opus 5.6. The written proofs are by OpenAI Codex and Cinna Davis.
+
 [Main module](../../lean/Conjectures/BugeaudCantorSelfNormal.lean) · [Written parameter theorem](PROOF.md) · [Written fixed-base theorem](RIGIDITY.md)
 
-The Lean development proves the parameter theorem, the fixed-base theorem and the answer to Bugeaud's Problem 10.60 from one explicit hypothesis, `ShmerkinConvolution`. This is Theorem 7.2 of Shmerkin's paper on Furstenberg's intersection conjecture ([Ann. of Math. 189 (2019)](https://annals.math.princeton.edu/wp-content/uploads/annals-v189-n2-p01-s.pdf#page=58)), which is not proved in Lean here. Every other step of the two written proofs is proved. The formalization is therefore partial. The only axioms used are `propext`, `Classical.choice` and `Quot.sound`.
+The Lean development proves the parameter theorem, the fixed-base theorem and the answer to Bugeaud's Problem 10.60 from one explicit hypothesis, `ShmerkinConvolution`. This is Theorem 7.2 of Shmerkin's paper on Furstenberg's intersection conjecture ([Ann. of Math. 189 (2019)](https://annals.math.princeton.edu/wp-content/uploads/annals-v189-n2-p01-s.pdf#page=58)), which is not proved in Lean here. Lean proves the remaining implications, using the changes to the written arguments described below. The formalization is partial. The only axioms used are `propext`, `Classical.choice` and `Quot.sound`.
 
 All names below are in the namespace `BugeaudCantorSelfNormal`, except those from the library module `PisotRajchmanNormality`, which are marked.
 

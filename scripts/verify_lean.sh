@@ -11851,6 +11851,37 @@ modules=(
   Conjectures.ZakGraphPacking.SquareTools
   Conjectures.ZakGraphPacking.Turan
   Conjectures.ZakGraphPacking
+  Conjectures.QuadraticApnMaskBound.Degree
+  Conjectures.QuadraticApnMaskBound.Kernel
+  Conjectures.QuadraticApnMaskBound.Masks
+  Conjectures.QuadraticApnMaskBound.Pfaffian
+  Conjectures.QuadraticApnMaskBound
+  Conjectures.CameronBiplaneExtremal.Basic
+  Conjectures.CameronBiplaneExtremal.Bounds
+  Conjectures.CameronBiplaneExtremal.Construction
+  Conjectures.CameronBiplaneExtremal.Deletion
+  Conjectures.CameronBiplaneExtremal.Equality
+  Conjectures.CameronBiplaneExtremal.Fans
+  Conjectures.CameronBiplaneExtremal.Grouping
+  Conjectures.CameronBiplaneExtremal.Kernel
+  Conjectures.CameronBiplaneExtremal.Orbits
+  Conjectures.CameronBiplaneExtremal.Parts
+  Conjectures.CameronBiplaneExtremal.Primes
+  Conjectures.CameronBiplaneExtremal.Spread
+  Conjectures.CameronBiplaneExtremal.Traces
+  Conjectures.CameronBiplaneExtremal.TypeTwo
+  Conjectures.CameronBiplaneExtremal
+  Conjectures.ChowYuIndependentBases.AlmostSure
+  Conjectures.ChowYuIndependentBases.Basic
+  Conjectures.ChowYuIndependentBases.Correlation
+  Conjectures.ChowYuIndependentBases.DigitFactor
+  Conjectures.ChowYuIndependentBases.Dyadic
+  Conjectures.ChowYuIndependentBases.Fourier
+  Conjectures.ChowYuIndependentBases.Matveev
+  Conjectures.ChowYuIndependentBases.Variance
+  Conjectures.ChowYuIndependentBases.Visits
+  Conjectures.ChowYuIndependentBases.Words
+  Conjectures.ChowYuIndependentBases
   Conjectures.BugeaudCantorSelfNormal.Avoid
   Conjectures.BugeaudCantorSelfNormal.Blocks
   Conjectures.BugeaudCantorSelfNormal.BranchAverage

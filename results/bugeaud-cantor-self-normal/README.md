@@ -35,6 +35,6 @@ The [fixed-base theorem](https://github.com/1337isnot1337/solved-conjectures/blo
 
 Both arguments work for more general self-similar probabilities, including unequal positive digit weights. The [precise statement](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-cantor-self-normal/PROOF.md) allows a differentiable change of base with nowhere vanishing derivative and a positive nondecreasing continuously differentiable starting point as a function of the base, with values at most 1.
 
-**Lean status:** partial. The [Lean formalization](FORMALIZATION.md) proves both theorems and the Cantor case from one explicit hypothesis, Shmerkin's convolution theorem, which has no Lean proof here.
+The [partial Lean formalization](FORMALIZATION.md) proves the variable-base and fixed-base theorems and the Cantor case assuming Shmerkin’s convolution theorem. This hypothesis remains unproved in Lean here.
 
 The [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-cantor-self-normal/SOURCES.md) and [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-cantor-self-normal/REVIEW.md) document the literature search and the independent internal readings. See [issue 3370](https://github.com/1337isnot1337/solved-conjectures/issues/3370).

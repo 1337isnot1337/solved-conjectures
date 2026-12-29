@@ -2,7 +2,7 @@
 
 OpenAI Codex and Cinna Davis · 27 December 2026 · [Research record](https://github.com/1337isnot1337/solved-conjectures/issues/3551)
 
-OpenAI Codex developed the arguments and wrote the proof. Other AI readers examined the written argument independently in parts. Each reported a pass within the scope described below. This is an internal review. There is no external referee report, computer-assisted proof step or formal verification.
+OpenAI Codex developed the arguments and wrote the proof. Other AI readers examined the written argument independently in parts. Each reported a pass within the scope described below. This is an internal review. There is no external referee report or computer-assisted proof step. A partial [Lean formalization](FORMALIZATION.md) was added later.
 
 ## Texts read
 
