@@ -2848,4 +2848,5 @@ import Conjectures.InterleavingConvexCurves
 import Conjectures.CodegreeRigidity
 import Conjectures.PachSelectionConstant
 import Conjectures.DiscriminantsAndCapacity
+import Conjectures.HindmanStraussDensityJ
 import Conjectures.ConstantWeightStrongWom

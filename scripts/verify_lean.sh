@@ -11342,6 +11342,25 @@ modules=(
   Conjectures.DiscriminantsAndCapacity.Parseval
   Conjectures.DiscriminantsAndCapacity.UpperBound
   Conjectures.DiscriminantsAndCapacity
+  Conjectures.HindmanStraussDensityJ.Blocks
+  Conjectures.HindmanStraussDensityJ.BoxMeans
+  Conjectures.HindmanStraussDensityJ.Cubes
+  Conjectures.HindmanStraussDensityJ.DSets
+  Conjectures.HindmanStraussDensityJ.Density
+  Conjectures.HindmanStraussDensityJ.DensityHalesJewett
+  Conjectures.HindmanStraussDensityJ.GrahamRothschild
+  Conjectures.HindmanStraussDensityJ.Insensitive
+  Conjectures.HindmanStraussDensityJ.JSetExample
+  Conjectures.HindmanStraussDensityJ.Lemmas
+  Conjectures.HindmanStraussDensityJ.Means
+  Conjectures.HindmanStraussDensityJ.PiecewiseSyndetic
+  Conjectures.HindmanStraussDensityJ.Recurrence
+  Conjectures.HindmanStraussDensityJ.Residues
+  Conjectures.HindmanStraussDensityJ.Shifts
+  Conjectures.HindmanStraussDensityJ.Signs
+  Conjectures.HindmanStraussDensityJ.Stages
+  Conjectures.HindmanStraussDensityJ.Translate
+  Conjectures.HindmanStraussDensityJ
   Conjectures.ConstantWeightStrongWom.Algorithm
   Conjectures.ConstantWeightStrongWom.Code
   Conjectures.ConstantWeightStrongWom.Labeling
