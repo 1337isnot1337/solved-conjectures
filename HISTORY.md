@@ -8,6 +8,22 @@ Prove2Me verified [eleven more goals](https://github.com/1337isnot1337/solved-co
 
 The [formalization guide](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/formalization.md) now counts both sides of the delay-period classification, fixed-index oscillation for the Xi coefficients and the lower general position product gap. It also records partial proofs for convex subsets, ordinal graphs and disjoint-type guessing. All six entries keep their earlier-work credits and remain unranked.
 
+## 29 December 2026 — Lean proof of the bounds for zero-sum triples on the sphere
+
+New Lean modules prove [the asymptotic bound and the nine fixed bounds](results/bukh-zero-sum-sphere/FORMALIZATION.md) for the area of a set on the sphere without three points of sum zero. Bukh's question about one half stays open.
+
+## 29 December 2026 — Lean proof of the skew-tableau normality conjecture
+
+New Lean modules prove [the Gaussian criterion for the major index on skew tableaux](results/bks-skew-normality/FORMALIZATION.md), which is Conjecture 8.6 of Billey, Konvalinka and Swanson, and the limit laws at the boundary. The hook formula for straight shapes is adapted from the mission proof by Jaaaayden.
+
+## 29 December 2026 — Partial Lean proof on tree-decompositions of three-dimensional grids
+
+New Lean modules prove [that triangulated grids have unbounded tree-treewidth](results/tree-treewidth-3d-grids/FORMALIZATION.md), with both bounds. The published graphs of maximum degree seven are covered through their quoted properties. A second, explicit family of maximum degree seven is treated in full.
+
+## 29 December 2026 — Lean proof of a universal graph for each Euler genus
+
+New Lean modules prove [that one countable graph contains every finite or countable graph of Euler genus at most g and has a small acyclic chromatic number](results/acyclic-genus-universal/FORMALIZATION.md). The upper bound of Alon, Mohar and Sanders is proved as well, with an explicit constant.
+
 ## 29 December 2026 — Lean proof on blocks for generalized crowns
 
 New Lean modules prove [the lower bound and the exact ratio for Ramani's crown blocks](results/ramani-crown-blocks/FORMALIZATION.md), with the classification of optimal pairs and the exception of order eight. Ramani's transfer to the linear Turán number is proved as well.

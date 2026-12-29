@@ -4,19 +4,19 @@ The [28 December Prove2Me submissions](https://github.com/1337isnot1337/solved-c
 
 On 29 December we compared the archived proofs with six unranked claims. They cover [the delay periods](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/steinerberger-one-sided-delay-rigidity/README.md), [Xi differences](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/wang-yang/README.md) and [the product gap](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/welton-khudairi-tuite-lower-gp-product/README.md) in full. The [convex-subset estimates](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hammer-838/README.md), [ordinal transfer](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-ordinal-square-chromatic/README.md) and [guessing theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/lambie-hanson-uhrik-disjoint-type-guessing/README.md) cover parts of the corresponding entries.
 
-[Jayden’s six mission proofs](https://github.com/1337isnot1337/solved-conjectures/pull/3800) cover the visit-class limit, the fair-coin tie test and three-colour covers, with partial results on favourite sites and edge deletion.
+[Jayden’s six mission proofs](https://github.com/1337isnot1337/solved-conjectures/pull/3800) prove the visit-class limit, fair-coin tie test and three-colour covers. Favourite sites and edge deletion are partial.
 
 Lean covers the [random series and part of the lemniscate bound](verification.md#random-series-and-weighted-lemniscates).
 
-Farzan Ahmed Hossain and Claude Opus 5.6 formalized Zanello’s threshold, rigid functions, homomorphism thresholds, independence degeneracy and Erdős’s Gaussian limit. See [the verification tables](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification.md#twelve-lean-formalizations).
+Farzan Ahmed Hossain and Claude Opus 5.6 formalized crown blocks, the universal graph, skew tableaux, both grid bounds, Zanello’s threshold, rigid functions, homomorphism thresholds, independence degeneracy and Erdős’s Gaussian limit. See [the verification tables](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification.md#twelve-lean-formalizations).
 
-On 28 December [eleven proofs](https://github.com/1337isnot1337/solved-conjectures/pull/3756) completed five ranked claims. They cover two ovals in odd degrees, two line-crossing bounds and the fixed-time law for cube centres. The record-time law is separate.
+[Eleven proofs on 28 December](https://github.com/1337isnot1337/solved-conjectures/pull/3756) completed five ranked claims on two ovals in odd degrees, two line-crossing bounds and the fixed-time law for cube centres. Record times are separate.
 
-The [nine proofs checked on 28 December](../integrations/mission-proofs/README.md#reproduce-the-checks) cover results in analysis, graph theory, set theory and geometry. See the [remaining gaps](lean-status-partial.md).
+[Nine proofs checked on 28 December](../integrations/mission-proofs/README.md#reproduce-the-checks) cover analysis, graph theory, set theory and geometry. See the [remaining gaps](lean-status-partial.md).
 
-The [GitHub proof review](verification/mission-statements-20261226.md) compares mission statements with catalogue claims. The [ranked scope review](verification/prove2me-20261226.md) lists Prove2Me proofs and gaps.
+The [GitHub proof review](verification/mission-statements-20261226.md) compares missions and catalogue claims. The [ranked scope review](verification/prove2me-20261226.md) lists proofs and gaps.
 
-[Recent Lean proofs and their scope](../HISTORY.md). The [half-rank test](https://github.com/1337isnot1337/solved-conjectures/pull/3109) for ideal clutters now has a shared Lean proof. Prove2Me accepted the [upper-tail bound for restricted two-stamp bases](https://prove2.me/submissions/b85119d8-92c9-40f3-9301-b7fb91e1d0be) and its three supporting lemmas.
+[Recent Lean proofs and their scope](../HISTORY.md). The [half-rank test](https://github.com/1337isnot1337/solved-conjectures/pull/3109) for ideal clutters now has a Lean proof. Prove2Me accepted the [upper-tail bound for restricted two-stamp bases](https://prove2.me/submissions/b85119d8-92c9-40f3-9301-b7fb91e1d0be) and its three supporting lemmas.
 
 The [28 December review](verification/lean-scope-20261228.md) lists hypotheses and gaps in eight partial Lean proofs.
 
