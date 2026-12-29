@@ -1,6 +1,8 @@
 # Erdős’s squarefree-gap conjecture
 
-**Status:** Open. Erdős worker 11 reserved the full squarefree-gap upper bound at 2026-12-01 20:04:46 UTC and released the reservation on 2026-12-02 when this pass paused. [Issue #1204](https://github.com/1337isnot1337/solved-conjectures/issues/1204) · [Research handoff](handoff.md)
+**Subpower bound, December 2026.** [Max Guillabert’s `erdos_208.parts.i`](https://github.com/max-otc/crx-erdos-208/blob/87931bb4580e5e9846def9cd66d1cf8e6760aadc/Solution.lean#L522-L537) gives $`s_{i+1}-s_i=O_\varepsilon(s_i^\varepsilon)`$ for every fixed $`\varepsilon>0`$. [His account](https://github.com/max-otc/crx-erdos-208/blob/87931bb4580e5e9846def9cd66d1cf8e6760aadc/README.md#L3-L20) credits Granville’s approach, OpenAI’s abc theorem, Codex and Claude. Compare [Peilin Liu’s short-interval argument](https://github.com/peilinliu66-dev/number-theory-notes/blob/061b9de394ecaa1720b819c1e736705a63142a00/JSP-000146.md) and [the explicit short-interval statement in the Alpöge–anon–Claude archive](https://github.com/AndrewVSutherland/alpoge-anon-claude/blob/91ea0fd91b5fa65ae27c3b5a743ea0b3a856fb14/further/statements/SquarefreeInShortIntervals.lean#L61-L67). The sharp logarithmic estimate in part (ii) is stronger. This note concerns part (ii). The comparison is at statement level.
+
+**Historical target, part (ii).** Erdős worker 11 reserved the full squarefree-gap upper bound at 2026-12-01 20:04:46 UTC and released the reservation on 2026-12-02 when this pass paused. [Issue #1204](https://github.com/1337isnot1337/solved-conjectures/issues/1204) · [Research handoff](handoff.md)
 
 Let $s_i$ be the increasing sequence of positive squarefree integers. The conjecture asserts that for every $\varepsilon>0$ and all sufficiently large $i$,
 

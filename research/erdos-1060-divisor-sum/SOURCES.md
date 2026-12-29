@@ -1,5 +1,9 @@
 # Problem, earlier work and checks
 
+**Later results, December 2026.** On the scale $`\log N/\log\log N`$, [Javi Lopez](https://github.com/Javilop/erdos-1060-divisor-fibers/blob/c2371be23e66d3a078640e1ae3a63158e5f60abd/README.md#L9-L16) reports a uniform coefficient of $`0.249+o(1)`$, improving the $`0.2628`$ bound below. [His verification notes](https://github.com/Javilop/erdos-1060-divisor-fibers/blob/c2371be23e66d3a078640e1ae3a63158e5f60abd/README.md#L37-L41) credit Codex and Claude and separate finite Lean checks from the written asymptotic argument. [Bennet Luis Koch](https://zenodo.org/records/25129565) gives a uniform coefficient of about $`0.2674`$ and a smaller one for odd targets.
+
+[Brian Yu’s conditional disproof](https://github.com/spiderduckpig/erdos-1060-conditional/blob/8e161ef399a62454fc90a8935c9461296fa8a42f/README.md#L5-L27) would exclude both proposed bounds if a specified family of 60 polynomials takes simultaneous prime values often enough. His [Lean statement](https://github.com/spiderduckpig/erdos-1060-lean/blob/d2d6ae887e6930d9115d6980ce1487f8b807c705/Solution.lean#L57-L77) includes that hypothesis. Neither the new upper bound nor this implication settles the unrestricted question unconditionally. I compared the claims without replaying Lean or independently verifying the proofs.
+
 [Issue 1560](https://github.com/1337isnot1337/solved-conjectures/issues/1560) tracks the uniform little-o question in Erdős 1060. The [adaptive chain inequality](README.md) improves the constant in a uniform estimate. The coefficient is still positive.
 
 ## Scope of the literature check on 11 December 2026

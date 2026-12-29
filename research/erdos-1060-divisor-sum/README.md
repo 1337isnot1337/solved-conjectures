@@ -1,5 +1,9 @@
 # Adaptive divisibility chains for the multiplicity of $`k\sigma(k)`$
 
+**Later results, December 2026.** On the scale $`\log N/\log\log N`$, [Javi Lopez](https://github.com/Javilop/erdos-1060-divisor-fibers/blob/c2371be23e66d3a078640e1ae3a63158e5f60abd/README.md#L9-L16) reports a uniform coefficient of $`0.249+o(1)`$, improving the $`0.2628`$ bound below. [His verification notes](https://github.com/Javilop/erdos-1060-divisor-fibers/blob/c2371be23e66d3a078640e1ae3a63158e5f60abd/README.md#L37-L41) credit Codex and Claude and separate finite Lean checks from the written asymptotic argument. [Bennet Luis Koch](https://zenodo.org/records/25129565) gives a uniform coefficient of about $`0.2674`$ and a smaller one for odd targets.
+
+[Brian Yu’s conditional disproof](https://github.com/spiderduckpig/erdos-1060-conditional/blob/8e161ef399a62454fc90a8935c9461296fa8a42f/README.md#L5-L27) would exclude both proposed bounds if a specified family of 60 polynomials takes simultaneous prime values often enough. His [Lean statement](https://github.com/spiderduckpig/erdos-1060-lean/blob/d2d6ae887e6930d9115d6980ce1487f8b807c705/Solution.lean#L57-L77) includes that hypothesis. Neither the new upper bound nor this implication settles the unrestricted question unconditionally. I compared the claims without replaying Lean or independently verifying the proofs.
+
 **12 December, sieve result.** The [ascending-pair estimate](SIEVE.md) gives the requested vanishing coefficient for a family of targets allowing many cubed primes and an unrestricted power of 2. The [audit](SIEVE-REVIEW.md) gives the source comparison and checks. The argument needs bounds on larger prime bases and exceptional exponents.
 
 **12 December update.** [Testing which chain choices can supply every required valuation](CAPACITY.md) lowers the uniform coefficient to below 0.2628. The earlier proof below is used for its comparability lemma. [Exact checks](check_capacity.py)
@@ -16,7 +20,7 @@ Then
 \frac{\log N}{\log\log N}.
 \tag{1}
 ```
-The coefficient is about $0.26336318$. **Both questions remain open.** Erdős asks for a coefficient tending to zero and suggests a polylogarithmic bound.
+The coefficient is about $0.26336318$. This gives neither of the proposed upper bounds. Erdős asks for a coefficient tending to zero and suggests a polylogarithmic bound.
 
 The [September report archived by cubres](https://github.com/cubres/erdos-1060-research/blob/fc5ec4d6a77f8869ea5945bf72aa5ff752411cda/research/report-source.md), Lemmas A and B, Theorem A and Proposition A, gives $a/2+b$ (about $0.26740000$) and proves optimality within an independent chain construction with affine exponent costs and two aggregate budgets. We use its comparability lemma and chain tree. The change is to let earlier choices of chains lower the caps on later exponents. The proof keeps track of the divisor-sum factors that every choice on a chain must produce, even before the exponent on the chain is known.
 
