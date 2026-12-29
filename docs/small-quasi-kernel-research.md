@@ -6,7 +6,9 @@ The conjecture says every finite source-free digraph on n vertices has an indepe
 
 Research coordinated in issue #50.
 
-Primary sources checked:
+**Later estimate.** [Xiaoyi Wang and Bin Chen, Theorem 1.3](https://arxiv.org/abs/2612.16059v1) (10 December 2026) give a quasi-kernel of size at most $`n-c_2n^{4/5}`$ in every source-free digraph, for an absolute $`c_2>0`$. Their bound $`c_1n^{3/4}`$ for arbitrary digraphs concerns the size of the closed out-neighborhood. Neither estimate gives the conjectured half bound.
+
+## November sources
 
 - Spiro, Equivalence of Small and Large Quasi-kernels, arXiv:2611.22881v1 (17 November 2026), https://arxiv.org/html/2611.22881v1 . Still states the full problem as a conjecture; proves general bounds n-Omega(n^(3/4)) for small quasi-kernels and Omega(n^(2/3)) for closed out-neighborhoods.
 - Ai–Gutin–Liu–Meng, Small and large quasi-kernels: a weighted transfer theorem, arXiv:2610.23487v1 (16 October 2026), https://arxiv.org/html/2610.23487v1 . Establishes exact universal equivalence of small and large formulations, using weights and matching.

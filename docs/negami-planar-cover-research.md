@@ -2,6 +2,10 @@
 
 20 November 2026. No proof or counterexample claimed.
 
+## Check of an earlier claim
+
+[Ren Matsuoka’s 6 June 2026 manuscript](https://doi.org/10.5281/zenodo.20569230) claims a proof. The criterion just below equation (3) on page 3 does not establish planarity as stated. Take the one-sheeted identity cover of $`K_5`$, put $`\Gamma_{uv}=(1)`$ on every edge and set every phase to zero. These choices meet the matrix requirements of Section 2 and give identity holonomy around every cycle. Yet $`K_5`$ has ten edges, exceeding the planar bound $`3\cdot 5-6=9`$. This tests the proposed criterion only. It says nothing against Negami’s conjecture about the existence of *some* finite planar cover.
+
 ## Target and status
 
 Every connected graph has a finite planar cover if and only if it embeds in the projective plane. By the established forbidden-minor and Y–triangle reductions, the unresolved implication is equivalent to proving that K_(1,2,2,2) has no finite planar cover, of any fold.
