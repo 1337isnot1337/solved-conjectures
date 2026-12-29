@@ -84,6 +84,9 @@ class formulation, and the exact induced-subgraph quantifier. It located
 no general resolution. Nguyen and Huang–Zhou–Zhou independently prove
 the result for every path. Nguyen also handles the subdivided stars
 with three arms of lengths $1,2,t$ and several nearby graphs.
+
+[Yuwen Zhou’s 9 October archive](https://zenodo.org/records/23270286) also contains a proof claim for every path (Theorem 1.1). The [Lean development](https://github.com/OctopusTide/erdos-hajnal-all-paths/blob/6c1d9c937e3c8a667552cca5715f20fc940f63ba/README.md) lists external inputs, including Rödl’s theorem, the five-vertex path result and a comb lemma. We did not replay it. A path theorem alone leaves the general conjecture open.
+
 The published scope of each route matters because the present
 investigation uses radius-two trees with arbitrarily many length-two arms.
 [Nguyen, Theorems 1.2–1.3](https://arxiv.org/abs/2610.24887),

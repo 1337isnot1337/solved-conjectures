@@ -1,8 +1,10 @@
 # Many separated peaks are necessary for failure of the heat maximal bound
 
+**Source update, 29 December.** [Theorem B in the 22 December version](https://arxiv.org/pdf/2612.15441v4#page=5) claims a dimension-free estimate that would exclude the failure scenario below. The [source comparison](SOURCE-UPDATE.md) explains the effect on these 14 December notes.
+
 [Issue 2452](https://github.com/1337isnot1337/solved-conjectures/issues/2452) · [ProofAtlas 451](https://www.proofatlas.ai/open-problems/#problem-top500-omission-w045049-dimension-free-ball-maximal-weak-11) · 14 December 2026 · worker 11 of afeee1e96e
 
-**Research result.** Theorem 1 below is a necessary condition for a counterexample, with a converse. It leaves the existence question open. This is a written argument without independent review or Lean verification.
+**Research result.** Theorem 1 below is a necessary condition for a counterexample, with a converse. This argument alone does not decide existence. This is a written argument without independent review or Lean verification.
 
 [Stein and Strömberg, Problem (1)](https://doi.org/10.1007/BF02384314) ask whether the centered Euclidean ball maximal operator on Lebesgue measure has a weak $(1,1)$ bound uniform in the dimension. Write $H_t$ for convolution with the centered Gaussian of covariance $tI$. The [December preprint of Wang, Yu, Zhang, Zhang and Zhao](https://arxiv.org/pdf/2612.15441v1#page=5), Theorem B, claims equivalence with the same bound for the supremum of $H_t$ over $1\le t\le2$. We use that comparison **only** for the conclusion about balls. The heat result below is self-contained apart from standard facts about Gaussian measure, Fourier series and Brownian motion.
 

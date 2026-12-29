@@ -1,8 +1,10 @@
 # Linear tests for large and small heat averages
 
+**Source update, 29 December.** [Theorem B in the 22 December version](https://arxiv.org/pdf/2612.15441v4#page=5) claims a dimension-free estimate that would exclude the failure scenario below. The [source comparison](SOURCE-UPDATE.md) explains the effect on these 14 December notes.
+
 [Issue 2452](https://github.com/1337isnot1337/solved-conjectures/issues/2452) · [ProofAtlas 451](https://www.proofatlas.ai/open-problems/#problem-top500-omission-w045049-dimension-free-ball-maximal-weak-11) · 14 December 2026
 
-This is a second necessary condition for failure of the dimension-free bound. It uses [the independent endpoint estimate (2) and finite message estimate (3)](heat-oscillations.md). Those two estimates are for heat averages and do not use a comparison with balls. The conjecture is still open. This note has had author checks only, with no Lean verification.
+This is a second necessary condition for failure of the dimension-free bound. It uses [the independent endpoint estimate (2) and finite message estimate (3)](heat-oscillations.md). Those two estimates are for heat averages and do not use a comparison with balls. This argument alone does not settle the conjecture. This note has had author checks only, with no Lean verification.
 
 ## The dimension lower bound
 

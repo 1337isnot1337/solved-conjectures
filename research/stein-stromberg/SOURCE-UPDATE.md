@@ -1,5 +1,7 @@
 # The centered Euclidean ball maximal problem in the revised preprint
 
+**Version check, 29 December.** [Spector and Stockdale, Theorem 1.1](https://arxiv.org/pdf/2609.05377v2#page=1) give a bound of order $`\sqrt n\log(1+n)`$ for centered Euclidean balls. [Wang, Yu, F. Zhang, X. Zhang and Zhao, version 4, page 4](https://arxiv.org/pdf/2612.15441v4#page=4) cite this dimension-dependent bound. Their [Theorem B on page 5](https://arxiv.org/pdf/2612.15441v4#page=5) still gives an absolute bound for the ball and heat constants, including restricted times. The version of 22 December therefore preserves the conclusion of the review below.
+
 **Publication review, 15 December 2026.** The status statements in the
 [heat peak argument](heat-oscillations.md) and the [linear tests](linear-tests.md)
 reflect the first version of the source. The revision changes the eligibility

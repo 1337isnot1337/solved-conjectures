@@ -1,5 +1,7 @@
 # Gallai path decompositions: absorbing edges inside blow-up fibers
 
+**General bounds for [Erdős #583](https://www.erdosproblems.com/583).** [Gaurang Kumar, 9 December](https://zenodo.org/records/25021266) claims $`p(G)\le(2/3-\varepsilon)n`$ for all sufficiently large connected simple graphs. The [main theorem](https://github.com/hapybeing/gallai-unconditional-sub-two-thirds/blob/df30d87d902cc60bc86583b585e4d8691959e44c/gallai_sub_two_thirds.tex) gives a small explicit positive $`\varepsilon`$. This estimate is still above the Gallai target of $`\lceil n/2\rceil`$ for large $`n`$. It gives no prescribed lift or endpoint assignment. We have not independently checked that proof.
+
 14 December 2026. Exact assignment test for extending prescribed lifted paths, and an unconditional sign-balancing lemma. Structural results only; unrestricted Gallai remains open. Direct written self-audit, no independent review, formal verification, or priority claim.
 
 ## Slots in an odd independent blow-up
