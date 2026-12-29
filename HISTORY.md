@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Lean proof of the diameter bound for neighbor counts
+
+New Lean modules prove [the linear and logarithmic diameter bounds](results/chen-diameter-conjecture/FORMALIZATION.md) for graphs with two local intersection numbers, with explicit constants.
+
 ## 29 December 2026 — Partial Lean proof on tree-decompositions of three-dimensional grids
 
 New Lean modules prove [that triangulated grids have unbounded tree-treewidth](results/tree-treewidth-3d-grids/FORMALIZATION.md), with both bounds. The published graphs of maximum degree seven are covered through their quoted properties. A second, explicit family of maximum degree seven is treated in full.

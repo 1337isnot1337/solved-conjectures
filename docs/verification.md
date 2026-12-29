@@ -5966,6 +5966,10 @@ The Lean module [`SubmaximalMinorsGin.lean`](../lean/Conjectures/SubmaximalMinor
 
 The Lean module [`RamaniCrownBlocks.lean`](../lean/Conjectures/RamaniCrownBlocks.lean) proves the lower bound, the exact ratio in the stated range, the classification of the optimal pairs, the exception of order eight and the bound for the linear Turán number. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/ramani-crown-blocks/FORMALIZATION.md).
 
+## Chen’s diameter bound for neighbor counts
+
+The Lean module [`ChenDiameterConjecture.lean`](../lean/Conjectures/ChenDiameterConjecture.lean) proves the linear bound, the logarithmic bound at scales at least three and the observation on empty distance layers, with explicit constants. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/chen-diameter-conjecture/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

@@ -16,4 +16,6 @@ The proof averages over the ball of radius $`s-1`$. At adjacent centers the comp
 
 This proves the estimate of [Chen, Conjecture 3.4](https://arxiv.org/pdf/2610.36620v2#page=14) with $`c`$ interpreted as a neighbor count. If no pair is at distance $`s`$, the [empty-layer observation](PROOF.md#statement) also handles the reading allowing unbounded labels $`c`$. Chen already obtained the requested bound at $`s=2`$ and several logarithmic ranges at larger scales. [Terwilliger’s general finiteness conjecture](https://github.com/1337isnot1337/solved-conjectures/issues/1666) remains open for $`a\gt c`$ in general.
 
-[Sources and author checks](REVIEW.md) · [Finite tests](check.py) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1775). No independent mathematical review, Lean verification or external refereeing.
+[Sources and author checks](REVIEW.md) · [Finite tests](check.py) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1775). No independent mathematical review or external refereeing.
+
+**Lean status:** full. The theorem with its constants, the logarithmic bound and the empty-layer observation are [formalized in Lean](FORMALIZATION.md) without assumptions.
