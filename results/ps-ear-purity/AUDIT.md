@@ -18,7 +18,7 @@ The counterexamples in every dimension at least five disprove the general PS ass
 
 An independent reader also checked the [three-variable extension](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ps-ear-purity/VARIABLES.md), including the two-variable positive result and the quartic obstruction. See the [separate review record](https://github.com/1337isnot1337/solved-conjectures/blob/29c51b40b993f16291c84d6861f276059b195de1/research/stanley-pure-o-sequence/ps-three-audit.md).
 
-The reviews were internal. They concern mathematical validity and do not establish publication priority. There is no Lean proof or external refereeing.
+The reviews were internal. They concern mathematical validity and do not establish publication priority. There has been no external refereeing. A [Lean formalization](FORMALIZATION.md) was added later.
 
 ## Reproducible calculations
 

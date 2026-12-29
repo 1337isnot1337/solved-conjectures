@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Lean disproof of Klee and Nugent's conjecture on PS ear decompositions
+
+New Lean modules prove [the counterexamples in every dimension from five on](results/ps-ear-purity/FORMALIZATION.md), and that two added balls, dimension five and ten vertices are the least possible in the sense of the written result.
+
 ## 29 December 2026 — Six mission proofs by Jayden
 
 [Jayden](https://github.com/Jaaaayden) used Claude Opus 5.6 to prove [six statements](https://github.com/1337isnot1337/solved-conjectures/pull/3800). They settle the ranked claims about the largest visit class, ties among the longest head runs and three-colour clique covers. Two further proofs give an eventual polylogarithmic bound for distinct favourite sites and uniform bounds for edge deletion. The cubic order of the favourite-site count remains open in Lean.

@@ -19681,7 +19681,19 @@ run_cmd do
     `ConstantWeightStrongWom.coolingWeight_min,
     `ConstantWeightStrongWom.card_cooling_message_le,
     `ConstantWeightStrongWom.cooling_rate_tendsto,
-    `ConstantWeightStrongWom.cooling_rate_optimal]
+    `ConstantWeightStrongWom.cooling_rate_optimal,
+    `PsEarPurity.not_kleeNugentConjecture,
+    `PsEarPurity.exists_counterexample,
+    `PsEarPurity.exists_counterexample_six,
+    `PsEarPurity.exists_counterexample_three_variables,
+    `PsEarPurity.exists_counterexample_seven,
+    `PsEarPurity.isPureOSequence_of_boundaries_in_sphere,
+    `PsEarPurity.isPureOSequence_of_card_vertices_le,
+    `PsEarPurity.exists_multipartite_of_card_vertices_eq,
+    `PsEarPurity.exists_matroid_of_card_vertices_eq,
+    `PsEarPurity.sharp_thresholds,
+    `PsEarPurity.not_isPureOSequence_four,
+    `PsEarPurity.not_isPureOSequence_three]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
