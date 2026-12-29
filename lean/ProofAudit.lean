@@ -19835,7 +19835,30 @@ run_cmd do
     `BksSkewNormality.straight.D12_row,
     `BksSkewNormality.concentration,
     `BksSkewNormality.skew_iff_sdiff,
-    `BksSkewNormality.longest_eq_arm_leg]
+    `BksSkewNormality.longest_eq_arm_leg,
+    `BukhZeroSumSphere.maxDensity_log_bound,
+    `BukhZeroSumSphere.maxDensity_table,
+    `BukhZeroSumSphere.maxDensity_lt_previous,
+    `BukhZeroSumSphere.maxDensity_5_lt,
+    `BukhZeroSumSphere.half_le_maxDensity,
+    `BukhZeroSumSphere.maxDensity_anti,
+    `BukhZeroSumSphere.avg_score_nonpos,
+    `BukhZeroSumSphere.inner_both_sop_nonpos,
+    `BukhZeroSumSphere.spectral_inequality,
+    `BukhZeroSumSphere.qev_rec,
+    `BukhZeroSumSphere.energy_antitone,
+    `BukhZeroSumSphere.both_mul_score_add,
+    `BukhZeroSumSphere.integral_ratio_nonpos,
+    `BukhZeroSumSphere.integral_quotient,
+    `BukhZeroSumSphere.qev_eq_integral,
+    `BukhZeroSumSphere.norm_resid_le,
+    `BukhZeroSumSphere.lintegral_D_two_sq_le,
+    `BukhZeroSumSphere.integral_pow_degree_two,
+    `BukhZeroSumSphere.weighted_abs,
+    `BukhZeroSumSphere.normalization_error,
+    `BukhZeroSumSphere.integral_score_le,
+    `BukhZeroSumSphere.le_maxDensity_of_nullMeasurableSet,
+    `BukhZeroSumSphere.maxDensity_one]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
