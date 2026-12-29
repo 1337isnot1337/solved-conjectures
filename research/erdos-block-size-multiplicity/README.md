@@ -1,6 +1,6 @@
 # Erdős–Purdy conjecture
 
-**The unrestricted problem.** [Jonathan Agustin](https://zenodo.org/records/25118116/files/Agustin_2026_Erdos_734.pdf#page=1) reports that for all sufficiently large $`v`$, every proper pairwise balanced design on $`v`$ points has more than $`(41/25)\sqrt v`$ blocks of one size. This concerns [Erdős 734](https://www.erdosproblems.com/734) without any symmetry assumption. The linear bound here uses the transitive abelian action. We compared the statements only.
+**The unrestricted problem.** For [Erdős 734](https://www.erdosproblems.com/734) let $`F(v)`$ be the least possible maximum multiplicity on $`v`$ points. The [26 November profile argument](https://github.com/1337isnot1337/solved-conjectures/blob/315ce7912390655147d7db43b0f2771ea7cd0cb0/research/erdos-block-size-multiplicity/profiles.md#L3-L17) gives $`\liminf F(v)/\sqrt v\ge3`$. [Jonathan Agustin](https://zenodo.org/records/25118116/files/Agustin_2026_Erdos_734.pdf#page=1) gives the smaller coefficient $`41/25`$. [Bennet Luis Koch, Theorem 1](https://zenodo.org/records/25134586/files/Erdos_734.pdf#page=1) credits the profile bound and refines it to $`F(v)\ge3\sqrt v-2\sqrt6\,v^{1/4}+16/3-O(v^{-1/4})`$. These lower bounds leave the existence of designs with $`O(\sqrt v)`$ multiplicity unresolved. The linear bound here uses the transitive abelian action.
 
 [Tracking issue 780](https://github.com/1337isnot1337/solved-conjectures/issues/780). Research started 26 November 2026.
 

@@ -8,6 +8,9 @@ on its degree. One consequence excludes an infinite class of
 separated reciprocal polynomials from the search for measures
 near one. There is no independent review, Lean verification, or
 priority claim.
+
+**Sparse polynomials.** [Tyler B. Hughes, version 8](https://mathdiscoveries.org/static/papers/lehmer-mahler-measure/2026-12-29-v8/lehmer-mahler-measure-2026-12-29-v8-paper.pdf#page=1) reports a gap up to the plastic number above measure one for trinomials and monic height-one quadrinomials. The estimate below instead uses a reciprocal two-block decomposition and separation relative to the seed.
+
 [Tracking issue #359](https://github.com/1337isnot1337/solved-conjectures/issues/359).
 
 The finite-field estimate finds a set of independent binary positions among the first powers of a high-order multiplier. Its proof also gives a boundary integral for the collision probability of the original affine walk and an annular count for periodic sampling. The uniform exponential bound needed for Lehmer remains open. [Independent positions and the boundary integral for binary subset sums](independent-positions-and-the-boundary-integral-for-binary-subset-sums.md)

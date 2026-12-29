@@ -6,6 +6,8 @@ Status: unresolved. Research checkpoint, 2026-11-23 CST. No solved-conjecture en
 
 **General degree bound.** [Anders Houlberg’s 23 December preprint](https://zenodo.org/records/25554266/files/caccetta_haggkvist_96a_palomar_v1.pdf#page=1) reports a Lean proof that minimum outdegree at least $`16933n/50000`$ forces a directed triangle. This improves on the older $`0.3465n`$ bound discussed in the November literature. The threshold is still above $`n/3`$, where the structural assumptions below matter.
 
+**Other cycle lengths.** For arbitrary simple digraphs on $`n`$ vertices, Drew Garman reports a cycle of length at most [four at minimum out-degree at least $`1047n/4000`$](https://airr.science/papers/ARR-2026-6EQTKGS1ME8XZSNP/ARR-2026-6EQTKGS1ME8XZSNP-v1.pdf#page=1) and at most [five at minimum out-degree at least $`22107n/100000`$](https://airr.science/papers/ARR-2026-1YQD3P9EQS87DSXH/ARR-2026-1YQD3P9EQS87DSXH-v1.pdf#page=1). [Lluis Eriksson](https://airr.science/papers/ARR-2026-62777BHZEP86BVY9/ARR-2026-62777BHZEP86BVY9-v1.pdf#page=1) obtains $`M^*(g)/g\to4/\pi^2`$ for the Schur-harmonic relaxation. These estimates do not give the unrestricted directed triangle conclusion at $`n/3`$.
+
 ## Target and literature
 
 For every finite loopless simple directed graph of order $n$ with minimum outdegree $r>0$, the directed girth is at most $\lceil n/r\rceil$. Original source: L. Caccetta and R. Häggkvist, *On minimal digraphs with given girth*, Congressus Numerantium 21 (1978), 181–187. The triangle case $r\ge n/3$ is a central unresolved threshold in extremal directed graph theory.

@@ -2,7 +2,7 @@
 
 **Later bounds.** [Ivan Filković, 1 December](https://arxiv.org/pdf/2612.01414#page=1) reports a computer-assisted check through sixteen vertices and the bound $`m\le\lfloor 5(n-1)/4\rfloor`$ for $`n\ge5`$. The paper describes archived certificates through fifteen vertices and streamed checking for the sixteen-vertex cases. We have not replayed those computations.
 
-[Chucheng Xiang](https://zenodo.org/records/24792751/files/conway-thrackle-5-4-preprint.pdf#page=1) reports the conjecture through fourteen vertices and an upper bound of $`5/4`$ for the edge-to-vertex ratio. [Anders Houlberg’s 17 December preprint](https://zenodo.org/records/25348904/files/main.pdf#page=1) gives $`24m\le29n`$ for $`n`$ vertices and $`m`$ edges. The conjectured coefficient is one. The November search below predates these manuscripts.
+[Xidan Song, 3 December](https://hexagonmath.org/pdf/2612.00329v1#page=1) gives $`m\le\lfloor(87n-90)/70\rfloor`$ for $`n\ge6`$. [Chucheng Xiang](https://zenodo.org/records/24792751/files/conway-thrackle-5-4-preprint.pdf#page=1) reports the conjecture through fourteen vertices and an upper bound of $`5/4`$ for the edge-to-vertex ratio. [Anders Houlberg’s 17 December preprint](https://zenodo.org/records/25348904/files/main.pdf#page=1) gives $`24m\le29n`$ for $`n`$ vertices and $`m`$ edges. The conjectured coefficient is one. The November search below predates these manuscripts.
 
 **27 December 2026.** The [finite route test](https://github.com/1337isnot1337/solved-conjectures/tree/research/research/conway-thrackle/route-test)
 gives necessary conditions for closing one or both paths of a figure

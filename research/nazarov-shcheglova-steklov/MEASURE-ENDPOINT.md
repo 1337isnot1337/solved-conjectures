@@ -2,6 +2,8 @@
 
 **Research status.** This proves the constant equality and coincidence of the two classes of nonzero extremizers at $`p=1`$, for every $`n\ge2`$. It does not establish reflection symmetry in general and does not settle the conjecture for $`1<p\le\infty`$.
 
+**Subsequent work.** [Lluis Eriksson, Theorem 1.3](https://airr.science/papers/ARR-2026-3BADM8NJY39VGA5B/ARR-2026-3BADM8NJY39VGA5B-v1.pdf#page=4) reports the same constant identity for all $`n\ge2`$ and nonattainment in the ordinary Sobolev space. Here the derivative may be a measure. In particular, a measure extremizer need not belong to that Sobolev space.
+
 ## Exact problem
 
 A. I. Nazarov and A. P. Shcheglova, [*A Survey of Results on 1D Steklov Type Inequalities*](https://link.springer.com/article/10.1134/S0081543825601509), Conjecture 4.14, ask whether the two best constants in
