@@ -32,4 +32,8 @@ The upper limit 2 is sharp for expansions over 0 and 1 whose gaps tend to infini
 
 This applies in particular to expansions in which the nonzero digits have density zero. The best upper constant in general remains open.
 
-The [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/queffelec-continued-fraction-normal/SOURCES.md) distinguishes earlier results about normality in other bases and about restrictions on the digit alphabet. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/queffelec-continued-fraction-normal/REVIEW.md) gives the exact versions and scope of the four internal readings. These are written proofs without Lean verification. See [issue 3339](https://github.com/1337isnot1337/solved-conjectures/issues/3339).
+The [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/queffelec-continued-fraction-normal/SOURCES.md) distinguishes earlier results about normality in other bases and about restrictions on the digit alphabet. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/queffelec-continued-fraction-normal/REVIEW.md) gives the exact versions and scope of the four internal readings. 
+
+**Lean status:** partial. The [Lean formalization](FORMALIZATION.md) proves the construction, the full interval of complexity limits and the lower bound without assuming a published theorem. The statement that one such number is computable for computable $`\theta`$ and $`A`$ has no Lean proof.
+
+ See [issue 3339](https://github.com/1337isnot1337/solved-conjectures/issues/3339).

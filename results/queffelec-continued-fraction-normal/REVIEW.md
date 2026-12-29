@@ -2,7 +2,7 @@
 
 OpenAI Codex and Cinna Davis · 27 December 2026
 
-OpenAI Codex developed the arguments and wrote the proofs. Four other AI sessions read the mathematics independently. Two Codex readers checked the construction in full. A third Codex reader and a Claude reader each checked the lower bound in full. All four reported no blocking gap in the versions listed below. These are internal readings. The results have no Lean verification or external referee report.
+OpenAI Codex developed the arguments and wrote the proofs. Four other AI sessions read the mathematics independently. Two Codex readers checked the construction in full. A third Codex reader and a Claude reader each checked the lower bound in full. All four reported no blocking gap in the versions listed below. These are internal readings. The results have no external referee report. A partial [Lean formalization](FORMALIZATION.md) was added later.
 
 | Manuscript | SHA-256 of the version read |
 | --- | --- |

@@ -12032,6 +12032,30 @@ modules=(
   Conjectures.FreeGroupsSuitableSets.Scattered
   Conjectures.FreeGroupsSuitableSets.Thin
   Conjectures.FreeGroupsSuitableSets
+  Conjectures.QueffelecContinuedFractionNormal.Arith
+  Conjectures.QueffelecContinuedFractionNormal.Blocks
+  Conjectures.QueffelecContinuedFractionNormal.Build
+  Conjectures.QueffelecContinuedFractionNormal.Chain
+  Conjectures.QueffelecContinuedFractionNormal.Defs
+  Conjectures.QueffelecContinuedFractionNormal.Digits
+  Conjectures.QueffelecContinuedFractionNormal.Ergodic
+  Conjectures.QueffelecContinuedFractionNormal.Folding
+  Conjectures.QueffelecContinuedFractionNormal.Gauss
+  Conjectures.QueffelecContinuedFractionNormal.Good
+  Conjectures.QueffelecContinuedFractionNormal.Grid
+  Conjectures.QueffelecContinuedFractionNormal.Key
+  Conjectures.QueffelecContinuedFractionNormal.Limits
+  Conjectures.QueffelecContinuedFractionNormal.Lower
+  Conjectures.QueffelecContinuedFractionNormal.Maximal
+  Conjectures.QueffelecContinuedFractionNormal.Minimal
+  Conjectures.QueffelecContinuedFractionNormal.MorseHedlund
+  Conjectures.QueffelecContinuedFractionNormal.Normal
+  Conjectures.QueffelecContinuedFractionNormal.Sharp
+  Conjectures.QueffelecContinuedFractionNormal.Step
+  Conjectures.QueffelecContinuedFractionNormal.Transfer
+  Conjectures.QueffelecContinuedFractionNormal.WordLemma
+  Conjectures.QueffelecContinuedFractionNormal.Words
+  Conjectures.QueffelecContinuedFractionNormal
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
