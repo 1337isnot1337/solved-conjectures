@@ -30,6 +30,17 @@
 | [Disjoint convex tilings](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/disjoint-convex-tilings/FORMALIZATION.md) | The regularity theorem rules out disjoint tilings in weakly compactly generated Banach spaces, including Hilbert spaces. | [#3805](https://github.com/1337isnot1337/solved-conjectures/pull/3805) | [Run 52432621531](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52432621531/job/162195888571) |
 | [Packing and covering constants](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hilbert-renorming-packing-constant/FORMALIZATION.md) | Partial. Lean proves the product theorem. The norm using 400 coordinates and the answer to Problem 7.4 assume Levenshtein’s packing bound. | [#3806](https://github.com/1337isnot1337/solved-conjectures/pull/3806) | [Run 52433590502](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52433590502/job/162199153510) |
 
+## Normality, completions and two unranked bounds
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed these four Lean proofs with Claude Opus 5.6.
+
+| Result and proof scope | What Lean proves | Contribution | Lean check |
+| --- | --- | --- | --- |
+| [Zero-sum triples on the sphere](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-zero-sum-sphere/FORMALIZATION.md) | The asymptotic estimate holds from dimension three on. Lean also proves nine strict bounds for fixed dimensions. Bukh’s exact half-measure question stays open. This entry remains unranked. | [#3814](https://github.com/1337isnot1337/solved-conjectures/pull/3814) | [Run 52455617487](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52455617487/job/162272205526) |
+| [Joint normality in Pisot bases](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pisot-rajchman-normality/FORMALIZATION.md) | Lean proves the criterion for finite lists of distinct Pisot bases and characterizes the universal bases. The exceptional null set may depend on the chosen changes of variables. | [#3815](https://github.com/1337isnot1337/solved-conjectures/pull/3815) | [Run 52456471060](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52456471060/job/162274985878) |
+| [Diameter and neighbor counts](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/chen-diameter-conjecture/FORMALIZATION.md) | The linear bound uses a count no larger than the maximum degree. The logarithmic bound needs both scale and count at least three. The earlier five-cycle example in Armchair Mathematics remains credited. This entry stays unranked. | [#3817](https://github.com/1337isnot1337/solved-conjectures/pull/3817) | [Run 52457325574](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52457325574/job/162277863876) |
+| [Completions of metric spaces](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/metric-completions-ind/FORMALIZATION.md) | One metrizable space of small inductive dimension zero has only completions of infinite small inductive dimension. Each contains a copy of every finite-dimensional separable metrizable space. | [#3818](https://github.com/1337isnot1337/solved-conjectures/pull/3818) | [Run 52458124362](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52458124362/job/162280375697) |
+
 ## Crown blocks, universal graphs, grids and skew tableaux
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) formalized these results with Claude Opus 5.6.
