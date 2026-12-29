@@ -4,7 +4,7 @@
 
 Lean covers the [random series and part of the lemniscate bound](verification.md#random-series-and-weighted-lemniscates).
 
-Farzan Ahmed Hossain and Claude Opus 5.6 formalized [three results](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification.md#three-lean-proofs-and-two-partial-results) on conjugacy classes, graph blowups and free pro-p groups. Their proofs for q-products and wired forests are partial. See the [earlier verification tables](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification.md#twelve-lean-formalizations).
+Farzan Ahmed Hossain and Claude Opus 5.6 added [two group results](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification.md#group-results), one partial. See their [previous five](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification.md#three-lean-proofs-and-two-partial-results) and [earlier work](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification.md#twelve-lean-formalizations).
 
 [Eleven proofs on 28 December](https://github.com/1337isnot1337/solved-conjectures/pull/3756) completed five ranked claims on two ovals in odd degrees, two line-crossing bounds and the fixed-time law for cube centres. Record times are separate.
 

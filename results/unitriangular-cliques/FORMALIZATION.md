@@ -1,5 +1,7 @@
 # Lean formalization of the unitriangular clique asymptotics
 
+[Farzan Ahmed Hossain](https://github.com/1337isnot1337/solved-conjectures/pull/3826) contributed the Lean formalization with Claude Opus 5.6. The written proof is by OpenAI Codex and Cinna Davis.
+
 The written result is in [the proof](proof.md). The Lean development is [UnitriangularCliques.lean](../../lean/Conjectures/UnitriangularCliques.lean) together with its submodules in [the UnitriangularCliques folder](../../lean/Conjectures/UnitriangularCliques). Everything is in the namespace `UnitriangularCliques` and works over every finite field `F`, with $`q`$ = `Fintype.card F`.
 
 **Status: partial.** Every written theorem is proved, except that the displayed inequality on odd orders with exponent $`M-7/4`$ takes the repository's [written deficiency theorem](../tallini-partial-ovoids/global-gap.md) for partial ovoids, which has no Lean proof, as an explicit hypothesis. In its place the development proves a weaker deficiency theorem, and this suffices for the theorem that no single polynomial gives $`\omega_n(q)`$.

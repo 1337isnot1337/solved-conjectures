@@ -30,6 +30,15 @@
 | [Disjoint convex tilings](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/disjoint-convex-tilings/FORMALIZATION.md) | The regularity theorem rules out disjoint tilings in weakly compactly generated Banach spaces, including Hilbert spaces. | [#3805](https://github.com/1337isnot1337/solved-conjectures/pull/3805) | [Run 52432621531](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52432621531/job/162195888571) |
 | [Packing and covering constants](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hilbert-renorming-packing-constant/FORMALIZATION.md) | Partial. Lean proves the product theorem. The norm using 400 coordinates and the answer to Problem 7.4 assume Levenshtein’s packing bound. | [#3806](https://github.com/1337isnot1337/solved-conjectures/pull/3806) | [Run 52433590502](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52433590502/job/162199153510) |
 
+## Group results
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed both Lean formalizations with Claude Opus 5.6.
+
+| Result | What Lean proves | Contribution | Lean check |
+| --- | --- | --- | --- |
+| [Noncommuting sets in unitriangular groups](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unitriangular-cliques/FORMALIZATION.md) | Partial. In each fixed dimension at least five, Lean proves the asymptotic formula and rules out a single polynomial for all sufficiently large prime powers. The sharper estimate for odd orders assumes a stronger deficiency bound for partial ovoids. | [#3826](https://github.com/1337isnot1337/solved-conjectures/pull/3826) | [Run 52486082755](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52486082755/job/162372491294) |
+| [Commensurators of free pro-p groups](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/free-pro-p-commensurator-rank/FORMALIZATION.md) | For finite ranks at least two, an abstract isomorphism forces the primes to agree and comes from an isomorphism between open subgroups. For a fixed prime, the commensurators for ranks $`d`$ and $`e`$ are isomorphic exactly when $`(d-1)/(e-1)`$ is an integer power of that prime. | [#3827](https://github.com/1337isnot1337/solved-conjectures/pull/3827) | [Run 52487534982](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52487534982/job/162377417504) |
+
 ## Three Lean proofs and two partial results
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed these Lean formalizations with Claude Opus 5.6.
@@ -770,7 +779,9 @@ For [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 
 ## Noncommuting sets in unitriangular groups
 
-Run the [matrix check](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unitriangular-cliques/check_strata.py) with Python 3 and assertions enabled. It classifies every strictly upper triangular matrix of dimension five over the fields of orders two and three. Over the two-element field it also checks the commuting components at indices four and five and the intersections of the families at smaller indices. The general bound and the obstruction to polynomiality use the written argument. [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unitriangular-cliques/audit.md).
+Run the [matrix check](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unitriangular-cliques/check_strata.py) with Python 3 and assertions enabled. It classifies every strictly upper triangular matrix of dimension five over the fields of orders two and three. Over the two-element field it also checks the commuting components at indices four and five and the intersections of the families at smaller indices. These finite checks complement the general proof. [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unitriangular-cliques/audit.md).
+
+The Lean module [`UnitriangularCliques.lean`](../lean/Conjectures/UnitriangularCliques.lean) proves the asymptotic formula and the exact maximum on the two largest nilpotency indices for every fixed dimension at least five. For large odd orders, Lean bounds the deficiency of partial ovoids below by $`q^{9/8}/32`$. This rules out a single polynomial. The sharper estimate assumes the written lower bound with exponent $`5/4`$. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/unitriangular-cliques/FORMALIZATION.md).
 
 ## Lines blocking the planes of projective five-space
 
@@ -6021,10 +6032,6 @@ The Lean module [`SubmaximalMinorsGin.lean`](../lean/Conjectures/SubmaximalMinor
 ## Erdős–Turán on orders of conjugacy classes
 
 The Lean module [`ErdosTuranConjugacyClassOrders.lean`](../lean/Conjectures/ErdosTuranConjugacyClassOrders.lean) proves the limit law, Theorems A and B with their rates and the prime number theorem with the remainder that they use. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-turan-conjugacy-class-orders/FORMALIZATION.md).
-
-## Anil Kumar–Prajapati on noncommuting sets in unitriangular groups
-
-The Lean module [`UnitriangularCliques.lean`](../lean/Conjectures/UnitriangularCliques.lean) proves the asymptotic formula, the exact count for the largest two nilpotency indices and the failure of a single polynomial, without hypotheses. The sharper inequality on odd orders is derived from the written deficiency theorem for partial ovoids, which is an explicit hypothesis. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/unitriangular-cliques/FORMALIZATION.md).
 
 ## The separable derangement limit
 
