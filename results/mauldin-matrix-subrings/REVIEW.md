@@ -1,6 +1,6 @@
 # Scope, sources and proof audit
 
-Research record for [issue 1485](https://github.com/1337isnot1337/solved-conjectures/issues/1485), 11 December 2026. This is the author's self-audit. The written argument has no independent mathematical review, external refereeing or Lean verification. The [owner's temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) permits publication with that disclosure.
+Research record for [issue 1485](https://github.com/1337isnot1337/solved-conjectures/issues/1485), 11 December 2026. This is the author's self-audit. The written argument has no independent mathematical review or external refereeing. A partial [Lean formalization](FORMALIZATION.md) was added later. The [owner's temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) permits publication with that disclosure.
 
 ## Exact question and scope
 

@@ -8,9 +8,21 @@ Prove2Me verified [eleven more goals](https://github.com/1337isnot1337/solved-co
 
 The [formalization guide](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/formalization.md) now counts both sides of the delay-period classification, fixed-index oscillation for the Xi coefficients and the lower general position product gap. It also records partial proofs for convex subsets, ordinal graphs and disjoint-type guessing. All six entries keep their earlier-work credits and remain unranked.
 
+## 29 December 2026 — Partial Lean proof on Mauldin’s matrix-ring dimension problem
+
+New Lean modules prove that [Borel subrings of the real two-by-two matrices have the dimensions 2, 3 and 4 above dimension one](results/mauldin-matrix-subrings/FORMALIZATION.md), assuming a Fourier decay theorem of Orponen, de Saxcé and Shmerkin. Frostman’s lemma for analytic sets and the Edgar–Miller theorems are proved.
+
+## 29 December 2026 — Lean proof on blowups of apex-forests
+
+New Lean modules prove that [every graph with n vertices in a proper minor-closed class is contained in a blowup of an apex-forest with parts of order √n](results/apex-forest-blowups/FORMALIZATION.md). This answers a problem of Distel and coauthors. The excluded grid theorem is proved as well.
+
 ## 29 December 2026 — Lean proof on the values of polynomial removal thresholds
 
 New Lean modules prove that [the polynomial removal thresholds of 3-chromatic graphs are dense in the interval from 0 to 1/3](results/polynomial-removal-thresholds-dense/FORMALIZATION.md), and the lower bound by the circular chromatic number. This answers questions of Gishboliner, Jin and Sudakov.
+
+## 29 December 2026 — Partial Lean proof on normal continued fractions with sparse digits
+
+New Lean modules prove that [continued fraction normal numbers can have only the digits 0 and 1, very few ones and linear block complexity](results/queffelec-continued-fraction-normal/FORMALIZATION.md) in any integer base. This answers a question of Queffélec. Only the computability of one such number is left without a Lean proof.
 
 ## 29 December 2026 — Eleven mission proofs
 

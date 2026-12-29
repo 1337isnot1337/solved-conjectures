@@ -1,5 +1,15 @@
 # Verification
 
+## Continued fractions, apex forests and matrix rings
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed these Lean formalizations with Claude Opus 5.6. The linked guides credit the written arguments separately.
+
+| Proof guide | What Lean checks | Contribution | Modules and declarations checked |
+| --- | --- | --- | --- |
+| [Continued fractions](../results/queffelec-continued-fraction-normal/FORMALIZATION.md) | Partial. The construction uses a nondecreasing unbounded digit bound. Computability of an example remains outside Lean. | [#3867](https://github.com/1337isnot1337/solved-conjectures/pull/3867) | [24 modules, 14 declarations](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52566574277/job/162648437456) |
+| [Apex forests](../results/apex-forest-blowups/FORMALIZATION.md) | Lean proves both theorems and the corollary, including the excluded grid theorem used in the proof. The extra height estimate in Remark 1 remains outside Lean. | [#3869](https://github.com/1337isnot1337/solved-conjectures/pull/3869) | [9 modules, 13 declarations](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52568840784/job/162655513436) |
+| [Matrix subrings](../results/mauldin-matrix-subrings/FORMALIZATION.md) | Partial. The classification and gap theorem use `ODSTheorem` for Fourier decay. The examples and the classification above dimension two do not use it. | [#3870](https://github.com/1337isnot1337/solved-conjectures/pull/3870) | [21 modules, 17 declarations](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52572434018/job/162668154031) |
+
 ## Twelve Lean formalizations
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed these Lean proofs with Claude Opus 5.6. The result links lead to the hypotheses and scope of each proof. The last column links to the check of the submitted Lean declarations.
@@ -457,6 +467,8 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/apex-forest-blowups/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/apex-forest-blowups/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
 
+The Lean module [`ApexForestBlowups.lean`](../lean/Conjectures/ApexForestBlowups.lean) proves both theorems, the corollary, Lemma 1 for every proper minor-closed class and the lower bound for forests. No published theorem is assumed, and the excluded grid theorem is proved. Remark 1, on trees of height $`O(\log\log n)`$, is not covered. The package check in `scripts/verify_lean.sh` compiles and replays the new modules. See the [formalization scope](../results/apex-forest-blowups/FORMALIZATION.md).
+
 ## Aljohani–Bamberg–Cameron on forbidden single-point intersections
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-intersection-cocliques/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-intersection-cocliques/REVIEW.md) gives the reviewed version and the search for earlier work. As a cross-check, run `python3 -I -B results/one-intersection-cocliques/check_exact.py`. It needs only the standard library and takes under a second. It checks the eigenvalues for $`4\le k\le80`$, the quadratic averages with random weights, and the excluded case $`k=3`$ by exhaustion.
@@ -793,7 +805,9 @@ The Lean module [`CantorMahlerKoksma.lean`](../lean/Conjectures/CantorMahlerKoks
 
 ## Queffélec’s question on normal continued fractions and low digit complexity
 
-The [construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/queffelec-continued-fraction-normal/PROOF.md) adds four ones at a time. Continued fraction cylinder estimates on translated grids control all sufficiently long prefixes in each new word. Counting the possible offsets gives the full interval of complexity ratios. The [lower bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/queffelec-continued-fraction-normal/LOWER.md) uses a two-sided complexity theorem, a count of one-sided gaps and continued fraction folding. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/queffelec-continued-fraction-normal/REVIEW.md) identifies two independent internal readings of each proof and the versions checked. The [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/queffelec-continued-fraction-normal/SOURCES.md) distinguishes normality for the Gauss map from normality in integer bases. These written proofs have no Lean verification.
+The [construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/queffelec-continued-fraction-normal/PROOF.md) adds four ones at a time. Continued fraction cylinder estimates on translated grids control all sufficiently long prefixes in each new word. Counting the possible offsets gives the full interval of complexity ratios. The [lower bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/queffelec-continued-fraction-normal/LOWER.md) uses a two-sided complexity theorem, a count of one-sided gaps and continued fraction folding. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/queffelec-continued-fraction-normal/REVIEW.md) identifies two independent internal readings of each proof and the versions checked. The [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/queffelec-continued-fraction-normal/SOURCES.md) distinguishes normality for the Gauss map from normality in integer bases.
+
+The Lean module [`QueffelecContinuedFractionNormal.lean`](../lean/Conjectures/QueffelecContinuedFractionNormal.lean) proves the construction for every nondecreasing unbounded digit bound, with continuum many examples, the full interval of complexity limits, the sharp bound under gap drops, and the lower-bound theorem with its word lemma and corollary. No published theorem is assumed. The computability of one example for computable $`\theta`$ and $`A`$ is not formalized. The `scripts/verify_lean.sh` package check includes these modules. See the [formalization scope](../results/queffelec-continued-fraction-normal/FORMALIZATION.md).
 
 ## Recurrent continued fraction patterns in integer multiples
 
@@ -1791,6 +1805,8 @@ Run `python3 results/erdos-perturbed-squares/check.py` with assertions enabled. 
 ## Mauldin’s matrix-ring dimension problem
 
 Run `python3 results/mauldin-matrix-subrings/check.py` from the repository root. The check evaluates all 1,024 matrix-unit tuples in the scalar extraction argument and recovers the four coordinate functionals. The [written proof](../results/mauldin-matrix-subrings/PROOF.md) includes the dimension gap and the matrix reduction. The [self-audit](../results/mauldin-matrix-subrings/REVIEW.md) details the Fourier input and the limits of the check.
+
+The Lean module [`MauldinMatrixSubrings.lean`](../lean/Conjectures/MauldinMatrixSubrings.lean) proves the classification of dimensions and the gap theorem for coordinatewise rings from one hypothesis, `ODSTheorem`, a version of Theorem 1.5 of Orponen, de Saxcé and Shmerkin on Fourier decay. The examples of every listed dimension, the classification above dimension two, Frostman’s lemma for analytic sets and the Edgar–Miller theorems are proved without it. The `scripts/verify_lean.sh` package check includes these modules. See the [formalization scope](../results/mauldin-matrix-subrings/FORMALIZATION.md).
 
 ## Cilleruelo’s infinite quasi-sum-Sidon question
 

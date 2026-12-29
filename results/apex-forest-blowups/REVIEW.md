@@ -26,7 +26,7 @@ After the readings the text was made more precise as the Codex reader asked. Reg
 
 A small numerical test of Lemma 4 on 300 random degree sequences found no violation. The proof does not depend on it.
 
-These are internal mathematical reviews by AI systems. The proof has not been refereed or formalized.
+These are internal mathematical reviews by AI systems. The proof has not been refereed. A [Lean formalization](FORMALIZATION.md) was added later.
 
 ## Earlier work
 

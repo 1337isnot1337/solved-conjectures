@@ -31,4 +31,6 @@ Cut the graph into regions in about $`\log\log n`$ rounds. After round $`j`$ a r
 - [Full proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/apex-forest-blowups/PROOF.md).
 - [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/apex-forest-blowups/REVIEW.md).
 
-**Lean status.** Not formalized. The proof uses no computation. For planar graphs it uses only the circle packing theorem and the planar separator theorem. For general classes it also uses published theorems of Kelner, Lee, Price and Teng and of Klein, Plotkin and Rao. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3273).
+**Lean status:** full. Theorems 1 and 2, the corollary and Lemma 1 are [formalized in Lean](FORMALIZATION.md) without assumptions. The remark that the trees can have height $`O(\log\log n)`$ is not covered.
+
+The proof uses no computation. For planar graphs it uses only the circle packing theorem and the planar separator theorem. For general classes it also uses published theorems of Kelner, Lee, Price and Teng and of Klein, Plotkin and Rao. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3273).
