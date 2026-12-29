@@ -8,6 +8,22 @@ Prove2Me verified [eleven more goals](https://github.com/1337isnot1337/solved-co
 
 The [formalization guide](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/formalization.md) now counts both sides of the delay-period classification, fixed-index oscillation for the Xi coefficients and the lower general position product gap. It also records partial proofs for convex subsets, ordinal graphs and disjoint-type guessing. All six entries keep their earlier-work credits and remain unranked.
 
+## 29 December 2026 — Lean proof on uniformly positive entropy and threefold mixing
+
+New Lean modules construct [minimal subshifts with uniformly positive entropy of order k and not of order k + 1](results/upe-higher-mixing/FORMALIZATION.md), for every k at least two. For k = 2 this gives the negative answer to Problem 7.4 of Zhang and Zhou.
+
+## 29 December 2026 — Lean proof on expansions of edge-critical trees
+
+New Lean modules prove [the counterexample to a question of Liu, Song and Yuan on triple expansions of edge-critical trees](results/edge-critical-tree-triples/FORMALIZATION.md) for every n ≥ 21. For sufficiently large n, they prove the exact maximum n² − 41 and uniqueness up to relabeling. They also prove both stability theorems and the eventual quadratic formulas.
+
+## 29 December 2026 — Lean proof on commensurators of free pro-p groups
+
+New Lean modules prove [when the commensurators of two free pro-p groups of finite rank at least two are isomorphic](results/free-pro-p-commensurator-rank/FORMALIZATION.md). Every abstract isomorphism is induced by an isomorphism of open subgroups, and every abstract automorphism is inner.
+
+## 29 December 2026 — Partial Lean proof on noncommuting sets in unitriangular groups
+
+New Lean modules answer [both questions of Anil Kumar and Prajapati on noncommuting sets in unitriangular groups](results/unitriangular-cliques/FORMALIZATION.md): the leading term in each fixed dimension at least five and the failure of a single polynomial for all sufficiently large prime powers. The sharper inequality on odd orders is derived from a written theorem on partial ovoids that has no Lean proof.
+
 ## 29 December 2026 — Partial Lean proof on wired minimal spanning forests
 
 New Lean modules prove [a condition under which every tree of the wired minimal spanning forest has one end](results/wired-minimal-spanning-forest-ends/FORMALIZATION.md), without any symmetry of the graph. The answer for nonunimodular transitive graphs is derived from two published percolation theorems, which are not proved in Lean.

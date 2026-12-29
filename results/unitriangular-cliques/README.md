@@ -17,6 +17,8 @@ The geometry enters through matrices $`I+X`$ with Jordan block sizes $`n-1`$ and
 
 The result leaves open the exact value in general, eventual polynomiality on even orders alone and the quasi-polynomial question. A quasi-polynomial can use a different polynomial in each residue class.
 
+**Lean status:** partial. The [Lean formalization](FORMALIZATION.md) proves the asymptotic formula, the exact maximum for the two largest nilpotency indices and the failure of any single polynomial for each fixed $`n\ge5`$. For large odd orders, the ratio of the correction to the error bound grows at least as fast as a constant times $`q^{1/8}`$. The stronger bound for odd $`q`$, with the factor $`q^{1/4}`$, rests on the superlinear deficiency bound, which has no Lean proof.
+
 - [Proof and exact count for the largest two indices](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unitriangular-cliques/proof.md)
 - [Scope, sources and verification](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unitriangular-cliques/audit.md)
 - [Direct matrix checks in dimension five](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unitriangular-cliques/check_strata.py)
