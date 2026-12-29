@@ -19798,7 +19798,19 @@ run_cmd do
     `AcyclicGenusUniversal.genusAtMost_iff,
     `AcyclicGenusUniversal.genusAtMost_iff_contained,
     `AcyclicGenusUniversal.two_le_genus_eight,
-    `AcyclicGenusUniversal.card_disjoint_nonplanar_le]
+    `AcyclicGenusUniversal.card_disjoint_nonplanar_le,
+    `TreeTreewidthGrids.exists_common_point_of_complexes,
+    `TreeTreewidthGrids.exists_vertex_set,
+    `TreeTreewidthGrids.le_treeTreewidth,
+    `TreeTreewidthGrids.treeTreewidth_le_of_grid,
+    `TreeTreewidthGrids.triangulated_grid_bounds,
+    `TreeTreewidthGrids.not_bounded_grids,
+    `TreeTreewidthGrids.le_treeTreewidth_of_bramble,
+    `TreeTreewidthGrids.le_treeTreewidth_foam,
+    `TreeTreewidthGrids.not_bounded_degree_seven,
+    `TreeTreewidthGrids.treeTreewidth_le_treewidth,
+    `TreeTreewidthGrids.card_clique_le,
+    `TreeTreewidthGrids.treeTreewidth_top]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

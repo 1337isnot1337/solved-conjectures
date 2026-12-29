@@ -176,6 +176,8 @@ The Lean module [`NonPeakPointsFinitePaths.lean`](../lean/Conjectures/NonPeakPoi
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-treewidth-3d-grids/PROOF.md) is written and self-contained, apart from the remark on maximum degree $`7`$. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-treewidth-3d-grids/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
 
+The Lean module [`TreeTreewidthGrids.lean`](../lean/Conjectures/TreeTreewidthGrids.lean) proves both bounds for triangulated grids and the answer to the open problem. The bound for the published degree-seven family assumes its quoted properties. A separate construction proves unbounded tree-treewidth at maximum degree seven. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/tree-treewidth-3d-grids/FORMALIZATION.md).
+
 ## Cameron’s question on inverses of cliques in Cayley graphs
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/inverse-cliques/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/inverse-cliques/REVIEW.md) gives the reviewed version and the search for earlier work. As a cross-check, run `python3 -I -B results/inverse-cliques/check_exact.py`. It needs only the standard library and takes a few seconds. It verifies the examples on grids with $`n=4,6,8`$ and on the $`2\times2`$ matrices over $`\mathbb F_4`$. It does not check that the groups are primitive.
