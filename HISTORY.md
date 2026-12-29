@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Lean proof on liftings that respect coordinates
+
+New Lean modules prove that [every product of probability spaces has a lifting that respects coordinates](results/liftings-respect-coordinates/FORMALIZATION.md). This answers Problem 346Z(a) of Fremlin’s *Measure Theory*. The Lean proof does not use Maharam’s theorem.
+
 ## 29 December 2026 — Partial Lean proof on self-normal numbers from the Cantor set
 
 New Lean modules derive [the answer to Bugeaud’s Problem 10.60](results/bugeaud-cantor-self-normal/FORMALIZATION.md) and both general theorems from Shmerkin’s convolution theorem. That published theorem is an explicit hypothesis, and every other step is proved.

@@ -20303,7 +20303,22 @@ run_cmd do
     `BugeaudCantorSelfNormal.Setup.ae_bounded_cnt,
     `BugeaudCantorSelfNormal.Setup.ae_forall_tendsto_obs,
     `BugeaudCantorSelfNormal.Setup.cavg_le_branch,
-    `BugeaudCantorSelfNormal.equidistributes_of_domination]
+    `BugeaudCantorSelfNormal.equidistributes_of_domination,
+    `LiftingsRespectCoordinates.exists_lifting_respectsCoordinates,
+    `LiftingsRespectCoordinates.exists_isLifting_respectsCoordinates,
+    `LiftingsRespectCoordinates.exists_lifting_of_propertyStar,
+    `LiftingsRespectCoordinates.exists_compatible_lowerDensities,
+    `LiftingsRespectCoordinates.isLowerDensity_productDensity,
+    `LiftingsRespectCoordinates.propertyStar_productDensity,
+    `LiftingsRespectCoordinates.isLowerDensity_densityPoints,
+    `LiftingsRespectCoordinates.propertyStar_densityPoints,
+    `LiftingsRespectCoordinates.exists_lifting_densityPoints,
+    `LiftingsRespectCoordinates.exists_lifting_biasedCoin,
+    `LiftingsRespectCoordinates.induced_liftings,
+    `LiftingsRespectCoordinates.liftFun_spec,
+    `LiftingsRespectCoordinates.liftFun_respectsCoordinates,
+    `LiftingsRespectCoordinates.Lifting.compl,
+    `LiftingsRespectCoordinates.completion_factors]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

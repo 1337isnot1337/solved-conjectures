@@ -11906,6 +11906,15 @@ modules=(
   Conjectures.BugeaudCantorSelfNormal.Translates
   Conjectures.BugeaudCantorSelfNormal.Words
   Conjectures.BugeaudCantorSelfNormal
+  Conjectures.LiftingsRespectCoordinates.Basic
+  Conjectures.LiftingsRespectCoordinates.Coins
+  Conjectures.LiftingsRespectCoordinates.Compat
+  Conjectures.LiftingsRespectCoordinates.Coupling
+  Conjectures.LiftingsRespectCoordinates.Density
+  Conjectures.LiftingsRespectCoordinates.Example
+  Conjectures.LiftingsRespectCoordinates.Reduction
+  Conjectures.LiftingsRespectCoordinates.Remarks
+  Conjectures.LiftingsRespectCoordinates
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
