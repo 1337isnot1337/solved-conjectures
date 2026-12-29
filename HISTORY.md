@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Lean proof on fan blowups of planar graphs
+
+New Lean modules prove [that planar graphs need fan blowups of order larger than √n](results/planar-fan-blowups/FORMALIZATION.md). A finite construction replaces the published theorem on Lipschitz images that the written proof uses.
+
 ## 28 December 2026 — Lean proof on discriminants and capacity
 
 New Lean modules prove [both bounds for the discriminants of compact plane sets](results/discriminants-and-capacity/FORMALIZATION.md). They answer both questions in Problem 7.1 of Hayman and Lingham with the exponents in Pommerenke’s paper.

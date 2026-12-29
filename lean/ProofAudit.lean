@@ -19597,7 +19597,16 @@ run_cmd do
     `DiscriminantsAndCapacity.printed_upper,
     `DiscriminantsAndCapacity.capacity_le_approximant,
     `DiscriminantsAndCapacity.approximant_le,
-    `DiscriminantsAndCapacity.approximant_sub_capacity_le]
+    `DiscriminantsAndCapacity.approximant_sub_capacity_le,
+    `PlanarFanBlowups.planar_fan_blowups,
+    `PlanarFanBlowups.planar_bandwidth,
+    `PlanarFanBlowups.tendsto_fanNumber,
+    `PlanarFanBlowups.fanNumber_spec,
+    `PlanarFanBlowups.planar_boundedly_many_centres,
+    `PlanarFanBlowups.k5_minor_free_fans,
+    `PlanarFanBlowups.exists_small_image,
+    `PlanarFanBlowups.isContained_of_bandwidth,
+    `PlanarFanBlowups.exists_bandwidth_le]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

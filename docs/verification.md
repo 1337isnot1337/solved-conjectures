@@ -5888,6 +5888,10 @@ The Lean module [`DurenTauberianCoefficients.lean`](../lean/Conjectures/DurenTau
 
 The Lean module [`NonPeakPointsFinitePaths.lean`](../lean/Conjectures/NonPeakPointsFinitePaths.lean) proves both theorems for every compact plane set, with the cited facts on peak points and Gleason parts. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/non-peak-points-finite-paths/FORMALIZATION.md).
 
+## Distel and coauthors on the logarithmic factor for blowups of fans
+
+The Lean module [`PlanarFanBlowups.lean`](../lean/Conjectures/PlanarFanBlowups.lean) proves that the order of fan blowups for planar graphs is larger than every multiple of √n, in the forms for blowups and for bandwidth. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/planar-fan-blowups/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite
