@@ -11417,6 +11417,43 @@ modules=(
   Conjectures.PsEarPurity.TwoBalls
   Conjectures.PsEarPurity.TwoBlocks
   Conjectures.PsEarPurity
+  Conjectures.HouWangSharedNeighbors.Arith
+  Conjectures.HouWangSharedNeighbors.Balance
+  Conjectures.HouWangSharedNeighbors.Cases
+  Conjectures.HouWangSharedNeighbors.Constructions
+  Conjectures.HouWangSharedNeighbors.Copies
+  Conjectures.HouWangSharedNeighbors.Cores
+  Conjectures.HouWangSharedNeighbors.CountingLemma
+  Conjectures.HouWangSharedNeighbors.Defs
+  Conjectures.HouWangSharedNeighbors.Embed
+  Conjectures.HouWangSharedNeighbors.Final
+  Conjectures.HouWangSharedNeighbors.GraphBound
+  Conjectures.HouWangSharedNeighbors.InnerGraph
+  Conjectures.HouWangSharedNeighbors.Losses
+  Conjectures.HouWangSharedNeighbors.Lower
+  Conjectures.HouWangSharedNeighbors.Offsite
+  Conjectures.HouWangSharedNeighbors.PairCount
+  Conjectures.HouWangSharedNeighbors.Patterns
+  Conjectures.HouWangSharedNeighbors.Rich
+  Conjectures.HouWangSharedNeighbors.Sizes
+  Conjectures.HouWangSharedNeighbors.Sparse
+  Conjectures.HouWangSharedNeighbors.Stability
+  Conjectures.HouWangSharedNeighbors.Stars
+  Conjectures.HouWangSharedNeighbors.Triangles
+  Conjectures.HouWangSharedNeighbors.TwoStars
+  Conjectures.HouWangSharedNeighbors.Uniqueness
+  Conjectures.HouWangSharedNeighbors.Upper
+  Conjectures.HouWangSharedNeighbors
+  Conjectures.DisjointConvexTilings.Basic
+  Conjectures.DisjointConvexTilings.Corollaries
+  Conjectures.DisjointConvexTilings.Directions
+  Conjectures.DisjointConvexTilings.EllOne
+  Conjectures.DisjointConvexTilings.EllOneRotund
+  Conjectures.DisjointConvexTilings.Examples
+  Conjectures.DisjointConvexTilings.Main
+  Conjectures.DisjointConvexTilings.Smooth
+  Conjectures.DisjointConvexTilings.TheoremOne
+  Conjectures.DisjointConvexTilings
   Conjectures.HilbertRenormingPackingConstant.Basic
   Conjectures.HilbertRenormingPackingConstant.Bessel
   Conjectures.HilbertRenormingPackingConstant.Density

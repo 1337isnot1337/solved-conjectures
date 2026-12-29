@@ -575,6 +575,8 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hilbert-renorming-packing-constant/PROOF.md) is written. The example uses published upper bounds for sphere packing densities, and [check.py](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hilbert-renorming-packing-constant/check.py) verifies the two numerical inequalities for dimension 400 in exact arithmetic. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hilbert-renorming-packing-constant/REVIEW.md) gives the reviewed version, the points checked and the changes made afterwards. The [source page](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hilbert-renorming-packing-constant/SOURCES.md) lists the known results and the search for earlier work.
 
+The Lean module [`HilbertRenormingPackingConstant.lean`](../lean/Conjectures/HilbertRenormingPackingConstant.lean) proves the product theorem without a packing density bound. The 400-coordinate example assumes Levenshtein’s bound, and the result for all sufficiently large dimensions assumes the Kabatiansky–Levenshtein bound. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/hilbert-renorming-packing-constant/FORMALIZATION.md).
+
 ## De Bernardi and coauthors on packing constants of sums with ℓ₁
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/l1-sums-packing-constant/PROOF.md) is written and self-contained. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/l1-sums-packing-constant/REVIEW.md) gives the reviewed version and the points checked. The [source page](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/l1-sums-packing-constant/SOURCES.md) lists the known results and the search for earlier work. The script [check.py](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/l1-sums-packing-constant/check.py) checks identities and random examples, and the proof does not depend on it.
@@ -582,6 +584,8 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 ## Klee’s question on disjoint convex tilings of normed spaces
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/disjoint-convex-tilings/PROOF.md) is written. It relies on the factorization theorem of Davis, Figiel, Johnson and Pełczyński and on Asplund’s theorem that continuous convex functions on reflexive spaces are Fréchet differentiable on a dense set. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/disjoint-convex-tilings/REVIEW.md) gives the reviewed version, the points checked and one correction of credit. The [source page](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/disjoint-convex-tilings/SOURCES.md) lists the known results and the search for earlier work.
+
+The Lean module [`DisjointConvexTilings.lean`](../lean/Conjectures/DisjointConvexTilings.lean) proves Theorem 1, Corollaries 2–5 and Lemmas 6–7. The proof applies to weakly compactly generated Banach spaces and in particular rules out disjoint convex tilings of Hilbert spaces. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/disjoint-convex-tilings/FORMALIZATION.md).
 
 ## De Bernardi–Russo–Somaglia on point-finite ball coverings of Hilbert spaces
 
@@ -1595,6 +1599,8 @@ The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/mai
 ## Hou–Wang’s expanded trees with shared minimum-degree neighbors
 
 The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hou-wang-shared-neighbors/PROOF.md) and [pair counting lemma](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hou-wang-shared-neighbors/PAIRS.md) do not depend on the [finite checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hou-wang-shared-neighbors/check.py). Run `python3 -I -B results/hou-wang-shared-neighbors/check.py` from the repository root to check the arrow-pattern classification for uniformities four through seven, the Tutte–Berge graph bound at three petals, triangle minimization over all 4-regular graphs on nine vertices, the cyclic pair graphs $`J`$, exact core trace counts, the uniformity-four absorption bound and the missing-pair embedding witness. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hou-wang-shared-neighbors/AUDIT.md) records the expected counts and review scopes.
+
+The Lean module [`HouWangSharedNeighbors.lean`](../lean/Conjectures/HouWangSharedNeighbors.lean) proves the exact Turán number and the list of all extremal families for sufficiently large orders under the shared-neighbor hypothesis. When the pair counts tie, the first construction wins. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/hou-wang-shared-neighbors/FORMALIZATION.md).
 
 ## Duke–Erdős–Rödl’s strong six-cycle problem
 
@@ -5932,10 +5938,6 @@ The Lean module [`SubmaximalMinorsGin.lean`](../lean/Conjectures/SubmaximalMinor
 ## Klee–Nugent’s conjecture on PS ear decompositions
 
 The Lean module [`PsEarPurity.lean`](../lean/Conjectures/PsEarPurity.lean) disproves the conjecture in every dimension from five on and proves the positive results and the thresholds for two added balls. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/ps-ear-purity/FORMALIZATION.md).
-
-## De Bernardi and coauthors on packing constants of renormed Hilbert space
-
-The Lean module [`HilbertRenormingPackingConstant.lean`](../lean/Conjectures/HilbertRenormingPackingConstant.lean) proves the theorem on products without assumptions. The explicit norm with 400 coordinates is proved from Levenshtein’s bound on sphere packing densities, which is a hypothesis. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/hilbert-renorming-packing-constant/FORMALIZATION.md).
 
 ## The separable derangement limit
 

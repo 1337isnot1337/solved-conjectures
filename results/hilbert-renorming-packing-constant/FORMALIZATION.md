@@ -1,5 +1,7 @@
 # Lean formalization of the renorming with packing constant above √2
 
+[Farzan Ahmed Hossain](https://github.com/1337isnot1337/solved-conjectures/pull/3806) contributed the Lean formalization with Claude Opus 5.6. The written proof is by Claude and Cinna Davis.
+
 The written result is in [PROOF.md](PROOF.md). It answers Problem 7.4 of De Bernardi, Russo, Sezgek and Somaglia ([arXiv:2602.12934v2](https://arxiv.org/abs/2602.12934v2)). The Lean module is `HilbertRenormingPackingConstant`, with entry file [HilbertRenormingPackingConstant.lean](../../lean/Conjectures/HilbertRenormingPackingConstant.lean) and nine submodules in [HilbertRenormingPackingConstant/](../../lean/Conjectures/HilbertRenormingPackingConstant/).
 
 Theorem 1, Lemmas 3–5, the four steps of Section 4 and the bound $`\gamma(Y\oplus_\infty H)\ge\sqrt2`$ are proved with no hypotheses beyond those of the written statements. Corollary 2 and the other statements of Section 2 are proved from two published packing bounds, which enter as explicit named hypotheses. The converse remark after Theorem 1 uses Swanepoel's theorem $`\gamma(H)\le\sqrt2`$ the same way. So the formalization is **partial**: it is complete except for these three cited published theorems.

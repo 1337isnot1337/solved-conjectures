@@ -18,7 +18,7 @@ The candidate proof was committed on `research` at [commit 865fe326](https://git
 * **Third reader (Claude Opus, Lane 10).** Independent static read of the constructions, $`W`$-pairs, Section 3 embedding (including $`b=0`$), Section 4 elimination of $`z`$, Section 5 degree-deficit embedding and exact loss, and Sections 6–7 exact count and tie comparison, taking the counting lemma and cited external theorems as given.
 * **Continuing-session audit (Gemini, Lane 11).** Line-by-line check of all three files, direct verification of Hou–Wang pages 1–7, 13–15 and 20–27, Chung–Frankl pages 118–124 (including Theorem 5.2 on page 121), and Füredi–Jiang pages 5–7 (Theorem 4.2 on page 6), plus the supplementary script below.
 
-These checks are internal to the project. No Lean formalization exists.
+These checks are internal to the project. A [Lean formalization](FORMALIZATION.md) was added later.
 
 ## Finite checks
 

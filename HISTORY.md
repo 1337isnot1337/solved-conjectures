@@ -1,12 +1,20 @@
 # History
 
+## 29 December 2026 — Partial Lean proof on packing constants of renormed Hilbert space
+
+New Lean modules prove [the theorem on products with a finite-dimensional space](results/hilbert-renorming-packing-constant/FORMALIZATION.md) without invoking a sphere packing bound. The explicit norm on Hilbert space is covered under Levenshtein's published bound for sphere packings.
+
+## 29 December 2026 — Lean proof that Hilbert spaces have no disjoint convex tilings
+
+New Lean modules prove [that no weakly compactly generated Banach space has a disjoint tiling by convex bodies](results/disjoint-convex-tilings/FORMALIZATION.md). This includes all Hilbert spaces. The two published theorems used in the written proof are not needed.
+
+## 29 December 2026 — Lean proof on expanded trees with shared minimum-degree neighbors
+
+New Lean modules prove [the exact Turán number and all extremal families](results/hou-wang-shared-neighbors/FORMALIZATION.md) for Hou and Wang's expanded trees with shared minimum-degree neighbors. The published inputs of the written proof are proved directly.
+
 ## 29 December 2026 — Lean disproof of Klee and Nugent's conjecture on PS ear decompositions
 
 New Lean modules prove [the counterexamples in every dimension from five on](results/ps-ear-purity/FORMALIZATION.md), and that two added balls, dimension five and ten vertices are the least possible in the sense of the written result.
-
-## 29 December 2026 — Partial Lean proof on packing constants of renormed Hilbert space
-
-New Lean modules prove [the theorem on products with a finite-dimensional space](results/hilbert-renorming-packing-constant/FORMALIZATION.md) without assumptions. The explicit norm on Hilbert space is covered under Levenshtein's published bound for sphere packings.
 
 ## 29 December 2026 — Six mission proofs by Jayden
 
