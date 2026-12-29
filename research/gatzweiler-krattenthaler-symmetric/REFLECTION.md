@@ -1,5 +1,7 @@
 # Gatzweiler–Krattenthaler Conjecture 3 and singularity weight systems
 
+**Source update, 29 December 2026.** [Ali Romman’s four-factor construction](https://zenodo.org/records/25175296/files/gatzweiler-krattenthaler-shift.pdf#page=1) concerns arbitrary exponents in Conjecture 4. It cites both the [earlier CoPEER example](https://github.com/qqliu/CoPEER/blob/105523fdaf018b62eaf2883347724dfe79935611/mathematics/discoveries/entries/number-theory/fake-gaussian-positivity-counterexample.md) and the five-factor example in [issue 78](https://github.com/1337isnot1337/solved-conjectures/issues/78). The symmetry condition in Conjecture 3 here is an additional hypothesis.
+
 **Structural partial, not a resolution.** The symmetric exponent [Conjecture 3 of Gatzweiler–Krattenthaler](https://pmc.ncbi.nlm.nih.gov/articles/PMC12711936/#sec4) is equivalent to a previously studied coefficient-positivity question for relaxed quasihomogeneous singularity weight systems. Their nonsymmetric Conjecture 4 and its known counterexamples are distinct. Below we prove the symmetric conjecture whenever the reduced reflected weight multiset has at most three distinct values, without a bound on multiplicities. We also give an unbounded class in both the number of distinct values and multiplicities.
 
 ## Exact equivalence and reduction to shift 1

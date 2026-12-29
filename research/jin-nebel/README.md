@@ -1,6 +1,8 @@
 # Jin–Nebel conjecture
 
-Status: open in this investigation. No proof or counterexample is claimed.
+**Source update, 29 December 2026.** [Yassine Smara’s 4 December paper](https://doi.org/10.5281/zenodo.24805344) gives the two parity cases of the conjecture. Smara contributed the [published proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/jin-nebel-unimodality/README.md). This is the same result as the paper. The proof is separate from the exploratory work below.
+
+**Earlier investigation.** The November search here produced no proof or counterexample.
 Coordination: [issue 82](https://github.com/1337isnot1337/solved-conjectures/issues/82).
 Checked on 20 November 2026. No Lean work.
 

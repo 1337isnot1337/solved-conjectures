@@ -1,5 +1,7 @@
 # Green 12 and the ten-vertex Möbius ladder
 
+**Source update, 29 December 2026.** [Aditya Reddy Pullagurla, Corollaries 2 and 4](https://zenodo.org/records/25652581/files/green12-density-4-39-order-800.pdf#page=1) reports the ten-vertex inequality for subsets of finite abelian groups of density at least $`4/39`$, and for all densities in groups of order at most 800. The quarter-density argument here extends to longer odd ladders in biregular hosts. See the [published entry](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/green-12-abelian-mobius-ladder/README.md) for the later developments and partial Lean coverage of the spectral and low-moment results.
+
 [Issue #1414](https://github.com/1337isnot1337/solved-conjectures/issues/1414) ·
 [Proof of a spectral sufficient condition](SPECTRAL.md) ·
 [Exact checks](verify.py) · [Scope and sources](SOURCES.md)
@@ -24,8 +26,7 @@ $`x_i+y_j\in A`$ for $`j=i,i+1,i+2`$ modulo five. We prove this if
 every nonconstant Fourier coefficient of the indicator has magnitude
 at most $`7p^2/10`$, with Fourier coefficients normalized by $N$.
 The proof covers arbitrary biregular hosts under a spectral condition
-and all odd ladder lengths from five onward. No independent review or
-Lean verification is claimed.
+and all odd ladder lengths from five onward. The 12 December draft reported no independent review or Lean verification.
 
 ## A sparse example with arbitrary errors
 

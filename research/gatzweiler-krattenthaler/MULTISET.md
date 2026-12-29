@@ -1,5 +1,7 @@
 # Symmetric first-coefficient search
 
+**Source update, 29 December 2026.** [Ali Romman’s four-factor construction](https://zenodo.org/records/25175296/files/gatzweiler-krattenthaler-shift.pdf#page=1) concerns arbitrary exponents in Conjecture 4. It cites both the [earlier CoPEER example](https://github.com/qqliu/CoPEER/blob/105523fdaf018b62eaf2883347724dfe79935611/mathematics/discoveries/entries/number-theory/fake-gaussian-positivity-counterexample.md) and the five-factor example in [issue 78](https://github.com/1337isnot1337/solved-conjectures/issues/78). The symmetry condition in Conjecture 3 here is an additional hypothesis.
+
 This is a failed construction search for the separate symmetric conjecture, not a proof of that conjecture. The arbitrary-exponent Conjecture 4 is already disproved in [the CoPEER archive](https://github.com/qqliu/CoPEER/blob/105523fdaf018b62eaf2883347724dfe79935611/mathematics/discoveries/entries/number-theory/fake-gaussian-positivity-counterexample.md).
 
 ## Construction being tested

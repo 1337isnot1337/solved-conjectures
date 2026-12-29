@@ -1,5 +1,7 @@
 # Lehmer–Lehmer's consecutive power residue triples problem
 
+**Source update, 29 December 2026.** [Yair Lavi, Corollary 1.2](https://zenodo.org/records/25309371/files/yair-lavi-three-consecutive-fifth-power-residues-density-multiplicative-triples.pdf#page=2) reports finiteness for $`k=5`$ in a manuscript dated 17 December, before the registration for all odd exponents below. [Page 3](https://zenodo.org/records/25309371/files/yair-lavi-three-consecutive-fifth-power-residues-density-multiplicative-triples.pdf#page=3) credits the twist estimate for each fixed constant and two averaging arguments to this collection. [Jonathan Agustin, Theorem 2](https://zenodo.org/records/25145711/files/Agustin_2026_Erdos_436.pdf#page=2) gives a superexponential lower bound as odd $k$ grows. That is compatible with finiteness for each fixed odd exponent.
+
 ## Finiteness for odd exponents, 21 December 2026
 
 [Alexander J. D. Russell’s registered Lean proof](https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000112&version=1) answers the question in [#1144](https://github.com/1337isnot1337/solved-conjectures/issues/1144). For every odd $`k`$ at least three, $`\Lambda(k,3)<\infty`$. Equivalently, for each such $`k`$ there is a bound on the first run of three nonzero $`k`$th power residues that works for all sufficiently large primes. The bound may depend on $`k`$. Its growth in part (iii) of [Erdős 436](https://www.erdosproblems.com/436) remains open.

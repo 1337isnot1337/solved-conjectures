@@ -1,5 +1,7 @@
 # Perfect difference sets with small endpoints
 
+**Source update, 29 December 2026.** [Adam Henriksson’s 8 December draft, Theorem 1](https://zenodo.org/records/24988481/files/Erdos-1194-power-saving.pdf#page=1) already reports a single perfect difference set with $`a_n=O(n^{2.997})`$. This is stronger than the $`2.9999`$ exponent obtained here on 11 December. [Yi Yu, Theorem 1](https://zenodo.org/records/24731915/files/ext_erdosproblems_1194_erdos_1194_sc_ext1.pdf#page=1) gives a lower obstruction across a range of differences for every such set. The [published entry](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-1194-perfect-differences/README.md) describes both the scope of the Lean proof and the separate counting result.
+
 Research for [issue #1422](https://github.com/1337isnot1337/solved-conjectures/issues/1422) on [Erdős #1194](https://www.erdosproblems.com/1194). For a set of positive integers in which each positive integer $`n`$ occurs as a difference in precisely one way, write $`n=a_n-b_n`$. [Erdős (1980), p. 100, equation (11)](https://users.renyi.hu/~p_erdos/1980-03.pdf#page=12) asks how fast $`a_n/n`$ must grow. The subscript specifies a difference. The larger endpoint need not be the $`n`$th member of the set.
 
 **Partial theorem.** There is a single perfect difference set with
@@ -8,9 +10,9 @@ Research for [issue #1422](https://github.com/1337isnot1337/solved-conjectures/i
 a_n\ll n^{2.9999}
 ```
 
-for every positive integer $`n`$. The exponent saving is $`1/10000`$. The set has $`A(x)\asymp x^{1/2.9999}`$ elements up to $`x`$, and the largest endpoint needed for differences up to $`N`$ has order $`N^{2.9999}`$. This [answers the subsidiary R1 existence question](density.md). The optimal endpoint exponent in the original problem is still between two and $`2.9999`$. The finer [monotone growth envelopes](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1194.lean) remain open.
+for every positive integer $`n`$. The exponent saving is $`1/10000`$. The set has $`A(x)\asymp x^{1/2.9999}`$ elements up to $`x`$, and the largest endpoint needed for differences up to $`N`$ has order $`N^{2.9999}`$. This [answers the subsidiary R1 existence question](density.md). The argument does not determine the optimal endpoint exponent. The finer [monotone growth envelopes](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1194.lean) remain open.
 
-The result has a written proof and is not formalized in Lean. It has had a direct mathematical audit without independent review. [Audit and finite checks](audit.md) · [Checker](check.py)
+The original written proof had an author audit. The subsequent Lean proof covers the endpoint bound. [Audit and finite checks](audit.md) · [Checker](check.py)
 
 ## Proof
 

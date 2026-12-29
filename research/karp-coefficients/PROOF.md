@@ -1,5 +1,7 @@
 # Karp's coefficient-positivity conjecture
 
+**Source update, 29 December 2026.** [Adam Henriksson’s 4 December draft, Theorem 2(b)](https://zenodo.org/records/24845797/files/UM-AIM-ANALYSIS-0143%20Karp%20coefficient%20positivity%20preprint%20v1.pdf#page=2) gives the same strict coefficient conclusion for $`n\ge3`$ and includes $`n=2`$. Part (a) gives nonnegativity under weaker assumptions. The [20 November record here](https://github.com/1337isnot1337/solved-conjectures/commit/c74bf14055de05e1392e34f5d36750cdf051b74c) precedes that deposit. This comparison concerns Karp’s Conjecture 1. We did not verify the later argument.
+
 ## Statement and attribution
 
 The source is D. Karp, *Positivity of Toeplitz determinants formed by rising factorial series and properties of related polynomials*, [arXiv:1203.1482v1](https://arxiv.org/abs/1203.1482v1), Section 1, equation (3) and Conjecture 1, page 2. The journal version is Journal of Mathematical Sciences 193(1) (2013), 106–114, DOI [10.1007/s10958-013-1438-y](https://doi.org/10.1007/s10958-013-1438-y).

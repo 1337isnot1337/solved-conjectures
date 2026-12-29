@@ -1,5 +1,9 @@
 # Manickam–Miklós–Singhi: adjoining opposite pairs to a one-positive core
 
+**Source update, 29 December 2026.** [Fan and Chen, Theorem 1.1](https://arxiv.org/pdf/2611.41040v1#page=2), [Iarovikova, Kupavskii and Tian, Theorem 4](https://arxiv.org/pdf/2612.08455v1#page=2), and [Wen and Lv, Theorem 1.1](https://arxiv.org/pdf/2612.12625v2#page=2) report the full Manickam–Miklós–Singhi inequality for $`n\ge4k`$ with nonnegative total. Their first versions appeared on 30 November, 5 December and 6 December. [Shiao Liu, Theorem 1.1](https://arxiv.org/pdf/2612.40513v1#page=1) extends the general range to $`3n>10k`$.
+
+[Eriksson’s audit](https://doi.org/10.5281/zenodo.24731752) reports Lean certificates for calculations in the Fan–Chen proof. That record alone does not establish an end-to-end formalization. We compared the statements without refereeing these preprints or rerunning the checks. The argument below assumes a special form of the list. Its $`n\ge3k`$ bound for those lists includes parameters outside the general ranges above.
+
 Tracking issue: [#322](https://github.com/1337isnot1337/solved-conjectures/issues/322).
 
 **Status (2026-11-24):** Proven structural special case; no general solution, priority claim, or outside verification. This is not a fixed-$`k`$ computation.
