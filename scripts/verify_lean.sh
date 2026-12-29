@@ -11361,6 +11361,14 @@ modules=(
   Conjectures.HindmanStraussDensityJ.Stages
   Conjectures.HindmanStraussDensityJ.Translate
   Conjectures.HindmanStraussDensityJ
+  Conjectures.BugeaudDigitFrequencies.Basic
+  Conjectures.BugeaudDigitFrequencies.Counting
+  Conjectures.BugeaudDigitFrequencies.Folding
+  Conjectures.BugeaudDigitFrequencies.Lower
+  Conjectures.BugeaudDigitFrequencies.OneDigit
+  Conjectures.BugeaudDigitFrequencies.Tree
+  Conjectures.BugeaudDigitFrequencies.Upper
+  Conjectures.BugeaudDigitFrequencies
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

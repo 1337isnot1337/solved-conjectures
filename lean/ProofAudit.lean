@@ -19615,7 +19615,20 @@ run_cmd do
     `HindmanStraussDensityJ.negShift_density_iff,
     `HindmanStraussDensityJ.isDSet_solPNat,
     `HindmanStraussDensityJ.upperBanachDensity_eq_cubes,
-    `HindmanStraussDensityJ.lowerDensity_U_pos]
+    `HindmanStraussDensityJ.lowerDensity_U_pos,
+    `BugeaudDigitFrequencies.dimH_bad_freq,
+    `BugeaudDigitFrequencies.dimH_bad_freq_real,
+    `BugeaudDigitFrequencies.dim_clusterSet_le,
+    `BugeaudDigitFrequencies.dimH_constrained,
+    `BugeaudDigitFrequencies.compact_subset_of_two_digits,
+    `BugeaudDigitFrequencies.dimH_point_mass,
+    `BugeaudDigitFrequencies.exceptions_lower,
+    `BugeaudDigitFrequencies.point_mass_examples,
+    `BugeaudDigitFrequencies.uncountable_examples,
+    `BugeaudDigitFrequencies.dimH_freqSet,
+    `BugeaudDigitFrequencies.dimH_bad_clusterSet,
+    `BugeaudDigitFrequencies.dimH_bad_simply_normal,
+    `BugeaudDigitFrequencies.tendsto_dimH_bad_const]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
