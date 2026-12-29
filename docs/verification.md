@@ -457,6 +457,8 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/apex-forest-blowups/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/apex-forest-blowups/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
 
+The Lean module [`ApexForestBlowups.lean`](../lean/Conjectures/ApexForestBlowups.lean) proves both theorems, the corollary, Lemma 1 for every proper minor-closed class and the lower bound for forests. No published theorem is assumed, and the excluded grid theorem is proved. Remark 1, on trees of height $`O(\log\log n)`$, is not covered. The package check in `scripts/verify_lean.sh` compiles and replays the new modules. See the [formalization scope](../results/apex-forest-blowups/FORMALIZATION.md).
+
 ## Aljohani–Bamberg–Cameron on forbidden single-point intersections
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-intersection-cocliques/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-intersection-cocliques/REVIEW.md) gives the reviewed version and the search for earlier work. As a cross-check, run `python3 -I -B results/one-intersection-cocliques/check_exact.py`. It needs only the standard library and takes under a second. It checks the eigenvalues for $`4\le k\le80`$, the quadratic averages with random weights, and the excluded case $`k=3`$ by exhaustion.
@@ -1791,6 +1793,8 @@ Run `python3 results/erdos-perturbed-squares/check.py` with assertions enabled. 
 ## Mauldin’s matrix-ring dimension problem
 
 Run `python3 results/mauldin-matrix-subrings/check.py` from the repository root. The check evaluates all 1,024 matrix-unit tuples in the scalar extraction argument and recovers the four coordinate functionals. The [written proof](../results/mauldin-matrix-subrings/PROOF.md) includes the dimension gap and the matrix reduction. The [self-audit](../results/mauldin-matrix-subrings/REVIEW.md) details the Fourier input and the limits of the check.
+
+The Lean module [`MauldinMatrixSubrings.lean`](../lean/Conjectures/MauldinMatrixSubrings.lean) proves the classification of dimensions and the gap theorem for coordinatewise rings from one hypothesis, `ODSTheorem`, a version of Theorem 1.5 of Orponen, de Saxcé and Shmerkin on Fourier decay. The examples of every listed dimension, the classification above dimension two, Frostman’s lemma for analytic sets and the Edgar–Miller theorems are proved without it. The `scripts/verify_lean.sh` package check includes these modules. See the [formalization scope](../results/mauldin-matrix-subrings/FORMALIZATION.md).
 
 ## Cilleruelo’s infinite quasi-sum-Sidon question
 
@@ -6125,9 +6129,9 @@ The Lean module [`PolynomialRemovalThresholdsDense.lean`](../lean/Conjectures/Po
 
 Farzan Ahmed Hossain and Claude Opus 5.6 contributed [#3863](https://github.com/1337isnot1337/solved-conjectures/pull/3863). [Run 52562164736](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52562164736/job/162632181421) checked the 16 modules and audited 21 declarations.
 
-## Mauldin’s matrix-ring dimension problem
+## Queffélec’s question on normal continued fractions and low digit complexity
 
-The Lean module [`MauldinMatrixSubrings.lean`](../lean/Conjectures/MauldinMatrixSubrings.lean) proves the classification of dimensions and the gap theorem for coordinatewise rings from one hypothesis, `ODSTheorem`, which states Theorem 1.5 of Orponen, de Saxcé and Shmerkin on Fourier decay. The examples of every listed dimension, the classification above dimension two, Frostman’s lemma for analytic sets and the Edgar–Miller theorems are proved without it. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/mauldin-matrix-subrings/FORMALIZATION.md).
+The Lean module [`QueffelecContinuedFractionNormal.lean`](../lean/Conjectures/QueffelecContinuedFractionNormal.lean) proves the construction with continuum many examples, the full interval of complexity limits, the sharp bound under gap drops, and the lower-bound theorem with its word lemma and corollary. No published theorem is assumed. The computability of one example for computable $`\theta`$ and $`A`$ is not formalized. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/queffelec-continued-fraction-normal/FORMALIZATION.md).
 
 ## The separable derangement limit
 

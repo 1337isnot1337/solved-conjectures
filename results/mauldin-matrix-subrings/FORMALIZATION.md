@@ -1,10 +1,14 @@
 # Lean formalization of the matrix subring spectrum
 
-The [Lean source](../../lean/Conjectures/MauldinMatrixSubrings.lean) proves the theorem and the gap proposition of the [written proof](PROOF.md), assuming one published theorem as an explicit hypothesis. The formalization is therefore partial.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the Lean formalization with Claude Opus 5.6 in [#3870](https://github.com/1337isnot1337/solved-conjectures/pull/3870). The written proof was developed with OpenAI Codex in Cinna Davis’s project.
+
+The [Lean source](../../lean/Conjectures/MauldinMatrixSubrings.lean) proves the theorem and the gap proposition of the [written proof](PROOF.md), conditional on the version of the Fourier decay theorem described below. The formalization is therefore partial.
 
 ## The assumed theorem
 
-The hypothesis `ODSTheorem` is [Theorem 1.5 of Orponen, de Saxcé and Shmerkin](https://arxiv.org/pdf/2309.03068v2#page=2) on the Fourier decay of multiplicative convolutions. It is stated in the generality of the source: at least two factors, exponents in $`(0,1]`$ with sum larger than one, measures on $`[-1,1]`$ whose regularised energies at scale $`\delta`$ are at most $`\delta^{-\varepsilon}`$, and frequencies between $`\delta^{-1}`$ and $`2\delta^{-1}`$ in absolute value. The source fixes one smooth kernel for the regularisation without specifying it. The Lean statement asserts the theorem for some kernel $`P`$ satisfying `IsKernel`: smooth, nonnegative, even, nonincreasing on $`[0,\infty)`$, bounded below by a positive constant on $`[-1/2,1/2]`$, zero outside $`[-1,1]`$, and with integral one. The source writes the lower bound on $`[-1/2,1/2]`$ as 1. No smooth kernel that vanishes outside $`[-1,1]`$ and has integral one can satisfy this, so Lean allows any positive constant. Such kernels exist by `exists_isKernel`.
+The hypothesis `ODSTheorem` is a version of [Theorem 1.5 of Orponen, de Saxcé and Shmerkin](https://arxiv.org/pdf/2309.03068v2#page=2) on the Fourier decay of multiplicative convolutions. The quantifiers cover at least two factors, exponents in $`(0,1]`$ with sum larger than one, measures on $`[-1,1]`$ whose regularised energies at scale $`\delta`$ are at most $`\delta^{-\varepsilon}`$, and frequencies between $`\delta^{-1}`$ and $`2\delta^{-1}`$ in absolute value.
+
+The [notation on page 3](https://arxiv.org/pdf/2309.03068v2#page=3) fixes a normalized, radially decreasing kernel for the regularisation. The Lean statement asserts the theorem for some kernel $`P`$ satisfying `IsKernel`: smooth, nonnegative, even, nonincreasing on $`[0,\infty)`$, bounded below by a positive constant on $`[-1/2,1/2]`$, zero outside $`[-1,1]`$, and with integral one. The source writes the lower bound on $`[-1/2,1/2]`$ as 1. No smooth nonnegative kernel that vanishes outside $`[-1,1]`$ and has integral one can satisfy this, so Lean allows any positive constant. Such kernels exist by `exists_isKernel`.
 
 No other result is assumed.
 
@@ -24,7 +28,7 @@ theorem borel_spectrum (hODS : ODSTheorem) :
       ENNReal.ofReal '' Icc 0 1 ∪ {2, 3, 4}
 ```
 
-## Theorems without any hypothesis
+## Results that do not use `ODSTheorem`
 
 * `exists_subring_of_mem_spec`: every number in $`[0,1]`$ and each of 2, 3 and 4 is the dimension of a Borel matrix ring containing the identity. The rings are those of the written proof.
 * `borel_spectrum_above_two`: the dimensions above two of Borel subrings are exactly 3 and 4. The assumed theorem is needed only to exclude dimensions strictly between one and two, and for `gap_theorem`.
