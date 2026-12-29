@@ -11509,6 +11509,19 @@ modules=(
   Conjectures.AcyclicGenusUniversal.Ring
   Conjectures.AcyclicGenusUniversal.Sparse
   Conjectures.AcyclicGenusUniversal
+  Conjectures.TreeTreewidthGrids.Chains
+  Conjectures.TreeTreewidthGrids.DegreeSeven
+  Conjectures.TreeTreewidthGrids.Filling
+  Conjectures.TreeTreewidthGrids.FixedPoint
+  Conjectures.TreeTreewidthGrids.Gadget
+  Conjectures.TreeTreewidthGrids.Glue
+  Conjectures.TreeTreewidthGrids.Hitting
+  Conjectures.TreeTreewidthGrids.Induced
+  Conjectures.TreeTreewidthGrids.Overlap
+  Conjectures.TreeTreewidthGrids.Planes
+  Conjectures.TreeTreewidthGrids.Realization
+  Conjectures.TreeTreewidthGrids.Theorems
+  Conjectures.TreeTreewidthGrids
   Conjectures.PisotRajchmanNormality.Average
   Conjectures.PisotRajchmanNormality.Basic
   Conjectures.PisotRajchmanNormality.Bremont
