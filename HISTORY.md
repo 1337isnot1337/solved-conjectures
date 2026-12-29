@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Lean proof on automorphisms of free pro-p groups
+
+New Lean modules prove that [the automorphisms of determinant 1 of a free pro-p group do not form a perfect group](results/free-pro-p-perfect-automorphisms/FORMALIZATION.md), and determine the quotient of the commensurator by the subgroup that they generate. Free pro-p groups of finite rank are constructed as well.
+
 ## 29 December 2026 — Lean proof on blowups of graphs of pathwidth four
 
 New Lean modules prove that [every proper minor-closed class lies in blowups of graphs of pathwidth four](results/pathwidth-four-blowups/FORMALIZATION.md) with parts of the order of the square root of the number of vertices. Spreading weights, padded partitions and a weighted separator theorem for graphs without a fixed minor are proved as well.
