@@ -8,6 +8,8 @@ The subdivided edge creates a degree-two vertex in the base. A graph obtained by
 
 Two [Erdős 64](https://www.erdosproblems.com/64) drafts by Adam Henriksson on 3 November consider other restrictions. The [diameter argument](https://zenodo.org/records/23922245/files/diameter-three-v1.pdf#page=1) claims a 4- or 8-cycle for minimum degree at least three and diameter at most three. The [finite computation](https://zenodo.org/records/23924146/files/64-order104.pdf#page=1) reports a 4-, 8- or 16-cycle in every simple cubic bipartite graph through 104 vertices. Both drafts request review. The 95-vertex example here has vertices of degree two, so it is outside both statements.
 
+[Nicolás Iglesias García, 22 December](https://hexagonmath.org/pdf/2612.06513v1#page=1) rules out one type of 69-vertex counterexample by studying a 29-vertex configuration with three designated points. Removing an apex leaves a 34-vertex component attached by two vertices. Removing both attachment vertices from that component must leave a bridge cutting off a triangle. The paper does not rule out every graph of order 69.
+
 Run `python3 verify.py` and `python3 sharpness.py` with assertions enabled. The first checks every branch of the lattice certificate. The second builds the sharp example and checks its cycle lengths directly. The authors make no priority claim.
 
 The [stretched-rail corridor result](STRETCHED-RAIL-STRIP-CYCLES.md) is a separate written partial with exact-length witnesses, outside the formalized abelian-cover theorem.
