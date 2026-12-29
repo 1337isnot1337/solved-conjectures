@@ -609,6 +609,9 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 | Wang–Yang's conjecture | Complete | [Oscillation at every fixed index](https://github.com/1337isnot1337/solved-conjectures/blob/660f80b8aa75a573f1bc283cbe1c57db55e24dbc/integrations/mission-proofs/GOALS-20261227.md#L33) by Jaaaayden, submitted by @garyholm. Salazar’s work already implies the disproof of the author-manuscript Conjecture 1.10. |
 | Welton–Khudairi–Tuite lower general position product conjecture | Complete | [Unbounded gap with a complete factor](https://github.com/1337isnot1337/solved-conjectures/blob/660f80b8aa75a573f1bc283cbe1c57db55e24dbc/integrations/mission-proofs/GOALS.md#L71) by @N3thunt3r69. Zhang gave the first disproof using a different construction. |
 | López Pouso–Segura's conjectures | Complete | Given the [positive zeros](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/lopez-pouso-segura-bessel/README.md#external-lean-proofs-of-mission-statements), Lean proves all three signs, monotonicity assertions and limits. [@garyholm](https://prove2.me/submissions/d591bf0a-5ed6-45ec-9db7-0d8b43a472ad) adapted Jaaaayden’s proof for K to obtain the statement for C. |
+| Klee–Nugent’s conjecture on PS ear decompositions | Complete | [Scope](../results/ps-ear-purity/FORMALIZATION.md) |
+| Hou–Wang’s expanded trees with shared minimum-degree neighbors | Complete | [Scope](../results/hou-wang-shared-neighbors/FORMALIZATION.md) |
+| Klee’s question on disjoint convex tilings of normed spaces | Complete | [Scope](../results/disjoint-convex-tilings/FORMALIZATION.md) |
 
 The full verification receipts are collected in [Lean verification checkpoints, part 1](lean-checkpoints-1.md), [Lean verification checkpoints, part 2](lean-checkpoints-2.md).
 
