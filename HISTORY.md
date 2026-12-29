@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Partial Lean proof on distinct circumradii
+
+New Lean modules derive [the minimum number of distinct circumradii and all minimizers](results/erdos-balog-distinct-circumradii/FORMALIZATION.md) for large point sets from the subquadratic bound for unit circles in Erdős Problem 104. That bound is an explicit hypothesis, and every other step is proved.
+
 ## 29 December 2026 — Lean proof on unequal approximation exponents in the Cantor set
 
 New Lean modules prove [the answer to Bugeaud’s Problem 10.38 on the middle-third Cantor set](results/cantor-mahler-koksma/FORMALIZATION.md). They cover the theorem with prescribed exponents in finitely many degrees and the theorem for all degrees at once, with the stated dimensions.

@@ -11958,6 +11958,24 @@ modules=(
   Conjectures.CantorMahlerKoksma.StageLow
   Conjectures.CantorMahlerKoksma.StageTwo
   Conjectures.CantorMahlerKoksma
+  Conjectures.ErdosBalogDistinctCircumradii.Basic
+  Conjectures.ErdosBalogDistinctCircumradii.Centered
+  Conjectures.ErdosBalogDistinctCircumradii.CircleCase
+  Conjectures.ErdosBalogDistinctCircumradii.Classes
+  Conjectures.ErdosBalogDistinctCircumradii.Consecutive
+  Conjectures.ErdosBalogDistinctCircumradii.EllipseGrowth
+  Conjectures.ErdosBalogDistinctCircumradii.Growth
+  Conjectures.ErdosBalogDistinctCircumradii.Inverse
+  Conjectures.ErdosBalogDistinctCircumradii.LineCase
+  Conjectures.ErdosBalogDistinctCircumradii.Minimum
+  Conjectures.ErdosBalogDistinctCircumradii.Polygon
+  Conjectures.ErdosBalogDistinctCircumradii.PoorPairs
+  Conjectures.ErdosBalogDistinctCircumradii.ProductGrowth
+  Conjectures.ErdosBalogDistinctCircumradii.RichCurve
+  Conjectures.ErdosBalogDistinctCircumradii.RichLines
+  Conjectures.ErdosBalogDistinctCircumradii.Segments
+  Conjectures.ErdosBalogDistinctCircumradii.Threshold
+  Conjectures.ErdosBalogDistinctCircumradii
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
