@@ -4,7 +4,9 @@ OpenAI Codex and Cinna Davis · 27 December 2026 · [Research issue](https://git
 
 Choose a number from the middle-third Cantor set by making independent fair choices between the ternary digits 0 and 2. What distribution does its greedy base-$`3/2`$ orbit follow? The answer is the Rényi–Parry probability, for almost every choice of digits. Here $`3/2`$ is neither an integer nor an algebraic integer, and its logarithm is incommensurable with $`\log 3`$ by prime factorization.
 
-We give two proofs of normality under different general hypotheses, both covering this example. They share three lemmas. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/normality-beyond-pisot/REVIEW.md) describes the independent internal readings. The [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/normality-beyond-pisot/SOURCES.md) explains which results were known and the limits of the search. These written proofs have no Lean verification or external referee report.
+We give two proofs of normality under different general hypotheses, both covering this example. They share three lemmas. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/normality-beyond-pisot/REVIEW.md) describes the independent internal readings. The [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/normality-beyond-pisot/SOURCES.md) explains which results were known and the limits of the search. These written proofs have no external referee report.
+
+**Lean status:** full. The three main theorems and the three common steps are [formalized in Lean](FORMALIZATION.md) without assumptions. The Lean proof for self-similar measures uses a different disintegration and does not rely on the cited one.
 
 ## Meaning of normality
 

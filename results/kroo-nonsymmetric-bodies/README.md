@@ -14,7 +14,7 @@ If the body is symmetric about the origin, this fits the symmetry of the polynom
 
 ## Idea
 
-On the boundary of the ball, $`|x|^2-2a\cdot x`$ is a nonzero constant. So 1 is the sum of a linear form and a quadratic form there. Multiplying by this identity again and again writes 1, and then every polynomial, as a sum of two homogeneous polynomials of consecutive degrees.
+On a unit sphere that misses the origin, $`|x|^2-2a\cdot x`$ is a nonzero constant. So 1 is the sum of a linear form and a quadratic form there. Multiplying by this identity again and again writes 1, and then every polynomial, as a sum of two homogeneous polynomials of consecutive degrees.
 
 For the other two statements, compare the values at $`x`$ and at the boundary point in direction $`-x`$. Where $`-v`$ lies outside the body, the quotient of the two polynomials must approximate the gauge function of the body with an exponentially small error. At a corner this is impossible, and in general it forces smoothness.
 

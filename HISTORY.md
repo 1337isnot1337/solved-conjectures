@@ -4,6 +4,10 @@
 
 New Lean modules prove [the lower bound in the formula for the irrationality exponent of a lacunary binary sum](results/bugeaud-lacunary-irrationality/FORMALIZATION.md), together with irrationality and several lemmas. The upper bound, which rests on the Subspace Theorem, is not formalized.
 
+## 29 December 2026 — Partial Lean proof on continued fraction patterns in integer multiples
+
+New Lean modules prove that [every finite pattern recurs in the continued fraction of some multiple of a badly approximable number](results/continued-fraction-patterns-multiples/FORMALIZATION.md), assuming a theorem of Einsiedler, Fishman and Shapira. The uniform version is proved assuming a theorem of Einsiedler and Lindenstrauss.
+
 ## 29 December 2026 — Partial Lean proof of the Stanley–Iarrobino property in codimension four
 
 New Lean modules prove that [every SI-sequence beginning with 1, 4 is a Gorenstein Hilbert function in characteristic zero](results/gorenstein-four-si/FORMALIZATION.md). They prove the converse assuming the two-section theorem of Torregrosa Jiménez.
@@ -25,6 +29,10 @@ Prove2Me verified [eleven more goals](https://github.com/1337isnot1337/solved-co
 ## 29 December 2026 — Scope of unranked Lean proofs
 
 The [formalization guide](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/formalization.md) now counts both sides of the delay-period classification, fixed-index oscillation for the Xi coefficients and the lower general position product gap. It also records partial proofs for convex subsets, ordinal graphs and disjoint-type guessing. All six entries keep their earlier-work credits and remain unranked.
+
+## 29 December 2026 — Lean proof on pointwise normality in arbitrary real bases
+
+New Lean modules prove that [greedy orbits in any fixed real base greater than one are normal at almost every point](results/normality-beyond-pisot/FORMALIZATION.md) for ergodic measures of positive entropy in an independent base, for measures with a suitable scenery distribution, and for self-similar measures with an incommensurable contraction.
 
 ## 29 December 2026 — Lean proof on Hou–Wang’s even linear stars and expanded trees
 

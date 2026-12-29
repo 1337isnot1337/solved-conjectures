@@ -11,7 +11,7 @@ The [definitions module](../../lean/Conjectures/CantorMahlerKoksma/Defs.lean) co
 * `height P` is the largest absolute coefficient of an integer polynomial. `intMinpoly α` is the primitive integer multiple of the rational minimal polynomial of a real number, and `algHeight α` is its height.
 * `wExp n ξ` and `wStar n ξ` are $`w_n(\xi)`$ and $`w_n^*(\xi)`$. They are suprema in the extended reals of the real exponents for which infinitely many integer polynomials, or real algebraic numbers, of degree at most $`n`$ satisfy the inequalities of the text.
 * `eExp n ξ` and `eStar n ξ` are $`e_n(\xi)`$ and $`e_n^*(\xi)`$, with primitive irreducible polynomials and algebraic numbers of degree exactly $`n`$.
-* `digitSet b A` is the set $`K`$ of sums $`\sum_{i\ge1}a_ib^{-i}`$ with digits in $`\mathcal A`$. `DigitCondition b A c` is condition (1) of the finite-degree text.
+* `digitSet b A` is the set $`K`$ of sums $`\sum_{i\ge1}a_ib^{-i}`$ with digits in $`\mathcal A`$. Both general theorems assume `DigitCondition b A c`, condition (1) of the finite-degree text.
 * `packingDim` is the packing dimension of a set of real numbers. It comes from the packing premeasure, with disjoint closed balls centred in the set, and from countable covers. The Hausdorff dimension is Mathlib's `dimH`.
 
 ## Finitely many degrees

@@ -50,7 +50,7 @@ These theorems take the needed moment bounds as hypotheses; nothing derives thos
 \log|W-1|\gt -C_1(1+\log B)(1+\log\max(A,F))
 ```
 
-for $`W=(A/F)p^uq^{-v}\ne1`$ and $`u,v\le B`$, as used in DIGITS §2.
+for $`W=(A/F)p^uq^{-v}\ne1`$ and $`1,u,v\le B`$, as used in DIGITS §2.
 
 ## Not covered
 
