@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Lean proof on orders of random conjugacy classes
+
+New Lean modules prove [the limit law asked for by Erdős and Turán](results/erdos-turan-conjugacy-class-orders/FORMALIZATION.md) for the first prime power that does not divide the order of a random conjugacy class, with both total variation theorems. The prime number theorem with a remainder term is proved as well.
+
 ## 29 December 2026 — Partial Lean proof on nonnegative numerators
 
 New Lean modules prove [cases of the conjecture of Banerjee, Bringmann and Keith on nonnegative numerators](results/bbk-nonnegative-numerators/FORMALIZATION.md): all pairs with n at most 15 or k at most 17, and the pairs in which one parameter is large compared with the other. The general statement is derived from a finite computation and the estimates of an earlier written proof, which are not proved in Lean.
