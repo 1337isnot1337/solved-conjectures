@@ -11829,6 +11829,33 @@ modules=(
   Conjectures.EffectiveSelfSimilarNormality.Walk
   Conjectures.EffectiveSelfSimilarNormality.WalkScale
   Conjectures.EffectiveSelfSimilarNormality
+  Conjectures.ZakGraphPacking.Average
+  Conjectures.ZakGraphPacking.Basic
+  Conjectures.ZakGraphPacking.Exchange
+  Conjectures.ZakGraphPacking.Extend
+  Conjectures.ZakGraphPacking.Extension
+  Conjectures.ZakGraphPacking.Limit
+  Conjectures.ZakGraphPacking.Mixed
+  Conjectures.ZakGraphPacking.Near
+  Conjectures.ZakGraphPacking.NearTools
+  Conjectures.ZakGraphPacking.Prescribe
+  Conjectures.ZakGraphPacking.Round
+  Conjectures.ZakGraphPacking.Size
+  Conjectures.ZakGraphPacking.SizeMain
+  Conjectures.ZakGraphPacking.SizeShape
+  Conjectures.ZakGraphPacking.SquareBoth
+  Conjectures.ZakGraphPacking.SquareDense
+  Conjectures.ZakGraphPacking.SquareLow
+  Conjectures.ZakGraphPacking.SquareMain
+  Conjectures.ZakGraphPacking.SquareSparse
+  Conjectures.ZakGraphPacking.SquareTools
+  Conjectures.ZakGraphPacking.Turan
+  Conjectures.ZakGraphPacking
+  Conjectures.QuadraticApnMaskBound.Degree
+  Conjectures.QuadraticApnMaskBound.Kernel
+  Conjectures.QuadraticApnMaskBound.Masks
+  Conjectures.QuadraticApnMaskBound.Pfaffian
+  Conjectures.QuadraticApnMaskBound
   Conjectures.CameronBiplaneExtremal.Basic
   Conjectures.CameronBiplaneExtremal.Bounds
   Conjectures.CameronBiplaneExtremal.Construction

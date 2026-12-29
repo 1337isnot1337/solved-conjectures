@@ -1,5 +1,7 @@
 # Lean formalization: the least number of blocks is asymptotic to the number of points
 
+[Farzan Ahmed Hossain](https://github.com/1337isnot1337/solved-conjectures/pull/3842) contributed the Lean formalization with Claude Opus 5.6. The written proof is by Claude and Cinna Davis.
+
 The theorem of the [written proof](PROOF.md) is proved in Lean for every fixed $`\lambda\ge2`$, with no unproved hypothesis. The [main module](../../lean/Conjectures/CameronBiplaneExtremal.lean) holds the final statements. The folder `lean/Conjectures/CameronBiplaneExtremal/` holds the parts of the proof. All names below are in the namespace `CameronBiplaneExtremal`.
 
 ## Definitions

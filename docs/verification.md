@@ -709,6 +709,8 @@ python3 build.py 5 2 2 60 1 system.txt 290
 python3 check.py system.txt
 ```
 
+The Lean module [`CameronBiplaneExtremal.lean`](../lean/Conjectures/CameronBiplaneExtremal.lean) proves the asymptotic value for every fixed $`\lambda\ge2`$, with distinct blocks and with repeated blocks, and Cameron’s lower bound for systems that exist on at least two points. For distinct blocks it characterizes equality via symmetric designs. The exact value for every order remains open. No published theorem is assumed. The primes in short intervals of a residue class are obtained by a Wiener–Ikehara argument. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/cameron-biplane-extremal/FORMALIZATION.md).
+
 ## Bugeaud’s irrationality exponent problem for lacunary binary sums
 
 The [general proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-lacunary-irrationality/PROOF.md) uses the rational Subspace Theorem to recover a Laurent quotient for exceptional rational approximations. The [examples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-lacunary-irrationality/EXAMPLES.md) use Hankel determinants to show how bounded perturbations can change the exponent. The [uniform estimate](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-lacunary-irrationality/BOUND.md) controls the size of the finite test at a prescribed accuracy after capping the exponent. The [recurrence theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-lacunary-irrationality/RECURRENCE.md) treats cancellation on both sides of a moving cutoff and reduces the remaining optimization to algebraic data. See the [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-lacunary-irrationality/REVIEW.md) and [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-lacunary-irrationality/SOURCES.md) for the internal checks and the scope of earlier results. These are written arguments with no numerical dependency or Lean verification.
@@ -935,7 +937,9 @@ The [Lean module](https://github.com/1337isnot1337/solved-conjectures/blob/main/
 
 ## Extremal pairs in graph packing
 
-The [Żak theorems](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-graph-packing/README.md) use no computation. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-graph-packing/REVIEW.md) records checks of the two degree regimes, the exceptional families and the independent-set argument for square deficits.
+The [Żak theorems](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-graph-packing/README.md) have a written proof that uses no numerical computation. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-graph-packing/REVIEW.md) records checks of the two degree regimes, the exceptional families and the independent-set argument for square deficits.
+
+The Lean module [`ZakGraphPacking.lean`](../lean/Conjectures/ZakGraphPacking.lean) proves the mixed theorem, the size theorem, the square theorem and the self-packing theorem for all sufficiently large orders, with the corresponding exceptional cases. The threshold in the square theorem can depend on the fixed positive gap in the edge bound. No published theorem is assumed, and no numerical threshold is given. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/zak-graph-packing/FORMALIZATION.md).
 
 The [two counterexamples and classification for clique unions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-self-embedding/README.md) use no computation. The [subcubic and small-order classification](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-self-embedding/SUBCUBIC.md) uses [a C++20 checker](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-self-embedding/check.cpp). From the repository root, run
 
@@ -1717,6 +1721,8 @@ Run `python3 results/keszegh-palvolgyi-property-s/check.py` to test all 512 majo
 ## Non-bent components of quadratic APN maps
 
 Run `python3 -I -B results/quadratic-apn-mask-bound/check.py` from the repository root. The [checker](../results/quadratic-apn-mask-bound/check.py) uses the Python standard library. It checks rank compression in dimension four, 8,000 projection triples and the APN, radical and indicator identities for three Gold maps. The asymptotic theorem depends on the [written proof](../results/quadratic-apn-mask-bound/PROOF.md) and [matrix lemma](../results/quadratic-apn-mask-bound/MATRICES.md). See the [scope and audit](../results/quadratic-apn-mask-bound/REVIEW.md).
+
+The Lean module [`QuadraticApnMaskBound.lean`](../lean/Conjectures/QuadraticApnMaskBound.lean) proves the preliminary facts of Section 1 except the reduction to a sequence, equation (1) of the matrix argument and the bound $`\lvert N_F\rvert\ge2^m-1`$. The package check in `scripts/verify_lean.sh` covers these proofs. The main theorem is stated as a proposition and remains unproved in Lean. See the [formalization scope](../results/quadratic-apn-mask-bound/FORMALIZATION.md).
 
 ## Davies–Jenssen–Perkins–Roberts independence ratio
 
@@ -6052,10 +6058,6 @@ The Lean module [`ErdosTuranConjugacyClassOrders.lean`](../lean/Conjectures/Erdo
 ## Algom’s problem on the rate of equidistribution for self-similar measures
 
 The Lean module [`EffectiveSelfSimilarNormality.lean`](../lean/Conjectures/EffectiveSelfSimilarNormality.lean) proves the discrepancy rate, its joint and power-saving versions, the bounds for continuous functions and functions of bounded variation, and the absence of a rate common to all continuous functions. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/effective-self-similar-normality/FORMALIZATION.md).
-
-## Cameron’s extremal problem related to biplanes
-
-The Lean module [`CameronBiplaneExtremal.lean`](../lean/Conjectures/CameronBiplaneExtremal.lean) proves the asymptotic value for every fixed $`\lambda\ge2`$, with distinct blocks and with repeated blocks, and Cameron’s lower bound with its equality case. No published theorem is assumed. The primes in short intervals of a residue class are obtained by a Wiener–Ikehara argument. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/cameron-biplane-extremal/FORMALIZATION.md).
 
 ## The separable derangement limit
 
