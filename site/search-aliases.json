@@ -15,7 +15,7 @@
   "finch-continuous-maximum": ["math/9912036"],
   "cho-rainbow-rectangles": ["1412.3066"],
   "yang-kappa-depth": ["10.1360/N012014-00121", "Shi Chun Yang", "Conjecture 5.1", "kappa 22", "kappa_22", "sum-free sequence", "reciprocal sum", "non-enlargeable sequence"],
-  "komornik-upper-gaps": ["1103.4508"],
+  "komornik-upper-gaps": ["1103.4508", "Marlon Moenius", "10.5281/zenodo.25256395", "10.5281/zenodo.25312807", "Salem numbers"],
   "group-not-sim-well-founded": ["Colin D. Reid", "Colin Reid", "Question 1.14", "A class of well-founded totally disconnected locally compact groups", "[Sim]-well-founded", "property (S)", "topologically simple", "totally disconnected locally compact second countable group", "t.d.l.c.s.c.", "2108.02952"],
   "rubel-light-open-criterion": ["Lee Rubel", "L. A. Rubel", "Simion Stoilow", "Alberto Enciso", "Daniel Peralta-Salas", "Walter Hayman", "Eleanor Lingham", "Hayman's list", "Problem 3.20", "Research Problems in Function Theory", "harmonic functions", "light open mapping", "homeomorphism", "level sets", "topological equivalence", "1809.07200"],
   "tree-partitions-pathwidth": ["David Wood", "Tree-partitions of graphs with given pathwidth", "tree-partition", "tree-partition-width", "pathwidth", "maximum degree", "path-decomposition", "Ding Oporowski", "quotient tree", "2605.27780"],
