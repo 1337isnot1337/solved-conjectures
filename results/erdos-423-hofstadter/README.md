@@ -12,6 +12,8 @@ Start with $`1,2`$. Take the least integer exceeding the previous term that is a
 
 ## Partial results
 
+[Quanyu Tang’s article in the *Journal of Integer Sequences* 29 (2026), 26.6.1](https://cs.uwaterloo.ca/journals/JIS/VOL29/Tang/tang14.html) proves that infinitely many positive integers are omitted. This is compatible with the omitted set having density zero. The estimates below concern the growth rate and the number of omissions.
+
 The [omission proof](omissions.md) gives $`a_n-n\gg \log n/\log\log n`$. It applies to any increasing sequence of positive integers in which every sufficiently large term is the sum of at least two consecutive earlier terms. Its key inputs are a family of test numbers with a unique ordinary representation and a count of representations crossing a prescribed block of missing integers. This answers [Quanyu Tang’s question](https://www.erdosproblems.com/forum/thread/423#post-3250) about a positive power of the logarithm.
 
 The [growth proof](growth.md) gives, for each $`\epsilon>0`$,

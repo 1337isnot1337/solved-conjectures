@@ -4,6 +4,8 @@ Research log for [issue #44](https://github.com/1337isnot1337/solved-conjectures
 
 **Update, 29 December 2026.** Jungang Chen reports the strict multiplicative inequality for [loopless bridgeless multigraphs of minimum degree at least three](https://arxiv.org/abs/2612.32558) and the weak inequality for [all bridgeless simple graphs and full two-subdivisions](https://arxiv.org/abs/2612.39953). The two preprints appeared on 19 and 23 December. The first covers the cubic case. The second covers simple graphs even with vertices of degree two. Neither theorem by itself covers all loopless bridgeless multigraphs. The [12 December project note](https://github.com/1337isnot1337/solved-conjectures/tree/344d4fde2e3139da7490c462f0a15de68bcc0d7b/research/merino-welsh-cubic) gives a quantitative estimate under additional assumptions.
 
+[Scott Schubr’s 3 December preprint](https://doi.org/10.5281/zenodo.24802712) gives an explicit lower bound for the multiplicative ratio when each edge of a loopless bridgeless core is replaced by a path of length at least four. A second bound allows both series and parallel replacements with restrictions on the lengths and bundle sizes.
+
 ## Statement and literature
 
 For every connected loopless and bridgeless multigraph, the number of

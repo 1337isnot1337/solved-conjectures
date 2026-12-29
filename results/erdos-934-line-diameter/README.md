@@ -6,6 +6,8 @@ Let $`m_t(d)`$ be the largest number of edges of a finite simple graph of maximu
 
 **Lean status:** partial. [`Erdos934LimitSup.lean`](../../lean/Conjectures/Erdos934LimitSup.lean) proves the [limit theorem](LIMIT.md) for $`m_t`$ and $`M_t`$ with only the standard axioms. It assumes the cited degree–diameter construction of Cames van Batenburg and Korsky for diameter $`t-1`$; the case $`t=2`$ is unconditional. The saving bound and the distance-regular results are not formalized. See the [formalization scope](FORMALIZATION.md).
 
+[Yi Yu](https://zenodo.org/records/24905395/files/paper.pdf#page=1) gives exact values for every degree and distance when the graph is a cactus, so each block is an edge or a cycle. The limit below allows all finite simple graphs.
+
 ## Results
 
 For fixed $`t=k+1\ge2`$, both $`f=m_t`$ and $`f=M_t`$ satisfy

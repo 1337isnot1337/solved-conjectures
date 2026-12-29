@@ -1,5 +1,7 @@
 # Magic-positive parameter directions for parking polytopes
 
+**Subsequent results, checked 29 December 2026.** [Edwin Chan](https://aixiv.online/abs/2611.03093) and [Scott Schubr](https://zenodo.org/records/25136128/files/Parking_Function_Polytopes_Magic_Positivity_ed3.pdf#page=1) report counterexamples to Conjecture 8.1 in dimension 14. Both first versions date to 26 November. Schubr’s third edition also proves magic positivity in dimensions 3 through 13. A negative magic coefficient alone does not decide whether the Ehrhart numerator has only real zeros.
+
 For each $n\ge3$ there are $\epsilon_n>0$ and $M_n<\infty$ with the following property. Put $a_1=b_1-1$, $a_i=b_i$ for $2\le i\le n$, and $S=\sum_i a_i$. If $S\ge M_n$ and, for **some** $`k\in\{2,\ldots,n\}`$,
 ```math
 \sum_{i\notin\{1,k\}}a_i\le\epsilon_n S,
