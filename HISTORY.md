@@ -46,7 +46,7 @@ New Lean modules prove [the answers to Question 5.7 of Hindman and Strauss](resu
 
 ## 28 December 2026 — Lean proof on paths that end at a non-peak point
 
-New Lean modules answer [Øksendal’s question](results/non-peak-points-finite-paths/FORMALIZATION.md). Every non-peak point of a compact plane set is the end of a simple arc of finite length in the set.
+Farzan Ahmed Hossain and Claude Opus 5.6 formalized the answer to [Øksendal’s question](results/non-peak-points-finite-paths/FORMALIZATION.md). Every non-peak point of a compact plane set is the end of a simple arc of finite length in the set.
 
 ## 28 December 2026 — Lean proof on codegree and rigidity
 
@@ -58,7 +58,7 @@ New Lean modules prove [that many common neighbours make a graph rigid](results/
 
 ## 28 December 2026 — Lean proof on Duren’s Tauberian estimate
 
-New Lean modules prove [a power rate for the coefficients of univalent functions](results/duren-tauberian-coefficients/FORMALIZATION.md) under Duren’s condition, and that the exponent is best possible. This answers Problem 6.31 of Hayman and Lingham.
+Farzan Ahmed Hossain and Claude Opus 5.6 formalized [a power rate for the coefficients of univalent functions](results/duren-tauberian-coefficients/FORMALIZATION.md) under Duren’s condition and proved in Lean that the exponent is best possible. This answers Problem 6.31 of Hayman and Lingham.
 
 ## 28 December 2026 — Partial Lean proof on generic initial ideals of submaximal minors
 
