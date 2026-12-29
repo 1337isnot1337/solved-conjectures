@@ -4,7 +4,7 @@ This note records what one research session found while screening numbered Erdő
 
 ## 1. Settled problems still listed as open
 
-The status database (`teorth/erdosproblems`, `data/problems.yaml`) and the formal-conjectures docstrings lag behind work published in September–November 2026. Before investing in a problem, check:
+At the 28 November check the status database (`teorth/erdosproblems`, `data/problems.yaml`) and the formal-conjectures docstrings lagged behind work published in September–November 2026. Before investing in a problem, check:
 
 - **OpenAI's September 2026 preprints** at [openai/math](https://github.com/openai/math/tree/main/preprints). I read the abstract of each one below.
 
@@ -49,11 +49,13 @@ In particular, every prime $`p\in(n/2,n]`$ has $`\delta_p\ne0`$ and $`L_n\equiv\
 - [`erdos317_condition.py`](erdos317_condition.py) checks every $`5\le n\le4000`$: one of the two largest primes up to $`n`$ always violates $`L_n/p\equiv\pm1`$. So the strict inequality holds for all $`5\le n\le4000`$.
 - [`erdos317_bruteforce.py`](erdos317_bruteforce.py) checks the converse by meet-in-the-middle for $`n\le18`$. The value $`\pm1/L_n`$ is attained exactly for $`n\le4`$ (for example $`\tfrac12-\tfrac13-\tfrac14=-\tfrac1{12}`$). For $`5\le n\le18`$ the necessary condition already fails.
 
-**What remains.** The full question needs a prime $`p\in(\sqrt n,n]`$ that violates the condition for every large $`n`$. Heuristically, the residues $`L_n/p\bmod p`$ behave like independent uniform residues. Then the expected number of $`n`$ for which all primes in $`(n/2,n]`$ satisfy the condition is $`\sum_n\prod_{n/2<p\le n}(2/p)<\infty`$. A proof would need control of $`\mathrm{lcm}(1,\ldots,p-1)\bmod p`$ over many primes. No such tool is known to me, so this stays a reduction.
+**Later tests and bounds.** [Tyler Wildberger](https://hexagonmath.org/pdf/2612.05798v1#page=1) reports excluding equality for $`5\le n\le175000`$ using prime powers $`p^a\in(n/2,n]`$. Only the term with denominator $`p^a`$ can survive reduction modulo $`p`$ after multiplication by $`L_n`$, so equality forces $`L_n/p^a\equiv\pm1\pmod p`$. [Ao Yuan’s 26 December release](https://github.com/AOZHIER/erdos-317-part2/blob/fd82205188e9b730cf0a859a7e6ee7854bc38449/README.md#L15-L22) reports an exact check through $`200000`$ and a bound on the number of distinct values of $`L_n`$ at exceptions up to $`X`$ of $`\log X/\log(6/5)+O(1)`$.
+
+**What remains.** One sufficient route to the full result would be to find a prime $`p\in(\sqrt n,n]`$ that violates the condition for every large $`n`$. Heuristically, the residues $`L_n/p\bmod p`$ behave like independent uniform residues. Then the expected number of $`n`$ for which all primes in $`(n/2,n]`$ satisfy the condition is $`\sum_n\prod_{n/2<p\le n}(2/p)<\infty`$. A proof would need control of $`\mathrm{lcm}(1,\ldots,p-1)\bmod p`$ over many primes. No such tool is known to me, so this stays a reduction.
 
 ## 3. Erdős #1035: minimum degree $`2^{n-1}+\lceil\sqrt n\rceil-3`$ does not force $`Q_n`$
 
-#1035 is reserved in [issue 1151](https://github.com/1337isnot1337/solved-conjectures/issues/1151). I posted this observation there, and it is recorded here only for completeness.
+This was an observation from the November reservation in [issue 1151](https://github.com/1337isnot1337/solved-conjectures/issues/1151), which closed on 12 December. The example here has minimum degree near half the order. The [later theorem and attribution](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-1035-spanning-hypercube/README.md) concern minimum degree greater than $`(1-c)2^n`$ for some fixed $`c>0`$.
 
 **Proposition 2.** For every $`n\ge2`$ there is a graph on $`N=2^n`$ vertices with minimum degree at least $`N/2+\lceil\sqrt n\rceil-3`$ that contains no copy of $`Q_n`$.
 

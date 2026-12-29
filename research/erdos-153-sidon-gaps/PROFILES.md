@@ -2,6 +2,15 @@
 
 [Problem 2 in Erdős–Sárközy–Sós, *On Sum Sets of Sidon Sets, I* (1994), p. 345](https://real.mtak.hu/110604/1/1-s2.0-S0022314X84710407-main.pdf#page=17), now [Erdős Problem 153](https://erdosproblems.ai/wiki/problems/additive_bases/E0153), asks whether the mean squared consecutive gap in the sumset of any finite Sidon family tends to infinity as its cardinality grows. Here Sidon means that the unordered sums including the diagonal are distinct. The full question remains open. The original paper proves a logarithmic lower bound for the *largest* gap; the record tracks a withdrawn full argument and two partial proofs for asymptotically minimum diameter. The obstruction below applies also at a nonminimal fixed diameter ratio, but is conditional on a limiting endpoint profile. No exact antecedent for the reciprocal-convolution bound or the endpoint criteria was found.
 
+**Comparison with later bounds.** [Shlok Bendkule’s 11 December preprint, Theorems 3.5 and 3.6](https://aixiv.online/pdf/2612.03871#page=8) reports a lower limit of at least $`78553515076/2804263935>28`$ and an explicit estimate near diameter $`n^2`$. In the notation of the profile argument, for $`n\ge100`$ the latter reads
+
+```math
+Q(A)\ge8\log\frac{1}{(\kappa-1)_++6n^{-1/2}}-45,
+\qquad \kappa=\frac{\operatorname{diam}(A)}{n^2}.
+```
+
+The [14 December three-shift argument](https://github.com/techno-optimist/erdos-frontier-atlas/blob/362293db4abfcb2fae1de5ec56234acab7062928/experiments/codex-153-sidon-20261214/triangle.md) gives the larger unrestricted lower limit $`30.062`$. Both improve the constant 20 below. The question of divergence over all Sidon sets is separate. The near-extremal estimate above gives a finite form of the leading term in (5) below. We did not rerun the numerical checks.
+
 ## The profile theorem
 
 Let $A_j$ be finite Sidon sets with $n_j=|A_j|\to\infty$. Translate each minimum to zero, put $D_j=\max A_j$, and write
