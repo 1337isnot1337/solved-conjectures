@@ -10,6 +10,8 @@ The values below 1/6 are exactly (P−1)/(6P) for P ≥ 7 congruent to ±1 modul
 
 **Related classification.** [Yi, Gill, Kim and Bu, Theorem 14.11](https://arxiv.org/pdf/2610.40694v2#page=71) also classify the primitive six-speed sets with loneliness below $`1/6`$. Their six-speed result appears in [version 2, 1 December](https://arxiv.org/abs/2610.40694v2). The [28 October version](https://arxiv.org/abs/2610.40694v1) treated four speeds and supplied tools used here. This project [recorded the six-speed proof](https://github.com/1337isnot1337/solved-conjectures/blob/05665892dd0da6a84c86e181fe4da18a5a01a741/six-speed-spectrum/PROOF.md) on 19 November UTC.
 
+**Another computation.** [Rolling Bear’s 22 November draft](https://zenodo.org/records/24432050/files/MAIN_PROOF.pdf#page=1) addresses odd reduced denominators. [Version 2.0](https://zenodo.org/records/24686355/files/PRIMITIVE_SIX_SPEED_SPECTRA.pdf#page=1) and [version 2.1](https://zenodo.org/records/24688489/files/PRIMITIVE_SIX_SPEED_SPECTRA_V2_1.pdf#page=1), both dated 30 November, give the full nine-exception statement in Theorem 1. Table 1 of version 2.1 agrees with the nine tuples and values in [our proof](PROOF.md). The paper also determines the largest speed at each reduced denominator. We compared the statements and tables without rerunning its certificates.
+
 ## Proof and sources
 
 Read [the proof](PROOF.md) for the original problem, assumptions, argument, and cited sources.

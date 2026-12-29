@@ -8,6 +8,10 @@
 
 [Alejandro Alvarez’s 13 December registration](https://data.palomar-registry.org/entries/PALOMAR-2026-12-13-000014-v1.json) concerns replacements at a fixed size. His [Lean classification](https://github.com/Gusanidas/lonely-runner-classification/blob/05bdb432f9f07084948ce632e833b5ee309d1049/Reduction/Bridge.lean#L177-L183) characterizes tightness by the Goddyn–Wong condition after $`r`$ replacements in $`\{1,\ldots,N-1\}`$ with $`256r\le N`$. The two insertions here increase the size.
 
+Alvarez’s [version 2 candidate](https://github.com/Gusanidas/lonely-runner-classification/blob/b77cb0f06523976f3d42c71545c3163dce3c2b1d/README.md#L3-L15) allows $`29r\le N`$ at fixed size. The [exported Lean theorem](https://github.com/Gusanidas/lonely-runner-classification/blob/b77cb0f06523976f3d42c71545c3163dce3c2b1d/Solution.lean#L8-L13) has this larger range. We read the declaration and did not rebuild it.
+
+[Luca Pezzullo](https://hexagonmath.org/pdf/2612.11205v1#page=1) treats $r$ replacements in the dilated progression $`D\{1,\ldots,N-1\}`$ for $`700r\le N`$. The two-insertion theorem here allows an accelerated initial set, gives a prescribed interval in the undilated case and includes small sizes.
+
 Run `python3 two_additions.py`. The verifier exhausts the finite cases left by the analytic bound using rational endpoints. It also checks the three-speed obstruction. No priority is claimed.
 
 ## Lean verification
