@@ -1,5 +1,7 @@
 # An effective rate for the exact-degree Borcea asymptotic
 
+**Source update, 29 December 2026.** [Ximing Wang’s preprint](https://zenodo.org/records/25126306/files/borcea-p1-asymptotic-mean-deviation.pdf#page=1), dated 8 December and [deposited 12 December](https://doi.org/10.5281/zenodo.25126306), reports the sharp constant one for $p=1$ at every root in every degree $`n\ge10^{3500}`$. For exact degrees in that range this would give equality, stronger than convergence with an error term. We compared the statement with this November note. We have not reviewed Wang’s proof.
+
 With $`C_{p,n}`$ denoting the optimal ratio for polynomials of **exact** degree $`n`$, as in [the qualitative result](ASYMPTOTIC-SHARP.md), we obtain
 ```math
  1\le C_{p,n}\le C_{1,n}

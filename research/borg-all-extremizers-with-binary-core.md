@@ -1,5 +1,7 @@
 # Classification of all extremizers in the signed-set theorem
 
+**Source update, 29 December 2026.** [Earlier proofs of the common-alphabet criterion](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/borg-signed-set-strictness/AUDIT.md) include the binary exception. This supplement lets the alphabet size depend on the coordinate. We make no priority claim for that extension.
+
 14 December 2026. Follow-up to [Borg’s strictness proof](https://github.com/1337isnot1337/solved-conjectures/blob/609a192dd94600b6c16c194ade3c6030e5f33e1c/research/borg-signed-sets-strictness.md) and [the heterogeneous alphabet theorem](https://github.com/1337isnot1337/solved-conjectures/blob/c9dba99d6e6a14c1cae4aa2e83824756dbaa8bd7/research/borg-heterogeneous-sign-alphabets.md). Direct written self-audit, no independent review, computation, or priority claim.
 
 The setup and star weights are those of the heterogeneous theorem, with finite alphabets of size q_i≥2 and each base support nonempty. All maximum signed families are of one of two forms:

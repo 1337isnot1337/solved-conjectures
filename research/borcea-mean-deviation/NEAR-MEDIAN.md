@@ -1,5 +1,7 @@
 # Borcea's mean-deviation conjecture near a geometric median
 
+**Source update, 29 December 2026.** [Ximing Wang’s preprint](https://zenodo.org/records/25126306/files/borcea-p1-asymptotic-mean-deviation.pdf#page=1), dated 8 December and [deposited 12 December](https://doi.org/10.5281/zenodo.25126306), reports the sharp constant one for $p=1$ at every root in every degree $`n\ge10^{3500}`$. The condition below also applies in smaller degrees, for roots close enough to a median. We compared the statement with this November note. We have not reviewed Wang’s proof.
+
 **Status:** a sharp-constant result for a restricted, degree-dependent regime, not a resolution of the full conjecture. The result is invariant under translations and rescalings, holds without restrictions on multiplicities or angles, and improves the elementary product test's near-median scale from $`(\log n)/n`$ to $`\sqrt{(\log n)/n}`$.
 
 Let $`P`$ have degree $`n\ge3`$ and roots $`z_i`$ counted with multiplicity. Write

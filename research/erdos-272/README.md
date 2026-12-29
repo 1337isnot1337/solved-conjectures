@@ -1,5 +1,12 @@
 # Erdős 272 and arithmetic progression intersections
 
+**Source update, 29 December 2026.** Two preprints dated 14 December claim the exact maximum $`\binom{N}{2}+\lceil N/4\rceil`$ for every positive integer $N$. Both concern pairwise intersections of **distinct** members. The [problem record on 23 December](https://github.com/plasma-ai/erdos/blob/14395a4a7365b2a9884b34bd8436f879cf6b9974/wiki/problems/additive_combinatorics/E0272/_index.md) lists both as claims.
+
+* [Samyak Jain, Theorem 1.1](https://github.com/samyakj5/erdos-272/blob/3ec1f327f5d213daad737881db9a4abe540c8909/README.md#L5-L23). The reported Lean endpoint check covers $`1\le N\le20`$ and $`N\ge300`$. The split check for $`22\le N\le299`$ covers preliminary bounds and case selection. The middle range, including $N=21$, still needs review of the written argument and computations.
+* [Devin O’Keefe, Theorem 1.1](https://zenodo.org/records/25211062/files/Erdos272-v1.pdf#page=1). The floor form coincides with Yang’s formula below. [Page 2](https://zenodo.org/records/25211062/files/Erdos272-v1.pdf#page=2) cites the two-point result here and Jain’s manuscript. The [22 December assessment](https://github.com/plasma-ai/erdos/blob/14395a4a7365b2a9884b34bd8436f879cf6b9974/wiki/problems/additive_combinatorics/E0272/claims/evidence/verify/whole_claim/grade.md) evaluates a conditional implication and explicitly leaves numerical premises open.
+
+We compared the statements without rerunning the [Jain](https://github.com/samyakj5/erdos-272/releases/tag/v3.7.2) or [O’Keefe](https://doi.org/10.5281/zenodo.25211062) verification packages. The arguments in this directory cover restricted cases.
+
 **Partial results, 12 December 2026.** [Project issue #1474](https://github.com/1337isnot1337/solved-conjectures/issues/1474) gives the target and prior-work search. [Szabó, sections 5 and 6](https://page.mi.fu-berlin.de/szabo/PDF/aps.pdf#page=21), gives the construction and asks for the exact maximum. [Yang, Conjecture 1.3](https://arxiv.org/pdf/2607.23004#page=2), proposes $`1+\binom N2+\lfloor(N-1)/4\rfloor`$ for every positive integer $`N`$.
 
 The [two-point theorem](SMALL.md) gives the exact maximum for every $`N\ge2`$ if **some two points together meet every member**. The pair may lie anywhere and need not belong to the family. Thus every counterexample to the unrestricted conjecture would have transversal number at least three. The [large-ground argument](TWO-POINTS.md) handles $`N\ge52`$. The new proof for $`16\le N\le51`$ uses [three bounds on contacts with a fixed pair](CONTACTS.md) and charges arithmetic progressions at both roots. The checks are [layers.py](layers.py), [small.cpp](small.cpp) and [transversal.cpp](transversal.cpp).
@@ -16,7 +23,7 @@ The [common point argument](ANCHOR.md) gives the exact maximum for every $`N`$ i
 
 The [endpoint rectangle argument](RECTANGLES.md) gives the exact maximum for every $`N`$ if at most $`\lfloor(N-1)/4\rfloor`$ members of size at least four fail to be progressions. For the class singled out in [Yang, Remark 7.7](https://arxiv.org/pdf/2607.23004#page=11), in which every member of size at least four is a progression, it also gives the sharp maximum **without a common point** for $`N\ge16`$, namely $`1+\binom N2`$. The [C++17 check](rectangles.cpp) verifies the finite inequalities in the argument.
 
-The [counting identity and window argument](WINDOWS.md) give the conjectured upper bound if intersections have sizes in $`\{1,2,3,4,5,7,8\}`$. Szabó's construction has intersections of size at most five, so this also determines the exact maximum with these restrictions. No upper bound on individual member sizes is assumed. The unrestricted problem remains open in this work.
+The [counting identity and window argument](WINDOWS.md) give the conjectured upper bound if intersections have sizes in $`\{1,2,3,4,5,7,8\}`$. Szabó's construction has intersections of size at most five, so this also determines the exact maximum with these restrictions. No upper bound on individual member sizes is assumed. The window argument alone does not cover arbitrary intersections.
 
 ## Why dependencies matter
 

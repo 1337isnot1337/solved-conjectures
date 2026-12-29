@@ -1,5 +1,7 @@
 # Borcea's mean-deviation conjecture for macroscopic outlying roots
 
+**Source update, 29 December 2026.** [Ximing Wang’s preprint](https://zenodo.org/records/25126306/files/borcea-p1-asymptotic-mean-deviation.pdf#page=1), dated 8 December and [deposited 12 December](https://doi.org/10.5281/zenodo.25126306), reports the sharp constant one for $p=1$ at every root in every degree $`n\ge10^{3500}`$. The argument below treats roots far from a median. Wang’s claim also includes roots outside that regime. We compared the statement with this November note. We have not reviewed Wang’s proof.
+
 Let $\sigma_1(P)$ be the mean absolute deviation of the zeros of a degree-$`n`$ polynomial from a geometric median, with multiplicities as usual. The $p=1$ instance of [Borcea's conjecture, Khavinson et al., Conjecture 1](https://arxiv.org/pdf/1010.5167#page=4), asks whether each root is within $\sigma_1(P)$ of a critical point.
 
 **Theorem.** For every $\delta>0$, there is $N(\delta)$ such that the sharp bound holds for every degree $n\ge N(\delta)$ and every root $a$ satisfying

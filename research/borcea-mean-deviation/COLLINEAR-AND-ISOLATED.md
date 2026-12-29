@@ -1,5 +1,7 @@
 # Borcea's mean-deviation conjecture: collinear roots and isolated roots
 
+**Source update, 29 December 2026.** [Ximing Wang’s preprint](https://zenodo.org/records/25126306/files/borcea-p1-asymptotic-mean-deviation.pdf#page=1), dated 8 December and [deposited 12 December](https://doi.org/10.5281/zenodo.25126306), reports the sharp constant one for $p=1$ at every root in every degree $`n\ge10^{3500}`$. The results below also apply in smaller degrees and include equality information for collinear roots. We compared the statement with this November note. We have not reviewed Wang’s proof.
+
 Define $\sigma_1(P)=\inf_{c\in\mathbb C}n^{-1}\sum_{P(z_i)=0}|z_i-c|$ for a polynomial $P$ of degree $n\ge2$, with multiplicity in the sum. The $p=1$ instance of [Borcea's variance conjecture, Conjecture 1](https://arxiv.org/pdf/1010.5167#page=4) asserts that every root lies within distance $\sigma_1(P)$ of a critical point. This note gives an elementary alternative collinear-root proof, including equality, and a sufficient isolation condition in the complex case. The collinear bound already follows from Borcea’s sharper real-root theorem, as explained below. It does not settle the unrestricted conjecture.
 
 ## All collinear roots, with equality

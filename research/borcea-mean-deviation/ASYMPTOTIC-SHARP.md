@@ -1,5 +1,7 @@
 # Borcea's variance conjecture: the uniform sharp large-degree limit
 
+**Source update, 29 December 2026.** [Ximing Wang’s preprint](https://zenodo.org/records/25126306/files/borcea-p1-asymptotic-mean-deviation.pdf#page=1), dated 8 December and [deposited 12 December](https://doi.org/10.5281/zenodo.25126306), reports the sharp constant one for $p=1$ at every root in every degree $`n\ge10^{3500}`$. This implies the exact-degree limit below via eventual equality. The degree-at-most convention in the original question is a separate issue. We compared the statement with this November note. We have not reviewed Wang’s proof.
+
 **Theorem.** For a degree-$`n`$ complex polynomial $`P`$, let
 ```math
  d(P)=\max_{P(a)=0}\min_{P'(\zeta)=0}|a-\zeta|,
@@ -135,4 +137,4 @@ For each fixed $`r>1`$, Sections 2 and 3 exclude every sequence of counterexampl
 
 * The 2011 source's numbered Conjecture 3 prints $`\deg F\le n`$, while (1) takes the supremum over $`\deg F=n`$. The literal printed statement implies the exact finite-degree Conjecture 1 by fixing any $`F`$ of degree at least two and sending the cutoff $`n`$ to infinity. Our theorem proves the uniform sharp-constant growing-degree version for every $`p\ge1`$, not the stronger literal statement. The exact finite-degree mean-deviation conjecture remains open.
 * The recently proved quadratic case and Sendov's conjecture do not imply (1) at $`p=1`$, as $`\sigma_2/\sigma_1`$ can diverge with the degree. Conversely, the asymptotic theorem neither reproves nor supersedes exact results at other exponents.
-* The ingredients credited above are known. The new steps are the first-moment replacement (3)–(5) in the integration argument and the complementary one-dimensional constant-field localization for critical points near a macroscopic outlier. Targeted searches for a sharp asymptotic $`p=1`$ result, including the 2011 source's citation trail and 2026 treatments of Sendov's theorem and Borcea's conjecture, did not identify a prior proof; this is not a guarantee of priority.
+* The ingredients credited above are known. The steps used here are the first-moment replacement (3)–(5) in the integration argument and the complementary one-dimensional constant-field localization for critical points near a macroscopic outlier. Targeted searches for a sharp asymptotic $`p=1`$ result, including the 2011 source's citation trail and 2026 treatments of Sendov's theorem and Borcea's conjecture, did not identify a prior proof; this is not a guarantee of priority.

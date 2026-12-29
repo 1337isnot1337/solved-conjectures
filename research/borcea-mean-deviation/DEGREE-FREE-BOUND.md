@@ -1,5 +1,7 @@
 # A degree-free bound for Borcea's mean-deviation conjecture
 
+**Source update, 29 December 2026.** [Ximing Wang’s preprint](https://zenodo.org/records/25126306/files/borcea-p1-asymptotic-mean-deviation.pdf#page=1), dated 8 December and [deposited 12 December](https://doi.org/10.5281/zenodo.25126306), reports the sharp constant one for $p=1$ at every root in every degree $`n\ge10^{3500}`$. The finite uniform bound below covers smaller degrees too, with a larger constant. We compared the statement with this November note. We have not reviewed Wang’s proof.
+
 For a degree-$`n`$ polynomial $P$, $n\ge2$, let
 $\sigma_1(P)=\inf_c n^{-1}\sum_i|z_i-c|$, where the roots $z_i$ are counted with multiplicity. The $p=1$ case of [Borcea's variance conjecture, Conjecture 1](https://arxiv.org/pdf/1010.5167#page=4) asks whether every root lies within $\sigma_1(P)$ of a critical point.
 
