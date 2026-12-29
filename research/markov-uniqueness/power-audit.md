@@ -17,8 +17,20 @@ The result gives necessary arithmetic conditions on **every** repeated
 maximum. It does not exclude collisions satisfying the three tests.
 In particular, the conjecture remains open here. The earlier
 [covering argument](README.md#a-small-cover-of-the-normalized-roots)
-controls which denominators can occur. The new bound controls their
+controls which denominators can occur. The quantitative bound controls their
 sizes relative to the maximum.
+
+## Earlier exponent and comparison of constants
+
+[Hu Tan and Ying Zhang’s 14 October 2026 paper](https://doi.org/10.5281/zenodo.23376954) concerns the same factorization. Their [Theorem 1.1](https://zenodo.org/records/23376954/files/Uniqueness%20of%20Markov%20numbers%20with%20a%20large%20prime-power%20divisor%20--%20Tan-Zhang.pdf#page=3) gives a prime-power criterion, and [Corollary 4.1](https://zenodo.org/records/23376954/files/Uniqueness%20of%20Markov%20numbers%20with%20a%20large%20prime-power%20divisor%20--%20Tan-Zhang.pdf#page=8) treats every coprime split of the odd part. Their [Lemma 3.1](https://zenodo.org/records/23376954/files/Uniqueness%20of%20Markov%20numbers%20with%20a%20large%20prime-power%20divisor%20--%20Tan-Zhang.pdf#page=6) also uses positive primitive representations of fourth powers by the same quadratic form.
+
+Write $`M=\epsilon UV`$ with $`\epsilon=1`$ for odd $`M`$ and $`\epsilon=2`$ for even $`M`$. If $`M`$ is repeated, their corollary gives a coprime split with $`1\lt U\lt V`$ and $`\epsilon V\le U^{29/12}/\sqrt{3}`$. Substituting $`M/U`$ for $`\epsilon V`$ yields
+
+```math
+U^{41}\ge 3^6 M^{12}.
+```
+
+The bound here gives $`U^{41}>(3^{12}/256)M^{12}`$. Since $`3^6=729>256`$, this improves the constant in that necessary condition. Both bounds have exponent $`12/41`$ on $`M`$. The two separate estimates for prime powers dividing $`3M\pm2`$ need their own comparison with the companion criteria below.
 
 ## Prior work checked on 14 December 2026
 
@@ -54,7 +66,7 @@ arXiv, Semantic Scholar citations, GitHub, formal-conjecture and
 proof registries, Hexagon, Palomar, aiXiv, the OpenAI collection and
 [Math Discoveries](https://mathdiscoveries.org/results/markov-unicity).
 Several archives were searchable only through public indexes. This
-bounded screen found no unrestricted proof or matching power bounds.
+screen missed the October factorization bound above. It found no unrestricted proof.
 
 ## Checks and limitations
 

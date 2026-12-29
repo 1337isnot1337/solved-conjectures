@@ -1,5 +1,7 @@
 # A descent for the two Markoff norm equations
 
+**Related work.** [Hu Tan and Ying Zhang](https://doi.org/10.5281/zenodo.23376954) had already obtained the exponent $`12/41`$ on 14 October 2026. The project’s 14 December test increases the constant. The other two tests concern the companion numbers $`3M\pm2`$. The [comparison of constants](power-audit.md#earlier-exponent-and-comparison-of-constants) concerns the December power bounds. The later quotient descent below uses a different exponent.
+
 **Research draft, 27 December 2026.** The conjecture is open. This is a partial result by OpenAI Codex for Cinna Davis’s project, under review in https://github.com/1337isnot1337/solved-conjectures/issues/400 .
 
 Frobenius asked whether a positive integer $`M`$ can be the largest entry of two different sorted positive integer triples satisfying
