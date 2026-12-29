@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Lean proof on automorphisms of free pro-p groups
+
+New Lean modules prove that [the automorphisms of determinant 1 of a free pro-p group do not form a perfect group](results/free-pro-p-perfect-automorphisms/FORMALIZATION.md), and determine the quotient of the commensurator by the subgroup that they generate. Free pro-p groups of finite rank are constructed as well.
+
 ## 29 December 2026 — Lean proof on metric completions and dimension
 
 New Lean modules answer [Kulesza’s question on completions](results/metric-completions-ind/FORMALIZATION.md): some metric spaces with small inductive dimension zero have only completions of infinite dimension. The theorems of Lavrentieff, Poincaré–Miranda and Menger–Nöbeling are proved as well.

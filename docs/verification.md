@@ -5996,6 +5996,10 @@ The Lean module [`AbelianMinimumCovers.lean`](../lean/Conjectures/AbelianMinimum
 
 The Lean module [`SubmaximalMinorsGin.lean`](../lean/Conjectures/SubmaximalMinorsGin.lean) proves the answer to Question 2, the explicit generic initial ideal and the strong Lefschetz property for submaximal minors. The list for all other sizes assumes Yu’s published results. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/submaximal-minors-gin/FORMALIZATION.md).
 
+## Barnea and coauthors on perfect automorphism groups of free pro-p groups
+
+The Lean module [`FreeProPPerfectAutomorphisms.lean`](../lean/Conjectures/FreeProPPerfectAutomorphisms.lean) proves both theorems, the three lemmas and the corollary for every prime and every finite rank at least two. It constructs free pro-p groups of finite rank and their abstract commensurators. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/free-pro-p-perfect-automorphisms/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite
