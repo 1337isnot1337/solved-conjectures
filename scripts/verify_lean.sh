@@ -11648,6 +11648,16 @@ modules=(
   Conjectures.ErdosTuranConjugacyClassOrders.ZetaRegion
   Conjectures.ErdosTuranConjugacyClassOrders.ZetaStrip
   Conjectures.ErdosTuranConjugacyClassOrders
+  Conjectures.PathwidthFourBlowups.Basic
+  Conjectures.PathwidthFourBlowups.Cuts
+  Conjectures.PathwidthFourBlowups.Host
+  Conjectures.PathwidthFourBlowups.Padded
+  Conjectures.PathwidthFourBlowups.Potential
+  Conjectures.PathwidthFourBlowups.Separator
+  Conjectures.PathwidthFourBlowups.Spread
+  Conjectures.PathwidthFourBlowups.Subdivision
+  Conjectures.PathwidthFourBlowups.Sweep
+  Conjectures.PathwidthFourBlowups
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

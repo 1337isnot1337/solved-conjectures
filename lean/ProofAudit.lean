@@ -19955,7 +19955,22 @@ run_cmd do
     `ErdosTuranConjugacyClassOrders.extremes_limit,
     `ErdosTuranConjugacyClassOrders.integral_wsum,
     `ErdosTuranConjugacyClassOrders.variance_mul,
-    `ErdosTuranConjugacyClassOrders.variance_wsum]
+    `ErdosTuranConjugacyClassOrders.variance_wsum,
+    `PathwidthFourBlowups.pathwidth_four_blowups,
+    `PathwidthFourBlowups.pathwidth_four_blowups_nat,
+    `PathwidthFourBlowups.exists_blowup,
+    `PathwidthFourBlowups.lemma_one,
+    `PathwidthFourBlowups.lemma_two,
+    `PathwidthFourBlowups.lemma_three,
+    `PathwidthFourBlowups.not_hasSeparators_subdividedComplete,
+    `PathwidthFourBlowups.exists_separator_half,
+    `PathwidthFourBlowups.exists_spreading,
+    `PathwidthFourBlowups.exists_padded,
+    `PathwidthFourBlowups.exists_sweep,
+    `PathwidthFourBlowups.exists_fragments,
+    `PathwidthFourBlowups.exists_host,
+    `PathwidthFourBlowups.isMinor_trans,
+    `PathwidthFourBlowups.isProperMinorClosed_noMinor]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
