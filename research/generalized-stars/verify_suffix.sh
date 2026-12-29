@@ -56,7 +56,22 @@ modules=(SuffixLoss SuffixEntropy SuffixChain SuffixFibers SuffixSubmodular Suff
          GSFourLowerSums GSFourLowerOrder GSFourLower
          StarFourTransferCosts StarFourTransferUpper StarFourTransfer
          StarNestedSelection StarNestedCost StarNested
-         StarNestedLower)
+         StarNestedLower
+         StarExtraRows StarExtraCost StarSplitOrder
+         StarExtraOrder StarExtraMax StarExtraCode
+         StarExtraLower StarPacking
+         StarSharpDefs
+         StarSharpMiss StarSharpColumn StarSharpOne
+         StarSharpRatio StarSharpPath StarSharpNested
+         StarSharpNestedRules StarSharpNestedBase StarSharpNestedEqual
+         StarSharpNestedStrict StarNestedSharp StarSharpWidth
+         StarSharpPair StarSharpMarch StarSharpSeed
+         StarSharpTable StarSharpFinite StarSharpLarge
+         StarExtraSharp
+         StarGreedyDefs StarGreedyCommon
+         StarGreedyCover StarGreedyUnion StarGreedyForced
+         StarGreedyPrice StarGreedySelection StarGreedyReduction
+         StarGreedySharp)
 cd "$work"
 export LEAN_PATH="$PWD:${LEAN_PATH:?Run under lake env from lean/}"
 export LEAN_NUM_THREADS=1
@@ -1588,6 +1603,180 @@ run_cmd do
       ``Stars.Nested.replacement, ``Stars.Nested.obstruction_bound,
       ``Stars.Nested.relation_upper, ``Stars.Nested.star_upper,
       ``Stars.Nested.relation_exact, ``Stars.Nested.star_bounds] do
+    let axs ← collectAxioms name
+    for ax in axs do
+      unless [``propext, ``Classical.choice, ``Quot.sound].contains ax do
+        throwError m!"Unexpected axiom {ax} in {name}"
+    logInfo m!"{name} uses {axs}"
+LEAN
+lean -j1 -M5000 -DwarningAsError=true --stdin <<'LEAN'
+import StarGreedySharp
+open Finset Stars Stars.Extras
+
+namespace RowCheck
+
+variable {V ι : Type*} [DecidableEq V] [DecidableEq ι]
+
+def common (I : Finset V) (P : Finset ι) (R : ι → Finset V) :=
+  I.filter fun x => ∀ i ∈ P, x ∈ R i
+
+omit [DecidableEq ι] in
+private theorem agrees (I : Finset V) (P : Finset ι) (R : ι → Finset V) :
+    I \ (P.biUnion fun i => I \ R i) = common I P R := by
+  ext x
+  by_cases hx : x ∈ I
+  · simp [common, hx]
+  · simp [common, hx]
+
+example (I : Finset V) (X : Finset ι) (R : ι → Finset V)
+    {q d : ℕ} (hq : 1 ≤ q) (hd : 2*q+1 ≤ d) (many : I.card+d+q ≤ X.card) :
+    ∃ P ⊆ X, P.Nonempty ∧ (common I P R).card + d = P.card ∧
+    ∃ E ⊆ X, Disjoint E P ∧ E.card = q ∧ ∀ e ∈ E, common I P R ⊆ R e := by
+  obtain ⟨P,ps,ne,size,E,es,ec,ok⟩ := Extras.sharp_rows I X (fun i => I \ R i) hq hd many
+  rw [agrees] at size
+  refine ⟨P,ps,ne,size,E,es.trans sdiff_subset,disjoint_left.mpr ?_,ec,?_⟩
+  · exact fun _ he => (mem_sdiff.mp (es he)).2
+  intro e he x hx
+  have sep := ok e he
+  rw [agrees] at sep
+  by_contra bad
+  exact disjoint_left.mp sep hx (mem_sdiff.mpr ⟨(mem_filter.mp hx).1,bad⟩)
+
+example (I : Finset V) (X : Finset ι) (R : ι → Finset V)
+    {q d : ℕ} (hq : 1 ≤ q) (hd : q+1 ≤ d) (many : I.card+d+q ≤ X.card) :
+    ∃ P ⊆ X, P.Nonempty ∧ (common I P R).card + d = P.card ∧
+    ∃ Q ⊆ X, P ⊂ Q ∧ (common I Q R).card + (d+q) = Q.card := by
+  obtain ⟨P,ps,ne,size,Q,qs,pq,big⟩ := Extras.sharp_nested I X (fun i => I \ R i) hq hd many
+  rw [agrees] at size big
+  refine ⟨P,ps,ne,size,Q,qs,⟨pq,?_⟩,big⟩
+  intro back
+  have same := Finset.Subset.antisymm pq back
+  subst Q
+  omega
+
+example (I : Finset V) (X : Finset ι) (R : ι → Finset V)
+    {q d : ℕ} (hq : 1 ≤ q) (hd : 35*q+57 ≤ 19*d) (many : I.card+d+q ≤ X.card) :
+    ∃ P ⊆ X, P.Nonempty ∧ (common I P R).card + d = P.card ∧
+    ∃ E ⊆ X, Disjoint E P ∧ E.card = q ∧ ∀ e ∈ E, common I P R ⊆ R e := by
+  obtain ⟨P,ps,ne,size,E,es,ec,ok⟩ := Extras.improved_rows I X (fun i => I \ R i) hq (Or.inr hd) many
+  rw [agrees] at size
+  refine ⟨P,ps,ne,size,E,es.trans sdiff_subset,disjoint_left.mpr ?_,ec,?_⟩
+  · exact fun _ he => (mem_sdiff.mp (es he)).2
+  intro e he x hx
+  have sep := ok e he
+  rw [agrees] at sep
+  by_contra bad
+  exact disjoint_left.mp sep hx (mem_sdiff.mpr ⟨(mem_filter.mp hx).1,bad⟩)
+
+
+example (I : Finset V) (X : Finset ι) (C : ι → Finset V)
+    (many : I.card+38+19 ≤ X.card) : ExtraRows I X C 19 38 :=
+  improved_rows I X C (by decide) (Or.inr (by decide)) many
+
+example (I : Finset V) (X : Finset ι) (C : ι → Finset V)
+    {q d : ℕ} (hq : 1 ≤ q) (hd : 35*q+57 ≤ 19*d) (many : I.card+d+q ≤ X.card+1)
+    (fail : ¬ ExtraRows I X C q d) : X.card+1 = I.card+d+q ∧ ∀ i ∈ X, Disjoint I (C i) :=
+  improved_rigidity hq (Or.inr hd) many fail
+
+end RowCheck
+
+section
+variable {r n a b : ℕ} {d : ℕ → ℕ}
+  (rank : 2*b < r) (pos : ∀ k ∈ Ico 1 r, 0 < d k) (ab : a < b)
+  (active : ∀ k, k ∈ [a,b] ↔ 1 ≤ k ∧ k < r ∧ 1 < d k)
+include rank pos ab active
+
+example :
+    let t := min (a+1) (b-a)
+    relationMaximum r n d ≤ max (n^(r-b-1) * (d a*d b)^(b+1))
+      (n^(r-a-1) * (d a*d b)^(a+1-t) * d a^t) :=
+  all_gaps_upper n rank pos ab active
+
+example (fit : d a*d b ≤ n) :
+    let t := min (a+1) (b-a)
+    let G := max (n^(r-b-1) * (d a*d b)^(b+1))
+      (n^(r-a-1) * (d a*d b)^(a+1-t) * d a^t)
+    relationMaximum r n d ≤ G ∧
+      G ≤ (a+1).choose (min (a+1) (b-a)) * relationMaximum r n d :=
+  all_gaps_relation rank pos ab active fit
+
+example (fit : d a*d b ≤ n) (room : r ≤ n) :
+    let t := min (a+1) (b-a)
+    let G := max (n^(r-b-1) * (d a*d b)^(b+1))
+      (n^(r-a-1) * (d a*d b)^(a+1-t) * d a^t)
+    let u := r^r * (2 * (r*r*((r*r+1)*(2*r.factorial)))^r.factorial)
+    let v := (2*r)^r * (4*r.factorial)^r.factorial
+    starMaximum r n d ≤ u * G ∧
+      G ≤ (a+1).choose (min (a+1) (b-a)) * (v * starMaximum r n d) :=
+  all_gaps_stars rank pos ab active fit room
+
+example (fit : d a*d b ≤ n) (wide : a ≤ b-a) :
+    let t := min (a+1) (b-a)
+    relationMaximum r n d = max (n^(r-b-1) * (d a*d b)^(b+1))
+      (n^(r-a-1) * (d a*d b)^(a+1-t) * d a^t) :=
+  exact_wide pos ab active fit rank wide
+
+example (fit : d a*d b ≤ n) (K : Type*) [Field K] [Fintype K]
+    (enough : a+1 ≤ d b) (eq : Fintype.card K = d b) :
+    let t := min (a+1) (b-a)
+    relationMaximum r n d = max (n^(r-b-1) * (d a*d b)^(b+1))
+      (n^(r-a-1) * (d a*d b)^(a+1-t) * d a^t) :=
+  exact_field pos ab active fit rank K enough eq
+end
+
+-- Gap three at the first rank strictly above twice the final split.
+def greedyDegrees (k : ℕ) : ℕ := if k = 7 then 2 else if k = 10 then 8 else 1
+
+example : relationMaximum 21 100 greedyDegrees = 100^10 * 16^11 := by
+  have pos (k : ℕ) (_ : k ∈ Ico 1 21) : 0 < greedyDegrees k := by
+    unfold greedyDegrees
+    split_ifs <;> decide
+  have active (k : ℕ) : k ∈ [7,10] ↔ 1 ≤ k ∧ k < 21 ∧ 1 < greedyDegrees k := by
+    simp only [List.mem_cons, List.not_mem_nil, or_false, greedyDegrees]
+    split_ifs <;> omega
+  exact all_gaps_exact (n := 100) (by decide) pos (by decide) active (by decide) (by decide)
+
+open Lean
+run_cmd do
+  for name in [
+      ``Stars.Extras.one, ``Stars.Extras.restrict_row,
+      ``Stars.Extras.restrict_column, ``Stars.Extras.full_bound,
+      ``Stars.Extras.meet, ``Stars.Extras.heavy,
+      ``Stars.Extras.shift_one, ``Stars.Extras.cheap_step,
+      ``Stars.Extras.two_costs, ``Stars.Extras.forced_costs,
+      ``Stars.Extras.forced_set, ``Stars.Extras.forced_union,
+      ``Stars.Extras.representatives, ``Stars.Extras.interpolate,
+      ``Stars.Extras.largest_free, ``Stars.Extras.marked_lower,
+      ``Stars.Extras.alphabet_lower, ``Stars.Extras.code_lower,
+      ``Stars.Extras.field_lower, ``Stars.Extras.packing_code,
+      ``Stars.Extras.packing_lower, ``Stars.Extras.Sharp.choose_miss,
+      ``Stars.Extras.Sharp.miss_le, ``Stars.Extras.Sharp.column_bounds,
+      ``Stars.Extras.Sharp.one_omission, ``Stars.Extras.Sharp.column_ratio,
+      ``Stars.Extras.Sharp.row_ratio, ``Stars.Extras.Sharp.heavy_bound,
+      ``Stars.Extras.Sharp.failure_path, ``Stars.Extras.Sharp.transfer,
+      ``Stars.Extras.Sharp.grow, ``Stars.Extras.Sharp.nested,
+      ``Stars.Extras.Sharp.nested_of_extra, ``Stars.Extras.Sharp.column_restore,
+      ``Stars.Extras.Sharp.nested_rules, ``Stars.Extras.Sharp.nested_base,
+      ``Stars.Extras.Sharp.nested_equal, ``Stars.Extras.Sharp.nested_strict,
+      ``Stars.Extras.sharp_nested_rigidity, ``Stars.Extras.sharp_nested,
+      ``Stars.Extras.Sharp.wide_input, ``Stars.Extras.Sharp.products,
+      ``Stars.Extras.Sharp.Gain.weaken, ``Stars.Extras.Sharp.single,
+      ``Stars.Extras.Sharp.positive_num, ``Stars.Extras.Sharp.march,
+      ``Stars.Extras.Sharp.seed, ``Stars.Extras.Sharp.cost,
+      ``Stars.Extras.Sharp.table, ``Stars.Extras.Sharp.finish,
+      ``Stars.Extras.Sharp.finite, ``Stars.Extras.Sharp.large,
+      ``Stars.Extras.improved_rigidity, ``Stars.Extras.sharp_rigidity,
+      ``Stars.Extras.improved_rows, ``Stars.Extras.sharp_rows,
+      ``Stars.Extras.common_steps, ``Stars.Extras.cover_rows,
+      ``Stars.Extras.covered_union, ``Stars.Extras.forced_window,
+      ``Stars.Extras.nested_impossible, ``Stars.Extras.cheap_limit,
+      ``Stars.Extras.zero_extra, ``Stars.Extras.greedy_rows_of_positive,
+      ``Stars.Extras.nested_members, ``Stars.Extras.covering_member,
+      ``Stars.Extras.greedy_obstruction, ``Stars.Extras.greedy_upper,
+      ``Stars.Extras.all_gaps_rows, ``Stars.Extras.all_gaps_nested,
+      ``Stars.Extras.all_gaps_upper, ``Stars.Extras.all_gaps_relation,
+      ``Stars.Extras.all_gaps_stars, ``Stars.Extras.all_gaps_exact,
+      ``Stars.Extras.exact_field, ``Stars.Extras.exact_wide] do
     let axs ← collectAxioms name
     for ax in axs do
       unless [``propext, ``Classical.choice, ``Quot.sound].contains ax do
