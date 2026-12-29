@@ -1,6 +1,6 @@
 # The sharpened fractional bound: a quadratic kernel and exact return-path repair
 
-**Status:** necessary conditions for the unproved bound `ν*(D) ≥ (d+1)/2`, where d is minimum out-degree and ν* is fractional vertex-disjoint directed cycle packing. This is not a resolution of integral Bermond–Thomassen or of the sharpened fractional statement. Direct self-audit only; no independent review, formal certification or priority claim.
+**Status:** necessary conditions for a counterexample to the bound `ν*(D) ≥ (d+1)/2`, where d is minimum out-degree and ν* is fractional vertex-disjoint directed cycle packing. In [subsequent work](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bermond-thomassen-digons/README.md), Ai and Yi report $`\nu^*(D)\ge(d+1)/2`$ for all minimum out-degrees $`d\ge1`$ and the integral threshold $`2k-1`$ for $`k\ge10^{9000}`$. These bounds leave smaller values of $`k`$ to be treated separately in the integral problem. Direct self-audit only; no independent review, formal certification or priority claim.
 
 ## Quadratic order bound
 

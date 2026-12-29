@@ -599,7 +599,7 @@ python3 scripts/verify_lean_target.py --root Conjectures.CoDiamondPathPerfect --
 
 **[Erdős–Sós on gaps between triangle Ramsey numbers](../../results/erdos-544-ramsey-gaps/) · Complete** · [Source](../../lean/Conjectures/RamseyGapFour.lean) · [Record #1486](https://github.com/1337isnot1337/solved-conjectures/issues/1486)
 
-The four-vertex construction proves R(3, k + 1) − R(3, k) ≥ 4 for every k ≥ 4. This is the published lower bound. Unbounded gaps remain open here.
+The four-vertex construction proves R(3, k + 1) − R(3, k) ≥ 4 for every k ≥ 4. This is the published lower bound. Whether the gaps tend to infinity lies beyond this theorem.
 
 The two cases use the four-cycle replacement from the written proof and a separated-neighborhood construction. See also the [related Open Math Agents proof](https://github.com/lefttosolve2/open-math-agents/blob/62d8b7544649e3f637e1d869b1c4a46bed2f9795/proofs/Erdos544.erdos_544.parts.i.R2.H2.lean).
 

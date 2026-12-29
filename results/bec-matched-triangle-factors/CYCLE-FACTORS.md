@@ -62,7 +62,7 @@ For the optional sparse corrections, the double-wide and shared-narrow selection
 
 ## A square reserve, including the previously missing uniform square factors
 
-**Completed structural extension.** The same theorem holds for $`p=4`$: if the number of blue classes in square components is $`T_4\ge m+\xi L`$, where $`m`$ is the longest other component, there is a packing for arbitrary red under the same size, degree and matched-cluster assumptions. In particular, all sufficiently large admissible uniform square factors now work, without restricting $`L`$ modulo eight (uniformity of course requires $`4\mid L`$). Together with the triangle and longer-cycle results, the reserve theorem holds for every fixed cycle length at least three. Profiles with no such reserve and unrestricted BEC remain open.
+**Completed structural extension.** The same theorem holds for $`p=4`$: if the number of blue classes in square components is $`T_4\ge m+\xi L`$, where $`m`$ is the longest other component, there is a packing for arbitrary red under the same size, degree and matched-cluster assumptions. In particular, all sufficiently large admissible uniform square factors now work, without restricting $`L`$ modulo eight (uniformity of course requires $`4\mid L`$). Together with the triangle and longer-cycle results, the reserve theorem holds for every fixed cycle length at least three. The [final theorem below](#arbitrary-matched-cluster-cycle-factors) handles arbitrary profiles in this model without a reserve. See also [the reported large-order proofs of BEC](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bec-matched-triangle-factors/README.md).
 
 ### 1. Square products: use either the filtered routing lemma or two strong joins
 

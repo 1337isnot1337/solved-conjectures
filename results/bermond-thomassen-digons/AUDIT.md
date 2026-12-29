@@ -156,7 +156,7 @@ The shell proof also gives a conditional triangle rescue. The audit checks the d
 
 ## Fractional return-path repair
 
-[Fractional return-path repair](FRACTIONAL-RETURN-PATH-REPAIR.md). Checked the least-order quantification across degrees, the cost-preserving pair contraction, path segment disjointness, and the repair LP and its dual. The stronger fractional target and the integral conjecture both remain unresolved.
+[Fractional return-path repair](FRACTIONAL-RETURN-PATH-REPAIR.md). Checked the least-order quantification across degrees, the cost-preserving pair contraction, path segment disjointness, and the repair LP and its dual. In [subsequent work](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bermond-thomassen-digons/README.md), Ai and Yi report $`\nu^*(D)\ge(d+1)/2`$ for all minimum out-degrees $`d\ge1`$ and the integral threshold $`2k-1`$ for $`k\ge10^{9000}`$. These bounds leave smaller values of $`k`$ to be treated separately in the integral problem.
 
 ## Paired conflict colors
 

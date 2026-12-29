@@ -4,7 +4,7 @@
 
 See also the [single-zero concentration test](PROOF.md), which applies to arbitrary smooth data.
 
-This is a partial result for smooth data of **nonzero mean**. It gives a geometric obstruction to blowup even when no a priori bound on the total absolute vorticity is available. The general problem, and unconditional regularity even for the two arcs considered here, remain open in this note.
+This is a partial result for smooth data of **nonzero mean**. It gives a geometric obstruction to blowup even when no a priori bound on the total absolute vorticity is available. This obstruction alone does not give unconditional regularity even for these two arcs. For a claim of global regularity for all smooth real data on the circle, see [Sun’s subsequent preprint and our scope note](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/de-gregorio-circle/README.md).
 
 ## Statement
 
