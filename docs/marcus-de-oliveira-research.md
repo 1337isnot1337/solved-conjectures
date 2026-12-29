@@ -10,6 +10,8 @@ For all complex normal n-by-n matrices A and B, with eigenvalues a_i and b_i, re
 
 The target is the unrestricted named conjecture, not a fixed matrix size.
 
+**Update, 29 December 2026.** [Huajun Huang’s 18 December preprint](https://arxiv.org/abs/2612.30246v1) treats normal matrices of every order when the spectrum of one summand lies on a circle or a line. The second spectrum can be arbitrary. The question in this log allows two unrestricted spectra.
+
 ## Status and scope audit
 
 - Bebiano–da Providência, *Revisiting the Marcus–de Oliveira Conjecture*, Mathematics 13(5),711 (2025), https://doi.org/10.3390/math13050711. Primary survey inspected, including the known cases, unitary-orbit formulation, and its references.

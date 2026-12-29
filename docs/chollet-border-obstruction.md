@@ -1,6 +1,6 @@
 # Coefficientwise Schur-border induction is insufficient
 
-2026-11-20. Research obstruction; no novelty or full-conjecture claim.
+20 November 2026. This obstruction concerns the coefficientwise induction. See the [29 December correction on the full inequality](chollet-permanent-research.md#source-correction-29-december-2026) for Liu’s earlier paper and Zhang’s later proof.
 
 After normalizing a positive final diagonal to one, every PSD matrix can be written
 
