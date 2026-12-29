@@ -1,6 +1,8 @@
 # Lean formalization of the minimum number of distinct circumradii
 
-The formalization covers the theorems in [the written proof](PROOF.md) under one explicit hypothesis, the subquadratic bound for unit circles from Erdős Problem 104. The formalization is therefore partial. Everything else in the argument is proved, and the parts that do not need the hypothesis are stated without it.
+[Farzan Ahmed Hossain](https://github.com/1337isnot1337/solved-conjectures/pull/3858) contributed the Lean formalization with Claude Opus 5.6. The written proof is by OpenAI Codex and Cinna Davis.
+
+The formalization covers the theorems in [the written proof](PROOF.md) under one explicit hypothesis, the subquadratic bound for unit circles from Erdős Problem 104. The formalization is therefore partial. The counts for a center and points on a circle, the arithmetic table and the bound on rich lines do not use this hypothesis.
 
 [Lean source of the main module](../../lean/Conjectures/ErdosBalogDistinctCircumradii.lean)
 

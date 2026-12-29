@@ -840,7 +840,9 @@ The Lean module [`FreeProPCommensuratorRank.lean`](../lean/Conjectures/FreeProPC
 
 ## Barnea, Ershov and Weigel on commensurators of just infinite groups
 
-Read the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/just-infinite-commensurator-types/PROOF.md). It uses no computation, so there is no program to run. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/just-infinite-commensurator-types/AUDIT.md) lists the results it takes from the literature and the independent readings.
+Read the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/just-infinite-commensurator-types/PROOF.md). The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/just-infinite-commensurator-types/AUDIT.md) lists the results it takes from the literature and the independent readings.
+
+The Lean module [`JustInfiniteCommensuratorTypes.lean`](../lean/Conjectures/JustInfiniteCommensuratorTypes.lean) proves both theorems and all four lemmas, and the results of Barnea, Ershov and Weigel on which the written proof relies. Lean does not define algebraic groups. For Question 5, Lean shows that the group has no injective continuous homomorphism to a general linear group over a nonarchimedean local field. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/just-infinite-commensurator-types/FORMALIZATION.md).
 
 ## Wesolek on amenable groups that are not elementary
 
@@ -1760,6 +1762,8 @@ Run `python3 -I -B results/strong-colorability/check.py` for the simultaneous se
 ## Essential subsets in integer bases
 
 Run `python3 -I -B results/hegarty-essential-subsets/check.py` for the residue overlap example, linear forms on the plane modulo three, seven binary examples, twelve product quotients and every designated deletion and one-term restoration in those examples. Run `python3 -I -B results/hegarty-essential-subsets/check_diameters.py` for the direct order computations, norm exclusions, diagrams and mixed-radix examples. The [proof and check record](../results/hegarty-essential-subsets/REVIEW.md) separates these examples from the asymptotic argument.
+
+The Lean module [`HegartyEssentialSubsets.lean`](../lean/Conjectures/HegartyEssentialSubsets.lean) bounds the exact-order maximum in terms of the greatest number of distinct primes whose minimum diameters fit the prescribed budget. The diameter estimate, the asymptotic formula and the extensions to monoids and groups are not proved. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/hegarty-essential-subsets/FORMALIZATION.md).
 
 ## Erdős’s additive irreducibility conjecture for perturbed squares
 
@@ -6084,9 +6088,13 @@ The Lean module [`ErdosTuranConjugacyClassOrders.lean`](../lean/Conjectures/Erdo
 
 The Lean module [`StretchedGridFlats.lean`](../lean/Conjectures/StretchedGridFlats.lean) proves both upper bounds on the depth of flats, the gluing lemma and the proposition on families of affine functions. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/stretched-grid-flats/FORMALIZATION.md).
 
+## Quantitative bounds for Erdős 450
+
+The Lean module [`Erdos450DivisorWindows.lean`](../lean/Conjectures/Erdos450DivisorWindows.lean) derives the order of the density in translated windows and the order of the logarithmic threshold from two published estimates of Ford. The two estimates are explicit hypotheses. The sieve, the local bound, the decomposition and the inversion are proved. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-450-divisor-windows/FORMALIZATION.md).
+
 ## Erdős and Balog on distinct circumradii
 
-The Lean module [`ErdosBalogDistinctCircumradii.lean`](../lean/Conjectures/ErdosBalogDistinctCircumradii.lean) derives the inverse theorem, the stability theorem, the minimum for large $`n`$ and all minimizers from the bound $`U(n)=o(n^2)`$ for unit circles in Erdős Problem 104, which is an explicit hypothesis. The exact counts for sets of a center and circle points, the table of the minimum and the needed bound for rich lines are proved without it. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-balog-distinct-circumradii/FORMALIZATION.md).
+The Lean module [`ErdosBalogDistinctCircumradii.lean`](../lean/Conjectures/ErdosBalogDistinctCircumradii.lean) derives the inverse theorem, the stability theorem, the minimum and all minimizers for sufficiently large $`n`$ from the bound $`U(n)=o(n^2)`$ for unit circles in Erdős Problem 104, which is an explicit hypothesis. The exact counts for sets of a center and circle points, the table of the minimum and the needed bound for rich lines are proved without it. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-balog-distinct-circumradii/FORMALIZATION.md).
 
 ## The separable derangement limit
 

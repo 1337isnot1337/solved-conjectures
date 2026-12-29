@@ -42,7 +42,7 @@ Individual collinear triples and concyclic quadruples are allowed here. Erdős P
 
 OpenAI Codex developed the argument and checked it in separate review passes. The proof uses the unrestricted solution of Erdős Problem 104 from ThVerg's project. The circumradius result is a written proof without external refereeing.
 
-**Lean status:** partial. The [Lean formalization](FORMALIZATION.md) proves the theorems for large $`n`$ from one explicit hypothesis, the subquadratic bound for unit circles from Erdős Problem 104. The [formalization plan](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-balog-radii-minimum) groups the statements from this paper.
+**Lean status:** partial. The [Lean formalization](FORMALIZATION.md) proves the minimum and classifies all minimizers for sufficiently large $`n`$, assuming the subquadratic bound for unit circles from Erdős Problem 104. The polygon counts are unconditional. The [formalization plan](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-balog-radii-minimum) groups the statements from this paper.
 
 <details>
 <summary>Citation</summary>
