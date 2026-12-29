@@ -1,13 +1,13 @@
 # Erdős–Gyárfás balanced coloring conjecture
 
-Research log for [issue #45](https://github.com/1337isnot1337/solved-conjectures/issues/45). The general conjecture remains open.
+**External solution.** On 17 December 2026 Will Howe, Grant Huffman, Jensen Kohlmeyer and Liam Kruer released a [manuscript and Lean proof of Erdős 617](https://github.com/H0W4RD-dev/erdos-617-proof/tree/609ef9b72d6d8bcdb7fa8d2207f61ee0ffe61cdf). The [theorem `erdos_617`](https://github.com/H0W4RD-dev/erdos-617-proof/blob/609ef9b72d6d8bcdb7fa8d2207f61ee0ffe61cdf/Lean/Erdos617.lean#L30-L52) covers every $`r\ge3`$. [Papex](https://papex.org/ai-claims/14c7d895/proposed-proof-of-erdos-617-for-every-r-3-with-a-lean-proof) reports a successful Lean kernel replay. See the [closure of issue 45](https://github.com/1337isnot1337/solved-conjectures/issues/45#issuecomment-8011254393). This page preserves the earlier partial arguments.
 
 For every integer $r\ge3$, an $r$-edge-coloring of the complete graph on
 $r^2+1$ vertices must have $r+1$ vertices whose induced edges omit a
 color. Equivalently, its color graphs cannot all have independence number at
 most $r$.
 
-## Literature
+## Literature checked in November 2026
 
 - [Erdős and Gyárfás, Conjecture 1 and p. 80](https://doi.org/10.1016/S0012-365X(98)00323-9)
   pose the statement, prove the three- and four-color cases, and construct
@@ -34,8 +34,8 @@ most $r$.
 
 The general claim was checked against the original paper, the coauthor's
 retrospective, recent arXiv results, the problem archive and its linked
-research reports, and public code repositories in November 2026. No proof
-or counterexample for the full conjecture was found.
+research reports, and public code repositories in November 2026. This search
+predates the full proof linked above.
 
 ## When the residue forces complete cross matchings
 
