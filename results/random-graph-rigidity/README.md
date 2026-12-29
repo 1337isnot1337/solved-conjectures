@@ -22,7 +22,7 @@ For constant $`p`$ the first step is a statement on products $`a_i\otimes b_j`$ 
 
 The [proof](PROOF.md) is written and has passed [independent internal reviews](REVIEW.md).
 
-**Lean status:** full. The theorem, its version for global rigidity and the sharpness of the constant are [formalized in Lean](FORMALIZATION.md) without assumptions. The Lean proof does not use the Aldous–Hoover theorem.
+**Lean status:** full. The theorem, its version for global rigidity and the sharpness of the constant are [formalized in Lean](FORMALIZATION.md). A finite variance argument replaces the Aldous–Hoover theorem.
 
 The written proof uses the elementary part of the theorem on [complements of bounded-degree graphs](../bounded-degree-complement-rigidity/PROOF.md), and the Aldous–Hoover theorem. A [finite check](check_random.py) tests two identities of the proof and six sample graphs with up to 30 vertices. It does not prove the theorem, which is asymptotic. From the repository root, with Python 3.10 or later, run
 
