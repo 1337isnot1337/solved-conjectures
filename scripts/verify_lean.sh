@@ -11361,6 +11361,38 @@ modules=(
   Conjectures.HindmanStraussDensityJ.Stages
   Conjectures.HindmanStraussDensityJ.Translate
   Conjectures.HindmanStraussDensityJ
+  Conjectures.BugeaudDigitFrequencies.Basic
+  Conjectures.BugeaudDigitFrequencies.Counting
+  Conjectures.BugeaudDigitFrequencies.Folding
+  Conjectures.BugeaudDigitFrequencies.Lower
+  Conjectures.BugeaudDigitFrequencies.OneDigit
+  Conjectures.BugeaudDigitFrequencies.Tree
+  Conjectures.BugeaudDigitFrequencies.Upper
+  Conjectures.BugeaudDigitFrequencies
+  Conjectures.WeakSelectionsMetrizable.Cuts
+  Conjectures.WeakSelectionsMetrizable.Dimension
+  Conjectures.WeakSelectionsMetrizable.Example
+  Conjectures.WeakSelectionsMetrizable.Selections
+  Conjectures.WeakSelectionsMetrizable.Suborderable
+  Conjectures.WeakSelectionsMetrizable.Transversal
+  Conjectures.WeakSelectionsMetrizable.Upper
+  Conjectures.WeakSelectionsMetrizable
+  Conjectures.Erdos954RosenSequence.Basic
+  Conjectures.Erdos954RosenSequence.Digits
+  Conjectures.Erdos954RosenSequence.Growth
+  Conjectures.Erdos954RosenSequence.Prefix
+  Conjectures.Erdos954RosenSequence.Table
+  Conjectures.Erdos954RosenSequence.TableFacts
+  Conjectures.Erdos954RosenSequence.Weighted
+  Conjectures.Erdos954RosenSequence.Windows
+  Conjectures.Erdos954RosenSequence
+  Conjectures.PlanarFanBlowups.Cantor
+  Conjectures.PlanarFanBlowups.Cover
+  Conjectures.PlanarFanBlowups.Good
+  Conjectures.PlanarFanBlowups.Minors
+  Conjectures.PlanarFanBlowups.Planar
+  Conjectures.PlanarFanBlowups.Tree
+  Conjectures.PlanarFanBlowups
   Conjectures.ConstantWeightStrongWom.Algorithm
   Conjectures.ConstantWeightStrongWom.Code
   Conjectures.ConstantWeightStrongWom.Labeling

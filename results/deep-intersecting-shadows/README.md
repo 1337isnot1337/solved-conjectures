@@ -16,6 +16,8 @@ Mark $`t+2I`$ points. An optimal family consists of
 
 [Balogh, Linz and Patkós, Conjecture 3.1](https://escholarship.org/content/qt8236n14k/qt8236n14k.pdf?t=s0ycfj#page=14) proposed using $`I=0`$. [Yang and Zhang](https://arxiv.org/pdf/2607.03026#page=3) showed that $`I=1`$ beats that choice whenever $`(t-1)(k-1)\ge2`$. The optimum may require more marked points. For instance $`t=4,k=3`$ gives $`I=3`$, so the lower level requires seven of ten marked points.
 
+**Which families are compared?** [Lluis Eriksson, Theorem 4.6](https://airr.science/papers/ARR-2026-2ZPF8A4YW99NZRJP/ARR-2026-2ZPF8A4YW99NZRJP-v1.pdf#page=14), obtained the same eventual index $`I`$ among the Frankl candidates in a [26 December 2026 deposit](https://airr.science/papers/ARR-2026-2ZPF8A4YW99NZRJP/). He asks in [Section 6, item 3](https://airr.science/papers/ARR-2026-2ZPF8A4YW99NZRJP/ARR-2026-2ZPF8A4YW99NZRJP-v1.pdf#page=18) whether that candidate is optimal among **all** intersecting families. [Theorem 3 here](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/deep-intersecting-shadows/PROOF.md) gives this global conclusion for fixed $`t,k\ge2`$ and sufficiently large $`r`$.
+
 ## The shadow problem
 
 [Li and Wu](https://arxiv.org/pdf/2612.34910v1#page=4) reduced the problem to maximizing the size of an intersecting family of $`(r+1)`$-sets minus the size of its shadow $`k`$ levels below. For $`t,k\ge2`$ and sufficiently large $`r`$ the only shadow optimizers, up to permutation, are the families meeting the marked set in at most $`I`$ points.

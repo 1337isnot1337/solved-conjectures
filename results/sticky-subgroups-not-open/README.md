@@ -20,7 +20,7 @@ Barnea, Ershov and Weigel show that sticky subgroups are rare when $`U`$ is an o
 
 The same construction gives new examples for two problems of [Caprace and Monod](https://arxiv.org/pdf/1801.05187#page=3).
 
-* *Problem 5.3: can such a simple group have a proper dense normal subgroup?* Yes, as [Pezzullo](https://hexagonmath.org/abs/2612.03077) showed first, on 16 December 2026. Here $`G`$ has one that is simple as an abstract group.
+* *Problem 5.3: can such a simple group have a proper dense normal subgroup?* Yes, as [Pezzullo](https://hexagonmath.org/abs/2612.03077) had already shown in a [preprint dated 16 December 2026](https://hexagonmath.org/abs/2612.03077). Here $`G`$ has one that is simple as an abstract group.
 * *Problem 5.4: can its inner automorphisms form a subgroup that is not closed?* Yes. This is the subject of [another entry](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/inner-automorphisms-not-closed/README.md), with a different proof.
 
 ## Verification

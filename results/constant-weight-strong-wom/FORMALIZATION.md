@@ -1,5 +1,7 @@
 # Lean formalization of the constant-weight strong WOM code
 
+[Farzan Ahmed Hossain](https://github.com/1337isnot1337/solved-conjectures/pull/3801) contributed the Lean formalization with Claude Opus 5.6.
+
 The Lean development proves the theorems of the [written proof](PROOF.md): the efficient code, its number of message bits, the capacity, the local labeling and the consequence for low-power cooling codes. No published theorem is assumed. Running time is measured in a small programming language defined in the development, as explained below. It is not stated for Turing machines.
 
 Main source: [ConstantWeightStrongWom.lean](../../lean/Conjectures/ConstantWeightStrongWom.lean). Parts: [programs and running time](../../lean/Conjectures/ConstantWeightStrongWom/PolyTime.lean), [algorithms](../../lean/Conjectures/ConstantWeightStrongWom/Algorithm.lean), [local labeling](../../lean/Conjectures/ConstantWeightStrongWom/Labeling.lean), [correctness](../../lean/Conjectures/ConstantWeightStrongWom/Code.lean), [rate](../../lean/Conjectures/ConstantWeightStrongWom/Rate.lean).
@@ -38,7 +40,7 @@ theorem messageBits_bounds {wₛ wₓ : ℝ} (h0 : 0 < wₓ) (h1 : wₓ < wₛ) 
 
 ## What running time means here
 
-Mathlib has no practical library for polynomial-time algorithms. The development therefore defines an inductive type `Prog` of programs on finite binary trees. The instructions return the input, a leaf, or the left or right subtree, and test two trees for equality. Programs are combined by pairing, composition, branching, and a loop along the right spine of a tree. A program is a finite term of this type and cannot call Lean functions.
+The development defines an inductive type `Prog` of programs on finite binary trees. The instructions return the input, a leaf, or the left or right subtree, and test two trees for equality. Programs are combined by pairing, composition, branching, and a loop along the right spine of a tree. A program is a finite term of this type and cannot call Lean functions.
 
 `Prog.time` charges every instruction the full size of its input plus the full size of its output, as if all data were copied, and charges a loop for every passage. Numbers are encoded in unary, so the encoded input has size $`O(n)`$. A `Prog` bound is thus a bound on a counted number of elementary tree operations. That such programs can be simulated on a Turing machine with polynomial overhead is not formalized.
 

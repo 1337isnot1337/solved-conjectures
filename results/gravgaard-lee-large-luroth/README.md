@@ -2,6 +2,8 @@
 
 **Proved.** Gives a positive-length ordinary sum interval for every lower digit threshold, using two expansions whose combined digits strictly increase.
 
+**Subsequent work.** [Ying Wai Lee](https://arxiv.org/pdf/2612.35048v1#page=2) credits Davis with the solution and [Theorem 3 of the 21 December preprint](https://arxiv.org/pdf/2612.35048v1#page=3) gives a positive interval for any positive weight and possibly unequal digit thresholds. The proof here also imposes strict interleaving on the two digit sequences.
+
 - [Complete proof](PROOF.md)
 - [Lean proof of the interval theorem and the strictly increasing interleaved digits](../../lean/Conjectures/GravgaardLeeLargeLuroth.lean)
 - [Independent audit and prior work](AUDIT.md)
