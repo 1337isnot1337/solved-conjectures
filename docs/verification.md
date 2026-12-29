@@ -6151,6 +6151,10 @@ Farzan Ahmed Hossain and Claude Opus 5.6 contributed [#3863](https://github.com/
 
 The Lean module [`RandomGraphRigidity.lean`](../lean/Conjectures/RandomGraphRigidity.lean) proves the theorem for all edge probabilities with $`np/\log n\to\infty`$, its version for global rigidity, the sharpness of the constant and every numbered statement of the written proof. No published theorem is assumed. A finite variance argument replaces the Aldous–Hoover theorem. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/random-graph-rigidity/FORMALIZATION.md).
 
+## The Stanley–Iarrobino property in codimension four
+
+The Lean module [`GorensteinFourSI.lean`](../lean/Conjectures/GorensteinFourSI.lean) proves without assumptions that every SI-sequence beginning with 1, 4 is the Hilbert function of a Gorenstein algebra in four variables over any field of characteristic zero. The converse is proved from one hypothesis, `TwoSection`, which states the two-section theorem of a preprint of Torregrosa Jiménez. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/gorenstein-four-si/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

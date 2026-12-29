@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Partial Lean proof of the Stanley–Iarrobino property in codimension four
+
+New Lean modules prove that [every SI-sequence beginning with 1, 4 is a Gorenstein Hilbert function in characteristic zero](results/gorenstein-four-si/FORMALIZATION.md). They prove the converse assuming the two-section theorem of Torregrosa Jiménez.
+
 ## 29 December 2026 — Lean proof on the rigidity of random graphs
 
 New Lean modules prove that [random graphs are rigid in almost every dimension that their number of edges allows](results/random-graph-rigidity/FORMALIZATION.md), with the version for global rigidity and the sharpness of the constant. A finite variance argument replaces the Aldous–Hoover theorem.

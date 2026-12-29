@@ -12187,6 +12187,33 @@ modules=(
   Conjectures.RandomGraphRigidity.Sparse
   Conjectures.RandomGraphRigidity.Tensor
   Conjectures.RandomGraphRigidity
+  Conjectures.GorensteinFourSI.Compare
+  Conjectures.GorensteinFourSI.Construct
+  Conjectures.GorensteinFourSI.Contraction
+  Conjectures.GorensteinFourSI.Contradiction
+  Conjectures.GorensteinFourSI.Defs
+  Conjectures.GorensteinFourSI.Descent
+  Conjectures.GorensteinFourSI.Duality
+  Conjectures.GorensteinFourSI.Failure
+  Conjectures.GorensteinFourSI.Fixed
+  Conjectures.GorensteinFourSI.Frame
+  Conjectures.GorensteinFourSI.General
+  Conjectures.GorensteinFourSI.GenericLine
+  Conjectures.GorensteinFourSI.Jacobian
+  Conjectures.GorensteinFourSI.Kernel
+  Conjectures.GorensteinFourSI.Leading
+  Conjectures.GorensteinFourSI.Lifting
+  Conjectures.GorensteinFourSI.Line
+  Conjectures.GorensteinFourSI.Locus
+  Conjectures.GorensteinFourSI.Multiplier
+  Conjectures.GorensteinFourSI.Numerics
+  Conjectures.GorensteinFourSI.Pencil
+  Conjectures.GorensteinFourSI.Profile
+  Conjectures.GorensteinFourSI.Special
+  Conjectures.GorensteinFourSI.Surface
+  Conjectures.GorensteinFourSI.Swap
+  Conjectures.GorensteinFourSI.TwoSection
+  Conjectures.GorensteinFourSI
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

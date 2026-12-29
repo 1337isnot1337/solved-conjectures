@@ -182,3 +182,4 @@ These results have a Lean proof of part of the stated claim, or a proof that ass
 | Okunev–Tkachenko on suitable sets in free groups of compact spaces | Partial | [Scope](../results/free-groups-suitable-sets/FORMALIZATION.md) |
 | Queffélec’s question on normal continued fractions and low digit complexity | Partial | [Scope](../results/queffelec-continued-fraction-normal/FORMALIZATION.md) |
 | Mauldin’s matrix-ring dimension problem | Partial | [Scope](../results/mauldin-matrix-subrings/FORMALIZATION.md) |
+| The Stanley–Iarrobino property in codimension four | Partial | [Scope](../results/gorenstein-four-si/FORMALIZATION.md) |
