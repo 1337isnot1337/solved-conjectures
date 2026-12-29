@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 624 ranked results:** ✅ 399 verified · 🟡🟢 87 partial · ⬜ 138 none
+**Lean proofs of the 624 ranked results:** ✅ 399 verified · 🟡🟢 88 partial · ⬜ 137 none
 ## Results
 
 The table counts results. A single entry can address several questions or strengthen an earlier answer. The symbols describe Lean coverage of the listed result. See [proof credits](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/prior-art-audit-20261214/lean-credit.md), [third catalogue review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/third-catalogue-review-20261228.md) and [priority corrections](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/priority-20261228.md).
@@ -257,7 +257,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **261.** [De Bernardi and coauthors on Banach spaces with packing and covering constant 2](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/separable-packing-constant/README.md) | ⬜ | **548.** [Ferreira–Simon's conjecture](results/ferreira-simon-beta-prime/) | ✅ |
 | **262.** [Fan’s interval Riesz capacity-ratio conjecture](results/fan-interval-riesz-capacity/) | ✅ | **549.** [Csordas–Vishnyakova conjecture](results/csordas-vishnyakova/) | ✅ |
 | **263.** [Swanepoel’s conjecture on infinite midpoint sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/infinite-midpoint-sets/README.md) | ✅ | **550.** [Novelli–Thibon's corrected monomial-product conjecture](results/novelli-thibon/) | 🟡 |
-| **264.** [De Bernardi and coauthors on packing constants of renormed Hilbert space](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hilbert-renorming-packing-constant/README.md) | ⬜ | **551.** [Cardon–Forgács–Piotrowski–Sorensen–White conjecture](results/cardon-zero-sector/) | ✅ |
+| **264.** [De Bernardi and coauthors on packing constants of renormed Hilbert space](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hilbert-renorming-packing-constant/README.md) | 🟡 | **551.** [Cardon–Forgács–Piotrowski–Sorensen–White conjecture](results/cardon-zero-sector/) | ✅ |
 | **265.** [De Bernardi and coauthors on packing constants of sums with ℓ₁](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/l1-sums-packing-constant/README.md) | ✅ | **552.** [Sagan–Swanson conjecture](results/sagan-swanson-normality/) | ✅ |
 | **266.** [Klee–Tricot’s conjecture on flats in convex tilings (“at most” version)](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/klee-tricot-flats/README.md) | ✅ | **553.** [Bernardi–Morales's delta-process conjecture](results/bernardi-morales-delta/) | ✅ |
 | **267.** [García-Ramos–Li on independent pairs in minimal systems](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/independent-pairs-minimal/README.md) | ✅ | **554.** [Gilmore's crossing–nesting conjecture](results/gilmore-crossing-nesting/) | ✅ |

@@ -8,6 +8,10 @@ Prove2Me verified [eleven more goals](https://github.com/1337isnot1337/solved-co
 
 The [formalization guide](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/formalization.md) now counts both sides of the delay-period classification, fixed-index oscillation for the Xi coefficients and the lower general position product gap. It also records partial proofs for convex subsets, ordinal graphs and disjoint-type guessing. All six entries keep their earlier-work credits and remain unranked.
 
+## 29 December 2026 — Partial Lean proof on packing constants of renormed Hilbert space
+
+New Lean modules prove [the theorem on products with a finite-dimensional space](results/hilbert-renorming-packing-constant/FORMALIZATION.md) without invoking a sphere packing bound. The explicit norm on Hilbert space is covered under Levenshtein's published bound for sphere packings.
+
 ## 29 December 2026 — Lean proof that Hilbert spaces have no disjoint convex tilings
 
 New Lean modules prove [that no weakly compactly generated Banach space has a disjoint tiling by convex bodies](results/disjoint-convex-tilings/FORMALIZATION.md). This includes all Hilbert spaces. The two published theorems used in the written proof are not needed.
