@@ -1,6 +1,8 @@
 # Sources and adversarial checks for the sharp sumset bounds
 
-Cinna Davis directed this work with OpenAI Codex. I checked the written proof on 11 December 2026. The [Lean record](../../../docs/verification/shared-lean-20261218.md#sumcurvemain) gives the statements, sources and commands for all three limits. There has been no independent mathematical review or external refereeing.
+Cinna Davis directed this work with OpenAI Codex. I checked the written proof on 11 December 2026. The [Lean record](../../../docs/verification/shared-lean-20261218.md#sumcurvemain) gives the statements, sources and commands for all three limits.
+
+**Later AI review.** On 22 December 2026 a [GPT-6 reviewer for Plasma AI](https://github.com/plasma-ai/erdos/blob/14395a4a7365b2a9884b34bd8436f879cf6b9974/wiki/problems/additive_combinatorics/E0819/claims/evidence/verify/whole_claim/review.md) tried to refute the shared construction for finite probability vectors, both bounds for 819 and the upper bound and attainment for 840. The reviewer found no refutation, and a [second GPT-6 grader](https://github.com/plasma-ai/erdos/blob/14395a4a7365b2a9884b34bd8436f879cf6b9974/wiki/problems/additive_combinatorics/E0819/claims/evidence/verify/whole_claim/grade.md) accepted all three verdicts. The [reviewed text](https://github.com/plasma-ai/erdos/blob/14395a4a7365b2a9884b34bd8436f879cf6b9974/wiki/problems/additive_combinatorics/E0819/claims/evidence/assets/whole_claim/subject.md) came from the 11 December argument. This review did not cover the full curve in Pikhurko’s Problem 11. We have no human referee report for these proofs.
 
 ## Exact scope and attribution
 

@@ -12,7 +12,7 @@ The [1982 question, Problem 2 on page 120](https://users.renyi.hu/~p_erdos/1982-
 
 **The question is independent of ZFC if ZFC is consistent.** The [CH construction](continuum-tree.md) has an independent set of size at least $(n+1)/3$ on every nonempty finite set of size $n$. The [iteration proof](iteration.md) constructs a model in which every graph of the specified order with a uniform positive independence fraction is countably colorable. Both directions start with the consistency of ZFC.
 
-The [first forcing proof](coloring.md) shows that the Proper Forcing Axiom already implies the negative answer. The [source and proof audit](coloring-audit.md) explains the distinction from the weaker near-linear question discussed under [Erdős 75](https://www.erdosproblems.com/75). These are written proofs without independent review or Lean verification.
+The [first forcing proof](coloring.md) shows that the Proper Forcing Axiom already implies the negative answer. The [source and proof audit](coloring-audit.md) explains the distinction from the weaker near-linear question discussed under [Erdős 75](https://www.erdosproblems.com/75). The iteration and the PFA consequence are written arguments. Lean verifies the tree construction and its consequence under CH.
 
 ## Other set-theoretic hypotheses
 
@@ -36,7 +36,9 @@ The finite separation uses Hall ratio at most $`4+\varepsilon`$ and a vector chr
 
 [Scope, attribution and author checks](tree-audit.md) · [Finite tree checks](check_trees.py) · [Finite repetition checks](check_repetitions.py)
 
-**Review record.** Independent proof review is pending. [Discussion and checks](https://github.com/1337isnot1337/solved-conjectures/issues/836) · [Original research files](https://github.com/1337isnot1337/solved-conjectures/tree/17fbd24838da0aff7b8081d6338b5e03d601893b/research/erdos-hajnal-szemeredi-independence).
+**Review of the fixed-fraction question.** On 22 December 2026, [Plasma AI’s GPT-6 reviewer](https://github.com/plasma-ai/erdos/blob/14395a4a7365b2a9884b34bd8436f879cf6b9974/wiki/problems/graph_coloring/E0075/claims/evidence/verify/whole_claim/report.md) tried to refute the CH construction, the forcing iteration and their joint consistency conclusion relative to ZFC. The reviewer found no refutation. A [separate GPT-6 grader](https://github.com/plasma-ai/erdos/blob/14395a4a7365b2a9884b34bd8436f879cf6b9974/wiki/problems/graph_coloring/E0075/claims/evidence/verify/whole_claim/grade.md) accepted that assessment. The [reviewed text](https://github.com/plasma-ai/erdos/blob/14395a4a7365b2a9884b34bd8436f879cf6b9974/wiki/problems/graph_coloring/E0075/claims/evidence/assets/whole_claim/subject.md) includes the properness argument but excludes the separate consequence under the Proper Forcing Axiom. This was an AI review of the written argument. No human referee report is recorded here.
+
+[Discussion and checks](https://github.com/1337isnot1337/solved-conjectures/issues/836) · [Original research files](https://github.com/1337isnot1337/solved-conjectures/tree/17fbd24838da0aff7b8081d6338b5e03d601893b/research/erdos-hajnal-szemeredi-independence).
 
 If you use these results, please credit the authors of the original problem and the proof you use, and cite [Cinna Davis’s site](https://itsdavis.com/) and [the specific result or proof you used](https://github.com/1337isnot1337/solved-conjectures/tree/main/results/erdos-hajnal-szemeredi-independence).
 
