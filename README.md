@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 624 ranked results:** ✅ 402 verified · 🟡🟢 89 partial · ⬜ 133 none
+**Lean proofs of the 624 ranked results:** ✅ 403 verified · 🟡🟢 89 partial · ⬜ 132 none
 ## Results
 
 The table counts results. A single entry can address several questions or strengthen an earlier answer. The symbols describe Lean coverage of the listed result. See [proof credits](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/prior-art-audit-20261214/lean-credit.md), [third catalogue review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/third-catalogue-review-20261228.md) and [priority corrections](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/priority-20261228.md).
@@ -230,7 +230,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **234.** [Chen’s prescribed-parity exact-one-marker conjecture](results/chen-prescribed-parity-exact-one-marker/) | ⬜ | **521.** [Mobile general position complexity](results/mobile-general-position-complexity/) | 🟡 |
 | **235.** [Alon–Erdős–Holzman–Krivelevich clique saturation conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-erdos-holzman-krivelevich/README.md) | ✅ | **522.** [Builder–Blocker general position complexity conjecture](results/builder-blocker-general-position-complexity/) | 🟡 |
 | **236.** [Weetman’s finiteness conjecture](results/weetman-locally-strongly-regular/) | 🟡 | **523.** [Misère Domination Game](results/misere-domination-game/) | ✅ |
-| **237.** [Billey–Konvalinka–Swanson’s skew-tableau normality conjecture](results/bks-skew-normality/) | ⬜ | **524.** [Plambeck–Siegel infinite quotient conjecture for 0.3312](results/plambeck-siegel-03312/) | ✅ |
+| **237.** [Billey–Konvalinka–Swanson’s skew-tableau normality conjecture](results/bks-skew-normality/) | ✅ | **524.** [Plambeck–Siegel infinite quotient conjecture for 0.3312](results/plambeck-siegel-03312/) | ✅ |
 | **238.** [Billey–Konvalinka–Swanson’s tableau local limit conjecture](results/bks-tableau-local-limit/) | ✅ | **525.** [Friman–Nivasch’s Grundy-value-three gap question for i-Mark](results/imark-grundy-three-gap/) | ✅ |
 | **239.** [Zanello on the first half of level Hilbert functions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-first-half/README.md) | ✅ | **526.** [Chandran–Di Stefano–Haritha–Thomas–Tuite general-position conjecture](results/general-position-nordhaus-gaddum/) | ✅ |
 | **240.** [Zanello’s question on unimodal level Hilbert functions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-unimodality/README.md) | ✅ | **527.** [The lower oriented general position NP-hardness conjecture](results/lower-oriented-general-position-np-hardness/) | 🟡 |

@@ -19810,7 +19810,32 @@ run_cmd do
     `TreeTreewidthGrids.not_bounded_degree_seven,
     `TreeTreewidthGrids.treeTreewidth_le_treewidth,
     `TreeTreewidthGrids.card_clique_le,
-    `TreeTreewidthGrids.treeTreewidth_top]
+    `TreeTreewidthGrids.treeTreewidth_top,
+    `BksSkewNormality.normal_iff,
+    `BksSkewNormality.boundary,
+    `BksSkewNormality.unif_standard,
+    `BksSkewNormality.schur_expansion,
+    `BksSkewNormality.coupling,
+    `BksSkewNormality.card_shape,
+    `BksSkewNormality.mult_tr,
+    `BksSkewNormality.exists_col,
+    `BksSkewNormality.first_row,
+    `BksSkewNormality.choose_bound,
+    `BksSkewNormality.variance_content,
+    `BksSkewNormality.Prof.mean_content,
+    `BksSkewNormality.rowTop_le,
+    `BksSkewNormality.colTop_le,
+    `BksSkewNormality.lines_rows,
+    `BksSkewNormality.lines_cols,
+    `BksSkewNormality.hook_bound,
+    `BksSkewNormality.straight.small,
+    `BksSkewNormality.sd_mix,
+    `BksSkewNormality.var_mean_le_sharp,
+    `BksSkewNormality.dominant,
+    `BksSkewNormality.straight.D12_row,
+    `BksSkewNormality.concentration,
+    `BksSkewNormality.skew_iff_sdiff,
+    `BksSkewNormality.longest_eq_arm_leg]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
