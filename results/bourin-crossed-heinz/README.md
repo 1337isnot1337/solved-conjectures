@@ -4,7 +4,7 @@
 
 **Lean status:** none.
 
-If both input matrices have all their eigenvalues in one positive interval whose upper endpoint is at most √2 times its lower endpoint, Bourin’s crossed-Heinz inequality holds for every exponent and every unitarily invariant norm, in every finite dimension. The proof gives the leading deficit for each sum of the largest singular values, including at repeated eigenvalues. It also identifies the ranks at which equality persists for every positive-definite shift. [Tian and Xu, version 3](https://arxiv.org/pdf/2611.35532v3) prove the unrestricted inequality.
+If both input matrices have all their eigenvalues in one positive interval whose upper endpoint is at most √2 times its lower endpoint, Bourin’s crossed-Heinz inequality holds for every $`0\lt t\lt1`$ and every unitarily invariant norm, in every finite dimension. The proof gives the leading deficit for each sum of the largest singular values, including at repeated eigenvalues. It also identifies the ranks at which equality persists for every positive-definite shift. [Tian and Xu, version 3](https://arxiv.org/pdf/2611.35532v3) prove the unrestricted inequality.
 
 A second dimension-free theorem gives a quantitative neighbourhood of every positive definite pair of equal matrices, including repeated eigenvalues and every interior exponent. [Theorem and rank equality](ARBITRARY-CENTRES.md) · [Sources and independent review](ARBITRARY-CENTRES-REVIEW.md) · [Rational checks](verify_arbitrary_centres.py)
 

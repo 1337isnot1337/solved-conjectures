@@ -36,6 +36,8 @@ reciprocal sum below two. We do not claim the conjecture in full.
 
 [Will Howe, Grant Huffman, Jensen Kohlmeyer and Liam Kruer, Theorem 1](https://github.com/Ghuffy1/erdos-124/blob/aed32fe1e1c16954c178fa384f08855624f92984/paper/Powers.tex#L55-L85), dated 12 December 2026, also give cofiniteness after deleting any finite set of labels, under the same hypotheses with all bases at least three. This includes equality in the reciprocal sum. One may choose the cutoff above all deleted exponents. Conversely a fixed cutoff deletes only finitely many labels. [Plasma AI’s account](https://erdosproblems.ai/wiki/problems/diophantine_problems/E0124/claims/2026_12_12_howe_huffman_kohlmeyer_kruer) records the manuscript’s AI assistance and explains why the available times do not settle priority between the two reports. Neither cofiniteness statement alone gives the split count above.
 
+**When two is a base.** The gcd condition gives an odd base as well. Infinitely many of its allowed powers have the same odd residue modulo $`2^s`$. Taking up to $`2^s-1`$ distinct powers from that class gives a fixed representative sum for every residue. Above the largest such sum, subtract the representative of the required residue and use the binary expansion of the remainder. Every binary exponent used is at least $`s`$.
+
 ## Density for general sequences
 
 In 1989 Erdős asked whether bounded gaps alone imply that the subset sums
