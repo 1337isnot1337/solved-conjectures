@@ -4,6 +4,8 @@
 
 26 November 2026
 
+**Growing cutoffs.** [Chengyi Fang’s 9 December paper, Theorem 1](https://hexagonmath.org/pdf/2612.00873v1#page=1) gives simple negative zeros for every integer $`n^\alpha\le j\le n`$ once $`n`$ is sufficiently large for a fixed $`\alpha>0`$. This includes the asymptotic range of the analytic theorem in the 26 November draft. [Theorem 6](https://hexagonmath.org/pdf/2612.00873v1#page=7) puts the largest cutoff admitting a nonreal zero at $`(1/2+o(1))W(n)^{3/2}`$, where $`W(n)e^{W(n)}=n`$. The explicit finite thresholds here require a separate comparison.
+
 Let $`P_{n,j}(t)`$ count the set partitions of $`[n]`$ by their number of blocks of size at least $`j`$. All block sizes are allowed.
 
 **Analytic theorem.** If $`n\ge j\ge1024`$ and $`j^2\ge16n(1+\log n)`$, then $`P_{n,j}`$ has simple negative roots. In particular, for every fixed degree $`d\ge1`$, all sufficiently large cutoffs $`j`$ give simple negative roots throughout $`dj\le n<(d+1)j`$. This also covers growing degrees. For example, at $`n=\lfloor j^{3/2}\rfloor`$, the inequality holds for all sufficiently large $`j`$ and the degree tends to infinity.

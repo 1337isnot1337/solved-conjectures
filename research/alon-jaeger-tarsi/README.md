@@ -4,6 +4,8 @@
 
 An earlier [theorem of Nazeeh Abdul-Hadi](https://zenodo.org/records/25643548/files/critical.pdf#page=1), Theorem 1.1(3), also avoids one extra nonzero linear form in dimensions through 20. The extra constraint matters when comparing the two results. The source survey below records the position in November.
 
+**Interpolation.** [Amir Jafari, version 3, Theorem 1.1](https://hexagonmath.org/pdf/2612.04439v3#page=1) shows that for every field of order $`Q\ge4`$, the vectors avoiding both lists of forbidden coordinates determine every polynomial of total degree at most $`Q-4`$. The [discussion of prior work](https://hexagonmath.org/pdf/2612.04439v3#page=4) credits Wang and Yang for order five and affine avoidance. The earlier version of Jafari’s paper left order five open.
+
 **November checkpoint.** The results below are a structural reduction, not a proof of the conjecture, a newly solved named conjecture, or a record finite-dimensional bound. Written proof; no Lean verification claimed. Research checkpoint, 2026-11-23 CST.
 
 ## Exact target and source audit

@@ -4,6 +4,8 @@ Research checkpoint, 20 November 2026 (America/Chicago). The full conjecture rem
 unresolved in this investigation. No new order is claimed and no item is
 added to the resolved-conjecture count.
 
+[Sidhartha Mani and Pranjal Mittal, Theorem 1.1](https://hexagonmath.org/pdf/2612.02252v1#page=2) settle the line sum $`k=n-1`$ in Minc’s Conjecture 24. The minimum permanent among nonnegative integer matrices of order $`n`$ is then the derangement number $`D_n`$, attained exactly by $`J-P`$ for a permutation matrix $`P`$. The argument for this line sum does not settle all $`k`$.
+
 ## Exact target
 
 For integers $`1\leq k\leq n`$, let $`\Delta_n^k`$ be the nonnegative integer

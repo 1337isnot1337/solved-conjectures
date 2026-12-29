@@ -2,6 +2,8 @@
 
 14 December 2026. Structural result toward the [online and ordinary Rota problems](https://arxiv.org/abs/1312.5953), #298. Direct written self-audit; no independent review or Lean. Credits Bollen–Draisma's missing-coordinate graph and odd-cycle obstruction, and [Ercan's alternating and flag methods](https://arxiv.org/html/2612.11180v1). Only the stated two-late-row complete-flag model is addressed. In particular, the unrestricted one-copy conjecture is not resolved.
 
+**Flag hypotheses.** [Eren Ercan’s Theorem 28](https://arxiv.org/pdf/2612.11136#page=29) permits one unrestricted last basis for grades of dimension at most two. [Theorem 29](https://arxiv.org/pdf/2612.11136#page=31) allows several unrestricted final bases under additional assumptions, but their number cannot exceed the smallest grade dimension. For a complete flag that minimum is one. Here two late bases lead to an explicit cycle coefficient for a fixed schedule.
+
 Suppose the n−2 known rows are bases adapted to one complete flag, each having one vector at every grade from 1 to n. Fix a grade schedule in which the known rows are permutations of these n grades and every column has n−2 distinct known grades. The graph on grades, with one edge per column joining its two missing grades, is a loopless 2-regular multigraph. The two parallel edges of a double pair are a cycle of length two.
 
 Fix an ordered coordinate split of the flag and its volume form. Consider the polynomial obtained by taking the product of full column determinants and alternating independently over both unknown rows. Write D for the product of the n input determinants, one for each input basis in the fixed input ordering. The coefficient of D, up to the single sign coming from chosen orderings, is

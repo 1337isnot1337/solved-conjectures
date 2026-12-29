@@ -2,6 +2,8 @@
 
 26 November 2026
 
+**Interlacing comparison.** [Fang’s Theorem 8](https://hexagonmath.org/pdf/2612.00873v1#page=14) gives strict interlacing between any two positive-degree rows in $`[N-j,N]`$ at sufficiently large $`N`$ in its growing-cutoff range. In particular it covers the consecutive pairs with $`N\le4j`$ for sufficiently large $`N`$. The calculation and explicit cutoffs below concern specified finite ranges as well.
+
 For $`P_{n,j}(t)`$ counting ordinary set partitions of $`[n]`$ by the number of blocks of size at least $`j`$, the following ranges admit the oriented consecutive interleaving in the conjecture.
 
 - Every cutoff $`j\ge2`$ and every pair with $`n+1<2j`$.

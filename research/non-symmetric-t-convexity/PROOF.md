@@ -14,6 +14,8 @@ and *$`t`$-convex* if the inequality holds for all $`x,y\in I`$. No regularity o
 
 Lewicki and Olbryś proved that the implication fails on $`\mathbb R`$ for transcendental $`t`$. We recall the reason at the end. So it holds on $`\mathbb R`$ if and only if $`t`$ is algebraic.
 
+**Prior work.** [Paolo Leonetti, Theorem 1.3, July 2026](https://arxiv.org/pdf/2608.00067v1#page=2) answered Páles’s question for $`t=1/3`$ on the real line and [proved density of the admissible parameters](https://arxiv.org/pdf/2608.00067v1#page=4). The theorem here treats every algebraic parameter in the interval and works on arbitrary nondegenerate real intervals.
+
 Throughout, $`s=1-t`$.
 
 ## 0. Reduction and notation

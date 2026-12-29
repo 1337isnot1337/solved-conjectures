@@ -8,6 +8,10 @@
 
 **Order six.** [Yi Yu, version 4](https://zenodo.org/records/24567552/files/Lieb_S6_v4.pdf#page=1) reports the inequality for all 317 subgroup and irreducible-character pairs up to conjugacy in $`S_6`$. The revision supplies proofs of the eighteen pairs previously conditional. The orbit hypothesis used here permits other orders.
 
+[Jon McBee’s 29 November preprint, Theorem 1.1](https://hexagonmath.org/pdf/2611.01309v1#page=2) also treats all subgroups of $`S_6`$ and their irreducible characters. [Section 9](https://hexagonmath.org/pdf/2611.01309v1#page=11) describes a Lean formalization. We have not replayed it.
+
+**Other permutation actions.** [Yi Yu’s separate family archive](https://zenodo.org/records/24574469) treats subgroups of affine and projective groups. For example, Theorem A in `targets/lieb_family_round2/PROOF_R2.md` covers every subgroup of $`\mathrm{AGL}(1,p)`$ for every prime $`p`$. These are computer-assisted claims for specific actions. Our transitive criterion instead bounds degree in terms of a stabilizer.
+
 For all subgroups of $`S_5`$, see the two separate manuscripts by [Yi Yu](https://doi.org/10.5281/zenodo.24549308) and [Jon McBee, Theorem 1.1](https://zenodo.org/records/24596022/files/mcbee-2026-lieb-order-5.pdf#page=2), first posted on 26 and 27 November respectively. [Yu’s 2 December version](https://zenodo.org/records/24764459/files/lieb_s5_rewrite_1202.pdf#page=1) covers all 78 irreducible-character cases up to subgroup conjugacy. These are results in a fixed degree.
 
 The results on [ordinary immanants](https://arxiv.org/abs/2612.21528) and [the full symmetric group](https://hexagonmath.org/2612.02081) take $`G=S_n`$. The [degree-seven result](https://hexagonmath.org/pdf/2612.01250v1#page=1) covers every subgroup of $`S_7`$. None of these statements covers arbitrary subgroups in every degree.
