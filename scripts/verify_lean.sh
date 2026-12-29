@@ -11399,6 +11399,24 @@ modules=(
   Conjectures.ConstantWeightStrongWom.PolyTime
   Conjectures.ConstantWeightStrongWom.Rate
   Conjectures.ConstantWeightStrongWom
+  Conjectures.PsEarPurity.Boxes
+  Conjectures.PsEarPurity.Certificates
+  Conjectures.PsEarPurity.CheckFour
+  Conjectures.PsEarPurity.CheckFourFirst
+  Conjectures.PsEarPurity.CheckThree
+  Conjectures.PsEarPurity.Defs
+  Conjectures.PsEarPurity.Examples
+  Conjectures.PsEarPurity.Faces
+  Conjectures.PsEarPurity.FiniteCheck
+  Conjectures.PsEarPurity.NormalForm
+  Conjectures.PsEarPurity.Obstructions
+  Conjectures.PsEarPurity.SphereEars
+  Conjectures.PsEarPurity.Table
+  Conjectures.PsEarPurity.ThreeTops
+  Conjectures.PsEarPurity.Thresholds
+  Conjectures.PsEarPurity.TwoBalls
+  Conjectures.PsEarPurity.TwoBlocks
+  Conjectures.PsEarPurity
   Conjectures.HouWangSharedNeighbors.Arith
   Conjectures.HouWangSharedNeighbors.Balance
   Conjectures.HouWangSharedNeighbors.Cases

@@ -1,5 +1,7 @@
 # Lean formalization of the shared-neighbor theorem
 
+[Farzan Ahmed Hossain](https://github.com/1337isnot1337/solved-conjectures/pull/3804) contributed the Lean formalization with Claude Opus 5.6. The written proof is by OpenAI Codex and Cinna Davis.
+
 The Lean module proves the full written theorem: the exact Turán number of the expansion $`T^{(r)}`$ and every extremal family, for each fixed $`r\ge4`$ and all sufficiently large $`n`$. No published theorem is assumed. The main statements are `HouWangSharedNeighbors.extremizers` and `HouWangSharedNeighbors.turan_number`.
 
 [Lean source](../../lean/Conjectures/HouWangSharedNeighbors.lean) · [Definitions](../../lean/Conjectures/HouWangSharedNeighbors/Defs.lean)
@@ -53,7 +55,7 @@ The formal proof follows the written one, with these published inputs replaced b
 * The edge bound for graphs with bounded degree and matching number, with the structure near equality, is in [GraphBound.lean](../../lean/Conjectures/HouWangSharedNeighbors/GraphBound.lean). It uses the Tutte–Berge barrier already in the shared package.
 * The minimum number of triangles in a $`2l`$-regular graph on $`4l+1`$ vertices and the uniqueness of the first core graph are proved in [Triangles.lean](../../lean/Conjectures/HouWangSharedNeighbors/Triangles.lean) and [Uniqueness.lean](../../lean/Conjectures/HouWangSharedNeighbors/Uniqueness.lean).
 
-The pair counting lemma of the written proof corresponds to `counting_lemma` in [CountingLemma.lean](../../lean/Conjectures/HouWangSharedNeighbors/CountingLemma.lean). There a pair or triple $`P`$ is rich if no set of at most $`L`$ points meets $`E\setminus P`$ for every member $`E`$ containing $`P`$. The text asks instead for a large matching in the link, which is the same condition up to constant factors in the threshold. The Lean lemma does not need the upper bound $`U\le M`$, and its bounded constants are existential. The graphs `J` come from sum classes modulo an odd number in [InnerGraph.lean](../../lean/Conjectures/HouWangSharedNeighbors/InnerGraph.lean), which replaces the cyclic construction of the text. The case comparison of Section 7, including the tie $`c=l`$, is `compare` in [Cores.lean](../../lean/Conjectures/HouWangSharedNeighbors/Cores.lean).
+The pair counting lemma of the written proof corresponds to `counting_lemma` in [CountingLemma.lean](../../lean/Conjectures/HouWangSharedNeighbors/CountingLemma.lean). There a pair or triple $`P`$ is rich if no set of at most $`L`$ points meets $`E\setminus P`$ for every member $`E`$ containing $`P`$. The text asks instead for a large matching in the link, which is the same condition up to constant factors in the threshold. The Lean lemma does not need the upper bound $`U\le M`$, and its bounded constants are existential. The graphs `J` come from sum classes modulo an odd number in [InnerGraph.lean](../../lean/Conjectures/HouWangSharedNeighbors/InnerGraph.lean), which replaces the cyclic construction of the text. The case comparison of Section 7, including the pair-count tie $`c=l`$ that favors Family 1, is `compare` in [Cores.lean](../../lean/Conjectures/HouWangSharedNeighbors/Cores.lean).
 
 ## Scope
 

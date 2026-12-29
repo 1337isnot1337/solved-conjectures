@@ -69,4 +69,4 @@ In Family 2 every set containing at least three vertices of $`W`$ is present, an
 
 **Verification.** Independently reviewed written proof within the project. The finite checks are supplementary.
 
-**Lean status:** full. The Turán number and all extremal families are [formalized in Lean](FORMALIZATION.md) without assumptions.
+**Lean status:** full. For the trees and uniformities above, the [Lean proof](FORMALIZATION.md) gives the exact Turán number and all extremal families for every sufficiently large order. It does not give an explicit threshold.
