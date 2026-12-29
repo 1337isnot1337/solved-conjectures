@@ -9,6 +9,10 @@ Let $`1\le a_1\lt\cdots\lt a_m\le N`$ be integers with all nonempty consecutive 
 
 The idea is to work with one arithmetic progression of sums per prime per run. At a location covered by many such progressions, we can arrange for too many **distinct** sums to be near one real number.
 
+**Periodic gaps.** [Yi Yu, Theorem 1](https://zenodo.org/records/24765759/files/ext_erdosproblems_357_bigtheta_version_sc_ext2.pdf#page=2) fixes a period of positive gaps and the starting residue modulo their sum. For a mean gap $`u`$ a finite congruence test gives an integer $`d`$ such that the maximum length is $`2\sqrt{dN/u}+O(N^{1/4})`$. This gives a sharper bound on a single run with that fixed pattern. The estimates here also treat many disjoint runs with bounded errors in the partial sums.
+
+**Two possible errors.** [Yu’s prefix estimate](https://zenodo.org/records/24705677/files/ext_erdosproblems_357_i_sc_ext1.pdf#page=2) gives a power saving in a special case. Let $`x_1<\cdots<x_k`$ be integers in $`[1,N]`$ whose gaps have at most $`m-1`$ strict descents or at most $`m-1`$ strict ascents, with $`1\le m\le N`$. If every $`\sum_{i\le j}(a_i-x_i)`$ is zero or one and $`a`$ has distinct consecutive sums, then $`k-1\ll N^{4/5}m^{1/5}`$. Here the polynomial corollary allows any fixed bound on the errors, with a polynomial model for the partial sums.
+
 ## 1. A finite estimate for one common slope
 
 A run is an interval $I$ of term indices. For $`[i,i+p-1]\subset I`$ write
