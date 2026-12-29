@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Partial Lean proof on Mauldin’s matrix-ring dimension problem
+
+New Lean modules prove that [Borel subrings of the real two-by-two matrices have the dimensions 2, 3 and 4 above dimension one](results/mauldin-matrix-subrings/FORMALIZATION.md), assuming a Fourier decay theorem of Orponen, de Saxcé and Shmerkin. Frostman’s lemma for analytic sets and the Edgar–Miller theorems are proved.
+
 ## 29 December 2026 — Lean proof on the values of polynomial removal thresholds
 
 New Lean modules prove that [the polynomial removal thresholds of 3-chromatic graphs are dense in the interval from 0 to 1/3](results/polynomial-removal-thresholds-dense/FORMALIZATION.md), and the lower bound by the circular chromatic number. This answers questions of Gishboliner, Jin and Sudakov.

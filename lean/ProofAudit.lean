@@ -20519,7 +20519,24 @@ run_cmd do
     `PolynomialRemovalThresholdsDense.polyRemovalThreshold_cycleGraph_ge,
     `PolynomialRemovalThresholdsDense.polyRemovalThreshold_completeGraph_ge,
     `PolynomialRemovalThresholdsDense.polyRemovalThreshold_graphH8_ge,
-    `PolynomialRemovalThresholdsDense.nonempty_cycleGraph_iso_circularClique]
+    `PolynomialRemovalThresholdsDense.nonempty_cycleGraph_iso_circularClique,
+    `MauldinMatrixSubrings.gap_theorem,
+    `MauldinMatrixSubrings.matDim_mem,
+    `MauldinMatrixSubrings.borel_spectrum,
+    `MauldinMatrixSubrings.borel_spectrum_unital,
+    `MauldinMatrixSubrings.analytic_spectrum,
+    `MauldinMatrixSubrings.analytic_spectrum_unital,
+    `MauldinMatrixSubrings.mauldin_problem_4_6,
+    `MauldinMatrixSubrings.borel_spectrum_above_two,
+    `MauldinMatrixSubrings.matDim_eq_three_or_four,
+    `MauldinMatrixSubrings.exists_isKernel,
+    `MauldinMatrixSubrings.exists_subring_of_mem_spec,
+    `MauldinMatrixSubrings.erdos_volkmann,
+    `MauldinMatrixSubrings.edgar_miller_real,
+    `MauldinMatrixSubrings.edgar_miller_complex,
+    `MauldinMatrixSubrings.exists_frostman_ball,
+    `MauldinMatrixSubrings.dimH_cyl,
+    `MauldinMatrixSubrings.matDim_eq]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

@@ -14,6 +14,8 @@ The [proof](PROOF.md) establishes a more general fact along the way. In every fi
 
 [Sources and self-audit](REVIEW.md) · [Exact matrix check](check.py) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1485)
 
-Developed with OpenAI Codex in Cinna Davis’s solved-conjectures project. Written proof with a self-audit. No independent mathematical review, Lean verification or external refereeing.
+Developed with OpenAI Codex in Cinna Davis’s solved-conjectures project. Written proof with a self-audit. No independent mathematical review or external refereeing.
+
+**Lean status:** partial. The [Lean formalization](FORMALIZATION.md) proves the classification and the dimension gap from one assumed published theorem, the Fourier decay theorem of Orponen, de Saxcé and Shmerkin. The existence of rings of every listed dimension, and the classification above dimension two, are proved without it.
 
 If you use this result, please credit Mauldin for the problem and cite [Cinna Davis](https://itsdavis.com/) and [the proof in this repository](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mauldin-matrix-subrings/PROOF.md). For author context, see [GitHub](https://github.com/1337isnot1337) and [X](https://x.com/1337isnot1337).

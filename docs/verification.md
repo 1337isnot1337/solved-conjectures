@@ -6123,6 +6123,10 @@ The Lean module [`FreeGroupsSuitableSets.lean`](../lean/Conjectures/FreeGroupsSu
 
 The Lean module [`PolynomialRemovalThresholdsDense.lean`](../lean/Conjectures/PolynomialRemovalThresholdsDense.lean) proves every numbered statement: the lower bound by the circular chromatic number, the structure theorem for graphs of large minimum degree, and the density of the values. The theorem of Gishboliner, Jin and Sudakov on homomorphism thresholds and the theorem of Tardif on products are proved too. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/polynomial-removal-thresholds-dense/FORMALIZATION.md).
 
+## Mauldin’s matrix-ring dimension problem
+
+The Lean module [`MauldinMatrixSubrings.lean`](../lean/Conjectures/MauldinMatrixSubrings.lean) proves the classification of dimensions and the gap theorem for coordinatewise rings from one hypothesis, `ODSTheorem`, which states Theorem 1.5 of Orponen, de Saxcé and Shmerkin on Fourier decay. The examples of every listed dimension, the classification above dimension two, Frostman’s lemma for analytic sets and the Edgar–Miller theorems are proved without it. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/mauldin-matrix-subrings/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

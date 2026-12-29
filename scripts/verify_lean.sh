@@ -12048,6 +12048,27 @@ modules=(
   Conjectures.PolynomialRemovalThresholdsDense.Tight
   Conjectures.PolynomialRemovalThresholdsDense.UpperBound
   Conjectures.PolynomialRemovalThresholdsDense
+  Conjectures.MauldinMatrixSubrings.Array
+  Conjectures.MauldinMatrixSubrings.CharProd
+  Conjectures.MauldinMatrixSubrings.ClassDecay
+  Conjectures.MauldinMatrixSubrings.ClassUniform
+  Conjectures.MauldinMatrixSubrings.Classification
+  Conjectures.MauldinMatrixSubrings.Content
+  Conjectures.MauldinMatrixSubrings.ContentDim
+  Conjectures.MauldinMatrixSubrings.EdgarMiller
+  Conjectures.MauldinMatrixSubrings.ErdosVolkmann
+  Conjectures.MauldinMatrixSubrings.Examples
+  Conjectures.MauldinMatrixSubrings.FourierInput
+  Conjectures.MauldinMatrixSubrings.Frostman
+  Conjectures.MauldinMatrixSubrings.FrostmanBall
+  Conjectures.MauldinMatrixSubrings.GapTheorem
+  Conjectures.MauldinMatrixSubrings.MatrixAlgebra
+  Conjectures.MauldinMatrixSubrings.MatrixDim
+  Conjectures.MauldinMatrixSubrings.Products
+  Conjectures.MauldinMatrixSubrings.Projection
+  Conjectures.MauldinMatrixSubrings.Retention
+  Conjectures.MauldinMatrixSubrings.Selection
+  Conjectures.MauldinMatrixSubrings
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
