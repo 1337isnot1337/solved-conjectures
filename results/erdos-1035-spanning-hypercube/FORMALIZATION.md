@@ -22,6 +22,8 @@ The excerpt leaves out the proofs that `cube` is symmetric and loopless. `IsCont
 
 The argument is the one in [Howe, Huffman, Kohlmeyer and Kruer’s paper](https://github.com/Ghuffy1/erdos-1035/blob/a02763479f438d594f013702d746c251490cf29b/paper/Spanning_Hypercubes.pdf). It uses uniform completions and joint moments, not the weighted permutation and pair measures of the [written proof](proof.md) here. These modules were written from the paper. They contain nothing from the authors’ own [Lean proof](https://github.com/Ghuffy1/erdos-1035/blob/a02763479f438d594f013702d746c251490cf29b/Erdos1035.lean), which has separate terms.
 
+[Section 1 of the paper](https://github.com/Ghuffy1/erdos-1035/blob/a02763479f438d594f013702d746c251490cf29b/paper/Spanning_Hypercubes.tex#L65) credits [OpenAI’s hypercube Ramsey argument](https://github.com/openai/math/tree/231fff3d84657fd4e36282e32c099d048bbe6b68/preprints/The-hypercube-Ramsey-number-has-linear-order-September-23-2026) for the shared samples, heights and hidden sequence. The authors also [credit](https://github.com/Ghuffy1/erdos-1035/blob/a02763479f438d594f013702d746c251490cf29b/paper/Spanning_Hypercubes.tex#L339) [Coulson and Perarnau](https://arxiv.org/abs/1711.02916) for the switching method. The [Lean implementation commit](https://github.com/1337isnot1337/solved-conjectures/commit/82e4184c22e57817d5ef993345beed9723a7cbdc) lists Claude Opus 5.6 as a co-author.
+
 ## Scope
 
 The constants are not optimized. The proof takes $`\eta=1/(8\cdot 10^{288})`$ and does not compute $`N`$ or $`c`$. The written proof states the bipartite form with a missing fraction of $`10^{-200}`$, and that value is not checked in Lean.
