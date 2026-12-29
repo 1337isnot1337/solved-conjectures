@@ -17,7 +17,7 @@ Claude wrote the proof. Two separate sessions that did not develop it, one with 
 - In Lemma 6, that the sets $`R_q`$ are closed, that a label in $`B_k`$ gives an admissible point, and that the order of the choices fits the order in which the label sets are defined.
 - The use of Lavrentieff’s theorem and the embedding in Section 6.
 
-They used the standard theorems of dimension theory without checking them. They did not check the wording of the question in the book or search for earlier work. This is an internal mathematical review by AI systems. The proof has not been refereed or formalized.
+They used the standard theorems of dimension theory without checking them. They did not check the wording of the question in the book or search for earlier work. This is an internal mathematical review by AI systems. The proof has not been refereed. A [Lean formalization](FORMALIZATION.md) was added after these readings.
 
 ## Earlier work
 

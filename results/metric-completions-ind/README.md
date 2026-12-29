@@ -28,4 +28,4 @@ The construction is a variant of one by Lucas Wiman and Codex in the [Topology b
 
 The proof works in ZFC and uses no computation.
 
-**Lean status.** Not formalized. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3302).
+**Lean status:** full. The theorem, its corollary and the answer to the question are [formalized in Lean](FORMALIZATION.md) without assumptions. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3302).

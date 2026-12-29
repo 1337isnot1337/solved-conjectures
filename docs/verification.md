@@ -5968,6 +5968,10 @@ The Lean module [`SubmaximalMinorsGin.lean`](../lean/Conjectures/SubmaximalMinor
 
 The Lean module [`RamaniCrownBlocks.lean`](../lean/Conjectures/RamaniCrownBlocks.lean) proves the lower bound, the exact ratio in the stated range, the classification of the optimal pairs, the exception of order eight and the bound for the linear Turán number. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/ramani-crown-blocks/FORMALIZATION.md).
 
+## Kulesza’s question on metric completions and dimension
+
+The Lean module [`MetricCompletionsInd.lean`](../lean/Conjectures/MetricCompletionsInd.lean) proves the theorem for every cube, the corollary with infinite dimension and the theorems of dimension theory that they need. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/metric-completions-ind/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite
