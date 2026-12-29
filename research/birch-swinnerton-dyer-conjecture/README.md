@@ -2,6 +2,8 @@
 
 **Source update, 29 December 2026.** [OpenAI’s 25 December preprint](https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026/paper.pdf#page=1) claims the strong Birch and Swinnerton-Dyer formula for every elliptic curve over $`\mathbb Q`$. This includes both rank equality and the leading coefficient asked about below. I compared the statement with this note. I have not verified the argument. The earlier search and suggestions below predate that claim.
 
+**Rank versus the leading coefficient.** [OpenAI’s release history](https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/history.md#L7-L28) distinguishes the rank result from the later strong formula. [Tokuhiro Eto](https://hexagonmath.org/pdf/2612.05339v1#page=1) examines a Riemann-hypothesis argument within the earlier rank formalization. He identifies a classical comparison of internally defined zeta functions with the usual ones that his account does not formalize. This paper provides no independent check of the leading coefficient in the December 25 claim.
+
 ## Original research question
 
 For an elliptic curve $`E/\mathbb Q`$, Birch and Swinnerton-Dyer predict
