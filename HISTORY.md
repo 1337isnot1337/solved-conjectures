@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Lean proof on the rate of equidistribution for self-similar measures
+
+New Lean modules prove [a discrepancy rate for self-similar measures without atoms](results/effective-self-similar-normality/FORMALIZATION.md) in every integer base for which some contraction ratio has irrational logarithm. This answers Problem 4.1 of Algom. The joint and power-saving versions are included.
+
 ## 29 December 2026 — Lean proof on matrix preimages of large sets
 
 New Lean modules prove [which rational matrices preserve D-sets, quasi-central sets and strongly central sets](results/hindman-strauss-largeness/FORMALIZATION.md). This gives the affirmative answer to Question 4.11 of Hindman and Strauss.
