@@ -44,7 +44,7 @@ For nondecreasing thresholds Kiwi S0804 already gives the simpler test $`\sum_n 
 
 Theorem 2 lets each pair of longest length and exact multiplicity have its own observation dates, for any coin bias or two-state chain with transition probabilities strictly between zero and one. Theorem 3 gives an almost-sure asymptotic for the number of distinct lengths that succeed when its normalizing sum diverges. Section 8 computes two terms of the limsup on a family of sparse schedules.
 
-OpenAI Codex developed and wrote the proof. A separate OpenAI Codex review checked the underlying arguments and source comparisons. The proof has no formal verification or external refereeing.
+OpenAI Codex developed and wrote the proof. A separate OpenAI Codex review checked the underlying arguments and source comparisons. The written proof has not been externally refereed.
 
 **Lean status:** full. Lean proves the series test for independent fair tosses and every deterministic sequence of positive integer thresholds. The examples, biased coins, Markov chains and the additional asymptotic results remain outside this proof. [Lean proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-longest-head-runs/README.md#external-lean-proof-of-the-mission-goal)
 

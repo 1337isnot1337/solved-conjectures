@@ -30,6 +30,14 @@
 | [Disjoint convex tilings](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/disjoint-convex-tilings/FORMALIZATION.md) | The regularity theorem rules out disjoint tilings in weakly compactly generated Banach spaces, including Hilbert spaces. | [#3805](https://github.com/1337isnot1337/solved-conjectures/pull/3805) | [Run 52432621531](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52432621531/job/162195888571) |
 | [Packing and covering constants](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hilbert-renorming-packing-constant/FORMALIZATION.md) | Partial. Lean proves the product theorem. The norm using 400 coordinates and the answer to Problem 7.4 assume Levenshtein’s packing bound. | [#3806](https://github.com/1337isnot1337/solved-conjectures/pull/3806) | [Run 52433590502](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52433590502/job/162199153510) |
 
+## Graph eigenvalue multiplicity
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) formalized these results with Claude Opus 5.6.
+
+| Result and proof scope | What Lean proves | Contribution | Lean check |
+| --- | --- | --- | --- |
+| [Bukh’s conjecture on graph eigenvalue multiplicity](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-graph-multiplicity/FORMALIZATION.md) | The limiting multiplicity, the integer-matrix construction, the error bound and the second-term deficit results, including the degree-six example. | [#3808](https://github.com/1337isnot1337/solved-conjectures/pull/3808) | [Run 52437347920](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52437347920/job/162211759246) |
+
 ## Random series and weighted lemniscates
 
 The [focused check](../integrations/mission-proofs/README.md#random-series-and-weighted-lemniscates) compares both random-series declarations with the original goals, checks the axioms and replays the kernel. Independent Codex reviews compared the [series theorem](../results/erdos-random-series-convergence/README.md#lean-verification) with the quantifiers in the paper and the [lemniscate estimates](../results/erdos-lemniscate-integral-maximum/README.md#lean-verification) with the original connected sublevel set and area measure. The estimates settle only part of the latter claim.
