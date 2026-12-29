@@ -6141,6 +6141,10 @@ The Lean module [`PolynomialRemovalThresholdsDense.lean`](../lean/Conjectures/Po
 
 Farzan Ahmed Hossain and Claude Opus 5.6 contributed [#3863](https://github.com/1337isnot1337/solved-conjectures/pull/3863). [Run 52562164736](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52562164736/job/162632181421) checked the 16 modules and audited 21 declarations.
 
+## Hall–Tenenbaum’s mean minimum conjecture
+
+The Lean module [`HallTenenbaumMinimum.lean`](../lean/Conjectures/HallTenenbaumMinimum.lean) proves both bounds of the conjecture for every fixed length, the theorem for distinct shifts and unequal multiplicative functions in short intervals, and the comparison theorem with independent Poisson variables. The Mertens estimates, the sieve and the Stirling bounds used are proved, and no published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/hall-tenenbaum-minimum/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

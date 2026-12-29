@@ -12102,6 +12102,34 @@ modules=(
   Conjectures.MauldinMatrixSubrings.Retention
   Conjectures.MauldinMatrixSubrings.Selection
   Conjectures.MauldinMatrixSubrings
+  Conjectures.HallTenenbaumMinimum.Classes
+  Conjectures.HallTenenbaumMinimum.Comparison
+  Conjectures.HallTenenbaumMinimum.Conjecture
+  Conjectures.HallTenenbaumMinimum.ConjectureLower
+  Conjectures.HallTenenbaumMinimum.ConjectureUpper
+  Conjectures.HallTenenbaumMinimum.Data
+  Conjectures.HallTenenbaumMinimum.Draws
+  Conjectures.HallTenenbaumMinimum.Lower
+  Conjectures.HallTenenbaumMinimum.LowerCore
+  Conjectures.HallTenenbaumMinimum.Minimum
+  Conjectures.HallTenenbaumMinimum.Poisson
+  Conjectures.HallTenenbaumMinimum.Primes
+  Conjectures.HallTenenbaumMinimum.Records
+  Conjectures.HallTenenbaumMinimum.Sieve
+  Conjectures.HallTenenbaumMinimum.SieveEstimate
+  Conjectures.HallTenenbaumMinimum.Tau
+  Conjectures.HallTenenbaumMinimum.Tilt
+  Conjectures.HallTenenbaumMinimum.Upper
+  Conjectures.HallTenenbaumMinimum.UpperAux
+  Conjectures.HallTenenbaumMinimum.UpperBlock
+  Conjectures.HallTenenbaumMinimum.UpperCond
+  Conjectures.HallTenenbaumMinimum.UpperCount
+  Conjectures.HallTenenbaumMinimum.UpperCut
+  Conjectures.HallTenenbaumMinimum.UpperDiscard
+  Conjectures.HallTenenbaumMinimum.UpperRecord
+  Conjectures.HallTenenbaumMinimum.UpperSum
+  Conjectures.HallTenenbaumMinimum.UpperWeights
+  Conjectures.HallTenenbaumMinimum
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

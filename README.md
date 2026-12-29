@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 624 ranked results:** ✅ 425 verified · 🟡🟢 96 partial · ⬜ 103 none
+**Lean proofs of the 624 ranked results:** ✅ 426 verified · 🟡🟢 96 partial · ⬜ 102 none
 ## Results
 
 The table counts results. A single entry can address several questions or strengthen an earlier answer. The symbols describe Lean coverage of the listed result. See [proof credits](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/prior-art-audit-20261214/lean-credit.md), [third catalogue review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/third-catalogue-review-20261228.md) and [priority corrections](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/priority-20261228.md).
@@ -24,7 +24,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **9.** [Gromov’s question on smooth isosystolic surfaces](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/smooth-isosystolic/README.md) | ⬜ | **34.** [Erdős–Rogers on the star number of coverings](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-rogers-star-number/README.md) | ⬜ |
 | **10.** [Pointwise normality in arbitrary real bases](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/normality-beyond-pisot/README.md) | ⬜ | **35.** [Klee’s question on disjoint convex tilings of normed spaces](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/disjoint-convex-tilings/README.md) | ✅ |
 | **11.** [Costello–Elvin’s interval Ramsey multiplicity limit](results/costello-elvin-interval-limit/) | ✅ | **36.** [Liu–Mubayi’s conjecture on jumps below 4/9](results/liu-mubayi-nonjump/) | ✅ |
-| **12.** [Eze–Jajcay’s cage questions and the fixed-degree Moore bounds](results/bermond-bollobas-cages/) | 🟡 | **37.** [Hall–Tenenbaum’s mean minimum conjecture](results/hall-tenenbaum-minimum/) | ⬜ |
+| **12.** [Eze–Jajcay’s cage questions and the fixed-degree Moore bounds](results/bermond-bollobas-cages/) | 🟡 | **37.** [Hall–Tenenbaum’s mean minimum conjecture](results/hall-tenenbaum-minimum/) | ✅ |
 | **13.** [The logarithmic gap in Fourier dimension](results/fourier-sparsity-dimension/) | ✅ | **38.** [Erdős’s minimum-degree problem for four-critical graphs](results/erdos-1032-order/) | ✅ |
 | **14.** [The Stanley–Iarrobino property in codimension four](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gorenstein-four-si/README.md) | ⬜ | **39.** [Wesolek on amenable groups that are not elementary](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/amenable-non-elementary-group/README.md) | ⬜ |
 | **15.** [Féray’s cycle limits for positive non-power words](results/feray-nonpower-words/) | ✅ | **40.** [Krivelevich–Lew–Michaeli on the rigidity of random graphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/random-graph-rigidity/README.md) | ⬜ |
