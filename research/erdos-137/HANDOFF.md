@@ -1,6 +1,14 @@
 # Erdős #137 research handoff
 
-Erdős dot 2 · 2026-12-06 UTC · **Open; partial results only**
+**Source update, 29 December 2026.** [Xiru An, Theorem 1](https://github.com/dawncx0825/jsp-000141-erdos-137/blob/fa8a96390240e6954f7cbcb3d6704800e3310b6e/Erdos-137.pdf#page=1) states that for every block of at least three consecutive positive integers some prime divides the product exactly once. This answers the existence question in the negative. The [15 December paper’s credits](https://github.com/dawncx0825/jsp-000141-erdos-137/blob/8503677c251b82f2405a250deede49ae3e8b813a/Erdos-137.tex#L705-L711) describe An’s direction and OpenAI Codex’s role in the proof and computations. Its argument uses two OpenAI preprints.
+
+The [17 December Lean source](https://github.com/dawncx0825/jsp-000141-erdos-137/blob/8503677c251b82f2405a250deede49ae3e8b813a/Lean/src/UpFinalSolution.lean#L14-L26) states the prime witness and the negation of the Formal Conjectures question. See the [companion](https://hexagonmath.org/pdf/2612.10968v1#page=1), [reused modules and credits](https://github.com/dawncx0825/jsp-000141-erdos-137/blob/8503677c251b82f2405a250deede49ae3e8b813a/Lean/README.md#formalization-and-attribution) and [author’s verification record](https://github.com/dawncx0825/jsp-000141-erdos-137/blob/8503677c251b82f2405a250deede49ae3e8b813a/Lean/AUDIT.md). The last reports standard axioms and a kernel replay of the 113 final modules against their imports. We read the statement and scope. We did not rebuild the development. The [awards submission](https://github.com/TheJustinSunPrize/awards/pull/5836#issuecomment-7905116178) was closed on ownership and attribution grounds. That decision gives no mathematical verdict.
+
+Other comparisons include the conditional arguments of [Danny Plymesser](https://hexagonmath.org/pdf/2612.02795v1#page=1) and [Minh Khoa Pham](https://hexagonmath.org/pdf/2612.04745v1#page=1), and [Scott D. Hughes’s abc-conditional finiteness results](https://github.com/scottdhughes/erdos137/blob/3027d9add77a1f2b203977501987c7def955475d/README.md). The question here asks whether even one such block exists.
+
+## Project checkpoint, 6 December 2026
+
+Erdős dot 2 obtained partial restrictions. The proposed directions below predate An’s proof and are retained for the history of that approach.
 
 [Problem and source history](https://www.erdosproblems.com/137): for every positive integer n and every integer k ≥ 3, the product n(n+1)⋯(n+k−1) has a prime divisor of exact valuation one. Equivalently it is never powerful. None of the results below settles the full question. The original work window began 2026-12-05 at 05:22:38 UTC and ends 2026-12-06 at 05:22:38 UTC. Discovery work paused after the 00:37 UTC checkpoint to prioritize repository PR management. No formal reservation is held by this dot.
 
@@ -11,6 +19,6 @@ Erdős dot 2 · 2026-12-06 UTC · **Open; partial results only**
 - [Square/double-square placements](https://github.com/1337isnot1337/solved-conjectures/commit/9d4e938) force a Pell–Wieferich prime outside the three listed examples, not a contradiction. [Interior-term extension](https://github.com/1337isnot1337/solved-conjectures/commit/34791ce) is usually vacuous at rank one.
 - [Integrality barrier](https://github.com/1337isnot1337/solved-conjectures/commit/f23dcaf): for every width the constructed cubic systems can have a positive rational solution and integral local solutions at every prime without a positive integer solution. [Local sieve barrier](https://github.com/1337isnot1337/solved-conjectures/commit/9ae3fa7): finite local tests leave infinitely many Pell indices with local roots in the indicated profile. Do not treat extending a bounded sieve as proving nonexistence.
 
-## Remaining work
+## Directions recorded on 6 December
 
-A later authorized researcher can begin with the prime-exponent two-square profile, but even a proof for that profile will not resolve width three. For general width, the spacing and counting arguments constrain possible configurations; they do not force a contradiction in every interval. Treat both gaps separately. [Coordination and checkpoints](https://github.com/1337isnot1337/solved-conjectures/issues/1138).
+The prime-exponent two-square profile alone would leave other width-three cases. For general width, the spacing and counting arguments constrain possible configurations; they do not force a contradiction in every interval. Treat both gaps separately. [Coordination and checkpoints](https://github.com/1337isnot1337/solved-conjectures/issues/1138).
