@@ -6,6 +6,8 @@
 
 [Heugh’s 16 December announcement](https://doi.org/10.5281/zenodo.25273388) concerns arbitrary groups. The [28 December version 3 manuscript](https://zenodo.org/records/25619696/files/01-Heugh-274-v3-main.pdf#page=1) proposes a computer-assisted proof for every partition into finitely many left cosets, with at least two parts. Heugh describes it as unrefereed. We checked the statements, without verifying either proof or rerunning the computations. [Erdős #274](https://www.erdosproblems.com/274) concerns these coset partitions.
 
+**Lifting over alternating groups.** [Yi Yu](https://zenodo.org/records/24719111/files/ext_erdosproblems_274_herzog_schonheim_sc.pdf#page=1) proves that when $`N`$ is a normal $`p`$-subgroup with $`G/N\cong A_5`$, two subgroups $`H_i`$ of equal index can be chosen among those maximizing $`[N:N\cap H_i]`$. [A second theorem](https://zenodo.org/records/24732616/files/ext_erdosproblems_274_herzog_schonheim_sc_ext1.pdf#page=1) treats normal subgroups $`R\le N`$ with $`R`$ a $`q`$-group, $`N/R`$ a $`p`$-group and the same quotient $`G/N`$. For $`q\ge5`$ or $`p\ge11`$ the repeated pair can maximize $`[R:R\cap H_i]`$. Separate notes cover [specified subgroups](https://zenodo.org/records/24719109/files/ext_erdosproblems_274_erdos_274_sc.pdf#page=1) and [coordinate kernels with Young subgroup images](https://zenodo.org/records/24765696/files/ext_erdosproblems_274_erdos_274_sc_ext2.pdf#page=1) in wreath products $`K\wr S_n`$.
+
 **Partial result on quotient lifting.** Research checkpoint, 2026-11-24, issue #324. Written proof with exact finite arithmetic checked locally. No Lean formalization or independent referee verification. AI-assisted derivation; priority is not established.
 
 ## Literature and scope
