@@ -156,6 +156,27 @@ With Apple Clang 21 and Python 3.14 the modified enumeration visited 114,974,570
 `7b08cccf2db68fb14bbc5dd5da9fa9a162a1d30c2025d06193a67977df7c8f5d`.
 The stream agrees with the earlier one despite the changed search. An actual realization can have additional triangles. The proof uses monotonicity of the new loss in that realization.
 
+## A limit of the direct 29-color test
+
+The degree-sum threshold seven cannot simply be raised to eight in the reciprocal-sum argument. Here is a clique violating that sufficient condition with $`\Delta(F)=4`$. A failure of this test does not rule out a 29-coloring.
+
+On vertices $`a,\ldots,l`$ take the fourteen red edges in the first line and the six other edges in the second.
+
+```text
+ab ac ad ae cf bg bh bi ci bj cj ki kj li
+dk dl ek el fg fh
+```
+
+Prescribe degree five at every original vertex except $`g`$, which has degree four. Attach private neighbors so that each original vertex has exactly four neighbors of prescribed degree five. Then fill any remaining slots with private neighbors of prescribed degree four. Give each new neighbor its prescribed degree by adding private leaves. This constructs a simple graph with $`m(F)=8`$.
+
+The red edges conflict pairwise already on the twelve vertices. In the displayed order, the local identity above gives their full conflict degrees as
+
+```text
+36 36 36 36 38 34 37 35 35 35 35 34 36 36
+```
+
+For example, the edge $`cf`$ has eight other neighbors at its ends, six of degree five and two of degree four. These eight vertices are independent, giving $`6\cdot5+2\cdot4=38`$. At $`K=29`$ the sum of $`3/(128-3d_H(e))`$ over this clique is $`363507/177905\gt2`$.
+
 ## Scope and related work
 
 [Hu, Kong and Xue](https://arxiv.org/pdf/2611.25381v1#page=1) give 28 colors for loopless multigraphs of Ore-degree at most nine. In simple graphs of maximum degree at most five their condition is exactly the first row. The [24-color proof](ORE.md) uses the degrees of the red endpoints to sharpen the first row. [Lu, Liu and Hu](https://doi.org/10.1016/j.dam.2023.11.023) give 29 colors for maximum average degree below $`22/5`$. For example, two copies of $`K_{4,4}`$ with a perfect matching joining one side of the first copy to one side of the second have average degree $`9/2`$ and $`F`$ a matching. [Garcia, Lidický and Methuku](https://hexagonmath.org/pdf/2612.03776v1#page=2) give an integral result for sufficiently large maximum degree and a fractional result at every positive maximum degree. The [31-color theorem](degree-five-31.md) and [small restrictions](LAYERS.md) concern different ranges. The present proof imposes no size bound. It gives no conclusion for general 5-regular graphs. No priority claim or Lean verification is intended.
