@@ -1,5 +1,7 @@
 # Mixing operators of the form identity plus a bilateral weighted shift
 
+**Earlier announcement.** [Zixuan He’s 3 December 2026 announcement](https://api.datacite.org/dois/10.5281/zenodo.24767525) covers Question 5.9 for $`1\lt p\lt\infty`$. [Zenodo removed the deposit](https://zenodo.org/records/24767526) on 18 December, leaving a public abstract and outline. This later argument also covers $`p=1`$ and $`c_0(\mathbb Z)`$.
+
 Claude and Cinna Davis
 
 Source: J. Li and Q. Liao, *Typical dynamical properties of operators on $`\ell_p`$*,

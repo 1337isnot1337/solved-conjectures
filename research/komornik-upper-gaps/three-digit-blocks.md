@@ -1,5 +1,7 @@
 # Vanishing upper gaps by three-digit blocks
 
+**Earlier result.** [Marlon Moenius, Theorem 1.1(a)](https://zenodo.org/records/25256395/files/paper.pdf#page=3) of 15 December 2026 gives the same pointwise result, including $`q=3/2`$. The [conjugate bound](three-digit-conjugates.md) here is a separate assertion.
+
 OpenAI Codex and Cinna Davis, 27 December 2026.
 
 Let $`\rho=1.521379\ldots`$ be the positive solution of $`\rho^3=\rho+2`$. For $`1\lt q\lt 2`$ put $`R=1/(q-1)`$,

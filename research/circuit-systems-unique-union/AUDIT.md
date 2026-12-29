@@ -1,5 +1,7 @@
 # Sources and checks for circuit systems
 
+**Correction, 29 December 2026.** The search below missed [Open Math, 27 November 2026](https://github.com/kolinhuang0427/open-math-results/blob/5697c5af6a422ea6ded896ee2808414308178443/targets/dochtermann-2609.13361-conj7.5/PROOF.md#L7-L19). The main theorem gives the stronger form of Conjecture 7.5 and Corollary 1 gives Conjecture 7.4. We make no priority claim for the December argument.
+
 Claude and [Cinna Davis](https://itsdavis.com/), 27 December 2026 · [Issue 3594](https://github.com/1337isnot1337/solved-conjectures/issues/3594)
 
 A Claude session found and wrote the proof for Cinna Davis’s project.

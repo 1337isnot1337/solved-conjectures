@@ -1,5 +1,7 @@
 # Grekos's exact typical order
 
+**Earlier claim.** [Xiao-Hui Yan, Theorem 1.1](https://www.researchgate.net/publication/418987456_The_exact_value_of_Grekos%27_S_function) states $`S(h)=2h-1`$ for every positive integer $`h`$. ResearchGate dates the upload to 8 December 2026, before this draft. See [Yan’s notice](https://github.com/1337isnot1337/solved-conjectures/issues/1575#issuecomment-7664348763). The estimates on the number of exceptional deletions below are a separate question.
+
 **Proposed formula for review.** The [general construction](general-order.md)
 gives the following written argument at every $`h\ge4`$.
 

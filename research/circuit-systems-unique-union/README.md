@@ -1,5 +1,7 @@
 # Circuits have unique representations in circuit systems of matroids
 
+**Earlier manuscript.** [Open Math, 27 November 2026](https://github.com/kolinhuang0427/open-math-results/blob/5697c5af6a422ea6ded896ee2808414308178443/targets/dochtermann-2609.13361-conj7.5/PROOF.md#L7-L19) already states both conclusions. See [the published entry](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/circuit-systems-unique-union/README.md) for the status of this later proof and formalization.
+
 Claude and [Cinna Davis](https://itsdavis.com/), 27 December 2026
 
 **Answer.** [Conjectures 7.4 and 7.5](https://arxiv.org/pdf/2609.13361#page=22) of Dochtermann, Huang, Mawhinney, Oh and Xu are true. In a circuit system every circuit is the unique union of exactly one subfamily. If the unique union of the whole system is a circuit, then no element lies in three of its circuits.

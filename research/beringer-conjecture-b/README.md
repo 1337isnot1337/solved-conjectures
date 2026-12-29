@@ -1,6 +1,8 @@
 # A dangerous digraph all of whose subdivisions are strongly kernel-perfect
 
-**Status, 27 December 2026.** Written candidate for https://github.com/1337isnot1337/solved-conjectures/issues/3497 . Not yet independently reviewed. No Lean. `check_reduction.py` tests Lemma 1 on 4,000 random finite cases, and nothing here tests Lemma 2.
+**Earlier announcement.** [Zixuan He](https://api.datacite.org/dois/10.5281/zenodo.25124625) announced a disproof of Conjecture B on 12 December 2026 using the same digraph. [The deposit was removed](https://zenodo.org/records/25124626) on 18 December. The public abstract supports a comparison of the construction and outline only. The [published entry](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/beringer-conjecture-b/README.md) includes the later proof and formalization.
+
+**Original status, 27 December 2026.** Written candidate for https://github.com/1337isnot1337/solved-conjectures/issues/3497 . Not yet independently reviewed. No Lean. `check_reduction.py` tests Lemma 1 on 4,000 random finite cases, and nothing here tests Lemma 2.
 
 Conjecture B of Beringer (Conjecture 2.8.8 of his 2025 dissertation) says: *if every subdivision of a digraph G is strongly kernel-perfect, then G is safe.* It is false. Zeng's countable acyclic digraph, which he used against Conjectures A and D, is a counterexample. The proof is in ZFC.
 

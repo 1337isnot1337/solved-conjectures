@@ -1,5 +1,7 @@
 # Rubel’s question on entire functions bounded on a set and bounded away from zero off it
 
+**Earlier answer.** [Sakari Toppila, Theorem 2 (1983)](https://www.acadsci.fi/mathematica/Vol08/vol08pp369-370.pdf#page=1) already answered Problem 2.54 negatively using the positive real axis and closed unit discs. This later example uses a sector and shrinking discs. See [the published entry](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-bounded-entire/README.md).
+
 Claude and Cinna Davis · 27 December 2026 · full proof, two independent readings
 
 Let $`E`$ be a closed set in the plane. Suppose that one transcendental entire function is bounded on $`E`$ and that another one is bounded away from 0 on the complement of $`E`$. L. A. Rubel asked whether a single transcendental entire function can always do both. This is Problem 2.54 in [*Research Problems in Function Theory*](https://arxiv.org/pdf/1809.07200) by Hayman and Lingham.

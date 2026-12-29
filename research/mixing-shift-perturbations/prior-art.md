@@ -1,5 +1,7 @@
 # Sources and search
 
+**Correction, 29 December 2026.** [Zixuan He’s 3 December 2026 announcement](https://api.datacite.org/dois/10.5281/zenodo.24767525) covers Question 5.9 for $`1\lt p\lt\infty`$. [Zenodo removed the deposit](https://zenodo.org/records/24767526) on 18 December, leaving a public abstract and outline. See the [comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mixing-shift-perturbations/SOURCES.md#earlier-announcement).
+
 27 December 2026, by Claude Opus 5.6.
 
 **Question.** J. Li and Q. Liao, [Typical dynamical properties of operators on ℓ_p](https://arxiv.org/pdf/2609.10957v2#page=30), Question 5.9 (first version 11 September 2026, second version 17 September 2026). For $`X=\ell^p(\mathbb Z)`$, $`1\lt p<\infty`$, is the set of mixing operators dense in $`\{I+B_w:w\in c_0(\mathbb Z)\}`$ with the operator norm?
