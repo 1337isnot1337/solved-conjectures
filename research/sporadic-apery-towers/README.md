@@ -1,5 +1,7 @@
 # The fifteen sporadic Apéry-like sequences
 
+**Cooper’s exceptional primes, checked 29 December 2026.** For the original sequence $`s_{18}`$ (A183205), [Zixuan He, Theorem 1](https://worldresearchstate.com/research/papers/WRS-P000555/v/1/paper.pdf#page=3) gives divisibility of $`s_{18}(m2^r)-s_{18}(m2^{r-1})`$ by $`2^{2r+3}`$ for $`m\ge2`$ and $`r\ge1`$. [Theorem 2](https://worldresearchstate.com/research/papers/WRS-P000555/v/1/paper.pdf#page=4) gives the corresponding modulus $`3^{3r-1}`$ for $`m\ge3`$ and $`r\ge1`$, strengthened to $`27`$ for $`r=1`$. The signed interpolation draft below assumes $`p\ge5`$ for this sequence. The [public GitHub copy](https://github.com/eli3360593302-hue/published-preprints/blob/8b0ec052eb00fdab3c2ae03b62bbc852f3606e13/papers/g2-4558/v1.0/Exceptional-prime%20towers%20for%20the%20level-eighteen%20sporadic%20sequence.pdf) is present in the push of 1 December 2026 at 15:19:10 UTC (GitHub event 28890435445).
+
 **External contribution for mathematical review on research.** Farzeen Ilyas Zargar
 ([@farilyaz](https://github.com/farilyaz)), with AI assistance.
 Adapted from [MathProofs at 07600ed](https://github.com/farilyaz/MathProofs/blob/07600ed6035d86ac04d043bdd81d83029eed8ea0/catalog/SPORADIC_TOWERS.md)

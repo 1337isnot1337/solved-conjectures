@@ -1,5 +1,7 @@
 # Asymptotics and eventual uniqueness of the optimal thin shell
 
+**Source comparison, 29 December 2026.** The limiting equation in the [24 November note](https://github.com/1337isnot1337/solved-conjectures/blob/5f6cb699f32c2017af52e91e91af2dda45e6b379/research/steinerberger-distance-variance/HIGH-DIMENSION.md) also occurs in [Zixuan He, Theorem 3, equation (16)](https://worldresearchstate.com/research/papers/WRS-P005226/v/1/paper.pdf#page=9). He proves convergence for *every* choice of a minimizing parameter. Different choices at a given dimension can have the same limit. His argument leaves that possibility open. The additional claim below is uniqueness at each sufficiently large dimension. The [public GitHub copy](https://github.com/eli3360593302-hue/published-preprints/blob/fe769f9af90a41c59398169ca198e10e0d60ed69/papers/n1207-p-32546-distance-variance/v1.0/Balls%20and%20annuli%20minimize%20the%20variance%20of%20pair%20distance.pdf) is present in the push of 10 December 2026 at 23:55:32 UTC (GitHub event 29818011616).
+
 This supplements the [distance-variance shape theorem](PROOF.md), in the normalization where the prescribed volume is that of the unit ball. For a minimizing shell in dimension $d\ge5$, write its inner and outer radii as $p_d^{1/d}$ and $(p_d+1)^{1/d}$. Then
 ```math
  p_d\longrightarrow p_*>0,\qquad
