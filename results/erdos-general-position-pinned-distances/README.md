@@ -11,6 +11,8 @@ In the same no-four-concyclic setting, [Seiichi Iwama’s 29 November release](h
 - If no three points lie on a line, any number may lie on a circle. [General-position proof](PROOF.md) · [Review](REVIEW.md)
 - If no four points lie on a circle, any number may lie on a line. This answers the weaker asymptotic question in Erdős Problem 654. [Arbitrary-collinearity proof](ARBITRARY-COLLINEARITIES.md) · [Independent review](UNRESTRICTED-REVIEW.md) · [Sources and prior results](UNRESTRICTED-SOURCES.md)
 
+**External AI review for 654.** On 22 December 2026, a [GPT-6 reviewer for Plasma AI](https://github.com/plasma-ai/erdos/blob/14395a4a7365b2a9884b34bd8436f879cf6b9974/wiki/problems/distance_problems/E0654/evidence/verify/one_third/report.md) found no refutation of the strict mean bound with arbitrary collinearities or its consequence for one pin. A [second GPT-6 grader](https://github.com/plasma-ai/erdos/blob/14395a4a7365b2a9884b34bd8436f879cf6b9974/wiki/problems/distance_problems/E0654/evidence/verify/one_third/grade.md) accepted the assessment. The [reviewed argument](https://github.com/plasma-ai/erdos/blob/14395a4a7365b2a9884b34bd8436f879cf6b9974/wiki/problems/distance_problems/E0654/evidence/assets/one_third/subject.md) assumes no four points are cocircular. The review concerns the one-third bound and leaves the near-linear question separate.
+
 Precisely, there exist absolute constants $`\eta>0`$ and $`n_0`$ such that every such set $`P`$ of $`n\ge n_0`$ points satisfies
 
 ```math
