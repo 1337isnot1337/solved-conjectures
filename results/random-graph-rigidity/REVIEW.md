@@ -32,7 +32,7 @@ The readings covered:
 
 One reader also tested identity (4.1) on 60 random cases with 5 to 9 vertices.
 
-These are internal readings. There is no external referee report and no Lean proof. The readers did not check the quoted theorem of Jordán on global rigidity. It is used only for the remark after Theorem 1.
+These are internal readings. There is no external referee report. A complete [Lean formalization](FORMALIZATION.md) was added later. The readers did not check the quoted theorem of Jordán on global rigidity. It is used only for the remark after Theorem 1.
 
 ## Finite check
 
