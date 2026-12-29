@@ -6000,6 +6000,10 @@ The Lean module [`SubmaximalMinorsGin.lean`](../lean/Conjectures/SubmaximalMinor
 
 The Lean module [`ErdosTuranConjugacyClassOrders.lean`](../lean/Conjectures/ErdosTuranConjugacyClassOrders.lean) proves the limit law, Theorems A and B with their rates and the prime number theorem with the remainder that they use. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-turan-conjugacy-class-orders/FORMALIZATION.md).
 
+## Lyons–Peres–Schramm on one-ended trees in the wired minimal spanning forest
+
+The Lean module [`WiredMinimalSpanningForestEnds.lean`](../lean/Conjectures/WiredMinimalSpanningForestEnds.lean) proves Theorem 2, its lemmas and the general condition of Remark 2. It derives Theorem 1 from two published theorems, of Hutchcroft and of Hermon and Hutchcroft, which are explicit hypotheses. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/wired-minimal-spanning-forest-ends/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

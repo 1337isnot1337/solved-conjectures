@@ -19955,7 +19955,27 @@ run_cmd do
     `ErdosTuranConjugacyClassOrders.extremes_limit,
     `ErdosTuranConjugacyClassOrders.integral_wsum,
     `ErdosTuranConjugacyClassOrders.variance_mul,
-    `ErdosTuranConjugacyClassOrders.variance_wsum]
+    `ErdosTuranConjugacyClassOrders.variance_wsum,
+    `WiredMinimalSpanningForestEnds.ae_oneEnd_of_exponentialTails,
+    `WiredMinimalSpanningForestEnds.ae_oneEnd_of_cover,
+    `WiredMinimalSpanningForestEnds.ae_oneEnd_of_nonamenable,
+    `WiredMinimalSpanningForestEnds.ae_oneEnd_of_not_unimodular,
+    `WiredMinimalSpanningForestEnds.joinedGraph_finite,
+    `WiredMinimalSpanningForestEnds.exists_interval,
+    `WiredMinimalSpanningForestEnds.exists_last_interval,
+    `WiredMinimalSpanningForestEnds.card_connected_sets_le,
+    `WiredMinimalSpanningForestEnds.not_isLine,
+    `WiredMinimalSpanningForestEnds.wmsf_isAcyclic,
+    `WiredMinimalSpanningForestEnds.ae_supp_infinite,
+    `WiredMinimalSpanningForestEnds.ae_injective,
+    `WiredMinimalSpanningForestEnds.ae_mem_Ioo,
+    `WiredMinimalSpanningForestEnds.exponentialGrowth_of_cheeger_pos,
+    `WiredMinimalSpanningForestEnds.cheeger_pos_of_not_unimodular,
+    `WiredMinimalSpanningForestEnds.exponentialTails_of_hermonHutchcroft,
+    `WiredMinimalSpanningForestEnds.existsUnique_ray,
+    `WiredMinimalSpanningForestEnds.ae_finite_behind,
+    `WiredMinimalSpanningForestEnds.cheeger_pos_iff_volumeCheeger_pos,
+    `WiredMinimalSpanningForestEnds.hermonHutchcroftTheorem_of_volumeCheeger]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

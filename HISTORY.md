@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Partial Lean proof on wired minimal spanning forests
+
+New Lean modules prove [a condition under which every tree of the wired minimal spanning forest has one end](results/wired-minimal-spanning-forest-ends/FORMALIZATION.md), without any symmetry of the graph. The answer for nonunimodular transitive graphs is derived from two published percolation theorems, which are not proved in Lean.
+
 ## 29 December 2026 — Lean proof on orders of random conjugacy classes
 
 New Lean modules prove [the limit law asked for by Erdős and Turán](results/erdos-turan-conjugacy-class-orders/FORMALIZATION.md) for the first prime power that does not divide the order of a random conjugacy class, with both total variation theorems. The prime number theorem with a remainder term is proved as well.
