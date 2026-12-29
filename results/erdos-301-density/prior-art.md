@@ -20,6 +20,34 @@ The new claim is an equality between that infimum and the upper limit, logarithm
 * For fixed patterns see Graham, Spencer and Witsenhausen as discussed in [Veselinov, introduction and Corollary 1.2](https://arxiv.org/pdf/2604.15515#page=2), [Chung, Erdős and Graham](https://cseweb.ucsd.edu/~fan/research/papers/linear.pdf) and [Li, Li and Yang](https://arxiv.org/abs/2612.11149). Fixed-prime decomposition and the weighted difference formula are established methods. Compare [Lucht's pattern-free framework](https://ac.inf.elte.hu/Vol_022_2003/doi/253_22.pdf#page=2). The difficulty here is passing from fixed cutoffs to unbounded primes without an assumed removal theorem.
 * For singleton patterns the logarithmic-mean part recovers a form of the [Davenport–Erdős theorem](https://www.renyi.hu/~p_erdos/1936-04.pdf) on sets of multiples. The complement in this case is a fixed set. The optimum for a general pattern family can require different choices at different endpoints. See also [Hall on Besicovitch's example](https://assets.cambridge.org/97805214/04242/excerpt/9780521404242_excerpt.pdf#page=5) and [Ross on densities of sets with multiplicative structure](https://doi.org/10.4064/aa260106-1-7).
 
+## Prime increments for the two-summand problem
+
+Restrict the rule to $`1/a=1/b+1/c`$ with $`a<b<c`$, as in [Erdős 302](https://www.erdosproblems.com/302). [Dmitry Khanukov’s v0.3.0](https://doi.org/10.5281/zenodo.24457000) and [Bennet Luis Koch’s 23 November upper bound](https://zenodo.org/records/24447987/files/Upper_Bound.pdf#page=1) already use a recurrence for the minimum number of deletions when adjoining one prime to a finite list. Koch’s December formula for the limiting density agrees term by term with the specialization of equation (4) here.
+
+For this comparison take $`g_y,h_p,c_y`$ in [Sections 2 and 4 of the proof](https://github.com/1337isnot1337/solved-conjectures/blob/be54d2da0c445cbf49dbc8ef6ad712b2a61307a3/research/erdos-301-density/proof.md#L109-L125) for the two-summand rule alone. Write $`T_y(t)`$ for the number of $`y`$-smooth integers through $`t`$ minus $`g_y(t)`$. Call Koch’s increment $`D_p`$, reserving $`d_y`$ for our product over primes. Partition the $`p`$-smooth integers according as $`p`$ divides them or not. Their counts cancel, giving
+
+```math
+\begin{aligned}
+D_p(t)&=T_p(t)-T_{p-1}(t)-T_p(t/p)\\
+      &=g_{p-1}(t)+g_p(t/p)-g_p(t)\\
+      &=h_p(t)-h_p(t/p).
+\end{aligned}
+```
+
+Substituting $`t=ps`$ in the term with $`h_p(t/p)`$ and using $`h_p(s)=0`$ below $`p`$ gives
+
+```math
+d_{p-1}\int_1^\infty D_p(t)\,\frac{dt}{t^2}
+=d_p\int_1^\infty h_p(t)\,\frac{dt}{t^2}
+=c_{p-1}-c_p.
+```
+
+Summing yields $`1-C`$ in [Koch’s Proposition 3](https://zenodo.org/records/25125656/files/Erdos302.pdf#page=2). For the ordinary limit in this problem Koch uses the removal theorem of Howe and coauthors. The argument here gives a limsup and a logarithmic mean for the whole class of rules closed under taking subsets and common division, including arbitrary numbers of summands in #301.
+
+The [research commit](https://github.com/1337isnot1337/solved-conjectures/commit/be54d2da0c445cbf49dbc8ef6ad712b2a61307a3) records Section 4 on 11 December 2026. The next day [Koch’s first deposit](https://doi.org/10.5281/zenodo.25125656) at 14:54 UTC preceded the [main branch commit](https://github.com/1337isnot1337/solved-conjectures/commit/bd07b9b4fe2de6206647ad88f21bf68e1c621fa9) at 16:37 UTC. [Version 2](https://zenodo.org/records/25133152/files/Erdos302.pdf#page=2) followed at 18:25 UTC. These dates alone establish no priority.
+
+For the size of the two-summand optimum, [Koch’s November construction](https://zenodo.org/records/24448062/files/Lower_Bound.pdf#page=1) improves Cambie’s $`5/8`$ by more than $`3.7047\cdot10^{-9}`$. Yi Yu’s [first](https://zenodo.org/records/24732798/files/ext_erdosproblems_302_i_sc_ext1.pdf#page=1) and [second](https://zenodo.org/records/24765708/files/ext_erdosproblems_302_i_sc_ext2.pdf#page=2) notes retain every member of Cambie’s set and add even integers in $`[N/16,N/8]`$. [Koch’s 27 December version, Theorem 3](https://zenodo.org/records/25691586/files/Koch-302.pdf#page=2) reports $`0.6254883830077686<C\le0.830311602828140`$ for #302.
+
 ## Bounded search on 11 December 2026
 
 The project [issue](https://github.com/1337isnot1337/solved-conjectures/issues/1487) recorded the first two assertions at 21:23 UTC and [the stronger weighted statement](https://github.com/1337isnot1337/solved-conjectures/issues/1487#issuecomment-7635455785) at 21:26 UTC. Search terms included the problem number with and without accents, the source authors, Della Pietra, unit-fraction-free sets, reciprocal-sum-free sets, smooth fibers, divisor blocks, forbidden dilates, pattern-free sets, Davenport–Erdős, exceptional scales and extremal or logarithmic densities.
