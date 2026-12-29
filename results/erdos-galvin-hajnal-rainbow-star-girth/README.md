@@ -1,6 +1,6 @@
 # Erdős–Galvin–Hajnal’s rainbow-star girth problem
 
-**Disproved.** The largest possible girth of a countable graph with the authors’ rainbow-star property is four. The property requires an edge labelling by the natural numbers such that every finite coloring of the vertices leaves one vertex joined to same-color neighbors by every edge label. Every graph without a four-cycle has a two-coloring in which each vertex misses a label. [Source, Problem 7 and Definition 6.3](https://www.renyi.hu/~p_erdos/1975-24.pdf#page=42) · [Proof](PROOF.md)
+**Disproved.** The largest possible girth of a countable graph with the authors’ rainbow-star property is four. The property requires an edge labelling by the natural numbers such that every finite coloring of the vertices leaves one vertex joined to same-color neighbors by every edge label. Every countable graph without a four-cycle has a two-coloring in which each vertex misses a label. [Source, Problem 7 and Definition 6.3](https://www.renyi.hu/~p_erdos/1975-24.pdf#page=42) · [Proof](PROOF.md)
 
 **Lean status:** full. A countable witness must contain a four-cycle. A triangle-free witness exists even when infinite bicliques are forbidden. [Lean source](../../lean/Conjectures/RainbowStarGirth.lean) · [Scope, credit and checks](../../docs/verification/shared-lean-20261218.md#rainbowstargirth)
 

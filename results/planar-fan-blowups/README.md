@@ -23,4 +23,4 @@ After the centre of the fan is removed, a blowup of a path is a function on the 
 - [Full proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/planar-fan-blowups/PROOF.md).
 - [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/planar-fan-blowups/REVIEW.md).
 
-**Lean status.** Not formalized. The proof uses no computation. It relies on the published theorem of Vituškin, Ivanov and Mel’nikov. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3232).
+**Lean status:** full. The theorem is [formalized in Lean](FORMALIZATION.md) without assumptions. The Lean proof replaces the published theorem of Vituškin, Ivanov and Mel’nikov, on which the written proof relies, by a finite construction. The proof gives no explicit growth rate for the ratio. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3232).

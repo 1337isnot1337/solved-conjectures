@@ -36,7 +36,7 @@ For the upper bound, stop at the $`K`$th return to zero. The edge crossings on e
 * The source comparison and proof checks discuss the second assertion about the minimum, earlier results on once-visited sites and the methods used here. <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-local-time-histogram/REVIEW.md>
 
 OpenAI Codex developed the argument, wrote the proof and checked the estimates. This is a written proof without Lean verification or external refereeing.
-**Lean status:** none. The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-revesz-local-time-histogram) is a statement with a proof placeholder. The result has a written proof only. Since that was written, an [external Lean proof](#external-lean-proof-of-the-mission-goal) of the theorem has been added and is recorded below. The shared Lean package does not cover this result.
+**Lean status:** full. Lean proves the almost sure limit inferior of one half with visits counted from step one. The remark about counting the starting visit is separate. [Lean proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-local-time-histogram/README.md#external-lean-proof-of-the-mission-goal)
 
 <details>
 <summary>Citation</summary>

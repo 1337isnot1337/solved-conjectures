@@ -21,6 +21,8 @@ The survey had an example of socle degree four in codimension $`49`$, later impr
 
 The entries of the table for $`r\ge5`$ are new. The entry for $`r=3`$ is due to Boyle, Boij, Zanello and [alinamuliak](https://github.com/Okidoki9903/unsolved-science/pull/4880), and the one for $`r=4`$ to Boyle and [Chuang](https://doi.org/10.5281/zenodo.24052129). The [second note](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pure-o-unimodality/CODIMENSION.md) puts everything together. That all pure $`O`$-sequences of socle degree five in five variables are unimodal is shown there by a complete computer search, which takes less than a minute.
 
+[Lluis Eriksson’s 24 December paper](https://airr.science/papers/ARR-2026-04Q9BV2Y2P9VP8WS/ARR-2026-04Q9BV2Y2P9VP8WS-v1.pdf#page=1) reports a Lean proof for four variables and socle degree five. It credits Chuang for settling degrees five and six. That formalization covers one input to Problem 3. The minimum codimension in Problem 4 requires a separate argument.
+
 ## Examples
 
 * **Codimension 13, socle degree four.** Use variables $`a_1,\ldots,a_5`$ and a variable $`y_v`$ for each of the eight nonzero points $`v`$ of the plane over the field with three elements. Take the $`65`$ monomials of degree four in the $`a_i`$ in which $`a_5`$ has exponent at most two, the four monomials $`y_v^2y_{-v}^2`$, and $`a_iy_uy_vy_w`$ for the eight lines $`\{u,v,w\}`$ that miss the origin, where $`i\le4`$ stands for the direction of the line. This gives $`(1,13,75,74,77)`$.

@@ -4,7 +4,7 @@ OpenAI Codex and Cinna Davis · 27 December 2026
 
 [Issue 3257](https://github.com/1337isnot1337/solved-conjectures/issues/3257) tracks one problem, [Bugeaud 10.41](https://staff.dc.uba.ar/becher/aa/Bugeaud2012.pdf#page=238). Theorem 1 is an elementary answer, including the one-digit endpoint. The other results are quantitative extensions. They are recorded together as one result.
 
-OpenAI Codex developed and wrote the arguments. Two other Codex sessions independently read each mathematical document at the version below and reported no blocking gap. The same readers participated in some of the different rounds. These were internal mathematical readings. There is no external referee report, proof assistant verification or experimental input to the proof.
+OpenAI Codex developed and wrote the arguments. Two other Codex sessions independently read each mathematical document at the version below and reported no blocking gap. The same readers participated in some of the different rounds. These were internal mathematical readings. There is no external referee report or experimental input to the proof. A [Lean formalization](FORMALIZATION.md) of Theorem 1 was added later.
 
 | Document | SHA-256 of the reviewed source | Scope of the two readings |
 | --- | --- | --- |

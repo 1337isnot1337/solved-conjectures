@@ -19,7 +19,7 @@ Kusner asks whether $`e(\ell_1^d)=2d`$ for every positive integer $`d`$. Here $`
 
 These are written proofs with [author checks](#proof-checks-and-attribution) and no independent review.
 
-**Lean status:** partial. [`KusnerL1Symmetry.lean`](../../lean/Conjectures/KusnerL1Symmetry.lean) proves the commuting-symmetry theorem with no hypotheses and only the standard axioms. The general upper bound and the axis-pairs theorem are not formalized. See the [formalization scope](FORMALIZATION.md).
+**Lean status:** partial. [`KusnerL1Symmetry.lean`](../../lean/Conjectures/KusnerL1Symmetry.lean) proves the commuting-symmetry theorem using only the standard axioms. On the centered equilateral set, a group of signed coordinate permutations must act transitively and its invariant matrices must commute. The general upper bound and the axis-pairs theorem are not formalized. See the [formalization scope](FORMALIZATION.md).
 
 ## Source and scope audit, 11 December 2026
 

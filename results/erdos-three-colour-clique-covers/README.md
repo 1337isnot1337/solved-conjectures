@@ -26,7 +26,7 @@ The paper leaves rounding and the range of orders unspecified. Our theorem gives
 * The review compares the printed question with the theorem, checks the argument and describes the scope of the literature search. <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-three-colour-clique-covers/REVIEW.md>
 
 OpenAI Codex developed the proof and checked the argument in separate review passes. This is a written proof without Lean verification or external refereeing.
-**Lean status:** none. The [formalization plan](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-three-color-clique-cover-maximum) groups the statements from this paper. Each theorem awaits a proof. Since that was written, external Lean proofs of both theorems have been added. They are recorded below, for [the maximum](#external-lean-proof-of-the-mission-goal) and for [the colourings with that cover number](#external-lean-proof-of-a-mission-statement).
+**Lean status:** full. Lean proves the eventual maximum and characterizes all extremizers. The proof gives no explicit threshold or value at 15 vertices. [Maximum](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-three-colour-clique-covers/README.md#external-lean-proof-of-the-mission-goal) · [Equality cases](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-three-colour-clique-covers/README.md#external-lean-proof-of-a-mission-statement)
 
 <details>
 <summary>Citation</summary>

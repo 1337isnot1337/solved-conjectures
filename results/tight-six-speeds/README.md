@@ -2,6 +2,8 @@
 
 **Prior work.** The classification of tight six-speed sets was already public in Lee Marshall's [ai-math-results](https://github.com/LeeMarshall1113/ai-math-results/tree/a43cb0b9e0b6f762118b2acb8ee62cd31bdcbc89/results/lonely-runner-tight-6-7), Theorem B1, released 29 October 2026. Cite that work for the classification. This page records a later derivation first committed on 18 November 2026. It is unranked and is not counted as a new resolution. [Details](PROOF.md)
 
+**External formalization.** [Vico Bonfioli’s Lean source](https://github.com/ElVec1o/lonely-runner-near-tight-lean/blob/57de6d5a7d999ddb7e19bf270b09af28ffcb184d/lean/LRSpectrumFull/Sext6/K313/Final.lean#L12-L17) assembles the exhaustive six-speed result as `TheoremA_unconditional`. The [statement guide](https://github.com/ElVec1o/lonely-runner-near-tight-lean/blob/57de6d5a7d999ddb7e19bf270b09af28ffcb184d/README.md#L57) identifies the consecutive speeds up to permutation and scaling. The project’s own Lean files check a smaller part.
+
 [Collection](../../README.md) · [Catalogue](../../CONTENTS.md) · [Verification](../../docs/verification.md) · [Lean status](../../docs/lean-status.md)
 
 ## Result
@@ -24,4 +26,4 @@ See [the verification guide](../../docs/verification.md) for dependencies and th
 
 ## Formalization
 
-Partial formalization. The general pair-sum maximum theorem and the displayed finite examples have checked global loneliness values. Exhaustiveness and the full classification remain open in Lean. See [the status report](../../docs/lean-status.md) for exact scope.
+Partial formalization. The general pair-sum maximum theorem and the displayed finite examples have checked global loneliness values. The [exhaustive formalization by Bonfioli](https://github.com/ElVec1o/lonely-runner-near-tight-lean/blob/57de6d5a7d999ddb7e19bf270b09af28ffcb184d/lean/LRSpectrumFull/Sext6/K313/Final.lean#L12-L17) is in a separate repository. See [the status report](../../docs/lean-status.md) for exact scope.

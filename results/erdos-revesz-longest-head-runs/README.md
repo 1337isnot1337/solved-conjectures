@@ -46,7 +46,7 @@ Theorem 2 lets each pair of longest length and exact multiplicity have its own o
 
 OpenAI Codex developed and wrote the proof. A separate OpenAI Codex review checked the underlying arguments and source comparisons. The proof has no formal verification or external refereeing.
 
-**Lean status:** none. The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-revesz-longest-head-runs) is a statement with a proof placeholder. The result has a written proof only. Since that was written, an [external Lean proof](#external-lean-proof-of-the-mission-goal) of the test for a fair coin has been added and is recorded below. The shared Lean package does not cover this result.
+**Lean status:** full. Lean proves the series test for independent fair tosses and every deterministic sequence of positive integer thresholds. The examples, biased coins, Markov chains and the additional asymptotic results remain outside this proof. [Lean proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-longest-head-runs/README.md#external-lean-proof-of-the-mission-goal)
 
 <details>
 <summary>Citation</summary>

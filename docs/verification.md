@@ -1,5 +1,32 @@
 # Verification
 
+## Twelve Lean formalizations
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed these Lean proofs with Claude Opus 5.6. The result links lead to the hypotheses and scope of each proof. The last column links to the check of the submitted Lean declarations.
+
+| Result and proof scope | What Lean proves | Contribution | Lean check |
+| --- | --- | --- | --- |
+| [Finite paths to non-peak points](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-peak-points-finite-paths/FORMALIZATION.md) | Both theorems, Proposition 3 and Lemma 4. The scope note states the hypotheses on the representing measure. | [#3786](https://github.com/1337isnot1337/solved-conjectures/pull/3786) | [Run 52398936648](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52398936648/job/162082378500) |
+| [Duren’s coefficient question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/duren-tauberian-coefficients/FORMALIZATION.md) | The power rate and its optimal exponent. The logarithmic improvement remains open. | [#3787](https://github.com/1337isnot1337/solved-conjectures/pull/3787) | [Run 52401442049](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52401442049/job/162091010212) |
+| [Interleaving points on convex curves](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/interleaving-convex-curves/FORMALIZATION.md) | The constant 13. Infinilux gave an earlier written bound of 24 and a Lean bound of 32. The later bound of 6 is outside this proof. | [#3788](https://github.com/1337isnot1337/solved-conjectures/pull/3788) | [Run 52405637679](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52405637679/job/162105197590) |
+| [Codegree and rigidity](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/codegree-rigidity/FORMALIZATION.md) | Generic infinitesimal rigidity and the global result. The equivalence with continuous rigidity remains outside the formalization. | [#3789](https://github.com/1337isnot1337/solved-conjectures/pull/3789) | [Run 52407435444](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52407435444/job/162111016592) |
+| [Pach’s selection constant](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pach-selection-constant/FORMALIZATION.md) | The asymptotic bounds and the interval for limit points. Convergence remains open. | [#3790](https://github.com/1337isnot1337/solved-conjectures/pull/3790) | [Run 52408999607](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52408999607/job/162116235983) |
+| [Discriminants and capacity](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/discriminants-and-capacity/FORMALIZATION.md) | Both bounds on the supremum and the polynomial inequality. These bounds do not assert attainment. | [#3791](https://github.com/1337isnot1337/solved-conjectures/pull/3791) | [Run 52412124978](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52412124978/job/162126710310) |
+| [Density and J-sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-density-j/FORMALIZATION.md) | The density result, the counterexample for J-sets and the results on translates. | [#3794](https://github.com/1337isnot1337/solved-conjectures/pull/3794) | [Run 52413424639](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52413424639/job/162131037370) |
+| [Digit frequencies](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/FORMALIZATION.md) | Theorem 1 and convergence along the specified sequence. The sharp rate, Theorems 2–4 and Corollary 5 remain outside Lean. | [#3795](https://github.com/1337isnot1337/solved-conjectures/pull/3795) | [Run 52415996107](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52415996107/job/162139746706) |
+| [Weak selections](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/weak-selections-metrizable/FORMALIZATION.md) | Both theorems, the answers to Questions 14–16 and positive covering dimension. The exact dimension remains outside Lean. | [#3796](https://github.com/1337isnot1337/solved-conjectures/pull/3796) | [Run 52416751420](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52416751420/job/162142377531) |
+| [Rosen’s greedy pair count](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-954-rosen-sequence/FORMALIZATION.md) | The five-fourths bound improves on the earlier bound of Javi Lopez. The limit superior is at most 1.247. The original problem remains open. | [#3797](https://github.com/1337isnot1337/solved-conjectures/pull/3797) | [Run 52417827276](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52417827276/job/162146023923) |
+| [Planar fan blowups](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/planar-fan-blowups/FORMALIZATION.md) | The lower bound for the order of fan blowups of planar graphs. | [#3799](https://github.com/1337isnot1337/solved-conjectures/pull/3799) | [Run 52418902244](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52418902244/job/162149687360) |
+| [Constant-weight strong WOM codes](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/constant-weight-strong-wom/FORMALIZATION.md) | The construction, capacity, polynomial running time and application to cooling codes. | [#3801](https://github.com/1337isnot1337/solved-conjectures/pull/3801) | [Run 52419460528](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52419460528/job/162151602379) |
+
+## Random series and weighted lemniscates
+
+The [focused check](../integrations/mission-proofs/README.md#random-series-and-weighted-lemniscates) compares both random-series declarations with the original goals, checks the axioms and replays the kernel. Independent Codex reviews compared the [series theorem](../results/erdos-random-series-convergence/README.md#lean-verification) with the quantifiers in the paper and the [lemniscate estimates](../results/erdos-lemniscate-integral-maximum/README.md#lean-verification) with the original connected sublevel set and area measure. The estimates settle only part of the latter claim.
+
+## Scope and attribution on 29 December
+
+The [follow-up review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/third-catalogue-review-20261228.md#further-comparisons-on-29-december) distinguishes the earlier answers to Rubel and the circuit-system questions from the separate Lean proofs here. The [register](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/third-catalogue-screen-20261228.tsv) lists the rank, scope, proof coverage and source comparisons for each of the 887 entries.
+
 ## Wood on the width of tree-partitions for given pathwidth
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-partitions-pathwidth/PROOF.md) is written. It cites the existence of cubic expanders and standard facts on pathwidth. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-partitions-pathwidth/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
@@ -84,6 +111,8 @@ The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/mai
 
 The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/discriminants-and-capacity/PROOF.md) covers all compact sets in the first part and all connected compact sets in the second part. It uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/discriminants-and-capacity/REVIEW.md) gives the reviewed version, a numerical check and the search for earlier work.
 
+The Lean module [`DiscriminantsAndCapacity.lean`](../lean/Conjectures/DiscriminantsAndCapacity.lean) proves the lower bound for all compact sets, the upper bound with the constant 16 for connected compact sets and the polynomial inequality for compact sets of positive capacity. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/discriminants-and-capacity/FORMALIZATION.md).
+
 ## Shapiro’s question on the disc algebra and homeomorphisms of the circle
 
 The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/disc-algebra-homeomorphisms/PROOF.md) covers both parts of the problem as printed and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/disc-algebra-homeomorphisms/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
@@ -112,6 +141,8 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 
 The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/duren-tauberian-coefficients/PROOF.md) gives the estimate and examples that show that its exponent is best possible. It uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/duren-tauberian-coefficients/REVIEW.md) gives the reviewed version, a small numerical check and the search for earlier work.
 
+The Lean module [`DurenTauberianCoefficients.lean`](../lean/Conjectures/DurenTauberianCoefficients.lean) proves both theorems for normalised univalent functions on the unit disc. If $`(1-r)^2f(r)=\lambda+O((1-r)^\delta)`$ as $`r\to1-`$, with $`\lambda\ne0`$ and $`\delta\gt0`$, then $`a_n/n-\lambda=O(n^{-\min(\delta,1)/2})`$. For each such $`\delta`$ the power is optimal. The written proof leaves the exact logarithmic factor open. The `scripts/verify_lean.sh` package gate checks this module. See the [formalization scope](../results/duren-tauberian-coefficients/FORMALIZATION.md).
+
 ## Paths of finite length to the boundary of a finely open set
 
 The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/finely-open-finite-paths/PROOF.md) covers every finely open set with a complement that is not polar, in every dimension from 2 on. It uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/finely-open-finite-paths/REVIEW.md) gives the reviewed version and the search for earlier work.
@@ -119,6 +150,8 @@ The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/mai
 ## Øksendal’s question on curves that end at a non-peak point
 
 The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-peak-points-finite-paths/PROOF.md) covers every compact plane set and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-peak-points-finite-paths/REVIEW.md) gives the reviewed version and the search for earlier work.
+
+The Lean module [`NonPeakPointsFinitePaths.lean`](../lean/Conjectures/NonPeakPointsFinitePaths.lean) proves both theorems for every compact plane set $`K`$, including the cited facts on peak points and Gleason parts. Every non-peak point for $`R(K)`$ is the endpoint of a simple arc of finite length in $`K`$. For any representing probability measure, even one with mass at the starting point, the proof gives a random path with that endpoint law and the stated mean length bound. Two points of the same Gleason part can be joined in $`K`$ by a path of finite length that has length zero outside the part. The `scripts/verify_lean.sh` package gate checks this module. See the [formalization scope](../results/non-peak-points-finite-paths/FORMALIZATION.md).
 
 ## Liu–Norin–Wood on tree-decompositions of 3-dimensional grids
 
@@ -246,6 +279,8 @@ The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/mai
 
 ## Rubel’s question on entire functions bounded on a set and bounded away from zero off it
 
+This is an unranked supplement to [Sakari Toppila, Theorem 2 (1983)](https://www.acadsci.fi/mathematica/Vol08/vol08pp369-370.pdf#page=1). The Lean proof covers the alternative example in this repository.
+
 The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-bounded-entire/PROOF.md) uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-bounded-entire/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
 
 ## White’s question on Volterra values of holomorphic operator functions
@@ -294,7 +329,9 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 
 ## Gutev’s question on weak selections
 
-The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/weak-selections-metrizable/PROOF.md) is written and uses no computation, so there is no checker. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/weak-selections-metrizable/REVIEW.md) gives the reviewed version, the points checked, the theorems used without checking and the search for earlier work.
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/weak-selections-metrizable/PROOF.md) is a written argument that uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/weak-selections-metrizable/REVIEW.md) gives the reviewed version, the points checked, the theorems used without checking and the search for earlier work.
+
+The Lean module [`WeakSelectionsMetrizable.lean`](../lean/Conjectures/WeakSelectionsMetrizable.lean) constructs one space that answers Questions 14, 15 and 16 of Gutev’s survey in the negative, and proves the general theorem on dimension. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/weak-selections-metrizable/FORMALIZATION.md).
 
 ## Banerjee–Bringmann–Keith’s q-product positivity conjectures
 
@@ -317,6 +354,8 @@ For words of length three, `verify.py cnf s135.cnf` writes the finite system. Re
 ## The order of growth of Pach’s selection constant
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pach-selection-constant/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pach-selection-constant/REVIEW.md) gives the reviewed versions, the points checked and the search for earlier work.
+
+The Lean module [`PachSelectionConstant.lean`](../lean/Conjectures/PachSelectionConstant.lean) proves the explicit lower bound, the known upper bound and the order of growth of the exponent. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/pach-selection-constant/FORMALIZATION.md).
 
 ## Bukh–Nivasch on the depth of flats in the stretched grid
 
@@ -351,6 +390,8 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 ## Distel and coauthors on the logarithmic factor for blowups of fans
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/planar-fan-blowups/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/planar-fan-blowups/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
+
+The Lean module [`PlanarFanBlowups.lean`](../lean/Conjectures/PlanarFanBlowups.lean) proves that the order of fan blowups for planar graphs eventually exceeds every fixed multiple of √n, in the forms for blowups and for bandwidth. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/planar-fan-blowups/FORMALIZATION.md).
 
 ## Balogh–Linz–Patkós on intersecting families with bounded chains
 
@@ -586,7 +627,9 @@ The [parameter proof](https://github.com/1337isnot1337/solved-conjectures/blob/m
 
 ## Bugeaud’s digit frequencies and the dimension of badly approximable sets
 
-The [elementary proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/PROOF.md) combines counts of digit blocks with the spacing of reduced fractions and continued fraction folding. The [fractal theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/LAW.md) uses effective equidistribution on the space of lattices and a two-scale bound for simultaneous exclusions. The [joint law](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/DIMENSIONS.md) adds a Brownian confinement estimate for count errors. The [covering argument](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/LOCAL.md) treats packing and Assouad dimensions. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/REVIEW.md) identifies the independently checked versions and their dependencies. See the [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/SOURCES.md) for earlier results. These are written proofs with no Lean verification.
+The [elementary proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/PROOF.md) combines counts of digit blocks with the spacing of reduced fractions and continued fraction folding. The [fractal theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/LAW.md) uses effective equidistribution on the space of lattices and a two-scale bound for simultaneous exclusions. The [joint law](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/DIMENSIONS.md) adds a Brownian confinement estimate for count errors. The [covering argument](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/LOCAL.md) treats packing and Assouad dimensions. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/REVIEW.md) identifies the independently checked versions and their dependencies. See the [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/SOURCES.md) for earlier results.
+
+The Lean module [`BugeaudDigitFrequencies.lean`](../lean/Conjectures/BugeaudDigitFrequencies.lean) proves the dimension formula that answers Problem 10.41 and all of Theorem 1. The proof includes convergence along the approximation constants $`1/(n+1)`$. The sharp rate, Theorems 2 to 4 and Corollary 5 remain outside the formalization. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/bugeaud-digit-frequencies/FORMALIZATION.md).
 
 ## Pointwise normality in arbitrary real bases
 
@@ -1292,6 +1335,8 @@ python3 -I -B results/erdos-954-rosen-sequence/src/check_rosen_rows.py
 
 The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-954-rosen-sequence/AUDIT.md) gives the output, hashes and scope of the two independent mathematical reviews.
 
+The Lean module [`Erdos954RosenSequence.lean`](../lean/Conjectures/Erdos954RosenSequence.lean) proves the bound with the factor 5/4 for every n and the upper bound $`\limsup_{n\to\infty}R(n)/n\le 1.247`$. The finite checks run in the Lean kernel. The fourth-root estimate stays open. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-954-rosen-sequence/FORMALIZATION.md).
+
 ## Erdős’s primitive sets at prescribed scales
 
 Run `python3 results/erdos-primitive-sequence/check_transport.py` for the matching and averaging identities and `python3 results/erdos-primitive-sequence/check_divisors.py` for the second moment and nested cutoffs. Run `python3 results/erdos-primitive-sequence/check_intervals.py` for the [interval theorem](../results/erdos-primitive-sequence/intervals.md) identities. All three scripts use only the standard library. The [counting theorem](../results/erdos-primitive-sequence/counting-test.md) and [transport proof](../results/erdos-primitive-sequence/transport.md) are mathematical arguments. The [audit](../results/erdos-primitive-sequence/REVIEW.md) gives the exact scope and limitations of these checks.
@@ -1607,7 +1652,9 @@ The [coloring proof](https://github.com/1337isnot1337/solved-conjectures/blob/ma
 
 ## Images in dense sets and J-sets
 
-The [density proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-density-j/PROOF.md) fixes the thresholds before the induction and takes the final shift after obtaining positive density. In the [J-set construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-density-j/JSETS.md) check the two finite unions arguments, the earlier blocks used in each test and the common step of the four progressions. The [sign note](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-density-j/SIGN.md) concerns the posted manuscript. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-density-j/AUDIT.md) records independent written checks of all three files. No computational certificate or Lean formalization is used.
+The [density proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-density-j/PROOF.md) fixes the thresholds before the induction and takes the final shift after obtaining positive density. In the [J-set construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-density-j/JSETS.md) check the two finite unions arguments, the earlier blocks used in each test and the common step of the four progressions. The [sign note](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-density-j/SIGN.md) concerns the posted manuscript. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-density-j/AUDIT.md) records independent written checks of all three files.
+
+The Lean module [`HindmanStraussDensityJ.lean`](../lean/Conjectures/HindmanStraussDensityJ.lean) proves the characterization for positive upper Banach density, the J-set counterexample and the results on translates, with a proof of the density Hales–Jewett theorem. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/hindman-strauss-density-j/FORMALIZATION.md).
 
 ## Matrices preserving essential combinatorial richness
 
@@ -1689,7 +1736,7 @@ The Lean module [`WeetmanLocalFinite.lean`](../lean/Conjectures/WeetmanLocalFini
 
 Run `python3 -I -B results/eventual-additive-complements/checks.py`. It enumerates finite prefixes and tests the reflected triple count. The [audit](../results/eventual-additive-complements/REVIEW.md) explains the finite scope. The [proof](../results/eventual-additive-complements/PROOF.md) does not require the script.
 
-## Kneser’s theorem for rectangular lower density
+## Rectangular sumsets beyond density-zero errors
 
 Run from the repository root.
 
@@ -3691,6 +3738,8 @@ Run `python3 results/steiner-triple-system-sail/verify.py` to enumerate all 4,22
 
 Run `python3 results/constant-weight-strong-wom/verify.py` to construct the local labels by exact conditional expectations and test the encoder and decoder. The checker covers 7,252 state–message pairs exhaustively across three examples, all 51 endpoint states in its check, and 12 further round trips with 78-bit messages. A second researcher checked the all-length proof and separately tested the label covering property on 92,159 layer/state pairs. [Proof](../results/constant-weight-strong-wom/PROOF.md) · [Independent review and audit](../results/constant-weight-strong-wom/AUDIT.md).
 
+The Lean module [`ConstantWeightStrongWom.lean`](../lean/Conjectures/ConstantWeightStrongWom.lean) proves the efficient code, its rate, the matching upper bound and the result on cooling codes. The time bound counts operations on finite binary trees with unary inputs. The proof does not include a simulation on Turing machines. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/constant-weight-strong-wom/FORMALIZATION.md).
+
 ## Nathanson’s linear-form Sidon systems conjecture
 
 Run `python3 results/nathanson-sidon-systems/verify.py` to enumerate outputs in 119 signed, bilinear and higher-arity fixtures. The [proof](../results/nathanson-sidon-systems/PROOF.md) is for every nonzero integer coefficient vector, independently of the finite checks. [Source and audit](../results/nathanson-sidon-systems/AUDIT.md).
@@ -5642,6 +5691,8 @@ The Lean module [`ZakSelfEmbedding.lean`](https://github.com/1337isnot1337/solve
 
 ## Unique unions in circuit systems of matroids
 
+This unranked entry has an [earlier written proof claim](https://github.com/kolinhuang0427/open-math-results/blob/5697c5af6a422ea6ded896ee2808414308178443/targets/dochtermann-2609.13361-conj7.5/PROOF.md#L7-L19). The statements below describe the project’s formalization.
+
 The Lean module [`CircuitSystemsUniqueUnion.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/CircuitSystemsUniqueUnion.lean) proves Conjectures 7.4 and 7.5 on circuit systems of matroids, the description by a graph, and the negative answer to Question 7.6. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/circuit-systems-unique-union/FORMALIZATION.md).
 
 ## Erdős–Freud–Hegyvári’s adjacent gcd prediction
@@ -5737,6 +5788,8 @@ The Lean module [`ErdosPurdyIsoscelesTriangles.lean`](https://github.com/1337isn
 The Lean module [`BeckerSchwarzianConvergence.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/BeckerSchwarzianConvergence.lean) proves that convergence of the Schwarzian derivatives of normalised univalent functions does not imply convergence of the pre-Schwarzian derivatives. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/becker-schwarzian-convergence/FORMALIZATION.md).
 
 ## Rubel’s question on entire functions bounded on a set and bounded away from zero off it
+
+The checked set is a sector with shrinking discs. [Toppila’s earlier example](https://www.acadsci.fi/mathematica/Vol08/vol08pp369-370.pdf#page=1) uses unit discs and a ray.
 
 The Lean module [`RubelBoundedEntire.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/RubelBoundedEntire.lean) proves that a closed set can have a bounded and a bounded-away transcendental entire function without one function that does both. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-bounded-entire/FORMALIZATION.md).
 
@@ -5875,14 +5928,6 @@ The Lean module [`AbelianMinimumCovers.lean`](../lean/Conjectures/AbelianMinimum
 ## Yu’s question on generic initial ideals of submaximal minors
 
 The Lean module [`SubmaximalMinorsGin.lean`](../lean/Conjectures/SubmaximalMinorsGin.lean) proves the answer to Question 2, the explicit generic initial ideal and the strong Lefschetz property for submaximal minors. The list for all other sizes assumes Yu’s published results. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/submaximal-minors-gin/FORMALIZATION.md).
-
-## Duren’s Tauberian estimate for coefficients of univalent functions
-
-The Lean module [`DurenTauberianCoefficients.lean`](../lean/Conjectures/DurenTauberianCoefficients.lean) proves the estimate for every rate on the radius and that the exponent is best possible. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/duren-tauberian-coefficients/FORMALIZATION.md).
-
-## Øksendal’s question on curves that end at a non-peak point
-
-The Lean module [`NonPeakPointsFinitePaths.lean`](../lean/Conjectures/NonPeakPointsFinitePaths.lean) proves both theorems for every compact plane set, with the cited facts on peak points and Gleason parts. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/non-peak-points-finite-paths/FORMALIZATION.md).
 
 ## The separable derangement limit
 

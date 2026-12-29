@@ -1,6 +1,6 @@
 # Pantone–Bóna’s asymptotic conjecture
 
-**Lean status:** complete. Lean proves the exact leading term for the length-five avoidance class, including the leading constant in Conjecture 6.4. The differential equation and general-length estimates are separate. [Prove2Me](https://prove2.me/submissions/7e3c23fc-588d-4539-92c6-60a9e03d03ae).
+**Lean status:** complete. Lean proves the exact leading term for the length-five avoidance class, giving an explicit value for the constant whose existence Conjecture 6.4 predicts. The differential equation and general-length estimates are separate. [Prove2Me](https://prove2.me/submissions/7e3c23fc-588d-4539-92c6-60a9e03d03ae).
 
 **Proved.** The number of permutations that avoid all four patterns `12354`, `12453`, `13452`, and `23451` is asymptotic to $10^n/n^4$ times exactly $625\sqrt3/(192\pi)$.
 

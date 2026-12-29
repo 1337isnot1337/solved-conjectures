@@ -27,4 +27,6 @@ More exactly, there is a function with the hypothesis for which the error is not
 
 ## Verification
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3787) with Claude Opus 5.6.
+
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/duren-tauberian-coefficients/PROOF.md) is complete and uses no computation. **Lean status:** full. Both theorems are [formalized in Lean](FORMALIZATION.md). The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/duren-tauberian-coefficients/REVIEW.md) describes the independent readings, a numerical check and the search for earlier answers. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3444).

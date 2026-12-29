@@ -18,6 +18,8 @@ A graph is *transitive* if its symmetries can move any vertex to any other one. 
 
 The last row needs no symmetry and answers the second part of the question with one set of conditions.
 
+[Lluis Eriksson, Theorem A](https://airr.science/papers/ARR-2026-3J3FK01MM88WRTMS/versions/v1/ARR-2026-3J3FK01MM88WRTMS-v1.pdf#page=1), in a manuscript dated 28 December, also answers Question 6.5. It treats all nonamenable quasi-transitive graphs, including the nonunimodular case, and supplies its own percolation estimates. The last row here instead states sufficient conditions for graphs with no symmetry assumption. The project [posted its proof on 27 December](https://github.com/1337isnot1337/solved-conjectures/issues/3580#issuecomment-8126740691), before its [28 December catalogue entry](https://github.com/1337isnot1337/solved-conjectures/blob/3ed16f73aaf2419187322fbc1012298e370a32f9/results/wired-minimal-spanning-forest-ends/README.md). We make no claim of discovery order.
+
 ## Idea of the proof
 
 Suppose that a tree of the forest contains a two-sided infinite path. Let $`M`$ be the supremum of the labels on this path. It is not attained, because the edge with the largest label would have been deleted. For every level $`q`$ slightly below $`M`$ the path has infinitely many labels above $`q`$. The definition of the forest then forces all but finitely many vertices, in one direction, to lie in finite clusters of the edges with labels at most $`q`$. So there is an infinite chain of finite clusters joined by edges with labels between $`q`$ and $`M`$.

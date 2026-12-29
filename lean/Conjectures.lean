@@ -2846,3 +2846,11 @@ import Conjectures.NonPeakPointsFinitePaths
 import Conjectures.DurenTauberianCoefficients
 import Conjectures.InterleavingConvexCurves
 import Conjectures.CodegreeRigidity
+import Conjectures.PachSelectionConstant
+import Conjectures.DiscriminantsAndCapacity
+import Conjectures.HindmanStraussDensityJ
+import Conjectures.BugeaudDigitFrequencies
+import Conjectures.WeakSelectionsMetrizable
+import Conjectures.Erdos954RosenSequence
+import Conjectures.PlanarFanBlowups
+import Conjectures.ConstantWeightStrongWom

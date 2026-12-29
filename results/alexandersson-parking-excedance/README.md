@@ -2,6 +2,8 @@
 
 **Refuted.** The excedance enumerator of parking functions of length 17 is not real-rooted. This disproves the unrestricted claim in [Alexandersson’s 2026 open-problem list](https://www.symmetricfunctions.com/realRootedOpenProblems.htm) that these polynomials are real-rooted and consecutively interlacing.
 
+**Matching witness.** [Alexandersson’s list](https://github.com/PerAlexandersson/symmetricfunctions.com/blob/c99f6aa4da5e9d584c62203228f734d67c5acb33/tex-source/realRootedOpenProblems.tex#L805-L836) credits Jivin Meena with the same strict-excedance example at length 17 and the same Laguerre inequality test at $`-1/5`$. The [project’s proof](https://github.com/1337isnot1337/solved-conjectures/blob/af75f5c5f76593313d9a2af62780c1dd2f035646/results/alexandersson-parking-excedance/PROOF.md) is dated 24 November 2026. [Alexandersson’s bibliography](https://github.com/PerAlexandersson/symmetricfunctions.com/commit/1c0521e2390fcbddf68f373bc1cc40bcf788c4bf) dates Meena’s communicated note 2 December. These dates record the two sources and leave discovery order open.
+
 A counting recurrence produces the coefficients exactly. At `t = −1/5`, the polynomial violates the Laguerre inequality required of any real-rooted polynomial. A separate counting recurrence agrees on the coefficients. Neither method estimates roots numerically.
 
 - [Lean formalization](FORMALIZATION.md)

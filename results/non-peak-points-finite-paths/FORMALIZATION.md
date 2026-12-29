@@ -1,5 +1,7 @@
 # Lean formalization of paths of finite length at non-peak points
 
+The written proof is by Claude and Cinna Davis. [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3786) with Claude Opus 5.6.
+
 The Lean development proves Theorem 1, Theorem 2, Proposition 3 and Lemma 4 of the written proof, and the answer to the question of Øksendal. It has no unproved hypotheses. The two facts that the written proof cites from Gamelin's book are proved as well: the description of peak points by representing measures, and Bishop's theorem on the representing measures of two points of one Gleason part.
 
 The namespace is `NonPeakPointsFinitePaths`.
@@ -20,12 +22,12 @@ Throughout, $`K`$ is a compact subset of $`\mathbb C`$.
 ## Theorems
 
 * **Theorem 1**, `random_path`. If a probability measure $`\mu`$ on $`K`$ represents $`x_0`$, there is a random path in $`K`$ that starts at $`x_0`$, whose end has the law $`\mu`$, and whose mean length is at most $`2\sqrt{\lvert K\rvert/\pi}`$. The assumption $`\mu(\{x_0\})=0`$ is not needed.
-* **Almost every point**, `ae_exists_path`. For $`\mu`$-almost every $`y`$ there is a path of finite length in $`K`$ from $`x_0`$ to $`y`$. If $`\mu(\{x_0\})=0`$, this path can be a simple arc (`ae_exists_simple_arc`).
+* **Almost every point**, `ae_exists_path`. Let $`\mu`$ be a representing probability measure for $`x_0`$. For $`\mu`$-almost every $`y`$ there is a path of finite length in $`K`$ from $`x_0`$ to $`y`$. If $`\mu(\{x_0\})=0`$, the endpoints are distinct almost surely and the path can be chosen to be a simple arc (`ae_exists_simple_arc`).
 * **Simple arcs**, `exists_simple_arc`. The image of a path with different ends contains the image of an injective Lipschitz path with the same ends.
 * **The question of Øksendal**, `exists_arc_of_not_isPeakPoint`. If $`x_0`$ is not a peak point, a simple arc of finite length in $`K`$ terminates at $`x_0`$.
 * **Theorem 2**, `gleason_path`. Two points of one Gleason part $`P`$ are joined by a path of finite length in $`K`$ that has length 0 outside $`P`$ and lies in $`\overline P`$.
-* **Proposition 3**, `random_path_of_field`. This is the statement for a general field $`X`$, with the bound (4) for all Borel sets at once.
-* **Lemma 4**, `gleasonRel_of_cauchyDiff_ne_zero`. If $`h(z)\ne0`$, then $`z`$ lies in the Gleason part of $`x_0`$.
+* **Proposition 3**, `random_path_of_field`. Let $`x_0\in K`$ and let $`\mu`$ be a probability measure supported on $`K`$. If `IsTransportField K x₀ μ X` holds, one random path in $`K`$ from $`x_0`$ with endpoint law $`\mu`$ satisfies (4) for all Borel sets at once.
+* **Lemma 4**, `gleasonRel_of_cauchyDiff_ne_zero`. If the probability measure $`\mu`$ represents $`x_0`$ and $`h(z)\ne0`$, then $`z`$ lies in the Gleason part of $`x_0`$.
 * **Peak points**, `isPeakPoint_iff`. A point is a peak point if and only if the unit mass at the point is its only representing probability measure.
 * **Bishop's theorem**, `exists_common_measures`. Two points of one part have representing probability measures that are absolutely continuous with respect to each other.
 * **Gleason parts are Borel sets**, `IsGleasonPart.measurableSet`.

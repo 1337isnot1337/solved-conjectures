@@ -33,7 +33,7 @@ For the lower bound we follow the first site to reach each visit level. We bound
 * The source comparison and proof checks cover Omer Adelman's reported lower bound, the earlier upper bound in Kiwi S0381 and the related Brownian estimates of R. F. Bass. <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-favourite-sites/REVIEW.md>
 
 OpenAI Codex developed the argument, wrote the proof and checked its estimates in separate mathematical reviews. This is a written proof without formal verification or external refereeing.
-**Lean status:** none. The written proofs have separate formalization goals. Each theorem is a statement with a proof placeholder. The shared Lean package does not cover these statements. An [external Lean proof](#external-lean-proof-of-the-mission-goal) that $`A(n)\lt(\log n)^p`$ eventually for some unspecified $`p`$ is recorded below. It does not cover the order $`(\log n)^3`$.
+**Lean status:** partial. Lean proves that some positive power of the logarithm eventually bounds the count almost surely. The cubic order, both almost surely and in expectation, remains outside this proof. [Lean proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-favourite-sites/README.md#external-lean-proof-of-the-mission-goal)
 
 [erdos-revesz-favourite-sites-polylog](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-revesz-favourite-sites-polylog) · [erdos-revesz-favourite-sites-cubic-order](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-revesz-favourite-sites-cubic-order)
 

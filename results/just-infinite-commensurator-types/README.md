@@ -10,9 +10,9 @@ Barnea, Ershov and Weigel divide these groups $`G`$ into three types, according 
 | --- | --- |
 | 4. Is there a group of mysterious type? | Yes |
 | 5. Does every group of simple type come from a simple algebraic group over a local field? | No |
-| 6. For a group of simple type, is there only one topologically simple locally compact group that contains it as an open subgroup? | No |
+| 6. For a group $`G`$ of simple type, must every topologically simple envelope coincide with $`\mathrm{Onc}(\mathrm{Comm}(G)_S)`$? | No |
 
-One example answers Questions 5 and 6. It is contained as an open subgroup in two topologically simple groups, one of which is a proper open subgroup of the other.
+One example answers Questions 5 and 6. Inside the commensurator there are two topologically simple envelopes of the same group, one a proper open subgroup of the other. They cannot both equal $`\mathrm{Onc}(\mathrm{Comm}(G)_S)`$, the intersection of all open normal subgroups of the commensurator with its strong topology.
 
 ## What stays open
 

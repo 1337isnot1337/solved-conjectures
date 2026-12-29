@@ -22,7 +22,7 @@ After the readings one sentence in the proof of Lemma 2 was reworded as a reader
 
 The theorem of Vituškin, Ivanov and Mel’nikov is used as published and was not proved again. One reader compared its statement with [Theorem 1.3 of Balka and Keleti](https://arxiv.org/pdf/2308.02639#page=2). The full proof is in Keleti’s paper cited on the proof page, which we could not open. We rely on the statements in three later papers, which agree.
 
-These are internal mathematical reviews by AI systems. The proof has not been refereed or formalized.
+These are internal mathematical reviews by AI systems. The proof has not been refereed. A [Lean formalization](FORMALIZATION.md) with a different key lemma was added later.
 
 ## Earlier work
 
