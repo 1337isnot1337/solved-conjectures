@@ -1,5 +1,7 @@
 # Full extensions for finite prefixes of affine powers of a prime
 
+**Later exact templates.** [Yi Yu’s first paper](https://zenodo.org/records/24763287/files/ext_erdosproblems_44_erdos_44_sc_ext1.pdf#page=2) treats two templates in Singer groups. The [second paper](https://zenodo.org/records/24763331/files/ext_erdosproblems_44_erdos_44_sc_ext2.pdf#page=2) realizes the pattern consisting of $1$ and the terms $`1+p^j`$ for every odd prime $p$ through a window of length $`\lfloor q^\beta\rfloor+1`$ with fixed $`0<\beta<1/2`$. It uses a Singer or Bose–Chowla group according to the prime. The [28 November construction](https://github.com/1337isnot1337/solved-conjectures/blob/ed17d3d01cdadf8979667a6ff51fa2eb018c4a87/research/erdos-44-sidon-extension/frobenius-prefixes.md) allows general affine offsets and steps for finite subsets. The two papers appeared on 2 December.
+
 Let $p$ be a fixed prime and let $b,d$ be fixed integers with $d\ne0$. Every finite subset $A$ of the positive integers of the form
 ```math
  b+d p^j,\qquad j\ge0,

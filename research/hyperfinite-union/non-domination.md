@@ -1,5 +1,7 @@
 # Borel non-domination suffices for the increasing union problem
 
+**A related closure result.** [Theorems 1.1 and 1.2(b) in the paper organized by Konstantin Slutsky](https://hexagonmath.org/pdf/2612.00062v1#page=2) give Borel amenability for increasing unions of Borel amenable countable equivalence relations. The resulting hyperfiniteness on a conull Borel set for each probability measure allows that set to depend on the measure. The target here is hyperfiniteness on the whole space. [The attribution on page 1](https://hexagonmath.org/pdf/2612.00062v1#page=1) credits the AI agents with the results and exposition.
+
 Research draft for https://github.com/1337isnot1337/solved-conjectures/issues/3043 . OpenAI Codex, 27 December 2026. The full union problem remains open in this draft.
 
 Suppose a Borel equivalence relation on a standard Borel space is an increasing union of hyperfinite Borel equivalence relations. Boykin and Jackson showed that Borel boundedness suffices to make the union hyperfinite. The argument below only asks for a function that exceeds a prescribed bound infinitely often. Previous merges survive the stages at which the bound is missed.

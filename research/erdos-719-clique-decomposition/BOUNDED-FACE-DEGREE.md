@@ -2,6 +2,8 @@
 
 **Exact bounded-face-degree result.** The conjecture holds in every ground-set order when each $r$-face lies in at most four simplices and $r\ge11$. It also holds with five simplices per face when the conflict graph has no clique on more than $r-7$ vertices. A quantitative formula applies to every face-degree bound.
 
+**Earlier multiplicity range.** [Yi Yu, 3 December, Corollary 2](https://zenodo.org/records/24766617/files/ext_erdosproblems_719_erdos_719_sc_ext2.pdf#page=2) proves the decomposition when each edge is in at most $`1+\lfloor r/2\rfloor`$ simplices. In particular this covers multiplicity four for $`r\ge6`$ and five for $`r\ge8`$. The [later project estimates](MULTIPLICITY.md) cite and extend that range.
+
 Let $k=r+1\ge4$, let $\mathcal F$ be any family of $k$-sets, and call their $(k-1)$-subsets faces. Let $\nu$ count the maximum packing sharing no face and $\tau$ the minimum number of faces covering the family. Let $\omega$ be a fixed bound on the clique number of its conflict graph. The result applies to arbitrary $k$-set families, not just the families obtained from hypergraphs. For the original conjecture, deleting such a face cover leaves at most $`\mathop{\mathrm{ex}}(n,K_{r+1}^r)`$ edges; a clique decomposition can use the packed cliques and the edges left over. Consequently $\tau\le(k-1)\nu$ is sufficient.
 
 ## Face-degree recurrence

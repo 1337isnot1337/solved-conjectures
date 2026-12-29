@@ -1,5 +1,9 @@
 # The cost of exceptional exponents in the multiplier bound
 
+**Earlier bounds, checked 29 December.** [Yi Yu, Theorem 1](https://zenodo.org/records/24730006/files/ext_erdosproblems_1053_erdos_1053_sc_ext2.pdf#page=1) gives both uniform estimates for $`H_B=\sum_{p^{B+1}\mid n}1/p`$. With $`r_B`$ the largest prime at most $`B+1`$, they are $`k\ll(1+H_1)e^{H_1}`$ at $`B=1`$ and $`k\ll_B\exp((r_B-1)H_B)`$ at $`B\ge2`$. The first statement already implies bounded multipliers for bounded $`H_1`$, and the second gives this for each fixed $`B\ge2`$. [Yu’s other Theorem 1](https://zenodo.org/records/24729999/files/ext_erdosproblems_1053_erdos_1053_sc_ext1.pdf#page=1) gives the corresponding estimates with a different exceptional set.
+
+The original comparison used [Yu’s morning paper](https://doi.org/10.5281/zenodo.24714397). DataCite registered the [exceptional-set estimate](https://api.datacite.org/dois/10.5281/zenodo.24729999) at 20:21:06 UTC and the [fixed-threshold estimate](https://api.datacite.org/dois/10.5281/zenodo.24730006) at 20:21:24 on 1 December. The commits for [the first local bound](https://github.com/1337isnot1337/solved-conjectures/commit/f9258324d013a06912e2d49d3e9b7b5abb384b66) and [the sharper version](https://github.com/1337isnot1337/solved-conjectures/commit/afc85a7e5b0c0e33fed50b5dee4fdbbe97d7167e) are timestamped 20:44 and 21:26 UTC. We credit Yu for the two uniform estimates. The [weighted calculation](weighted-exceptions.md#allowing-different-costs-in-different-progressions) also assigns a separate cost to each exceptional prime. No priority claim is made for that refinement.
+
 Let $`\sigma(n)=kn`$ with $`k`$ integral and set $`a_p=v_p(n)`$. For a fixed integer $`B\ge2`$, write $`H_B=\sum_{a_q>B}1/q`$. Let $`r_B`$ be the largest prime at most $`B+1`$. Then
 
 ```math

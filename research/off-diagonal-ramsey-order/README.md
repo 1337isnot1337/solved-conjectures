@@ -1,5 +1,7 @@
 # How close can one get to the Ajtai–Komlós–Szemerédi bound?
 
+**Subsequent comparison.** [Kaizhe Chen, version 2, Theorem 1.1](https://arxiv.org/pdf/2612.25670v2#page=2) obtains $`r(4,t)=\Omega(t^3/(\log t)^2)`$, matching the classical upper bound in order. His discussion and [reference 10](https://arxiv.org/pdf/2612.25670v2#page=38) cite the bound here for every fixed $`s\ge4`$. The removal of the iterated logarithm in Theorem 1.1 concerns $`s=4`$.
+
 [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1531) · [Current proof](flag-streams.md) · [Sparse-pair estimate](sparse-pairs.md) · [Source audit](sources.md) · [Checks and limitations](flag-review.md)
 
 **Research candidate, 12 December 2026. Partial results.** For each fixed $s\ge4$ the [new bound](flag-streams.md) is

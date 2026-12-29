@@ -1,5 +1,9 @@
 # A multiplier bound independent of the size of the number
 
+**Earlier bounds, checked 29 December.** [Yi Yu, Theorem 1](https://zenodo.org/records/24730006/files/ext_erdosproblems_1053_erdos_1053_sc_ext2.pdf#page=1) gives both uniform estimates for $`H_B=\sum_{p^{B+1}\mid n}1/p`$. With $`r_B`$ the largest prime at most $`B+1`$, they are $`k\ll(1+H_1)e^{H_1}`$ at $`B=1`$ and $`k\ll_B\exp((r_B-1)H_B)`$ at $`B\ge2`$. The first statement already implies bounded multipliers for bounded $`H_1`$, and the second gives this for each fixed $`B\ge2`$. [Yu’s other Theorem 1](https://zenodo.org/records/24729999/files/ext_erdosproblems_1053_erdos_1053_sc_ext1.pdf#page=1) gives the corresponding estimates with a different exceptional set.
+
+The original comparison used [Yu’s morning paper](https://doi.org/10.5281/zenodo.24714397). DataCite registered the [exceptional-set estimate](https://api.datacite.org/dois/10.5281/zenodo.24729999) at 20:21:06 UTC and the [fixed-threshold estimate](https://api.datacite.org/dois/10.5281/zenodo.24730006) at 20:21:24 on 1 December. The commits for [the first local bound](https://github.com/1337isnot1337/solved-conjectures/commit/f9258324d013a06912e2d49d3e9b7b5abb384b66) and [the sharper version](https://github.com/1337isnot1337/solved-conjectures/commit/afc85a7e5b0c0e33fed50b5dee4fdbbe97d7167e) are timestamped 20:44 and 21:26 UTC. We credit Yu for the two uniform estimates. The [weighted calculation](weighted-exceptions.md#allowing-different-costs-in-different-progressions) also assigns a separate cost to each exceptional prime. No priority claim is made for that refinement.
+
 Let $`\sigma(n)=kn`$ with $`k`$ a positive integer. For a fixed integer $`B\ge1`$, put $`H_B(n)=\sum_{p^{B+1}\mid n}1/p`$, summing over primes.
 
 **Theorem.** There is a constant $`C_B`$, independent of $`n`$, such that
@@ -8,7 +12,7 @@ Let $`\sigma(n)=kn`$ with $`k`$ a positive integer. For a fixed integer $`B\ge1`
 k\le C_B\exp((B+1)H_B(n)).
 ```
 
-In particular, bounded $`H_B`$ for one fixed $`B`$ implies bounded multipliers. Conversely, on every sequence of unbounded multipliers tending to infinity, $`H_B(n)\ge(\log k)/(B+1)-O_B(1)`$ for each fixed $`B`$. The argument strengthens the estimate of [Yi Yu](https://doi.org/10.5281/zenodo.24714397), which has an additional factor $`\log\log\log n`$. It uses Yu's forbidden residues and his sieve estimate.
+In particular, bounded $`H_B`$ for one fixed $`B`$ implies bounded multipliers. Conversely, on every sequence of unbounded multipliers tending to infinity, $`H_B(n)\ge(\log k)/(B+1)-O_B(1)`$ for each fixed $`B`$. This argument strengthens the morning estimate of [Yi Yu](https://doi.org/10.5281/zenodo.24714397), which has an additional factor $`\log\log\log n`$. It uses Yu's forbidden residues and his sieve estimate.
 
 ### Varying the sieve limit with the counting interval
 
@@ -36,6 +40,6 @@ Here the additive constant absorbs the fixed lower limit and the absolute consta
 
 ### Scope and source check
 
-Yu uses a common sieve limit for all large primes and obtains $`k\ll_B e^{(B+1)H_B(n)}\log\log\log n`$. Here the limit grows in each dyadic interval. The resulting reciprocal sums converge above a cutoff that depends only on $`H_B(n)`$ and $`k`$; the last inequality absorbs that dependence on $`k`$. [Yu's manuscript](https://doi.org/10.5281/zenodo.24714397)
+In the morning paper Yu uses a common sieve limit for all large primes and obtains $`k\ll_B e^{(B+1)H_B(n)}\log\log\log n`$. Here the limit grows in each dyadic interval. The resulting reciprocal sums converge above a cutoff that depends only on $`H_B(n)`$ and $`k`$; the last inequality absorbs that dependence on $`k`$. [Yu's manuscript](https://doi.org/10.5281/zenodo.24714397)
 
 Earlier work by Yamada gives bounds on the smallest prime factor for multiperfect numbers subject to exponent restrictions. His theorem has parameters for the multiplier and exceptional factors. The multiplier bound here leaves the reciprocal sum of the high-exponent primes unrestricted on the right side. For #1053 the missing case is a sequence on which that sum grows rapidly for every fixed $`B`$. [Yamada](https://arxiv.org/abs/1609.08795) · [Full problem](https://www.erdosproblems.com/1053)

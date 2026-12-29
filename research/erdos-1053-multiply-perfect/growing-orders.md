@@ -1,5 +1,7 @@
 # A sieve for growing prime divisors of exponent successors
 
+**Fixed versus growing divisors.** [Yi Yu, Theorem 1](https://zenodo.org/records/24729999/files/ext_erdosproblems_1053_erdos_1053_sc_ext1.pdf#page=1) charges a prime $p$ if $`v_p(n)>Bp^D`$ or $`v_p(n)+1`$ has no prime factor at most $`B+1`$, for fixed $B,D$. The sieve below instead allows the cutoff for the least prime divisor of the successor to grow with $p$ and bounds the number of exceptions to its power condition.
+
 Write $`a_p=v_p(n)`$ for all primes, including those absent from $`n`$, and suppose $`\sigma(n)=kn`$ with $`k`$ integral. Fix $`A\ge0`$ and an integer $`M\ge0`$. Assume that at most $`M`$ primes $`q`$ satisfy $`a_q>q^A`$. The exponents at those exceptional primes can be arbitrarily large.
 
 **Theorem.** Uniformly for $`t`$ sufficiently large and $`2\le V\le2\log t`$, the count of primes $`t\lt p\le2t`$ dividing $`n`$ for which $`a_p+1`$ has a prime divisor at most $`V`$ is
