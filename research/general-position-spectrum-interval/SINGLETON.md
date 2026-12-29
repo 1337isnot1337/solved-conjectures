@@ -1,62 +1,48 @@
-# Score three across a split with a single contact
+# Score three at a cut vertex
 
-A set is in general position if every shortest directed path meets it at most twice. The **score** of an orientation is the maximum size of such a set. Write $`c(G)`$ for the largest order of an induced subgraph admitting a transitive orientation.
+The **score** of an orientation is the largest size of a vertex set meeting every shortest directed path in at most two vertices. A triple is **collinear** if some shortest path contains it. By taking subpaths we may assume two members are the endpoints. Score two means every triple is collinear.
 
-**Theorem.** Let $`G`$ be a finite simple graph partitioned into nonempty sets $`A,B`$, each inducing a graph with a Hamilton path. Let the crossing edges be exactly $`az`$ for $`a\in Z`$, with $`\varnothing\ne Z\subseteq A`$ and $`z\in B`$. If $`G`$ admits score two and has at least three vertices, it admits score three.
+**Theorem.** Let a finite simple connected graph $`G`$ be the union of induced subgraphs $`H,K`$ intersecting in just one vertex $`z`$, with $`H-z`$ and $`K-z`$ both nonempty. Suppose $`H`$ has a Hamilton path. If $`G`$ admits score two, it admits score three.
 
-Together with [the low scores across a split](LOW-SPLIT.md), this gives **an interval of scores whenever either side has just one contact**. Indeed all scores from four through $`c(G)`$ occur, and every pair is in general position. The maximum score is $`c(G)`$ by [Chandran et al., Theorem 4.4](https://arxiv.org/html/2604.15909v1#S4).
+**Corollary.** If $`G`$ is connected, splits into two traceable induced parts and has a cut vertex, then score two implies score three. No restriction on the edges between the parts is needed. To see this, let $`z`$ be a cut vertex in one part $`A`$. The other part lies in one component $`C`$ of $`G-z`$. Take $`H=G[V(G)\setminus C]`$ and $`K=G[C\cup\{z\}]`$. Deleting $`z`$ from a Hamilton order of $`A`$ leaves at most two path segments, each contained in one component of $`G-z`$. Discard the segments in $`C`$ and retain $`z`$. The resulting contiguous subpath spans $`H`$, and $`H-z`$ is nonempty. Apply the theorem.
 
-This is a written partial result for [#878](https://github.com/1337isnot1337/solved-conjectures/issues/878), [Chandran et al., Conjecture 4.30](https://arxiv.org/pdf/2604.15909v1#page=25). We adapt the [endpoint change for a module](MODULE.md#obtaining-three) using shortest paths through the common vertex $`z`$. The neighbours of $`z`$ in $`A`$ can be arbitrary.
+In particular a [split between traceable parts](ALL-FOUR.md) gives an interval spectrum whenever the graph has a cut vertex. This includes the case where all crossing edges share an endpoint $`z`$ and the part containing $`z`$ has another vertex. If the entire part is $`\{z\}`$, apply the [one-vertex theorem](ONE-VERTEX.md). All scores from four through the maximum occur by the split theorem, and every pair is in general position.
 
-## Paths through one vertex
+This written partial result for [#878](https://github.com/1337isnot1337/solved-conjectures/issues/878), [Chandran et al., Conjecture 4.30](https://arxiv.org/pdf/2604.15909v1#page=25), adapts the [endpoint change for a module](MODULE.md#obtaining-three). The theorem imposes no traceability condition on $`K`$.
 
-Assume score two occurs. In such an orientation every triple is collinear, meaning it lies on some shortest path. We can assume $`G`$ has no Hamilton path by the [Hamilton path theorem](HAMILTON.md), since every three-vertex graph admits a transitive orientation. We can also assume $`B\ne\{z\}`$ by the [one-vertex result](ONE-VERTEX.md).
+## A directed cut
 
-There is no bridge. Otherwise, for a bridge directed $`x\to y`$, take any two vertices on the side of $`x`$ together with $`y`$. The pair lies on a shortest path ending at $`x`$, since passage through the bridge is possible in just one direction. Thus all vertices on this side have distinct finite distances to $`x`$, so a longest of these shortest paths spans the side. The singleton side is immediate. The same argument from $`y`$ on the other side gives a Hamilton path through the bridge.
+Take an orientation of score two. Assume $`G`$ has no Hamilton path, since otherwise the [Hamilton path theorem](HAMILTON.md) gives three.
 
-Put $`A^+=A\cup\{z\}`$. Both $`A^+`$ and $`B`$ are bridgeless since no simple cycle uses both sides of $`z`$. In any orientation a path cannot leave either part and return, and shortest paths on opposite sides ending and starting at $`z`$ concatenate to shortest paths.
+The orientation must be strongly connected. Otherwise some nontrivial cut has all arcs directed from one part $`X`$ to the other $`Y`$. Choose a crossing arc $`x\to y`$. Any two vertices of $`X`$ lie on a shortest path ending at $`y`$, by collinearity with $`y`$. Their distances to $`y`$ are finite and distinct. In increasing order of distance the first vertex is $`x`$, and consecutive vertices are joined by a backward arc. Indeed they occur in reverse order on such a shortest path and the segment between them stays in $`X`$, leaving no room for an intermediate vertex. Thus $`X`$ has a Hamilton path ending at $`x`$. Dually $`Y`$ has one starting at $`y`$. Joining them gives a contradiction.
 
-We make an order **geodesic** by directing the path forwards and all chords backwards. No arc advances more than one rank. On a bridgeless graph this orientation is strongly connected. Indeed every cut between consecutive ranks has a chord giving a way back across that path edge, using forward path segments at either end.
+No simple path can leave $`H`$ or $`K`$ and return. Consequently both induced orientations are strongly connected and each part is bridgeless. Shortest paths on opposite sides ending and starting at $`z`$ concatenate to shortest paths. Keep the orientation on $`K`$. Every pair there lies on a shortest path starting or ending at $`z`$, by collinearity with any vertex of $`H-z`$.
 
-Likewise, in a geodesic Hamilton order on $`A`$, the vertices up to and including the first contact belong to one strong component, as do those from the last contact onwards. A cut before the first contact or after the last without a chord would give a bridge of $`A^+`$. In particular every vertex of $`A`$ reaches a contact.
+## Orienting the traceable side
 
-If $`B`$ has a Hamilton order starting at $`z`$, make it geodesic, make the order on $`A`$ geodesic and direct all crossing edges to $`z`$. Any vertex of $`A`$ is collinear with any two of $`B`$, giving score at most three. The sink $`z`$ in $`A^+`$ precludes score two there by the [sink observation](LEAF.md#the-lower-endpoint), as a spanning path ending at $`z`$ could be continued through $`B`$. This gives three.
+Direct a Hamilton order $`P=(p_0=L,\ldots,p_m=R)`$ of $`H`$ forward with all chords backward. The path is geodesic, and each forward segment is uniquely shortest since no arc advances more than one rank. This orientation is strongly connected. Every cut between consecutive ranks has a chord by bridgelessness, giving a way back across that path edge using forward segments at either end.
 
-## Preparing the two sides
+If possible take $`R=z`$. Otherwise write $`z=p_q`$ with $`0\lt q\lt m`$. Then $`L,R`$ are nonadjacent since a Hamilton cycle could be opened at $`z`$. With this new orientation on $`H`$ the combined score is at most three. Each side contributes at most two selected vertices, and any pair in $`K`$ is collinear with any vertex of $`H-z`$ by strong connectivity and the pair property.
 
-Suppose $`B`$ has no Hamilton order starting at $`z`$. We orient $`A^+`$ and $`B`$, naming them $`H,K`$ in one order or the other. Both orientations will be strongly connected.
-
-* The score on $`K`$ is two. Every pair in $`K`$ lies on some shortest path starting or ending at $`z`$.
-* In $`H`$ a geodesic $`P=(p_0=L,\ldots,p_m=R)`$ with backward chords covers everything except possibly $`z`$. For some $`0\lt q\le r\lt m`$, the unique shortest path from $`z`$ to $`R`$ follows $`p_q,\ldots,p_m`$, and the unique shortest path from $`L`$ to $`z`$ follows $`p_0,\ldots,p_r`$. Here $`p_q=p_r=z`$ when $`z`$ lies on $`P`$.
-* The endpoints $`L,R`$ are nonadjacent. The only outgoing arc at $`L`$ is $`L\to p_1`$, and the only incoming arc at $`R`$ is $`p_{m-1}\to R`$.
-
-If $`A`$ has a Hamilton order ending at a contact, take $`K=A^+`$ with a spanning geodesic ending at $`z`$, and $`H=B`$ with any spanning geodesic. Use the rank of $`z`$ on the latter for $`q=r`$. An edge $`LR`$ would close a spanning cycle of $`B`$, allowing $`z`$ as an endpoint.
-
-Otherwise take $`K=B`$ with its restriction of the given score-two orientation. Every pair in $`K-\{z\}`$ lies on a shortest path starting or ending at $`z`$, by considering a triple with any vertex of $`A`$. Each $`b\in K-\{z\}`$ must both reach and be reached from $`z`$. Indeed a shortest path containing $`b`$ and two vertices of $`A`$ must have $`b`$ as an endpoint, after trimming to the triple. If only one direction of passage were possible, all pairs of $`A`$ would lie on shortest paths from $`z`$ in $`A^+`$, or all on shortest paths to $`z`$. Distinct finite distances in that direction would give a spanning geodesic with endpoint $`z`$, contrary to this case.
-
-Take $`H=A^+`$ and make a Hamilton order $`P`$ of $`A`$ geodesic. Write $`q,r`$ for the first two contact ranks, which exist since there is no bridge. Send $`z\to p_q`$ and direct all other crossing edges to $`z`$. The order remains geodesic since every excursion through $`z`$ goes backwards in rank. The two stated shortest paths are unique by the sole exit at $`z`$, the first available entrance to $`z`$ and the forward rank bound. Strong connectivity follows from the initial and final strong components above. Both endpoints miss $`z`$, and $`LR`$ would close a spanning cycle on $`A`$.
-
-Combine the orientations. At most two vertices of $`K`$ and two of $`P-\{z\}`$ can be selected in general position. Any pair in $`K`$ is collinear with any vertex of $`P-\{z\}`$ by strong access through $`z`$ and the pair property. Thus the score is at most three.
-
-## Changing an endpoint
-
-If the combined score is two, take $`b\in K-\{z\}`$. Collinearity of $`L,R,b`$ forces one of the orders
+Suppose the score is still two. When $`z`$ is internal, consider $`L,R,b`$ for $`b\in K-z`$. The vertex $`b`$ cannot be internal between two vertices of $`H`$. The unique forward segments from $`z`$ to $`R`$ and from $`L`$ to $`z`$ exclude $`b,L,R`$ and $`L,R,b`$. Thus some shortest path has one of the orders
 
 ```math
 \text{(I)}\quad z,R,L,\qquad
-\text{(II)}\quad R,L,z
+\text{(II)}\quad R,L,z.
 ```
 
-on a shortest path. Indeed $`b`$ cannot occur internally between vertices of $`H`$, and the two specified shortest paths rule out $`b,L,R`$ and $`L,R,b`$. Both alternatives cannot hold. We could use the same shortest segment from $`R`$ to $`L`$ in both, prefixing it by the specified path from $`z`$ and, separately, appending the specified path to $`z`$. The segment could have no internal vertex since those two paths cover $`H`$. This would give $`RL`$. By reversing all arcs and the order of $`P`$ if needed, assume (I). Reversing both replaces $`(q,r)`$ by $`(m-r,m-q)`$ and interchanges the two prescribed shortest paths. The rank inequalities and the pair condition in $`K`$ are unchanged.
+They cannot both occur. The same shortest segment from $`R`$ to $`L`$ could be used in both, preceded in (I) by the suffix from $`z`$ and followed in (II) by the prefix to $`z`$. Since these cover $`H`$, the segment would have no internal vertex, forcing the absent edge $`RL`$. Reversing all arcs and the order of $`P`$ if needed, assume (I).
 
-No shortest path from $`p_i\ne L`$ to $`z`$ uses $`L`$. For $`i\le r`$ this follows from the unique specified path to $`z`$. For $`i\gt r`$ replace the segment from $`p_i`$ to $`L`$ by the shortest one via $`R`$ supplied by (I). This would give (II).
+## Making the first vertex a sink
 
-Reverse $`L\to p_1`$ to make $`L`$ a sink. Shortest paths avoiding $`L`$ remain shortest since no new path between other vertices can use the sink. By nontraceability and the sink observation the new score is at least three.
+No shortest path from any $`p_i\ne L`$ to $`z`$ uses $`L`$. This follows from the forward path when $`z=R`$ or $`i\le q`$. Otherwise replacing the segment from $`p_i`$ to $`L`$ by the shortest one through $`R`$ supplied by (I) would give (II).
 
-Two members of $`K`$ cannot be selected with two of $`P-\{z\}`$. If the pair in $`K`$ lies on a shortest path from $`z`$, one of the other vertices is different from $`L`$ and still reaches $`z`$. If the pair lies on a shortest path to $`z`$, then $`z`$ still reaches $`L`$ and all ranks from $`q`$ onwards. If both other vertices are earlier than $`q`$ and different from $`L`$, they lie together on the surviving forward route to $`z`$, hence are collinear with either member of $`K`$.
+Reverse $`L\to p_1`$ to make $`L`$ a sink. Shortest paths avoiding $`L`$ remain shortest since no new path between other vertices can use the sink. By the [sink observation](LEAF.md#the-lower-endpoint) and nontraceability, the new score is at least three.
 
-Thus four selections would require $`L`$, two further vertices $`p_i,p_j`$ of $`P-\{z\}`$ with $`0\lt i\lt j`$, and one $`b\in K`$, since $`P-L`$ remains geodesic. If $`j\le r`$ the surviving forward route to $`z`$ makes $`p_i,p_j,b`$ collinear. Hence $`j\gt r`$. If the path in (I) remains shortest, it contains $`p_j`$ and can be prefixed by a shortest path from $`b`$ to $`z`$, again excluding the selection.
+Any simple path ending at $`L`$ avoids its old outgoing arc. In particular $`z`$ still reaches $`L`$. Two members of $`K`$ cannot be selected with two of $`H-z`$. If the pair in $`K`$ lies on a shortest path from $`z`$, one of the other vertices differs from $`L`$ and still reaches $`z`$. If the pair lies on a shortest path to $`z`$, then $`z`$ still reaches $`L`$ and every vertex after $`z`$ in the order. Any two vertices before $`z`$ other than $`L`$ lie together on the surviving forward path to $`z`$, hence are collinear with either member of $`K`$.
 
-Otherwise a shorter path from $`z`$ to $`L`$ must use the new last arc $`p_1\to L`$. Its prefix was already available. Thus no old shortest path could contain $`z,\ldots,L,p_1`$ in that order. Take an old shortest path witnessing collinearity of $`p_i,p_j,b`$, trimmed to the triple. It cannot use $`L`$ internally. If $`L`$ preceded $`b`$, there would be a shortest segment from a vertex of $`P-L`$ through $`L`$ to $`z`$, already excluded. If $`b`$ preceded $`L`$, the path would contain $`z,\ldots,L,p_1`$, also excluded. This includes $`b=z`$. The witness survives, excluding four and proving the theorem.
+Thus four selections would require $`L`$, two further vertices $`p_i,p_j`$ of $`H-z`$ with $`0\lt i\lt j`$, and one $`b\in K`$, since $`P-L`$ remains geodesic. If $`p_j`$ precedes $`z`$, the surviving forward path to $`z`$ makes $`p_i,p_j,b`$ collinear. Hence $`z`$ is internal and $`j\gt q`$. If the path in (I) remains shortest, it contains $`p_j`$ and can be prefixed by a shortest path from $`b`$ to $`z`$, again excluding the selection.
+
+Otherwise a shorter path from $`z`$ to $`L`$ must use the new final arc $`p_1\to L`$. Its prefix was already available. Thus no old shortest path could contain $`z,\ldots,L,p_1`$ in that order. Take an old shortest path witnessing collinearity of $`p_i,p_j,b`$, trimmed to the triple. It cannot use $`L`$ internally. If $`L`$ preceded $`b`$, there would be a shortest segment from a vertex of $`P-L`$ through $`L`$ to $`z`$, already excluded. If $`b`$ preceded $`L`$, the path would contain $`z,\ldots,L,p_1`$, also excluded. This includes $`b=z`$. The witness survives, excluding four and proving the theorem.
 
 Clear1nsight used OpenAI Codex to develop and check this written argument.
