@@ -4,6 +4,8 @@
 
 **Answered.** Refutes the proposed near-linear lower bound and constructs real spherical bases with optimal aggregate and per-mode L¹ sizes.
 
+[Steinerberger’s lower-bound question](https://web.archive.org/web/20250520163530/https://faculty.washington.edu/steinerb/openproblems.pdf#page=46) concerns the sum of the first $`N`$ eigenfunctions’ $`L^1`$ norms. The January 2025 edition places it in Section 46, p. 46. See the [edition comparison](AUDIT.md).
+
 - [Complete proof](PROOF.md)
 - [Log-free aggregate bound on S³](LOG-FREE.md)
 - [Sharp bounds for every mode on S³](POINTWISE.md)
