@@ -29,7 +29,7 @@ The targets are Problems 2.7 to 2.10 on [page 6 and the following pages](https:/
 
 ## Earlier work
 
-We found no earlier answer to any of the four problems. Three statements that hold under the continuum hypothesis were formalized by Deklan Webster on 20 December 2026 in [topology-by-example](https://github.com/DRMacIver/topology-by-example/blob/492483eac/lean/TopologyByExample/OpenProblems/Resolved/CellularCoarseCH.lean). They are the existence in Problem 2.7, the equality in Problem 2.10, and that the least weight in Problem 2.8 is not below the continuum. The records there say that the unconditional questions, and the consistency asked for in Problem 2.8, remain open.
+We found no earlier answer to any of the four problems. Three statements that hold under the continuum hypothesis were formalized by Codex under Deklan Webster’s direction on 20 December 2026 in [topology-by-example](https://github.com/DRMacIver/topology-by-example/blob/492483eacfb0bdf7a19e9bb6c7b13e0104f139bc/lean/TopologyByExample/OpenProblems/Resolved/CellularCoarseCH.lean). They are the existence in Problem 2.7, the equality in Problem 2.10, and that the least weight in Problem 2.8 is not below the continuum. The records there say that the unconditional questions, and the consistency asked for in Problem 2.8, remain open.
 
 On 27 December 2026 we searched arXiv, the papers that cite the two sources in Semantic Scholar, Crossref, DataCite with Zenodo, web search, public GitHub issues, commits and code, the open problem records of topology-by-example, Hexagon, Palomar, the OpenAI manuscript index, open-math-agents, unsolved-science, the Omega repository, Principia Math and the kiwi collection.
 

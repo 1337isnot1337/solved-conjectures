@@ -4,6 +4,8 @@
 
 **Lean status:** none. Written partial results. The unrestricted conjecture remains open.
 
+**Degree five.** [Hu, Kong and Xue](https://arxiv.org/pdf/2611.25381#page=1) give 28 colors when the sum of endpoint degrees on every edge is at most nine. In maximum degree five this means no two degree-five vertices are adjacent. The bound of 31 here permits such edges.
+
 A strong edge coloring assigns different colors to edges that meet
 or have adjacent endpoints. Each color class is an induced matching.
 For a finite simple graph of maximum degree $d$, the parity-refined

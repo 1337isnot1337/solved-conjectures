@@ -1,6 +1,6 @@
 # Even orders in the Erdős–Herzog–Piranian distance product problem
 
-[Problem 1045](https://www.erdosproblems.com/1045) · [Conjecture 4](https://arxiv.org/pdf/2603.07088v1#page=5) · [Sources and audit](audit.md) · [Research issue](https://github.com/1337isnot1337/solved-conjectures/issues/1379)
+[Problem 1045](https://www.erdosproblems.com/1045) · [Conjecture 4](https://arxiv.org/pdf/2603.07088v1#page=4) · [Sources and audit](audit.md) · [Research issue](https://github.com/1337isnot1337/solved-conjectures/issues/1379)
 
 **Partial result.** For $`n\ge1600`$, draw the pairs at distance two in any configuration maximizing
 
@@ -13,7 +13,7 @@ This graph is connected and contains **exactly one cycle**, which is odd. Every 
 
 ## The classification beyond this result
 
-[Cambie, Decadt, Dong, Hu and Tang](https://arxiv.org/abs/2603.07088v1) ask for much more. At every even $`n\ge6`$ must the cycle have length exactly $`n-3`$ with three pendant edges? Must there be reflection symmetry, and also threefold rotational symmetry when $`6\mid n`$? The four-point case in their paper is separate. [Hu's eventual theorem](https://github.com/Rogerhu12/Erdos1045/blob/278303faeaad3d74b9e6eac8a82e2fe51e390a28/paper/Erdos1045.pdf) gives the stronger conclusions for sufficiently large even orders. On 28 December [Brian Yu](https://hexagonmath.org/pdf/2612.09875v2#page=1) reported a classification for all orders, including the cycle of length $`n-3`$ with three leaves for all even $`n\ge6`$. His [account of the argument](https://hexagonmath.org/pdf/2612.09875v2#page=3) credits the structural result here and Hu’s eventual classification. We have not independently checked the new claim.
+[Cambie, Decadt, Dong, Hu and Tang](https://arxiv.org/abs/2603.07088v1) ask for much more. At every even $`n\ge6`$ must the cycle have length exactly $`n-3`$ with three pendant edges? Must there be reflection symmetry, and also threefold rotational symmetry when $`6\mid n`$? Version 1 phrases the conjecture for even orders without an explicit exception. Its $`n-3`$ cycle description requires $`n\ge6`$. The four-point case falls outside that description. [Hu's eventual theorem](https://github.com/Rogerhu12/Erdos1045/blob/278303faeaad3d74b9e6eac8a82e2fe51e390a28/paper/Erdos1045.pdf) gives the stronger conclusions for sufficiently large even orders. On 28 December [Brian Yu](https://hexagonmath.org/pdf/2612.09875v2#page=1) reported a classification for all orders, including the cycle of length $`n-3`$ with three leaves for all even $`n\ge6`$. His [account of the argument](https://hexagonmath.org/pdf/2612.09875v2#page=3) credits the structural result here and Hu’s eventual classification. We have not independently checked the new claim.
 
 ## Proof
 

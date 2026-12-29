@@ -2,6 +2,8 @@
 
 12 December 2026. [Proof](ten.md) · [Finite checks](check_ten.py) · [Research thread](https://github.com/1337isnot1337/solved-conjectures/issues/1688).
 
+**Same-day comparison.** [Ali Uyar’s second version](https://www.aliuyar.dev/papers/math/chromatic-number-r3-at-least-10.pdf?v=6196c968#page=2) also gives a ten-colour lower bound, by the obstruction in Theorem B and transfer. A density bound of 0.1241 alone does not exclude nine colours. Uyar distinguishes the checks for the two theorems on page 1. The date on the manuscript does not order the two public releases.
+
 **Status.** Written proof with author review under the [temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264). There has been no independent mathematical review, external refereeing or Lean verification of the new arguments.
 
 ## Statement and earlier work

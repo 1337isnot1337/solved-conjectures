@@ -19,7 +19,7 @@ For every nonnegative integer $`n`$ we prove
  \limsup_{n\to\infty}\frac{R(n)}n\le 1.247 .
 ```
 
-This improves the uniform factor $`\sqrt 2`$ of [Javi Lopez](https://github.com/Javilop/erdos-954-rosen/blob/08699bcd09e90d282cb800d372a9ef97fa2f5736/paper.tex). The proof bounds the number of positive terms in $`(x,x+h]`$ by $`1.3\sqrt h`$ whenever $`x\ge h\ge0`$ are integers. It uses the exact count at the last term in the interval and a weighted sum over the earlier terms. This controls how many partners each term can acquire before the next selection.
+This improves the uniform factor $`\sqrt 2`$ of [Javi Lopez](https://github.com/Javilop/erdos-954-rosen/blob/08699bcd09e90d282cb800d372a9ef97fa2f5736/paper.tex), who [reports a Lean proof of that earlier bound](https://github.com/Javilop/erdos-954-rosen/blob/08699bcd09e90d282cb800d372a9ef97fa2f5736/paper.tex#L40-L44). The proof here bounds the number of positive terms in $`(x,x+h]`$ by $`1.3\sqrt h`$ whenever $`x\ge h\ge0`$ are integers. It uses the exact count at the last term in the interval and a weighted sum over the earlier terms. This controls how many partners each term can acquire before the next selection.
 
 [Erdős problem 954](https://www.erdosproblems.com/954) asks whether $`R(n)-n=O_\varepsilon(n^{1/4+\varepsilon})`$ for every $`\varepsilon>0`$. This partial result leaves open even $`R(n)/n\to1`$. See [Erdős’s 1977 survey, printed page 71](https://www.renyi.hu/~p_erdos/1977-27.pdf#page=29) for the convention about zero.
 

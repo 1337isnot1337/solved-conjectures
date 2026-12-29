@@ -26,4 +26,4 @@ See [the verification guide](../../docs/verification.md) for dependencies and th
 
 ## Formalization
 
-Partial formalization. The general pair-sum maximum theorem and the displayed finite examples have checked global loneliness values. Exhaustiveness and the full classification remain open in Lean. See [the status report](../../docs/lean-status.md) for exact scope.
+Partial formalization. The general pair-sum maximum theorem and the displayed finite examples have checked global loneliness values. The [exhaustive formalization by Bonfioli](https://github.com/ElVec1o/seven-speeds-lean/blob/c4fb99b9771f118eb665124f2f054539ea760bc8/lean/LRSpectrumFull/Sext7/Final7b.lean#L19-L28) is in a separate repository. See [the status report](../../docs/lean-status.md) for exact scope.

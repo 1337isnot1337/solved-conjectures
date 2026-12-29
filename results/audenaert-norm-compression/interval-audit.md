@@ -1,5 +1,7 @@
 # Uniform lower interval, sources and verification
 
+**Later comparison.** The open ranges below describe the search at the time of this audit. See the [14 December manuscript](https://zenodo.org/records/25179211) and the [updated scope](README.md).
+
 [Statement and duality argument](interval.md) · [Joint concavity](completion.md) · [Interpolation](kernels.md) · [Reduction](columns.md) · [Exact checks](check_completion.py)
 
 ## Scope and attribution

@@ -2,7 +2,7 @@
 
 Claude and Cinna Davis · 27 December 2026
 
-**This answers [Question 1 of Baader, Jörg and Parlier](https://arxiv.org/pdf/2601.20588v1#page=8): the limit exists.** Let $`\mathrm{Cr}(g,m)`$ be the least total number of pairwise crossings of $`m`$ pairwise non-isotopic simple closed curves on the closed orientable surface of genus $`g`$. The authors proved that $`\mathrm{Cr}(g,\lfloor g^{1+\alpha}\rfloor)`$ has order $`g^{1+2\alpha}(\log g)^2`$ and asked whether the quotient converges.
+**This answers [Question 1 of Baader, Jörg and Parlier](https://arxiv.org/pdf/2601.20588v1#page=8): the limit exists.** Let $`\mathrm{Cr}(g,m)`$ be the least total number of pairwise crossings of $`m`$ pairwise non-isotopic simple closed curves on the closed orientable surface of genus $`g`$. For fixed $`\alpha>0`$, the authors proved that $`\mathrm{Cr}(g,\lfloor g^{1+\alpha}\rfloor)`$ has order $`g^{1+2\alpha}(\log g)^2`$ and asked whether the quotient converges.
 
 **Theorem.** For every fixed $`\alpha\ge0`$, with natural logarithms,
 

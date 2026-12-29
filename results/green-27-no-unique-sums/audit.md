@@ -1,5 +1,7 @@
 # Sources and audit for the improved lower bound
 
+**28 December update.** The dated search below predates [the withdrawal of Hou and Yang’s paper](https://arxiv.org/abs/2610.09349v2), [Li’s order estimate](https://zenodo.org/records/25440649/files/order.pdf#page=1) and [Watson’s asymptotic](https://zenodo.org/records/25604343/files/GREEN27.pdf#page=1). We checked the statements and conventions. These papers are outside the scope of the local proof and finite checks.
+
 ## Target and boundary
 
 * [Ben Green, 100 open problems, Problem 27 on p. 16](https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#page=16) attributes the question to Andrew Granville and Swastik Kopparty. We use the unordered-pair convention with repetitions in the later papers. The order of magnitude up to absolute factors is the target.

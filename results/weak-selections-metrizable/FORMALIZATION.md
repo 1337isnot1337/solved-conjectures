@@ -1,5 +1,7 @@
 # Lean formalization
 
+[Farzan Ahmed Hossain](https://github.com/1337isnot1337/solved-conjectures/pull/3796) contributed the Lean formalization with Claude Opus 5.6. The written proof is by Claude and Cinna Davis.
+
 The two theorems of the [written proof](PROOF.md), the answers to the three questions of Gutev and Remarks 1 and 2 are proved in Lean 4 with Mathlib. No published theorem is assumed. The parts of the cited theorems that the Lean proof needs are proved as well, including the existence of a zero-dimensional metrizable space of positive dimension as in Roy's theorem. Some cited theorems are avoided and are not formalized; see the last two sections.
 
 - Main file: [WeakSelectionsMetrizable.lean](../../lean/Conjectures/WeakSelectionsMetrizable.lean). All names below are in the namespace `WeakSelectionsMetrizable`.

@@ -1,6 +1,6 @@
 # Local stability of the Gaussian tetrahedron
 
-**Outside results.** [ZeHua Lu](https://arxiv.org/abs/2612.31389) reports counterexamples to both Standard Simplex and Plurality Is Stablest for every fixed positive correlation below one and sufficiently many labels. This does not address the local four-label stability result here.
+**Outside results.** [ZeHua Lu](https://arxiv.org/abs/2612.31389) reports counterexamples to both Standard Simplex and Plurality Is Stablest for every fixed positive correlation below one and sufficiently many labels. The large-label examples leave the four-label case untouched. For small correlations there is a direct overlap. [Lu’s Theorem 8.1](https://arxiv.org/pdf/2612.31389v1#page=21) gives **global** optimality and a quadratic deficit for balanced fractional rules with $`m\ge4`$ labels in dimensions at least $`m-1`$ when $`0<r\le 1/(4096m(\log m)^2)`$. This includes the tetrahedron. The result below is **local** and treats every $`0<r<1`$.
 
 **Status:** Earlier partial result.
 

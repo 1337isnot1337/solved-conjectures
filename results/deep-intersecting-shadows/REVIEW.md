@@ -14,6 +14,8 @@ The stronger [finite question following Theorem 1.10 of Li and Wu](https://arxiv
 
 ## Relation to earlier work
 
+[Eriksson’s v1, 26 December 2026](https://airr.science/papers/ARR-2026-2ZPF8A4YW99NZRJP/ARR-2026-2ZPF8A4YW99NZRJP-v1.pdf), predates this note. In our notation $`b=r+1-k`$. His Theorem 3.1 gives a unique full star up to relabeling for fixed $`b\ge2`$, $`r\ge8b^2 2^b`$ and $`n\ge2r+3`$. Theorem 3.2 includes $`(n,r,k)=(9,3,2)`$. These statements overlap some finite cases here. With $`t,k`$ fixed instead, his Theorem 4.6 optimizes over the candidate list. His Section 6, item 3 asks about the comparison with arbitrary intersecting families that we make in Theorem 3. The general finite question remains separate.
+
 * Milner and Frankl respectively settled $`k=1`$ and $`t=1`$. See [Theorems 1.5 and 1.6 of the preprint](https://arxiv.org/pdf/2209.01656#page=2).
 * [Jia-Bao Yang and Leilei Zhang, Theorem 1.7](https://arxiv.org/pdf/2607.03026#page=3) already disproved the proposed answer for $`k(t-1)\ge t+1`$, equivalently $`(k-1)(t-1)\ge2`$. Their $`t+2`$ exceptional points give the family with index one. The new question there is which family is best.
 * [Yongtao Li and Yongjiang Wu, Theorem 1.8](https://arxiv.org/pdf/2612.34910v1#page=4) prove the odd reduction for $`n>2r+1`$, $`2\le k\le r`$. Complementation sends $`a=r+t`$ to $`r+1`$ and $`a+k`$ to $`b=r-k+1`$. The sum of level sizes from $`b`$ to $`r`$ becomes the sum from $`a+1`$ to $`a+k`$. Their [Theorem 1.10](https://arxiv.org/pdf/2612.34910v1#page=5) treats $`n=2r+2`$ and $`k=r`$.
