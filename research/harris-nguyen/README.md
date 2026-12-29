@@ -1,6 +1,8 @@
 # Harris–Nguyen conjecture
 
-Status: active research; no solution claimed. Coordination: [issue #75](https://github.com/1337isnot1337/solved-conjectures/issues/75). Checked 2026-11-20.
+**Source update, 29 December 2026.** [Zixuan He’s 3 December 2026 abstract](https://api.datacite.org/dois/10.5281/zenodo.24766340) announces a common denominator of degree $`p`$ for every primitive period $`p\ge3`$. It explicitly allows cancellation and cites the project’s [period-ten example](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pham-denominator-degree/README.md), where the reduced degrees are five and ten. The [deposit](https://zenodo.org/records/24766341) was removed on 18 December. We have checked the surviving statement only.
+
+This page preserves the 20 November checkpoint for [repository issue 75](https://github.com/1337isnot1337/solved-conjectures/issues/75). It makes no claim of a solution.
 
 ## Target
 
@@ -28,7 +30,7 @@ The inverse-move rule is asymmetric: deleting the jth entry merges its value int
 
 The fuse factorization in Harris–Nguyen, Corollary 3.8, gives a concrete reduction: a playable prefix of length k ending in an entry at least three, with preceding entries 1 or 2 and no consecutive ones, contributes a polynomial u_k independent of the tail. The remaining task is an all-necklace finite transfer description with a proved reversal invariant. No such description has been established here.
 
-## Literature checks
+## Literature checks on 20 November 2026
 
 - N. Pham, *Limiting behavior in growth of Bulgarian Solitaire orbits*, arXiv:2208.14496; INTEGERS 23 (2023), A58. [Primary preprint](https://arxiv.org/abs/2208.14496). Rationality and numerator/denominator degree bounds.
 - A. J. Harris and S. Nguyen, *Bulgarian Solitaire: A new representation for depth generating functions*, Australasian Journal of Combinatorics 93 (2025), 224–273. [Published paper](https://ajc.maths.uq.edu.au/pdf/93/ajc_v93_p224.pdf), [preprint](https://arxiv.org/abs/2308.05321). Conjecture 1.1, inverse-move rules, fuse factorization, and special families.

@@ -332,12 +332,14 @@ short codes up to both symmetries, all 520 admissible diagrams for
 strides at most three and lengths at most ten through seven windows,
 and both sharpness patterns at each length from seven through thirty.
 
-[He, Theorems 5 and 6](https://doi.org/10.5281/zenodo.24668488)
+[He, Theorems 5 and 6](https://doi.org/10.5281/zenodo.24668488) ([surviving abstract](https://api.datacite.org/dois/10.5281/zenodo.24668486))
 and [the power-class paper](https://github.com/palvimaki/permutation-power-classes)
 give delayed examples and tests against special sequences.
-[He on neutral residues](https://doi.org/10.5281/zenodo.24700712)
+[He on neutral residues](https://doi.org/10.5281/zenodo.24700712) ([surviving abstract](https://api.datacite.org/dois/10.5281/zenodo.24700711))
 uses the two-track Catalan order and deletion of oppositely ordered
-groups. The chain comparison method is also related to
+groups. Zenodo removed both deposits on 18 December. The first abstract describes a first disagreement at $`a`$ with length $`3(a+2)`$ and a test against the constant sequence one. The sharp cutoff above compares arbitrary pairs at strides up to three.
+
+The chain comparison method is also related to
 [Schubr's rank transport](https://doi.org/10.5281/zenodo.24793270).
 The proposed contribution here is the matching upper bound,
 including comparisons between arbitrary nonconstant sequences in
