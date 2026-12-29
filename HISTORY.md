@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Partial Lean proof of the Stanley–Iarrobino property in codimension four
+
+New Lean modules prove that [every SI-sequence beginning with 1, 4 is a Gorenstein Hilbert function in characteristic zero](results/gorenstein-four-si/FORMALIZATION.md). They prove the converse assuming the two-section theorem of Torregrosa Jiménez.
+
 ## 29 December 2026 — Lean proof on lemniscate area and transfinite diameter
 
 The [Lean proof](results/erdos-continuum-lemniscate-area/FORMALIZATION.md) shows that the infimum of lemniscate area for zeros in a continuum of capacity $`1-c`$ has order $`c^2`$. It also proves the weak fourth-power bound for derivatives of inverse conformal maps and gives the order of the infimum for zeros in a disk.

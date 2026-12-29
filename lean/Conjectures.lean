@@ -2902,3 +2902,4 @@ import Conjectures.FoxWigdersonRemovalThresholds
 import Conjectures.RandomGraphRigidity
 import Conjectures.HouWangEvenLinearStars
 import Conjectures.ErdosContinuumLemniscateArea
+import Conjectures.GorensteinFourSI

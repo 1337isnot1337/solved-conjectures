@@ -20644,7 +20644,19 @@ run_cmd do
     `ErdosContinuumLemniscateArea.proposition_three,
     `ErdosContinuumLemniscateArea.disk_all_degrees,
     `ErdosContinuumLemniscateArea.isBounded_of_capacity_pos,
-    `ErdosContinuumLemniscateArea.lemniscateArea_one]
+    `ErdosContinuumLemniscateArea.lemniscateArea_one,
+    `GorensteinFourSI.exists_gorenstein,
+    `GorensteinFourSI.exists_gorenstein_no_linear_relations,
+    `GorensteinFourSI.no_linear_relations_iff,
+    `GorensteinFourSI.isGrowthSequence_iff_isOSequence,
+    `GorensteinFourSI.isGrowthSequence_iff_hilbertFunction,
+    `GorensteinFourSI.isSISequence_of_twoSection,
+    `GorensteinFourSI.gorenstein_iff_isSISequence,
+    `GorensteinFourSI.differences_are_hilbertFunction,
+    `GorensteinFourSI.example_isSISequence_iff,
+    `GorensteinFourSI.exists_gorenstein_example,
+    `GorensteinFourSI.gorenstein_example_iff,
+    `GorensteinFourSI.example_forty_six]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
