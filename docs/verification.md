@@ -6123,6 +6123,10 @@ The Lean module [`FreeGroupsSuitableSets.lean`](../lean/Conjectures/FreeGroupsSu
 
 The Lean module [`PolynomialRemovalThresholdsDense.lean`](../lean/Conjectures/PolynomialRemovalThresholdsDense.lean) proves every numbered statement: the lower bound by the circular chromatic number, the structure theorem for graphs of large minimum degree, and the density of the values. The theorem of Gishboliner, Jin and Sudakov on homomorphism thresholds and the theorem of Tardif on products are proved too. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/polynomial-removal-thresholds-dense/FORMALIZATION.md).
 
+## Distel and coauthors on treewidth-two blowups of minor-closed classes
+
+The Lean module [`ApexForestBlowups.lean`](../lean/Conjectures/ApexForestBlowups.lean) proves both theorems, the corollary, Lemma 1 for every proper minor-closed class and the lower bound for forests. No published theorem is assumed, and the excluded grid theorem is proved. Remark 1, on trees of height $`O(\log\log n)`$, is not covered. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/apex-forest-blowups/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

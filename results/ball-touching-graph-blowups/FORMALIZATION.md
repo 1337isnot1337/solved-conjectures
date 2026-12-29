@@ -64,7 +64,7 @@ The written proof only cites the treewidth of grids for the lower bound. The Lea
 ## Not covered
 
 - Remark 2, that for $`d=2`$ the graph $`H`$ cannot always be a forest.
-- The statement in Remark 3 that proper minor-closed classes have cuts of exponent two.
+- The statement in Remark 3 that proper minor-closed classes have cuts of exponent two. It is proved in another module, as `ApexForestBlowups.hasCuts_noMinor` for graphs without a complete minor of given order. See the [apex-forest page](../apex-forest-blowups/FORMALIZATION.md).
 - Open Problem 6 of Dvořák and Wood for other classes, which the written proof does not answer either.
 
 ## Files

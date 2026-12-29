@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Lean proof on blowups of apex-forests
+
+New Lean modules prove that [every graph with n vertices in a proper minor-closed class is contained in a blowup of an apex-forest with parts of order √n](results/apex-forest-blowups/FORMALIZATION.md). This answers a problem of Distel and coauthors. The excluded grid theorem is proved as well.
+
 ## 29 December 2026 — Lean proof on the values of polynomial removal thresholds
 
 New Lean modules prove that [the polynomial removal thresholds of 3-chromatic graphs are dense in the interval from 0 to 1/3](results/polynomial-removal-thresholds-dense/FORMALIZATION.md), and the lower bound by the circular chromatic number. This answers questions of Gishboliner, Jin and Sudakov.

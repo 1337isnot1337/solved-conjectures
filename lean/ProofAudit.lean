@@ -20519,7 +20519,20 @@ run_cmd do
     `PolynomialRemovalThresholdsDense.polyRemovalThreshold_cycleGraph_ge,
     `PolynomialRemovalThresholdsDense.polyRemovalThreshold_completeGraph_ge,
     `PolynomialRemovalThresholdsDense.polyRemovalThreshold_graphH8_ge,
-    `PolynomialRemovalThresholdsDense.nonempty_cycleGraph_iso_circularClique]
+    `PolynomialRemovalThresholdsDense.nonempty_cycleGraph_iso_circularClique,
+    `ApexForestBlowups.apex_forest_blowups,
+    `ApexForestBlowups.exists_treePartition,
+    `ApexForestBlowups.blowupTreewidth_le_two,
+    `ApexForestBlowups.blowupTreewidth_eq_two_iff,
+    `ApexForestBlowups.blowupTreewidth_le_one_iff,
+    `ApexForestBlowups.blowupTreewidth_noMinor_le_two,
+    `ApexForestBlowups.blowupTreewidth_noMinor_eq_two,
+    `ApexForestBlowups.lemma_one,
+    `ApexForestBlowups.hasCuts_noMinor,
+    `ApexForestBlowups.forest_blowup_lower,
+    `ApexForestBlowups.excluded_grid,
+    `ApexForestBlowups.Linked.exists_linkage,
+    `ApexForestBlowups.ncard_edgeSet_le]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
