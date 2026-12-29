@@ -8,6 +8,14 @@ Prove2Me verified [eleven more goals](https://github.com/1337isnot1337/solved-co
 
 The [formalization guide](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/formalization.md) now counts both sides of the delay-period classification, fixed-index oscillation for the Xi coefficients and the lower general position product gap. It also records partial proofs for convex subsets, ordinal graphs and disjoint-type guessing. All six entries keep their earlier-work credits and remain unranked.
 
+## 29 December 2026 — Partial Lean proof on wired minimal spanning forests
+
+New Lean modules prove [a condition under which every tree of the wired minimal spanning forest has one end](results/wired-minimal-spanning-forest-ends/FORMALIZATION.md), without any symmetry of the graph. The answer for nonunimodular transitive graphs is derived from two published percolation theorems, which are not proved in Lean.
+
+## 29 December 2026 — Partial Lean proof on nonnegative numerators
+
+New Lean modules prove [cases of the conjecture of Banerjee, Bringmann and Keith on nonnegative numerators](results/bbk-nonnegative-numerators/FORMALIZATION.md): all pairs with n at most 15 or k at most 17, and the pairs in which one parameter is large compared with the other. The general statement is derived from a finite computation and the estimates of an earlier written proof, which are not proved in Lean.
+
 ## 29 December 2026 — Lean proof on automorphisms of free pro-p groups
 
 New Lean modules prove that [the automorphisms of determinant 1 of a free pro-p group do not form a perfect group](results/free-pro-p-perfect-automorphisms/FORMALIZATION.md), and determine the quotient of the commensurator by the subgroup that they generate. Free pro-p groups of finite rank are constructed as well.

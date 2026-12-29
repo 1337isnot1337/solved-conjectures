@@ -30,6 +30,18 @@
 | [Disjoint convex tilings](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/disjoint-convex-tilings/FORMALIZATION.md) | The regularity theorem rules out disjoint tilings in weakly compactly generated Banach spaces, including Hilbert spaces. | [#3805](https://github.com/1337isnot1337/solved-conjectures/pull/3805) | [Run 52432621531](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52432621531/job/162195888571) |
 | [Packing and covering constants](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hilbert-renorming-packing-constant/FORMALIZATION.md) | Partial. Lean proves the product theorem. The norm using 400 coordinates and the answer to Problem 7.4 assume Levenshtein’s packing bound. | [#3806](https://github.com/1337isnot1337/solved-conjectures/pull/3806) | [Run 52433590502](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52433590502/job/162199153510) |
 
+## Three Lean proofs and two partial results
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed these Lean formalizations with Claude Opus 5.6.
+
+| Result | What Lean proves | Contribution | Lean check |
+| --- | --- | --- | --- |
+| [The first missing prime power](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-turan-conjugacy-class-orders/FORMALIZATION.md) | The sample is a uniform conjugacy class of the symmetric group. Lean proves the limit law and both total variation estimates. For (7), the proof bounds the tail of the prime sum separately and recovers the same final rates. | [#3820](https://github.com/1337isnot1337/solved-conjectures/pull/3820) | [Run 52467948918](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52467948918/job/162312542483) |
+| [Blowups of graphs of bounded pathwidth](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pathwidth-four-blowups/FORMALIZATION.md) | For each proper minor-closed class the host has pathwidth at most four. A sweep and two rounds of separators give the last step. Whether two or three suffice remains open. | [#3821](https://github.com/1337isnot1337/solved-conjectures/pull/3821) | [Run 52470120402](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52470120402/job/162319639921) |
+| [Commensurators of free pro-p groups](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/free-pro-p-perfect-automorphisms/FORMALIZATION.md) | In finite rank at least two, the determinant has infinite image. The quotient of the commensurator in Theorem B is trivial exactly for the prime two, or for three in even rank. Lean does not address simplicity of the monolith. | [#3822](https://github.com/1337isnot1337/solved-conjectures/pull/3822) | [Run 52470986209](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52470986209/job/162322534523) |
+| [Nonnegative numerators for q-products](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bbk-nonnegative-numerators/FORMALIZATION.md) | Partial. For positive k the proof covers n ≤ 15 or k ≤ 17 and two additional ranges. The general reduction assumes a finite check for 16 ≤ a ≤ 80 and estimates from the first proof for a ≥ 81. | [#3823](https://github.com/1337isnot1337/solved-conjectures/pull/3823) | [Run 52472430319](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52472430319/job/162327239256) |
+| [One-ended trees in the wired minimal spanning forest](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/wired-minimal-spanning-forest-ends/FORMALIZATION.md) | Partial. Theorem 2 uses the stated percolation hypotheses without assuming symmetry. Theorem 1 assumes Hutchcroft’s result at criticality and Hermon and Hutchcroft’s exponential tail estimate. | [#3824](https://github.com/1337isnot1337/solved-conjectures/pull/3824) | [Run 52473922957](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52473922957/job/162332126105) |
+
 ## Normality, completions and two unranked bounds
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed these four Lean proofs with Claude Opus 5.6.
@@ -311,6 +323,8 @@ The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/mai
 ## Banerjee–Bringmann–Keith’s conjecture on nonnegative numerators
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bbk-nonnegative-numerators/PROOF.md) depends on two programs, listed with their commands on the [result page](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bbk-nonnegative-numerators/README.md#verification), and on the programs for the q-product positivity conjectures. `steps.cpp` computes coefficients in integers. `tails.py` compares them with outward rounded bounds and checks 48 listed decompositions in integers. It needs `mpmath`. The hosted workflow runs both over the complete ranges. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bbk-nonnegative-numerators/REVIEW.md#computations-the-proof-depends-on) gives the outputs.
+
+The Lean module [`BbkNonnegativeNumerators.lean`](../lean/Conjectures/BbkNonnegativeNumerators.lean) proves the conjecture for positive $`k`$ when $`n\le15`$ or $`k\le17`$. It also proves two explicit ranges where one parameter is large relative to the other. The general statement still assumes the finite computation for $`16\le a\le80`$ and the estimates of the first proof for $`a\ge81`$. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/bbk-nonnegative-numerators/FORMALIZATION.md).
 
 ## Hayman–Lingham 6.19 on univalent series with a boundary curve of positive area
 
@@ -5316,6 +5330,8 @@ python3 -I -B results/wired-minimal-spanning-forest-ends/check.py
 ```
 
 It tests the counting inequality of Lemma 1 with exact arithmetic on small graphs. It does not prove the theorem.
+
+The Lean module [`WiredMinimalSpanningForestEnds.lean`](../lean/Conjectures/WiredMinimalSpanningForestEnds.lean) proves Theorem 2, its lemmas and the general condition of Remark 2. For Theorem 1, Lean assumes Hutchcroft’s result on critical percolation and Hermon and Hutchcroft’s exponential tail estimate. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/wired-minimal-spanning-forest-ends/FORMALIZATION.md).
 
 ## Lyons–Peres on the uniqueness threshold and invariant spanning trees
 

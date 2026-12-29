@@ -174,3 +174,5 @@ These results have a Lean proof of part of the stated claim, or a proof that ass
 | Lambie-Hanson–Uhrik’s disjoint-type guessing problem | Partial | [Strong guessing with both parameters bounded](https://github.com/1337isnot1337/solved-conjectures/blob/660f80b8aa75a573f1bc283cbe1c57db55e24dbc/integrations/mission-proofs/GOALS-20261226.md#L11) by Jaaaayden, ported by @vincentmele. Ye answered Question 6.1 earlier. The independence and forcing arguments remain outside this proof. |
 | De Bernardi and coauthors on packing constants of renormed Hilbert space | Partial | [Scope](../results/hilbert-renorming-packing-constant/FORMALIZATION.md) |
 | Liu–Norin–Wood on tree-decompositions of 3-dimensional grids | Partial | [Scope](../results/tree-treewidth-3d-grids/FORMALIZATION.md) |
+| Banerjee–Bringmann–Keith’s conjecture on nonnegative numerators | Partial | [Scope](../results/bbk-nonnegative-numerators/FORMALIZATION.md) |
+| Lyons–Peres–Schramm on one-ended trees in the wired minimal spanning forest | Partial | [Scope](../results/wired-minimal-spanning-forest-ends/FORMALIZATION.md) |
