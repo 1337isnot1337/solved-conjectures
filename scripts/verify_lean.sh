@@ -11342,6 +11342,12 @@ modules=(
   Conjectures.DiscriminantsAndCapacity.Parseval
   Conjectures.DiscriminantsAndCapacity.UpperBound
   Conjectures.DiscriminantsAndCapacity
+  Conjectures.ConstantWeightStrongWom.Algorithm
+  Conjectures.ConstantWeightStrongWom.Code
+  Conjectures.ConstantWeightStrongWom.Labeling
+  Conjectures.ConstantWeightStrongWom.PolyTime
+  Conjectures.ConstantWeightStrongWom.Rate
+  Conjectures.ConstantWeightStrongWom
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

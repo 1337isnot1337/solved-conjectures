@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Lean proof on constant-weight strong write-once memory codes
+
+New Lean modules prove [that an explicit code attains the capacity in polynomial time](results/constant-weight-strong-wom/FORMALIZATION.md), with programs for construction, encoding and decoding in a small language with counted cost. They also cover low-power cooling codes.
+
 ## 28 December 2026 — Lean proof on discriminants and capacity
 
 New Lean modules prove [both bounds for the discriminants of compact plane sets](results/discriminants-and-capacity/FORMALIZATION.md). They answer both questions in Problem 7.1 of Hayman and Lingham with the exponents in Pommerenke’s paper.

@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 626 ranked results:** ✅ 390 verified · 🟡🟢 85 partial · ⬜ 151 none
+**Lean proofs of the 626 ranked results:** ✅ 391 verified · 🟡🟢 85 partial · ⬜ 150 none
 ## Results
 
 The table counts results. A single entry can address several questions or strengthen an earlier answer. The symbols describe Lean coverage of the listed result. See [proof credits](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/prior-art-audit-20261214/lean-credit.md), [third catalogue review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/third-catalogue-review-20261228.md) and [priority corrections](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/priority-20261228.md).
@@ -174,7 +174,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **178.** [Erdős’s aggregate power-sum question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-aggregate-power-sums/README.md) | ✅ | **466.** [Cameron–Gewurz–Merola on the cycle index of generalised wreath products](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/wreath-cycle-index/README.md) | ✅ |
 | **179.** [Chung–Erdős–Graham’s covering product problem](results/ceg-covering-extrema/) | ✅ | **467.** [Hart–Rowley’s involution length profile conjectures](results/hart-rowley-involution-lengths/) | 🟢 |
 | **180.** [Haralambis’s three-difference conjecture](results/haralambis-three-differences/) | ✅ | **468.** [Dukes’s parity conjectures for signed involutions](results/dukes-signed-involutions/) | ✅ |
-| **181.** [En Gad–Yaakobi–Jiang–Bruck constant-weight strong WOM coding problem](results/constant-weight-strong-wom/) | ⬜ | **469.** [Best–Marbach–Stones–Wanless on small covers of Latin squares](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/best-marbach-stones-wanless/README.md) | ✅ |
+| **181.** [En Gad–Yaakobi–Jiang–Bruck constant-weight strong WOM coding problem](results/constant-weight-strong-wom/) | ✅ | **469.** [Best–Marbach–Stones–Wanless on small covers of Latin squares](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/best-marbach-stones-wanless/README.md) | ✅ |
 | **182.** [Matrices preserving essential combinatorial richness](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/essential-cr-matrix-preimages/README.md) | ✅ | **470.** [Billey–Konvalinka–Swanson on rectangular tableaux](results/bks-rectangular-tableaux/) | ⬜ |
 | **183.** [Fan–Tringali’s power-monoid length-set conjecture](results/fan-tringali-power-monoid-lengths/) | ✅ | **471.** [Cameron’s question on groups containing all abelian groups of order p^m](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/abelian-minimum-covers/README.md) | ✅ |
 | **184.** [Prescribed differences of J-sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/j-sets-prescribed-differences/README.md) | ✅ | **472.** [Lê–Qiu’s order ratio for cyclic groups](results/le-qiu-order-ratio/) | ✅ |

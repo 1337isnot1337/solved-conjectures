@@ -5888,6 +5888,10 @@ The Lean module [`DurenTauberianCoefficients.lean`](../lean/Conjectures/DurenTau
 
 The Lean module [`NonPeakPointsFinitePaths.lean`](../lean/Conjectures/NonPeakPointsFinitePaths.lean) proves both theorems for every compact plane set, with the cited facts on peak points and Gleason parts. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/non-peak-points-finite-paths/FORMALIZATION.md).
 
+## En Gad–Yaakobi–Jiang–Bruck constant-weight strong WOM coding problem
+
+The Lean module [`ConstantWeightStrongWom.lean`](../lean/Conjectures/ConstantWeightStrongWom.lean) proves the efficient code, its rate, the matching upper bound and the result on cooling codes. Running time is counted in a small programming language defined in the development, not on Turing machines. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/constant-weight-strong-wom/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

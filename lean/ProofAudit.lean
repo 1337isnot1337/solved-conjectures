@@ -19597,7 +19597,22 @@ run_cmd do
     `DiscriminantsAndCapacity.printed_upper,
     `DiscriminantsAndCapacity.capacity_le_approximant,
     `DiscriminantsAndCapacity.approximant_le,
-    `DiscriminantsAndCapacity.approximant_sub_capacity_le]
+    `DiscriminantsAndCapacity.approximant_sub_capacity_le,
+    `ConstantWeightStrongWom.efficient_code,
+    `ConstantWeightStrongWom.messageBits_bounds,
+    `ConstantWeightStrongWom.rate_tendsto,
+    `ConstantWeightStrongWom.rate_optimal,
+    `ConstantWeightStrongWom.isStrongCode,
+    `ConstantWeightStrongWom.card_message_le,
+    `ConstantWeightStrongWom.messageBits_endpoints,
+    `ConstantWeightStrongWom.local_labeling,
+    `ConstantWeightStrongWom.efficient_cooling_code,
+    `ConstantWeightStrongWom.isCoolingCode,
+    `ConstantWeightStrongWom.setCoolingEncode_eq,
+    `ConstantWeightStrongWom.coolingWeight_min,
+    `ConstantWeightStrongWom.card_cooling_message_le,
+    `ConstantWeightStrongWom.cooling_rate_tendsto,
+    `ConstantWeightStrongWom.cooling_rate_optimal]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
