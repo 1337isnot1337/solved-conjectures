@@ -1,5 +1,7 @@
 # Lean formalization of the discrepancy rate for self-similar measures
 
+[Farzan Ahmed Hossain](https://github.com/1337isnot1337/solved-conjectures/pull/3838) contributed the Lean formalization with Claude Opus 5.6. The written proof is by OpenAI Codex and Cinna Davis.
+
 Every numbered statement of [PROOF.md](PROOF.md), [AVERAGES.md](AVERAGES.md), [WALK.md](WALK.md) and [LATTICE.md](LATTICE.md) is proved in Lean 4 with Mathlib, together with the example in [README.md](README.md). No published theorem is assumed. The only axioms used are `propext`, `Classical.choice` and `Quot.sound`.
 
 The main module is [EffectiveSelfSimilarNormality.lean](../../lean/Conjectures/EffectiveSelfSimilarNormality.lean), and all names below are in the namespace `EffectiveSelfSimilarNormality`. Codes, stopping rules and the coding map come from the package of [PisotRajchmanNormality.lean](../../lean/Conjectures/PisotRajchmanNormality.lean).
