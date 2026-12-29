@@ -1,6 +1,8 @@
 # Erdős #931: sharper counting for unequal block lengths
 
-**Status:** Partial result. The ordered finiteness conjecture is not proved. The bound below improves the exponent in the recent Venkat preprint whenever the fixed lengths differ. Equal lengths retain the previous exponent.
+**Later work, December 2026.** [Peilin Liu](https://github.com/peilinliu66-dev/number-theory-notes/blob/01cdeec7b31184e94a752efe47924ae7fa5ed405/JSP-000773.md) gives a finiteness argument using OpenAI’s height inequality. [Xiru An’s paper](https://github.com/dawncx0825/jsp-000773-erdos-931-paper/blob/17fa50623258952901dfb6aaa0197731ce052c3d/Erdos-931.pdf#page=2) and [Lean statement](https://github.com/dawncx0825/jsp-000773-erdos-931-lean/blob/ca6f672c0cc866417ea855b7bd82f9da4e2d4237/JSP773/Solution.lean#L24-L30) cover every fixed $`k\ge\ell\ge3`$ for disjoint blocks in that order, including adjacent blocks. [An’s account](https://github.com/dawncx0825/jsp-000773-erdos-931-lean/blob/ca6f672c0cc866417ea855b7bd82f9da4e2d4237/README.md#L7-L17) credits Liu’s strategy and finite data, describes a different reduction and credits Claude and OpenAI Codex for assistance with the formalization. I checked the target and attribution without replaying Lean.
+
+**Scope of the counting argument.** The estimate also counts overlapping blocks. The bound below improves the exponent in the recent Venkat preprint whenever the fixed lengths differ. Equal lengths retain the previous exponent.
 
 For $`h\ge 2`$, write $`B_h(u)=\prod_{i=0}^{h-1}(u+i)`$ and $`E_h(u)=B_h(u)/\mathop{\mathrm{rad}}(B_h(u))`$. We count positive starts $`x<y\le X`$ with $`\mathop{\mathrm{rad}}B_k(x)=\mathop{\mathrm{rad}}B_\ell(y)`$. Dropping disjointness only increases the count.
 

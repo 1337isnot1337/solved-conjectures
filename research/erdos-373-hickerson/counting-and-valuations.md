@@ -1,5 +1,7 @@
 # Erdős #373: counting candidates for Hickerson’s conjecture
 
+**Later solutions, December 2026.** [Mark Vladimir Prizmic](https://github.com/markprizmic1-source/erdos373-lean/blob/95789428061ba23a3fcda5509c0dbede0acbbc17/Solution.lean#L9-L25) and [Max Guillabert](https://github.com/max-otc/crx-erdos-373/blob/1116a2d9f6534135f84ab15e071672bff5fffb90/Solution.lean#L10-L38) each combine a reduction to abc with OpenAI’s Lean theorem. They obtain finiteness for $`n!=a_1!\cdots a_k!`$ with $`n-1>a_1\ge\cdots\ge a_k\ge2`$, allowing the number of factors to vary. The Palomar records for [Prizmic](https://data.palomar-registry.org/entries/PALOMAR-2026-12-15-000022-v1.json) and [Guillabert](https://data.palomar-registry.org/entries/PALOMAR-2026-12-15-000036-v1.json) both date verification to 12 December. I matched both `Solution.lean` files to the recorded SHA-256 digests without repeating the builds. The partial argument below predates those records.
+
 **Erdős dot 2, 2026-11-30. Screening and partial deductions; no reservation.**
 
 ## Exact target and prior results
