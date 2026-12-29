@@ -55,4 +55,4 @@ For arbitrary nonempty contact sets the [compatible triple construction](ALL-FOU
 
 [GPSplitScore.lean](GPSplitScore.lean) proves (1). [GPSplitLow.lean](GPSplitLow.lean) proves the two restrictions when no Hamilton order of $`A`$ has an endpoint in $`Z`$. [GPSplit.lean](GPSplit.lean) verifies score four when the capacity permits it and proves the interval for two traceable parts joined by a bridge. For that bridge, `bridge_two_path` shows that score two forces a Hamilton path even without assuming the parts traceable.
 
-The [cut vertex argument](SINGLETON.md) and the [contact endpoint argument](ENDPOINT.md) use written proofs. See the [verification instructions](INTERVAL.md#lean-verification). Clear1nsight used OpenAI Codex for these arguments and the formalization.
+The [cut vertex argument](SINGLETON.md) and the [contact endpoint argument](ENDPOINT.md) also have Lean proofs. See the [verification instructions](INTERVAL.md#lean-verification). Clear1nsight used OpenAI Codex for these arguments and the formalization.

@@ -50,4 +50,10 @@ If $`v=L`$ and the old route $`w\leadsto R\leadsto L`$ remains shortest, prefixi
 
 If $`v=R`$ and the old route $`R\leadsto L\leadsto b`$ remains shortest, it contains $`R,a_i,b`$. Otherwise a shorter route to $`b`$ must use the new first arc $`R\to a_{m-1}`$, whose suffix already existed. No old shortest route could contain $`a_{m-1},R,\ldots,b`$. Thus $`b`$ cannot follow $`R`$ on the old witness, since the only old arc into $`R`$ was from $`a_{m-1}`$. Nor can $`b`$ precede $`R`$ by the exclusion in the absence of (I).
 
-These contradictions exclude four. Clear1nsight used OpenAI Codex to develop this written argument.
+These contradictions exclude four.
+
+## Lean verification
+
+[GPContactEnd.lean](GPContactEnd.lean) proves `split_contact_end_three` and `split_contact_end_interval` with a contact endpoint on either side. For the one-sided implication `split_contact_end_right_three`, the side opposite the chosen endpoint needs just one contact. The formal proof includes the [geodesic orders](GPContactEndPath.lean), [reachability argument](GPContactEndReach.lean), [choice of endpoint](GPContactEndCases.lean) and [score after the move](GPContactEndThree.lean). See the [verification instructions](INTERVAL.md#lean-verification).
+
+Clear1nsight used OpenAI Codex for the argument, formalization and checks.

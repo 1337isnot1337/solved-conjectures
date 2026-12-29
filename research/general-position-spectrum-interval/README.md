@@ -1,6 +1,6 @@
 # The general position spectrum interval conjecture
 
-**Two traceable parts with a complete bipartite cut attain every score from four through the maximum.** The [proof](ALL-FOUR.md) and [Lean theorem](GPFour.lean) allow any nonempty contact sets. A single crossing edge gives an [interval in Lean](GPSplit.lean). Written arguments also give an interval when the graph has [a cut vertex](SINGLETON.md) or either side has [a Hamilton path ending at a contact](ENDPOINT.md). The remaining question in this class is whether two always implies three. With only one traceable side the [upper range](SPLIT.md) still holds.
+**Two traceable parts with a complete bipartite cut attain every score from four through the maximum.** The [proof](ALL-FOUR.md) and [Lean theorem](GPFour.lean) allow any nonempty contact sets. The [bridge](GPSplit.lean), [cut vertex](SINGLETON.md) and [contact endpoint](ENDPOINT.md) cases each give an interval in Lean. The remaining question in this class is whether two always implies three. With only one traceable side the [upper range](SPLIT.md) still holds.
 
 **A module with a traceable exterior gives an upper interval.** Let $`B`$ be a nonempty set whose vertices have identical neighbours outside it. If the exterior has a Hamilton path, every score from $`c(B)+2`$ through $`c(G)`$ occurs. Stars show that this threshold is sharp. If $`B`$ also has a Hamilton path, the whole spectrum is an interval. The [proof](MODULE.md) includes a [seven-vertex example](GPModuleExample.lean) with scores three through seven and no path on six vertices.
 

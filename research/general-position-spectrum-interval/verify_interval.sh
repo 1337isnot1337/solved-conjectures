@@ -62,7 +62,12 @@ modules=(GPProfiles GPPaths GPClones GPJoins GPGeodesics GPShortJoins GPLongJoin
          GPSplitGain GPSplitTail GPSplitHigh GPSplitLow
          GPSplitLeaf GPSplit
          GPFourOrder GPFourWalk GPFourTriple GPFourAway
-         GPSingleDefs GPSingleMiddle GPSingleRotate GPSingleOuter GPFour)
+         GPSingleDefs GPSingleMiddle GPSingleRotate GPSingleOuter GPFour
+         GPCutStrong GPCutRoutes GPCutRooted GPCutForward GPCutOrder
+         GPCutAvoid GPCutSink GPCutBound GPCutThree GPCutParts GPCutInterval
+         GPContactEndOrder GPContactEndPath GPContactEndRoutes GPContactEndReach
+         GPContactEndPairs GPContactEndMove GPContactEndCases
+         GPContactEndSmall GPContactEndThree GPContactEnd)
 cat > Audit.lean <<'LEAN'
 import GPGeodesics
 import GPValueTwo
@@ -100,6 +105,8 @@ import GPCycleCover
 import GPCycleMinimum
 import GPModuleExample
 import GPFour
+import GPCutInterval
+import GPContactEnd
 
 open GPInterval Finset
 variable {V : Type*} [Fintype V]
@@ -1098,6 +1105,94 @@ example (A B Z C : Finset V) (cover : A ∪ B = univ) (dis : Disjoint A B)
     (t : ℕ) (lo : 4 ≤ t) (hi : t ≤ cap U univ) :
     ∃ D, Orients U D ∧ score D = t :=
   split_parts_band U sym loopless A B Z C cover dis za cb cross path other left right t lo hi
+
+omit sym loopless adj [DecidableEq V] in
+example (D : Arcs V) (small : score D ≤ 2)
+    (cut : ∀ u v, v ∈ X → D u v → u ∈ X)
+    (x y : V) (hx : x ∈ X) (hy : y ∉ X) (edge : D x y) :
+    ∃ r, PathOrder D X r ∧ r x + 1 = X.card :=
+  directed_cut_order small cut hx hy edge
+
+omit sym loopless adj [DecidableEq V] in
+example (D : Arcs V) (small : score D ≤ 2)
+    (cut : ∀ u v, v ∈ X → D u v → u ∈ X)
+    (x y : V) (hx : x ∈ X) (hy : y ∉ X) (edge : D x y) :
+    ∃ r, PathOrder D univ r ∧ r x + 1 = r y ∧ r y = X.card :=
+  directed_cut_path small cut hx hy edge
+
+omit sym loopless adj [DecidableEq V] in
+example (D : Arcs V) (o : Orients U D) (small : score D ≤ 2)
+    (conn : ∀ S : Finset V, S.Nonempty → S ≠ univ → ∃ x ∈ S, ∃ y ∉ S, U x y) :
+    (∀ a b, ∃ n, Walk D n a b) ∨ HasPath U univ :=
+  strong_or_path o small conn
+
+omit loopless adj [DecidableEq V] in
+example (D : Arcs V) (o : Orients U D) (small : score D ≤ 2)
+    (conn : ¬ DisconnectedOn U univ) :
+    (∀ a b, ∃ n, Walk D n a b) ∨ HasPath U univ :=
+  strong_or_path_connected sym o small conn
+
+omit adj [DecidableEq V] in
+example (A B : Finset V) (z : V) (za : z ∈ A) (zb : z ∈ B)
+    (only : ∀ u ∈ A, u ∈ B → u = z) (span : ∀ u, u ∈ A ∨ u ∈ B)
+    (edges : ∀ u v, U u v → (u ∈ A ∧ v ∈ A) ∨ (u ∈ B ∧ v ∈ B))
+    (left : ∃ u ∈ A, u ≠ z) (right : ∃ v ∈ B, v ≠ z)
+    (conn : ¬ DisconnectedOn U univ) (path : HasPath U A)
+    (D : Arcs V) (o : Orients U D) (small : score D ≤ 2) :
+    ∃ E, Orients U E ∧ score E = 3 :=
+  cut_vertex_three ⟨sym,loopless,za,zb,only,span,edges,left,right⟩ conn path o small
+
+omit adj in
+example (A B : Finset V) (cover : A ∪ B = univ) (dis : Disjoint A B)
+    (path : HasPath U A) (other : HasPath U B) (z : V)
+    (cut : DisconnectedOn U (univ.erase z)) :
+    ∃ H K, Joint U H K z ∧ HasPath U H :=
+  Joint.of_partition sym loopless cover dis path other cut
+
+omit adj in
+example (A B : Finset V) (cover : A ∪ B = univ) (dis : Disjoint A B)
+    (path : HasPath U A) (other : HasPath U B) (z : V)
+    (conn : ¬ DisconnectedOn U univ) (cut : DisconnectedOn U (univ.erase z))
+    (D : Arcs V) (o : Orients U D) (small : score D ≤ 2) :
+    ∃ E, Orients U E ∧ score E = 3 :=
+  cut_parts_three sym loopless conn cut cover dis path other o small
+
+omit adj in
+example (A B Z C : Finset V) (cover : A ∪ B = univ) (dis : Disjoint A B)
+    (za : Z ⊆ A) (cb : C ⊆ B) (cross : ∀ x ∈ A, ∀ y ∈ B, U x y ↔ x ∈ Z ∧ y ∈ C)
+    (path : HasPath U A) (other : HasPath U B) (left : Z.Nonempty) (right : C.Nonempty)
+    (z : V) (cut : DisconnectedOn U (univ.erase z)) : Interval U :=
+  cut_split_interval U sym loopless A B Z C cover dis za cb cross path other left right z cut
+
+omit adj in
+example (A B Z C : Finset V) (cover : A ∪ B = univ) (dis : Disjoint A B)
+    (za : Z ⊆ A) (cb : C ⊆ B) (cross : ∀ x ∈ A, ∀ y ∈ B, U x y ↔ x ∈ Z ∧ y ∈ C)
+    (path : HasPath U A) (left : Z.Nonempty) (right : 2 ≤ C.card)
+    (s : V → ℕ) (order : PathOrder U B s) (h : V) (hc : h ∈ C) (last : s h + 1 = B.card)
+    (D : Arcs V) (o : Orients U D) (low : score D ≤ 2) :
+    ∃ E, Orients U E ∧ score E = 3 :=
+  split_contact_end_right_three U sym loopless A B Z C cover dis za cb cross path left right
+    ⟨s,order,h,hc,last⟩ D o low
+
+omit adj in
+example (A B Z C : Finset V) (cover : A ∪ B = univ) (dis : Disjoint A B)
+    (za : Z ⊆ A) (cb : C ⊆ B) (cross : ∀ x ∈ A, ∀ y ∈ B, U x y ↔ x ∈ Z ∧ y ∈ C)
+    (path : HasPath U A) (other : HasPath U B) (left : 2 ≤ Z.card) (right : 2 ≤ C.card)
+    (endpoint : (∃ r, PathOrder U A r ∧ ∃ a ∈ Z, r a + 1 = A.card) ∨
+      (∃ s, PathOrder U B s ∧ ∃ b ∈ C, s b + 1 = B.card))
+    (D : Arcs V) (o : Orients U D) (two : score D = 2) :
+    ∃ E, Orients U E ∧ score E = 3 :=
+  split_contact_end_three U sym loopless A B Z C cover dis za cb cross path other left right
+    endpoint D o two
+
+omit adj in
+example (A B Z C : Finset V) (cover : A ∪ B = univ) (dis : Disjoint A B)
+    (za : Z ⊆ A) (cb : C ⊆ B) (cross : ∀ x ∈ A, ∀ y ∈ B, U x y ↔ x ∈ Z ∧ y ∈ C)
+    (path : HasPath U A) (other : HasPath U B) (left : 2 ≤ Z.card) (right : 2 ≤ C.card)
+    (endpoint : (∃ r, PathOrder U A r ∧ ∃ a ∈ Z, r a + 1 = A.card) ∨
+      (∃ s, PathOrder U B s ∧ ∃ b ∈ C, s b + 1 = B.card)) : Interval U :=
+  split_contact_end_interval U sym loopless A B Z C cover dis za cb cross path other left right
+    endpoint
 LEAN
 lean --version | grep -F 'version 4.35.0,'
 for module in "${modules[@]}"; do
@@ -1115,12 +1210,12 @@ for module in "${modules[@]}"; do
         /^theorem / {print "#print axioms " ns "." $2}
     ' "$module.lean" >> Audit.lean
 done
-test "${#modules[@]}" -eq 270
+test "${#modules[@]}" -eq 291
 grep -Fxq '#print axioms GPInterval.Rank.Pair.Top.mem_remaining' Audit.lean
-test "$(grep -c '^example ' Audit.lean)" -eq 133
-test "$(grep -c '^#print axioms ' Audit.lean)" -eq 934
+test "$(grep -c '^example ' Audit.lean)" -eq 144
+test "$(grep -c '^#print axioms ' Audit.lean)" -eq 1022
 lean -j1 -M2200 -DwarningAsError=true Audit.lean | tee audit.txt
 allowed='does not depend on any axioms$|depends on axioms: \[propext(, Classical\.choice)?(, Quot\.sound)?\]$'
-test "$(grep -Ec "$allowed" audit.txt)" -eq 934
-echo 'Checked 133 conclusions and 934 axiom reports.'
+test "$(grep -Ec "$allowed" audit.txt)" -eq 1022
+echo 'Checked 144 conclusions and 1022 axiom reports.'
 leanchecker -v "${modules[@]}"

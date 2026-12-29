@@ -8,7 +8,7 @@ The **score** of an orientation is the largest size of a vertex set meeting ever
 
 In particular a [split between traceable parts](ALL-FOUR.md) gives an interval spectrum whenever the graph has a cut vertex. This includes the case where all crossing edges share an endpoint $`z`$ and the part containing $`z`$ has another vertex. If the entire part is $`\{z\}`$, apply the [one-vertex theorem](ONE-VERTEX.md). All scores from four through the maximum occur by the split theorem, and every pair is in general position.
 
-This written partial result for [#878](https://github.com/1337isnot1337/solved-conjectures/issues/878), [Chandran et al., Conjecture 4.30](https://arxiv.org/pdf/2604.15909v1#page=25), adapts the [endpoint change for a module](MODULE.md#obtaining-three). The theorem imposes no traceability condition on $`K`$.
+This partial result for [#878](https://github.com/1337isnot1337/solved-conjectures/issues/878), [Chandran et al., Conjecture 4.30](https://arxiv.org/pdf/2604.15909v1#page=25), adapts the [endpoint change for a module](MODULE.md#obtaining-three). The theorem imposes no traceability condition on $`K`$.
 
 ## A directed cut
 
@@ -45,4 +45,8 @@ Thus four selections would require $`L`$, two further vertices $`p_i,p_j`$ of $`
 
 Otherwise a shorter path from $`z`$ to $`L`$ must use the new final arc $`p_1\to L`$. Its prefix was already available. Thus no old shortest path could contain $`z,\ldots,L,p_1`$ in that order. Take an old shortest path witnessing collinearity of $`p_i,p_j,b`$, trimmed to the triple. It cannot use $`L`$ internally. If $`L`$ preceded $`b`$, there would be a shortest segment from a vertex of $`P-L`$ through $`L`$ to $`z`$, already excluded. If $`b`$ preceded $`L`$, the path would contain $`z,\ldots,L,p_1`$, also excluded. This includes $`b=z`$. The witness survives, excluding four and proving the theorem.
 
-Clear1nsight used OpenAI Codex to develop and check this written argument.
+## Lean verification
+
+[`directed_cut_path`](GPCutStrong.lean) gives a spanning directed path through any specified crossing arc when the orientation has score at most two and the cut is directed. The [cut argument](GPCutThree.lean) proves `GPInterval.Rank.cut_vertex_three` with a Hamilton path required only on the first side of the separation through $`z`$. The [partition corollary](GPCutParts.lean) needs no restriction on the crossing edges. [`cut_split_interval`](GPCutInterval.lean) combines this with the [range from four](GPFour.lean). See the [replay instructions](INTERVAL.md#lean-verification).
+
+Clear1nsight used OpenAI Codex for the proof, formalization and checks.
