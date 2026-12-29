@@ -19,10 +19,7 @@ $`M`$. Uniqueness holds if any of the following conditions is met.
   $`10^{12}((3M-2)/P)^{11}\lt M`$.
 - The same condition holds with $`3M+2`$ in place of $`3M-2`$.
 
-In particular the first test raises the exponent for both factors
-in a hypothetical collision from one quarter to $`12/41`$.
-The other two tests allow the cofactor of the prime power to grow
-with the maximum. The full conjecture remains open.
+**Earlier exponent.** [Hu Tan and Ying Zhang](https://doi.org/10.5281/zenodo.23376954) had already obtained the exponent $`12/41`$ on 14 October 2026. The first test here increases the constant. The other two tests concern the companion numbers $`3M\pm2`$. See the [comparison of constants](power-audit.md#earlier-exponent-and-comparison-of-constants). The full conjecture remains open.
 
 The proof uses elementary integer arithmetic. The
 [interpolation checks](check_power.py) test identities and constants.

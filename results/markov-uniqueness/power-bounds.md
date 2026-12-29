@@ -2,6 +2,8 @@
 
 [Overview](README.md) · [Sources and checks](power-audit.md) · [Issue #400](https://github.com/1337isnot1337/solved-conjectures/issues/400)
 
+**Prior work.** [Hu Tan and Ying Zhang](https://doi.org/10.5281/zenodo.23376954) had already obtained the exponent $`12/41`$ on 14 October 2026. The first test here increases the constant. The other two tests concern the companion numbers $`3M\pm2`$. See the [comparison of constants](power-audit.md#earlier-exponent-and-comparison-of-constants).
+
 **Partial theorem.** Suppose that $`M`$ is the largest entry of two distinct
 sorted positive integer solutions of
 ```math
@@ -27,7 +29,7 @@ They leave Frobenius's unrestricted conjecture open.
 ## The two norm equations
 
 Here we derive the input of [Webster Heffern's collision analysis](https://hexagonmath.org/2611.00437v1)
-in a form covering both parities. The new estimate starts in the next
+in a form covering both parities. The quantitative estimate starts in the next
 section.
 
 Let the triples be $`(a,b,M)`$ and $`(c,d,M)`$. Recall the
