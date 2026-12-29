@@ -17,6 +17,8 @@ Let $u_i$ be linear forms and let $a_i$ be positive integers. If for every nonem
 
 then $`\prod_i u_i^{a_i}`$ has a nonzero squarefree coefficient.
 
+**Application.** [Zixuan He](https://worldresearchstate.com/research/papers/WRS-P011319/v/1/paper.pdf#page=6) cites the characteristic-zero criterion here and the work of Wu and Yang. His Corollary 3 gives a controlling binary column for a connected simple graph with simple adjacency spectrum when its adjacency characteristic polynomial has at most four irreducible factors over the rationals.
+
 ## What follows
 
 - The minimum size of an inclusion-minimal cover of the Boolean $n$-cube by affine hyperplanes using every coordinate is exactly $`\lceil n/2\rceil+1`$ for $n\ge1$.
