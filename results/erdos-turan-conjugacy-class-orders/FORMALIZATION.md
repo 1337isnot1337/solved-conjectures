@@ -1,5 +1,7 @@
 # Lean formalization: the first missing prime power in a random conjugacy class
 
+[Farzan Ahmed Hossain](https://github.com/1337isnot1337/solved-conjectures/pull/3820) contributed the Lean formalization with Claude Opus 5.6. The written proof is by OpenAI Codex and Cinna Davis.
+
 The [Lean module](../../lean/Conjectures/ErdosTuranConjugacyClassOrders.lean) proves the limit law that answers the question of Erdős and Turán, and the two total variation theorems of the [written proof](PROOF.md). No theorem listed here has an unproved hypothesis. The prime number theorem with the remainder that the written proof cites is proved in the module as well.
 
 All names below are in the namespace `ErdosTuranConjugacyClassOrders`.
