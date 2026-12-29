@@ -19582,7 +19582,22 @@ run_cmd do
     `PachSelectionConstant.exists_selection_of_measures,
     `PachSelectionConstant.exists_diagonal_scaling,
     `PachSelectionConstant.exists_diagonal_scaling_norm,
-    `PachSelectionConstant.isPachConstant_iff]
+    `PachSelectionConstant.isPachConstant_iff,
+    `DiscriminantsAndCapacity.theorem_one,
+    `DiscriminantsAndCapacity.theorem_two,
+    `DiscriminantsAndCapacity.theorem_three,
+    `DiscriminantsAndCapacity.logCapacity_eq,
+    `DiscriminantsAndCapacity.tendsto_diameter,
+    `DiscriminantsAndCapacity.discriminant_closedBall,
+    `DiscriminantsAndCapacity.capacity_closedBall,
+    `DiscriminantsAndCapacity.exists_connected_large,
+    `DiscriminantsAndCapacity.constant_ge_four,
+    `DiscriminantsAndCapacity.maxDiameter_bounds,
+    `DiscriminantsAndCapacity.printed_lower_false,
+    `DiscriminantsAndCapacity.printed_upper,
+    `DiscriminantsAndCapacity.capacity_le_approximant,
+    `DiscriminantsAndCapacity.approximant_le,
+    `DiscriminantsAndCapacity.approximant_sub_capacity_le]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

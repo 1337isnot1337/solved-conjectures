@@ -11330,6 +11330,18 @@ modules=(
   Conjectures.PachSelectionConstant.Scaling
   Conjectures.PachSelectionConstant.Upper
   Conjectures.PachSelectionConstant
+  Conjectures.DiscriminantsAndCapacity.Area
+  Conjectures.DiscriminantsAndCapacity.Basic
+  Conjectures.DiscriminantsAndCapacity.Consequences
+  Conjectures.DiscriminantsAndCapacity.Constant
+  Conjectures.DiscriminantsAndCapacity.Determinant
+  Conjectures.DiscriminantsAndCapacity.Energy
+  Conjectures.DiscriminantsAndCapacity.ExteriorMap
+  Conjectures.DiscriminantsAndCapacity.Faber
+  Conjectures.DiscriminantsAndCapacity.LowerBound
+  Conjectures.DiscriminantsAndCapacity.Parseval
+  Conjectures.DiscriminantsAndCapacity.UpperBound
+  Conjectures.DiscriminantsAndCapacity
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

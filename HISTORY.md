@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on discriminants and capacity
+
+New Lean modules prove [both bounds for the discriminants of compact plane sets](results/discriminants-and-capacity/FORMALIZATION.md). They answer both questions in Problem 7.1 of Hayman and Lingham with the exponents in Pommerenke’s paper.
+
 ## 28 December 2026 — Lean proof on Pach’s selection constant
 
 New Lean modules prove [the order of growth of Pach’s selection constant](results/pach-selection-constant/FORMALIZATION.md), with a proof of the known upper bound.
