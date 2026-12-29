@@ -1,7 +1,7 @@
 # A finite mixing window
 
 Let $`P`$ be a symmetric stochastic matrix on a finite set with spectral gap at least $`\gamma>0`$, and let $`u`$ be uniform.
-Suppose $`\mu`$ is a strictly positive probability law, $`\operatorname{Var}_\mu(-\log\mu)\le B`$, and $`\|\mu-u\|_{\rm TV}\le 1-\varepsilon`$ for $`0\lt \varepsilon\lt 1/2`$.
+Suppose $`\mu`$ is a strictly positive probability law, $`\mathop{\mathrm{Var}}_\mu(-\log\mu)\le B`$, and $`\|\mu-u\|_{\rm TV}\le 1-\varepsilon`$ for $`0\lt \varepsilon\lt 1/2`$.
 For $`s\ge0`$, [`ExpanderCutoff.finite_mixing_window`](Window.lean#L673) gives
 
 ```math
