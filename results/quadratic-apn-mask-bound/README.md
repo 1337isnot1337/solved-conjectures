@@ -2,7 +2,7 @@
 
 **Written theorem with finite checks.** Cinna Davis directed the research. Codex developed and checked the argument. No independent mathematical review or external refereeing has been performed.
 
-**Lean status:** partial. The [Lean formalization](FORMALIZATION.md) proves the preliminary facts of Section 1 of the proof and the bound $`|N_F|\ge2^m-1`$. The main theorem is stated in Lean and not proved.
+**Lean status:** partial. The [Lean formalization](FORMALIZATION.md) proves the preliminary facts in Section 1, except for the reduction to a sequence, and the bound $`|N_F|\ge2^m-1`$. The stronger bound in the main theorem is stated in Lean. Its proof remains entirely written.
 
 For a quadratic almost perfect nonlinear (APN) map $`F:\mathbb F_2^{2m}\to\mathbb F_2^{2m}`$, let $`N_F`$ consist of the nonzero linear functionals $`b`$ for which $`b\circ F`$ is not bent. Here a bent Boolean function has all Walsh coefficients of absolute value $`2^m`$. For every $`m\ge2`$, with $`c=2^{-21}`$, we obtain
 

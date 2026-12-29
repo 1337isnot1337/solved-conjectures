@@ -261,4 +261,3 @@ def ElementaryVariantStatement : Prop :=
         c' * 2 ^ m * m / Real.logb 2 (2 * m) ≤ (nonBent m F).card
 
 end QuadraticApnMaskBound
-

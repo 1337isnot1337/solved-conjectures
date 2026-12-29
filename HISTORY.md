@@ -4,6 +4,14 @@
 
 New Lean modules prove [the preliminary part of the argument on non-bent components](results/quadratic-apn-mask-bound/FORMALIZATION.md): the Walsh square formula, the partition by radicals, the degree bound for the set of masks and the count of at least $`2^m-1`$ non-bent components. The main theorem, with the extra factor $`m`$, has no Lean proof.
 
+## 29 December 2026 — Lean proof of Żak’s graph packing conjecture for large orders
+
+New Lean modules prove [the large-order form of Żak’s graph packing conjecture](results/zak-graph-packing/FORMALIZATION.md), with the unique failure at the next integer. They also prove the sharp size theorem, the square theorem and the large-order self-packing theorem.
+
+## 29 December 2026 — Lean proof on the rate of equidistribution for self-similar measures
+
+New Lean modules prove [a discrepancy rate for self-similar measures without atoms](results/effective-self-similar-normality/FORMALIZATION.md) in every integer base for which some contraction ratio has irrational logarithm. This answers Problem 4.1 of Algom. The joint and power-saving versions are included.
+
 ## 29 December 2026 — Lean proof on matrix preimages of large sets
 
 New Lean modules prove [which rational matrices preserve D-sets, quasi-central sets and strongly central sets](results/hindman-strauss-largeness/FORMALIZATION.md). This gives the affirmative answer to Question 4.11 of Hindman and Strauss.

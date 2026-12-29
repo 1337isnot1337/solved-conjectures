@@ -735,7 +735,7 @@ The Lean module [`PisotRajchmanNormality.lean`](../lean/Conjectures/PisotRajchma
 
 ## Algom’s problem on the rate of equidistribution for self-similar measures
 
-The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/effective-self-similar-normality/PROOF.md) passes from [conditional averages](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/effective-self-similar-normality/AVERAGES.md) to interval and box discrepancy. Check the two [random walk estimates](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/effective-self-similar-normality/WALK.md) and the [separate estimate for exceptionally close rational approximations](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/effective-self-similar-normality/LATTICE.md). The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/effective-self-similar-normality/REVIEW.md) gives the exact versions and the scope of the independent readings. The [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/effective-self-similar-normality/SOURCES.md) describes the sharper rates known for special systems and the limits of the prior-resolution search. There is no Lean verification.
+The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/effective-self-similar-normality/PROOF.md) passes from [conditional averages](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/effective-self-similar-normality/AVERAGES.md) to interval and box discrepancy. Check the two [random walk estimates](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/effective-self-similar-normality/WALK.md) and the [separate estimate for exceptionally close rational approximations](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/effective-self-similar-normality/LATTICE.md). The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/effective-self-similar-normality/REVIEW.md) gives the exact versions and the scope of the independent readings. The [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/effective-self-similar-normality/SOURCES.md) describes the sharper rates known for special systems and the limits of the prior-resolution search. A [Lean proof](../results/effective-self-similar-normality/FORMALIZATION.md) was added later.
 
 ## Chow and Yu on missing-digit measures in independent bases
 
@@ -935,7 +935,9 @@ The [Lean module](https://github.com/1337isnot1337/solved-conjectures/blob/main/
 
 ## Extremal pairs in graph packing
 
-The [Żak theorems](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-graph-packing/README.md) use no computation. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-graph-packing/REVIEW.md) records checks of the two degree regimes, the exceptional families and the independent-set argument for square deficits.
+The [Żak theorems](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-graph-packing/README.md) have a written proof that uses no numerical computation. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-graph-packing/REVIEW.md) records checks of the two degree regimes, the exceptional families and the independent-set argument for square deficits.
+
+The Lean module [`ZakGraphPacking.lean`](../lean/Conjectures/ZakGraphPacking.lean) proves the mixed theorem, the size theorem, the square theorem and the self-packing theorem for all sufficiently large orders, with the corresponding exceptional cases. The threshold in the square theorem can depend on the fixed positive gap in the edge bound. No published theorem is assumed, and no numerical threshold is given. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/zak-graph-packing/FORMALIZATION.md).
 
 The [two counterexamples and classification for clique unions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-self-embedding/README.md) use no computation. The [subcubic and small-order classification](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-self-embedding/SUBCUBIC.md) uses [a C++20 checker](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-self-embedding/check.cpp). From the repository root, run
 
@@ -1717,6 +1719,8 @@ Run `python3 results/keszegh-palvolgyi-property-s/check.py` to test all 512 majo
 ## Non-bent components of quadratic APN maps
 
 Run `python3 -I -B results/quadratic-apn-mask-bound/check.py` from the repository root. The [checker](../results/quadratic-apn-mask-bound/check.py) uses the Python standard library. It checks rank compression in dimension four, 8,000 projection triples and the APN, radical and indicator identities for three Gold maps. The asymptotic theorem depends on the [written proof](../results/quadratic-apn-mask-bound/PROOF.md) and [matrix lemma](../results/quadratic-apn-mask-bound/MATRICES.md). See the [scope and audit](../results/quadratic-apn-mask-bound/REVIEW.md).
+
+The Lean module [`QuadraticApnMaskBound.lean`](../lean/Conjectures/QuadraticApnMaskBound.lean) proves the preliminary facts of Section 1 except the reduction to a sequence, equation (1) of the matrix argument and the bound $`\lvert N_F\rvert\ge2^m-1`$. The package check in `scripts/verify_lean.sh` covers these proofs. The main theorem is stated as a proposition and remains unproved in Lean. See the [formalization scope](../results/quadratic-apn-mask-bound/FORMALIZATION.md).
 
 ## Davies–Jenssen–Perkins–Roberts independence ratio
 
@@ -6049,9 +6053,9 @@ The Lean module [`SubmaximalMinorsGin.lean`](../lean/Conjectures/SubmaximalMinor
 
 The Lean module [`ErdosTuranConjugacyClassOrders.lean`](../lean/Conjectures/ErdosTuranConjugacyClassOrders.lean) proves the limit law, Theorems A and B with their rates and the prime number theorem with the remainder that they use. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-turan-conjugacy-class-orders/FORMALIZATION.md).
 
-## Non-bent components of quadratic APN maps
+## Algom’s problem on the rate of equidistribution for self-similar measures
 
-The Lean module [`QuadraticApnMaskBound.lean`](../lean/Conjectures/QuadraticApnMaskBound.lean) proves the preliminary facts of Section 1 of the written proof, equation (1) of the matrix argument and the bound $`\lvert N_F\rvert\ge2^m-1`$. The main theorem is stated as a proposition and is not proved. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/quadratic-apn-mask-bound/FORMALIZATION.md).
+The Lean module [`EffectiveSelfSimilarNormality.lean`](../lean/Conjectures/EffectiveSelfSimilarNormality.lean) proves the discrepancy rate, its joint and power-saving versions, the bounds for continuous functions and functions of bounded variation, and the absence of a rate common to all continuous functions. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/effective-self-similar-normality/FORMALIZATION.md).
 
 ## The separable derangement limit
 
