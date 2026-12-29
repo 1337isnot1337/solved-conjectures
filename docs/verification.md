@@ -764,7 +764,7 @@ The Lean module [`ChowYuIndependentBases.lean`](../lean/Conjectures/ChowYuIndepe
 
 ## Bugeaud’s unequal approximation exponents on the middle-third Cantor set
 
-The [finite-degree proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cantor-mahler-koksma/PROOF.md) realizes clustered conjugates in the fixed ternary alphabet and uses resultants to bound competing algebraic approximations. The [simultaneous proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cantor-mahler-koksma/ALLDEGREES.md) adds a binomial Hermite–Padé determinant and estimates the number of words removed near unwanted algebraic roots. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cantor-mahler-koksma/REVIEW.md) identifies two independent readings of each proof and the versions checked. The [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cantor-mahler-koksma/SOURCES.md) separates the fixed-set question from earlier ambient results and constructions in other Cantor sets. These are written proofs with no Lean verification.
+The [finite-degree proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cantor-mahler-koksma/PROOF.md) realizes clustered conjugates in the fixed ternary alphabet and uses resultants to bound competing algebraic approximations. The [simultaneous proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cantor-mahler-koksma/ALLDEGREES.md) adds a binomial Hermite–Padé determinant and estimates the number of words removed near unwanted algebraic roots. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cantor-mahler-koksma/REVIEW.md) identifies two independent readings of each proof and the versions checked. The [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cantor-mahler-koksma/SOURCES.md) separates the fixed-set question from earlier ambient results and constructions in other Cantor sets. A [Lean proof](../results/cantor-mahler-koksma/FORMALIZATION.md) was added later.
 
 ## Queffélec’s question on normal continued fractions and low digit complexity
 
@@ -6073,6 +6073,10 @@ The Lean module [`SubmaximalMinorsGin.lean`](../lean/Conjectures/SubmaximalMinor
 ## Erdős–Turán on orders of conjugacy classes
 
 The Lean module [`ErdosTuranConjugacyClassOrders.lean`](../lean/Conjectures/ErdosTuranConjugacyClassOrders.lean) proves the limit law, Theorems A and B with their rates and the prime number theorem with the remainder that they use. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-turan-conjugacy-class-orders/FORMALIZATION.md).
+
+## Bugeaud’s unequal approximation exponents on the middle-third Cantor set
+
+The Lean module [`CantorMahlerKoksma.lean`](../lean/Conjectures/CantorMahlerKoksma.lean) proves both theorems on prescribed Mahler and Koksma exponents and their examples in the middle-third Cantor set. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/cantor-mahler-koksma/FORMALIZATION.md).
 
 ## The separable derangement limit
 

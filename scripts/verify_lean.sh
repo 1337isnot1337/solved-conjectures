@@ -11906,6 +11906,31 @@ modules=(
   Conjectures.BugeaudCantorSelfNormal.Translates
   Conjectures.BugeaudCantorSelfNormal.Words
   Conjectures.BugeaudCantorSelfNormal
+  Conjectures.CantorMahlerKoksma.Compete
+  Conjectures.CantorMahlerKoksma.Criterion
+  Conjectures.CantorMahlerKoksma.Defs
+  Conjectures.CantorMahlerKoksma.Digits
+  Conjectures.CantorMahlerKoksma.Dim
+  Conjectures.CantorMahlerKoksma.Exclude
+  Conjectures.CantorMahlerKoksma.Exponents
+  Conjectures.CantorMahlerKoksma.Finite
+  Conjectures.CantorMahlerKoksma.Gadget
+  Conjectures.CantorMahlerKoksma.Heights
+  Conjectures.CantorMahlerKoksma.HermitePade
+  Conjectures.CantorMahlerKoksma.Infinite
+  Conjectures.CantorMahlerKoksma.Laurent
+  Conjectures.CantorMahlerKoksma.Mass
+  Conjectures.CantorMahlerKoksma.Mobius
+  Conjectures.CantorMahlerKoksma.NearRoot
+  Conjectures.CantorMahlerKoksma.Prefix
+  Conjectures.CantorMahlerKoksma.Radical
+  Conjectures.CantorMahlerKoksma.Scheme
+  Conjectures.CantorMahlerKoksma.Split
+  Conjectures.CantorMahlerKoksma.StageAlg
+  Conjectures.CantorMahlerKoksma.StageForm
+  Conjectures.CantorMahlerKoksma.StageLow
+  Conjectures.CantorMahlerKoksma.StageTwo
+  Conjectures.CantorMahlerKoksma
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

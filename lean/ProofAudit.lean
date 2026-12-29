@@ -20303,7 +20303,22 @@ run_cmd do
     `BugeaudCantorSelfNormal.Setup.ae_bounded_cnt,
     `BugeaudCantorSelfNormal.Setup.ae_forall_tendsto_obs,
     `BugeaudCantorSelfNormal.Setup.cavg_le_branch,
-    `BugeaudCantorSelfNormal.equidistributes_of_domination]
+    `BugeaudCantorSelfNormal.equidistributes_of_domination,
+    `CantorMahlerKoksma.prescribed_exponents,
+    `CantorMahlerKoksma.prescribed_exponents_of_large,
+    `CantorMahlerKoksma.prescribed_exponents_monotone,
+    `CantorMahlerKoksma.cantor_digitDiffs,
+    `CantorMahlerKoksma.cantor_digitCondition,
+    `CantorMahlerKoksma.digitSet_eq_cantorSet,
+    `CantorMahlerKoksma.cantor_quadratic_difference,
+    `CantorMahlerKoksma.example_params,
+    `CantorMahlerKoksma.cantor_example,
+    `CantorMahlerKoksma.cantor_unequal,
+    `CantorMahlerKoksma.cantor_unequal_every_degree,
+    `CantorMahlerKoksma.dimH_cantor_unequal_pos,
+    `CantorMahlerKoksma.prescribed_all_degrees,
+    `CantorMahlerKoksma.cantor_all_degrees,
+    `CantorMahlerKoksma.radical_form_lower]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

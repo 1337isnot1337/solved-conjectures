@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Lean proof on unequal approximation exponents in the Cantor set
+
+New Lean modules prove [the answer to Bugeaud’s Problem 10.38 on the middle-third Cantor set](results/cantor-mahler-koksma/FORMALIZATION.md). They cover the theorem with prescribed exponents in finitely many degrees and the theorem for all degrees at once, with the stated dimensions.
+
 ## 29 December 2026 — Partial Lean proof on self-normal numbers from the Cantor set
 
 New Lean modules derive [the answer to Bugeaud’s Problem 10.60](results/bugeaud-cantor-self-normal/FORMALIZATION.md) and both general theorems from Shmerkin’s convolution theorem. That published theorem is an explicit hypothesis, and every other step is proved.

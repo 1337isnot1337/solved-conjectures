@@ -39,3 +39,5 @@ An algebraic approximation with several close conjugates supplies several small 
 The upper bounds matter just as much. An unplanned sequence of better algebraic approximations could close the gap. For finitely many degrees we exclude competitors by resultants. In the infinite construction we also use a binomial Hermite–Padé determinant and remove words near unwanted algebraic roots.
 
 The [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cantor-mahler-koksma/SOURCES.md) discusses Baker, Bugeaud, Huang, Anand and Long. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cantor-mahler-koksma/REVIEW.md) gives the versions read, checks and limits. The results answer the fixed-set existence question and leave the unrestricted two-sequence problem open. See [issue 3312](https://github.com/1337isnot1337/solved-conjectures/issues/3312).
+
+**Lean status:** full. Both theorems and their examples are [formalized in Lean](FORMALIZATION.md) without assumptions.
