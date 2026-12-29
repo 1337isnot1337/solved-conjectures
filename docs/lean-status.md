@@ -639,6 +639,7 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 | Distel and coauthors on treewidth-two blowups of minor-closed classes | Complete | [Scope](../results/apex-forest-blowups/FORMALIZATION.md) |
 | Hall–Tenenbaum’s mean minimum conjecture | Complete | [Scope](../results/hall-tenenbaum-minimum/FORMALIZATION.md) |
 | Fox–Wigderson on the order and the values of removal thresholds | Complete | [Scope](../results/fox-wigderson-removal-thresholds/FORMALIZATION.md) |
+| Krivelevich–Lew–Michaeli on the rigidity of random graphs | Complete | [Scope](../results/random-graph-rigidity/FORMALIZATION.md) |
 | Erdős on lemniscate area and transfinite diameter | Complete | [Scope](../results/erdos-continuum-lemniscate-area/FORMALIZATION.md) |
 
 The full verification receipts are collected in [Lean verification checkpoints, part 1](lean-checkpoints-1.md), [Lean verification checkpoints, part 2](lean-checkpoints-2.md).

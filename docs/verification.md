@@ -6147,6 +6147,10 @@ The Lean module [`PolynomialRemovalThresholdsDense.lean`](../lean/Conjectures/Po
 
 Farzan Ahmed Hossain and Claude Opus 5.6 contributed [#3863](https://github.com/1337isnot1337/solved-conjectures/pull/3863). [Run 52562164736](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52562164736/job/162632181421) checked the 16 modules and audited 21 declarations.
 
+## Krivelevich–Lew–Michaeli on the rigidity of random graphs
+
+The Lean module [`RandomGraphRigidity.lean`](../lean/Conjectures/RandomGraphRigidity.lean) proves the theorem for all edge probabilities with $`np/\log n\to\infty`$, its version for global rigidity, the sharpness of the constant and every numbered statement of the written proof. No published theorem is assumed. A finite variance argument replaces the Aldous–Hoover theorem. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/random-graph-rigidity/FORMALIZATION.md).
+
 ## Erdős on lemniscate area and transfinite diameter
 
 The Lean module [`ErdosContinuumLemniscateArea.lean`](../lean/Conjectures/ErdosContinuumLemniscateArea.lean) proves the lower bound for every connected set, the upper bound with the constant $`16\pi`$ for a segment, the weak fourth-power bound for derivatives of inverse conformal maps with the sharpness of its exponent, and the estimates for zeros in a disk or on a circle. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-continuum-lemniscate-area/FORMALIZATION.md).
