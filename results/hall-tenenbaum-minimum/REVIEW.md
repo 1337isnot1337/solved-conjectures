@@ -5,7 +5,8 @@
 
 **12 December 2026.** Written proof developed by OpenAI Codex in Cinna
 Davis's research project. Self-reviewed. No independent mathematical
-review, external refereeing or Lean verification. The proof is analytic
+review or external refereeing. A complete [Lean formalization](FORMALIZATION.md)
+was added later. The proof is analytic
 and uses no finite computation as a premise.
 
 ## What the sources ask

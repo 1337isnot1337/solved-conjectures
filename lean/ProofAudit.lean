@@ -20563,7 +20563,29 @@ run_cmd do
     `MauldinMatrixSubrings.edgar_miller_complex,
     `MauldinMatrixSubrings.exists_frostman_ball,
     `MauldinMatrixSubrings.dimH_cyl,
-    `MauldinMatrixSubrings.matDim_eq]
+    `MauldinMatrixSubrings.matDim_eq,
+    `HallTenenbaumMinimum.hall_tenenbaum_conjecture,
+    `HallTenenbaumMinimum.hall_tenenbaum_lower,
+    `HallTenenbaumMinimum.hall_tenenbaum_upper,
+    `HallTenenbaumMinimum.two_consecutive,
+    `HallTenenbaumMinimum.blockMin_upper,
+    `HallTenenbaumMinimum.minimum_theorem,
+    `HallTenenbaumMinimum.tau_powers_theorem,
+    `HallTenenbaumMinimum.all_tau_theorem,
+    `HallTenenbaumMinimum.exists_unique_tilt,
+    `HallTenenbaumMinimum.tilt_identity,
+    `HallTenenbaumMinimum.tilt_identity_mean,
+    `HallTenenbaumMinimum.mean_exp_min_bounds,
+    `HallTenenbaumMinimum.pmass_le,
+    `HallTenenbaumMinimum.pmass_ge,
+    `HallTenenbaumMinimum.comparison_theorem,
+    `HallTenenbaumMinimum.growth_bound,
+    `HallTenenbaumMinimum.sieve_estimate,
+    `HallTenenbaumMinimum.sieve_estimate_real,
+    `HallTenenbaumMinimum.summable_powFn,
+    `HallTenenbaumMinimum.crude_bound,
+    `HallTenenbaumMinimum.lower_comparison,
+    `HallTenenbaumMinimum.upper_comparison]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

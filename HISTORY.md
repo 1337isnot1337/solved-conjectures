@@ -8,6 +8,10 @@ Prove2Me verified [eleven more goals](https://github.com/1337isnot1337/solved-co
 
 The [formalization guide](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/formalization.md) now counts both sides of the delay-period classification, fixed-index oscillation for the Xi coefficients and the lower general position product gap. It also records partial proofs for convex subsets, ordinal graphs and disjoint-type guessing. All six entries keep their earlier-work credits and remain unranked.
 
+## 29 December 2026 — Lean proof on Hall–Tenenbaum’s mean minimum conjecture
+
+New Lean modules prove [the order of the mean smallest divisor count in a block of fixed length](results/hall-tenenbaum-minimum/FORMALIZATION.md), with the general theorem for shifted multiplicative functions and the sieve comparison with independent Poisson variables.
+
 ## 29 December 2026 — Partial Lean proof on Mauldin’s matrix-ring dimension problem
 
 New Lean modules prove that [Borel subrings of the real two-by-two matrices have the dimensions 2, 3 and 4 above dimension one](results/mauldin-matrix-subrings/FORMALIZATION.md), assuming a Fourier decay theorem of Orponen, de Saxcé and Shmerkin. Frostman’s lemma for analytic sets and the Edgar–Miller theorems are proved.
