@@ -29,7 +29,7 @@ Each representative is a zero-based increasing list of retained row indices, e.g
 | 5c | F4:01346 | 50 | 5 | 1 | open |
 | 5d | F4:01256 | 12 | 5 | 1 | [excluded](RANK-FOUR-F4-LEAF-CUBIC-MOMENT.md) |
 | 5e | F4:02456 | 8 | 5 | 1 | [excluded](RANK-FOUR-F4-LEAF-CUBIC-MOMENT.md) |
-| 5f | F4:12456 | 8 | 5 | 1 | [scalar ten-site remainder; nonscalar open](RANK-FOUR-F4-LEAF-SCALAR-REDUCTION.md) |
+| 5f | F4:12456 | 8 | 5 | 1 | [scalar closed](RANK-FOUR-F4-MIXED-SINGLETON-CLOSURE.md); [l2,g2 closed](RANK-FOUR-F4-REPEATED-PAIR-PATH-CLOSURE.md); [l2,f2 coupled reduced to g4,k4](RANK-FOUR-F4-TINY-F-LEAF-VISIBILITY.md); other nonscalar open |
 | 5g | F4:02467 | 11 | 5 | 2 | open |
 | 5h | F5:23567 | 1 | 5 | 1 | open |
 | 6a | F4:012346 | 48 | 4 | 1 | [excluded](RANK-FOUR-SIX-TYPE-ISOLATED-LEAF-PENCILS.md) |
