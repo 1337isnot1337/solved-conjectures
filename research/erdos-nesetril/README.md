@@ -35,8 +35,9 @@ The [58-edge lemma](RESTRICTIONS.md) and its [check](check_58.cpp) supply the sm
 
 ## Degree sums and the degree-five subgraph
 
-Two related research candidates use the [weighted coloring criterion](critical-partitions.md#a-coloring-criterion).
+Three research candidates use weighted bounds for cliques in the square of a line graph.
 
+* [Ore-degree eight](ORE-EIGHT.md) gives the sharp bound of **20** for finite loopless multigraphs with endpoint degree sum at most eight, counting multiplicity. There is a [clique check](check_ore_eight.cpp) and a [separate count of the neighborhoods](check_ore_eight_counts.py).
 * [Ore-degree nine](ORE.md) gives the sharp bound of **24** for finite loopless multigraphs with endpoint degree sum at most nine, counting multiplicity. It combines a [degree-six lemma](ORE-SIX.md) and a [finite enumeration](check_ore.py).
 * [The subgraph on vertices of degree five](CORE.md) gives **26** colors when that subgraph is a matching, **27** when it has maximum degree two and **28** when it has maximum degree three. Its degree-sum condition for **29** also allows an induced matching of exceptions. The graph itself must have maximum degree at most five.
 

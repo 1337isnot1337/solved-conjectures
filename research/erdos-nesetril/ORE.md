@@ -4,7 +4,7 @@
 
 [Issue 339](https://github.com/1337isnot1337/solved-conjectures/issues/339) · [Local bounds](CORE.md) · [Degree-six case](ORE-SIX.md) · [Enumeration](check_ore.py) · [Degree assignments](ore_roles.hpp)
 
-**Theorem (research candidate).** Let $`G`$ be a finite loopless multigraph, with parallel edges counted in the degrees. If $`d_G(x)+d_G(y)\le9`$ on every edge $`xy`$, then the edges of $`G`$ can be partitioned into at most **24 induced matchings**.
+**Theorem (research candidate).** Let $`G`$ be a finite loopless multigraph, with parallel edges counted in the degrees. If $`d_G(x)+d_G(y)\le9`$ on every edge $`xy`$, then $`G`$ admits a **strong edge coloring with at most 24 colors**. Edges at distance one or two in the line graph must have different colors, including parallel copies.
 
 The Ore-degree is the maximum sum of endpoint degrees on an edge, taken as zero for the empty edge set. This theorem gives the $`\theta=9`$ case of the [Chen–Huang–Yu–Zhou conjecture](https://doi.org/10.1016/j.disc.2019.111779) as stated in [Hu, Kong and Xue, Conjecture 1.2](https://arxiv.org/pdf/2611.25381v1#page=2). Their Theorem 1.3 gives 28 colors at Ore-degree at most nine, including loopless multigraphs. At maximum degree at most five, the hypothesis means that the vertices of degree five are independent. There is no separate maximum-degree hypothesis here.
 
