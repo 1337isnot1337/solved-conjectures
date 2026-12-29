@@ -43,7 +43,7 @@ The interior-proportion central limit theorem was already proved in issue #92. T
 
 [Uniform lattice local limit](LOCAL-LIMIT.md) · [Supplement audit](LOCAL-LIMIT-AUDIT.md)
 
-[Zixuan He’s 3 December 2026 abstract](https://api.datacite.org/dois/10.5281/zenodo.24801898) mentions the existing proportional normal law and local limit. It reports a formula for individual coefficients throughout the proportional interior and a separate limit with $`n-k`$ fixed. We checked the abstract only. The [archived deposit](https://zenodo.org/records/24801899) was removed on 18 December.
+[Zixuan He’s paper](https://worldresearchstate.com/research/papers/WRS-P002673/v/1/), [registered on 3 December 2026](https://api.datacite.org/dois/10.5281/zenodo.24801898), cites this project’s normal and local limits in [references 2 and 3](https://worldresearchstate.com/research/papers/WRS-P002673/v/1/paper.pdf#page=9). [Theorem 1](https://worldresearchstate.com/research/papers/WRS-P002673/v/1/paper.pdf#page=2) treats fixed $`n-k`$. [Theorem 2 and equation (10)](https://worldresearchstate.com/research/papers/WRS-P002673/v/1/paper.pdf#page=4) give a relative asymptotic for individual coefficients in the proportional interior. [Section 5](https://worldresearchstate.com/research/papers/WRS-P002673/v/1/paper.pdf#page=8) distinguishes this from the additive Gaussian estimate near the peak.
 
 ## Prove2Me submissions
 

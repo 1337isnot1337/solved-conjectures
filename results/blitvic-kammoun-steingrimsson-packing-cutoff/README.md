@@ -8,7 +8,7 @@ For every $`L\ge2`$, two patterns of length $`3L+1`$ at the same overlap have id
 
 If you use this result, please credit the problem authors and Cinna Davis’s proof, and cite [the project](https://itsdavis.com/) and [the specific proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/blitvic-kammoun-steingrimsson-packing-cutoff/PROOF.md).
 
-**Related construction.** [Zixuan He’s 30 November 2026 abstract](https://api.datacite.org/dois/10.5281/zenodo.24668486) also reports arbitrary delay at stride three. For first disagreement at $`a\ge3`$, He gives length $`3(a+2)`$. Setting $`L=a-1`$ here gives length $`3a-2`$. The abstract’s finite test compares a pattern with the constant sequence one. The cutoff question allows arbitrary pairs. The [deposit](https://zenodo.org/records/24668488) was removed on 18 December, so only the abstract was checked in this comparison.
+**Related construction.** [Zixuan He’s Theorem 5](https://worldresearchstate.com/research/papers/WRS-P000407/v/1/paper.pdf#page=7) gives arbitrary delay at stride three. For first disagreement at $`a\ge3`$, He gives length $`3(a+2)`$. Setting $`L=a-1`$ here gives length $`3a-2`$. [Theorem 6](https://worldresearchstate.com/research/papers/WRS-P000407/v/1/paper.pdf#page=8) compares a pattern with the constant sequence one. The cutoff question allows arbitrary pairs. See the [30 November registration](https://api.datacite.org/dois/10.5281/zenodo.24668486).
 
 ## External Lean proof of the mission goal
 
