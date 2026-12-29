@@ -53,4 +53,4 @@ cd lean
 lake env python3 ../research/conway-99-transport/verify_squares.py
 ```
 
-The [verifier](verify_squares.py) reads the five transport modules from that commit using `git show`. It rebuilds them and the two new modules, audits 26 local theorems and runs `leanchecker`. The existing [finite checks](check.py) cover auxiliary calculations and smaller control graphs. The real span and dimension theorems are proved in Lean. The integral and finite-field statements in [RANK.md](RANK.md) remain separate. Independent review of this verification is pending.
+The [verifier](verify_squares.py) reads the five transport modules from that commit using `git show`. It rebuilds them and four local modules, including [square defects and walk parity](defects/README.md), audits 31 local theorems and runs `leanchecker`. The existing [finite checks](check.py) cover auxiliary calculations and smaller control graphs. The real span and dimension theorems are proved in Lean. The integral and finite-field statements in [RANK.md](RANK.md) remain separate. Independent review of this verification is pending.

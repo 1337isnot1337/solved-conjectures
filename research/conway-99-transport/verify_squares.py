@@ -15,7 +15,7 @@ DEPENDENCIES = (
     "Conjectures.ConwayNinetyNineTransport.Unordered",
     "Conjectures.ConwayNinetyNineTransport.Ordered",
 )
-MODULES = ("SquareSpans", "SquareDimensions")
+MODULES = ("SquareSpans", "SquareDimensions", "Defects", "Parity")
 THEOREMS = (
     "mem_across",
     "first_sum",
@@ -58,11 +58,19 @@ def verify(work):
         if module in DEPENDENCIES:
             path.write_bytes(sp.check_output(["git", "show", f"{PUBLISHED}:lean/{name}"], cwd=HERE))
         else:
-            path.write_bytes((HERE / name).read_bytes())
+            folder = HERE / "defects" if module in {"Defects", "Parity"} else HERE
+            path.write_bytes((folder / name).read_bytes())
         print("Compiling", module, flush=True)
         sp.run([*lean, "-o", str(path.with_suffix(".olean")), name], cwd=work, env=env, check=True)
 
     names = ["ConwayNinetyNineTransport.SquareSpans." + name for name in THEOREMS]
+    names.extend([
+        "Conway99.Transport.square_mass",
+        "Conway99.Transport.square_defects",
+        "Conway99.Transport.forced_reversal",
+        "Conway99.Transport.Parity.both_parities",
+        "ConwayNinetyNineTransport.dart_parities",
+    ])
     lines = [f"import {m}" for m in MODULES] + [f"#print axioms {d}" for d in names]
     (work / "Audit.lean").write_text("\n".join(lines) + "\n", encoding="utf-8")
     report = sp.check_output([*lean, "Audit.lean"], env=env, cwd=work, text=True)
