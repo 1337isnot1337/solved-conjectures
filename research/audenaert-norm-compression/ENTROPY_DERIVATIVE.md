@@ -2,7 +2,7 @@
 
 Research toward [Audenaert’s conjecture, issue 213](https://github.com/1337isnot1337/solved-conjectures/issues/213). This note derives a necessary entropy inequality and explains how a violation would refute the conjecture.
 
-**Later comparison.** [Trung Dung Vuong, Theorem 1.1](https://zenodo.org/records/25179211/files/Schatten%20norm%20compression.pdf#page=1), reports both comparisons for every compatible two-row block matrix. With the notation below, this gives $`F(p)\ge 0`$ for $`1\le p\le 2`$ and $`F(p)\le 0`$ for $`p\ge 2`$. Since $`F(2)=0`$, both one-sided difference quotients are nonpositive. Formula (1) therefore gives (2). This implication uses the stated theorem. We have not independently checked its proof.
+**Later comparison.** [Trung Dung Vuong’s Theorem 1.1](https://zenodo.org/records/25179211/files/Schatten%20norm%20compression.pdf#page=1) reports both comparisons for every compatible two-row block matrix. With the notation below, this gives $`F(p)\ge 0`$ for $`1\le p\le 2`$ and $`F(p)\le 0`$ for $`p\ge 2`$. Since $`F(2)=0`$, both one-sided difference quotients are nonpositive. Formula (1) therefore gives (2). This implication uses the stated theorem. We have not independently checked its proof.
 
 ## 1. Exact statement
 
