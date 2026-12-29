@@ -1,6 +1,6 @@
 # Heterogeneous alphabets in Borg's signed-set theorem
 
-**Source update, 29 December 2026.** [Earlier proofs of the common-alphabet criterion](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/borg-signed-set-strictness/AUDIT.md) include the binary exception. This supplement lets the alphabet size depend on the coordinate. We make no priority claim for that extension.
+**Source update, 29 December 2026.** [Earlier proofs of the common-alphabet criterion](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/borg-signed-set-strictness/AUDIT.md) include the binary exception. [Liu’s 10 December deposit](https://doi.org/10.5281/zenodo.25055371) treats positive support weights with uniform labels from one alphabet. This supplement lets the alphabet size depend on the coordinate. We make no priority claim for that extension.
 
 14 December 2026. Supplement to [Borg strictness](https://github.com/1337isnot1337/solved-conjectures/blob/609a192dd94600b6c16c194ade3c6030e5f33e1c/research/borg-signed-sets-strictness.md). Written self-audit only; no independent review or priority claim. Uses [Chang–Liu–Liu v1, Proposition 5.3](https://arxiv.org/html/2609.19123v1). The homogeneous case addresses Borg's statement; no assertion is made for t-intersection with t greater than one.
 

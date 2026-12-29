@@ -1,5 +1,7 @@
 # All equality cases for biased product-label intersection
 
+**Source update, 29 December 2026.** [Ali Romman](https://github.com/aliromman/math/blob/9fd2842284fb09fa85f26a1faf92662e2703ded7/conjectures/BorgSignedSets/Statement.lean#L33-L48) treats the common-alphabet strictness question. [Qingyong Liu’s 10 December deposit](https://doi.org/10.5281/zenodo.25055371), signed [thriller1982](https://github.com/thriller1982/borg-signed-sets-chang-liu-liu-equality/blob/fac5524540503b24a46cf8ed17f02a3d74d998d4/PREPRINT.md#1-statement), already classifies all extremizers with positive weights on the supports and uniform labels from one alphabet. This note allows biased product measures and discusses their equality cases. See the [comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/borg-signed-set-strictness/AUDIT.md).
+
 14 December 2026. Follow-up to #2278 and [the weighted product-label theorem](https://github.com/1337isnot1337/solved-conjectures/blob/495d32453766e4afde0020b3bb7345ce073cc740/research/borg-weighted-product-labels.md). Direct written self-audit; no independent review or priority claim. Every support weight is strictly positive and every label law has strictly positive atoms and largest atom at most one half.
 
 A **half coordinate** has a distinguished label of probability one half, choosing either as distinguished if the alphabet is binary. A signing gives bit 1 at the distinguished label and bit 0 at any other label. All maximum-weight intersecting signing families are as follows.

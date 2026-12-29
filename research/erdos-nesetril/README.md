@@ -1,5 +1,7 @@
 # Erdős–Nešetřil conjecture
 
+**Source update, 29 December 2026.** [Garcia, Lidický and Methuku, Theorems 1.2 and 1.3](https://hexagonmath.org/pdf/2612.03776v1#page=2) give the parity-refined bound $`\Delta^2+\lfloor\Delta/2\rfloor^2`$ for all sufficiently large maximum degrees and the fractional bound $`5\Delta^2/4`$ at every positive maximum degree. Their [Lean proof of Theorem 1.2](https://github.com/methuku-git-hub/erdos-nesetril-lean/blob/2928ef5789f42bd9859f6dc562f6d54288f79431/ENPalomar/Solution.lean) and [subsequent verification report](https://github.com/methuku-git-hub/erdos-nesetril-lean/blob/9b8a972a72b5f5337629a5cf64d084ad276eb24d/README.md#verification) concern that external project. We did not rerun their checks. The [project’s degree-five results](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-nesetril/README.md) address smaller degrees under additional hypotheses. The second maximum below excludes a particular blow-up.
+
 Tracking issue: [#339](https://github.com/1337isnot1337/solved-conjectures/issues/339).
 
 The all-degree conjecture remains open. For all sufficiently large $`d=2r+\pi`$, where $`\pi\in\{0,1\}`$, Ross J. Kang proved the sharp maximum $`d^2+r^2`$ and characterized equality by the presence of a particular five-cycle blow-up. See <https://doi.org/10.5281/zenodo.25481458>.
