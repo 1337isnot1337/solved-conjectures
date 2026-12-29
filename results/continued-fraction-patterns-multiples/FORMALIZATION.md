@@ -1,6 +1,8 @@
 # Lean formalization of the recurrent pattern theorems
 
-The development is in the module `Conjectures.ContinuedFractionPatternsMultiples` and its submodules, namespace `ContinuedFractionPatternsMultiples`. It proves the theorem of [the recurrence proof](PROOF.md), the theorem and the corollary of [the uniform note](UNIFORM.md), each from one cited published theorem stated as an explicit hypothesis. The notes on [perfect powers](POWERS.md) for exponents $`k\ge2`$ and on [sharpness](SHARPNESS.md) are not formalized.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed [the Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3886) with Claude Opus 5.6. OpenAI Codex and Cinna Davis wrote the proof.
+
+The development is in the module `Conjectures.ContinuedFractionPatternsMultiples` and its submodules, namespace `ContinuedFractionPatternsMultiples`. Lean takes `EFSTheorem111` as an explicit hypothesis for [the recurrence theorem](PROOF.md) and `ELTheorem18` for [the uniform theorem and its corollary](UNIFORM.md). The notes on [perfect powers](POWERS.md) for exponents $`k\ge2`$ and on [sharpness](SHARPNESS.md) are not formalized.
 
 ## Definitions
 
@@ -28,7 +30,7 @@ theorem recurrent_patterns_of_EFS (hE : EFSTheorem111) {α : ℝ} (hα : ∃ c >
     ∃ n : ℕ, 0 < n ∧ M ∣ n ∧ ∃ᶠ i in atTop, Occurs (n * α) w i
 ```
 
-`uniform_of_EL` is the theorem of the uniform note under `ELTheorem18`. The proposition `UniformStatement c M w` says that there are integers $`N,L\ge1`$ and a real $`X_0>1`$ such that for every $`\alpha`$ with `Bad c α` and every $`X\ge X_0`$ some positive multiple $`n\le N`$ of $`M`$ has an occurrence of $`w`$ following a denominator $`q_i(n\alpha)`$ in $`[e^{-L}X,e^LX]`$. The proof follows Section 1 of the note on perfect powers with exponent one, which replaces the averaging argument with Corollary 5.2 of Einsiedler, Fishman and Shapira by Theorem 1.8 of Einsiedler and Lindenstrauss, and then the horizontal vector argument of the recurrence proof.
+`uniform_of_EL` is the theorem of the uniform note under `ELTheorem18`. The proposition `UniformStatement c M w` says that there are integers $`N,L\ge1`$ and a real $`X_0>1`$ such that for every $`\alpha`$ with `Bad c α` and every $`X\ge X_0`$ some positive multiple $`n\le N`$ of $`M`$ has an occurrence of $`w`$ following a denominator $`q_i(n\alpha)`$ in $`[e^{-L}X,e^LX]`$. The proof follows Section 1 of the note on perfect powers with exponent one. The case $`\ell=1`$ of `ELTheorem18` replaces the averaging argument based on Corollary 5.2 of Einsiedler, Fishman and Shapira. The proof then uses the horizontal vector argument of the recurrence proof.
 
 **Lean excerpt**
 
@@ -37,7 +39,7 @@ theorem uniform_of_EL (hEL : ELTheorem18) {c : ℝ} (hc : 0 < c) {M : ℕ} (hM :
     {w : Fin k → ℕ} (hw : ∀ i, 0 < w i) : UniformStatement c M w
 ```
 
-`upper_frequency_of_uniform` derives the corollary of the uniform note from `UniformStatement c M w` alone, by the disjoint windows and counting argument given there, and `upper_frequency_of_EL` combines the two. There are $`N`$ and $`\eta>0`$ depending only on $`c,M,w`$ such that for each $`\alpha`$ with `Bad c α` one fixed positive multiple $`n\le N`$ of $`M`$ has, for infinitely many $`r`$, at least $`\eta r`$ starting indices $`1\le i\le r`$ with $`(a_i(n\alpha),\ldots,a_{i+\lvert w\rvert-1}(n\alpha))=w`$. `limsup_frequency_of_EL` states the bound (3) of the note with the upper limit itself.
+For $`c>0`$, `upper_frequency_of_uniform` derives the corollary from `UniformStatement c M w` by counting occurrences in disjoint windows. The proof reuses the multiplier bound $`N`$ from the uniform statement. `upper_frequency_of_EL` applies this argument to `uniform_of_EL`. There are $`N`$ and $`\eta>0`$ depending only on $`c,M,w`$ such that for each $`\alpha`$ with `Bad c α` one fixed positive multiple $`n\le N`$ of $`M`$ has, for infinitely many $`r`$, at least $`\eta r`$ starting indices $`1\le i\le r`$ with $`(a_i(n\alpha),\ldots,a_{i+\lvert w\rvert-1}(n\alpha))=w`$. `limsup_frequency_of_EL` states the bound (3) of the note with the upper limit itself.
 
 **Lean excerpt**
 

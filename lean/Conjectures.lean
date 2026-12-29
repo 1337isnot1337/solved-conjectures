@@ -2903,4 +2903,5 @@ import Conjectures.RandomGraphRigidity
 import Conjectures.HouWangEvenLinearStars
 import Conjectures.ErdosContinuumLemniscateArea
 import Conjectures.GorensteinFourSI
+import Conjectures.NormalityBeyondPisot
 import Conjectures.ContinuedFractionPatternsMultiples

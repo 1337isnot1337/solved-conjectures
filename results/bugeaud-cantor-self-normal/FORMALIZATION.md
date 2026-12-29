@@ -32,7 +32,7 @@ where $`D_q`$ is the lower dimension `lqDim`, defined with dyadic half-open inte
 
 **The invariant probability.** `existsUnique_parry`: for $`b\gt1`$ the measure `parry b` is a probability on $`[0,1]`$, absolutely continuous and invariant under `greedy b`, and it is the only one. This does not use the hypothesis.
 
-**The parameter theorem.** Let $`0\lt r\lt1`$, let at least two maps $`t\mapsto rt+u_i`$ with distinct $`u_i`$ send $`[0,1]`$ into itself, and assume `ExpSep r u`. Let $`I`$ be an open interval. It need not lie in $`(0,1)`$.
+**The parameter theorem.** Let $`0\lt r\lt1`$, let at least two maps $`t\mapsto rt+u_i`$ with distinct $`u_i`$ send $`[0,1]`$ into itself, and assume `ExpSep r u`. Here “almost every” refers to `ssLaw p r u` with `Weights p`. Let $`I`$ be an open interval. It need not lie in $`(0,1)`$.
 
 - `parameter_theorem_variable_base`: let $`b`$ be continuously differentiable on $`I`$ with values above 1 and nowhere zero derivative, and let $`f`$ be continuously differentiable and nondecreasing on $`b(I)`$ with values in $`(0,1]`$. For almost every $`t\in I`$ the sequence $`T_{b(t)}^n(f(b(t)))`$ is equidistributed for $`P_{b(t)}`$.
 - `parameter_theorem_fixed_base`: let $`b\gt1`$ be constant with $`\log b/\log r`$ irrational, and let $`x_0`$ be continuously differentiable on $`I`$ with nowhere zero derivative and values in $`[0,1]`$. For almost every $`t\in I`$ the sequence $`T_b^n(x_0(t))`$ is equidistributed for $`P_b`$.
