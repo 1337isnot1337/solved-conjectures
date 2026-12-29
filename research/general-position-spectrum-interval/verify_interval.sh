@@ -57,7 +57,10 @@ modules=(GPProfiles GPPaths GPClones GPJoins GPGeodesics GPShortJoins GPLongJoin
          GPCycleExterior GPCycleThird GPCycleLong GPCycleShort GPCycleMinimum
          GPModuleDefs GPModuleGlue GPModuleLift GPModuleEnds GPModuleHigh
          GPModuleMiddle GPModulePath GPModuleRoutes GPModuleCases GPModuleMoveBase
-         GPModuleMove GPModuleSmall GPModuleThree GPModule GPModuleExample)
+         GPModuleMove GPModuleSmall GPModuleThree GPModule GPModuleExample
+         GPSplitDefs GPSplitScore GPSplitCapacity GPSplitEnds
+         GPSplitGain GPSplitTail GPSplitHigh GPSplitLow
+         GPSplitLeaf GPSplit)
 cat > Audit.lean <<'LEAN'
 import GPGeodesics
 import GPValueTwo
@@ -94,6 +97,7 @@ import GPAlmost
 import GPCycleCover
 import GPCycleMinimum
 import GPModuleExample
+import GPSplit
 
 open GPInterval Finset
 variable {V : Type*} [Fintype V]
@@ -959,6 +963,82 @@ omit sym loopless adj [DecidableEq V] in
 example (t : ℕ) :
     (∃ D, Orients Pair.Top.ThreeArms.graph D ∧ score D = t) ↔ 3 ≤ t ∧ t ≤ 7 :=
   Pair.Top.ThreeArms.spectrum t
+
+omit adj in
+example (A B : Finset V) (cover : A ∪ B = univ) (dis : Disjoint A B)
+    (a b : V) (ha : a ∈ A) (hb : b ∈ B) (ab : U a b)
+    (cross : ∀ x ∈ A, ∀ y ∈ B, U x y ↔ U x b ∧ U y a)
+    (D : Arcs V) (o : Orients U D) (into : ∀ x ∈ A, ∀ y ∈ B, U x y → D x y) :
+    score D = max (max (scoreOn D A + Pair.Top.awayScore U (Bip.rev D) B a)
+        (Pair.Top.awayScore U D A b + scoreOn (Bip.rev D) B))
+      (Pair.Top.sinkScore U D A b + Pair.Top.sinkScore U (Bip.rev D) B a) :=
+  Pair.Top.split_score ⟨sym,loopless,cover,dis,ha,hb,ab,cross⟩ o into
+
+omit adj in
+example (A B Z C : Finset V) (cover : A ∪ B = univ) (dis : Disjoint A B)
+    (cross : ∀ x ∈ A, ∀ y ∈ B, U x y ↔ x ∈ Z ∧ y ∈ C)
+    (path : HasPath U A) (bn : B.Nonempty)
+    (t : ℕ) (lo : cap U B + 2 ≤ t) (hi : t ≤ cap U univ) :
+    ∃ D, Orients U D ∧ score D = t :=
+  split_upper_band U sym loopless A B Z C cover dis cross path bn t lo hi
+
+omit adj in
+example (A B : Finset V) (cover : A ∪ B = univ) (dis : Disjoint A B)
+    (a b : V) (ha : a ∈ A) (hb : b ∈ B) (ab : U a b)
+    (cross : ∀ x ∈ A, ∀ y ∈ B, U x y ↔ U x b ∧ U y a)
+    (path : HasPath U A) (other : HasPath U B)
+    (hard : ∀ r, PathOrder U A r → ∀ x ∈ A, r x = 0 → ¬ U x b)
+    (t : ℕ) (lo : 4 ≤ t) (hi : t ≤ cap U B + 1)
+    (miss : ∀ F, Orients U F → score F ≠ t) (E : Arcs V) (e : Orients U E) :
+    max (scoreOn E B) (Pair.Top.sinkScore U E B a + 1) ≠ t - 1 := by
+  obtain ⟨small,large⟩ := Pair.Top.split_reduce
+    ⟨sym,loopless,cover,dis,ha,hb,ab,cross⟩ path other hard t lo hi miss e
+  have := Pair.Top.sinkScore_le U E (disjoint_left.mp dis ha)
+  omega
+
+omit adj in
+example (A B : Finset V) (cover : A ∪ B = univ) (dis : Disjoint A B)
+    (a b : V) (ha : a ∈ A) (hb : b ∈ B) (ab : U a b)
+    (cross : ∀ x ∈ A, ∀ y ∈ B, U x y ↔ U x b ∧ U y a)
+    (path : HasPath U A) (other : HasPath U B) (hi : 4 ≤ cap U univ) :
+    ∃ D, Orients U D ∧ score D = 4 :=
+  Pair.Top.split_four ⟨sym,loopless,cover,dis,ha,hb,ab,cross⟩ path other hi
+
+omit adj in
+example (A B : Finset V) (cover : A ∪ B = univ) (dis : Disjoint A B)
+    (a b : V) (ha : a ∈ A) (hb : b ∈ B) (ab : U a b)
+    (cross : ∀ x ∈ A, ∀ y ∈ B, U x y ↔ U x b ∧ U y a)
+    (path : HasPath U A) (other : HasPath U B)
+    (hard : ∀ r, PathOrder U A r → ∀ x ∈ A, r x = 0 → ¬ U x b)
+    (one : ∀ y ∈ B, U y a → y = b) (t : ℕ) (lo : 4 ≤ t) (hi : t ≤ cap U univ) :
+    ∃ D, Orients U D ∧ score D = t :=
+  Pair.Top.split_hard ⟨sym,loopless,cover,dis,ha,hb,ab,cross⟩ path other hard t lo hi (.inl one)
+
+omit adj in
+example (A B : Finset V) (cover : A ∪ B = univ) (dis : Disjoint A B)
+    (a b : V) (ha : a ∈ A) (hb : b ∈ B) (ab : U a b)
+    (only : ∀ x ∈ A, ∀ y ∈ B, U x y → x = a ∧ y = b)
+    (D : Arcs V) (o : Orients U D) (two : score D ≤ 2) :
+    HasPath U univ :=
+  bridge_two_path sym loopless cover dis ha hb ab only o two
+
+omit adj in
+example (A B : Finset V) (cover : A ∪ B = univ) (dis : Disjoint A B)
+    (a b : V) (ha : a ∈ A) (hb : b ∈ B) (ab : U a b)
+    (only : ∀ x ∈ A, ∀ y ∈ B, U x y → x = a ∧ y = b)
+    (path : HasPath U A) (other : HasPath U B)
+    (t : ℕ) (lo : 4 ≤ t) (hi : t ≤ cap U univ) :
+    ∃ D, Orients U D ∧ score D = t :=
+  bridge_parts_band U sym loopless A B cover dis a b ha hb ab only path other t lo hi
+
+omit adj in
+example (A B : Finset V) (cover : A ∪ B = univ) (dis : Disjoint A B)
+    (a b : V) (ha : a ∈ A) (hb : b ∈ B) (ab : U a b)
+    (only : ∀ x ∈ A, ∀ y ∈ B, U x y → x = a ∧ y = b)
+    (path : HasPath U A) (other : HasPath U B) :
+    ∀ D E, Orients U D → Orients U E → ∀ t, score D ≤ t → t ≤ score E →
+      ∃ F, Orients U F ∧ score F = t :=
+  bridge_parts_interval U sym loopless A B cover dis a b ha hb ab only path other
 LEAN
 lean --version | grep -F 'version 4.35.0,'
 for module in "${modules[@]}"; do
@@ -976,12 +1056,12 @@ for module in "${modules[@]}"; do
         /^theorem / {print "#print axioms " ns "." $2}
     ' "$module.lean" >> Audit.lean
 done
-test "${#modules[@]}" -eq 251
+test "${#modules[@]}" -eq 261
 grep -Fxq '#print axioms GPInterval.Rank.Pair.Top.mem_remaining' Audit.lean
-test "$(grep -c '^example ' Audit.lean)" -eq 119
-test "$(grep -c '^#print axioms ' Audit.lean)" -eq 853
+test "$(grep -c '^example ' Audit.lean)" -eq 127
+test "$(grep -c '^#print axioms ' Audit.lean)" -eq 898
 lean -j1 -M2200 -DwarningAsError=true Audit.lean | tee audit.txt
 allowed='does not depend on any axioms$|depends on axioms: \[propext(, Classical\.choice)?(, Quot\.sound)?\]$'
-test "$(grep -Ec "$allowed" audit.txt)" -eq 853
-echo 'Checked 119 conclusions and 853 axiom reports.'
+test "$(grep -Ec "$allowed" audit.txt)" -eq 898
+echo 'Checked 127 conclusions and 898 axiom reports.'
 leanchecker -v "${modules[@]}"
