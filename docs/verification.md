@@ -176,6 +176,8 @@ The Lean module [`NonPeakPointsFinitePaths.lean`](../lean/Conjectures/NonPeakPoi
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-treewidth-3d-grids/PROOF.md) is written and self-contained, apart from the remark on maximum degree $`7`$. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-treewidth-3d-grids/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
 
+The Lean module [`TreeTreewidthGrids.lean`](../lean/Conjectures/TreeTreewidthGrids.lean) proves both bounds for triangulated grids and the answer to the open problem. The bound for the published degree-seven family assumes its quoted properties. A separate construction proves unbounded tree-treewidth at maximum degree seven. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/tree-treewidth-3d-grids/FORMALIZATION.md).
+
 ## Cameron’s question on inverses of cliques in Cayley graphs
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/inverse-cliques/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/inverse-cliques/REVIEW.md) gives the reviewed version and the search for earlier work. As a cross-check, run `python3 -I -B results/inverse-cliques/check_exact.py`. It needs only the standard library and takes a few seconds. It verifies the examples on grids with $`n=4,6,8`$ and on the $`2\times2`$ matrices over $`\mathbb F_4`$. It does not check that the groups are primitive.
@@ -219,6 +221,8 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 ## Huynh and coauthors on acyclic colouring and universal graphs for surfaces
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/acyclic-genus-universal/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/acyclic-genus-universal/REVIEW.md) gives the reviewed versions, the points checked and the limits of the search for earlier work.
+
+The Lean module [`AcyclicGenusUniversal.lean`](../lean/Conjectures/AcyclicGenusUniversal.lean) proves the theorem, its four lemmas and the upper bound for the largest acyclic chromatic number at a given Euler genus. For a countable graph, Lean tests the genus bound on every finite induced subgraph. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/acyclic-genus-universal/FORMALIZATION.md).
 
 ## Dvořák–Wood on blowups for touching graphs of balls
 
@@ -5958,9 +5962,9 @@ The Lean module [`AbelianMinimumCovers.lean`](../lean/Conjectures/AbelianMinimum
 
 The Lean module [`SubmaximalMinorsGin.lean`](../lean/Conjectures/SubmaximalMinorsGin.lean) proves the answer to Question 2, the explicit generic initial ideal and the strong Lefschetz property for submaximal minors. The list for all other sizes assumes Yu’s published results. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/submaximal-minors-gin/FORMALIZATION.md).
 
-## Liu–Norin–Wood on tree-decompositions of 3-dimensional grids
+## Ramani’s truncated-plane question for generalized crowns
 
-The Lean module [`TreeTreewidthGrids.lean`](../lean/Conjectures/TreeTreewidthGrids.lean) proves both bounds for triangulated grids and the answer to the open problem. The bound for the published graphs of maximum degree seven is proved from their quoted properties, which are hypotheses. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/tree-treewidth-3d-grids/FORMALIZATION.md).
+The Lean module [`RamaniCrownBlocks.lean`](../lean/Conjectures/RamaniCrownBlocks.lean) proves the lower bound, the exact ratio in the stated range, the classification of the optimal pairs, the exception of order eight and the bound for the linear Turán number. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/ramani-crown-blocks/FORMALIZATION.md).
 
 ## The separable derangement limit
 

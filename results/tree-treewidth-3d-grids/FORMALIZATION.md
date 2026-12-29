@@ -1,5 +1,7 @@
 # Lean formalization of the lower bound for grids
 
+[Farzan Ahmed Hossain](https://github.com/1337isnot1337/solved-conjectures/pull/3812) contributed the Lean formalization with Claude Opus 5.6. The written proof is by Claude and Cinna Davis.
+
 The Lean development proves Lemma 1, Theorem 1, Theorem 2 and the upper bound $`4n-1`$ of the [written proof](PROOF.md) without unproved assumptions. Corollary 3 has two parts. The bound for the published graphs $`G_n`$ is proved from the properties that the written proof quotes, and these properties are hypotheses in Lean. The conclusion that graphs of maximum degree seven have unbounded tree-treewidth is proved without hypotheses, by means of a different family of graphs.
 
 The main module is [TreeTreewidthGrids.lean](../../lean/Conjectures/TreeTreewidthGrids.lean). All names below are in the namespace `TreeTreewidthGrids`.
