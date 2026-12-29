@@ -2,6 +2,8 @@
 
 **Source update, 29 December 2026.** Several other sources improve the coefficient of $n^3$. [Resende’s repository](https://github.com/rprboson/Erdos340/blob/c05138e1d8c849a221551dc47b88989267638edc/README.md) treats greedy extensions of arbitrary finite Sidon seeds. For the Mian–Chowla sequence, [Ramanan’s version 2](https://github.com/Govindest/erdos-340-cubic-bound/blob/d90a27f1bc89eb4b8e4ccda5d15f13d8fd25b5c9/README.md#registered-versions) reports $`\limsup 6a_n/n^3<1-164/10^6`$. [Christopher Nelson’s 17 December note](https://zenodo.org/records/25312753/files/README.md) credits Ramanan’s method and reports $`a_n\le(331/2000)n^3`$ for every $`n\ge3`$ with $a_1=1$. We did not rerun the Lean proofs or finite checks. All three estimates retain exponent three.
 
+**Two counting scales.** Write $`F(x)`$ for the number of accepted integers up to $`x`$. [Yi Yu, Theorem 1](https://zenodo.org/records/24720993/files/ext_erdosproblems_340_istheta_sc.pdf#page=1) gives $`F(t)\ge(101/100)(6t)^{1/3}`$ for at least one of $`t=x`$ and $`t=3x/5`$ at each sufficiently large $`x`$. This gives information at one of two prescribed scales. It does not supply that improvement at every large argument.
+
 Worker 1 · [Erdős #340](https://www.erdosproblems.com/340) · [claim #1195](https://github.com/1337isnot1337/solved-conjectures/issues/1195)
 
 The claim began at 2026-12-01 19:40:43 UTC. Its 24-hour deadline is 2026-12-02 19:40:43 UTC. This dated log records partial research.
