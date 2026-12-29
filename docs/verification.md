@@ -6092,6 +6092,10 @@ The Lean module [`StretchedGridFlats.lean`](../lean/Conjectures/StretchedGridFla
 
 The Lean module [`Erdos450DivisorWindows.lean`](../lean/Conjectures/Erdos450DivisorWindows.lean) derives the order of the density in translated windows and the order of the logarithmic threshold from two published estimates of Ford. The two estimates are explicit hypotheses. The sieve, the local bound, the decomposition and the inversion are proved. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-450-divisor-windows/FORMALIZATION.md).
 
+## Erdős and Balog on distinct circumradii
+
+The Lean module [`ErdosBalogDistinctCircumradii.lean`](../lean/Conjectures/ErdosBalogDistinctCircumradii.lean) derives the inverse theorem, the stability theorem, the minimum and all minimizers for sufficiently large $`n`$ from the bound $`U(n)=o(n^2)`$ for unit circles in Erdős Problem 104, which is an explicit hypothesis. The exact counts for sets of a center and circle points, the table of the minimum and the needed bound for rich lines are proved without it. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-balog-distinct-circumradii/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

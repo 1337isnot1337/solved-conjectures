@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Partial Lean proof on distinct circumradii
+
+New Lean modules derive [the minimum number of distinct circumradii and all minimizers](results/erdos-balog-distinct-circumradii/FORMALIZATION.md) for large point sets from the subquadratic bound for unit circles in Erdős Problem 104. That bound is an explicit hypothesis, and every other step is proved.
+
 ## 29 December 2026 — Lean proof on commensurators of just infinite groups
 
 New Lean modules prove [the answers to Questions 4, 5 and 6 of Barnea, Ershov and Weigel](results/just-infinite-commensurator-types/FORMALIZATION.md). A hereditarily just infinite profinite group can have mysterious type. One of simple type need not be of Lie type and can have two topologically simple envelopes.

@@ -180,3 +180,4 @@ These results have a Lean proof of part of the stated claim, or a proof that ass
 | Bugeaud’s self-normality question for Cantor parameters | Partial | [Scope](../results/bugeaud-cantor-self-normal/FORMALIZATION.md) |
 | Hegarty’s conjecture on essential subsets in integer bases | Partial | [Scope](../results/hegarty-essential-subsets/FORMALIZATION.md) |
 | Quantitative bounds for Erdős 450 | Partial | [Scope](../results/erdos-450-divisor-windows/FORMALIZATION.md) |
+| Erdős and Balog on distinct circumradii | Partial | [Scope](../results/erdos-balog-distinct-circumradii/FORMALIZATION.md) |

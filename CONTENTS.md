@@ -715,7 +715,7 @@ These entries have later solutions, pending claims or earlier work that affects 
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Erdős and Balog on distinct circumradii](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-balog-distinct-circumradii/README.md) | For all sufficiently large $`n`$, the fewest distinct circumradii among planar $`n`$-point sets on neither a line nor a circle is $`\min_{N\ge n-1}(\lceil N/2\rceil-\mathbf1_{3\mid N})`$. Every minimizer consists of a polygon centre and selected vertices of a regular polygon. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-balog-distinct-circumradii/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-balog-distinct-circumradii/REVIEW.md) |
+| [Erdős and Balog on distinct circumradii](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-balog-distinct-circumradii/README.md) | For all sufficiently large $`n`$, the fewest distinct circumradii among planar $`n`$-point sets on neither a line nor a circle is $`\min_{N\ge n-1}(\lceil N/2\rceil-\mathbf1_{3\mid N})`$. Every minimizer consists of a polygon centre and selected vertices of a regular polygon. | 🟡 Partial | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-balog-distinct-circumradii/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-balog-distinct-circumradii/REVIEW.md) · [Lean scope](results/erdos-balog-distinct-circumradii/FORMALIZATION.md) |
 
 ## A prime-power cutoff for uniform conjugacy classes
 
