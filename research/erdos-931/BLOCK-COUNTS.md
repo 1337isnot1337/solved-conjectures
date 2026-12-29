@@ -4,6 +4,8 @@
 
 **Scope of the counting argument.** The estimate also counts overlapping blocks. The bound below improves the exponent in the recent Venkat preprint whenever the fixed lengths differ. Equal lengths retain the previous exponent.
 
+**A prime between the starts.** In the convention where the blocks start at $`n_1+1`$ and $`n_2+1`$, Yi Yu studies the [prime variant](https://zenodo.org/records/24739431/files/ext_erdosproblems_931_exists_prime_sc.pdf#page=1) for disjoint blocks with lengths $`k_1\ge k_2\ge3`$. [Theorem 1 of the follow-up](https://zenodo.org/records/24767441/files/ext_erdosproblems_931_exists_prime_sc_ext1.pdf#page=2) places a prime in $`(n_1,n_2]`$ for every qualifying pair outside $`O_\epsilon(X^{23/27+\epsilon})`$ exceptional first parameters $`0\le n_1\le X`$. The lengths can vary, and the follow-up even allows the shorter length to be one or two. The bound here counts pairs for fixed lengths.
+
 For $`h\ge 2`$, write $`B_h(u)=\prod_{i=0}^{h-1}(u+i)`$ and $`E_h(u)=B_h(u)/\mathop{\mathrm{rad}}(B_h(u))`$. We count positive starts $`x<y\le X`$ with $`\mathop{\mathrm{rad}}B_k(x)=\mathop{\mathrm{rad}}B_\ell(y)`$. Dropping disjointness only increases the count.
 
 **Theorem.** For fixed $`k>\ell\ge3`$ and every $`\varepsilon>0`$, the number of pairs is $`O_{k,\ell,\varepsilon}(X^{s+\varepsilon})`$, where
@@ -101,7 +103,7 @@ Finally $`r/\ell<1/k`$ and $`g\le k-\ell`$ imply $`r+rg/\ell<r+g/k\le1-(k-\ell)/
 ## 4. Literature and scope
 
 - The [catalog statement of Erdős #931](https://www.erdosproblems.com/931) fixes $`k\ge\ell\ge3`$, requires disjoint blocks in this order, and asks finiteness. Erdős's 1976 printed statement did not require $`k\ge\ell`$.
-- [Jonah Lebowitz-Lockard](https://arxiv.org/abs/2507.09899) proved an $`X^{1+o(1)}`$ counting bound and stated finiteness for all fixed length pairs other than $`(2,2)`$ as Conjecture 11.
+- [Noah Lebowitz-Lockard, Theorem 10 and Conjecture 11](https://arxiv.org/pdf/2507.09899#page=4) proved an $`X^{1+o(1)}`$ counting bound and stated finiteness for all fixed length pairs other than $`(2,2)`$ as Conjecture 11.
 - [Sunay Venkat](https://hexagonmath.org/2611.00599v1) gives $`X^{2/3+\varepsilon}`$ and an infinite Pell family with earlier length three and later length four. This refutes Erdős's historical unqualified formulation and Lebowitz-Lockard's Conjecture 11, but not the ordered catalog question or the historical equal-length conjecture. Venkat's §2 is the basis for the present counting method. The new ingredient is a large-excess tail using Reuss's pre-existing determinant theorem for two different shifts within one block; the remaining calculation also uses a rectangular rather than square box.
 - Targeted searches combining the problem number and title, both recent authors, Reuss, and the improved exponents did not locate an exact earlier bound. This is provisional priority, not proof of novelty. The present result gives neither finiteness nor an improvement for equal lengths. No Lean verification.
 
