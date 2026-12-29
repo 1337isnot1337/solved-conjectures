@@ -6,6 +6,8 @@ Let $f(n)$ be the smallest possible size of a largest dissociated subset in a se
 ```
 In particular the floor bound proposed by Erdős holds for all sufficiently large sets. The question for every size remains open.
 
+**Small sets.** [Alper Ferudun, 15 October, Theorem 1.2](https://zenodo.org/records/23396928/files/EP-963-paper.pdf#page=2) reports a computer-assisted proof that seven positive reals suffice for four dissociated elements, with six insufficient. He also gives the sharp obstruction size thirteen for arbitrary reals. These are exact thresholds for finding four elements. The growth estimate here concerns a subset size tending to infinity.
+
 Every set of $n\ge1$ distinct real numbers contains at least $`\lfloor\log_2 n\rfloor-6`$ elements whose subset sums are all different. This estimate holds uniformly in the set size.
 
 **One finite range.** [Zixuan He’s Theorem 1](https://worldresearchstate.com/research/papers/WRS-P002239/v/1/paper.pdf#page=2) gives a six-element dissociated subset in any set of 64 distinct reals. This implies the proposed floor bound for $`64\le n\le127`$. See the [comparison](REVIEW.md#earlier-work).
