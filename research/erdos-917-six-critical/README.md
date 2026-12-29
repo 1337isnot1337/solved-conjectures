@@ -2,6 +2,8 @@
 
 [Issue 1387](https://github.com/1337isnot1337/solved-conjectures/issues/1387) concerns [Erdős 917(ii)](https://www.erdosproblems.com/917). Is every six-chromatic graph on $`n`$ vertices in which deleting any edge lowers the chromatic number bounded above by $`(1/4+o(1))n^2`$ edges? See [Erdős 1969, p. 28](https://users.renyi.hu/~p_erdos/1969-13.pdf#page=2). The lower coefficient follows from Dirac's join of two odd cycles.
 
+**Comparison on 29 December 2026.** [Conrules’s `density_3021`](https://github.com/Conrules/Erdos-917/blob/5589c73e26ea3f53514afbcf3999c21dc71a0ed1/Erdos917/Density3021.lean#L28-L32) gives an upper coefficient of $`0.3021`$ under the edge-deletion hypothesis. The [theorem guide](https://github.com/Conrules/Erdos-917/blob/5589c73e26ea3f53514afbcf3999c21dc71a0ed1/THEOREMS.md#L19-L23) also lists the strict-critical version. We checked the declarations without rebuilding the project. The earlier search notes below give the bounds available at their respective dates. The partition obstructions here concern additional structure. The gap to $`1/4`$ remains.
+
 ## Sparse cross pairs for every fixed $k\ge6$
 
 [The new partition theorem](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-917-six-critical/NO-TRIPLE.md) concerns graphs of chromatic number $k$ in which every edge deletion lowers that number. Fix $\alpha,p>0$. For some $c>0$ and all sufficiently large orders, whenever $k-3$ disjoint parts of size at least $\alpha n$ each leave at most $cn$ vertices outside, two different parts contain subsets of size at least $cn$ each with edge density below $p$ between them. Internal edges are unrestricted.
