@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Lean proof on Hou–Wang’s even linear stars and expanded trees
+
+New Lean modules prove [the exact maximum and all extremal families for linear stars with an even number of petals and for expanded trees](results/hou-wang-even-linear-stars/FORMALIZATION.md) for large orders. Direct arguments replace the theorems of Chung–Frankl and Füredi–Jiang.
+
 ## 29 December 2026 — Partial Lean proof of the Stanley–Iarrobino property in codimension four
 
 New Lean modules prove that [every SI-sequence beginning with 1, 4 is a Gorenstein Hilbert function in characteristic zero](results/gorenstein-four-si/FORMALIZATION.md). They prove the converse assuming the two-section theorem of Torregrosa Jiménez.
