@@ -2,7 +2,15 @@
 
 Checked 1 December 2026. First reservation at 21:12:23 UTC on that date. The [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1211) records the original time and 24-hour deadline. This is a bounded eligibility search.
 
-## Target and exclusions
+## Source update, 29 December
+
+**Later work on the full question.** For every fixed $`K\ge4`$, the [Planar incidence project, Theorem 1.1](https://github.com/ThVerg/erdos-98-101-102-104-588-655-lean/blob/1b01ca07fdb61abe11e07cf935e28b5179f5e9cf/papers/erdos101-102-588-four-point-lines.pdf#page=1) gives $`o_K(n^2)`$ four-rich lines if every line contains at most $`K`$ points. The [Lean file](https://github.com/ThVerg/erdos-98-101-102-104-588-655-lean/blob/00f18792b3c6700af903d51ef5d4102b4d655fd7/Proofs/Erdos102.lean#L5657-L5661) states the conclusion at the type of `Erdos102.erdos_102`. [Plasma AI’s record](https://github.com/plasma-ai/erdos/blob/14395a4a7365b2a9884b34bd8436f879cf6b9974/wiki/problems/discrete_geometry/E0102/claims/2026_12_12_planar_incidence_project.md) marks this qualitative result accepted. We inspected the statements without rebuilding the formalization.
+
+There is also a [12 December claim credited to Liam Kruer and Jensen Kohlmeyer](https://conjectures.io/results/4b80edb7-0894-4f76-9ee6-c534577ddd9b). [Nempnett Thrubwell, Corollary 1.1](https://hexagonmath.org/pdf/2612.01655v1#page=3) bounds collinear four-tuples by $`o_K(n^2)`$ at fixed maximum occupancy $`K`$. Choosing four points from each four-rich line is injective because two of those points determine the line. Hence this bound also implies divergence of the maximum occupancy in #102. It specifies no rate.
+
+**Constructions near the threshold.** [Yi Yu](https://zenodo.org/records/24701164/files/ext_erdosproblems_102_five_sc.pdf#page=1) and the [follow-up, Theorem 1](https://zenodo.org/records/24704109/files/ext_erdosproblems_102_five_sc_ext1.pdf#page=1) use four disjoint translates of an $`N`$-point set. Their union has no five collinear points and at least $`N^2\exp(-10\sqrt{\log N})`$ four-point lines for all sufficiently large $`N`$, with an improved estimate in the follow-up. This lower bound is $`N^{2-o(1)}`$ but its ratio to $`(4N)^2`$ tends to zero. It therefore leaves room for the fixed-density theorem.
+
+## Target and exclusions on 1 December
 
 Erdős credits Purdy on p. 182 and asks whether a positive quadratic number of distinct lines with at least four points forces the maximum occupancy to grow without bound. The stronger square-root suggestion on the same page was subsequently refuted. The general problem includes every fixed occupancy cap. The case where five collinear points are forbidden is [#101](https://www.erdosproblems.com/101). [Original paper](https://revistas.usp.br/resenhasimeusp/article/download/74798/78366/0) · [#102 and references](https://www.erdosproblems.com/102) · [Discussion](https://www.erdosproblems.com/forum/thread/102) · [Proof claims](https://www.erdosproblems.com/forum/thread/102/proof-claims)
 

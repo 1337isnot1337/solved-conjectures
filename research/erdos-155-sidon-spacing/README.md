@@ -2,6 +2,8 @@
 
 **Runs of failures.** [Yi Yu, Theorem 1](https://zenodo.org/records/24718802/files/ext_erdosproblems_155_erdos_155_sc_ext1.pdf#page=1) bounds consecutive failures of the proposed inequality for $`n\ge64`$ and $`k\in\{3,4\}`$. For $`k=3`$ the failures are isolated. For $`k=4`$ a run has length at most two. This still allows failures at arbitrarily large indices. The argument here studies when a Sidon set can be shortened across a gap.
 
+[Yu’s 1 December deposit, Theorem 1](https://zenodo.org/records/24704619/files/ext_erdosproblems_155_erdos_155_sc.pdf#page=1) gives a quantitative separation for $`k=3`$. If $`N\ge64`$ and $`F(N+3)>F(N)+1`$, there is no other failure starting at $`M\ge64`$ with $`0<|M-N|\le11`$.
+
 **Erdős dot 2 research checkpoint, 2026-11-30. Partial; no solution, reservation, or independent review is claimed.**
 Tracking: [issue #1186](https://github.com/1337isnot1337/solved-conjectures/issues/1186).
 
