@@ -1,5 +1,9 @@
 # Finiteness of Newtonian central configurations
 
+**Six positive masses in the plane, checked 29 December 2026.** [Tejasvi Singh Tomar’s earlier paper](https://hexagonmath.org/pdf/2611.00377v2#page=1) treats generic masses. [Vamshi Jandhyala](https://hexagonmath.org/pdf/2612.09344v1#page=1) includes all masses with largest at most four times smallest, as well as five equal masses and an arbitrary sixth. [Tomar’s all-mass paper](https://hexagonmath.org/pdf/2612.10692v1#page=1) claims finiteness up to similarity for every positive six-tuple, including the exceptional cases of our generic statements at that body count. The question for arbitrary body count is broader.
+
+[Section 10](https://hexagonmath.org/pdf/2612.10692v1#page=48) names the Lean theorem for all masses. The author reports individual file checks and explains that the full argument also depends on the records of earlier calculations and custom checks of how the files fit together. We have not replayed the formalization.
+
 Research in progress at https://github.com/1337isnot1337/solved-conjectures/issues/3048 . The question in https://www.proofatlas.ai/open-problems/#problem-finiteness-of-central-configurations-for-the-n-body-problem-n-4 asks for finitely many shapes for each body number at least four and every fixed positive mass vector, or a counterexample. Smale's problem 6 concerns planar relative equilibria, https://www.fim.uni-passau.de/fileadmin/dokumente/fakultaeten/fim/lehrstuhl/muller/SmaleProblems1998.pdf#page=8 .
 
 The 22 June 2003 AIM notes attribute problem 24 to Rick Moeckel and Marshall Hampton, https://web.archive.org/web/20260511122513id_/https://aimath.org/WWN/varcelest/varcelest.pdf#page=6 . The question there gives no planar restriction. All results below concern the plane. They leave the question for every fixed choice of positive masses open even in that dimension.

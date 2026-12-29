@@ -2,6 +2,8 @@
 
 **Preserving utility and Pareto optimality.** [Mahabadi, Ramakrishnan and Tarnawski, Theorem 1](https://arxiv.org/pdf/2610.29201v3#page=2) give four agents and eight goods with strictly positive valuations for which every complete EFX allocation admits a Pareto improvement. A completion theorem can preserve the starting utilities without selecting a Pareto optimum.
 
+**Four new goods.** [Yunpeng Li](https://hexagonmath.org/pdf/2612.11073v1#page=1) allows arbitrary nonnegative additive valuations if at most four goods remain unallocated and each agent values each such good at most as much as every allocated good. An EFX allocation of the old goods then extends to a complete EFX allocation with no loss of utility. Each old bundle stays intact but can change hands. Our completion theorem places conditions on the valuation rows and allows any number of unallocated goods.
+
 Written partial theorem, not formalized. The proof has had a self-audit only.
 
 The [ordered-preference extension](ORDER.md) covers some full-rank matrices. [Successive groups of goods](LAYERS.md) give further existence results, including two ranges for three types of goods. The [source and scope audit](SOURCES.md) records the literature screen and checks.
