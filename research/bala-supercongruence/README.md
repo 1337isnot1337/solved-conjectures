@@ -1,6 +1,6 @@
 # Three extra powers of p in Bala's binomial sum
 
-**Research draft for review.** For p ≥ 5 and r ≥ 2 the draft proves divisibility of the successive prime-power difference by p^(3r+3). The related product argument gives the corrected threshold of two or more factors.
+**Research draft for review.** See the [earlier announcement and separate Lean proof](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/bala-supercongruence/README.md#source-history). For p ≥ 5 and r ≥ 2 the draft proves divisibility of the successive prime-power difference by p^(3r+3). The related product argument gives the corrected threshold of two or more factors.
 
 [Conjecture 3 and the two-factor threshold](PRODUCTS.md) · [Next digit](NEXT_DIGIT.md) · [General comparison](TRANSFER.md)
 
@@ -15,7 +15,7 @@ after expanding the binomial factors alternates. Includes the prime 3.
 a(n)=\sum_{k=0}^n \binom{n+k-1}{k}\binom{3n+k-1}{k}.
 ```
 
-We prove [Peter Bala's Conjecture 1, OEIS A397436](https://oeis.org/A397436).
+We give a written proof of [Peter Bala's Conjecture 1, OEIS A397436](https://oeis.org/A397436).
 For every prime $`p\ge5`$ and every integer $`r\ge2`$,
 
 ```math
@@ -37,7 +37,7 @@ uses a split into multiples and nonmultiples of $`p`$ and identifies the
 need for cancellation in Conjecture 1. We use the same split. The key
 step here is to express both contributions using **the same two moments**
 and eliminate them with a double harmonic sum identity. The argument
-below is self-contained. The linked Lean verification concerns Conjecture 2.
+below is self-contained. That earlier Lean verification concerns Conjecture 2.
 
 ## 1. Reduction to two moments
 
@@ -321,6 +321,10 @@ constitute formal verification.
 
 
 ## Source history
+
+**Conjecture 1, checked 29 December 2026.** [Zixuan He’s DataCite abstract](https://api.datacite.org/dois/10.5281/zenodo.24669469) already states the successive prime-power congruence with exponent $`3r+3`$, $`p\ge5`$ and $`r\ge2`$. That statement appears in the [30 November registration](https://api.datacite.org/dois/10.5281/zenodo.24669469/activities). The [version on Zenodo](https://zenodo.org/records/24669470) returned HTTP 410. We could compare the announcement only.
+
+[Farzeen Ilyas Zargar’s MathProofs draft](https://github.com/farilyaz/MathProofs/blob/0e824882f33fd1b20ea36217eb3203cf597000f3/conjectures/bala-supercongruence/README.md) includes Conjecture 1 in its 19 December commit. [Daniel McBrearty’s Lean submission](https://github.com/lean4human/L4H-20261212-000928-76A1-BalaBinomialSupercongruenceAtSuccessivePrimePowers/pull/2) merged at 03:35 UTC on 26 December, after that draft and before the [adaptation here](https://github.com/1337isnot1337/solved-conjectures/commit/43087d5a6b38c07995e6f3e3cbc0922766649bb3) at 23:22 UTC. Its [target](https://github.com/lean4human/L4H-20261212-000928-76A1-BalaBinomialSupercongruenceAtSuccessivePrimePowers/blob/df14a46996500d0139ee8d870e4f492331c0e7cc/lean/targets/proposition/Target.lean) uses the same sum and modulus. [The proof](https://github.com/lean4human/L4H-20261212-000928-76A1-BalaBinomialSupercongruenceAtSuccessivePrimePowers/blob/df14a46996500d0139ee8d870e4f492331c0e7cc/lean/proofs/proposition/Solution.lean#L3181) and [27 December manuscript](https://doi.org/10.6084/m9.figshare.35497066.v1) are separate from the Conjecture 2 source cited above. We did not rerun Lean. These comparisons concern Conjecture 1 and do not establish priority for any extensions.
 
 The [November research attempt](https://github.com/the-omega-institute/trureturing/issues/27712)
 reports Conjecture 1 unresolved at its deadline. The

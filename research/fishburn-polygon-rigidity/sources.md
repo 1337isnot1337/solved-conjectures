@@ -1,5 +1,7 @@
 # Fishburn's question and earlier work
 
+**Correction, 29 December 2026.** The search described below missed [jeanfelixM’s 2 December manuscript](https://github.com/jeanfelixM/open-math-agents/blob/21a60438428c648c1628e4da329c0d1feb13df8c/research/erdos-132/new-motion/fishburn-exact.md). The main term there uses the identity $`N+\lfloor N/2\rfloor=\lfloor 3N/2\rfloor`$ and gives the same eventual threshold.
+
 ## Source and scope
 
 Peter Fishburn, [Convex polygons with few intervertex distances](https://doi.org/10.1016/0925-7721(94)00020-V), *Computational Geometry* 5 (1995), 65–93. Proposition 1, p. 66, defines the threshold for containment in the vertex set of **some** regular polygon. The question of unboundedness is recorded on pp. 66 and 92. Section 6, pp. 92–93, gives upper bounds from two interwoven polygons and deletion of one vertex. The [page-specific source record](https://erdosproblems.ai/wiki/library/distance_problems/fishburn_1995_convex_polygons_few_intervertex_distances/proposition_1) transcribes the proposition and distinguishes unboundedness from determining every value.

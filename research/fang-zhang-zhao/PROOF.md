@@ -1,6 +1,6 @@
 # Fang–Zhang–Zhao conjecture
 
-Status: complete proposed disproof, under independent review. Research date: 21 November 2026. Coordination: [issue #160](https://github.com/1337isnot1337/solved-conjectures/issues/160).
+**Withdrawn as a discovery.** [Principia Math in Progress, MathDB 368345](https://github.com/PrincipiaMathOrg/math-solutions/blob/c18609e47b635722206b9a2e9dcd402d0edcfb0a/mathdb/368345/solution.tex) had already disproved the arXiv version of Conjecture 4.3 for every $`m\ge4`$. See the [24 November withdrawal](https://github.com/1337isnot1337/solved-conjectures/issues/160#issuecomment-7125291409). This file preserves the project’s argument of 21 November 2026.
 
 ## Original conjecture
 

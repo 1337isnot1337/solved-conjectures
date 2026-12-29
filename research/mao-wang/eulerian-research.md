@@ -1,6 +1,6 @@
 # Mao–Wang's conjecture: Eulerian clause research
 
-Status: unresolved. No finite row or auxiliary statement is counted as a solution.
+**November checkpoint.** This investigation did not settle the Eulerian clause. [Qihang Xie’s later manuscript](https://aixiv.online/abs/2612.03519v2) claims a proof for both squares. See the [comparison of the two clauses](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/mao-wang/delannoy-proof.md#prior-work-and-the-contribution-claimed-here). The finite checks below concern only this approach.
 
 Issue: [#83](https://github.com/1337isnot1337/solved-conjectures/issues/83).
 Date: 2026-11-20.

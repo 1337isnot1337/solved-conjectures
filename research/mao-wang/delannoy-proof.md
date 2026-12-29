@@ -1,6 +1,6 @@
 # Mao–Wang's conjecture: the Delannoy clause
 
-Status: complete candidate argument, pending independent audit. The Eulerian clause of the source conjecture remains unresolved in this work. This file is research, not a claim that the full conjecture is solved.
+**Earlier resolution.** [Akihiro Koide’s Theorem 1.1](https://doi.org/10.6084/m9.figshare.34293825.v1) of 9 October 2026 proves the Delannoy clause and gives simplicity and a sharp interval for the zeros. This 20 November draft gives a later argument and makes no claim to the first proof. It does not prove the Eulerian clause.
 
 Issue: [#83](https://github.com/1337isnot1337/solved-conjectures/issues/83).
 Date: 2026-11-20.
@@ -31,7 +31,9 @@ The public [Omega source note](https://the-omega-institute.github.io/trureturing
 
 This argument must therefore be read as a completion of that already public route. Its additional step is the amplitude domination inequality in Section 5. The circle argument is included in full for independent checking. No formal-verification claim is made.
 
-Searches through both engines for Mao–Wang, Delannoy square roots, the exact paper and conjecture number, and the Eulerian matrix square found no earlier full resolution. This is a bounded status search, not proof of universal priority.
+**Literature correction, 29 December 2026.** The November search missed [Koide’s paper](https://ndownloader.figshare.com/files/69827532#page=1). It treats the ordinary matrix square with unit step weights and every positive row, precisely the range here since row zero is constant.
+
+Later sources include [the weighted product theorem deposited by Chengyi Fang](https://hexagonmath.org/2611.01343v1), which includes the unweighted square, and [Khaled Abdelli’s proof and reported Lean formalization](https://doi.org/10.5281/zenodo.25539380). [Qihang Xie’s version 2](https://aixiv.online/abs/2612.03519v2) claims both the Delannoy and Eulerian clauses. It labels the conjecture 4.15, whereas the first arXiv version cited here labels it 4.1. This source check did not referee the arguments or replay the formalization.
 
 ## 1. Ordinary Delannoy roots
 
