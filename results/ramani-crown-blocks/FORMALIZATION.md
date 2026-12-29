@@ -1,5 +1,7 @@
 # Lean formalization of the crown-block theorem
 
+[Farzan Ahmed Hossain](https://github.com/1337isnot1337/solved-conjectures/pull/3810) contributed the Lean formalization with Claude Opus 5.6. The written proof is by OpenAI Codex and Cinna Davis.
+
 The development proves the theorem of the [written proof](PROOF.md), including the classification of the optimal pairs, the exception of order eight, the lower bound for the linear Turán number and the divisibility condition of Section 6. No published theorem is assumed. Ramani's transfer from blocks to crown-free hypergraphs is proved in the development.
 
 The main module is [RamaniCrownBlocks.lean](../../lean/Conjectures/RamaniCrownBlocks.lean). Its parts are in [the folder of the same name](../../lean/Conjectures/RamaniCrownBlocks).

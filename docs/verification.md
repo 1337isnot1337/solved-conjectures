@@ -30,6 +30,17 @@
 | [Disjoint convex tilings](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/disjoint-convex-tilings/FORMALIZATION.md) | The regularity theorem rules out disjoint tilings in weakly compactly generated Banach spaces, including Hilbert spaces. | [#3805](https://github.com/1337isnot1337/solved-conjectures/pull/3805) | [Run 52432621531](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52432621531/job/162195888571) |
 | [Packing and covering constants](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hilbert-renorming-packing-constant/FORMALIZATION.md) | Partial. Lean proves the product theorem. The norm using 400 coordinates and the answer to Problem 7.4 assume Levenshtein’s packing bound. | [#3806](https://github.com/1337isnot1337/solved-conjectures/pull/3806) | [Run 52433590502](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52433590502/job/162199153510) |
 
+## Crown blocks, universal graphs, grids and skew tableaux
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) formalized these results with Claude Opus 5.6.
+
+| Result and proof scope | What Lean proves | Contribution | Lean check |
+| --- | --- | --- | --- |
+| [Crown blocks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ramani-crown-blocks/FORMALIZATION.md) | Lean proves the sharp ratio in the stated range, classifies the optimal pairs and gives the exceptional ratio 64/37 at order eight with h = 5. The linear Turán result is a lower bound. | [#3810](https://github.com/1337isnot1337/solved-conjectures/pull/3810) | [Run 52450439315](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52450439315/job/162255174072) |
+| [A universal graph for surfaces](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/acyclic-genus-universal/FORMALIZATION.md) | Lean constructs a countable induced universal graph with at most 21 colours above the finite optimum. For countable inputs, every finite induced subgraph must satisfy the genus bound. | [#3811](https://github.com/1337isnot1337/solved-conjectures/pull/3811) | [Run 52452342694](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52452342694/job/162261394427) |
+| [Tree-treewidth of triangulated grids](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-treewidth-3d-grids/FORMALIZATION.md) | Lean proves both grid bounds. A separate construction gives unbounded tree-treewidth at maximum degree seven. The bound for the published family still assumes its quoted properties. | [#3812](https://github.com/1337isnot1337/solved-conjectures/pull/3812) | [Run 52453012111](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52453012111/job/162263625514) |
+| [The major index on skew tableaux](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bks-skew-normality/FORMALIZATION.md) | The Gaussian criterion requires eventually positive standard deviation. With a fixed positive number of cells outside a longest row or column and the size tending to infinity, the limit is a standardized sum of independent uniform variables. | [#3813](https://github.com/1337isnot1337/solved-conjectures/pull/3813) | [Run 52453905068](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52453905068/job/162266499067) |
+
 ## Graph eigenvalue multiplicity
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) formalized these results with Claude Opus 5.6.
@@ -1614,6 +1625,8 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 ## Ramani’s truncated-plane question for generalized crowns
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ramani-crown-blocks/PROOF.md) counts uncovered pairs and incidences with points of full degree. It recovers the deleted pencil at equality and checks the ten-line construction at order eight in both directions. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ramani-crown-blocks/REVIEW.md) gives the source, proof digest, independent readings and limits of the result. There is no computational dependency.
+
+The Lean module [`RamaniCrownBlocks.lean`](../lean/Conjectures/RamaniCrownBlocks.lean) proves the lower bound, the exact ratio in the stated range, the classification of the optimal pairs, the exception of order eight and the bound for the linear Turán number. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/ramani-crown-blocks/FORMALIZATION.md).
 
 ## Liu–Song–Yuan on triple expansions of edge-critical trees
 
@@ -5963,10 +5976,6 @@ The Lean module [`AbelianMinimumCovers.lean`](../lean/Conjectures/AbelianMinimum
 ## Yu’s question on generic initial ideals of submaximal minors
 
 The Lean module [`SubmaximalMinorsGin.lean`](../lean/Conjectures/SubmaximalMinorsGin.lean) proves the answer to Question 2, the explicit generic initial ideal and the strong Lefschetz property for submaximal minors. The list for all other sizes assumes Yu’s published results. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/submaximal-minors-gin/FORMALIZATION.md).
-
-## Ramani’s truncated-plane question for generalized crowns
-
-The Lean module [`RamaniCrownBlocks.lean`](../lean/Conjectures/RamaniCrownBlocks.lean) proves the lower bound, the exact ratio in the stated range, the classification of the optimal pairs, the exception of order eight and the bound for the linear Turán number. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/ramani-crown-blocks/FORMALIZATION.md).
 
 ## The separable derangement limit
 
