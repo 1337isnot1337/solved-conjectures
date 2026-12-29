@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Lean disproof of Klee and Nugent's conjecture on PS ear decompositions
+
+New Lean modules prove [the counterexamples in every dimension from five on](results/ps-ear-purity/FORMALIZATION.md), and that two added balls, dimension five and ten vertices are the least possible in the sense of the written result.
+
 ## 29 December 2026 — Partial Lean proof on packing constants of renormed Hilbert space
 
 New Lean modules prove [the theorem on products with a finite-dimensional space](results/hilbert-renorming-packing-constant/FORMALIZATION.md) without assumptions. The explicit norm on Hilbert space is covered under Levenshtein's published bound for sphere packings.
