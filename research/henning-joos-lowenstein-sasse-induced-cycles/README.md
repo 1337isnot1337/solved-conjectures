@@ -43,7 +43,7 @@ The [width-six argument](CUTWIDTH-SIX.md) proves the half-order bound for every 
 
 ## Strict bound for cutwidth at most five
 
-The [cutwidth saturation proof](CUTWIDTH.md) uses the uncapped grouped-port transfer [`check_cutwidth.cpp`](check_cutwidth.cpp) to show that every finite simple cubic graph $G$ of cutwidth at most $5$ with $r$ connected components satisfies $c_{\rm ind}(G)\ge |V(G)|/2+r$ (strictly exceeding half the order on every component). It also shows that every connected one-terminal graph $H$ admitting a cutwidth-$5$ ordering ending at its root satisfies $a(H)+m(H)\ge |V(H)|+1$, and that the 12-vertex tight cubic graph has exact cutwidth $6$.
+The [cutwidth saturation proof](CUTWIDTH.md) uses the uncapped grouped-port transfer [`check_cutwidth.cpp`](check_cutwidth.cpp) to show that every finite simple cubic graph $G$ of cutwidth at most $5$ with $r$ connected components satisfies $c_{\rm ind}(G)\ge |V(G)|/2+r$ (strictly exceeding half the order on every component). It also shows that every connected one-terminal graph $H$ admitting a cutwidth-$`5`$ ordering ending at its root satisfies $a(H)+m(H)\ge |V(H)|+1$, and that the 12-vertex tight cubic graph has exact cutwidth $6$.
 
 ## Exact test of the original extremal mechanism
 
