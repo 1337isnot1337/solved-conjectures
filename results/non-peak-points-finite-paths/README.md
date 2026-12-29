@@ -20,4 +20,6 @@ The first theorem can also be deduced from Smirnov’s decomposition of vector f
 
 ## Verification
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3786) with Claude Opus 5.6.
+
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-peak-points-finite-paths/PROOF.md) is complete and uses no computation. **Lean status:** full. Both theorems, Proposition 3 and Lemma 4 are [formalized in Lean](FORMALIZATION.md). The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-peak-points-finite-paths/REVIEW.md) describes the independent readings and the search for earlier answers. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3487).

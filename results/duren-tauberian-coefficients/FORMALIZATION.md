@@ -1,5 +1,7 @@
 # Lean formalization of the coefficient estimate and its sharpness
 
+The written proof is by Claude and Cinna Davis. [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3787) with Claude Opus 5.6.
+
 Both theorems of the [written proof](PROOF.md) are proved in Lean without extra hypotheses: `DurenTauberianCoefficients.theorem1` and `DurenTauberianCoefficients.theorem2`. The only axioms used are `propext`, `Classical.choice` and `Quot.sound`.
 
 ## Definitions
@@ -27,7 +29,7 @@ The implied constant may depend on $`f`$, $`\lambda`$ and $`\delta`$.
 ```math
 O\bigl(n^{-\min(\delta,1)/2}(\log n)^{-3}\bigr).
 ```
-`exponent_best_possible` deduces that for every $`\delta\gt0`$ one function in $`S`$ shows that no exponent above $`\min(\delta,1)/2`$ is possible. `isS_koebe` and `radialRate_koebe` show that the Koebe function satisfies the hypotheses of `theorem1` for $`\delta\le1`$ and $`\lambda=1`$.
+`exponent_best_possible` deduces that for every $`\delta\gt0`$ one function in $`S`$ shows that no exponent above $`\min(\delta,1)/2`$ is possible. For the Koebe function, `radialRate_koebe` proves the radial bound with $`\lambda=1`$ for every real $`\delta\le1`$. Together with `isS_koebe` this gives the hypotheses of `theorem1` for $`0\lt\delta\le1`$.
 
 **Lean excerpt**
 
@@ -50,7 +52,7 @@ The written proof cites three known facts. The Lean proof does not assume them.
 - **Bazilevich's theorem.** It is proved with a larger constant, $`\sum n|c_n|^2\le\log(1/\alpha)`$ in place of $`\tfrac12\log(1/\alpha)`$. The larger constant is enough for `theorem1`. The proof sums Milin's inequalities in the sense of Abel.
 - **First Lebedev–Milin inequality.** It is proved directly.
 
-De Branges' theorem and Milin's inequalities for all of $`S`$ come from the existing [Grinshpan development](../../lean/Conjectures/GrinshpanUnconditional.lean).
+The [Grinshpan development](../../lean/Conjectures/GrinshpanUnconditional.lean) proves Milin's inequalities for terminal maps of Löwner chains and approximates every function in $`S`$ coefficientwise by such maps. The module `Conjectures.DurenTauberianCoefficients.Milin` passes the inequalities to the limit, identifies the Taylor coefficients of $`\log(f(z)/z)`$ and derives de Branges' bound $`\lvert a_n\rvert\le n`$ from Robertson's inequality.
 
 ## Differences from the written proof
 
