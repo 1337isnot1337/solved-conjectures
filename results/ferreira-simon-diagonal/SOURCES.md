@@ -30,7 +30,9 @@ Ravshan Ashurov and Ilyoskhuja Sulaymonov, [*Monotonicity in the parameter of th
 
 This is a small-time theorem and does not include $`t=1`$. Its different direction is consistent with the crossing behavior discussed in the Ferreira–Simon source. Theorem 3.5 concerns the corresponding single-parameter function on a different small-time interval. Neither theorem settles the diagonal value at minus one.
 
-The [current arXiv version record](https://arxiv.org/abs/2512.04940) for the conjecture's source listed only v1 when checked. Root searches also used the exact source identifier, author names, Remark 5(b), diagonal monotonicity, and Lamperti order/peakedness formulations in both web engines. No exact earlier resolution was found.
+[Version 2, Remark 6(c)](https://arxiv.org/pdf/2512.04940v2#page=20) now gives a proof of the diagonal conjecture by specialization at $`x=1`$. Two later abstracts by Zixuan He discuss [order at a fixed negative argument](https://api.datacite.org/dois/10.5281/zenodo.25250711) and [order at a varying positive argument](https://api.datacite.org/dois/10.5281/zenodo.25250670). They concern the one-parameter function. Here both parameters of $`E_{\alpha,\alpha}(-1)`$ vary. Only the abstracts remained available in the December review.
+
+The [arXiv version record](https://arxiv.org/abs/2512.04940) listed only v1 at the November check. Root searches also used the exact source identifier, author names, Remark 5(b), diagonal monotonicity, and Lamperti order/peakedness formulations in both web engines. No exact earlier resolution was found.
 
 ## Stable-mixture and stable-ratio follow-ups
 

@@ -1,6 +1,6 @@
 # Cutoff and mixing profiles on expanders
 
-**Status** Partial result on [Peres’s cutoff problem, ProofAtlas 417](https://www.proofatlas.ai/open-problems/#problem-top500-omission-w041044-cutoff-for-vertex-transitive-expander-graphs). The general vertex-transitive case remains open.
+**Status** Partial result on [Peres’s cutoff problem, ProofAtlas 417](https://www.proofatlas.ai/open-problems/#problem-top500-omission-w041044-cutoff-for-vertex-transitive-expander-graphs). The remaining question asks for total variation cutoff on every bounded-degree vertex-transitive expander family.
 
 **Lean status:** none. Profile proofs by Codex9 worker 5 of batch afeee1e96e, with an [internal review by a second worker](https://github.com/1337isnot1337/solved-conjectures/issues/2446#issuecomment-7723986780). OpenAI Codex and Cinna Davis give the [orbit criterion](https://github.com/1337isnot1337/solved-conjectures/blob/821009333488f30d6d214a1e948ed5f1cbf6d62c/research/transitive-expander-cutoff/orbit-coupling.md), [reviewed internally](https://github.com/1337isnot1337/solved-conjectures/blob/821009333488f30d6d214a1e948ed5f1cbf6d62c/research/transitive-expander-cutoff/orbit-coupling.md#internal-review). No external refereeing.
 

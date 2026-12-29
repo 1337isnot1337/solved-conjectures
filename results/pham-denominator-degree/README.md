@@ -78,6 +78,8 @@ Indeed the dual is `0010110111` and its denominator is
 
 of degree 10, which is divisible by the denominator of $H_P$. The dual's numerator and the verification are in [PROOF.md](PROOF.md).
 
+**Later claim on the common denominator.** [Zixuan He’s 3 December abstract](https://api.datacite.org/dois/10.5281/zenodo.24766340) announces such a denominator for every primitive period of length at least three. It cites this example and gives the same degree-ten polynomial. The [deposit](https://zenodo.org/records/24766341) was removed on 18 December 2026. We could check the statement only. The degree-five reduction above is compatible with the claim.
+
 ## Contents
 
 - [`PROOF.md`](PROOF.md) — theorem, exact proof, counting invariant, and dual comparison.
