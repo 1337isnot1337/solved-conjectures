@@ -10,6 +10,8 @@ for two classes of diagrams described below. The inequalities imply that the coe
 
 [Werner Alois Stanggassinger’s paper](https://zenodo.org/records/25679032/files/paper.pdf#page=1) gives the trapezoidal shape for all alternating closed three-braids. Our two cases below use conditions on the checkerboard graph and prove the stronger coefficient inequalities within those cases. The diagram hypotheses matter when comparing the results.
 
+**Prior finite computations.** [Stanggassinger’s version 6](https://zenodo.org/records/25523552/files/note.pdf#page=1) reports both the strict rise and fall around the plateau and log-concavity for prime alternating knots through 22 crossings. The paper describes exact coefficient calculations. Our two diagram criteria apply to links as well as knots and have no crossing cutoff. We have not repeated the enumeration.
+
 [Suman Saurabh, June 2026](https://arxiv.org/pdf/2606.15256#page=1) proves trapezoidality for all four-strand Turk’s head knots and links $`\mathrm{Th}(4,q)`$ with $`q\ge1`$. Our criteria use the checkerboard graph and give the stronger coefficient inequality of log-concavity when they apply. We have not identified the entire four-strand family with either diagram class.
 
 ## Where the result applies

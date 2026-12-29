@@ -9,6 +9,8 @@ most $r$.
 
 **Earlier fixed cases.** Robert Sneiderman’s July preprints address [five colors on 26 vertices](https://zenodo.org/records/21480766/files/erdos-617-r5.pdf#page=1) and [six colors on 37 vertices](https://zenodo.org/records/21480798/files/erdos-617-r6%20%282%29.pdf#page=1). The [record of the individual cases](https://erdosproblems.ai/wiki/problems/extremal_graph_theory/E0617) also identifies fixed-case formalizations by Kara and Winter’s agents. These do not cover arbitrary $`r`$.
 
+**Seven to eleven colors.** [Sneiderman’s seven- and eight-color manuscript](https://zenodo.org/records/21480824/files/erdos-617-r7-r8.pdf#page=1) treats 50 and 65 vertices. On [pp. 5–6](https://zenodo.org/records/21480824/files/erdos-617-r7-r8.pdf#page=5) the equality argument passes from a total size of $`ar`$ to size $r$ for each old part. The [record of Nick Winter’s review](https://erdosproblems.ai/wiki/problems/extremal_graph_theory/E0617/claims/2026_07_20_sneiderman_r7_r8) supplies the missing step. A part larger than $r$ would give a forbidden clique of size $`r+1`$. With that possibility excluded, the total forces equality in all $a$ parts. The review also limits a later bound to one degree case and flags the [same inference at nine colors](https://erdosproblems.ai/wiki/problems/extremal_graph_theory/E0617/claims/2026_07_21_sneiderman_r9). [Adam Lee Terpstra’s AI-assisted release](https://github.com/terpstra-research/erdos-617-r10-r11/blob/b0810a0ac878b0fd52c954125db4e98be919081d/README.md#L1-L19) reports the ten- and eleven-color cases on 101 and 122 vertices. We have not rerun these computations.
+
 **Earlier fixed case.** [Qiankai Tong’s 1 November manuscript](https://zenodo.org/records/23856032/files/main.pdf#page=1) proves the twelve-color case on 145 vertices. It explicitly describes its internal checks and lack of human peer review. This predates the general argument above.
 
 ## Literature checked in November 2026
@@ -20,10 +22,7 @@ most $r$.
   problem and the related threshold where the tested subset size is the
   ceiling of the number of vertices divided by $r$.
 - [Xia and Szeider](https://arxiv.org/abs/2610.24484) give a proof of the
-  five-color case using certified computations. The [Erdős Problems wiki](https://erdosproblems.ai/wiki/problems/extremal_graph_theory/E0617)
-  indexes other fixed-case claims and reviews, including a reported gap in
-  the seven-through-nine-color manuscripts it reviewed. These claims do
-  not cover the general statement.
+  five-color case using certified computations. The fixed cases and their reviews are listed above.
 - [The Erdős Problems wiki research record, §4](https://erdosproblems.ai/wiki/research/erdos_617/independent/small_independence_and_packing_obstructions)
   already excludes $r$ disjoint monochromatic $r$-cliques of a single
   color. This excludes any extension of the affine-plane construction

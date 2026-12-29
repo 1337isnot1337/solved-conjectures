@@ -39,6 +39,8 @@ The examples test identities and normalizations. All universal inequalities are 
 
 ## Earlier work and bounded priority search
 
+[Scott Schubr, edition 8](https://zenodo.org/records/25639096/files/unique_minimizers_prescribed_marginals_gurvits_leake_ed8.pdf#page=1) gives explicit neighborhoods and stability estimates in each degree for prescribed marginals, including the exact radius in degree three. Here all traces are one and the stability constant must work simultaneously in every dimension.
+
 The original bound and equality case are due to [Gurvits](https://arxiv.org/abs/math/0406420), who also established the [real stable coefficient inequality](https://arxiv.org/abs/0711.3496). These are basic inputs to the subject. We compared the stronger assertion with the following works.
 
 * [Sra, Proposition 5.2](https://suvrit.github.io/papers/gurvits-lower/) gives a remainder proportional to $`\eta^{n-2}V`$, with $`\eta`$ controlled by a lower eigenvalue bound. It can vanish on singular tuples.

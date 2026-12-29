@@ -16,6 +16,8 @@ Let $`n\ge2`$. For a real symmetric $`n`$-by-$`n`$ matrix $`A`$, its spread is $
 
 An attaining matrix is all ones except for a principal $`k`$-by-$`k`$ block of $`a`$'s. This gives the value and one extremizer. No classification of all maximizers is claimed.
 
+**Earlier boundary case.** At $`a=0`$ and $`3\mid n`$, the formula gives $`2n/\sqrt3`$. [Lu and Urschel, Theorem 2](https://arxiv.org/pdf/2508.05760v2#page=2) obtain this sharp value even for nonsymmetric nonnegative matrices with entries at most one, using the diameter of the spectrum. Their equality case has the same principal zero block of size $`n/3`$. The symmetric bound is already in [Breen, Riasanovsky, Tait and Urschel, as quoted in Theorem 1](https://arxiv.org/pdf/2508.05760v2#page=1). For other orders this continuous upper bound alone does not give the exact rounded value.
+
 For an original interval $`[l,h]`$, choose $`c=h`$ if $`|h|\ge|l|`$, and $`c=l`$ otherwise. Division by $`c`$ takes the interval to the stated normalization and scales spreads by $`1/|c|`$. Undo the scaling for the original extremizer. In the normalized problem $`0<k<n`$. The quotient on normalized block indicators has trace $`n-(1-a)k`$ and determinant $`-(1-a)k(n-k)`$. All remaining eigenvalues vanish. This gives the claimed spread and rank, with the integer choice following by completing the square.
 
 ## Proof by range
