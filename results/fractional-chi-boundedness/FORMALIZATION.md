@@ -1,5 +1,7 @@
 # Lean formalization: a small fractional chromatic number does not make a χ-bounded class polynomially χ-bounded
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3779) with Claude Opus 5.6.
+
 Theorem 1, Corollaries 2 and 3 and the claims of the remark "All χ-bounding functions" of the written proof are proved in Lean without assumptions. So are the negative answers to both questions of Nguyen. The proof in Lean uses other graphs than the written proof and needs no topology.
 
 Sources: [main file](../../lean/Conjectures/FractionalChiBoundedness.lean), [definitions](../../lean/Conjectures/FractionalChiBoundedness/Basic.lean), [graded orders and their graphs](../../lean/Conjectures/FractionalChiBoundedness/Graded.lean), [shift graphs with levels](../../lean/Conjectures/FractionalChiBoundedness/Shift.lean), [primes](../../lean/Conjectures/FractionalChiBoundedness/Primes.lean).

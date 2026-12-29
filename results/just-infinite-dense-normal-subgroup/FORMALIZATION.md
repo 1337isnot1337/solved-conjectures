@@ -1,5 +1,7 @@
 # Lean formalization of the just infinite group with a proper dense normal subgroup
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3780) with Claude Opus 5.6.
+
 The target is Problem 3.2 of the [problem list of Caprace and Monod](https://arxiv.org/pdf/1801.05187#page=2) and the theorem in the [written proof](PROOF.md). The Lean proof covers the whole theorem. It assumes no published theorem.
 
 ## Main theorem

@@ -1,5 +1,7 @@
 # Lean formalization
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3782) with Claude Opus 5.6.
+
 All three theorems of the [written proof](PROOF.md) are proved in Lean, and so are its Lemmas 1, 2 and 3 and the answers to Cameron's question. The proofs assume no published theorem. Only the wider statement in the remark after Theorem 3 keeps the theorem of Konvisser and Jonah as a hypothesis.
 
 - [Main module](../../lean/Conjectures/AbelianMinimumCovers.lean)

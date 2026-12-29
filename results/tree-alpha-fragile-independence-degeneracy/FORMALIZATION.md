@@ -1,5 +1,7 @@
 # Lean formalization: fractionally tree-α-fragile graph classes
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3776) with Claude Opus 5.6.
+
 The [Lean module](../../lean/Conjectures/TreeAlphaFragileIndependenceDegeneracy.lean) proves the theorem, the corollary, Proposition 3 and Corollary 4 of the [written proof](PROOF.md). No published theorem is assumed. All names below are in the namespace `TreeAlphaFragileIndependenceDegeneracy`.
 
 ## Tree-independence number and degeneracy

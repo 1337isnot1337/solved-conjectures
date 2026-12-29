@@ -5957,7 +5957,7 @@ The Lean module [`KrooNonsymmetricBodies.lean`](https://github.com/1337isnot1337
 
 ## Banakh–Protasov on thin partitions for permutation groups
 
-The Lean module [`ThinPartitionsOnOmega.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/ThinPartitionsOnOmega.lean) proves that Martin’s axiom excludes the group in Problem 6.7 of Banakh and Protasov, and that the continuum hypothesis gives one. The consistency of these hypotheses is not formalized. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/thin-partitions-on-omega/FORMALIZATION.md).
+The Lean module [`ThinPartitionsOnOmega.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/ThinPartitionsOnOmega.lean) proves that under Martin’s axiom and 𝔠 > ℵ₁, no group as in Problem 6.7 of Banakh and Protasov exists. Under the continuum hypothesis, such a group exists. The consistency of these hypotheses is not formalized. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/thin-partitions-on-omega/FORMALIZATION.md).
 
 ## Aljohani–Bamberg–Cameron on forbidden single-point intersections
 
