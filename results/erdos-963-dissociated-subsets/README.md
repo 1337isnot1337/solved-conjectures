@@ -8,9 +8,9 @@ In particular the floor bound proposed by Erdős holds for all sufficiently larg
 
 Every set of $n\ge1$ distinct real numbers contains at least $`\lfloor\log_2 n\rfloor-6`$ elements whose subset sums are all different. This estimate holds uniformly in the set size.
 
-**One finite range.** [Zixuan He’s abstract](https://api.datacite.org/dois/10.5281/zenodo.24797573) of 3 December 2026 announces a six-element dissociated subset in any set of 64 distinct reals. The claim implies the floor bound for $`64\le n\le127`$. The [source comparison](REVIEW.md#earlier-work) explains the limit of this evidence.
+**One finite range.** [Zixuan He’s Theorem 1](https://worldresearchstate.com/research/papers/WRS-P002239/v/1/paper.pdf#page=2) gives a six-element dissociated subset in any set of 64 distinct reals. This implies the proposed floor bound for $`64\le n\le127`$. See the [comparison](REVIEW.md#earlier-work).
 
-**External Lean proof.** [Chris Ozols](https://github.com/cozuya/erdos-963-dissociated/tree/008501885acae25b3cad14a35a13ad80fba2820b) proves the divergence above, improves the uniform deficit from six to three and gives an explicit threshold for the floor bound. The [registered theorem](https://palomar-registry.org/entry?id=PALOMAR-2026-12-15-000061&version=1) also bounds the second-order term. The energy estimate below is separate.
+**External Lean proof.** [Chris Ozols’s Lean proof](https://github.com/cozuya/erdos-963-dissociated/tree/008501885acae25b3cad14a35a13ad80fba2820b), already in the [12 December release](https://doi.org/10.5281/zenodo.25137984), proves the divergence above, improves the uniform deficit from six to three and gives an explicit threshold for the floor bound. The [registered theorem](https://palomar-registry.org/entry?id=PALOMAR-2026-12-15-000061&version=1) also bounds the second-order term. The energy estimate below is separate.
 
 The [uniform proof](PROOF.md) rounds three independent real multiples of each number. A random congruence groups the numbers by powers of two. Choosing a representative with small rounding errors from each group keeps every possible relation intact, and the distinct powers of two then rule out any relation. The resulting error in the size bound is independent of $n$.
 

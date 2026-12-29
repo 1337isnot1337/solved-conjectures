@@ -78,7 +78,7 @@ Indeed the dual is `0010110111` and its denominator is
 
 of degree 10, which is divisible by the denominator of $H_P$. The dual's numerator and the verification are in [PROOF.md](PROOF.md).
 
-**Later claim on the common denominator.** [Zixuan He’s 3 December abstract](https://api.datacite.org/dois/10.5281/zenodo.24766340) announces such a denominator for every primitive period of length at least three. It cites this example and gives the same degree-ten polynomial. The [deposit](https://zenodo.org/records/24766341) was removed on 18 December 2026. We could check the statement only. The degree-five reduction above is compatible with the claim.
+**Later result on the common denominator.** [Zixuan He’s Theorem 3.1](https://worldresearchstate.com/research/papers/WRS-P001614/v/1/paper.pdf#page=4) gives a common denominator of degree $`p`$ for every primitive period $`p\ge3`$. [Section 4](https://worldresearchstate.com/research/papers/WRS-P001614/v/1/paper.pdf#page=8) cites this example and gives the same degree-ten polynomial. Reduction to degree five for one of the two series is compatible with that theorem. The full paper survives alongside the [3 December registration](https://api.datacite.org/dois/10.5281/zenodo.24766340) despite [removal of the Zenodo deposit](https://zenodo.org/records/24766341).
 
 ## Contents
 
