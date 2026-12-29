@@ -33,6 +33,8 @@ Mark Kim’s Theorem 1.1 gives the earlier bounds $`1.78853\ldots-o(1)`$ and $`3
 
 **Unrestricted profiles.** [C. M. Hong, Theorem on page 1](https://hexagonmath.org/pdf/2612.10732v1#page=1) studies the case $`k=2`$. Hong reports $`2-o(1)\le D_2(n)\le3+O(1/\log n)`$ and a lower limit above $`2.41598`$ on powers of four. Since $`F_k(n)\le F_2(n)`$, the improved upper error also applies to every fixed $`k\ge3`$. That inclusion cannot transfer the lower bound. Our [26 December paper](https://github.com/1337isnot1337/solved-conjectures/blob/c7015876efb167b75d7bd0f3064262703b4f79a6/research/erdos-block-profile-minimum/SECOND.md) gives the lower limit above $`2.407`$ for each fixed minimum.
 
+**Individual profiles.** For [part (i) of Erdős 732](https://www.erdosproblems.com/732), Yi Yu’s [first criterion](https://zenodo.org/records/24733668/files/ext_erdosproblems_732_i_sc.pdf#page=1) and [extension](https://zenodo.org/records/24766621/files/ext_erdosproblems_732_i_sc_ext1.pdf#page=2) decide realizability for specified classes of lists. After packing the prescribed blocks of size at least three, one completes each uncovered pair with a block of size two. Here we count profiles and forbid all such small blocks.
+
 The paper also estimates the log count by maximizing an entropy over individual designs. Along any sequence of orders tending to infinity, $`D_2\to3`$ if and only if $`D_k\to3`$ for every fixed $`k\ge2`$. Whether any sequence reaches 3 and whether the second term converges remain open here.
 
 OpenAI Codex and Cinna Davis · 26 December 2026

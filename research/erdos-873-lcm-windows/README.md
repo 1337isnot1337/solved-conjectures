@@ -4,6 +4,8 @@
 
 For #886, [Max Guillabert’s Lean proof](https://github.com/max-otc/crx-erdos-886/blob/31d5dd97c997752523aa71c154dc4436db5a9fa8/Solution.lean) and [Liu’s Lean proof](https://github.com/peilinliu66-dev/jsp-000737-lean/blob/b737e3820186c7736f4c946ef852803f8b8f3557/JSP737.lean#L37-L47) give the eventual uniform bound for each positive exponent gap. [Artyom Radomskii, Theorem 1.2 and Corollary 1.3](https://arxiv.org/pdf/2612.26799#page=4) treats a variable starting point and specializes it to $`\sqrt n`$. This source comparison did not rebuild the formalizations.
 
+**Averaged counts for #886.** For the interval in Ruzsa’s question, Yi Yu counts integers in $`[X,2X)`$ with [at least three divisors in the interval](https://zenodo.org/records/24739037/files/ext_erdosproblems_886_erdos_886_sc.pdf#page=1) and [at least four](https://zenodo.org/records/24804940/files/ext_erdosproblems_886_erdos_886_sc_ext2.pdf#page=1). The two counts have order $`X^{1-3\epsilon+o(1)}`$ for $`0<\epsilon<1/4`$ and $`0<\epsilon<1/6`$, respectively. The equivalence below concerns a bound for every integer.
+
 ## Statements and sources
 
 - **Erdős–Szemerédi, [Erdős #873](https://www.erdosproblems.com/873).** Given a strictly increasing sequence $A$ of positive integers and $\epsilon>0$, does there exist $k$ such that the number $F(A,X,k)$ of consecutive length-$`k`$ windows of LCM less than $X$ is less than $X^\epsilon$ for every $X>0$? See [Erdős, *Some of my forgotten problems in number theory*, pp. 48–49](https://hrj.episciences.org/125/pdf).

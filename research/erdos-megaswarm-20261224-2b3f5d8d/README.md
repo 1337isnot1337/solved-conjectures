@@ -36,6 +36,8 @@ All problems below were verified genuinely open as of `2026-12-25T00:16Z` (with 
 | [Erdős #719](https://www.erdosproblems.com/719) | Halted mid-attack | Verified open with Dec 18–21 frontier ($r \ge 262143$ closed; $r = 3$ closed through $n \le 26$; $\tau \le 3\nu$ closed through $\nu \le 29$) | [audits/prior-art-erdos-719.md](audits/prior-art-erdos-719.md) |
 | [Erdős #1082(i)](https://www.erdosproblems.com/1082) | Halted mid-attack | Part (i) verified open (part (ii) already settled by Harborth $H_8$; Dec 2026 repos prove $n \le 23$ and $D \ge 31(n-1)/90$) | Logged in [claims.json](claims.json) |
 
+**Additional case of [#1082(i)](https://www.erdosproblems.com/1082).** Yi Yu’s [first bound](https://zenodo.org/records/24730420/files/ext_erdosproblems_1082_i_sc_ext1.pdf#page=1) and [extended bound, Theorem 1](https://zenodo.org/records/24730456/files/ext_erdosproblems_1082_i_sc_ext2.pdf#page=1) treat sets with many points on a circle. In the second note, $`\lfloor n/2\rfloor`$ distinct distances follow if one circle contains $`m>3n/4`$ or $`m\ge K n^{7/8}`$ points for an absolute $`K`$. Collinear triples are allowed.
+
 ## Preserved Catalogue & Screening Files
 
 - [audits/shortlist.md](audits/shortlist.md) — 58 sibling-disjoint Tier-A open Erdős targets bucketed by attack domain (128 Tier-A clean untouched targets total in local catalogue).
