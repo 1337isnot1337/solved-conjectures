@@ -36,6 +36,15 @@ The [same paper's Problem 5](../johnson-nearly-sidon-blocks/README.md) concerns 
 
 **Other families.** Adam Henriksson’s two 3 November drafts warn of possible errors. One reports [logarithmic lower bounds](https://zenodo.org/records/23902595/files/153-quantitative-v1.pdf#page=1) even for positive-density subsets of near-extremal parents. The other reports [mean square](https://zenodo.org/records/23902672/files/turan-sidon-gaps-v1.pdf#page=1) of order $`\sqrt p`$ for the classical Erdős–Turán set of size $p$. See also [Yu’s estimates near maximal density](https://doi.org/10.5281/zenodo.24701351) and the [comparison with Liu, Kapoor and Johnson](transfer-review.md). Our construction controls the whole gap tail for one family of each large size. The question asks for divergence for **every** family.
 
+**Comparison with later bounds.** [Shlok Bendkule’s 11 December preprint, Theorems 3.5 and 3.6](https://aixiv.online/pdf/2612.03871#page=8) reports a lower limit of at least $`78553515076/2804263935>28`$ and an explicit estimate near diameter $`n^2`$. In the notation of the profile argument, for $`n\ge100`$ the latter reads
+
+```math
+Q(A)\ge8\log\frac{1}{(\kappa-1)_++6n^{-1/2}}-45,
+\qquad \kappa=\frac{\operatorname{diam}(A)}{n^2}.
+```
+
+The leading logarithmic coefficient $`8`$ agrees with the one in the [November profile note](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-153-sidon-gaps/PROFILES.md#a-leading-logarithmic-coefficient-near-the-minimal-diameter). We have not replayed Bendkule’s numerical certificate.
+
 **Unrestricted lower bound.** The [Erdős Frontier Atlas draft](https://github.com/techno-optimist/erdos-frontier-atlas/blob/362293db4abfcb2fae1de5ec56234acab7062928/experiments/codex-153-sidon-20261214/README.md) uses the same normalization, including doubles. Its [three-shift argument](https://github.com/techno-optimist/erdos-frontier-atlas/blob/362293db4abfcb2fae1de5ec56234acab7062928/experiments/codex-153-sidon-20261214/triangle.md) reports $`Q(A)\ge 30.062-160n^{-1/4}`$ for every integer Sidon set of size $`n\ge2`$. This tends to a constant. Our divergence results need extra hypotheses.
 
 ## Verification and credit
