@@ -32,4 +32,4 @@ This answers [Amir Algom's Problem 4.1](https://arxiv.org/pdf/2504.18192v1#page=
 
 OpenAI Codex developed the arguments and wrote the proof. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/effective-self-similar-normality/REVIEW.md) identifies the versions checked and the scope of the independent AI readings. There is no external referee report.
 
-**Lean status:** full. All numbered statements and the example are [formalized in Lean](FORMALIZATION.md) without assumptions.
+**Lean status:** full. The [Lean formalization](FORMALIZATION.md) covers all numbered statements and the example. It proves the almost sure rate for incommensurable bases and gives power savings under the stronger arithmetic condition.
