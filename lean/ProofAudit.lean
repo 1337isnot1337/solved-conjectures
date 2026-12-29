@@ -19888,7 +19888,28 @@ run_cmd do
     `PisotRajchmanNormality.isPisot_natCast,
     `PisotRajchmanNormality.parry_natCast,
     `PisotRajchmanNormality.sqrt_two_counterexample,
-    `PisotRajchmanNormality.IsSelfSimilar.exists_liminf]
+    `PisotRajchmanNormality.IsSelfSimilar.exists_liminf,
+    `ChenDiameterConjecture.IsLocalGraph.diam_le_linear,
+    `ChenDiameterConjecture.IsLocalGraph.diam_le_linear_of_exists,
+    `ChenDiameterConjecture.IsLocalGraph.diam_le_log,
+    `ChenDiameterConjecture.IsLocalGraph.diam_le_log_large,
+    `ChenDiameterConjecture.IsLocalGraph.diam_le_elementary,
+    `ChenDiameterConjecture.IsLocalGraph.diam_le_two,
+    `ChenDiameterConjecture.IsLocalGraph.variance_estimate,
+    `ChenDiameterConjecture.IsLocalGraph.regular_or_two_degrees,
+    `ChenDiameterConjecture.IsLocalGraph.le_of_dist_eq,
+    `ChenDiameterConjecture.cycle_isLocalGraph,
+    `ChenDiameterConjecture.cycle_diam,
+    `ChenDiameterConjecture.no_linear_bound_without_le,
+    `ChenDiameterConjecture.exists_linear_constant,
+    `ChenDiameterConjecture.IsLocalGraph.diam_le_of_rpow_le,
+    `ChenDiameterConjecture.even_cycle_isLocalGraph,
+    `ChenDiameterConjecture.even_cycle_diam,
+    `ChenDiameterConjecture.Core.transport,
+    `ChenDiameterConjecture.Core.transport_sum,
+    `ChenDiameterConjecture.Core.sum_sq_coeff_le,
+    `ChenDiameterConjecture.Core.localSD_ballAvg,
+    `ChenDiameterConjecture.Core.localSD_sphAvg]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

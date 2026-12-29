@@ -11595,6 +11595,18 @@ modules=(
   Conjectures.PisotRajchmanNormality.Slab
   Conjectures.PisotRajchmanNormality.Wiener
   Conjectures.PisotRajchmanNormality
+  Conjectures.ChenDiameterConjecture.Basic
+  Conjectures.ChenDiameterConjecture.Branches
+  Conjectures.ChenDiameterConjecture.Commute
+  Conjectures.ChenDiameterConjecture.Degrees
+  Conjectures.ChenDiameterConjecture.Diameter
+  Conjectures.ChenDiameterConjecture.EmptyLayer
+  Conjectures.ChenDiameterConjecture.Iteration
+  Conjectures.ChenDiameterConjecture.ScaleTwo
+  Conjectures.ChenDiameterConjecture.Transport
+  Conjectures.ChenDiameterConjecture.TwoDegrees
+  Conjectures.ChenDiameterConjecture.Variance
+  Conjectures.ChenDiameterConjecture
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

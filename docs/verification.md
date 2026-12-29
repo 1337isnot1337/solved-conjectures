@@ -4007,6 +4007,8 @@ The same command checks ranks 22–24 of the [length-372 witness](../results/mcn
 
 Run `python3 results/chen-diameter-conjecture/check.py` from the repository root. It checks the ball comparison on every directed edge in 14 examples and the variance identities in the regular examples at scales at least three. The [proof](../results/chen-diameter-conjecture/PROOF.md) is analytic. See the [source and scope audit](../results/chen-diameter-conjecture/REVIEW.md) for the empty-layer convention and the limits of the tests.
 
+The Lean module [`ChenDiameterConjecture.lean`](../lean/Conjectures/ChenDiameterConjecture.lean) proves the linear bound for $`s\ge2`$, $`2\le c\le k`$ and $`a\le c`$. It proves the logarithmic bound when both $`s`$ and $`c`$ are at least three. Odd cycles show why an unrestricted label on an empty layer cannot give the linear bound. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/chen-diameter-conjecture/FORMALIZATION.md).
+
 ## Xu–Zhou’s diameter–Laplacian conjecture
 
 The [original bound receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/xu-zhou-laplacian-diameter/verification/receipt.json) and [combined sharpness receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/xu-zhou-laplacian-diameter/verification/sharpness/receipt.json) record strict compilation, the all-owned axiom audit, and stock-kernel replay for the full literal Laplacian and diameter argument and the family attaining the bound for every `c ≥ 0`. [Statement scope](../results/xu-zhou-laplacian-diameter/FORMALIZATION.md).
