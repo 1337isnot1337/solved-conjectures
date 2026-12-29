@@ -172,4 +172,5 @@ These results have a Lean proof of part of the stated claim, or a proof that ass
 | Bugeaud’s digit frequencies and the dimension of badly approximable sets | Partial | [Scope](../results/bugeaud-digit-frequencies/FORMALIZATION.md) |
 | De Bernardi and coauthors on packing constants of renormed Hilbert space | Partial | [Scope](../results/hilbert-renorming-packing-constant/FORMALIZATION.md) |
 | Liu–Norin–Wood on tree-decompositions of 3-dimensional grids | Partial | [Scope](../results/tree-treewidth-3d-grids/FORMALIZATION.md) |
+| Banerjee–Bringmann–Keith’s conjecture on nonnegative numerators | Partial | [Scope](../results/bbk-nonnegative-numerators/FORMALIZATION.md) |
 | Lyons–Peres–Schramm on one-ended trees in the wired minimal spanning forest | Partial | [Scope](../results/wired-minimal-spanning-forest-ends/FORMALIZATION.md) |

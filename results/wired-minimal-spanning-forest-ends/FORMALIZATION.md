@@ -1,5 +1,7 @@
 # Lean formalization: one end in the wired minimal spanning forest
 
+[Farzan Ahmed Hossain](https://github.com/1337isnot1337/solved-conjectures/pull/3824) contributed the Lean formalization with Claude Opus 5.6. The written proof is by Claude and Cinna Davis.
+
 **Status: partial.** Theorem 2 of the [proof](PROOF.md), with Lemmas 1 and 2 and the general condition of Remark 2, is proved in Lean without further hypotheses. Theorem 1 is proved from two published percolation theorems, which are explicit hypotheses.
 
 The main module is [WiredMinimalSpanningForestEnds.lean](../../lean/Conjectures/WiredMinimalSpanningForestEnds.lean). It imports the modules named below. All names are in the namespace `WiredMinimalSpanningForestEnds`. The proofs use only the axioms `propext`, `Classical.choice` and `Quot.sound`.

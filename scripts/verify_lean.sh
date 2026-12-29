@@ -11658,6 +11658,48 @@ modules=(
   Conjectures.PathwidthFourBlowups.Subdivision
   Conjectures.PathwidthFourBlowups.Sweep
   Conjectures.PathwidthFourBlowups
+  Conjectures.FreeProPPerfectAutomorphisms.Abelianization
+  Conjectures.FreeProPPerfectAutomorphisms.Adapted
+  Conjectures.FreeProPPerfectAutomorphisms.Automorphism
+  Conjectures.FreeProPPerfectAutomorphisms.Basic
+  Conjectures.FreeProPPerfectAutomorphisms.Commensurator
+  Conjectures.FreeProPPerfectAutomorphisms.Cover
+  Conjectures.FreeProPPerfectAutomorphisms.Existence
+  Conjectures.FreeProPPerfectAutomorphisms.Extension
+  Conjectures.FreeProPPerfectAutomorphisms.Family
+  Conjectures.FreeProPPerfectAutomorphisms.Frattini
+  Conjectures.FreeProPPerfectAutomorphisms.Hom
+  Conjectures.FreeProPPerfectAutomorphisms.IndexDet
+  Conjectures.FreeProPPerfectAutomorphisms.Kernel
+  Conjectures.FreeProPPerfectAutomorphisms.LinAlg
+  Conjectures.FreeProPPerfectAutomorphisms.ModP
+  Conjectures.FreeProPPerfectAutomorphisms.Padic
+  Conjectures.FreeProPPerfectAutomorphisms.Quotient
+  Conjectures.FreeProPPerfectAutomorphisms.Schreier
+  Conjectures.FreeProPPerfectAutomorphisms.Volume
+  Conjectures.FreeProPPerfectAutomorphisms
+  Conjectures.BbkNonnegativeNumerators.Basic
+  Conjectures.BbkNonnegativeNumerators.Certs13to15
+  Conjectures.BbkNonnegativeNumerators.Certs5to12
+  Conjectures.BbkNonnegativeNumerators.Checker
+  Conjectures.BbkNonnegativeNumerators.Criterion
+  Conjectures.BbkNonnegativeNumerators.DepthChain
+  Conjectures.BbkNonnegativeNumerators.Filtration
+  Conjectures.BbkNonnegativeNumerators.Generic
+  Conjectures.BbkNonnegativeNumerators.Graded
+  Conjectures.BbkNonnegativeNumerators.LargeA
+  Conjectures.BbkNonnegativeNumerators.LargeB
+  Conjectures.BbkNonnegativeNumerators.Packed
+  Conjectures.BbkNonnegativeNumerators.Pairs
+  Conjectures.BbkNonnegativeNumerators.PartialFractions
+  Conjectures.BbkNonnegativeNumerators.Reciprocity
+  Conjectures.BbkNonnegativeNumerators.Residues
+  Conjectures.BbkNonnegativeNumerators.Rounding
+  Conjectures.BbkNonnegativeNumerators.Semigroup
+  Conjectures.BbkNonnegativeNumerators.SmallA
+  Conjectures.BbkNonnegativeNumerators.Sumset
+  Conjectures.BbkNonnegativeNumerators.Unmixed
+  Conjectures.BbkNonnegativeNumerators
   Conjectures.WiredMinimalSpanningForestEnds.Amenability
   Conjectures.WiredMinimalSpanningForestEnds.Basic
   Conjectures.WiredMinimalSpanningForestEnds.Behind
