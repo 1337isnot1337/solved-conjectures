@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Lean proof of a universal graph for each Euler genus
+
+New Lean modules prove [that one countable graph contains every finite or countable graph of Euler genus at most g and has a small acyclic chromatic number](results/acyclic-genus-universal/FORMALIZATION.md). The upper bound of Alon, Mohar and Sanders is proved as well, with an explicit constant.
+
 ## 29 December 2026 — Lean proof of the bounds for zero-sum triples on the sphere
 
 New Lean modules prove [the asymptotic bound and the nine fixed bounds](results/bukh-zero-sum-sphere/FORMALIZATION.md) for the area of a set on the sphere without three points of sum zero. Bukh's question about one half stays open.

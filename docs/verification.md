@@ -220,6 +220,8 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/acyclic-genus-universal/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/acyclic-genus-universal/REVIEW.md) gives the reviewed versions, the points checked and the limits of the search for earlier work.
 
+The Lean module [`AcyclicGenusUniversal.lean`](../lean/Conjectures/AcyclicGenusUniversal.lean) proves the theorem, its four lemmas and the upper bound for the largest acyclic chromatic number at a given Euler genus. For a countable graph, Lean tests the genus bound on every finite induced subgraph. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/acyclic-genus-universal/FORMALIZATION.md).
+
 ## Dvořák–Wood on blowups for touching graphs of balls
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ball-touching-graph-blowups/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ball-touching-graph-blowups/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
