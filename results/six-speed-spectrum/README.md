@@ -8,6 +8,8 @@
 
 The values below 1/6 are exactly (P−1)/(6P) for P ≥ 7 congruent to ±1 modulo 6. Cordella’s nine sporadic sextuples exhaust the exceptions to the three known families.
 
+**Related classification.** [Yi, Gill, Kim and Bu, Theorem 14.11](https://arxiv.org/pdf/2610.40694v2#page=71) also classify the primitive six-speed sets with loneliness below $`1/6`$. Their six-speed result appears in [version 2, 1 December](https://arxiv.org/abs/2610.40694v2). The [28 October version](https://arxiv.org/abs/2610.40694v1) treated four speeds and supplied tools used here. This project [recorded the six-speed proof](https://github.com/1337isnot1337/solved-conjectures/blob/05665892dd0da6a84c86e181fe4da18a5a01a741/six-speed-spectrum/PROOF.md) on 19 November UTC.
+
 ## Proof and sources
 
 Read [the proof](PROOF.md) for the original problem, assumptions, argument, and cited sources.

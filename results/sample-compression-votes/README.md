@@ -2,6 +2,8 @@
 
 **Partial result on [ProofAtlas 218](https://www.proofatlas.ai/open-problems/#problem-sample-compression-conjecture-linear-size-in-vc-dimension).** The linear sample compression conjecture remains open. Written proof with an author audit and an internal review by a second AI worker.
 
+**Stable compression.** [Hanneke and Shaeiri](https://arxiv.org/pdf/2612.23478v1#page=1) construct classes of VC dimension $d$ requiring $`\Omega(d^2)`$ retained examples under stability. Those same classes have ordinary compression schemes of size $`O(d)`$. The stability restriction is essential to that counterexample.
+
 **Lean status:** partial. [`SampleCompressionVotes.lean`](../../lean/Conjectures/SampleCompressionVotes.lean) proves the intersection inequality, the sharp fractional Helly order and both voter lower bounds unconditionally, using only the standard axioms. The voting upper bounds take the published Haussler–Welzl ε-net theorem as an explicit hypothesis. See the [formalization scope](FORMALIZATION.md).
 
 Choose a few sample inputs as probes. For each possible labeling of those inputs, take the first classifier realizing it in a fixed order. How many of these classifiers must vote to recover the whole sample?

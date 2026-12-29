@@ -30,6 +30,8 @@ The [earlier result R401 by Adrián Vázquez Velasco](https://github.com/1337isn
 
 Only one earlier entry is fixed. Prescribing all the other entries gives a different problem, [Zanello’s Gorenstein Interval Conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-gorenstein-interval/README.md), whose answer can be negative. The [source and review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gorenstein-hilbert-minima/AUDIT.md) gives the scope of the two proofs.
 
+[Correia’s 9 December paper](https://zenodo.org/records/24990826/files/stanley-zanello-gorenstein-interval.pdf#page=1) considers the middle entry with a prescribed deficit and maximal earlier entries. See the [comparison for Zanello’s conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-gorenstein-interval/AUDIT.md).
+
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3762) with Claude Opus 5.6.
 
 **Lean status:** full. The formula, the interval and the examples are [formalized in Lean](FORMALIZATION.md).

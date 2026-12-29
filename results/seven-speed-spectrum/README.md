@@ -4,6 +4,8 @@
 
 The values below $1/7$ are exactly $s/(7s+1)$ for positive integers $s$, together with $3/23$, $5/37$ and $9/65$. The classification gives every primitive tuple attaining one of these values and implies Zhu’s triangle conjecture for seven distances.
 
+**Related classification.** [Yi, Gill, Kim and Bu, Theorem C1.1](https://arxiv.org/pdf/2610.40694v3#page=160) also give the family and 27 exceptional sets. Their seven-speed theorem appears in [version 3, 3 December](https://arxiv.org/abs/2610.40694v3), after [this project’s 19 November classification](https://github.com/1337isnot1337/solved-conjectures/blob/9b4fff3eb7e2fa159a1435aafafc425b88b4244e/results/seven-speed-spectrum/PROOF.md). For the lowest level $`1/8`$ alone, see [Marshall’s earlier classification and Bonfioli’s Lean proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tight-seven-speeds/README.md).
+
 [Proof](PROOF.md) · [Table of 27 sporadic tuples](sporadic.txt) · [Verifier](verify.py) · [Catalogue](../../CONTENTS.md)
 
 From the repository root, run the following with Python 3.10 or later and a C++20 compiler.
