@@ -1,4 +1,4 @@
-# Lehmer’s totient conjecture: audit of two proposed resolutions
+# Lehmer’s totient conjecture and proposed resolutions
 
 Tracking issue: [#317](https://github.com/1337isnot1337/solved-conjectures/issues/317).
 
@@ -55,6 +55,19 @@ The associated [Lean README](https://github.com/beautiful-numbers/lehmer-lean/bl
 
 Ahmad Sabihi, [*An analytical proof for Lehmer's totient conjecture using Mertens' theorems*, arXiv:1608.08086](https://arxiv.org/abs/1608.08086), also claims the full result. Equation (3.21) drops the asymptotic error in (3.20) while retaining the exact $`\pm1/N`$ term. Mertens’ asymptotic does not license this replacement. Even treating (3.24) as exact, a bound from above on the fractional part $`\alpha`$ does not give the strictly positive lower bound needed to compare $`\alpha/\log p_k`$ against $`1/N`$; small numerators can compensate for different denominator sizes. The same unproved fractional-part assertion appears in §3.7. Equation (3.34) defines its factor $`cl_k`$ so that the numerator in (3.36) is exactly $`N/\varphi(N)`$ when the prime product is correctly interpreted; saying the fractional part approaches 1 does not follow from this rearrangement. The final §3.8 also displays the totient product with an interval of prime indices, when the required set is only the prime divisors of $`N`$. These issues preclude using this manuscript as a full resolution.
 
-## 3. Research boundary
+## 3. The May 2026 valuation argument
 
-The concrete obstruction above eliminates this published prefix-based proof claim. It does not eliminate every possible use of a prime-cost pivot, establish any new numerical bound on Lehmer numbers, or resolve the conjecture. Searches used the exact statement, title, named conjecture, Zenodo, an author repository, and current sources through November 24, 2026. A bounded search does not establish priority or exclude unindexed arguments.
+**Added 29 December 2026.** [Zhen Su, Section 5.2.2, Step 2, Subcase A2](https://zenodo.org/records/20307433/files/59main.pdf#page=5) considers squarefree odd $`n`$ with $`k\ge3`$ prime factors, at least one of them $`3\bmod 4`$, and $`n\equiv1\bmod 8`$. The proposed bound $`v_2(n-1)\le k`$ fails even with all three listed residue classes present. Take
+
+```math
+n=7\cdot13\cdot19=1729,\qquad n-1=2^6\cdot27,\qquad
+\varphi(n)=6\cdot12\cdot18=2^4\cdot81.
+```
+
+Here $`k=3`$ and $`v_2(n-1)=6\gt4=v_2(\varphi(n))`$. The 2-adic comparison cannot rule out divisibility. The factor $`81`$ does rule it out for this example. Thus the example refutes the estimate only.
+
+The same subcase also assumes that residues $`3,5,7`$ must all occur. The product $`3\cdot11\cdot17=561\equiv1\bmod8`$ has residues $`3,3,1`$.
+
+## 4. Research boundary
+
+The obstruction in Section 1 rules out the published prefix-based proof. It does not eliminate every possible use of a prime-cost pivot, establish any new numerical bound on Lehmer numbers, or resolve the conjecture. Searches used the exact statement, title, named conjecture, Zenodo, an author repository, and current sources through November 24, 2026. A bounded search does not establish priority or exclude unindexed arguments.

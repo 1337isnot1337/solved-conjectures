@@ -1,5 +1,7 @@
 # Meyniel’s conjecture
 
+**Source update, 29 December 2026.** For the unrestricted cop number see [Erde’s weak bound](https://arxiv.org/abs/2611.36721v2), [Geneson’s multiscale Lean result](https://github.com/jgeneson/weak-meyniel/blob/1e9a3da2cfde870e4ab0849f6a6aa5fd6b6eb9b3/Meyniel/TwoThirds.lean#L14-L26) with exponent $`2/3+o(1)`$, and [Siebertz and Wesolek, Theorem 1](https://zenodo.org/records/25604552/files/Siebertz-Wesolek-Meyniel.pdf#page=1), which gives $`\sqrt n\ln n+O((\ln n)^2)`$. The logarithmic factor still matters for Meyniel’s conjecture. The denominator bound in this note concerns the first move on a metric graph.
+
 ## Research checkpoint: bipartite radius denominators and odd-cycle witnesses
 
 Let \(R=R_k(J)\) be the optimal continuous first-turn jump for a \(k\)-cop cover of a connected simple unit-edge metric graph. The [general rational-certificate result](https://github.com/1337isnot1337/solved-conjectures/blob/a70e83874ab84835b3917a32638c0ee7a367aadd/research/meyniel-first-turn-rational-optimum.md) bounds the denominator by \(4k\). The following strengthenings hold:

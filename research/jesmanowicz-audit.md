@@ -1,7 +1,9 @@
 # Jeśmanowicz's conjecture — residual-sector audit
 
 **Date:** 2026-12-11  
-**Status:** open; this is a documented partial audit, not a proof or disproof.
+**Status of this investigation.** Partial audit.
+
+**Source update, 29 December 2026.** [Tian, Hu and Lian, Theorem 1.1](https://hexagonmath.org/pdf/2612.02877v1#page=1) report that the only positive exponents for any positive multiple of a primitive Pythagorean triple are $`(2,2,2)`$. The [16 December posting](https://hexagonmath.org/abs/2612.02877) postdates this audit and includes the residual cases below. We have not independently checked the preprint.
 
 ## Conjecture
 
@@ -44,4 +46,4 @@ The remaining target is therefore a **uniform** exclusion statement covering the
 
 ## Audit conclusion
 
-No full solution was found. The useful checkpoint is the exact residual-sector formulation above, together with the explicit warning against promoting the 2017 conditional theorem or bounded computations to Jeśmanowicz's full conjecture. The next mathematical step is to seek a uniform argument in the (4mid mn) sector, while separately auditing the (y=1) and mixed-parity exponent cases.
+The 11 December search predated the full claim above. The useful checkpoint is the exact residual-sector formulation above, together with the explicit warning against promoting the 2017 conditional theorem or bounded computations to Jeśmanowicz's full conjecture. The next mathematical step is to seek a uniform argument in the (4mid mn) sector, while separately auditing the (y=1) and mixed-parity exponent cases.
