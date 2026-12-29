@@ -38,7 +38,20 @@ modules=(GPProfiles GPPaths GPClones GPJoins GPGeodesics GPShortJoins GPLongJoin
          GPTopDefs GPTopBasic GPTopSelect GPTopEntry
          GPHamChoose GPHamSuffix GPHamPotential GPHamFlip GPHamCluster GPHamCross
          GPPivotOrderDefs GPPivotOrder GPPivotSplitDefs GPPivotSplit GPPivotRestore
-         GPPivotLabel GPPivotOmitBase GPPivotOmitOrder GPPivotCells GPPivotOmit GPPivotAll GPHamilton)
+         GPPivotLabel GPPivotOmitBase GPPivotOmitOrder GPPivotCells GPPivotOmit GPPivotAll GPHamilton
+         GPTouchStep GPTouchUpper GPTouchTriple
+         GPApexThree GPApexCluster
+         GPApexLeafDefs GPApexLeafPath
+         GPApexFull
+         GPApexOut
+         GPApexIn
+         GPApexCycleDefs GPApexCycle
+         GPApexGeo
+         GPApexLeafClose GPApexLeafTwo GPApexLeaf
+         GPApexGeoExample GPApexGeoPath GPApexGeoSpectrum
+         GPAlmostDefs GPAlmostCore GPAlmostStep GPAlmostProject GPAlmostEntry
+         GPAlmostFailure GPAlmostOut GPAlmostIn GPAlmostAlgebra
+         GPAlmostRotate GPAlmostFinish GPAlmostIsolated GPAlmost)
 cat > Audit.lean <<'LEAN'
 import GPGeodesics
 import GPValueTwo
@@ -68,6 +81,10 @@ import GPLongEnds
 import GPGeoSuffix
 import GPThreeCut
 import GPHamilton
+import GPTouchTriple
+import GPApexThree
+import GPApexGeoSpectrum
+import GPAlmost
 
 open GPInterval Finset
 variable {V : Type*} [Fintype V]
@@ -735,6 +752,109 @@ example {t : ℕ} {J B N : Finset V} {e : V} {r : V → ℕ}
     (nbor : ∀ x, x ∈ N ↔ x ∈ J ∧ U e x) :
     ¬ ContainsP3 U N ∧ ∀ v ∈ J, v ∉ N → ¬ ∃ i ∈ N, U v i :=
   Pair.Top.pivot_components ctx ord he first tight nbor
+
+omit adj in
+example {J B K : Finset V} {r : V → ℕ} {e : V}
+    (ord : PathOrder U B r) (cover : B = univ \ J) (he : e ∈ B) (first : r e = 0)
+    (step : cap U J + 1 = cap U (insert e J))
+    (rest : ∃ a ∈ J, ∃ b ∈ J, ∃ c ∈ J, U a b ∧ U b c ∧ a ≠ c ∧ ¬ U a c)
+    (sub : K ⊆ insert e J) (mem : e ∈ K)
+    (conn : ¬ ∃ C : Set V, ∃ a ∈ K, ∃ b ∈ K, a ∈ C ∧ b ∉ C ∧
+      ∀ x ∈ K, ∀ y ∈ K, U x y → (x ∈ C ↔ y ∈ C))
+    (seed : ∃ a ∈ K, ∃ b ∈ K, ∃ c ∈ K, U a b ∧ U b c ∧ a ≠ c ∧ ¬ U a c) :
+    ∃ D, Orients U D ∧ score D = cap U (insert e J) :=
+  touch_step sym loopless ord cover he first step rest sub mem conn seed
+
+omit adj in
+example {B K : Finset V} {r : V → ℕ} {e : V}
+    (ord : PathOrder U B r) (he : e ∈ B) (first : r e = 0) (sub : K ⊆ univ \ B)
+    (conn : ¬ ∃ C : Set V, ∃ a ∈ K, ∃ b ∈ K, a ∈ C ∧ b ∉ C ∧
+      ∀ x ∈ K, ∀ y ∈ K, U x y → (x ∈ C ↔ y ∈ C))
+    (seed : ∃ a ∈ K, ∃ b ∈ K, ∃ c ∈ K, U a b ∧ U b c ∧ a ≠ c ∧ ¬ U a c)
+    (edge : ∃ x ∈ K, U e x) (t : ℕ)
+    (lo : cap U (univ \ B) < t) (hi : t ≤ cap U univ) :
+    ∃ D, Orients U D ∧ score D = t :=
+  path_touch_upper sym loopless ord he first sub conn seed edge t lo hi
+
+omit adj in
+example {B : Finset V} {r : V → ℕ} {a b c : V}
+    (ord : PathOrder U B r) (ha : a ∈ B) (hb : b ∈ B) (hc : c ∈ B)
+    (ra : r a = 0) (rb : r b = 1) (rc : r c = 2) (gap : ¬ U a c)
+    (t : ℕ) (lo : cap U (univ \ B) + 4 ≤ t) (hi : t ≤ cap U univ) :
+    ∃ D, Orients U D ∧ score D = t :=
+  path_triple_upper sym loopless ord ha hb hc ra rb rc gap t lo hi
+
+omit adj in
+example {a b z : V} (path : HasPath U (univ \ {z})) (za : U z a) (zb : U z b)
+    (ab : a ≠ b) : ∃ D, Orients U D ∧ score D = 3 :=
+  Pair.Top.apex_three sym loopless path za zb ab
+
+omit adj in
+example {z : V} {r : V → ℕ} (ord : PathOrder U (univ \ {z}) r)
+    {t : ℕ} (lo : 3 ≤ t) (hi : t ≤ cap U univ) (miss : Bip.Missing U t) :
+    Pair.Clique U (Pair.before (univ \ {z}) r (t-2)) ∧
+      ∀ x ∈ Pair.before (univ \ {z}) r (t-2), ¬ U z x :=
+  Pair.Top.apex_end sym loopless rfl ord lo hi miss
+
+omit sym loopless adj [DecidableEq V] in
+example {D : Arcs V} {z : V} (src : ∀ v, ¬ D v z) (small : score D ≤ 2)
+    (nonempty : Fintype.card V ≠ 2 ∨ ∃ v, D z v) :
+    ∃ r, PathOrder D univ r ∧ r z = 0 ∧ ∀ v, Two.Geo D z v (r v) :=
+  source_geodesic_order src small nonempty
+
+omit adj loopless [DecidableEq V] in
+example {D : Arcs V} {z v : V} (o : Orients U D) (small : score D ≤ 2) (edge : U z v)
+    (extreme : (∀ u, ¬ D u z) ∨ (∀ u, ¬ D z u)) :
+    ∃ r, PathOrder U univ r ∧ r z = 0 :=
+  extreme_geodesic_path sym o small edge extreme
+
+omit adj [DecidableEq V] in
+example (z c : V) (zc : U z c) (leaf : ∀ v, U z v → v = c) :
+    (∃ D, Orients U D ∧ score D = 2) ↔ HasPath U univ :=
+  leaf_two_iff U sym loopless z c zc leaf
+
+omit adj in
+example (z c : V) (zc : U z c) (leaf : ∀ v, U z v → v = c)
+    (path : HasPath U (univ \ {z})) (t : ℕ) (lo : 3 ≤ t) (hi : t ≤ cap U univ) :
+    ∃ D, Orients U D ∧ score D = t :=
+  omitted_leaf_band U sym loopless z c zc leaf path t lo hi
+
+omit adj in
+example (z c : V) (zc : U z c) (leaf : ∀ v, U z v → v = c)
+    (path : HasPath U (univ \ {z})) (t : ℕ) :
+    (∃ D, Orients U D ∧ score D = t) ↔
+      2 ≤ t ∧ t ≤ cap U univ ∧ (t = 2 → HasPath U univ) :=
+  omitted_leaf_spectrum U sym loopless z c zc leaf path t
+
+omit adj in
+example (z c : V) (zc : U z c) (leaf : ∀ v, U z v → v = c)
+    (path : HasPath U (univ \ {z})) : Interval U :=
+  omitted_leaf_interval U sym loopless z c zc leaf path
+
+omit sym loopless adj [DecidableEq V] in
+example (t : ℕ) :
+    (∃ D, Orients Pair.Top.CycleLeaf.graph D ∧ score D = t) ↔ 3 ≤ t ∧ t ≤ 9 :=
+  Pair.Top.CycleLeaf.spectrum t
+
+omit sym loopless adj in
+example (D : Arcs V) (z : V) (dead : ∀ u v, D u v → u ≠ z ∧ v ≠ z) :
+    score D = scoreOn D (univ \ {z}) + 1 :=
+  isolated_score D z dead
+
+omit adj in
+example (z : V) (path : HasPath U (univ \ {z})) (isol : ∀ v, ¬ U z v) (t : ℕ) (lo : 3 ≤ t) (hi : t ≤ cap U univ) :
+    ∃ D, Orients U D ∧ score D = t :=
+  omitted_isolated_band U sym loopless z isol path t lo hi
+
+omit adj in
+example (z : V) (path : HasPath U (univ \ {z})) (t : ℕ) (lo : 3 ≤ t) (hi : t ≤ cap U univ) :
+    ∃ D, Orients U D ∧ score D = t :=
+  omitted_vertex_band U sym loopless z path t lo hi
+
+omit adj in
+example (z : V) (path : HasPath U (univ \ {z})) : ∀ D E, Orients U D → Orients U E → ∀ t, score D ≤ t → t ≤ score E →
+    ∃ F, Orients U F ∧ score F = t :=
+  omitted_vertex_interval U sym loopless z path
 LEAN
 lean --version | grep -F 'version 4.35.0,'
 for module in "${modules[@]}"; do
@@ -750,12 +870,12 @@ for module in "${modules[@]}"; do
         /^theorem / {print "#print axioms " ns "." $2}
     ' "$module.lean" >> Audit.lean
 done
-test "${#modules[@]}" -eq 189
+test "${#modules[@]}" -eq 221
 grep -Fxq '#print axioms GPInterval.Rank.Pair.Top.mem_remaining' Audit.lean
-test "$(grep -c '^example ' Audit.lean)" -eq 89
-test "$(grep -c '^#print axioms ' Audit.lean)" -eq 600
+test "$(grep -c '^example ' Audit.lean)" -eq 105
+test "$(grep -c '^#print axioms ' Audit.lean)" -eq 668
 lean -j1 -M2200 -DwarningAsError=true Audit.lean | tee audit.txt
 allowed='does not depend on any axioms$|depends on axioms: \[propext(, (Classical\.choice, )?Quot\.sound)?\]$'
-test "$(grep -Ec "$allowed" audit.txt)" -eq 600
-echo 'Checked 89 conclusions and 600 axiom reports.'
+test "$(grep -Ec "$allowed" audit.txt)" -eq 668
+echo 'Checked 105 conclusions and 668 axiom reports.'
 leanchecker -v "${modules[@]}"
