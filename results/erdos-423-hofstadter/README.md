@@ -24,6 +24,8 @@ a_n\ll_\epsilon n^{(5+\sqrt{517})/20+\epsilon}.
 
 A window of large prefix sums provides many translates of a much smaller initial segment. Their overlaps are controlled by the additive energy of the initial segment. This gives a local counting bound as well. A simpler version using only convex incidences gives exponent $`(1+\sqrt{10})/3+\epsilon`$.
 
+**Later growth estimate.** [Gerard Chang’s December draft](https://github.com/yulalabalzlol/hofstadter423-local-density/blob/013bc94a5341095fb013d185fba1547352539669/v2/Manuscript.typ#L17-L27) gives a smaller exponent, $`18/13+\epsilon`$, using two estimates for convex sequences. The [Lean theorem](https://github.com/yulalabalzlol/hofstadter423-local-density/blob/013bc94a5341095fb013d185fba1547352539669/v2/Hofstadter423_v2.lean#L2011-L2013) keeps both estimates as hypotheses. The [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-423-hofstadter/sources.md#later-growth-bound) explains the reduction. This improves the upper bound on growth and leaves the density-one question open.
+
 [Proof audit](audit.md) · [Finite cross-checks](check.py)
 
 **Lean status:** partial. [`Erdos423Hofstadter.lean`](../../lean/Conjectures/Erdos423Hofstadter.lean) and its supporting modules prove the omission theorem and the bound on $`a_n-n`$, using only the standard axioms. A count of primes in short intervals, which follows from the prime number theorem with an error term, enters as an explicit hypothesis. The growth theorem is not formalized. See the [formalization scope](FORMALIZATION.md). Written proofs with author checks. No independent mathematical review or refereeing of the new claims.

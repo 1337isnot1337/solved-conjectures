@@ -281,7 +281,7 @@ This section is ordered by the significance of the partial contributions.
 
 These entries have later solutions, pending claims or earlier work that affects the comparison. Each entry links to the evidence for its own scope.
 
-- [Even orders in the Erdős–Herzog–Piranian distance product problem](../results/erdos-1045-even/). For at least 1,600 points, every maximizer has a single odd cycle in its diameter graph and all its active multipliers are positive. [Brian Yu](https://hexagonmath.org/pdf/2612.09875v2#page=1) subsequently reported the classification for all orders.
+- [Even orders in the Erdős–Herzog–Piranian distance product problem](../results/erdos-1045-even/). For at least 1,600 points, every maximizer has a single odd cycle in its diameter graph and all its active multipliers are positive. [Brian Yu](https://hexagonmath.org/pdf/2612.09875v2#page=1) subsequently reported the classification for all orders. His [Theorem 5](https://hexagonmath.org/pdf/2612.09875v2#page=7) extends the structural result to every local maximum with nonzero product for $`n\ge3`$.
 
 - [Erdős–Hajnal local triangles and global cliques](../results/erdos-813-local-triangle/). If every seven vertices contain a triangle, there is a clique of order $`\gg n^{8/19}`$. [Kalaiyarasan’s subsequent construction](https://erdosproblemaday.com/day/813-seven-vertices-triangle-clique-number-polynomial-saving-lean-rebuilt) beats the square-root exponent by a fixed power.
 
