@@ -2,6 +2,8 @@
 
 27 December 2026. Partial research for <https://github.com/1337isnot1337/solved-conjectures/issues/351>. The target is Lieb’s Conjecture α on page 127 of <https://iumj.s3-us-west-2.amazonaws.com/abstracts/16008_abs.pdf>. The remaining application of the block inequality to arbitrary subgroups uses the premises listed at <https://doi.org/10.5281/zenodo.25305321> and <https://doi.org/10.5281/zenodo.25438560>.
 
+**Source correction, 29 December 2026.** Peng and Wu’s [15 December abstract](https://doi.org/10.5281/zenodo.25250521) announces a full proof. Their [16 December revision notice](https://github.com/zxcipo753/lieb-1966-marcus-1965-permanental-dominance-resolution/blob/27d8653d18ee0d3676b2149f5a321a8caf1596c9/README.md#L3-L4) identifies a gap in Section 4 that affects the order-three cases of Theorems 1.1 and 1.2. Their [later Theorem 1.1 and Corollary 1.2](https://zenodo.org/records/25438560/files/main.pdf#page=2) give the comparisons in orders two and four. Under the [hypotheses of the subgroup reduction](https://zenodo.org/records/25305321/files/main.pdf#page=1), the remaining test is the signed block-permanent inequality for $`b\ge8`$ blocks of size three. See the [source discussion](https://github.com/1337isnot1337/solved-conjectures/issues/351#issuecomment-8107886699).
+
 ## Fixed lists
 
 An independent OpenAI Codex session reviewed the proof at <https://github.com/1337isnot1337/solved-conjectures/blob/c35d3e94e887c4e04a186c231a25c755a44497dc/research/lieb-permanental-dominance/cubic-field.md> and the complete source of <https://github.com/1337isnot1337/solved-conjectures/blob/c35d3e94e887c4e04a186c231a25c755a44497dc/research/lieb-permanental-dominance/check_cubic_field.py>.

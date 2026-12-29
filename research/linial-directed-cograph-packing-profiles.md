@@ -1,5 +1,7 @@
 # Linial’s path-partition conjecture: directed-cograph packing profiles
 
+**Source update, 29 December 2026.** [Lei, Shi and Yang](https://arxiv.org/abs/2612.28170) report both Linial inequalities for all digraphs. This note records a structural result for the settings below. Berge’s assertion for a specified optimal partition is a separate question. See the [published account of joins and profile transfer](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/linial-path-partition-join-closure/README.md).
+
 **Partial result.** Every directed cograph satisfies the weak Linial inequality, and one explicit path partition realizes every maximum packing size and every truncated-cost optimum. The general conjecture remains open. Direct written audit only; no independent review, formal verification, or priority claim.
 
 Write $\lambda_t(D)$ for the maximum number of vertices covered by at most $t$ disjoint directed simple paths, with $\lambda_0=0$. A path partition with sorted lengths $L_i$ has a **universal profile** if $\lambda_t=\sum_{i\le t}L_i$ for every $t$ (zero padding).

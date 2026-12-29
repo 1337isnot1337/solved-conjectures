@@ -2,6 +2,10 @@
 
 **Partial research.** The conjectured inequality holds for all permutation subgroups whose induced actions on their orbits are regular, including all abelian permutation subgroups. It also holds for transitive actions of sufficiently large degree in terms of the point-stabilizer order, with an explicit sufficient threshold. Both statements follow from a stronger absolute-product bound. The full conjecture remains open. [Issue #351](https://github.com/1337isnot1337/solved-conjectures/issues/351)
 
+**Source correction, 29 December 2026.** Peng and Wu’s [15 December abstract](https://doi.org/10.5281/zenodo.25250521) announces a full proof. Their [16 December revision notice](https://github.com/zxcipo753/lieb-1966-marcus-1965-permanental-dominance-resolution/blob/27d8653d18ee0d3676b2149f5a321a8caf1596c9/README.md#L3-L4) identifies a gap in Section 4 that affects the order-three cases of Theorems 1.1 and 1.2. Their [later Theorem 1.1 and Corollary 1.2](https://zenodo.org/records/25438560/files/main.pdf#page=2) give the comparisons in orders two and four. Under the [hypotheses of the subgroup reduction](https://zenodo.org/records/25305321/files/main.pdf#page=1), the remaining test is the signed block-permanent inequality for $`b\ge8`$ blocks of size three. See the [source discussion](https://github.com/1337isnot1337/solved-conjectures/issues/351#issuecomment-8107886699).
+
+The results on [ordinary immanants](https://arxiv.org/abs/2612.21528) and [the full symmetric group](https://hexagonmath.org/2612.02081) take $`G=S_n`$. The [degree-seven result](https://hexagonmath.org/pdf/2612.01250v1#page=1) covers every subgroup of $`S_7`$. None of these statements covers arbitrary subgroups in every degree.
+
 ## Original statement and literature
 
 For a Hermitian positive-semidefinite matrix $`A=(a_{ij})`$ of order $`n`$, write $`w_A(g)=\prod_i a_{i,g(i)}`$. Lieb's Conjecture $`\alpha`$ asks whether for every subgroup $`G\le S_n`$ and nonzero complex character $`\chi`$ of $`G`$,

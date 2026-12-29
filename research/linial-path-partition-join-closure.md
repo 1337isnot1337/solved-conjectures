@@ -1,5 +1,7 @@
 # Linial’s path-partition conjecture: join closure and slot absorption
 
+**Source update, 29 December 2026.** [Lei, Shi and Yang](https://arxiv.org/abs/2612.28170) report both Linial inequalities for all digraphs. This note records a structural result for the settings below. Berge’s assertion for a specified optimal partition is a separate question. See the [published account of joins and profile transfer](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/linial-path-partition-join-closure/README.md).
+
 **Status.** Restricted results, not an unrestricted solution. All $k$ are allowed. Direct written self-audit; no independent mathematical review, formal verification, or priority claim.
 
 For a finite digraph $D$, let $\pi_k(D)$ be the minimum of $\sum_{P}\min(k,|V(P)|)$ over partitions into directed simple paths. Let $\alpha_k(D)$ be the maximum size of a union of $k$ disjoint stable sets in the underlying undirected graph; empty sets are allowed. Linial's conjecture asserts $\pi_k(D)\le \alpha_k(D)$ for every $k\ge1$. This is the weak inequality, not Berge's assertion about every optimal partition, nor Linial's dual coloring assertion.

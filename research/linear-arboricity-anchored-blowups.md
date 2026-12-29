@@ -1,5 +1,7 @@
 # Linear arboricity conjecture: lifting cycle transversals and repairing alternating cycles
 
+**Later work.** [Chen, Folz and Shan](https://arxiv.org/abs/2612.40224v1) announced the conjectured upper bound for all finite simple graphs of sufficiently large maximum degree on 24 December 2026. Their threshold leaves the general case at smaller degrees open. For $`Q[m]`$ their theorem applies once $`2km`$ reaches that threshold, independently of the anchor conditions. The argument here can also apply at smaller degrees under its explicit restrictions.
+
 **Structural partial theorem.** Let $Q$ be a finite simple graph of positive maximum degree $2k$, with an edge partition into $k$ subgraphs of maximum degree at most two. Give each subgraph a different color. Select one **anchor edge** from each cyclic component of each color, and form the anchor graph from the selected edges. Suppose it has maximum degree two. Call an anchor cycle repairable if one of its edges has the preceding and following anchor edges in the same color. Then:
 
 - If every anchor cycle is repairable, the independent uniform blow-up $Q[m]$ satisfies $\mathop{\rm la}(Q[m])\le km+1$ for every odd $m$.

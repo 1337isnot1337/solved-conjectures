@@ -1,6 +1,6 @@
 # Linear Arboricity Conjecture
 
-**Partial research.** The unrestricted conjecture remains open. The argument below gives the exact conjectured upper bound for even maximum degree and sufficiently long factor cycles. It also gives bounded path components, allowing passage to locally finite infinite graphs. A separate source audit identifies two gaps in the large-girth argument of Mishra. Priority for the layered construction is provisional. See [issue #319](https://github.com/1337isnot1337/solved-conjectures/issues/319).
+**Partial research.** [Chen, Folz and Shan](https://arxiv.org/abs/2612.40224v1) announced the conjectured upper bound for all finite simple graphs of sufficiently large maximum degree on 24 December 2026. Their threshold leaves the general case at smaller degrees open. The argument below gives the exact conjectured upper bound for even maximum degree and sufficiently long factor cycles. It also gives bounded path components, allowing passage to locally finite infinite graphs. A separate source audit identifies two gaps in the large-girth argument of Mishra. Priority for the layered construction is provisional. See [issue #319](https://github.com/1337isnot1337/solved-conjectures/issues/319).
 
 ## Statement and scope
 

@@ -1,5 +1,7 @@
 # Linial’s path-partition conjecture: quantify the loss for nonconcave modules
 
+**Source update, 29 December 2026.** [Lei, Shi and Yang](https://arxiv.org/abs/2612.28170) report both Linial inequalities for all digraphs. This note records a structural result for the settings below. Berge’s assertion for a specified optimal partition is a separate question. See the [published account of joins and profile transfer](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/linial-path-partition-join-closure/README.md).
+
 **Restricted bound and exact certificate.** This supplements the [module replacement proof](linial-packing-profile-substitution.md). It does not resolve arbitrary substitutions or the unrestricted conjecture. Direct proof audit; no independent review, formal verification, or priority claim.
 
 Every module $D_i$ has, for all nonnegative integers $j$, a nondecreasing concave truncated-cost sequence $\pi_j(D_i)$ with $\pi_0=0$, eventually equal to $n_i=|V(D_i)|$. Indeed its packing transform $\pi_j=\min_t(jt+n_i-\lambda_t)$ is the restriction of a pointwise minimum of affine functions with nonnegative slopes. The first differences are nonincreasing nonnegative integers. Form the transitive-tournament union $E_i$ by taking the conjugate of this difference sequence: its part lengths are $`L_s=|\{j\ge1:\pi_j-\pi_{j-1}\ge s\}|`$ for positive $s$ with $L_s>0$. Its total order is $n_i$, and $\alpha_j(E_i)=\pi_j(E_i)=\pi_j(D_i)$ by counting the cells in the first $j$ columns of the array of row lengths $L_s$. Its packing profile is
