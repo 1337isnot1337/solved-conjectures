@@ -586,6 +586,8 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pathwidth-four-blowups/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pathwidth-four-blowups/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
 
+The Lean module [`PathwidthFourBlowups.lean`](../lean/Conjectures/PathwidthFourBlowups.lean) proves the three lemmas and the bound of four on the host graph’s pathwidth for every proper minor-closed class. The final step uses a sweep and two rounds of separators. The published separator and partition theorems that Lemma 2 cites are proved in the form that is needed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/pathwidth-four-blowups/FORMALIZATION.md).
+
 ## Huang–Rao on the largest degrees in intersecting families
 
 The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/intersecting-family-degree/PROOF.md) uses deletion and the spectrum of the disjointness graph to find a point in almost every member of a hypothetical counterexample. For bounded gaps the argument also uses the influence inequality on a slice. Counting incidences in two shadows excludes the remaining exceptions. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/intersecting-family-degree/REVIEW.md) covers the boundary case, both shadow estimates and the order of quantifiers. The universal gap of three remains open.
@@ -5996,9 +5998,9 @@ The Lean module [`AbelianMinimumCovers.lean`](../lean/Conjectures/AbelianMinimum
 
 The Lean module [`SubmaximalMinorsGin.lean`](../lean/Conjectures/SubmaximalMinorsGin.lean) proves the answer to Question 2, the explicit generic initial ideal and the strong Lefschetz property for submaximal minors. The list for all other sizes assumes Yu’s published results. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/submaximal-minors-gin/FORMALIZATION.md).
 
-## Distel and coauthors on blowups of graphs of bounded pathwidth
+## Erdős–Turán on orders of conjugacy classes
 
-The Lean module [`PathwidthFourBlowups.lean`](../lean/Conjectures/PathwidthFourBlowups.lean) proves the theorem for every proper minor-closed class and its three lemmas. The published separator and partition theorems that Lemma 2 cites are proved in the form that is needed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/pathwidth-four-blowups/FORMALIZATION.md).
+The Lean module [`ErdosTuranConjugacyClassOrders.lean`](../lean/Conjectures/ErdosTuranConjugacyClassOrders.lean) proves the limit law, Theorems A and B with their rates and the prime number theorem with the remainder that they use. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-turan-conjugacy-class-orders/FORMALIZATION.md).
 
 ## The separable derangement limit
 

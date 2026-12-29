@@ -26,4 +26,4 @@ A path decomposition sweeps through the graph from one side to the other. The di
 - [Full proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pathwidth-four-blowups/PROOF.md).
 - [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pathwidth-four-blowups/REVIEW.md).
 
-**Lean status:** full. The theorem and its three lemmas are [formalized in Lean](FORMALIZATION.md) without assumptions. The last step uses a different argument that does not need the theorem on fans. The proof uses no computation. It does not decide whether pathwidth two or three is enough. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3220).
+**Lean status:** full. The [Lean proof](FORMALIZATION.md) gives a host of pathwidth at most four for every proper minor-closed class. It proves all three supporting lemmas. The last step uses a different argument that does not need the theorem on fans. The proof uses no computation. It does not decide whether pathwidth two or three is enough. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3220).

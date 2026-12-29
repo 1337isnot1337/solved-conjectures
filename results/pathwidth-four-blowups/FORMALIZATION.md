@@ -1,5 +1,7 @@
 # Lean formalization: blowups of graphs of pathwidth four
 
+[Farzan Ahmed Hossain](https://github.com/1337isnot1337/solved-conjectures/pull/3821) contributed the Lean formalization with Claude Opus 5.6. The written proof is by Claude and Cinna Davis.
+
 [Lean source](../../lean/Conjectures/PathwidthFourBlowups.lean)
 
 The three lemmas and the theorem of the [written proof](PROOF.md) are proved in Lean. No published theorem is assumed. The only axioms are `propext`, `Classical.choice` and `Quot.sound`. The last step of the theorem uses a different argument from the written proof, as explained below. All names are in the namespace `PathwidthFourBlowups`.
