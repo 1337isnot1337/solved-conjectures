@@ -1,12 +1,16 @@
 # History
 
-## 29 December 2026 — Lean proof on the rigidity of random graphs
-
-New Lean modules prove that [random graphs are rigid in almost every dimension that their number of edges allows](results/random-graph-rigidity/FORMALIZATION.md), with the version for global rigidity and the sharpness of the constant. A finite variance argument replaces the Aldous–Hoover theorem.
-
 ## 29 December 2026 — Lean proof on lemniscate area and transfinite diameter
 
 New Lean modules prove that [the smallest area of a lemniscate with zeros in a continuum of capacity $`1-c`$ has order $`c^2`$](results/erdos-continuum-lemniscate-area/FORMALIZATION.md), the weak fourth-power bound for derivatives of inverse conformal maps, and the order of the smallest area for zeros in a disk.
+
+## 29 December 2026 — Lean proof on Hou–Wang’s even linear stars and expanded trees
+
+New Lean modules prove [the exact maximum and all extremal families for linear stars with an even number of petals and for expanded trees](results/hou-wang-even-linear-stars/FORMALIZATION.md) for large orders. Direct arguments replace the theorems of Chung–Frankl and Füredi–Jiang.
+
+## 29 December 2026 — Lean proof on the rigidity of random graphs
+
+New Lean modules prove that [random graphs are rigid in almost every dimension that their number of edges allows](results/random-graph-rigidity/FORMALIZATION.md), with the version for global rigidity and the sharpness of the constant. A finite variance argument replaces the Aldous–Hoover theorem.
 
 ## 29 December 2026 — Lean proof on Hall–Tenenbaum’s mean minimum conjecture
 

@@ -12187,6 +12187,18 @@ modules=(
   Conjectures.RandomGraphRigidity.Sparse
   Conjectures.RandomGraphRigidity.Tensor
   Conjectures.RandomGraphRigidity
+  Conjectures.HouWangEvenLinearStars.AlmostRegular
+  Conjectures.HouWangEvenLinearStars.Config
+  Conjectures.HouWangEvenLinearStars.Core
+  Conjectures.HouWangEvenLinearStars.Count
+  Conjectures.HouWangEvenLinearStars.Defs
+  Conjectures.HouWangEvenLinearStars.Endgame
+  Conjectures.HouWangEvenLinearStars.Exact
+  Conjectures.HouWangEvenLinearStars.Lower
+  Conjectures.HouWangEvenLinearStars.Matching
+  Conjectures.HouWangEvenLinearStars.Spread
+  Conjectures.HouWangEvenLinearStars.Upper
+  Conjectures.HouWangEvenLinearStars
   Conjectures.ErdosContinuumLemniscateArea.Annulus
   Conjectures.ErdosContinuumLemniscateArea.Blaschke
   Conjectures.ErdosContinuumLemniscateArea.Core
