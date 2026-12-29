@@ -1,6 +1,6 @@
 # Bermond–Thomassen conjecture
 
-**Related work.** [Ai and Yi](https://arxiv.org/abs/2612.36586) report the full $`2k-1`$ threshold for $`k\ge10^{9000}`$. They also prove the sharp fractional cycle-packing bound $`\nu^*(D)\ge(d+1)/2`$ at minimum out-degree $`d\ge1`$. This improves the strict inequality in our [fractional note](STRICT-FRACTIONAL.md).
+**Related work.** [Bang-Jensen, G. Wang and Y. Wang, Theorem 1.2](https://arxiv.org/pdf/2610.11517v1#page=2) obtained the earlier asymptotic threshold $`2k+C k^{3/4}\sqrt{\log k}`$ for all sufficiently large $`k`$. [Ai and Yi](https://arxiv.org/abs/2612.36586) report the full $`2k-1`$ threshold for $`k\ge10^{9000}`$. They also prove the sharp fractional cycle-packing bound $`\nu^*(D)\ge(d+1)/2`$ at minimum out-degree $`d\ge1`$. This improves the strict inequality in our [fractional note](STRICT-FRACTIONAL.md).
 
 [Toru Tanaka’s Lean submission](https://data.palomar-registry.org/entries/PALOMAR-2026-12-18-000128-v1.json) and the [23 December paper](https://hexagonmath.org/pdf/2612.06692v1#page=1) give $`f(k)\le13k`$ for every $`k\ge1`$, with $`f(4)\le16`$ and $`f(5)\le22`$. Here $`f(k)`$ is the least minimum out-degree forcing $`k`$ vertex-disjoint directed cycles. These thresholds allow long cycles. This project controls cycle lengths near minimum order.
 

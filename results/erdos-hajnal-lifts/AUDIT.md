@@ -9,6 +9,8 @@
 - [Huang, Ju and Zhou, version 3](https://arxiv.org/abs/2606.06258v3) separate leaf-reducibility, wonderfulness and generalized niceness in Lemma 1.12. Section 3 is the source of the sparse iteration used here. Their general reduction assumes wonderfulness.
 - [Huang, Zhou and Zhou, version 1](https://arxiv.org/abs/2611.01963v1) give the graph-class formulation in Definitions 2.7 and 2.8 and the two labels in Definition 3.3. Their Lemmas 3.4 and 3.5 build an index graph forcing a path in a single lift, using substitutions of graphs already having the Erdős–Hajnal property.
 - [Nguyen, version 2](https://arxiv.org/abs/2610.24887v2) gives the purity condition, the fixed-parameter Rödl theorem in Theorem 2.4, and the leaf-deletion implication in Lemma 2.8. The leaf corollary here uses virality of the deleted graph and gives its own short averaging argument. The published equivalence of [Bucić, Fox and Pham](https://doi.org/10.1112/blms.70493) supplies virality and the converse via polynomial Rödl. The path theorems are prior special cases.
+- [Yuwen Zhou’s 9 October archive](https://zenodo.org/records/23270286) also contains a proof claim for every path (Theorem 1.1). The [Lean development](https://github.com/OctopusTide/erdos-hajnal-all-paths/blob/6c1d9c937e3c8a667552cca5715f20fc940f63ba/README.md) lists external inputs, including Rödl’s theorem, the five-vertex path result and a comb lemma. We did not replay it. A path theorem alone leaves the general conjecture open.
+
 - [Hajebi, version 2](https://arxiv.org/abs/2612.06264v2) concerns directed and multicolor variants. Those counterexamples do not cover the ordinary two-color graph conjecture.
 
 ## What was checked

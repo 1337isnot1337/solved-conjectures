@@ -111,6 +111,8 @@ bounds on 4,564 distinct first-length choices with positive excess.
 
 ## Sources and attribution
 
+[Sarvesh Kapre, 15 December 2026](https://github.com/sarveshkapre/discoveries/blob/768865e0ca1cf5c34e5e90e7a36a10cc64680325/solves/kursungoz-profiles/paper.pdf) reports coefficient log-concavity for every two-part profile and for one part of size three or four with any number of singletons, with strict inequalities in the size-four case. These stronger inequalities apply to particular families. The 12 December argument here addresses unimodality for all profiles. The paper cites this project in reference [2]. The [companion archive](https://zenodo.org/records/25268778) supplies code. See the scope discussion on page 7 for the hypotheses of the Lean checks.
+
 - Kağan Kurşungöz, *An Alternative Generating Function for k-Regular
   Partitions*, [arXiv:2502.17117v1, Theorem 3 and Conjecture 4,
   pp. 8–9](https://arxiv.org/pdf/2502.17117v1#page=8).

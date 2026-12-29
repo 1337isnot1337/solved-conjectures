@@ -25,6 +25,8 @@ the class's parity as explained by [Schubr, equation (1.4)](https://doi.org/10.5
 The claim does not extend here to type B, to sums over classes or
 to general log-concavity.
 
+[Sarvesh Kapre, 15 December 2026](https://github.com/sarveshkapre/discoveries/blob/768865e0ca1cf5c34e5e90e7a36a10cc64680325/solves/kursungoz-profiles/paper.pdf) reports coefficient log-concavity for every two-part profile and for one part of size three or four with any number of singletons, with strict inequalities in the size-four case. These stronger inequalities apply to particular families. The 12 December argument here addresses unimodality for all profiles.
+
 ## How the proof works
 
 Deleting the first cycle gives a sum of shorter polynomials multiplied
