@@ -2168,7 +2168,7 @@ For the [comb-or-ladder theorem](../results/gyarfas-sumner-set-defined/hasse/PRO
 
 ## Erdős’s triangle degree-sum problem
 
-The [replay instructions](../results/erdos-1033-triangle-degree-sums/REVIEW.md#reproduce-the-checks) use Python 3.12, SymPy 1.14.0, NumPy 2.2.6 and a C++17 compiler. In `results/erdos-1033-triangle-degree-sums/` run the seven Python checks and the C++ checker with assertions and signed overflow checks enabled. They cover the algebra, Bernstein coefficients, linear certificates and exhaustive interval exclusion in the [proof](../results/erdos-1033-triangle-degree-sums/PROOF.md). No independent review or Lean verification.
+The [replay instructions](../results/erdos-1033-triangle-degree-sums/REVIEW.md#reproduce-the-checks) use Python 3.12, SymPy 1.14.0, NumPy 2.2.6 and a C++17 compiler. In `results/erdos-1033-triangle-degree-sums/` run the seven Python checks and the C++ checker with assertions and signed overflow checks enabled. They cover the algebra, Bernstein coefficients, linear certificates and exhaustive interval exclusion in the [proof](../results/erdos-1033-triangle-degree-sums/PROOF.md). This written argument lacks independent review and a Lean proof in the shared package. [Stephen White’s separate Lean proof](https://doi.org/10.5281/zenodo.25171123) gives the sharp lower bound and a stronger finite upper bound.
 
 ## Erlbacher’s five-positive-summand conjecture
 
