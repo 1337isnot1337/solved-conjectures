@@ -1306,6 +1306,8 @@ python3 -I -B results/erdos-954-rosen-sequence/src/check_rosen_rows.py
 
 The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-954-rosen-sequence/AUDIT.md) gives the output, hashes and scope of the two independent mathematical reviews.
 
+The Lean module [`Erdos954RosenSequence.lean`](../lean/Conjectures/Erdos954RosenSequence.lean) proves the bound with the factor 5/4 for every n and the upper bound $`\limsup_{n\to\infty}R(n)/n\le 1.247`$. The finite checks run in the Lean kernel. The fourth-root estimate stays open. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-954-rosen-sequence/FORMALIZATION.md).
+
 ## Erdős’s primitive sets at prescribed scales
 
 Run `python3 results/erdos-primitive-sequence/check_transport.py` for the matching and averaging identities and `python3 results/erdos-primitive-sequence/check_divisors.py` for the second moment and nested cutoffs. Run `python3 results/erdos-primitive-sequence/check_intervals.py` for the [interval theorem](../results/erdos-primitive-sequence/intervals.md) identities. All three scripts use only the standard library. The [counting theorem](../results/erdos-primitive-sequence/counting-test.md) and [transport proof](../results/erdos-primitive-sequence/transport.md) are mathematical arguments. The [audit](../results/erdos-primitive-sequence/REVIEW.md) gives the exact scope and limitations of these checks.

@@ -19641,7 +19641,23 @@ run_cmd do
     `WeakSelectionsMetrizable.remark_2,
     `WeakSelectionsMetrizable.covDim_eq_zero_of_partitions,
     `WeakSelectionsMetrizable.exists_zeroDim_not_separated,
-    `WeakSelectionsMetrizable.Suborderable.covDim_eq_zero]
+    `WeakSelectionsMetrizable.Suborderable.covDim_eq_zero,
+    `Erdos954RosenSequence.rosen_five_fourths,
+    `Erdos954RosenSequence.IsGreedy.five_fourths,
+    `Erdos954RosenSequence.R_le,
+    `Erdos954RosenSequence.limsup_R_div_le,
+    `Erdos954RosenSequence.eventually_R_div_le,
+    `Erdos954RosenSequence.rosen_isGreedy,
+    `Erdos954RosenSequence.IsGreedy.eq_rosen,
+    `Erdos954RosenSequence.rosen_initial,
+    `Erdos954RosenSequence.rosen_succ,
+    `Erdos954RosenSequence.R_six,
+    `Erdos954RosenSequence.R_eq_pairCount,
+    `Erdos954RosenSequence.weighted_lower,
+    `Erdos954RosenSequence.window_bound,
+    `Erdos954RosenSequence.A_bound,
+    `Erdos954RosenSequence.T_eq_table,
+    `Erdos954RosenSequence.J_lower_explicit]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

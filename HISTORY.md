@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Lean proof of the bounds for Rosen’s greedy pair count
+
+New Lean modules prove [the bound with the factor 5/4](results/erdos-954-rosen-sequence/FORMALIZATION.md) for the pair count of Rosen’s sequence (Erdős problem 954) and the upper bound $`\limsup_{n\to\infty}R(n)/n\le 1.247`$. The question of Erdős stays open.
+
 ## 29 December 2026 — Lean proof on weak selections for metrizable spaces
 
 New Lean modules answer [Questions 14, 15 and 16 of Gutev’s survey](results/weak-selections-metrizable/FORMALIZATION.md) in the negative with one zero-dimensional metrizable space that is not strongly zero-dimensional.

@@ -11377,6 +11377,15 @@ modules=(
   Conjectures.WeakSelectionsMetrizable.Transversal
   Conjectures.WeakSelectionsMetrizable.Upper
   Conjectures.WeakSelectionsMetrizable
+  Conjectures.Erdos954RosenSequence.Basic
+  Conjectures.Erdos954RosenSequence.Digits
+  Conjectures.Erdos954RosenSequence.Growth
+  Conjectures.Erdos954RosenSequence.Prefix
+  Conjectures.Erdos954RosenSequence.Table
+  Conjectures.Erdos954RosenSequence.TableFacts
+  Conjectures.Erdos954RosenSequence.Weighted
+  Conjectures.Erdos954RosenSequence.Windows
+  Conjectures.Erdos954RosenSequence
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
