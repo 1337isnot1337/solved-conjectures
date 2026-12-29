@@ -20605,7 +20605,18 @@ run_cmd do
     `FoxWigdersonRemovalThresholds.lemma_7,
     `FoxWigdersonRemovalThresholds.prop_8,
     `FoxWigdersonRemovalThresholds.goddard_lyle,
-    `FoxWigdersonRemovalThresholds.Luczak.exists_target]
+    `FoxWigdersonRemovalThresholds.Luczak.exists_target,
+    `ErdosContinuumLemniscateArea.theorem_one,
+    `ErdosContinuumLemniscateArea.theorem_one_connected,
+    `ErdosContinuumLemniscateArea.area_infima,
+    `ErdosContinuumLemniscateArea.theorem_two,
+    `ErdosContinuumLemniscateArea.theorem_two_conformal,
+    `ErdosContinuumLemniscateArea.theorem_two_sharp,
+    `ErdosContinuumLemniscateArea.variance_disk,
+    `ErdosContinuumLemniscateArea.proposition_three,
+    `ErdosContinuumLemniscateArea.disk_all_degrees,
+    `ErdosContinuumLemniscateArea.isBounded_of_capacity_pos,
+    `ErdosContinuumLemniscateArea.lemniscateArea_one]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

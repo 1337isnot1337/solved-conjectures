@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Lean proof on lemniscate area and transfinite diameter
+
+New Lean modules prove that [the smallest area of a lemniscate with zeros in a continuum of capacity $`1-c`$ has order $`c^2`$](results/erdos-continuum-lemniscate-area/FORMALIZATION.md), the weak fourth-power bound for derivatives of inverse conformal maps, and the order of the smallest area for zeros in a disk.
+
 ## 29 December 2026 — Lean proof on Hall–Tenenbaum’s mean minimum conjecture
 
 New Lean modules prove [the order of the mean smallest divisor count in a block of fixed length](results/hall-tenenbaum-minimum/FORMALIZATION.md), with the general theorem for shifted multiplicative functions and the sieve comparison with independent Poisson variables.

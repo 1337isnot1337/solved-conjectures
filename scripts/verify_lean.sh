@@ -12166,6 +12166,41 @@ modules=(
   Conjectures.FoxWigdersonRemovalThresholds.UpperTuran
   Conjectures.FoxWigdersonRemovalThresholds.Vega
   Conjectures.FoxWigdersonRemovalThresholds
+  Conjectures.ErdosContinuumLemniscateArea.Annulus
+  Conjectures.ErdosContinuumLemniscateArea.Blaschke
+  Conjectures.ErdosContinuumLemniscateArea.Core
+  Conjectures.ErdosContinuumLemniscateArea.Covering
+  Conjectures.ErdosContinuumLemniscateArea.Critical
+  Conjectures.ErdosContinuumLemniscateArea.Discretize
+  Conjectures.ErdosContinuumLemniscateArea.DiskLower
+  Conjectures.ErdosContinuumLemniscateArea.DiskUpper
+  Conjectures.ErdosContinuumLemniscateArea.DiskZeros
+  Conjectures.ErdosContinuumLemniscateArea.Distortion
+  Conjectures.ErdosContinuumLemniscateArea.Energy
+  Conjectures.ErdosContinuumLemniscateArea.Fibres
+  Conjectures.ErdosContinuumLemniscateArea.Global
+  Conjectures.ErdosContinuumLemniscateArea.GradientBound
+  Conjectures.ErdosContinuumLemniscateArea.Green
+  Conjectures.ErdosContinuumLemniscateArea.Identity
+  Conjectures.ErdosContinuumLemniscateArea.InverseDerivative
+  Conjectures.ErdosContinuumLemniscateArea.Local
+  Conjectures.ErdosContinuumLemniscateArea.LogGradient
+  Conjectures.ErdosContinuumLemniscateArea.LowerBound
+  Conjectures.ErdosContinuumLemniscateArea.Means
+  Conjectures.ErdosContinuumLemniscateArea.PositiveArea
+  Conjectures.ErdosContinuumLemniscateArea.Potential
+  Conjectures.ErdosContinuumLemniscateArea.Products
+  Conjectures.ErdosContinuumLemniscateArea.Reflection
+  Conjectures.ErdosContinuumLemniscateArea.Saddles
+  Conjectures.ErdosContinuumLemniscateArea.Segment
+  Conjectures.ErdosContinuumLemniscateArea.SegmentPotential
+  Conjectures.ErdosContinuumLemniscateArea.Separator
+  Conjectures.ErdosContinuumLemniscateArea.TestFunction
+  Conjectures.ErdosContinuumLemniscateArea.UpperBound
+  Conjectures.ErdosContinuumLemniscateArea.Weights
+  Conjectures.ErdosContinuumLemniscateArea.Winding
+  Conjectures.ErdosContinuumLemniscateArea.Wirtinger
+  Conjectures.ErdosContinuumLemniscateArea
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

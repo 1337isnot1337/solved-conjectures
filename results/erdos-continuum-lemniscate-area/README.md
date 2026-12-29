@@ -34,11 +34,12 @@ Proposition 3 applies earlier methods to give the order of the infimum at degree
 
 ## Proof and review
 
-OpenAI Codex developed the argument and wrote the manuscript. Separate OpenAI Codex readings checked the underlying arguments and compared the sources. This is a written proof. The theorem has no formal proof or external referee report here. We make no priority claim.
+OpenAI Codex developed the argument and wrote the manuscript. Separate OpenAI Codex readings checked the underlying arguments and compared the sources. This is a written proof. The theorem has no external referee report here. We make no priority claim.
 
 - Full proof · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-continuum-lemniscate-area/PROOF.md>
 - Source comparison and checks · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-continuum-lemniscate-area/REVIEW.md>
-**Lean status:** none. The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-continuum-lemniscate-area) is a statement with a proof placeholder. The result has a written proof only.
+
+**Lean status:** full. The area estimate, the weak fourth-power bound for inverse derivatives and the estimates for zeros in a disk are [formalized in Lean](FORMALIZATION.md) without assumptions.
 
 <details>
 <summary>Citation</summary>
