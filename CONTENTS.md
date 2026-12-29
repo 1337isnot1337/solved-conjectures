@@ -1186,7 +1186,7 @@ These entries have later solutions, pending claims or earlier work that affects 
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Mauldin’s matrix-ring dimension problem](results/mauldin-matrix-subrings/) | The dimensions above one for Borel subrings of the real two-by-two matrices are 2, 3 and 4. An analytic subring of any finite real coordinate product has dimension zero or at least one. | ⬜ Not formalized | [Proof](results/mauldin-matrix-subrings/PROOF.md) · [Sources and self-audit](results/mauldin-matrix-subrings/REVIEW.md) · [Algebra check](results/mauldin-matrix-subrings/check.py) |
+| [Mauldin’s matrix-ring dimension problem](results/mauldin-matrix-subrings/) | The dimensions above one for Borel subrings of the real two-by-two matrices are 2, 3 and 4. An analytic subring of any finite real coordinate product has dimension zero or at least one. | 🟡 Partial | [Proof](results/mauldin-matrix-subrings/PROOF.md) · [Sources and self-audit](results/mauldin-matrix-subrings/REVIEW.md) · [Algebra check](results/mauldin-matrix-subrings/check.py) · [Lean scope](results/mauldin-matrix-subrings/FORMALIZATION.md) |
 
 ## Discrepancy of arithmetic progressions
 

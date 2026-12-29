@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Partial Lean proof on Mauldin’s matrix-ring dimension problem
+
+New Lean modules prove that [Borel subrings of the real two-by-two matrices have the dimensions 2, 3 and 4 above dimension one](results/mauldin-matrix-subrings/FORMALIZATION.md), assuming a Fourier decay theorem of Orponen, de Saxcé and Shmerkin. Frostman’s lemma for analytic sets and the Edgar–Miller theorems are proved.
+
 ## 29 December 2026 — Lean proof on blowups of apex-forests
 
 New Lean modules prove that [every graph with n vertices in a proper minor-closed class is contained in a blowup of an apex-forest with parts of order √n](results/apex-forest-blowups/FORMALIZATION.md). This answers a problem of Distel and coauthors. The excluded grid theorem is proved as well.

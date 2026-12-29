@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 624 ranked results:** ✅ 425 verified · 🟡🟢 95 partial · ⬜ 104 none
+**Lean proofs of the 624 ranked results:** ✅ 425 verified · 🟡🟢 96 partial · ⬜ 103 none
 ## Results
 
 The table counts results. A single entry can address several questions or strengthen an earlier answer. The symbols describe Lean coverage of the listed result. See [proof credits](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/prior-art-audit-20261214/lean-credit.md), [third catalogue review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/third-catalogue-review-20261228.md) and [priority corrections](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/priority-20261228.md).
@@ -48,7 +48,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **52.** [Algom’s problem on the rate of equidistribution for self-similar measures](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/effective-self-similar-normality/README.md) | ✅ | **339.** [Faustini–Ferroni–Piazza’s simplex conjecture for augmented Chow polynomials](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/augmented-chow-simplex-minimum/README.md) | ⬜ |
 | **53.** [Bugeaud’s unequal approximation exponents on the middle-third Cantor set](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cantor-mahler-koksma/README.md) | ✅ | **340.** [Caiolo–Ferroni–Hoster conjecture](results/caiolo-ferroni-hoster/) | ✅ |
 | **54.** [Bugeaud’s irrationality exponent problem for lacunary binary sums](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-lacunary-irrationality/README.md) | ⬜ | **341.** [Chen–Khare–Sahi's conjecture](results/chen-khare-sahi-macdonald/) | ✅ |
-| **55.** [Bugeaud’s self-normality question for Cantor parameters](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-cantor-self-normal/README.md) | 🟡 | **342.** [Mauldin’s matrix-ring dimension problem](results/mauldin-matrix-subrings/) | ⬜ |
+| **55.** [Bugeaud’s self-normality question for Cantor parameters](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-cantor-self-normal/README.md) | 🟡 | **342.** [Mauldin’s matrix-ring dimension problem](results/mauldin-matrix-subrings/) | 🟡 |
 | **56.** [Bugeaud’s digit frequencies and the dimension of badly approximable sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/README.md) | 🟡 | **343.** [Brown–Cameron’s independence-root sector and stability problems](results/brown-cameron-stability/) | ✅ |
 | **57.** [Queffélec’s question on normal continued fractions and low digit complexity](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/queffelec-continued-fraction-normal/README.md) | 🟡 | **344.** [Ferroni–Higashitani’s edge-polytope Ehrhart positivity conjecture](results/ferroni-higashitani-edge-polytope-ehrhart/) | ✅ |
 | **58.** [Recurrent continued fraction patterns in integer multiples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/continued-fraction-patterns-multiples/README.md) | ⬜ | **345.** [Ferroni–Pagaria–Vecchi’s type B real-rootedness conjecture](results/ferroni-pagaria-vecchi-type-b/) | ✅ |
