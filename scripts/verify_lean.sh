@@ -12032,6 +12032,22 @@ modules=(
   Conjectures.FreeGroupsSuitableSets.Scattered
   Conjectures.FreeGroupsSuitableSets.Thin
   Conjectures.FreeGroupsSuitableSets
+  Conjectures.PolynomialRemovalThresholdsDense.Arcs
+  Conjectures.PolynomialRemovalThresholdsDense.Behrend
+  Conjectures.PolynomialRemovalThresholdsDense.Box
+  Conjectures.PolynomialRemovalThresholdsDense.Circular
+  Conjectures.PolynomialRemovalThresholdsDense.Construction
+  Conjectures.PolynomialRemovalThresholdsDense.Defs
+  Conjectures.PolynomialRemovalThresholdsDense.Density
+  Conjectures.PolynomialRemovalThresholdsDense.Examples
+  Conjectures.PolynomialRemovalThresholdsDense.Extension
+  Conjectures.PolynomialRemovalThresholdsDense.LowerBound
+  Conjectures.PolynomialRemovalThresholdsDense.Multiplicative
+  Conjectures.PolynomialRemovalThresholdsDense.Sampling
+  Conjectures.PolynomialRemovalThresholdsDense.Structure
+  Conjectures.PolynomialRemovalThresholdsDense.Tight
+  Conjectures.PolynomialRemovalThresholdsDense.UpperBound
+  Conjectures.PolynomialRemovalThresholdsDense
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

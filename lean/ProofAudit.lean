@@ -20498,7 +20498,28 @@ run_cmd do
     `FreeGroupsSuitableSets.finite_bad,
     `FreeGroupsSuitableSets.isClosed_of_inter_words,
     `FreeGroupsSuitableSets.separable_suitable,
-    `FreeGroupsSuitableSets.duplicate_suitable]
+    `FreeGroupsSuitableSets.duplicate_suitable,
+    `PolynomialRemovalThresholdsDense.theorem_1,
+    `PolynomialRemovalThresholdsDense.theorem_2,
+    `PolynomialRemovalThresholdsDense.theorem_3,
+    `PolynomialRemovalThresholdsDense.corollary_4a,
+    `PolynomialRemovalThresholdsDense.corollary_4a_infinite,
+    `PolynomialRemovalThresholdsDense.corollary_4b,
+    `PolynomialRemovalThresholdsDense.corollary_4b_five,
+    `PolynomialRemovalThresholdsDense.exists_between_fifth_third,
+    `PolynomialRemovalThresholdsDense.exists_value_ne_odd_reciprocal,
+    `PolynomialRemovalThresholdsDense.lemma_5,
+    `PolynomialRemovalThresholdsDense.lemma_6,
+    `PolynomialRemovalThresholdsDense.polyRemovalThreshold_le_homThreshold,
+    `PolynomialRemovalThresholdsDense.multiplicative,
+    `PolynomialRemovalThresholdsDense.hom_circularClique_iff,
+    `PolynomialRemovalThresholdsDense.chromaticNumber_eq_ceil,
+    `PolynomialRemovalThresholdsDense.isLeast_circularChromaticNumber,
+    `PolynomialRemovalThresholdsDense.isGreatest_removalDensity,
+    `PolynomialRemovalThresholdsDense.polyRemovalThreshold_cycleGraph_ge,
+    `PolynomialRemovalThresholdsDense.polyRemovalThreshold_completeGraph_ge,
+    `PolynomialRemovalThresholdsDense.polyRemovalThreshold_graphH8_ge,
+    `PolynomialRemovalThresholdsDense.nonempty_cycleGraph_iso_circularClique]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
