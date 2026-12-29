@@ -7,6 +7,60 @@
 namespace starting {
 #include "avoidance.cpp"
 
+I square_sum; // Upper bound on the sum of squared degrees for this m.
+
+// Upper bound on the sum of h^2 over the 33 * choose(16,b) closed supports of size 3k.
+I second_bound(int k, I first) {
+    int b = 3 * k / 2, s = k % 2;
+    I a = square_sum, t = 12 * m - 3 * 528;
+    I B = (1 + s) * (3 * m - 528);
+    I C = 27 * m + 528;
+    I xx[] = {s ? 33LL * (m - 16) * (m - 16) : 27LL * m * m + a,
+              27 * a + 9 * m * m - 186 * m + 528 + t,
+              12 * (B + 3 * C)};
+    I xy[] = {(m - 16) * B, 92 * 2 * B, 12 * B};
+    I yy[] = {32 * (1 + s) * B, (32 + 4 * s) * 2 * B, (4 + 4 * s) * B};
+    I answer = 8 * C * choose(10, b - 3);
+    for (int j = 0; j <= 2; ++j) {
+        answer += xx[j] * choose(10, b - 6 + j);
+        answer += 2 * xy[j] * choose(10, b - 5 + j);
+        answer += yy[j] * choose(10, b - 4 + j);
+    }
+    if (s) answer += 2 * b * first - 33 * b * b * choose(16, b);
+    return answer;
+}
+
+// Quadratic corrections in the two support counts.
+I corrected(int k, const Table &x, const Table &y, I left, I right, int lo, int hi) {
+    constexpr int charges[4][5][4] = {
+        {{2560980, 285239, 0, 297}, {2411480, 283658, 0, 291}, {2108822, 266434, 0, 240},
+          {2064788, 237989, 0, 176}, {2076729, 248750, 0, 199}},
+        {{1474039, 341166, 17293, 556}, {1437723, 336460, 17240, 524},
+          {1231021, 319164, 11116, 425}, {1210641, 180504, 10080, 0}, {1134516, 175835, 7433, 0}},
+        {{1157195, 562553, 10561, 1693}, {1132673, 558783, 10010, 1630},
+          {1044955, 580428, 8943, 1599}, {960630, 243785, 6254, 0}, {683582, 224079, 1148, 0}},
+        {{875716, 666159, 5311, 2938}, {873567, 665267, 5318, 2901},
+          {831004, 660457, 4745, 2700}, {533542, 355739, 522, 0}, {518754, 325172, 626, 0}}
+    };
+    I n = 33 * choose(16, 3 * k / 2);
+    I sx = second_bound(k, left), sy = second_bound(11 - k, right);
+    assert(sx * n >= left * left && sy * n >= right * right);
+    I best = scale;
+    for (const auto &row : charges[k - 2]) {
+        I a = row[0], b = row[1], c = row[2], d = row[3], peak = -inf;
+        assert(c >= 0 && d >= 0);
+        for (int i = x.first; i <= x.last; ++i) if (x.value[i] >= 0)
+            for (int j = max(y.first, lo - i); j <= min(y.last, hi - i); ++j)
+                if (y.value[j] >= 0)
+                    peak = max(peak, up(x.value[i] * y.value[j], scale)
+                               + i * (a - c * i) + j * (b - d * j));
+        assert(peak != -inf);
+        best = min(best, peak + up(c * sx + d * sy - a * left - b * right, n));
+    }
+    assert(best >= 0);
+    return best;
+}
+
 constexpr int data[4][9] = {
     {2, 2, 7, 7350, 7350, 280, 4039, 4039, 0},
     {2, 3, 6, 6650, 2300, 330, 5500, 1710, 221},
@@ -53,6 +107,7 @@ I disjoint_lower() {
         bound = max(bound, square_bound(lost, a));
     assert(bound >= 0);
     I A = 33 * 48 * 48 - 96 * 3 * lost + bound;
+    square_sum = A;
     return m * (m - 1) - (432 * A + 9 * m * m) / 496;
 }
 
@@ -183,6 +238,8 @@ void write_events() {
                 } else {
                     assert(e.base == excess[All][k][z][g]);
                 }
+                for (int j = 0; j <= 1; ++j)
+                    print(-2, j, -1, singleton[k][z][g][j]);
                 print(-1, -1, -1, e.base);
                 for (int t = 0; t < 13; ++t) {
                     print(t, -1, -1, e.one[t]);

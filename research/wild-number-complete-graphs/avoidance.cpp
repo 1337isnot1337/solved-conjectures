@@ -69,8 +69,9 @@ struct Table {
 
 int m; // number of distinct forbidden triples
 
-// An optional lower bound on the ordered disjoint count at this level only.
-Table avoid(int q, int j, bool upper, I extra = 0) {
+// Optional lower bound on ordered disjoint pairs and root-mate constraint.
+// Both are applied at this level only.
+Table avoid(int q, int j, bool upper, I extra = 0, bool rooted = false) {
     Table a{};
     if (!q) {
         a.value[0] = upper ? up(scale, j) : down(scale, j);
@@ -80,6 +81,7 @@ Table avoid(int q, int j, bool upper, I extra = 0) {
     int p = 33 - q, c = labels(q);
     int lost = 528 - m, spare = 3 * m - 528;
     a.first = max({0, (c - pairs(p) + 2) / 3, c - lost - min(pairs(p), triples(p))});
+    if (rooted && q % 2) a.first = max(a.first, q / 2);
     a.last = min({m - (528 - c + 2) / 3, pairs(q), triples(q), c, (c + spare) / 3});
     int r = max({0, q - 17, 3 * (q - 17) - lost});
     int s = min(3 * (q - 1) / 2, pairs(q - 1));
@@ -99,6 +101,7 @@ Table avoid(int q, int j, bool upper, I extra = 0) {
             I base = h * (h - 1);
             lo = max(lo, base - down(18LL * h * h + (q - 6) * (q - 1) * t,
                                     4 * (q - 1)));
+            if (rooted && q % 2) hi = min(hi, 1LL * (h - q / 2) * (h + q / 2 - 5));
             hi = min(hi, base + t - up(9LL * h * h, q));
             hi = min(hi, h * (q - 5) +
                      down(1LL * h * h * (triples(q - 3) - (q - 5)), triples(q)));
@@ -119,10 +122,18 @@ Table avoid(int q, int j, bool upper, I extra = 0) {
     return a;
 }
 
+#ifdef COST_ONE
+I corrected(int, const Table&, const Table&, I, I, int, int);
+#endif
+
 // Contribution of the coloured cuts of k triples to E[Y 1_Z].
 I cuts(int k) {
     int q = 3 * k, b = q / 2;
+#ifdef COST_ONE
+    Table x = avoid(q, 0, true, 0, true), y = avoid(33 - q, 0, true, 0, true);
+#else
     Table x = avoid(q, 0, true), y = avoid(33 - q, 0, true);
+#endif
     I n = 33 * choose(16, b), left = 0, right = 0;
     for (int u = 0; u <= 1; ++u)
         for (int i = 0; i <= 1; ++i) {
@@ -159,6 +170,9 @@ I cuts(int k) {
         else low = middle + 1;
     }
     I value = price(low);
+#ifdef COST_ONE
+    value = min(value, corrected(k, x, y, left, right, lo, hi));
+#endif
     assert(0 <= value && value <= scale);
     return up(value * n * choose(11, k), choose(33, q));
 }

@@ -1,6 +1,6 @@
 # Repairs breaking at most one other colour
 
-For every minimum proper edge colouring of $`K_{33}`$ or $`K_{34}`$, we can either win or find a layout with a single disconnected colour and **five distinct exchanges** each of which connects that colour and breaks at most one other. At order 34 the singleton can be prescribed. If there is no winning layout, at least **413 layouts per million** admit **nine** such exchanges each. In the latter case there are also [cycles of reversible repairs](#cycles-of-repairs-when-there-is-no-win), allowing a single isolated triple on intermediate layouts.
+For every minimum proper edge colouring of $`K_{33}`$ or $`K_{34}`$, we can either win or find a layout with a single disconnected colour and **seven distinct exchanges** each of which connects that colour and breaks at most one other. At order 34 the singleton can be prescribed. If there is no winning layout, at least **468 layouts per million** admit **thirteen** such exchanges each. In the latter case there are also [cycles of reversible repairs](#cycles-of-repairs-when-there-is-no-win), allowing a single isolated triple on intermediate layouts. For at most 331 distinct forbidden triples the cycles can be chosen [entirely within the eligible layouts](#cycles-entirely-within-the-eligible-layouts).
 
 This is a written partial result on #155 ([tracking note](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7655134056)) and [Dawkins, Nappo, Tong and Zimbizi, Conjecture 6.1](https://arxiv.org/html/2610.22142v1#S6). A newly failed colour can replace the old one. Different exchanges can break the same colour. A win gives 22 wild edges by taking a tree on each triple. The argument leaves the unrestricted cases open.
 
@@ -16,13 +16,15 @@ E_q=E\cap\{2L_0+L_1>q\}.
 
 | $`q`$ | Lower bound on $`2\Pr(W)+\Pr(E_q)`$ in ppm | Minimum number of repairs of cost at most one on $`E_q`$ | Minimum if there are no wins |
 | ---: | ---: | ---: | ---: |
-| 0 | 10,786 | 1 | 1 |
-| 2 | 8,453 | 2 | 3 |
-| 4 | 5,959 | 3 | 5 |
-| 6 | 3,286 | 4 | 7 |
-| 8 | 413 | 5 | 9 |
+| 0 | 15,430 | 1 | 1 |
+| 2 | 13,355 | 2 | 3 |
+| 4 | 11,135 | 3 | 5 |
+| 6 | 8,757 | 4 | 7 |
+| 8 | 6,201 | 5 | 9 |
+| 10 | 3,446 | 6 | 11 |
+| 12 | 468 | 7 | 13 |
 
-On $`E_q`$, the inequality $`2(L_0+L_1)\gt q`$ gives the third column. As $`W`$ and $`E_q`$ are disjoint, half the weighted bound is a lower bound on $`\Pr(W\cup E_q)`$. Thus at least 5,393 layouts per million win or admit a repair of cost at most one. A cost-zero repair wins, so in the absence of a win every repair costs at least one.
+On $`E_q`$, the inequality $`2(L_0+L_1)\gt q`$ gives the third column. As $`W`$ and $`E_q`$ are disjoint, half the weighted bound is a lower bound on $`\Pr(W\cup E_q)`$. Thus at least 7,715 layouts per million win or admit a repair of cost at most one. A cost-zero repair wins, so in the absence of a win every repair costs at least one.
 
 Krystian Boruszewski's [one-failure theorem](https://github.com/NOELOO6/wild-number/tree/94729409d8ef452d4998e4e6e83ae3c95839bf37/cases/two-triple-cuts/one-failure) gives starting layouts, and his [order-15 transfer](https://github.com/NOELOO6/wild-number/tree/94729409d8ef452d4998e4e6e83ae3c95839bf37/cases/k15/swap-protection) uses prices to study exchanges.
 
@@ -30,7 +32,7 @@ At order 33 his [repair count](https://github.com/NOELOO6/wild-number/blob/94729
 
 We build on [#3155](https://github.com/1337isnot1337/solved-conjectures/pull/3155), which gives the [order-33 starting count](avoidance.md) and the [crossing bound](repair.md). The latter gave cost two in general and cost one with at most 311 distinct rooted triples. The [single-failure example](switch33.md#two-examples) precludes a cost-one guarantee from every eligible layout.
 
-Two refinements improve the starting count. We constrain the distribution of repeated rooted triples and count partitions in which one colour has several components. We then remove from the repair estimate contributions from layouts containing a forbidden triple.
+We improve the starting count by controlling the degrees of repeated triples, bounding second moments on closed supports and counting partitions in which one colour has several components. We then remove from the repair estimate contributions from layouts containing a forbidden triple.
 
 ## Counting starting layouts
 
@@ -68,7 +70,70 @@ Let $`A=\sum_v d_v^2=33\cdot48^2-96\cdot3L+\sum_v\delta_v^2`$ and $`B=\sum_P t_P
 A-B\le\frac{432A+9m^2}{496}.
 ```
 
-Substitute the upper bound on $`A`$ and round the right side down. Subtract this from $`m(m-1)`$ for a lower bound on the ordered disjoint count. Use it alongside the original bounds at the top step of the [avoidance recurrence](avoidance.md#the-recurrence). All smaller regions use the original recurrence.
+Substitute the upper bound on $`A`$ and round the right side down. Subtract this from $`m(m-1)`$ for a lower bound on the ordered disjoint count. Use it alongside the original bounds at the top step of the [avoidance recurrence](avoidance.md#the-recurrence). Recursive calls on smaller regions use the original recurrence.
+
+## Second moments on closed supports
+
+We sharpen the upper bound on $`\mathbb E[Y1_Z]`$ from [the cut calculation](avoidance.md#applying-the-tables). For either side of a cut use $`q=3k`$, $`2\le k\le9`$, $`b=\lfloor q/2\rfloor`$ and $`\epsilon=k\bmod2`$. For each colour $`c`$ choose $`b`$ of its 16 ordinary edges and include its root mate exactly when $`\epsilon=1`$. Write $`h`$ for the number of distinct forbidden triples in the resulting support.
+
+If the support is odd, it contains $`b`$ mandatory forbidden triples, one per selected edge with the root mate. Each other forbidden triple is disjoint from at most $`b-2`$ of them, since it either meets the mate or uses points from at least two selected edges. The ordered disjoint count is therefore at most
+
+```math
+(h-b)(h-b-1)+2(h-b)(b-2)=(h-b)(h+b-5).
+```
+
+Use this at the first avoidance step on the odd side of each cut.
+
+For a fixed $`c`$, discard all triples through the root mate when $`\epsilon=0`$. When $`\epsilon=1`$, set aside the 16 triples consisting of its root mate and an ordinary edge of $`c`$. They contribute exactly $`b`$ on every choice of edges. Each remaining forbidden triple meets two or three ordinary edges of $`c`$. Call this set of edges its footprint. Summed over $`c`$, the numbers with the two footprint sizes are
+
+```math
+a_2=(1+\epsilon)(3m-528),\qquad a_3=27m+528
+```
+
+by the [four incidence counts](avoidance.md#applying-the-tables). For a set $`J`$ of $`j`$ ordinary edges of $`c`$, let $`X_J`$ count remaining triples whose footprint contains $`J`$ and $`R_J`$ count those among them with footprint size two. Use the following upper bounds on the indicated sums over $`c,J`$.
+
+| $`j`$ | $`\sum X_J^2`$ | $`\sum X_JR_J`$ | $`\sum R_J^2`$ |
+| ---: | ---: | ---: | ---: |
+| 0 | $`33(m-16)^2`$ if odd, $`27m^2+A`$ if even | $`(m-16)a_2`$ | $`32(1+\epsilon)a_2`$ |
+| 1 | $`27A+9m^2-186m+528+B`$ | $`92\cdot2a_2`$ | $`(32+4\epsilon)2a_2`$ |
+| 2 | $`12(a_2+3a_3)`$ | $`12a_2`$ | $`(4+4\epsilon)a_2`$ |
+| 3 | $`8a_3`$ | 0 | 0 |
+
+Here use the preceding bound on $`A`$ and $`B\le12m-3\cdot528`$, since $`t_P^2\le4t_P-3`$ and $`\sum_P t_P=3m`$. The linear sums of $`X_J,R_J`$ are $`\binom2j a_2+\binom3j a_3`$ and $`\binom2j a_2`$. The following counts give the entries.
+
+* For $`j=0`$, the number remaining is $`m-16`$ if odd and $`m-d_v`$ if even, where $`v`$ runs once through all points as root mate. Each whole edge gives at most two remaining triples. The mate contributes at most $`48-16`$ more when included.
+* For $`J=\{xy\}`$, $`X_J\le d_x+d_y-t_{xy}-1`$, removing the mandatory triple after counting the union. This is at most 92 since at most 45 labels through $`x`$ avoid $`y`$. Squaring the bound and summing once over each pair gives the displayed expression by $`\sum_v d_v=3m`$ and $`\sum_{P\ni v} t_P=2d_v`$. For $`R_J`$ there are at most two remaining triples using $`xy`$ and two per other whole edge. If odd, the pairs joining the mate to $`x,y`$ each give at most two more after removing the mandatory triple.
+* For two edges, the four pairs across them give at most 12 triples. For a footprint of size two choose one whole edge and a point of the other, or in the odd case the mate and one point from each. For three edges choose one point per edge.
+
+Write $`P_j,Q_j,T_j`$ for the three table entries. Sum over the $`n=33\binom{16}b`$ choices of colour and support. We have
+
+```math
+\sum (h-\epsilon b)^2\le
+\sum_{j=0}^3\left(
+P_j\binom{10}{b-6+j}
++2Q_j\binom{10}{b-5+j}
++T_j\binom{10}{b-4+j}
+\right).
+```
+
+Indeed for an ordered pair of footprints of sizes $`u,v`$ meeting in $`r`$ edges, the number of choices containing both is
+
+```math
+\binom{16-u-v+r}{16-b}
+=\sum_{j=0}^r\binom rj\sum_{i=0}^{6-u-v}
+ \binom{6-u-v}i\binom{10}{b-6+j+i}.
+```
+
+The equality is Vandermonde’s identity for group sizes $`r,6-u-v,10`$, with out-of-range binomials zero. In the sum over pairs, $`\binom rj`$ counts common $`j`$-sets of edges, and $`6-u-v`$ counts the footprints of size two among the pair. Thus the three coefficients for $`i=0,1,2`$ sum over pairs to the three indicated products, with a factor of two for the middle one. Add $`\epsilon(2b\sum h-b^2 n)`$ to bound $`\sum h^2`$, using the known first moment.
+
+Let $`h,h'`$ be the counts on the two sides, $`u(h),u'(h')`$ the upper avoidance bounds, $`\mu,\mu'`$ the means and $`V,V'`$ the upper bounds just proved on the mean squares. For new price variables $`a,b,c,d`$ with $`c,d\ge0`$ the mean conditional avoidance probability is at most
+
+```math
+\max_{h,h'}\big(u(h)u'(h')+a h+b h'-c h^2-d(h')^2\big)
+-a\mu-b\mu'+cV+dV'.
+```
+
+This follows by taking expectations after bounding the expression inside the maximum. The function `corrected` in [the checker](cost-one.cpp) uses the same admissible count ranges as the linear bound and five price rows per cut size, in units of $`10^{-8}`$. It rounds upper bounds upwards and takes the best bound including the original linear one.
 
 ## Coarsenings of the components
 
@@ -103,7 +168,7 @@ For the positive term the possible sizes are $`(2,2,7),(2,3,6),(2,4,5),(3,4,4)`$
 -\sum_i a_i\mu_m(k_i).
 ```
 
-The minimum uses every possible table index, with the same restrictions for odd sizes and for size two as in the starting count. Take the better of zero and two such bounds. Write $`B_m`$ for the improved starting bound. Its minimum over $`176\le m\le528`$ is at least 76,171 ppm, giving at least 38,085 ppm for $`W\cup E`$.
+The minimum uses every possible table index, with the same restrictions for odd sizes and for size two as in the starting count. Take the better of zero and two such bounds. Write $`B_m`$ for the improved starting bound. Its minimum over $`176\le m\le528`$ is at least 79,442 ppm, giving at least 39,721 ppm for $`W\cup E`$.
 
 ## Which charges can be discarded?
 
@@ -206,7 +271,7 @@ A_{mk}=
 \frac{U_{mk}}{\sigma_k}.
 ```
 
-The checker evaluates this for all 353 integer values of $`m`$. The minima for all five rows occur at $`m=406`$ in this bound.
+The checker evaluates this for all 353 integer values of $`m`$. The minima for all seven rows occur at $`m=527`$ in this bound. At $`m=528`$ the expression is negative for $`q=13`$. This limits what the estimate proves.
 
 ## Cycles of repairs when there is no win
 
@@ -228,32 +293,96 @@ The checker verifies for every $`m`$ that
 
 ```math
 \frac{4056}{72}\left(B_m-\sum_k A_{mk}\right)-2B_m-J_m
-\ge 0.089.
+\ge 0.320.
 ```
 
-Since $`e\ge B_m`$, we have $`D_E-(2e+j)N\ge0.089N`$. An edge within $`E`$ contributes twice to $`D_E`$, and an edge between $`E`$ and $`J`$ contributes once. In a forest the former edges number at most $`eN`$ and all edges at most $`(e+j)N`$, contradicting the bound. In particular the graph has a nonempty 2-core.
+Since $`e\ge B_m`$, we have $`D_E-(2e+j)N\ge0.320N`$. An edge within $`E`$ contributes twice to $`D_E`$, and an edge between $`E`$ and $`J`$ contributes once. In a forest the former edges number at most $`eN`$ and all edges at most $`(e+j)N`$, contradicting the bound. In particular the graph has a nonempty 2-core.
 
 For the quantitative assertion, prune vertices of degree at most one. The sum of degrees on the remaining $`E`$ minus twice their number and minus the number of remaining $`J`$ cannot decrease. Removing an $`E`$ vertex costs at most two in the sum, and removing a $`J`$ vertex costs at most one. For the resulting $`v`$ vertices and $`M`$ edges the expression is at most $`2(M-v)`$, since all remaining $`J`$ have degree at least two. Thus
 
 ```math
-M-v\ge0.044N.
+M-v\ge0.160N.
 ```
 
-After removing the vertices of fewer than $`10^{13}`$ cycles of length at most $`2000`$ and pruning again, the excess $`M-v`$ has dropped by at most $`270\cdot2000\cdot10^{13}<0.010N`$. Writing $`M,v`$ for the new counts, the graph is nonempty and $`M-v\ge 0.034N\ge v/30`$ since $`v\le N`$.
+After removing the vertices of fewer than $`10^{14}`$ cycles of length at most $`500`$ and pruning again, the excess $`M-v`$ has dropped by at most $`270\cdot500\cdot10^{14}<0.023N`$. Writing $`M,v`$ for the new counts, the graph is nonempty and $`M-v\ge 0.137N\ge v/8`$ since $`v\le N`$.
 
 For completeness we give the short walk argument for finding the next cycle, following [Alon, Hoory and Linial, *The Moore bound for irregular graphs*](https://web.math.princeton.edu/~nalon/PDFS/ahl1.pdf#page=2). Start with a uniform directed edge, and at every step choose uniformly among continuations without immediate reversal. The directed edge stays uniform, since each edge leaving a vertex of degree $`d`$ has $`d-1`$ equiprobable predecessors. For the degree $`d`$ at the end of a uniform directed edge,
 
 ```math
 \mathbb E\log_2(d-1)
 =\frac{\sum_x d_x\log_2(d_x-1)}{2M}
-\ge\frac{3(M-v)}M\ge\frac3{31}.
+\ge\frac{3(M-v)}M\ge\frac3{9}.
 ```
 
-Indeed $`(d-1)^d\ge 2^{3(d-2)}`$ by direct comparison for $`2\le d\le8`$ and by $`d-1\ge8`$ thereafter. For a sampled walk of length $`1000`$ the reciprocal of its probability is $`2M`$ times the product of $`d-1`$ at the $`999`$ intermediate visits. Its expectation is the number of possible walks. By convexity of the exponential it is at least $`2M\cdot2^{999\cdot3/31}>2M\cdot2^{70}>v^2`$, using $`v\le N<2^{70}`$. Without a cycle of length at most $`2000`$ each walk would be a simple path uniquely determined by its ordered endpoints, which is impossible. Iteration gives at least $`10^{13}`$ vertex-disjoint cycles of repairs, each of length at most $`2000`$.
+Indeed $`(d-1)^d\ge 2^{3(d-2)}`$ by direct comparison for $`2\le d\le8`$ and by $`d-1\ge8`$ thereafter. For a sampled walk of length $`250`$ the reciprocal of its probability is $`2M`$ times the product of $`d-1`$ at the $`249`$ intermediate visits. Its expectation is the number of possible walks. By convexity of the exponential it is at least $`2M\cdot2^{249\cdot3/9}>2M\cdot2^{70}>v^2`$, using $`v\le N<2^{70}`$. Without a cycle of length at most $`500`$ each walk would be a simple path uniquely determined by its ordered endpoints, which is impossible. Iteration gives at least $`10^{14}`$ vertex-disjoint cycles of repairs, each of length at most $`500`$.
+
+## Cycles entirely within the eligible layouts
+
+Continue assuming no win. Let $`s`$ be the number of forbidden triples with exactly one label. If
+
+```math
+4m+s\le1556\qquad\text{or}\qquad s\le181,
+```
+
+there are at least $`10^{12}`$ vertex-disjoint cycles of length at most $`2500`$ **using only eligible layouts**. This includes every $`m\le331`$, since $`s\le\lfloor(3m-528)/2\rfloor`$. If $`n_3`$ counts triples of multiplicity three, then $`s=2m-528+n_3`$. Thus the second condition includes every $`m\le354`$ with $`n_3=0`$.
+
+We give extra weight to a broken colour only when it can be the sole failure isolating a triple. Fix $`c,S`$ as before and a successful colour $`d\ne c`$. Of the $`D_d`$ damaging crossing exchanges let $`r`$ isolate a triple with the root and let $`r_1`$ of those isolate a singly labelled triple. Any repair of cost one leading to $`J`$ counts in $`r_1`$. Thus if $`L`$ is the degree within $`E`$,
+
+```math
+\sum_{d\ne c}(D_d+r_1)\ge 2R-L.
+```
+
+For each successful colour in the [All test](repair.md#a-bound-on-the-exceptional-layouts) write $`f(x)=(x-Q\cdot Z_d)_+`$. The increase in charge from using $`D_d+r_1`$ is at most $`r_1\lambda`$, by convexity, where
+
+```math
+\lambda=\frac{f(D_d+r)-f(D_d)}r
+```
+
+for positive $`r`$, and zero otherwise. Bound the old charge on $`Z`$ as before and the increase on all layouts.
+
+### Counting the increase
+
+Write $`T`$ for the root mate of $`d`$ together with the ends of an ordinary matching edge $`a`$ of $`d`$. An exchange isolating $`T`$ must have had two of its points in one block and the third across the cut. There is then exactly one such exchange. Thus the $`r`$ exchanges divide into two groups.
+
+* Each loop in the side opposite the root mate contributes one. The corresponding $`a`$ lies wholly on that side.
+* If $`a`$ crosses the cut it contributes one exactly when its end on the root mate's side shares the mate's block.
+
+These are all possibilities. Each exchange isolates just one rooted triple. There are at most six loops by the cycle rank of the connected graph on 12 vertices with 17 edges, and at most two exchanges in the second group, so $`r\le8`$. The existing counts of all damaging exchanges and of those leaving at least two triples on both sides give $`r`$ by subtraction.
+
+For a fixed signature $`k,z,g`$ let $`j`$ count ends of $`a`$ in $`S`$. Write $`u_{kzgj}`$ for the conditional expectation of $`\lambda`$ times the indicator that this particular edge contributes an exchange, using zero on unsuccessful matchings. The expectation is identical for each edge with the same $`j`$ by symmetry of the assignment to positions. For each group above sum $`\lambda`$ times the group size with the usual matching weights, normalize by the matching count and divide by the number of possible edges. For the first group the divisor is $`g`$ when $`z=0`$ and $`17-3k+g`$ when $`z=1`$. For the second it is $`3k-z-2g`$. Set absent contributions to zero. The C++ sums use scale $`72\cdot840`$ since every possible positive $`r`$ divides 840. The Python checker rounds each $`u`$ up at scale $`10^9`$.
+
+Fix a singly labelled $`T`$ with its unique colour $`d`$. Among the other 32 colours $`c`$, two have their root mate in $`T`$ and two have an ordinary pair in $`T`$. Indeed each group comes from two edges of the complete graph, after excluding $`d`$. The groups are disjoint because simultaneous occurrence would give another label. The other 28 have neither property.
+
+For each $`k`$ and each of the three groups take the maximum sum of $`u_{kzgj}`$ over all supports of $`c`$ for any alternating cycle list and position of $`a`$ in that group. Denote the maxima for neither, root mate and pair by $`M_0,M_1,M_2`$. The usual cycle count now marks the edge $`a`$ of $`d`$ and records the sum $`j`$ of its two adjacent bits. On the root cycle the first ordinary edge of $`d`$ gives the root-mate group and the last ordinary edge gives the pair group. If these coincide the position is excluded. Other positions give neither. On a cycle away from the root one representative position suffices by rotation.
+
+Sum over $`c`$ and multiply by the probability of realizing a support, as in the charge bound. Each singly labelled triple therefore adds at most
+
+```math
+\sum_{k=2}^5
+ \frac{\binom{11}k(28M_0+2M_1+2M_2)}
+      {\binom{33}{3k}\sigma_k}
+\le \rho=\frac{230171}{10^9}
+```
+
+to the expected normalized charge.
+
+### Degree and cycle bounds
+
+Let $`D`$ be the degree sum in the graph induced on $`E`$. The same argument as for $`D_E`$ gives
+
+```math
+D/N\ge \frac{4056}{72}\left(e-\sum_k A_{mk}-\rho s\right).
+```
+
+The checker substitutes $`B_m`$ for $`e`$ to lower-bound $`D/N-2e`$, using the largest $`s`$ permitted by either condition and the multiplicity bounds. The minimum is at least $`0.048`$. Hence the number of edges minus vertices is at least $`0.024N`$. Apply the preceding cycle argument within $`E`$. Removing fewer than $`10^{12}`$ cycles of length at most $`2500`$ costs at most $`270\cdot2500\cdot10^{12}<0.0012N`$ in this excess. After pruning, $`M-v\ge v/45`$ and the walk argument with length $`1250`$ applies since $`1249\cdot3/46>70`$.
+
+The same inequality gives nonempty cores within $`E`$ of minimum degree 3, 5, 10 and 20 when $`m`$ is at most 328, 317, 284 and 184 respectively. For a new one-factorization agreeing with a Steiner colouring on all but at most $`t`$ colours, $`m\le176+16t`$ and $`s\le16t+\binom t2`$. Changed colours supply at most $`16t`$ labels. An old triple labelled by a surviving colour can be singly labelled only if two other colours of its block were changed. A pair of changed colours determines a pair of old root mates, which belongs to just one Steiner block. For $`t=6,7,8,9,10`$ the checker obtains nonempty 12-, 10-, 8-, 6- and 2-cores within $`E`$, respectively. For each claimed core of minimum degree $`b`$, it checks $`D/N>2(b-1)e`$, which suffices by deleting vertices of degree below $`b`$.
+
+At $`m=s=528`$ the bound using $`B_m`$ gives a negative estimate for $`D/N-2e`$. The general cycle argument still allows intermediate layouts in $`J`$.
 
 ## Steiner colourings
 
-For a [Steiner colouring](repair.md#steiner-colourings), $`m=176`$ and $`q=42`$ gives at least 4,993 ppm in the weighted bound. If there is no win, at least that fraction of all layouts have at least **43 repairs of cost one** each.
+For a [Steiner colouring](repair.md#steiner-colourings), $`m=176`$ and $`q=42`$ gives at least 6,640 ppm in the weighted bound. If there is no win, at least that fraction of all layouts have at least **43 repairs of cost one** each.
 
 Under this same hypothesis the graph of eligible layouts joined by repairs of cost one has a nonempty **20-core**. Indeed such a repair is reversible and leads to another eligible layout. A newly failed colour has exactly two components, since adding an edge between the exchanged positions reconnects it. An isolated triple with the root would break all three of its labelling colours. Distinct repairs give distinct neighbours since each replacement triple retains two points of exactly one original triple. Thus degree equals $`L_1`$. Each eligible start has a unique failed cut, and its normalized charge is at least $`1-L_1/\sigma_k`$. As $`\Pr(E)\ge B_{176}`$, the mean degree is at least
 
@@ -273,4 +402,4 @@ g++ -std=c++17 -O3 -Wall -Wextra -Werror cost-one.cpp -o cost-one
 ./cost-one | python3 -I -B cost-one.py
 ```
 
-The [C++ program](cost-one.cpp) reuses [the avoidance recurrence](avoidance.cpp) and [the graph enumeration](repair.cpp). It bounds the sorted degrees and prints the coarsening prices and lower bounds followed by integer sums of $`72F`$ for each signature, both alone and with one or two marked blocks. The [Python program](cost-one.py) uses the fixed prices, integers and exact fractions to check the inequalities and final bounds. The prices were selected by numerical optimization. Their validity is checked directly without assuming optimality. Clear1nsight used OpenAI Codex to develop the argument and checks. This is a written proof with finite arithmetic checks. No Lean verification is claimed.
+The [C++ program](cost-one.cpp) reuses [the avoidance recurrence](avoidance.cpp) and [the graph enumeration](repair.cpp). It bounds the sorted degrees and support moments. It prints the coarsening prices and lower bounds followed by the signature counts for isolating a triple and integer sums of $`72F`$ for each signature, both alone and with one or two marked blocks. The [Python program](cost-one.py) uses the fixed prices, integers and exact fractions to check the inequalities and final bounds. The prices were selected by numerical optimization. Their validity is checked directly without assuming optimality. Clear1nsight used OpenAI Codex to develop the argument and checks. This is a written proof with finite arithmetic checks. No Lean verification is claimed.

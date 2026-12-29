@@ -329,6 +329,98 @@ def margin(start, losses, q):
                        for k, u in zip(CASES, losses))
 
 
+@lru_cache(None)
+def marked_path(length, initial, mark):
+    # The last coordinate counts selected ends of the marked matching edge.
+    out = Counter({(0, 0, initial, 0): 1})
+    for edge in range(length - 1):
+        nxt = Counter()
+        for (size, adj, last, j), n in out.items():
+            for bit in (0, 1):
+                v = last + bit if edge == mark else j
+                nxt[size + bit, adj + last * bit, bit, v] += n
+        out = nxt
+    return out
+
+
+@lru_cache(None)
+def marked_circuit(length):
+    out = Counter()
+    for flag in (0, 1):
+        for (size, adj, last, j), n in marked_path(length, flag, 0).items():
+            out[size + flag, adj + flag * last, j] += n
+    return out
+
+
+def singleton_bound(k, data):
+    # Surcharge per singly labelled triple in units of 1e-9.
+    charge = Counter()
+    size = 3 * k // 2
+    for z in (0, 1):
+        for g in range((3 * k - z) // 2 + 1):
+            key = k, z, g
+            cross = 3 * k - z - 2 * g
+            away = 16 - g - cross if z else g
+            for typ, count in enumerate((away, cross)):
+                v = data[key][-2, typ, -1]
+                if v:
+                    assert count and cross
+                    num = SCALE * v
+                    den = 840 * 72 * denominator(*key) * count
+                    charge[z, g, 1 if typ else 2 - 2 * z] = (num + den - 1) // den
+    best = [0, 0, 0]
+    for r in range(2, 18):
+        for part in splits(17 - r):
+            if r > 2:
+                for mark in range(r - 1):
+                    group = 1 if mark == 0 else 2 if mark == r - 2 else 0
+                    score = 0
+                    for (x, g, z, j), v in marked_path(r, k % 2, mark).items():
+                        for (y, h), w in rest(part).items():
+                            if x + y == size:
+                                score += v * w * charge[z, g + h, j]
+                    best[group] = max(best[group], score)
+            for length in set(part):
+                others = list(part)
+                others.remove(length)
+                score = 0
+                for (x, g, z), v in path(r, k % 2).items():
+                    for (y, h, j), w in marked_circuit(length).items():
+                        for (t, b), u in rest(tuple(others)).items():
+                            if x + y + t == size:
+                                score += v * w * u * charge[z, g + h + b, j]
+                best[0] = max(best[0], score)
+    total = 28 * best[0] + 2 * best[1] + 2 * best[2]
+    return F(72 * total * comb(11, k), SCALE * SIGMA[k] * comb(33, 3 * k))
+
+
+def eligible_cycles(results, data):
+    rate = sum(singleton_bound(k, data) for k in CASES)
+    assert rate * 10**9 <= 230171
+    rate = F(230171, 10**9)
+    gaps = []
+    for m, start, losses in results:
+        singles = (3 * m - 528) // 2
+
+        def surplus(count, degree):
+            mass = F(SIGMA[2], 72) * (start - sum(losses) - rate * count)
+            return mass - degree * start
+
+        limit = min(singles, max(181, 1556 - 4 * m))
+        if limit >= max(0, 2 * m - 528):
+            gaps.append((surplus(limit, 2), m))
+        for threshold, core in [(328, 3), (317, 5), (284, 10), (184, 20)]:
+            if m <= threshold:
+                assert surplus(singles, 2 * (core - 1)) > 0
+        for colours, core in [(6, 12), (7, 10), (8, 8), (9, 6), (10, 2)]:
+            if m <= 176 + 16 * colours:
+                count = min(singles, 16 * colours + comb(colours, 2))
+                assert surplus(count, 2 * (core - 1)) > 0
+    gap, at = min(gaps)
+    print("Eligible graph surplus in ppm", floor(gap * 10**6), "at", at)
+    assert len(gaps) == 179 and gap * 10**6 >= 48000
+
+
 def main():
     if not __debug__:
         raise RuntimeError("Python assertions must be enabled")
@@ -352,18 +444,24 @@ def main():
         isolated = F(singles * upper, 496 * 10**8)
         gaps.append((F(SIGMA[2], 72) * (start - sum(losses)) - 2 * start - isolated, m))
 
+    eligible_cycles(results, data)
     start_ppm = floor(min(v for _, v, _ in results) * 10**6)
     print("Starting bound in ppm", start_ppm)
-    assert start_ppm >= 76171
+    assert start_ppm >= 79442
     gap, at = min(gaps)
     print("Transfer graph surplus in ppm", floor(gap * 10**6), "at", at)
-    assert gap * 10**6 >= 89000
-    for q, target in [(0, 10786), (2, 8453), (4, 5959), (6, 3286), (8, 413)]:
+    assert gap * 10**6 >= 320000
+    for q, target in [(0, 15430), (2, 13355), (4, 11135), (6, 8757),
+                      (8, 6201), (10, 3446), (12, 468)]:
         best, arg = min((margin(s, l, q), m) for m, s, l in results)
         print("q", q, "weighted ppm", floor(best * 10**6), "at", arg)
         assert best * 10**6 >= target
+    # These limitations concern the computed estimates only.
+    _, s, l = results[-1]
+    assert margin(s, l, 13) < 0
+    assert F(SIGMA[2], 72) * (s - sum(l) - 528 * F(230171, 10**9)) < 2 * s
     _, s, l = results[0]
-    assert margin(s, l, 42) * 10**6 >= 4993
+    assert margin(s, l, 42) * 10**6 >= 6640
     assert F(4056, 72) * (1 - sum(l) / s) > 39
     print("Steiner weighted ppm for q=42", floor(margin(s, l, 42) * 10**6))
 
