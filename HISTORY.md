@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Partial Lean proof of the quantitative bounds for Erdős 450
+
+New Lean modules derive [both quantitative bounds for Erdős 450](results/erdos-450-divisor-windows/FORMALIZATION.md) from two published theorems of Ford on integers with a divisor in a short interval. These two theorems are explicit hypotheses, and every other step is proved.
+
 ## 29 December 2026 — Lean proof on unequal approximation exponents in the Cantor set
 
 New Lean modules prove [the answer to Bugeaud’s Problem 10.38 on the middle-third Cantor set](results/cantor-mahler-koksma/FORMALIZATION.md). They cover the theorem with prescribed exponents in finitely many degrees and the theorem for all degrees at once, with the stated dimensions.

@@ -20358,7 +20358,25 @@ run_cmd do
     `CantorMahlerKoksma.dimH_cantor_unequal_pos,
     `CantorMahlerKoksma.prescribed_all_degrees,
     `CantorMahlerKoksma.cantor_all_degrees,
-    `CantorMahlerKoksma.radical_form_lower]
+    `CantorMahlerKoksma.radical_form_lower,
+    `Erdos450DivisorWindows.uniform_density_and_log_threshold,
+    `Erdos450DivisorWindows.density_bounds,
+    `Erdos450DivisorWindows.density_upper,
+    `Erdos450DivisorWindows.log_threshold_order,
+    `Erdos450DivisorWindows.log_threshold_order_uniform,
+    `Erdos450DivisorWindows.smooth_sum_le_three,
+    `Erdos450DivisorWindows.smooth_sum_le,
+    `Erdos450DivisorWindows.smooth_sum_le_sf,
+    `Erdos450DivisorWindows.rough_count_le,
+    `Erdos450DivisorWindows.divisorLogLength_mul_le,
+    `Erdos450DivisorWindows.sum_mul_log_le,
+    `Erdos450DivisorWindows.local_bound,
+    `Erdos450DivisorWindows.marked_subset,
+    `Erdos450DivisorWindows.card_marked_le,
+    `Erdos450DivisorWindows.sum_logpow_loglog_le,
+    `Erdos450DivisorWindows.marked_count_upper,
+    `Erdos450DivisorWindows.lower_bound,
+    `Erdos450DivisorWindows.threshold_order]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
