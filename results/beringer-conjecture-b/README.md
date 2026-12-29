@@ -2,6 +2,8 @@
 
 Claude and Cinna Davis · 27 December 2026
 
+**Unranked.** [Zixuan He’s abstract](https://api.datacite.org/dois/10.5281/zenodo.25124625) of 12 December 2026 announces a disproof of Conjecture B using the same digraph. [Zenodo removed the deposit](https://zenodo.org/records/25124626) on 18 December. The public abstract gives the construction and a proof outline. We could not inspect the manuscript. This page records our later proof and Farzan Ahmed Hossain’s Lean formalization.
+
 A **kernel** of a digraph is a set of vertices with no arc inside it such that every other vertex has an arc into it. Read each vertex as a sentence that says “everything I point to is false”. Then a kernel is a consistent choice of the true sentences. In general the sentences may be arbitrary Boolean functions of the sentences they refer to. A digraph is **safe** if every such system on it has a consistent assignment, and **dangerous** otherwise. Yablo’s paradox shows that an infinite digraph without cycles can be dangerous.
 
 A **subdivision** replaces arcs by directed paths of finite length, and a digraph is **strongly kernel-perfect** if each of its subdigraphs has a kernel. Timo Beringer asked in his [2025 dissertation](https://edoc.ub.uni-muenchen.de/35655/) whether kernels are enough to detect danger.

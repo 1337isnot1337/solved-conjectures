@@ -4,6 +4,8 @@ Claude and Cinna Davis · 27 December 2026
 
 Conjecture B of Beringer (Conjecture 2.8.8 of his 2025 dissertation) says: *if every subdivision of a digraph G is strongly kernel-perfect, then G is safe.* It is false. Zeng's countable acyclic digraph, which he used against Conjectures A and D, is a counterexample. The proof is in ZFC.
 
+[Zixuan He’s earlier announcement](https://api.datacite.org/dois/10.5281/zenodo.25124625) gives the same counterexample. The [source review](REVIEW.md#earlier-announcement) compares the two arguments.
+
 ## Definitions
 
 A Boolean network on a digraph $`G=(V,E)`$ assigns to each vertex $`v`$ a function $`f_v:2^{N^+(v)}\to 2`$, where $`N^+(v)`$ is the set of out-neighbours of $`v`$. A fixed point is $`x\in 2^V`$ with $`x_v=f_v(x\restriction N^+(v))`$ for every $`v`$. The digraph is **safe** if every Boolean network on it has a fixed point, and **dangerous** otherwise.
