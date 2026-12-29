@@ -2,7 +2,7 @@
 
 Proof of the corrected form of Conjecture 5.7 for every pair of partitions and all independent parameters. The adjacent hook-coefficient formula is also proved. Two internal mathematical reviews passed.
 
-**Lean status:** partial. Lean verifies the finite commutative monomial product, the Jacobi–Trudi and bialternant identities, and the hook coefficients under the stable alphabet premise. [Precise scope and receipts](FORMALIZATION.md).
+**Lean status:** partial. Lean verifies the finite commutative monomial product, the Jacobi–Trudi and bialternant identities, and the hook coefficients under the stable alphabet premise. [Precise scope and receipts](FORMALIZATION.md). An [external Lean proof](#external-lean-proof-of-the-mission-goal) outside the shared package proves that the Schur expansion of the filling formula exists with the same coefficients in every alphabet of at least $`n`$ letters, together with the exponent sums behind the product. Its statement does not include the link to Definition 5.3 or the hook coefficients.
 
 ## Statement
 
@@ -46,3 +46,7 @@ python3 results/novelli-thibon/verify.py
 Jean-Christophe Novelli and Jean-Yves Thibon, *Noncommutative chromatic quasi-symmetric functions, Macdonald polynomials, and the Yang–Baxter equation*, Journal of Combinatorial Theory, Series A 220 (2026), 106130, [DOI 10.1016/j.jcta.2025.106130](https://doi.org/10.1016/j.jcta.2025.106130); [author manuscript, arXiv:2502.09072v2](https://arxiv.org/html/2502.09072v2), Conjecture 5.7 and the final sentence following it.
 
 - [Partial Lean verification](FORMALIZATION.md)
+
+## External Lean proof of the mission goal
+
+[The q and t exponents of every signed monomial product](../../integrations/prove2me/missions/novelli-thibon/goal.lean) · [Lean proof](../../integrations/mission-proofs/monomial_product.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. For every partition $`\mu`$ of $`n\ge1`$, the modified function defined by its filling formula has a Schur expansion with integer Laurent coefficients that is valid at all positive $`q,t_j`$ in every alphabet of at least $`n`$ letters. In the coefficient of $`s_\lambda`$ the signed exponents of $`q`$ sum to $`n(\mu')d_\lambda`$ and those of $`t_j`$ to $`\mu_{j+1}d_\lambda`$. The shared theorem `sourceLaurentPolynomial_monomial_product` already proves the monomial product in each fixed alphabet of at least two letters, and `sourceShapeEvaluation_eq_specialization` links its Laurent polynomial to Definition 5.3. There each coefficient is extracted in one alphabet. This adds that the Schur expansion exists, with the same coefficients in every alphabet of at least $`n`$ letters. The displayed product, the link to Definition 5.3 and the hook coefficients are not part of the statement. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).

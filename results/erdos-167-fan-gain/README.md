@@ -24,7 +24,7 @@ Every example has a triangle cover as small as the packing itself. The obstructi
 
 The [review of the extensions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-167-fan-gain/EXTENSION-REVIEW.md) describes the comparison with earlier work, the endpoint counts and the new bound for random pairings.
 
-OpenAI Codex developed the construction and the ratio estimate. An independent Codex reviewer checked both and suggested the observations about the unique independent set and the exact cost. Those observations were cross-checked in the addendum. The proofs are written arguments. No external refereeing or Lean verification is claimed.
+OpenAI Codex developed the construction and the ratio estimate. An independent Codex reviewer checked both and suggested the observations about the unique independent set and the exact cost. Those observations were cross-checked in the addendum. Those reviews concerned the written arguments. The Lean verification below covers one obstruction. No external refereeing is claimed.
 
 ## Proof and checks
 
@@ -35,7 +35,7 @@ OpenAI Codex developed the construction and the ratio estimate. An independent C
 * [Source interpretation, prior work and search limits](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-167-fan-gain/SOURCES.md)
 * [Small-case predictions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-167-fan-gain/CHECKS.md) and [Python verifier](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-167-fan-gain/check_fan.py)
 
-**Lean status:** none. The written proofs have separate formalization goals. Each theorem is a statement with a proof placeholder.
+**Lean status:** partial. The mission statements are separate from their proofs. An [external Lean proof](#external-lean-proof-of-the-mission-goal) of the obstruction with at most 46 colors per list is recorded below. Its statement does not include the equality of the packing and cover numbers or the positive result for six colors.
 
 [jandhyala-bounded](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/jandhyala-bounded) · [jandhyala-six-lists](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/jandhyala-six-lists)
 
@@ -45,3 +45,7 @@ OpenAI Codex developed the construction and the ratio estimate. An independent C
 OpenAI Codex and Cinna Davis, *A bounded-list obstruction to Jandhyala’s fan-gain criterion*, 2026. [Paper and review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-167-fan-gain/README.md). Please cite the earlier work credited in the paper separately.
 
 </details>
+
+## External Lean proof of the mission goal
+
+[A bounded-list obstruction to Jandhyala’s fan-gain criterion](../../integrations/prove2me/missions/jandhyala-bounded/goal.lean) · [Lean proof](../../integrations/mission-proofs/bounded_counterexample.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. This proves the obstruction in the [46-color theorem](forty-six.md). There is a finite triangle-free base $`H`$ with at most 46 colors per list such that every maximum packing and every set $`T`$ of vertices with $`d_x>0`$ satisfy $`\sum_{x\in T}d_x-|E(B[T])|\lt|D|`$. Packings are partial proper list edge-colorings of $`H`$, as in the [definitions](fan.md). The statement does not build the graph with its added color vertices. The equality of its packing and cover numbers, the vanishing ratio, the unique independent set, the exact cover cost and the positive result for six colors are not part of the statement. It does not bear on Tuza’s conjecture. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).

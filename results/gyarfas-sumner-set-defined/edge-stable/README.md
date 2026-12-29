@@ -2,6 +2,10 @@
 
 **Lean status:** none
 
+An [external Lean proof](../README.md#external-lean-proof-of-the-mission-goal) outside the shared package
+proves the theorem below. Its statement does not include the half-graph
+formulation or the explicit recurrence.
+
 **Theorem.** For every fixed finite forest $`F`$ and fixed upper
 bound $`D`$ on neighborhood Littlestone dimension there is a polynomial
 $`p_{D,F}`$ such that every finite graph meeting that bound and

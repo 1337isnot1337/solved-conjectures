@@ -2,7 +2,7 @@
 
 This note covers the Lean formalization of the concrete counterexample to Chen–Khare–Sahi Conjecture 4, equation (4.5), tracked in [#965](https://github.com/1337isnot1337/solved-conjectures/issues/965). It covers the written witness with five variables, source parameter $`\sigma=1`$, target parameter $`\tau=3/2`$ and the partitions $`(3,2)\succeq(3,1,1)`$. [Written proof](PROOF.md)
 
-**Scope.** Lean proves the five-variable witness. The written extension to every rank $`n\ge5`$ and every $`1\lt\tau\lt2`$ is **not** formalized.
+**Scope.** Lean proves the five-variable witness. The written extension to every rank $`n\ge5`$ and every $`1\lt\tau\lt2`$ is **not** formalized. The preceding sentence concerns the modules described here. An [external Lean proof](README.md#external-lean-proof-of-the-mission-goal) covers that extension. Its statement does not include uniqueness of the Jack family.
 
 ## Source-matched counterexample
 
@@ -66,4 +66,4 @@ The Jack side follows the source definition literally. In [§2.3](https://arxiv.
 ## Remaining scope
 
 - **Source generators.** The final formalization now proves the concrete generator comparison directly from equations (2.8)–(2.10) in all degrees required for the witness. The argument allows arbitrary homogeneous extensions in higher degrees.
-- **Parameter family.** The written extension to every $`n\ge5`$ and every $`1\lt\tau\lt2`$ remains unformalized.
+- **Parameter family.** The written extension to every $`n\ge5`$ and every $`1\lt\tau\lt2`$ is verified separately on the mission definitions. The proof asserts existence of the target family. Its uniqueness and the coefficient formula remain outside that theorem.

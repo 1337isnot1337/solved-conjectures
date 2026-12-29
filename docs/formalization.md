@@ -1,5 +1,7 @@
 # Full formalization campaign
 
+[Eleven proofs by Jayden with Claude Opus 5.6](https://github.com/1337isnot1337/solved-conjectures/pull/3845) complete three ranked entries with prior work and verify the fan-gain obstruction. See the [scope and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/README.md#reproduce-the-checks).
+
 [Jayden’s six missions](https://github.com/1337isnot1337/solved-conjectures/pull/3800) cover the visit-class limit, fair-coin test and three-colour covers. Favourite sites and edge deletion are partial.
 
 [Random series and part of the lemniscate bound](verification.md#random-series-and-weighted-lemniscates).
@@ -66,7 +68,7 @@ Lean proves that, for every sufficiently large planar set with no three collinea
 
 ## Chen–Khare–Sahi’s Jack semiring conjecture
 
-The rank-five counterexample now uses the defining source and target Jack scalar products, including every source-semiring product. [Complete statement](../lean/Conjectures/ChenKhareSahiJackSourceTheorem.lean) · [Proof, attribution and verification](../results/chen-khare-sahi-jack/SOURCE_BRIDGE.md).
+The rank-five Jack witness now has a separate all-rank extension. [Complete statement](../lean/Conjectures/ChenKhareSahiJackSourceTheorem.lean) · [Proof, attribution and verification](../results/chen-khare-sahi-jack/SOURCE_BRIDGE.md).
 
 ## Byrne–Tait’s odd-length Sidon-set question
 
@@ -194,11 +196,7 @@ statements use the original arithmetic count and center at log log n.
 
 ## Novelli–Thibon's conjecture
 
-Partial. Lean checks the finite commutative monomial product and
-actual Jacobi–Trudi/bialternant bridge. The hook coefficients follow
-from an explicit stable ordinary Schur expansion; the existence
-and stability of that expansion remain outside the check.
-[Lean scope and receipt](../results/novelli-thibon/FORMALIZATION.md).
+Partial. Lean verifies the finite product and conditional hook formula. The mission proof supplies a stable expansion at positive parameters. Its connection to the hook theorem remains open. [Lean scope and receipt](../results/novelli-thibon/FORMALIZATION.md).
 
 ## Gamma moments, log-concavity and real zeros for weighted complete graphs
 
@@ -279,7 +277,7 @@ recurrence for the same count at every index.
 
 ## Ekhad–Zeilberger’s most unfair bet conjecture
 
-Partial. Lean proves the exact covariance of two literal word windows, sums it by lag, and identifies the overlap variance expression without an unformalized limit. It proves the maximum and all extremizers of the unrestricted normalized overlap score for every alphabet size and word length in the source range. The probabilistic identification with winning-probability asymptotics and the separate full-alphabet restriction remain written. [Lean scope](../results/ekhad-zeilberger-unfair-bet/FORMALIZATION.md).
+Partial. Lean verifies the finite covariance and overlap optimum. The mission proof gives the leading win gap and all maximizing pairs. The full-alphabet restriction remains written. [Lean scope](../results/ekhad-zeilberger-unfair-bet/FORMALIZATION.md).
 
 ## Higashitani–Kummer–Michałek conjecture
 
@@ -328,7 +326,7 @@ Lean proves general attainment, the lower-degree limit at infinity, the quadrati
 
 ## Ferroni–Morales–Panova’s cylindric Ehrhart-positivity conjecture
 
-Partial for the two-part written resolution. The exact thirteen-cell witness disproves unpinned positivity under both vertical-edge conventions. General standard-boundary positivity is not formalized. [Lean scope](../results/fmp-cylindric/FORMALIZATION.md).
+Complete for acyclic shapes. The standard-boundary positivity proof complements the relaxed-seam counterexample. [Lean scope](../results/fmp-cylindric/FORMALIZATION.md).
 
 ## Csordas–Vishnyakova conjecture
 
@@ -2008,7 +2006,7 @@ Two independent strict replays checked all 35 registered deletion endpoints. [Zh
 
 ## Dospolova–Germanskov–Zaporozhets factorial family
 
-`DospolovaGermanskovZaporozhets` checks all factorial-sequence equalities and strict expected range for an actual Gaussian process, with almost-sure boundedness, nondegenerate increment and deterministic local-range limits explicit. Intrinsic volumes, determinism of those limits, and Vitale’s limit remain unformalized. Strict source compilation, isolated kernel replay and endpoint axiom checks passed; the full repository gate is pending.
+Lean proves the factorial identities and excludes realization of the same sequence as intrinsic volumes. The alternative nonrealizability proof avoids the Gaussian limit argument. The latter still has explicit hypotheses in `DospolovaGermanskovZaporozhets`.
 
 ## Gilmore crossing–nesting matrix and paths
 

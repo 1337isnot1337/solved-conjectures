@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Eleven mission proofs
+
+[Jayden](https://github.com/Jaaaayden) contributed [eleven Lean proofs](https://github.com/1337isnot1337/solved-conjectures/pull/3845) written by Claude Opus 5.6. Three complete ranked results together with earlier proofs. These cover the factorial sequence counterexample, the two boundary conventions for cylindric order polynomials and the growth of block counts in signed sumsets. The fan-gain obstruction now has a partial verification and remains unranked. The other seven proofs extend existing checks.
+
 ## 29 December 2026 — Partial Lean proof on suitable sets in free topological groups
 
 New Lean modules prove [the answers to Problems 4.1 to 4.3 of Tkachenko’s survey](results/free-groups-suitable-sets/FORMALIZATION.md), except for one forcing step. For compact spaces of cardinality less than the continuum, the negative answer is proved from a combinatorial principle whose consistency has no Lean proof.

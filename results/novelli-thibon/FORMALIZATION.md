@@ -114,7 +114,13 @@ in the finite commutative source model and the hook coefficient
 deduction from the source's stable ordinary expansion. The
 existence and stability of that expansion, general LLT symmetry,
 the noncommutative lift, Conjecture 5.4, and trace assertions are not
-independently formalized here.
+proved in the shared module. An
+[external Lean proof](README.md#external-lean-proof-of-the-mission-goal)
+of the existence and stability of the Schur expansion, for the filling
+formula at positive parameters, is recorded separately. Its statement
+does not include the link to Definition 5.3 or the hook coefficients, and
+it does not supply the premise of `hook_coeff_of_stable_JacobiTrudi` as
+stated.
 
 - [Finite-alphabet comparison replay](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/novelli-thibon/verification/finite-alphabet-comparison/receipt.json)
 - [Diagram and first-order replay](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/novelli-thibon/verification/diagram-first-order/receipt.json)

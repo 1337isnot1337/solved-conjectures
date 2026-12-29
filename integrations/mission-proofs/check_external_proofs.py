@@ -121,6 +121,17 @@ MISSIONS = [
     "erdos-three-color-clique-cover-maximum/goal",
     "erdos-three-color-clique-cover-maximum/erdos-three-color-clique-cover-equality",
     "erdos-uniform-dichromatic/goal",
+    "chen-khare-sahi-jack/goal",
+    "ekhad-zeilberger-unfair-bet/goal",
+    "botsford-cycle-spectra/goal",
+    "dospolova-germanskov-zaporozhets/goal",
+    "gyarfas-sumner-set-defined/goal",
+    "fmp-cylindric/goal",
+    "johnson-nearly-sidon-blocks/goal",
+    "circular-index-complete-minus-edges/goal",
+    "pereira-plosker-trumping/goal",
+    "novelli-thibon/goal",
+    "jandhyala-bounded/goal",
 ]
 
 

@@ -3,7 +3,9 @@
 The [Lean source](../../lean/Conjectures/GyarfasSumnerSetDefined.lean) proves the main theorem
 of the [set-defined proof](PROOF.md) in full, with no `sorry` and no custom axioms. The other
 results in this directory (edge-stable classes, geometric applications, shift subgraphs and
-the Hasse diagram comb-or-ladder result) are not part of this module.
+the Hasse diagram comb-or-ladder result) are not part of this module. An
+[external Lean proof](README.md#external-lean-proof-of-the-mission-goal) of the edge-stable bound is recorded separately. Its statement does not include the
+half-graph formulation or the geometric applications.
 
 ## Main statements
 

@@ -2,10 +2,13 @@
 
 **Related work.** [Tomás Correia](https://www.tomdco.com/research/width2-shifted-cylindric-order-positivity) also distinguishes the relaxed seam condition from the standard periodic one. The counterexamples here concern the relaxed condition. Positivity for the standard condition is a separate conclusion.
 
+**Lean status:** full. The two proofs cover order polynomials for acyclic shapes under the standard and relaxed boundary conventions.
+
 **Scope-dependent resolution.** Refutes the relaxed-seam, unpinned reading of Conjecture 7.9 and proves positivity for standard periodic partition boundaries.
 
 - [Complete proof](PROOF.md)
-- [Lean verification of both relaxed-seam unpinned counterexamples](FORMALIZATION.md) (standard-boundary positivity is not formalized)
+- [Lean verification of both relaxed-seam unpinned counterexamples](FORMALIZATION.md)
+- [External Lean proof of standard-boundary positivity](#external-lean-proof-of-the-mission-goal), outside the module above. Its statement does not include the counterexamples or the consequences for order polytopes
 - [Independent audit and earlier work](AUDIT.md)
 - [Discovery issue #460](https://github.com/1337isnot1337/solved-conjectures/issues/460)
 - [Exact counting and diagnostic checker](check.py)
@@ -25,3 +28,7 @@ The acyclic 13-cell counterexample has linear coefficient −1/17160 under the r
   For the acyclic 13-cell example with the relaxed seam, the polynomial counting fillings for all positive integer bounds has linear coefficient −1/17160. @vincentmele ported Cinna Davis’s Lean encoding and sample counts and added the decomposition by image size, the coefficient calculation and the comparison with the mission definitions. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/63769c6281f5d47c3a71d7af4c062648b277f25b/lean/Conjectures/FMPCylindric.lean)
 
 The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.
+
+## External Lean proof of the mission goal
+
+[Nonnegative order-polynomial coefficients for standard periodic boundaries](../../integrations/prove2me/missions/fmp-cylindric/goal.lean) · [Lean proof](../../integrations/mission-proofs/standard_boundaries.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. This proves positivity for standard periodic boundaries. Let $`\mu\subseteq\lambda`$ be partitions padded to $`\ell\ge1`$ rows and $`d\ge0`$ with $`\lambda_\ell+d\ge\lambda_1`$ and $`\mu_\ell+d\ge\mu_1`$. If the row, column and unpinned wrap steps form no directed cycle, some rational polynomial with nonnegative coefficients counts, at every positive integer $`t`$, the fillings with $`t`$ ordered values that weakly decrease along each step. The shared module has only relaxed-seam counterexamples (`no_nonnegative_source_count_polynomial`, `no_nonnegative_full_column_count_polynomial`). Those and the Ehrhart, marked order polytope and integrality conclusions are not part of the statement. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).

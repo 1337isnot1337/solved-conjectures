@@ -131,7 +131,7 @@ The counterexamples follow the written signed blocks with dyadic weights $`\delt
 
 ## Not covered
 
-- The results in [catalysts.md](catalysts.md): when a catalyst can have finite entropy or a finite power sum of order below one, and the examples there.
+- The results in [catalysts.md](catalysts.md): when a catalyst can have finite entropy or a finite power sum of order below one, and the examples there. An [external Lean proof](README.md#external-lean-proof-of-the-mission-goal) of the finite-entropy criterion, outside these modules, is recorded separately. Its statement does not include the power-sum criterion or the examples.
 - The remark in [counterexample.md](counterexample.md) that both constructed vectors have infinite entropy.
 - Multipliers given by an arbitrary finite positive measure, which the written notes also exclude for the counterexamples. The Lean multipliers are discrete series.
 
