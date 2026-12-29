@@ -5929,6 +5929,10 @@ The Lean module [`AbelianMinimumCovers.lean`](../lean/Conjectures/AbelianMinimum
 
 The Lean module [`SubmaximalMinorsGin.lean`](../lean/Conjectures/SubmaximalMinorsGin.lean) proves the answer to Question 2, the explicit generic initial ideal and the strong Lefschetz property for submaximal minors. The list for all other sizes assumes Yu’s published results. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/submaximal-minors-gin/FORMALIZATION.md).
 
+## Klee–Nugent’s conjecture on PS ear decompositions
+
+The Lean module [`PsEarPurity.lean`](../lean/Conjectures/PsEarPurity.lean) disproves the conjecture in every dimension from five on and proves the positive results and the thresholds for two added balls. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/ps-ear-purity/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

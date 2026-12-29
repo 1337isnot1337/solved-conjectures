@@ -605,6 +605,7 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 | Rosen’s greedy pair count (Erdős 954) | Complete | [Scope](../results/erdos-954-rosen-sequence/FORMALIZATION.md) |
 | Distel and coauthors on the logarithmic factor for blowups of fans | Complete | [Scope](../results/planar-fan-blowups/FORMALIZATION.md) |
 | En Gad–Yaakobi–Jiang–Bruck constant-weight strong WOM coding problem | Complete | [Scope](../results/constant-weight-strong-wom/FORMALIZATION.md). Polynomial time is proved for programs with counted cost in a small language, not for Turing machines. |
+| Klee–Nugent’s conjecture on PS ear decompositions | Complete | [Scope](../results/ps-ear-purity/FORMALIZATION.md) |
 
 The full verification receipts are collected in [Lean verification checkpoints, part 1](lean-checkpoints-1.md), [Lean verification checkpoints, part 2](lean-checkpoints-2.md).
 
