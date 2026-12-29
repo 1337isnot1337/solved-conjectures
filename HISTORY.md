@@ -4,6 +4,14 @@
 
 New Lean modules prove [that no weakly compactly generated Banach space has a disjoint tiling by convex bodies](results/disjoint-convex-tilings/FORMALIZATION.md). This includes all Hilbert spaces. The two published theorems used in the written proof are not needed.
 
+## 29 December 2026 — Lean proof on expanded trees with shared minimum-degree neighbors
+
+New Lean modules prove [the exact Turán number and all extremal families](results/hou-wang-shared-neighbors/FORMALIZATION.md) for Hou and Wang's expanded trees with shared minimum-degree neighbors. The published inputs of the written proof are proved directly.
+
+## 29 December 2026 — Lean disproof of Klee and Nugent's conjecture on PS ear decompositions
+
+New Lean modules prove [the counterexamples in every dimension from five on](results/ps-ear-purity/FORMALIZATION.md), and that two added balls, dimension five and ten vertices are the least possible in the sense of the written result.
+
 ## 29 December 2026 — Six mission proofs by Jayden
 
 [Jayden](https://github.com/Jaaaayden) used Claude Opus 5.6 to prove [six statements](https://github.com/1337isnot1337/solved-conjectures/pull/3800). They settle the ranked claims about the largest visit class, ties among the longest head runs and three-colour clique covers. Two further proofs give an eventual polylogarithmic bound for distinct favourite sites and uniform bounds for edge deletion. The cubic order of the favourite-site count remains open in Lean.

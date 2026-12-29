@@ -11399,6 +11399,51 @@ modules=(
   Conjectures.ConstantWeightStrongWom.PolyTime
   Conjectures.ConstantWeightStrongWom.Rate
   Conjectures.ConstantWeightStrongWom
+  Conjectures.PsEarPurity.Boxes
+  Conjectures.PsEarPurity.Certificates
+  Conjectures.PsEarPurity.CheckFour
+  Conjectures.PsEarPurity.CheckFourFirst
+  Conjectures.PsEarPurity.CheckThree
+  Conjectures.PsEarPurity.Defs
+  Conjectures.PsEarPurity.Examples
+  Conjectures.PsEarPurity.Faces
+  Conjectures.PsEarPurity.FiniteCheck
+  Conjectures.PsEarPurity.NormalForm
+  Conjectures.PsEarPurity.Obstructions
+  Conjectures.PsEarPurity.SphereEars
+  Conjectures.PsEarPurity.Table
+  Conjectures.PsEarPurity.ThreeTops
+  Conjectures.PsEarPurity.Thresholds
+  Conjectures.PsEarPurity.TwoBalls
+  Conjectures.PsEarPurity.TwoBlocks
+  Conjectures.PsEarPurity
+  Conjectures.HouWangSharedNeighbors.Arith
+  Conjectures.HouWangSharedNeighbors.Balance
+  Conjectures.HouWangSharedNeighbors.Cases
+  Conjectures.HouWangSharedNeighbors.Constructions
+  Conjectures.HouWangSharedNeighbors.Copies
+  Conjectures.HouWangSharedNeighbors.Cores
+  Conjectures.HouWangSharedNeighbors.CountingLemma
+  Conjectures.HouWangSharedNeighbors.Defs
+  Conjectures.HouWangSharedNeighbors.Embed
+  Conjectures.HouWangSharedNeighbors.Final
+  Conjectures.HouWangSharedNeighbors.GraphBound
+  Conjectures.HouWangSharedNeighbors.InnerGraph
+  Conjectures.HouWangSharedNeighbors.Losses
+  Conjectures.HouWangSharedNeighbors.Lower
+  Conjectures.HouWangSharedNeighbors.Offsite
+  Conjectures.HouWangSharedNeighbors.PairCount
+  Conjectures.HouWangSharedNeighbors.Patterns
+  Conjectures.HouWangSharedNeighbors.Rich
+  Conjectures.HouWangSharedNeighbors.Sizes
+  Conjectures.HouWangSharedNeighbors.Sparse
+  Conjectures.HouWangSharedNeighbors.Stability
+  Conjectures.HouWangSharedNeighbors.Stars
+  Conjectures.HouWangSharedNeighbors.Triangles
+  Conjectures.HouWangSharedNeighbors.TwoStars
+  Conjectures.HouWangSharedNeighbors.Uniqueness
+  Conjectures.HouWangSharedNeighbors.Upper
+  Conjectures.HouWangSharedNeighbors
   Conjectures.DisjointConvexTilings.Basic
   Conjectures.DisjointConvexTilings.Corollaries
   Conjectures.DisjointConvexTilings.Directions

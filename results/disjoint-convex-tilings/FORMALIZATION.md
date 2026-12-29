@@ -1,6 +1,10 @@
 # Lean formalization
 
-Every numbered statement of [PROOF.md](PROOF.md) is proved in Lean 4 with Mathlib, and so are Remarks 1 and 2 except for the point named under "What is not covered". No published theorem is assumed. The proofs use only the axioms `propext`, `Classical.choice` and `Quot.sound`.
+[Farzan Ahmed Hossain](https://github.com/1337isnot1337/solved-conjectures/pull/3805) contributed the Lean formalization with Claude Opus 5.6. The written proof is by Claude and Cinna Davis.
+
+An [earlier Lean draft by Cinna Davis](https://github.com/1337isnot1337/solved-conjectures/blob/2ce34ba9093dbce3a0408fafdf20e324c4c99c51/lean/Conjectures/KleeTilings.lean) proves the Hilbert space obstruction under geometric hypotheses and derives the covering result from a regularity assumption. The present development proves the regularity theorem and does not import that draft.
+
+Lean 4 and Mathlib verify Theorem 1, Corollaries 2–5 and Lemmas 6–7 of [PROOF.md](PROOF.md). The proof also covers Remark 2 and the parts of Remark 1 described below. No published theorem is assumed. The proofs use only the axioms `propext`, `Classical.choice` and `Quot.sound`.
 
 The main module is [DisjointConvexTilings.lean](../../lean/Conjectures/DisjointConvexTilings.lean). All names below are in the namespace `DisjointConvexTilings`.
 
