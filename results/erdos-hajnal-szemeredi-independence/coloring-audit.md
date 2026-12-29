@@ -8,6 +8,10 @@
 
 For this linear statement the proposed answer is independence relative to consistency of ZFC. It leaves the earlier affirmative answer for the weaker exponent intact. The [CH construction](continuum-tree.md) has strictly more than $n/3$ independent vertices in every nonempty finite set of size $n$. The [negative model](iteration.md) rules out every fixed positive fraction at the specified order. The same tree continues to work at order the continuum if that order is larger. In particular the order restriction is essential.
 
+[Plasma AI’s dyadic coloring](https://github.com/plasma-ai/erdos/blob/14395a4a7365b2a9884b34bd8436f879cf6b9974/wiki/research/finite_graph_coloring_obstructions/_index.md#L78-L116) gives an independent set of size at least $`n/(2\lceil\log_2(3n)\rceil)`$ for the explicit triple pattern there. It leaves the chromatic-number argument separate. The guarantee as a fraction of the vertices tends to zero.
+
+A [second Plasma AI note](https://github.com/plasma-ai/erdos/blob/14395a4a7365b2a9884b34bd8436f879cf6b9974/wiki/research/leads/linear_bipartization_countable_coloring/_index.md#L1343-L1353) does give a fixed fraction $`1/(8C+2)`$ under an extra assumption. Every finite subgraph on $`m`$ vertices must admit a two-coloring with at most $`Cm`$ monochromatic edges. The implication alone leaves the construction of an uncountably chromatic example of the required size open.
+
 ## Proof audit
 
 1. **Positive side.** Each use of a union of a chain in the full sequence tree is at countable length. A color of the final cone was available at its own step, which puts it on the selected interval. A strictly decreasing sequence of palettes with a new color lost at every successor cannot have length $\omega_1$. The finite branching count and the forest estimate use different independent sets, taking the better one. They do not assume those sets can be combined.
