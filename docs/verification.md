@@ -1678,6 +1678,8 @@ Run `python3 -I -B results/alon-erdos-holzman-krivelevich/check_saturation.py` w
 
 Run `python3 -I -B results/hall-tenenbaum-minimum/check.py` with Python 3.12 and its standard library. This checks residue assignments, grouped sieve inequalities, the cutoff argument and the tilted weights on finite examples. The [proof](../results/hall-tenenbaum-minimum/PROOF.md) and its [sieve comparison](../results/hall-tenenbaum-minimum/SIEVE.md) need no finite computation. See the [source comparison and self-audit](../results/hall-tenenbaum-minimum/REVIEW.md).
 
+The Lean module [`HallTenenbaumMinimum.lean`](../lean/Conjectures/HallTenenbaumMinimum.lean) proves both bounds of the conjecture for every fixed positive block length, the theorem for distinct shifts and unequal multiplicative functions in short intervals, and the comparison theorem with independent Poisson variables. Run `scripts/verify_lean.sh` for the package check. The [hosted run](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52583087707/job/162705082308) checked 28 modules and audited 22 declarations. See the [formalization scope](../results/hall-tenenbaum-minimum/FORMALIZATION.md).
+
 ## Davies–Kang occupancy conjecture
 
 The Lean module [`DaviesKangOccupancy.lean`](../lean/Conjectures/DaviesKangOccupancy.lean) proves the full theorem, including the equality case and the weighted form, and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/davies-kang-occupancy/FORMALIZATION.md). Run `python3 -I -B results/davies-kang-occupancy/check.py` from the repository root. The exact checks cover the mean, equality and variance correction in small graphs, and the weighted counting identities for the [bipartite comparison](../results/davies-kang-occupancy/SQUARES.md). The [proof](../results/davies-kang-occupancy/PROOF.md) and [scalar estimate](../results/davies-kang-occupancy/SCALAR.md) are analytic. See the [author audit](../results/davies-kang-occupancy/AUDIT.md).
@@ -6140,10 +6142,6 @@ The Lean module [`FreeGroupsSuitableSets.lean`](../lean/Conjectures/FreeGroupsSu
 The Lean module [`PolynomialRemovalThresholdsDense.lean`](../lean/Conjectures/PolynomialRemovalThresholdsDense.lean) proves the lower bound, the local-to-global theorem and the density of the threshold values. It also proves the homomorphism threshold bound for nonempty finite graphs and the product result for circular colourings. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/polynomial-removal-thresholds-dense/FORMALIZATION.md).
 
 Farzan Ahmed Hossain and Claude Opus 5.6 contributed [#3863](https://github.com/1337isnot1337/solved-conjectures/pull/3863). [Run 52562164736](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52562164736/job/162632181421) checked the 16 modules and audited 21 declarations.
-
-## Hall–Tenenbaum’s mean minimum conjecture
-
-The Lean module [`HallTenenbaumMinimum.lean`](../lean/Conjectures/HallTenenbaumMinimum.lean) proves both bounds of the conjecture for every fixed length, the theorem for distinct shifts and unequal multiplicative functions in short intervals, and the comparison theorem with independent Poisson variables. The Mertens estimates, the sieve and the Stirling bounds used are proved, and no published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/hall-tenenbaum-minimum/FORMALIZATION.md).
 
 ## The separable derangement limit
 
