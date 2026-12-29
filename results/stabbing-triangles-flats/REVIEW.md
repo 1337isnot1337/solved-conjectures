@@ -19,7 +19,7 @@ B. Bukh, J. Matoušek and G. Nivasch, [*Stabbing simplices by points and flats*]
 
 - $`d=2`$: $`1/27`$. The lower estimate is due to Boros and Füredi, the example to Bukh, Matoušek and Nivasch.
 - $`d=3`$: $`1/25`$. I. Daum-Sadon and G. Nivasch, [*Upper bounds for stabbing simplices by a line*](https://arxiv.org/abs/2001.00782), Discrete Appl. Math. 304 (2021), 248–259, report that Bukh had claimed this value without details. They obtain it for two point sets with analytical software.
-- $`d\ge4`$: a [note of December 2026](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/445650e66fc7b0d0820f1601bf4938e8b31c83d9/results/discrete-geometry-and-tilings/s0305-triangle-stabbing-dimension-deficit/PROOF.md) in a public repository shows that $`\frac1{24}-c_{d,d-2}`$ has order $`d^{-2}`$. It states that it gives no exact value.
+- $`d\ge4`$: a [note of December 2026](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/kiwi-sources.md#s0305) in a public repository shows that $`\frac1{24}-c_{d,d-2}`$ has order $`d^{-2}`$. It states that it gives no exact value.
 
 **Theorem 2.** The statement on the depth of $`(d-2)`$-flats is a case of a conjecture of B. Bukh and G. Nivasch, [*Upper bounds for centerlines*](https://arxiv.org/abs/1107.3421), J. Comput. Geom. 3 (2012), 20–30. They proved it for lines, which covers $`d=3`$, and mention a sketch of a proof for all flats with another point set. We present Theorem 2 as a consequence of our argument and not as a separate new result.
 

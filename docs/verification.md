@@ -286,7 +286,7 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 
 ## Hayman–Lingham 6.19 on univalent series with a boundary curve of positive area
 
-The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/univalent-positive-area-boundary/PROOF.md) uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/univalent-positive-area-boundary/REVIEW.md) gives the reviewed version, the points checked and a comparison with the [earlier proof](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/04b212e504d03e8a8639e892fe431fcc6d25dd0b/research/opus-research/univalent-wiener-osgood/PROOF.md).
+The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/univalent-positive-area-boundary/PROOF.md) uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/univalent-positive-area-boundary/REVIEW.md) gives the reviewed version, the points checked and a comparison with the [earlier proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/kiwi-sources.md#univalent-functions).
 
 ## Rubel’s light open criterion for functions homeomorphic to harmonic functions
 
@@ -1053,7 +1053,7 @@ The Lean module [`EdgeReconstructionMinDegree.lean`](../lean/Conjectures/EdgeRec
 
 ## Weak Lefschetz in three variables
 
-The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ternary-weak-lefschetz/AUDIT.md) gives the checked versions and earlier results. The [growth criteria](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ternary-weak-lefschetz/MIDDLE-GROWTH.md) use the minimal resolution and the restriction of a vector bundle to a line. They were [already public](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/3354ebe13de0c252aa5e91e571d1fe92b492ba41/research/codimension-three-lefschetz/SMALL-RISE.md) and are kept as an independent later proof. The [separation theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ternary-weak-lefschetz/SEPARATION.md) uses families of plane schemes cut out by conics. Both are written partial results. Neither depends on a computational search.
+The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ternary-weak-lefschetz/AUDIT.md) gives the checked versions and earlier results. The [growth criteria](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ternary-weak-lefschetz/MIDDLE-GROWTH.md) use the minimal resolution and the restriction of a vector bundle to a line. They were [already public](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/kiwi-sources.md#lefschetz-criteria) and are kept as an independent later proof. The [separation theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ternary-weak-lefschetz/SEPARATION.md) uses families of plane schemes cut out by conics. Both are written partial results. Neither depends on a computational search.
 
 ## Lipschitz extension on Euclidean products
 

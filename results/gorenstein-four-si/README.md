@@ -18,7 +18,7 @@ Exactly the integers $`40\le z\le45`$ work. The first differences through the mi
 
 ## Why the differences satisfy Macaulay growth
 
-The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gorenstein-four-si/PROOF.md) uses [Torregrosa Jiménez's two-section theorem](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/445650e66fc7b0d0820f1601bf4938e8b31c83d9/results/algebra-and-coding/r402-codimension-four-unimodality/supporting/codimension-four-gorenstein-unimodality-high-characteristic.md). Killing two general linear forms leaves nothing above the middle degree. This gives control over multiplication on the kernel of the first linear form.
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gorenstein-four-si/PROOF.md) uses [Torregrosa Jiménez’s two-section theorem](https://doi.org/10.5281/zenodo.25493846). Killing two general linear forms leaves nothing above the middle degree. This gives control over multiplication on the kernel of the first linear form. The public abstract states the result. The [source review](AUDIT.md) identifies which steps use the separate Kiwi notes and which texts were unavailable at the latest check.
 
 Suppose the first differences grow too fast. Restricting the equations to a general line and moving a pencil of linear forms gives two bounds on the size of this kernel. For the bounds to agree, a large part of the restricted system must consist of multiples of the same binary form. The key step is to show that these forms on different lines come from a single surface. Comparing the ring on that surface with the quotient by the annihilator of the surface equation then contradicts the assumed growth.
 

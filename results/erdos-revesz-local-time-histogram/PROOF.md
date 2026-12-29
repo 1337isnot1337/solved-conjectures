@@ -76,7 +76,7 @@ Y_x\ \text{independent with law }\mathop{\mathrm{Bin}}(b,1/2). \tag{4}
 
 Here $`u_x(n)`$ counts the revealed visits at positive times to $`x+1`$ through $`n`$. All hidden loops have already ended, so the same $`Y_x`$ works throughout this interval. Since $`\sum_x u_x(N)\le N`$, dropping centers with $`u_x(N)>1000H`$ leaves at least $`N/(40H)`$ on success.
 
-The fair orders and shifted binomial counts in (4) occur in Kiwi S0381, *Ties between favourite sites have density zero*, §§1–2, <https://github.com/aadrianvv/kiwi-math-slopdrop/blob/69279361e565ff31d9214a0658c08e4cbc53d80b/results/analysis-probability-and-optimization/s0381-favourite-site-tie-density/PROOF.md#L19-L45>. A related decomposition by two-step excursions appears in Chenxu Hao, Xinyi Li, Izumi Okada and Yushu Zheng, *Favorite Sites for Simple Random Walk in Two and More Dimensions*, (2.12)–(2.13), <https://arxiv.org/pdf/2409.00995v2#page=6>. Here we retain disjoint pairs of possible midpoints at many centers at once.
+The fair orders and shifted binomial counts in (4) occur in Kiwi S0381, *Ties between favourite sites have density zero*, §§1–2, [Kiwi S0381 citation](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/kiwi-sources.md#s0381). A related decomposition by two-step excursions appears in Chenxu Hao, Xinyi Li, Izumi Okada and Yushu Zheng, *Favorite Sites for Simple Random Walk in Two and More Dimensions*, (2.12)–(2.13), <https://arxiv.org/pdf/2409.00995v2#page=6>. Here we retain disjoint pairs of possible midpoints at many centers at once.
 
 ## 2. How many counts agree?
 

@@ -12,7 +12,7 @@ The source is [Holleben, *From points to complexes: a concept of unexpectedness 
 
 Theorem 4.5 of the paper treats the sums of colour classes for spheres. Lemma 4 of the proof is the same idea for all balanced Cohen–Macaulay complexes. In characteristic zero, the case of dimension 1 in Theorem 3 also follows from the results of [Section 6](https://arxiv.org/pdf/2510.10884#page=20) of the paper on graphs.
 
-We do not treat other questions of the paper. [Question 7.1](https://arxiv.org/pdf/2510.10884#page=23) concerns spheres and has a negative answer in [Kiwi R431](https://github.com/aadrianvv/kiwi-math-slopdrop).
+We do not treat other questions of the paper. [Question 7.1](https://arxiv.org/pdf/2510.10884#page=23) concerns spheres and has a negative answer in [Kiwi R431](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/kiwi-sources.md#repository-and-branches).
 
 ## Inputs
 

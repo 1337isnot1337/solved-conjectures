@@ -9,7 +9,7 @@
 
 ## Related work on the same problem
 
-- `aadrianvv/kiwi-math-slopdrop`, entry S1268, *Cameron's biplane bound: structure at equality and a larger gap below it* (committed 22 December 2026), https://github.com/aadrianvv/kiwi-math-slopdrop/blob/main/results/posets-and-topology/s1268-cameron-biplane-bound-paired-equality-obstruction/PROOF.md . It describes the equality cases of Cameron's Theorem 4 and raises finite lower bounds, for example $`m(17)\ge21`$. It states that the general extremal function is not determined there. It contains no upper bound for general $`n`$ and no asymptotic statement.
+- `aadrianvv/kiwi-math-slopdrop`, entry S1268, *Cameron's biplane bound: structure at equality and a larger gap below it* (committed 22 December 2026), [Kiwi S1268 citation](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/kiwi-sources.md#s1268). It describes the equality cases of Cameron's Theorem 4 and raises finite lower bounds, for example $`m(17)\ge21`$. It states that the general extremal function is not determined there. It contains no upper bound for general $`n`$ and no asymptotic statement.
 
 ## Search for earlier resolutions (27 December 2026)
 

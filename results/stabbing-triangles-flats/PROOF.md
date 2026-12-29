@@ -189,4 +189,4 @@ Replacing $`\varphi`$ by its composition with a reflection of the plane exchange
 2. I. Daum-Sadon, G. Nivasch, [Upper bounds for stabbing simplices by a line](https://arxiv.org/abs/2001.00782), Discrete Appl. Math. 304 (2021), 248–259.
 3. B. Bukh, G. Nivasch, [Upper bounds for centerlines](https://arxiv.org/abs/1107.3421), J. Comput. Geom. 3 (2012), 20–30.
 4. S. Norin, [Sharp topological overlap in every dimension](https://arxiv.org/abs/2611.26229), preprint (2026).
-5. [Triangle-stabbing deficit has sharp order in dimension](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/445650e66fc7b0d0820f1601bf4938e8b31c83d9/results/discrete-geometry-and-tilings/s0305-triangle-stabbing-dimension-deficit/PROOF.md), note in a public repository (December 2026).
+5. [Triangle-stabbing deficit has sharp order in dimension](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/kiwi-sources.md#s0305), note in a public repository (December 2026).

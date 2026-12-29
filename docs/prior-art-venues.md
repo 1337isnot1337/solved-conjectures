@@ -50,8 +50,9 @@ The [third catalogue review](https://github.com/1337isnot1337/solved-conjectures
 
 **Kiwi** (`aadrianvv/kiwi-math-slopdrop`).
 
-- Clone the repository with its full history and search the full text at the tip of every branch, not only `main`, for the source's arXiv number, the problem number and the proposers' surnames. Search the files that later commits deleted as well (`git log --all --diff-filter=D --name-only`). GitHub code search returns only part of the files.
-- The default catalogue `catalog.tsv` on `main` lists titles, sources and scopes, but it is not complete. It misses a [proof for Problem 6.19 of Hayman and Lingham](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/04b212e504d03e8a8639e892fe431fcc6d25dd0b/research/opus-research/univalent-wiener-osgood/PROOF.md), which is only on the branch `opus-research`.
+- The [29 December source register](verification/kiwi-sources.md) lists unavailable links and preserves the original file paths. Use an accessible copy when possible and record the version and Git blob. If access fails, disclose the gap. An unsuccessful lookup is not evidence of novelty.
+- With repository access, search the full history and the text at the tip of every branch for the source's arXiv number, the problem number and the proposers' surnames. Search the files that later commits deleted as well (`git log --all --diff-filter=D --name-only`). GitHub code search returns only part of the files.
+- The default catalogue `catalog.tsv` on `main` omitted a [proof for Problem 6.19 of Hayman and Lingham](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/kiwi-sources.md#univalent-functions), which the earlier review located on the branch `opus-research`.
 - Date by GitHub's push records, `gh api repos/aadrianvv/kiwi-math-slopdrop/activity`. An entry can have an earlier draft under another number.
 - Earlier resolutions found here: Problems 7.48, 7.53, 8.19 and 6.19 of Hayman and Lingham (R429, S0156, R264 and the proof above).
 

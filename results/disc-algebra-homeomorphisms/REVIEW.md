@@ -26,5 +26,5 @@ The search ran on 27 December 2026 UTC and found no earlier answer.
 
 * **The source.** The 2018 edition says that no progress has been reported.
 * **Databases.** zbMATH, DataCite, web searches and the issues of this repository.
-* **Public proof collections.** The full text of the [Kiwi collection](https://github.com/aadrianvv/kiwi-math-slopdrop) of 27 December 2026 was searched for the names and terms of the problem. The titles and summaries of the Principia, Omega, AFTD, alvinhhh, shalunov and wispiANt collections were searched as well. They contain no answer to this problem.
+* **Public proof collections.** The full text of the [Kiwi collection](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/kiwi-sources.md#repository-and-branches) of 27 December 2026 was searched for the names and terms of the problem. The titles and summaries of the Principia, Omega, AFTD, alvinhhh, shalunov and wispiANt collections were searched as well. They contain no answer to this problem.
 * **Not checked.** We did not read Shapiro’s papers on generalised analytic continuation or [the 1961 paper of Titus](https://doi.org/10.1007/BF02545813) on boundary curves.
