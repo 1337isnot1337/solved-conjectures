@@ -6074,6 +6074,10 @@ The Lean module [`SubmaximalMinorsGin.lean`](../lean/Conjectures/SubmaximalMinor
 
 The Lean module [`ErdosTuranConjugacyClassOrders.lean`](../lean/Conjectures/ErdosTuranConjugacyClassOrders.lean) proves the limit law, Theorems A and B with their rates and the prime number theorem with the remainder that they use. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-turan-conjugacy-class-orders/FORMALIZATION.md).
 
+## Bukh–Nivasch on the depth of flats in the stretched grid
+
+The Lean module [`StretchedGridFlats.lean`](../lean/Conjectures/StretchedGridFlats.lean) proves both upper bounds on the depth of flats, the gluing lemma and the proposition on families of affine functions. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/stretched-grid-flats/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite
