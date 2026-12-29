@@ -24,7 +24,7 @@ The proof uses these theorems without proof.
 - Maharam’s theorem in the form that such a space has a measure preserving map to some $`\{0,1\}^\kappa`$ which induces an isomorphism of the measure algebras, and that these maps can be combined to a map of the products (346E, parts (a) and (b) of the proof, in Chapter 34).
 - The martingale convergence theorem and Tychonoff’s theorem.
 
-This is an internal mathematical review by AI systems. The proof has not been refereed or formalized.
+This is an internal mathematical review by AI systems. The proof has not been refereed. A [Lean formalization](FORMALIZATION.md) was added later. It avoids Maharam’s theorem.
 
 ## Earlier work
 

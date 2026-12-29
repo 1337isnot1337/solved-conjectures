@@ -628,6 +628,7 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 | Cameron’s extremal problem related to biplanes | Complete | [Scope](../results/cameron-biplane-extremal/FORMALIZATION.md) |
 | Bukh–Nivasch on the depth of flats in the stretched grid | Complete | [Scope](../results/stretched-grid-flats/FORMALIZATION.md) |
 | The Gnuschke–Pommerenke question on the lower radial growth of Hadamard gap series | Complete | [Scope](../results/hadamard-gap-lower-growth/FORMALIZATION.md) |
+| Fremlin’s question on liftings that respect coordinates | Complete | [Scope](../results/liftings-respect-coordinates/FORMALIZATION.md) |
 
 The full verification receipts are collected in [Lean verification checkpoints, part 1](lean-checkpoints-1.md), [Lean verification checkpoints, part 2](lean-checkpoints-2.md).
 
