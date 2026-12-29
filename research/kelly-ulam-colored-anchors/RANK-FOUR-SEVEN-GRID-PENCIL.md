@@ -1,6 +1,6 @@
 # Seven grid types with two diagonal holes: scalar exclusion and spectral alternatives
 
-29 December 2026. **Partial, not finished**, for [Kelly–Ulam #1643](https://github.com/1337isnot1337/solved-conjectures/issues/1643). At full ordinary walk corank four and rank-four aligned adjacency difference, consider the final seven-type representative 7f, F6:0123567, retaining all cells of the signed 3-by-3 tensor grid except (2,2),(3,3). The scalar-pencil case is excluded. The nonscalar case reduces either to a three-eigenvalue pencil with only two forced active size arrays, or to a four-simple-eigenvalue mixed pencil with explicit integral spectral and size-ratio constraints. Arbitrary exterior is permitted. Neither remaining alternative is claimed impossible yet. Written self-audit, no independent review or priority assertion.
+29 December 2026. **Partial, not finished**, for [Kelly–Ulam #1643](https://github.com/1337isnot1337/solved-conjectures/issues/1643). At full ordinary walk corank four and rank-four aligned adjacency difference, consider the final seven-type representative 7f, F6:0123567, retaining all cells of the signed 3-by-3 tensor grid except (2,2),(3,3). The scalar-pencil case is excluded. The nonscalar case reduces either to a three-eigenvalue pencil with only two forced active size arrays, or to a four-simple-eigenvalue mixed pencil with at most eighteen active sites and explicit integral spectral and size-ratio constraints. Arbitrary exterior is permitted. Neither remaining alternative is claimed impossible yet. Written self-audit, no independent review or priority assertion.
 
 ## 1. Coordinates and exact rational pencil
 
@@ -139,7 +139,45 @@ or equivalently
 
 The left side is an integer, the numerator strictly positive integral, hence B C w z is a perfect square. These constraints are necessary, not sufficient. The disjoint mixed-root case still needs card constraints and exclusion/reconstruction.
 
-## 6. Scope, audit, attribution
+## 6. Disjoint mixed-root case also has at most eighteen active sites
+
+At a k+g site the evaluation of g is its sign, and that of each F_i is zero; the simple p eigenlines therefore have nonzero evaluation from their g component. The beta0 eigenline has nonzero k component there, and the beta2 eigenline has nonzero h-g component there. At h+g the analogous evaluations use g, h, and k-g. Thus all four simple full invisible eigenprojections are nonzero at either chosen apex. Their equal diagonal weights allow a unique sign-corrected orthogonal conjugator on K fixing the projected omitted coordinate, extended by identity on K-perpendicular. The invisible card eigenspaces are simple by the zero-extension test. We only need rank(Q-I)<=3, since it fixes one nonzero vector on the four-dimensional K, and accordingly rank skew(U)<=6 for every actual matched card permutation. No proper determinant is assumed in this branch.
+
+At k+g the T row, after removing the apex sign, equals
+
+    f/p - h/q + R/(2pq) (g-h-k).
+
+Its coefficients on the six other projective row types are all nonzero rational functions. In common denominator pq their numerators on f,h,f+h,k,f+k,h+g are respectively q, -p-R/2, q-p-R/2, -R/2, q-R/2, -p. The only potential additional cancellation, q-p-R/2 identically zero, would be the constant-choice pencil R=2(q-p), excluded here. The coefficient on its own k+g type is zero. By transpose the same holds for h+g. Repeated response slopes, if present, only lie on the g pair, and one of those is omitted in the chosen deletion, so the other six types' changed slopes are distinct. They must all lie in non-involutory cycles. Three nonreal eigenvalue pairs accommodate at most twelve such sites. Consequently with M=a+b+c+x+y we have
+
+    M+z<=12, M+w<=12.
+
+Since M>=6 (F even >=4 and b,c positive), the active order N=M+w+z is at most 24-M<=18. This bound does not constrain exterior order.
+
+The arithmetic of section 5 and these two inequalities leave exactly 19 labeled size arrays. The following exact finite integer calculation enumerates only these forced size variables, not graphs or parent orders. The last test is divisibility of the positive integer numerator by twice the integer square root, equivalent to the integer gap condition.
+
+```js
+const rows=[];
+for(let a=1;a<=12;a++)for(let x=1;x<=12;x++)
+for(let y=1;y<=12;y++)for(let b=1;b<=12;b++)
+for(let c=1;c<=12;c++){
+  const M=a+x+y+b+c;
+  if(M>=12||x*c!==y*b)continue;
+  for(let z=1;z<=12-M;z++)for(let w=1;w<=12-M;w++){
+    if([a+x+y,w+z,b+x+z,c+y+w].some(n=>n%2))continue;
+    const B=b+x,C=c+y,m=B*C*w*z;
+    let r=1;while(r*r<m)r++;
+    if(r*r!==m)continue;
+    const num=B*C*(w+z)+(B+C)*w*z;
+    if(num%(2*r))continue;
+    rows.push([a,b,c,x,y,w,z,num/(2*r)]);
+  }
+}
+console.log(rows.length,rows);
+```
+
+The direct run gives 19, with active orders between 10 and 18 inclusive. These are candidates satisfying the necessary arithmetic and general card-size bound, not examples of equal decks. Neither disjoint nor shared-root branch is closed.
+
+## 7. Scope, audit, attribution
 
 The seven-type tensor core is the remaining class 7f in [the structural ledger](RANK-FOUR-PROPER-SIGNED-CORE-LEDGER.md), up to swapping the parent graphs and signed core equivalence. All basis changes are on signed columns only, not on the binary adjacency. The inverse identity is over rational functions with full coordinate rank. Simple and shared-root residue ranks follow from the explicit form, not speculative eigenvalue labels. The scalar proof requires distinct changed slopes only, so includes the possible repeated g support. All nonscalar cardinality inequalities are from actual matched cards, with the proper conjugator and simple invisible card spectrum checked at the chosen shared-root omissions; the repeated pair is not both changed there. The two remaining size arrays follow from parity, two card bounds and exact gap arithmetic. The disjoint case ratio uses both distinct p roots and both different q residue choices. No claim about closure of either nonscalar branch.
 
