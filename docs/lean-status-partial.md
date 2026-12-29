@@ -179,4 +179,5 @@ These results have a Lean proof of part of the stated claim, or a proof that ass
 | Chow and Yu on missing-digit measures in independent bases | Partial | [Scope](../results/chow-yu-independent-bases/FORMALIZATION.md) |
 | Bugeaud’s self-normality question for Cantor parameters | Partial | [Scope](../results/bugeaud-cantor-self-normal/FORMALIZATION.md) |
 | Hegarty’s conjecture on essential subsets in integer bases | Partial | [Scope](../results/hegarty-essential-subsets/FORMALIZATION.md) |
+| Quantitative bounds for Erdős 450 | Partial | [Scope](../results/erdos-450-divisor-windows/FORMALIZATION.md) |
 | Okunev–Tkachenko on suitable sets in free groups of compact spaces | Partial | [Scope](../results/free-groups-suitable-sets/FORMALIZATION.md) |

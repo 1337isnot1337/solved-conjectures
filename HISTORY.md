@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Partial Lean proof of the quantitative bounds for Erdős 450
+
+New Lean modules derive [both quantitative bounds for Erdős 450](results/erdos-450-divisor-windows/FORMALIZATION.md) from two published theorems of Ford on integers with a divisor in a short interval. These two theorems are explicit hypotheses, and every other step is proved.
+
 ## 29 December 2026 — Partial Lean proof on suitable sets in free topological groups
 
 New Lean modules prove [the answers to Problems 4.1 to 4.3 of Tkachenko’s survey](results/free-groups-suitable-sets/FORMALIZATION.md), except for one forcing step. For compact spaces of cardinality less than the continuum, the negative answer is proved from a combinatorial principle whose consistency has no Lean proof.
