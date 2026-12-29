@@ -2,6 +2,8 @@
 
 **Research note for [#1555](https://github.com/1337isnot1337/solved-conjectures/issues/1555).** The general conjecture is open. We give an exact exchange criterion, prove that it finds an improvement in several classes, and show with a rational example why testing only one exchange cannot suffice. This is a written argument with author checks. It has had no independent review or Lean verification.
 
+**Unequal norms.** [Nazeeh Abdul-Hadi, 16 December, Theorem 1.1](https://zenodo.org/records/25299746/files/real-gtz-6-3.pdf#page=1) reports the sharp squared bound $`1/6`$ and classifies equality in the unrestricted real six-by-three case. The equal-norm condition gives a strictly larger sharp bound in the next section. The general real conjecture spans other sizes.
+
 ## Sharp result for equal row norms
 
 For a six-by-three matrix with orthonormal columns and equal row norms, the [exact worst-case squared least singular value](sharp.md) of the best row triple is $`(1-\sin(\pi/5))/2`$. This sharpens the earlier bound in this subclass. The proof uses a [three-pair decomposition](blocks.md) and includes an attaining example.

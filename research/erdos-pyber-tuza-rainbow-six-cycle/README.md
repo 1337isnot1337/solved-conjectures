@@ -2,7 +2,9 @@
 
 **Order thirteen.** [Chuang Wang’s data and DRAT certificates](https://zenodo.org/records/24464890) address every balanced six-coloring of $`K_{13}`$. The deposit reports a rainbow six-cycle in each case, covering $`t=2`$ without a symmetry hypothesis. The transitive and Cayley results here concern varying orders. We have not replayed the SAT certificates.
 
-**Status: partial.** Every sufficiently large completely balanced six-coloring with a transitive group of color-preserving automorphisms contains a positive fraction of rainbow six-cycles. The finite abelian Cayley case holds at all admissible orders. General completely balanced colorings remain open.
+**Status: partial.** Every sufficiently large completely balanced six-coloring with a transitive group of color-preserving automorphisms contains a positive fraction of rainbow six-cycles. The finite abelian Cayley case holds at all admissible orders.
+
+**The six-cycle in [Erdős #811](https://www.erdosproblems.com/811).** [Li, Xing and Liu, 7 December, Theorem 1](https://zenodo.org/records/24912214/files/manuscript.pdf#page=2) claim that the minimum number of rainbow six-cycles over all balanced six-colorings of $`K_{6d+1}`$ has order $`d^5`$ for large admissible $`d`$. The [13 December submission by avivorly](https://lefttosolve.com/r/93533) addresses existence for all sufficiently large orders congruent to one modulo six. Its [statement](https://github.com/lefttosolve2/open-math-agents/blob/dfb50a3e217eb2076bb02afb46614bef97a8b5a5/statements/erdos-811.lean#L34-L46) specifies six distinct vertices and six distinct colors. The [proof file](https://github.com/lefttosolve2/open-math-agents/blob/dfb50a3e217eb2076bb02afb46614bef97a8b5a5/proofs/erdos-811.lean#L7799-L7829) supplies `main_proof`. We compared the targets without rerunning Lean or independently reviewing the counting proof. The positive proportion in the transitive case here is stronger than an order-$`d^5`$ count, and the finite abelian result also treats small orders.
 
 - [All transitive color-preserving actions](TRANSITIVE.md): a uniform count of simple rainbow cycles, without requiring a regular subgroup.
 - [All finite Cayley actions](ALL-CAYLEY.md): the sixth-power coefficient identity and the matrix estimate, without assuming conjugation-invariant colors.
@@ -21,7 +23,7 @@
 - [Connected compact homogeneous actions](UNIFORM-CONNECTED-ACTIONS.md) have a uniform positive rainbow-cycle density for each number of colors at least three; [pro-odd actions](PRO-ODD-ACTIONS.md) retain the explicit six-color bound.
 - [Graphon criterion](GRAPHON-CRITERION.md): it is enough to prove that every balanced zero-density six-color graphon has a disconnected three-color union.
 
-The $C_6$ assertion is the open cycle clause of the Erdős–Pyber–Tuza question in Erdős, *Some of my favorite solved and unsolved problems in graph theory*, 1993, p. 346, and a subproblem of [Erdős #811](https://www.erdosproblems.com/811). The six-color rainbow $K_4$ clause has already been [disproved by Clemen and Wagner](https://arxiv.org/abs/2303.15476). The disjoint-triangle subproblem is tracked separately in [#809](https://github.com/1337isnot1337/solved-conjectures/issues/809).
+The $C_6$ assertion is the cycle clause of the Erdős–Pyber–Tuza question in Erdős, *Some of my favorite solved and unsolved problems in graph theory*, 1993, p. 346, and a subproblem of [Erdős #811](https://www.erdosproblems.com/811). The six-color rainbow $K_4$ clause has already been [disproved by Clemen and Wagner](https://arxiv.org/abs/2303.15476). The disjoint-triangle subproblem is tracked separately in [#809](https://github.com/1337isnot1337/solved-conjectures/issues/809).
 
 ## Cayley formulation and the cycle
 

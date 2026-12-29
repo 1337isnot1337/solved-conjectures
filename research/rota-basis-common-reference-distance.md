@@ -1,5 +1,7 @@
 # Rota's basis conjecture near a common reference basis
 
+**Few exceptional rows.** [Scott Schubr’s block reduction](https://zenodo.org/records/25646370/files/rotas_basis_conjecture_with_two_exceptional_bases_ed7.pdf#page=1) permits two arbitrary exceptional bases, three when $`n\ne5`$, and four when $`4\mid n`$, with all other bases copies of a common basis. Combining it with Uyar’s rank-five theorem removes the exception for three rows. Here the sum of exchange distances is bounded by $`n`$, so more rows can differ by small amounts.
+
 **Status.** Restricted structural theorem on Rota's basis conjecture, for arbitrary matroids, not an unrestricted resolution. Direct written audit only; no independent review, formal verification, or priority claim.
 
 ## Theorem

@@ -2,6 +2,8 @@
 
 **Another sufficient condition.** [Yi Yu, 3 December](https://zenodo.org/records/24767613/files/ext_greensopenproblems_28_green_28_sc_ext2.pdf#page=1) treats at most five atoms of submaximal mass across both variables, as well as a split of one and five. This counts masses below each maximum. Our condition counts representations of each possible sum.
 
+**Support restrictions.** [Zhiyu Jiang’s 8 December deposit](https://zenodo.org/records/24976083/files/unfair_01_polynomials_paper.pdf#page=1) treats the equivalent polynomial problem. An unfair factorization forces a three-term arithmetic progression in the output support with its smallest exponent removed. This obstruction concerns the positions of possible sums. The two-representation condition here counts how each sum is formed.
+
 **Three probability values.** [A later paper by twinheterodox, posted 18 December](https://hexagonmath.org/pdf/2612.03877v1#page=1) allows up to four representations of any sum when each die uses at most three distinct positive probabilities. Our two-representation theorem allows arbitrarily many distinct values.
 
 [Green, Problem 28](https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.28) · [Issue #1491](https://github.com/1337isnot1337/solved-conjectures/issues/1491) · 12 December 2026

@@ -1,5 +1,7 @@
 # Edge transport in Conway’s 99-graph problem
 
+**Which Lean result concerns the rank?** [Healy-Gardner, 27 December, Section 5](https://zenodo.org/records/25700718/files/main.pdf#page=13) corrects secondary accounts of Davis’s separate [level-seven calculation](https://github.com/1337isnot1337/conway-99/blob/85bf6860c7e767ed2d54630840b83c185db93557/lean/Conway99LevelSeven.lean#L420-L504). The exclusions there concern even ranks through 32 under explicit algebraic hypotheses. The [companion note](https://github.com/1337isnot1337/conway-99/blob/85bf6860c7e767ed2d54630840b83c185db93557/research/eigenlattices/level_seven.md#L1-L4) leaves 34, 36, 38, 40 and 42. Healy-Gardner [lists additional assumptions](https://zenodo.org/records/25700718/files/main.pdf#page=1) for the later exclusions through 36. These ranks refer to $`I+2A-J`$ over $`\mathbb F_7`$ for a hypothetical 99-graph. They are separate from the transport result in this repository.
+
 [Issue #1352](https://github.com/1337isnot1337/solved-conjectures/issues/1352) · [Sources and self-audit](REVIEW.md) · [Finite checks](check.py)
 
 [Lean proof of the two real square spans](SQUARES.md) verifies Section 4 of the ordered-edge argument, including the dimensions 595 and 594.

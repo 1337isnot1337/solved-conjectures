@@ -2,7 +2,9 @@
 
 **Finite comparison.** [The Omega Institute’s 1 December calculation](https://github.com/the-omega-institute/trureturing/issues/36948#issuecomment-7297038776) reports real roots for all 301 nonzero reduced slices of binary multisets with two positive multiplicities totalling at most twelve. The negative verdict in the registration concerns the proposed search for a counterexample in that finite range. The general conjecture remains outside the calculation.
 
-Status: unresolved. This checkpoint gives an exact insertion operator, a proof for singleton insertion, and an obstruction to one stronger approach. It does not prove the full conjecture.
+**Later results.** [Schubr, edition 5, page 2](https://zenodo.org/records/25646380/files/real_stability_real_rooted_slices_multiset_schett_polynomials_ed5.pdf#page=2) credits this project’s November work on the insertion formula, singleton stability, the two-copy obstruction and the family $`(K,1^r)`$. His Theorem 1.1 also proves stability for $`(1,K,1^r)`$. Theorem 1.2 proves real-rootedness of every nonzero slice when the labels preceding the largest occur at most five times in total, allowing any positive multiplicity of the largest label.
+
+**Status of the full conjecture.** Unresolved. This checkpoint gives an exact insertion operator, a proof for singleton insertion, and an obstruction to one stronger approach. It does not prove the full conjecture.
 
 Tracking issue: [#102](https://github.com/1337isnot1337/solved-conjectures/issues/102).
 

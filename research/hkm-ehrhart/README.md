@@ -1,5 +1,7 @@
 # Higashitani–Kummer–Michałek conjecture
 
+**Later classification.** [Ziegler, 7 December, Theorem 1.1](https://zenodo.org/records/24918249/files/HKM-exact-failure-dimensions.pdf#page=2) identifies the dimensions admitting an off-line example as 11, 13, 15 and every dimension from 17 on. Some largest-part deletion fails interlacing in every dimension from 11 on. The paper credits Davis for the dimension-13 example with both lists on the line. [Ziegler’s 14 December note](https://zenodo.org/records/25190766/files/multipartite-ehrhart-interlacing.pdf#page=1) also gives tests for individual complete multipartite graphs.
+
 **Source update, 29 December 2026.** [Aran S. Ziegler](https://doi.org/10.5281/zenodo.23236860) registered the same six-part graph on 8 October 2026, before this project’s 24 November derivation. Please cite that paper for the disproof. The local record also includes a subsequent pair showing noninterlacing on the canonical line. [Catalogue entry and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hkm-ehrhart/README.md).
 
 **November derivation of the counterexample.** Issue #316. Discovery and computation: ChatGPT research session, 2026-11-24, at the repository owner's request. No claim of exclusive authorship or first discovery.
