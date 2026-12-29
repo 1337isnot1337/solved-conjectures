@@ -267,7 +267,7 @@ python3 scripts/verify_lean_target.py --root Conjectures.Erdos611AllCliques --ou
 
 **[Erdős’s nine-color critical graph conjecture](../../results/erdos-917-critical-graphs/) · Complete** · [Source](../../lean/Conjectures/Erdos917Critical.lean) · [Record #1372](https://github.com/1337isnot1337/solved-conjectures/issues/1372)
 
-For every k at least seven, all sufficiently large orders admit edge-critical graphs with the stated quadratic lower coefficient and an explicit error of order three halves. At nine colors this gives 2/5 and disproves the predicted limit 1/3. A separate sequence realizes the coefficient with every proper subgraph colorable in fewer colors. The optimum and the six-color problem remain open.
+For every k at least seven, all sufficiently large orders admit edge-critical graphs with the stated quadratic lower coefficient and an explicit error of order three halves. At nine colors this gives 2/5 and disproves the predicted limit 1/3. A separate sequence realizes the coefficient with every proper subgraph colorable in fewer colors. The [later upper bound reported by Nistal](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-917-critical-graphs/REVIEW.md#comparison-with-later-work) and the six-color problem lie outside this proof.
 
 The [written proof](../../results/erdos-917-critical-graphs/PROOF.md) uses odd cycles. The [formal construction](../../lean/Conjectures/Erdos917Grids.lean) uses two paths with incompatible endpoint colors, so either parity works. Every cross edge survives [critical extraction](../../lean/Conjectures/Erdos917Edges.lean). For grid count t equal to the number of colors minus four, the [explicit error constant](../../lean/Conjectures/Erdos917Bounds.lean) is 10t + 5.
 

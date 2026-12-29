@@ -2,6 +2,14 @@
 
 This page gives two applications to [Erdős 1186](https://www.erdosproblems.com/1186). The first is a consequence of the [profile theorem](PROOF.md). The second uses the separate [paired-scale construction for Erdős 176](https://github.com/1337isnot1337/solved-conjectures/blob/db57e3e7516b3cda426febf13514066915a094fd/research/erdos-176-proportional/PAIRED-SCALES.md), which we cite at its research commit. The dependence of the minimum density on $`k`$ is still open. We claim no additional solved problem here.
 
+## Comparisons at particular lengths
+
+[Parrilo, Robertson and Saracino](https://arxiv.org/abs/math/0609532) bounded the three-term density below by $`1675/32768`$ and above by $`117/2192`$. [Carlos Toledo’s report](https://carlostoledo.co/reports/delta3.html) claims the upper value is exact and credits Star Fleet Math with an earlier public claim by July 2026. The normalization counts a progression once, with positive common difference.
+
+For length four, [@tunaovul’s certificate](https://github.com/tunaovul/erdos1186-delta4-certificate/blob/378a0dbb7849d388ad5ca65e3480ade84cede8d6/PROOF.md#L1-L7) gives a proposed lower bound above $`0.0047`$. [Max Marquardt](https://github.com/incrediblecrab/armchair-mathematics/blob/86b93c52dfdad2a52f9aec28e0dea82f6edc87c4/results/erdos-1186/README.md#L66-L96) reports interval upper bounds for several fixed lengths. We have not checked these certificates here.
+
+The profile theorem below gives existence of the limit for each fixed length. The circle coloring gives an upper bound as the length grows. Neither step requires a proposed value at a specific length.
+
 ## 1. Fixed length
 
 Let $`A(n,k)`$ be the minimum, over two-colorings of $`[n]`$, of the number of monochromatic progressions $`a,a+d,\ldots,a+(k-1)d`$ with $`d\ge1`$. For every fixed $`k\ge2`$ we have
