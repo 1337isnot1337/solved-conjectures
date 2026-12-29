@@ -12021,6 +12021,17 @@ modules=(
   Conjectures.WeltonKhudairiTuiteTerminalSet.Ramsey
   Conjectures.WeltonKhudairiTuiteTerminalSet.Transfer
   Conjectures.WeltonKhudairiTuiteTerminalSet
+  Conjectures.FreeGroupsSuitableSets.Basic
+  Conjectures.FreeGroupsSuitableSets.Cohen
+  Conjectures.FreeGroupsSuitableSets.Corson
+  Conjectures.FreeGroupsSuitableSets.Duplicate
+  Conjectures.FreeGroupsSuitableSets.Hausdorff
+  Conjectures.FreeGroupsSuitableSets.Lexicographic
+  Conjectures.FreeGroupsSuitableSets.Models
+  Conjectures.FreeGroupsSuitableSets.Pieces
+  Conjectures.FreeGroupsSuitableSets.Scattered
+  Conjectures.FreeGroupsSuitableSets.Thin
+  Conjectures.FreeGroupsSuitableSets
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

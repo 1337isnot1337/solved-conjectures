@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Partial Lean proof on suitable sets in free topological groups
+
+New Lean modules prove [the answers to Problems 4.1 to 4.3 of Tkachenko’s survey](results/free-groups-suitable-sets/FORMALIZATION.md), except for one forcing step. For compact spaces of cardinality less than the continuum, the negative answer is proved from a combinatorial principle whose consistency has no Lean proof.
+
 ## 29 December 2026 — Lean proof on the terminal-set conjecture
 
 New Lean modules prove that [some connected graphs of diameter four have no terminal set](results/welton-khudairi-tuite-terminal-set/FORMALIZATION.md), which disproves a conjecture of Welton, Khudairi and Tuite. At every sufficiently large order there is a graph where every general-position set leaves a fixed positive fraction of the vertices unwitnessed.

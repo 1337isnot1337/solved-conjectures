@@ -6100,6 +6100,10 @@ The Lean module [`ErdosBalogDistinctCircumradii.lean`](../lean/Conjectures/Erdos
 
 The Lean module [`WeltonKhudairiTuiteTerminalSet.lean`](../lean/Conjectures/WeltonKhudairiTuiteTerminalSet.lean) proves the finite metric without a terminal set, the graph of diameter four, the positive fraction of unwitnessed vertices and the consequence for Cartesian squares. Diameter four is minimal for a finite connected graph without a terminal set. Explicit finite structures replace the extension theorem of Siniora and Solecki used in the text. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/welton-khudairi-tuite-terminal-set/FORMALIZATION.md).
 
+## Okunev–Tkachenko on suitable sets in free groups of compact spaces
+
+The Lean module [`FreeGroupsSuitableSets.lean`](../lean/Conjectures/FreeGroupsSuitableSets.lean) constructs scattered and linearly ordered counterexamples and proves existence for Corson and Eberlein compact spaces. For compact spaces of cardinality less than $`\mathfrak c`$ it proves the positive answer under the continuum hypothesis, and the negative answer from the principle (P) and $`\aleph_1\lt\mathfrak c`$. The forcing argument for the consistency of (P) is not formalized. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/free-groups-suitable-sets/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite
