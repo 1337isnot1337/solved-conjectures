@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 624 ranked results:** ✅ 408 verified · 🟡🟢 89 partial · ⬜ 127 none
+**Lean proofs of the 624 ranked results:** ✅ 408 verified · 🟡🟢 90 partial · ⬜ 126 none
 ## Results
 
 The table counts results. A single entry can address several questions or strengthen an earlier answer. The symbols describe Lean coverage of the listed result. See [proof credits](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/prior-art-audit-20261214/lean-credit.md), [third catalogue review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/third-catalogue-review-20261228.md) and [priority corrections](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/priority-20261228.md).
@@ -161,7 +161,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **165.** [Shumyatsky’s conjugate prime-spectrum conjecture](results/shumyatsky-conjugate-prime-spectrum/) | 🟡 | **452.** [Billey–Konvalinka–Swanson’s tableau log-concavity conjecture](results/bks-tableau-log-concavity/) | ✅ |
 | **166.** [Erdős–Fowler–Sós–Wilson on finite linear spaces](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-fowler-sos-wilson-lines/README.md) | ✅ | **453.** [Kurşungöz’s generalized q-Bessel unimodality conjecture](results/kursungoz-generalized-q-bessel/) | ⬜ |
 | **167.** [Malen’s five-colour sphere question](results/malen-five-sphere/) | ✅ | **454.** [Banerjee–Bringmann–Keith’s q-product positivity conjectures](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bbk-q-product-monotonicity/README.md) | ⬜ |
-| **168.** [Gyárfás–Sumner for edge-stable graphs and shift subgraphs](results/gyarfas-sumner-set-defined/) | 🟡 | **455.** [Banerjee–Bringmann–Keith’s conjecture on nonnegative numerators](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bbk-nonnegative-numerators/README.md) | ⬜ |
+| **168.** [Gyárfás–Sumner for edge-stable graphs and shift subgraphs](results/gyarfas-sumner-set-defined/) | 🟡 | **455.** [Banerjee–Bringmann–Keith’s conjecture on nonnegative numerators](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bbk-nonnegative-numerators/README.md) | 🟡 |
 | **169.** [Huynh and coauthors on a least graph containing every planar graph](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/least-planar-universal/README.md) | ⬜ | **456.** [Erdős’s reciprocal growth question for consecutive sums](results/erdos-consecutive-reciprocal-growth/) | ✅ |
 | **170.** [Huynh and coauthors on universal graphs for list colouring](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/list-colour-universal/README.md) | ✅ | **457.** [Erdős–Weiss’s rearranged dot products](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-weiss-dot-product-rearrangements/README.md) | ✅ |
 | **171.** [Lehner’s problem on universal graphs for classes with few balls](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/small-class-universal/README.md) | ✅ | **458.** [Ćurgus–Mascioni’s Fréchet root-matching extremizer question](results/curgus-mascioni-frechet/) | ✅ |
