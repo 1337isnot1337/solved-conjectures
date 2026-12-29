@@ -7,6 +7,8 @@ $r^2+1$ vertices must have $r+1$ vertices whose induced edges omit a
 color. Equivalently, its color graphs cannot all have independence number at
 most $r$.
 
+**Earlier fixed case.** [Qiankai Tong’s 1 November manuscript](https://zenodo.org/records/23856032/files/main.pdf#page=1) proves the twelve-color case on 145 vertices. It explicitly describes its internal checks and lack of human peer review. This predates the general argument above.
+
 ## Literature checked in November 2026
 
 - [Erdős and Gyárfás, Conjecture 1 and p. 80](https://doi.org/10.1016/S0012-365X(98)00323-9)
