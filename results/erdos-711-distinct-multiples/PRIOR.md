@@ -9,6 +9,8 @@ Checked 11 December 2026 UTC for [the matching campaign](https://github.com/1337
 - [Kominers](https://arxiv.org/abs/2607.10431) and [Chen and Korsky, v2, Theorems 1.1–1.3](https://arxiv.org/abs/2607.26450v2) give stronger lower bounds. In particular Chen and Korsky show that even the prime length divided by $`n`$ is at least
   $`\exp(((\log 2)/2-o(1))\log n/\log\log n)`$. This rules out a logarithmic multiplier. It is compatible with every positive power upper bound for the multiplier. The [aiXiv disproof label](https://aixiv.online/problems/erdos-711) points to this paper. It does not disprove (5) in the 1992 paper. The [aiXiv 709 records](https://aixiv.online/problems/erdos-709) address bounds with extra dispersion or congruence terms.
 
+**Another matching question.** [Marcello Pichini, Theorem 1](https://zenodo.org/records/24977214/files/erdos-650-length-three-preprint.pdf#page=2) considers a variant of [Erdős 650](https://www.erdosproblems.com/650). For an arbitrary finite set $`A`$ of positive integers, the interval length is fixed at $`3\max A`$ and the objective is the largest guaranteed size of a partial matching. In [711(i)](https://www.erdosproblems.com/711) every modulus from 1 to $`n`$ must be matched and the length varies.
+
 ## Closest reductions
 
 [Green and Ruzsa, Proposition 2.1](https://arxiv.org/abs/1712.02108) project arbitrary progressions using a fractional rotation. Their Proposition 4.1 transfers to a prime-multiples problem by placing an affine image of the steps inside a progression of primes. It controls the **number** of primes. It needs no upper bound on the **largest** prime, whereas the function $`P(n)`$ depends on that size. We keep primes between $`4n`$ and $`12n`$, extracting a logarithmic fraction by averaging.
