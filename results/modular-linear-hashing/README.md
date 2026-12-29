@@ -6,6 +6,8 @@
 ```
 This saves a fixed power over the cube-root exponent for $`p\le n^{5/3-\epsilon}`$, for each fixed $`\epsilon>0`$. I also obtain absolute $`C`$ and $`\delta>0`$ giving $`O(n^{1/3-\delta})`$ for $`p\ge n^C`$, and the latter bound for real linear hashing with arbitrary distinct integer keys. The interval of intermediate prime sizes is still open. Whether the worst-case expectation over all primes grows at least as a fixed positive power of $`n`$ remains open.
 
+**Stronger large-prime bound.** [Or Zamir, Theorem 1.1](https://hexagonmath.org/pdf/2612.03054v1#page=1) gives expected maximum load at most $`n^{1/4+o(1)}`$ for $`p\ge n^{10000}`$ and a linear number of bins, even maximizing over the additive shift. This improves the large-prime exponent in the range where both bounds apply. The small-prime estimate above and the real-hashing argument are separate.
+
 **Lean status:** partial. The small-prime bounds are [formalized in Lean](FORMALIZATION.md); the large-prime and real-hashing bounds are not. Written proof and finite checks. No independent mathematical review or external refereeing.
 
 [Small primes and progressions](proof.md) · [Large primes and real hashing](large.md) · [Sources and audit](audit.md) · [Pair counts](check.py) · [Walk checks](walk_check.py) · [Research issue](https://github.com/1337isnot1337/solved-conjectures/issues/1536)

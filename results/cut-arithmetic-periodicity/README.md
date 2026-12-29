@@ -6,6 +6,8 @@
 
 For the finite-cut-set case of Dailly et al.’s Open Problem 4, the test decides whether a supplied prefix and arithmetic tail give the game's actual Sprague–Grundy sequence. Both examples have preperiod 6, period 12 and saltus 8. The paper’s definition also permits infinite cut sets. [Open Problem 4 and the rules of CUT](https://arxiv.org/pdf/1803.02621#page=20).
 
+**Earlier family.** [Ellis and Thanatipanonda, Theorem 3](https://arxiv.org/pdf/2203.02457v1#page=3) determine the nim-sequence for $`C=\{1,2c\}`$ with $`c\ge2`$. That formula and the decision procedure here address different questions. Our procedure checks a proposed sequence with a possible preperiod for any finite cut set, including $`\{1,2,8\}`$ and $`\{1,2,7,8\}`$.
+
 ## Proof and sources
 
 Read [the proof](PROOF.md) for the original problem, assumptions, argument, and cited sources.

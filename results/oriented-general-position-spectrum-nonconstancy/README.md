@@ -10,6 +10,8 @@ This settles [Conjecture 4.3 of Chandran–Di Stefano–Erskine–Haritha–Thom
 
 **Verification:** Complete written proof, with a separate argument audit and exhaustive finite regression. No external refereeing.
 
+**Restricted orientations.** [Zixuan He](https://worldresearchstate.com/research/papers/WRS-P011258/v/1/paper.pdf#page=1) cites this proof for unrestricted orientations. [Theorem 1](https://worldresearchstate.com/research/papers/WRS-P011258/v/1/paper.pdf#page=3) studies constancy within strong orientations and within orientations without sources or sinks. Variation over all orientations alone does not imply variation under either restriction.
+
 ## Prove2Me submissions
 
 - [Orientation-independent general position exactly at maximum degree at most one](../../integrations/prove2me/missions/oriented-general-position-spectrum-nonconstancy/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_94/hex_eb/Sol_Prove2MeOrientedGPSpectrum_singleton_iff_max_degree_one.lean) · [@ichxorya](https://prove2.me/submissions/69df0f32-a1c4-406d-b20a-377a2d2cca60) · 2026-12-16

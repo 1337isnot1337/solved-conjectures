@@ -2,9 +2,17 @@
 
 20 November 2026. No proof or counterexample claimed.
 
+## Later proof claim
+
+[Rishikesh Gajjala’s December preprint](https://hexagonmath.org/2612.02272) reports the full equivalence for finite connected graphs. [Theorems 1 and 2 in version 2](https://hexagonmath.org/pdf/2612.02272v2#page=1) use a computer-assisted exclusion of finite planar covers of $`K_{1,2,2,2}`$ for all sheet counts. This source check did not reproduce the computation or referee the argument. The objection below concerns a different manuscript.
+
+## Check of an earlier claim
+
+[Ren Matsuoka’s 6 June 2026 manuscript](https://doi.org/10.5281/zenodo.20569230) claims a proof. The criterion just below equation (3) on page 3 does not establish planarity as stated. Take the one-sheeted identity cover of $`K_5`$, put $`\Gamma_{uv}=(1)`$ on every edge and set every phase to zero. These choices meet the matrix requirements of Section 2 and give identity holonomy around every cycle. Yet $`K_5`$ has ten edges, exceeding the planar bound $`3\cdot 5-6=9`$. This tests the proposed criterion only. It says nothing against Negami’s conjecture about the existence of *some* finite planar cover.
+
 ## Target and status
 
-Every connected graph has a finite planar cover if and only if it embeds in the projective plane. By the established forbidden-minor and Y–triangle reductions, the unresolved implication is equivalent to proving that K_(1,2,2,2) has no finite planar cover, of any fold.
+Every connected graph has a finite planar cover if and only if it embeds in the projective plane. By the established forbidden-minor and Y–triangle reductions, the implication from the existence of a finite planar cover is equivalent to proving that K_(1,2,2,2) has no finite planar cover, of any fold.
 
 Primary sources inspected:
 - Annor–Nikolayevsky–Payne, *Three Theorems on Negami's Planar Cover Conjecture*, arXiv:2412.19560v2, 17 July 2026. Full HTML read through its structural setup and connectivity proof: https://arxiv.org/html/2412.19560v2 . It proves minimal covers must be 4-connected and excludes the all-apex-wheel class, but explicitly does not settle unrestricted covers.
@@ -13,7 +21,7 @@ Primary sources inspected:
 - Hlineny original reduction paper: https://www.fi.muni.cz/~hlineny/papers/c4e2final.pdf . Describes the forbidden-minor/Y–triangle reduction and remaining K_(1,2,2,2) case.
 - Mohar's historical problem page: https://www.sfu.ca/~mohar/Problems/PLANECOV.HTM . Warns that an old announced solution had a flaw and was withdrawn.
 
-Additional searches for proof, counterexample, 2026 updates, and GitHub reports found no full resolution. A secondary ProofAtlas investigation explicitly retains open descent/realization obligations; it is not a solution. Source freshness and explicit mathematical scope were checked rather than relying on the word 'proof' in a title.
+The November search predated Gajjala’s claim. A secondary ProofAtlas investigation explicitly retains open descent/realization obligations; it is not a solution. Source freshness and explicit mathematical scope were checked rather than relying on the word 'proof' in a title.
 
 ## Exact all-cover contraction framework
 
@@ -177,4 +185,4 @@ The proposed next step was to classify four-bundles as straight or curved accord
 1. Some surviving states have only curved bundles, rather than one incoming/outgoing edge of each type.
 2. Among states with one incoming and outgoing edge of each type, matching a straight bundle across two cells either preserves the isolated label and the local crossing sign, or changes the label to its opposite and reverses the crossing sign. Thus equal crossing signs along a directed straight cycle do not follow from the local equations.
 
-No global intersection obstruction was obtained. This records a failed extension, not a theorem that no intersection approach can work. The all-cover problem remains open, with the mixed triangular-face compatibility step unresolved.
+No global intersection obstruction was obtained. This records a failed extension, not a theorem that no intersection approach can work. The mixed triangular-face compatibility step remains unresolved in this approach.

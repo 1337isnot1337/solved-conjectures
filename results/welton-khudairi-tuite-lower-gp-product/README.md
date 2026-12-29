@@ -4,6 +4,8 @@
 
 **False.** For every integer $M\ge7$, two connected factors can each have lower general position number at least $M$ while their Cartesian product has a six-vertex maximal general position set. The conjectured inequality fails by an unbounded amount, even when one factor is complete and the other has diameter two.
 
+**Lean status:** full. Prove2Me verified [@N3thunt3r69’s proof](https://github.com/1337isnot1337/solved-conjectures/blob/660f80b8aa75a573f1bc283cbe1c57db55e24dbc/integrations/mission-proofs/GOALS.md#L71) of the unbounded gap. For every $`M\ge7`$ it gives a complete factor on $`M`$ vertices, a connected second factor with minimum at least $`M`$, and a maximal general position set of size six in the product. The diameter of the second factor is an extra property of the construction.
+
 - [Written disproof](PROOF.md)
 - [Source and proof audit](AUDIT.md)
 - [Exact graph checker](verify.py), run with the Python standard library using `python3 verify.py`

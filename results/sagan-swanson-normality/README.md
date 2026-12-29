@@ -43,6 +43,8 @@ The interior-proportion central limit theorem was already proved in issue #92. T
 
 [Uniform lattice local limit](LOCAL-LIMIT.md) · [Supplement audit](LOCAL-LIMIT-AUDIT.md)
 
+[Zixuan He’s paper](https://worldresearchstate.com/research/papers/WRS-P002673/v/1/), [registered on 3 December 2026](https://api.datacite.org/dois/10.5281/zenodo.24801898), cites this project’s normal and local limits in [references 2 and 3](https://worldresearchstate.com/research/papers/WRS-P002673/v/1/paper.pdf#page=9). [Theorem 1](https://worldresearchstate.com/research/papers/WRS-P002673/v/1/paper.pdf#page=2) treats fixed $`n-k`$. [Theorem 2 and equation (10)](https://worldresearchstate.com/research/papers/WRS-P002673/v/1/paper.pdf#page=4) give a relative asymptotic for individual coefficients in the proportional interior. [Section 5](https://worldresearchstate.com/research/papers/WRS-P002673/v/1/paper.pdf#page=8) distinguishes this from the additive Gaussian estimate near the peak.
+
 ## Prove2Me submissions
 
 - [Normal limit for each of the four q-Stirling families](../../integrations/prove2me/missions/sagan-swanson-q-stirling-normality/goal.lean) · [@vincentmele](https://prove2.me/submissions/ef896cfb-0dc9-4056-b5da-37f174a672e8) · 2026-12-24 · [Lean proof](../../integrations/mission-proofs/live/sagan-swanson-q-stirling-normality.lean)

@@ -21,6 +21,8 @@ The input on idealness is due to [Cornuéjols, Guenin and Margot](https://doi.or
 The minimum-cover and mate arguments build on
 [Abdi and Schwarcz, Lemma 8 and Theorem 14](https://arxiv.org/pdf/2606.16543v2)
 and [Fischetti, Lemma 2.2](https://www.dei.unipd.it/~fisch/papers/2026_conforti_cornuejols_rank3.pdf).
+The [deposit notice](https://zenodo.org/records/24968574) describes the preprint as AI-generated and unchecked by its depositor. We cite its statements for comparison. Our argument for the three-vertex condition includes the cover-two case directly.
+
 Fischetti’s Theorem 1 treats rank at most three and ordinary covering
 number at most two. His Theorem 4 also treats ideal clutters of rank at
 most three where one vertex meets every triple, regardless of the shorter

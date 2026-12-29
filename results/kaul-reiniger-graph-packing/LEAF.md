@@ -17,7 +17,7 @@ Then the graphs pack except when $`n=3k`$ for some $`k\ge2`$, $`G=kK_3`$ and $`H
 1. A star with $`n-3`$ leaves together with a single edge.
 2. The tree obtained from this forest by joining one star leaf to an endpoint of the single edge.
 
-Indeed both forests satisfy the equality. The two other positions in the triangle of the star center must be taken by the two endpoints of the single edge. This is impossible. We prove necessity below. This result treats a sharpness question about forests. The unrestricted [Bollobás–Eldridge–Catlin conjecture](https://www.proofatlas.ai/open-problems/#problem-top500-omission-w041044-bollob-s-eldridge-catlin-graph-packing-conjecture) remains open.
+Indeed both forests satisfy the equality. The two other positions in the triangle of the star center must be taken by the two endpoints of the single edge. This is impossible. We prove necessity below. This result treats a sharpness question about forests. For the separate [Bollobás–Eldridge–Catlin conjecture](https://www.proofatlas.ai/open-problems/#problem-top500-omission-w041044-bollob-s-eldridge-catlin-graph-packing-conjecture), [Wu and Peng](https://hexagonmath.org/2612.08993v1) report a proof for all sufficiently large orders. See the [comparison](../bec-matched-triangle-factors/AUDIT.md#subsequent-work).
 
 ## A single conflict
 

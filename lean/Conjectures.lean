@@ -2901,4 +2901,6 @@ import Conjectures.HallTenenbaumMinimum
 import Conjectures.FoxWigdersonRemovalThresholds
 import Conjectures.RandomGraphRigidity
 import Conjectures.HouWangEvenLinearStars
+import Conjectures.ErdosContinuumLemniscateArea
+import Conjectures.GorensteinFourSI
 import Conjectures.NormalityBeyondPisot

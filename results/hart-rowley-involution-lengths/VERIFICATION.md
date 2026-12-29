@@ -19,10 +19,10 @@ fixed points. The [class calculation](CLASS.md) spells out the parity,
 initial shift and boundary cases.
 
 The other assertion of part (i), for type A, follows from the
-[proposed proof for Kurşungöz's generalized q-Bessel conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/cf249ff037cedc786a45d7a0e90f3eb0ade44dc9/research/kursungoz-generalized-q-bessel/PROOF.md).
+[proposed proof for Kurşungöz's generalized q-Bessel conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kursungoz-generalized-q-bessel/PROOF.md).
 We use that proof as a dependency in type B when the fixed points all
-have one sign. Its [verification guide](https://github.com/1337isnot1337/solved-conjectures/blob/cf249ff037cedc786a45d7a0e90f3eb0ade44dc9/research/kursungoz-generalized-q-bessel/VERIFICATION.md)
-gives the separate checks. The present argument adapts the induction
+have one sign. Its [verification guide](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kursungoz-generalized-q-bessel/VERIFICATION.md)
+gives the separate checks and Schubr comparison. The proof, small cases and Fourier program agree byte for byte with the [draft used here](https://github.com/1337isnot1337/solved-conjectures/blob/cf249ff037cedc786a45d7a0e90f3eb0ade44dc9/research/kursungoz-generalized-q-bessel/PROOF.md). The present argument adapts the induction
 on modes, the rational expansion for small parameters and the interval
 arithmetic from that work. It uses a signed tiling and subset estimate
 and multivariate interpolation of centered moment polynomials to

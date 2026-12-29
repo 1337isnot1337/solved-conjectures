@@ -6,7 +6,7 @@ Let $`p`$ be a positive integer. For even $`n`$, let $`f(n,p)`$ be the largest e
 ```math
 c_p\ \ge\ \frac{\sqrt{8N+1}-3}{4}.
 ```
-In particular $`c_p\to\infty`$, which is equivalent to $`m_p\to\infty`$. This resolves the stated divergence conjecture. It does not settle the stronger growth questions raised after it, or the separate conjectured exact upper bound on $`c_p`$.
+In particular $`c_p\to\infty`$, which is equivalent to $`m_p\to\infty`$. This resolves the stated divergence conjecture. For a stronger growth rate and the separate upper bound on $`c_p`$, see [Lu and Yang, Theorem 1.11 and Corollary 1.7](https://arxiv.org/pdf/2612.03436v1#page=3).
 
 ## 1. From a directed path sum to matching excess
 

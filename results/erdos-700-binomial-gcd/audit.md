@@ -8,6 +8,14 @@
 
 The [exceptional-set theorem](exceptional.md) saves a power of $`X`$ even compared with the number of smooth inputs at the relevant logarithmic scale. Its stronger form gives many polylogarithmic indices in the same row, uniformly in a coprime multiplier fixed before counting. The number of possible exceptional inputs allowed by the theorem still grows as a power of $`X`$. The method does not settle the last question of the source.
 
+## Equality results
+
+[Onishi’s Theorems 2.1, 3.2 and 4.2](https://github.com/yoshiyoyoyo44/erdos700/blob/675bb7a082106356cf01c1623672a3cec49d19ca/README.md#results-and-formal-proofs) include an equality criterion for each denominator, density one among primes $`p>m`$ for $`f(mp)=m`$ at fixed $`m\ge2`$, and a [power saving for exceptional exponents](https://github.com/yoshiyoyoyo44/erdos700/blob/675bb7a082106356cf01c1623672a3cec49d19ca/Erdos700/ExponentDensity.lean#L64-L71) in $`f(mq^e)=m`$ for primes $`q\nmid m`$. [Yi Yu, 1 December](https://zenodo.org/records/24733486/files/ext_erdosproblems_700_prime_power_divisor_sc.pdf#page=1), treats subprogressions of exponents simultaneously for a prescribed finite family of multipliers.
+
+[Ethan Cowan’s Lean source](https://github.com/ecowan/erdos-700-lean/blob/877fc7abe14cd544f175680028af8644f4c53d4e/Solution.lean#L35-L77) treats $`n=dq`$ with $q$ prime and $`2\le d<q`$. Cowan [credits Agustin and Onishi](https://github.com/ecowan/erdos-700-lean/blob/877fc7abe14cd544f175680028af8644f4c53d4e/README.md#L65-L77) for the reduction and the cases $`d=4,8`$. For $`q>9`$, the source gives $`f(9q)\in\{3,9\}`$, with the smaller value precisely when $`2q-1`$ is a power of three.
+
+We compared the statements and matched the challenge and solution files to [Cowan’s Palomar record](https://data.palomar-registry.org/entries/PALOMAR-2026-12-22-000006-v2.json). We did not rebuild either Lean project. The exceptional set in our part (iii) ranges over all composite integers and measures failure of a logarithmic inequality.
+
 ## Prior work and searches
 
 - I checked the [problem page](https://www.erdosproblems.com/700), [discussion](https://www.erdosproblems.com/forum/thread/700), [source record](https://erdosproblems.ai/wiki/library/factorials_binomials/erdos_1978_number_theoretic_problems_binomial_coefficients), [aiXiv](https://aixiv.online/problems/erdos-700), [Erdős Problem a Day](https://www.erdosproblemaday.com/day/700-gcd-binomial) and [Cairn Commons](https://cairn-commons.com/problems/erdos-700). I distinguished the source's greatest **prime power** in (7) from its largest prime factor. The equality question in (7), and the infinitude of strict square-root examples in (8), are separate from the bound after (9).

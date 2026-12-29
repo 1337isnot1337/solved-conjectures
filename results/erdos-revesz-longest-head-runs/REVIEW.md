@@ -34,7 +34,7 @@ Móri also gave tests without monotonicity in *On long runs of heads and tails I
 
 ### Kiwi S0804 on the full monotone case
 
-Kiwi's *Record extremes of longest-run gaps and multiplicities*, in the earlier manuscript <https://github.com/aadrianvv/kiwi-math-slopdrop/blob/efefa90a8bf3f97a9577299e45846f39e7c417e3/research/major-open-problems-2026-12-16/probability/erdos-revesz-head-run-gap-multiplicity-record-extremes.md#L5-L37> and S0804 <https://github.com/aadrianvv/kiwi-math-slopdrop/blob/95751ea555f398bb035b11d60bb44df673457b4f/results/analysis-probability-and-optimization/s0804-erdos-revesz-longest-run-gap-multiplicity/PROOF.md#L5-L37>, gives the exact multiplicity test for every nondecreasing real threshold $`f(n)\ge1`$. For independent biased coins and the two-state chains of Section 2, the criterion for infinitely many crossings almost surely is
+Kiwi's *Record extremes of longest-run gaps and multiplicities*, in the earlier manuscript [Kiwi citation](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/kiwi-sources.md#head-runs) and S0804 [Kiwi S0804 citation](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/kiwi-sources.md#s0804), gives the exact multiplicity test for every nondecreasing real threshold $`f(n)\ge1`$. For independent biased coins and the two-state chains of Section 2, the criterion for infinitely many crossings almost surely is
 
 ```math
 \sum_{n\ge2}\frac{q^{f(n)}}{n}=\infty,
@@ -43,7 +43,7 @@ Kiwi's *Record extremes of longest-run gaps and multiplicities*, in the earlier 
 
 This includes the ordinary all-date limsup $`\limsup_n M_n/\log\log n=1/\log(1/q)`$ and the boundary for iterated logarithmic corrections. Kiwi also gives the running-extreme and marked Poisson peak laws and identifies the last tie when a longer record first reaches the previous maximum. Section 7 recovers the monotone result by summing over the initial segments on which each count is allowed.
 
-In the passage from record index to date, S0804 bounds dates between two exponential functions of the index and compares thresholds at their endpoints, <https://github.com/aadrianvv/kiwi-math-slopdrop/blob/95751ea555f398bb035b11d60bb44df673457b4f/results/analysis-probability-and-optimization/s0804-erdos-revesz-longest-run-gap-multiplicity/PROOF.md#L65-L77>. A threshold low only at isolated dates can be arbitrarily high at both endpoints of such a range. A record peak somewhere inside it need never be observed at the prescribed date.
+In the passage from record index to date, S0804 bounds dates between two exponential functions of the index and compares thresholds at their endpoints, [Kiwi S0804 citation](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/kiwi-sources.md#s0804). A threshold low only at isolated dates can be arbitrarily high at both endpoints of such a range. A record peak somewhere inside it need never be observed at the prescribed date.
 
 For example, take the fair coin, put $`m_j=\lceil\log_2 j\rceil`$ and set the threshold equal to $`m_j`$ at $`n_j=r m_j2^{j+1}`$ and $`n+1`$ elsewhere. For either $`r=1`$ or $`3/2`$, the series $`\sum_n 2^{-k_n}/n`$ converges by geometric comparison. Section 8 gives infinitely many successes at the first schedule and only finitely many at the second. The monotonicity restriction in S0804 is essential to using that series unchanged.
 

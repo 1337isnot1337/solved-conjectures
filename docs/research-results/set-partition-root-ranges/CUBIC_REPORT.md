@@ -1,5 +1,7 @@
 # Cubic real-rootedness and a range of unbounded degree
 
+**Source update, 29 December 2026.** The literature discussion below records the original search. See the [comparison of Li and Fang](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/research-results/set-partition-root-ranges/README.md#review-and-attribution) for later information about all rows at fixed cutoff, including the counterexample at cutoff nine.
+
 
 26 November 2026
 
@@ -8,6 +10,8 @@ Let $`P_{n,j}(t)`$ count the set partitions of $`[n]`$ by their number of blocks
 **Analytic theorem.** If $`n\ge j\ge1024`$ and $`j^2\ge16n(1+\log n)`$, then $`P_{n,j}`$ has simple negative roots. In particular, for every fixed degree $`d\ge1`$, all sufficiently large cutoffs $`j`$ give simple negative roots throughout $`dj\le n<(d+1)j`$. This also covers growing degrees. For example, at $`n=\lfloor j^{3/2}\rfloor`$, the inequality holds for all sufficiently large $`j`$ and the degree tends to infinity.
 
 **Cubic theorem.** For every $`j\ge4`$ and $`3j\le n<4j`$, the polynomial has three distinct negative roots. The analytic theorem covers all $`j\ge1024`$ in this range. An exact finite certificate covers the remaining cutoffs. Together with the [quadratic proof](QUADRATIC_REPORT.md), this gives real-rootedness whenever $`j\ge4`$ and $`n<4j`$. Consecutive interlacing remains unresolved by these arguments.
+
+**Growing cutoffs.** [Chengyi Fang’s 9 December paper, Theorem 1](https://hexagonmath.org/pdf/2612.00873v1#page=1) gives simple negative zeros for every integer $`n^\alpha\le j\le n`$ once $`n`$ is sufficiently large for a fixed $`\alpha>0`$. This includes the asymptotic range of the analytic theorem in the 26 November draft. [Theorem 6](https://hexagonmath.org/pdf/2612.00873v1#page=7) puts the largest cutoff admitting a nonreal zero at $`(1/2+o(1))W(n)^{3/2}`$, where $`W(n)e^{W(n)}=n`$. The explicit finite thresholds here require a separate comparison.
 
 ## Exact marked-block coefficients
 
@@ -93,7 +97,7 @@ Reproduce from this directory with `.venv/bin/python verify_cubic.py`. The recor
 
 A separate replay checked all 4,100 interval inequalities by integer cross multiplication. It used SymPy to confirm the discriminant and count three negative roots in each of the 51 direct cases. It also checked complete coverage and the source hash.
 
-The unrestricted conjecture and its known cases are described in the author's catalog. The analytic range here is derived from the cited Bell bounds and the marked-block argument. The literature search has not established priority for this extension. [Author's open-problem catalog](https://www.symmetricfunctions.com/realRootedOpenProblems.htm)
+The author's catalog was the source for the unrestricted conjecture and the cases known at the time of this report. The analytic range here is derived from the cited Bell bounds and the marked-block argument. The literature search has not established priority for this extension. [Author's open-problem catalog](https://www.symmetricfunctions.com/realRootedOpenProblems.htm)
 
 ## Contribution and review
 

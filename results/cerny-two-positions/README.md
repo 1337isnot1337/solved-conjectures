@@ -4,6 +4,8 @@
 
 A reset word sends every initial state to the same final state. [Černý’s conjecture](https://arxiv.org/pdf/2508.15655#page=3) asks for this length bound whenever a reset word exists. The [general problem](https://github.com/1337isnot1337/solved-conjectures/issues/2484) remains open.
 
+**Other hypotheses on the letters.** [Dave Goel, version 2](https://hexagonmath.org/pdf/2611.00635v2#page=1) obtains the Černý bound under a degree-one quasi-Eulerian condition and [Yinfeng Zhu](https://arxiv.org/abs/2607.19675v1) treats synchronizing automata with a letter having just one cycle in its functional graph. [David Ganz](https://hexagonmath.org/pdf/2612.10880v1#page=1) studies prescribed translations generating a cyclic group. The worst reset length among synchronizing completions is subquadratic along a sequence exactly when the directed diameter of the prescribed translations is sublinear. The argument here uses a connected graph of swaps and three-cycles present as individual letters.
+
 ## Routing a pair
 
 Start with tokens on all states in the current image and let $r$ be the number of empty states. The [two-position theorem](TWO-POSITIONS.md) puts tokens on any prescribed pair in at most $2r$ permutation letters, provided at least two tokens remain. This cost is sharp on a path with adjacent swaps.

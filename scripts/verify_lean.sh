@@ -12199,6 +12199,68 @@ modules=(
   Conjectures.HouWangEvenLinearStars.Spread
   Conjectures.HouWangEvenLinearStars.Upper
   Conjectures.HouWangEvenLinearStars
+  Conjectures.ErdosContinuumLemniscateArea.Annulus
+  Conjectures.ErdosContinuumLemniscateArea.Blaschke
+  Conjectures.ErdosContinuumLemniscateArea.Core
+  Conjectures.ErdosContinuumLemniscateArea.Covering
+  Conjectures.ErdosContinuumLemniscateArea.Critical
+  Conjectures.ErdosContinuumLemniscateArea.Discretize
+  Conjectures.ErdosContinuumLemniscateArea.DiskLower
+  Conjectures.ErdosContinuumLemniscateArea.DiskUpper
+  Conjectures.ErdosContinuumLemniscateArea.DiskZeros
+  Conjectures.ErdosContinuumLemniscateArea.Distortion
+  Conjectures.ErdosContinuumLemniscateArea.Energy
+  Conjectures.ErdosContinuumLemniscateArea.Fibres
+  Conjectures.ErdosContinuumLemniscateArea.Global
+  Conjectures.ErdosContinuumLemniscateArea.GradientBound
+  Conjectures.ErdosContinuumLemniscateArea.Green
+  Conjectures.ErdosContinuumLemniscateArea.Identity
+  Conjectures.ErdosContinuumLemniscateArea.InverseDerivative
+  Conjectures.ErdosContinuumLemniscateArea.Local
+  Conjectures.ErdosContinuumLemniscateArea.LogGradient
+  Conjectures.ErdosContinuumLemniscateArea.LowerBound
+  Conjectures.ErdosContinuumLemniscateArea.Means
+  Conjectures.ErdosContinuumLemniscateArea.PositiveArea
+  Conjectures.ErdosContinuumLemniscateArea.Potential
+  Conjectures.ErdosContinuumLemniscateArea.Products
+  Conjectures.ErdosContinuumLemniscateArea.Reflection
+  Conjectures.ErdosContinuumLemniscateArea.Saddles
+  Conjectures.ErdosContinuumLemniscateArea.Segment
+  Conjectures.ErdosContinuumLemniscateArea.SegmentPotential
+  Conjectures.ErdosContinuumLemniscateArea.Separator
+  Conjectures.ErdosContinuumLemniscateArea.TestFunction
+  Conjectures.ErdosContinuumLemniscateArea.UpperBound
+  Conjectures.ErdosContinuumLemniscateArea.Weights
+  Conjectures.ErdosContinuumLemniscateArea.Winding
+  Conjectures.ErdosContinuumLemniscateArea.Wirtinger
+  Conjectures.ErdosContinuumLemniscateArea
+  Conjectures.GorensteinFourSI.Compare
+  Conjectures.GorensteinFourSI.Construct
+  Conjectures.GorensteinFourSI.Contraction
+  Conjectures.GorensteinFourSI.Contradiction
+  Conjectures.GorensteinFourSI.Defs
+  Conjectures.GorensteinFourSI.Descent
+  Conjectures.GorensteinFourSI.Duality
+  Conjectures.GorensteinFourSI.Failure
+  Conjectures.GorensteinFourSI.Fixed
+  Conjectures.GorensteinFourSI.Frame
+  Conjectures.GorensteinFourSI.General
+  Conjectures.GorensteinFourSI.GenericLine
+  Conjectures.GorensteinFourSI.Jacobian
+  Conjectures.GorensteinFourSI.Kernel
+  Conjectures.GorensteinFourSI.Leading
+  Conjectures.GorensteinFourSI.Lifting
+  Conjectures.GorensteinFourSI.Line
+  Conjectures.GorensteinFourSI.Locus
+  Conjectures.GorensteinFourSI.Multiplier
+  Conjectures.GorensteinFourSI.Numerics
+  Conjectures.GorensteinFourSI.Pencil
+  Conjectures.GorensteinFourSI.Profile
+  Conjectures.GorensteinFourSI.Special
+  Conjectures.GorensteinFourSI.Surface
+  Conjectures.GorensteinFourSI.Swap
+  Conjectures.GorensteinFourSI.TwoSection
+  Conjectures.GorensteinFourSI
   Conjectures.NormalityBeyondPisot.BranchCount
   Conjectures.NormalityBeyondPisot.BranchLemma
   Conjectures.NormalityBeyondPisot.BranchLimit

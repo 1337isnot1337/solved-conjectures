@@ -30,7 +30,11 @@ theorem digon_packing {V : Type u} [Fintype V] (adj : V → V → Prop) [Decidab
 
 ## Scope
 
-The theorems cover exactly the two numbered statements and the sharpness claim in [the written proof](PROOF.md). The unrestricted Bermond–Thomassen conjecture is not formalized, and neither are the other supplementary notes in this directory. Because the two shortcuts above replace the written Cauchy–Schwarz and random-matching steps, those written steps are not themselves checked in Lean; the theorems do not need them. The Lean statement of Part 2 is the disjunction the proof produces, which implies the written claim of $k$ vertex-disjoint directed cycles. The kernel check reports only the axioms `propext`, `Classical.choice` and `Quot.sound`.
+The theorems cover exactly the two numbered statements and the sharpness claim in [the written proof](PROOF.md). This module does not cover the unrestricted conjecture or the supplementary notes in this directory. Because the two shortcuts above replace the written Cauchy–Schwarz and random-matching steps, those written steps are not themselves checked in Lean; the theorems do not need them. The Lean statement of Part 2 is the disjunction the proof produces, which implies the written claim of $k$ vertex-disjoint directed cycles. The kernel check reports only the axioms `propext`, `Classical.choice` and `Quot.sound`.
+
+## Degree–order extension on the research branch
+
+A separate [research module](https://github.com/1337isnot1337/solved-conjectures/blob/208d0bf9d53a0646fe021e3204fcd2ee4e784e59/research/bermond-thomassen-digons/ExtremalDigons.lean) gives both directions of the degree–order threshold for digons. The theorem `degree_order_iff` characterizes the minimum out-degree that forces $`k`$ disjoint two-cycles among loopless digraphs of a given order. The [statement and checks](https://github.com/1337isnot1337/solved-conjectures/blob/208d0bf9d53a0646fe021e3204fcd2ee4e784e59/research/bermond-thomassen-digons/ENDPOINTS.md) cover the necessity constructions as well as the packing implication. These files are outside the shared package on `main`. They leave the general question about cycles of arbitrary lengths open.
 
 ## Build
 

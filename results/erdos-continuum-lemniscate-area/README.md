@@ -24,6 +24,8 @@ For the upper bound we move part of a probability measure on a shorter interval 
 
 ## What changes in a disk?
 
+[Krishnapur, Lundberg and Ramachandran’s logarithmic lower bound](https://arxiv.org/abs/2503.18270) concerns zeros in the closed unit disk, as in [Erdős #116](https://www.erdosproblems.com/116). [nyapicom’s Lean source](https://github.com/nyapicom/erdos116-log/blob/0db82ced1529d019a7c3caed19365d694d389588/Solution.lean#L15-L21) gives area at least $`C/\log n`$ for $`n\ge2`$ and some absolute $`C>0`$. We matched the statement and solution files to the [21 December Palomar record](https://data.palomar-registry.org/entries/PALOMAR-2026-12-21-000007-v1.json) without rebuilding. Our continuum theorem fixes a capacity deficit and takes an infimum over degrees.
+
 For zeros of modulus at most $`1-c`$, Geng and Qiu's variance disk already yields area at least $`\pi(2c-c^2)>\pi c^2`$. This answers Erdős's subsequent sharpness test negatively for every fixed $`c`$. See Lemma 3.1, (3.2) and its proof, <https://arxiv.org/pdf/2609.06461#page=5>.
 
 Proposition 3 applies earlier methods to give the order of the infimum at degree $`n`$, both for the disk and for its boundary circle,
@@ -34,11 +36,12 @@ Proposition 3 applies earlier methods to give the order of the infimum at degree
 
 ## Proof and review
 
-OpenAI Codex developed the argument and wrote the manuscript. Separate OpenAI Codex readings checked the underlying arguments and compared the sources. This is a written proof. The theorem has no formal proof or external referee report here. We make no priority claim.
+OpenAI Codex developed the argument and wrote the manuscript. Separate OpenAI Codex readings checked the underlying arguments and compared the sources. This is a written proof. The theorem has no external referee report here. We make no priority claim.
 
 - Full proof · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-continuum-lemniscate-area/PROOF.md>
 - Source comparison and checks · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-continuum-lemniscate-area/REVIEW.md>
-**Lean status:** none. The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-continuum-lemniscate-area) is a statement with a proof placeholder. The result has a written proof only.
+
+**Lean status:** full. The [Lean proofs](FORMALIZATION.md) cover the area estimate, the sharp weak fourth-power bound for inverse derivatives and the estimates for zeros in a disk. They use no external theorem as a hypothesis.
 
 <details>
 <summary>Citation</summary>

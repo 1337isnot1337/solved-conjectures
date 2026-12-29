@@ -1,5 +1,7 @@
 # Lean formalization
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3773) with Claude Opus 5.6.
+
 The module [ZanelloLevelUnimodality](../../lean/Conjectures/ZanelloLevelUnimodality.lean) proves Theorems 1 and 2 of the [written proof](PROOF.md) and the answer to Zanello's Question 6. No published theorem is assumed. The proofs use only the axioms `propext`, `Classical.choice` and `Quot.sound`.
 
 ## What the definitions model

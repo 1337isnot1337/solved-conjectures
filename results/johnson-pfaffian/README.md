@@ -25,3 +25,9 @@ python3 results/johnson-pfaffian/verify.py
 Only Python's standard library is required. The checker tests exact algebraic identities, signs, and indexing conventions. Its finite cases are not premises of the universal proof.
 
 Johnson's endpoint inequality, original kernel uncrossing reduction, rainbow bound, and Albouy–Moeckel nonvanishing result are credited explicitly. This package counts the separately stated all-matching conjecture once. The [complete Lean proof](../../lean/Conjectures/JohnsonPfaffian.lean) covers every even order, every source kernel, and every perfect matching, including the general circular interval-product class. The full thirty-module closure passed strict source compilation, the audit of every owned declaration, and stock-kernel replay. See the [statement and proof audit](LEAN-AUDIT.md) and [exact verification receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/johnson-20261124/receipt.json). Repository-wide and hosted gates remain separately tracked.
+
+## Prove2Me verification on 28 December 2026
+
+[Statement](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/prove2me/missions/johnson-pfaffian/goal.lean) · [@vincentmele](https://prove2.me/submissions/3244a838-210a-4b78-a5ff-49ae90bfba04) · [Lean proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/live/johnson-pfaffian.lean) · [Scope and source](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/GOALS-20261229.md#pfaffian-bound)
+
+For increasing real nodes and a positive nonincreasing log-convex kernel on positive arguments, the Pfaffian bounds the product along any perfect matching from above. The circular interval-product theorem is separate. The submission ports the [project’s Lean proof](https://github.com/1337isnot1337/solved-conjectures/tree/63769c6281f5d47c3a71d7af4c062648b277f25b/results/johnson-pfaffian).

@@ -6,17 +6,26 @@ Date: 2026-11-20. Research-only note. No claimed resolution or novel theorem.
 For n>0, D(n)={|a-b|: a,b positive integers, ab=n}. Erdős Problem 885 asks whether, for every k, there exist k distinct positive integers N_i whose D(N_i) have at least k common elements.
 
 
-## Literature findings
+## December proofs of a negative answer
+
+Both Lean proofs show that **some** $`k`$ admits no such set. Neither identifies the first failing value. The known examples through $`k=4`$ are compatible with this answer.
+
+- Max Guillabert and CRX’s [9 December registration](https://data.palomar-registry.org/entries/PALOMAR-2026-12-09-000014-v1.json) assumed a uniform bound for genus-five curves. Their [18 December registration](https://data.palomar-registry.org/entries/PALOMAR-2026-12-09-000014-v2.json) has no such hypothesis. In the [solution](https://github.com/max-otc/crx-erdos-885/blob/ca54c7ea50fbadb27f6ada2d808367d736ee0b03/Solution.lean), $`d`$ in $`D(N)`$ forces $`d^2+4N`$ to be a square. The proof uses a polynomial obstruction on five-by-five grids and transfers it to sufficiently large sets. The [project notes](https://github.com/max-otc/crx-erdos-885/blob/ca54c7ea50fbadb27f6ada2d808367d736ee0b03/README.md) give the AI and arithmetic dependencies.
+- Peilin Liu’s [12 December note](https://github.com/peilinliu66-dev/number-theory-notes/blob/fdc57710bf96fc8580b889d2f22027fa7c308edb/JSP-000736.md) discusses a bound for triples. His [13 December Lean source with OpenAI Codex](https://github.com/peilinliu66-dev/jsp-000737-lean/blob/b737e3820186c7736f4c946ef852803f8b8f3557/JSP736.lean) proves a bound for sufficiently many integers using [a square-grid theorem](https://github.com/peilinliu66-dev/jsp-000737-lean/blob/b737e3820186c7736f4c946ef852803f8b8f3557/SquareGrid.lean). This is a distinct argument for the negative answer.
+
+The 29 December source check matched the SHA-256 digests for [the statement](https://github.com/max-otc/crx-erdos-885/blob/ca54c7ea50fbadb27f6ada2d808367d736ee0b03/Challenge.lean) and the solution to the second Palomar registration. The check did not rerun either Lean project. The rest of this page records the November investigation.
+
+## November literature findings
 - Erdős and Rosenfeld, *The factor-difference set of integers*, Acta Arith. 79 (1997), 353–359, DOI 10.4064/aa-79-4-353-359.
 - Jiménez-Urroz, *A note on a conjecture of Erdős and Rosenfeld*, JNT 78 (1999), 140–143, DOI 10.1006/jnth.1999.2407. Special cases only.
 - Bremner, *On a problem of Erdős related to common factor differences*, IJNT 15 (2019), 1059–1068. Infinitely many four-integer/four-difference examples; not arbitrary k.
 - Dujella–Elsholtz, *Sumsets being squares*, Acta Math. Hungar. 141 (2013), 353–357, DOI 10.1007/s10474-013-0334-8. Author manuscript https://dujella.github.io/pdf/dujella-elsholtz01k.pdf inspected in full. Its introduction states the conditional uniform bound on square sumsets with one side of size four, following Alon–Angel–Benjamini–Lubetzky and Caporaso–Harris–Mazur/Bombieri–Lang.
 - *Sumsets in the set of squares*, QJM 75 (2024), 1243–1254, DOI 10.1093/qmath/haae044, repeats that same conditional uniform bound. https://academic.oup.com/qjmath/article/75/4/1243/7749340
 - Choudhry, https://arxiv.org/abs/2508.07806, reports (3,3), (5,3), and (4,4) families in its abstract.
-- Current indexed statement remains open: https://www.erdosproblems.com/history/885 and https://google-deepmind.github.io/formal-conjectures/src/FormalConjectures/ErdosProblems/%C2%AB885%C2%BB/
+- Statement and status links consulted in November at https://www.erdosproblems.com/history/885 and https://google-deepmind.github.io/formal-conjectures/src/FormalConjectures/ErdosProblems/%C2%AB885%C2%BB/
 - November 2026 paper arXiv:2611.11574 on Delta-primitive squares solves a different factor-difference question, not 885.
 
-No unconditional full proof or disproof was found. This is not a guarantee of novelty. It is notably unsafe to infer progress from formalizations of already-known k=2,3,4 cases.
+The November search found no unconditional resolution. The December proofs above address arbitrary size, beyond the previously known cases through four.
 
 ## Exact algebraic translation
 For d>=0 and N>0 integers,

@@ -2,6 +2,8 @@
 
 These give quantitative bounds in the torus direction of [Steinerberger's problem](https://faculty.washington.edu/steinerb/openproblems.pdf#page=39). The 2019 article proves the dimension-two smooth and band-limited bounds and remarks that higher-dimensional variants exist; the results below distinguish exact smooth attainment from stable approximate maximization. The sharp smooth inequality in dimension two is not claimed.
 
+**Related work.** [Zixuan He](https://worldresearchstate.com/research/papers/WRS-P005655/v/1/paper.pdf#page=2) credits the November work here for attainment, instability of exact length and bounds via approximation. His [Theorems 1–3](https://worldresearchstate.com/research/papers/WRS-P005655/v/1/paper.pdf#page=2) concern sharp planar estimates. [Theorem 5](https://worldresearchstate.com/research/papers/WRS-P005655/v/1/paper.pdf#page=6) gives an additive length bound for integer orders of smoothness in higher dimensions. See the [10 December registration](https://api.datacite.org/dois/10.5281/zenodo.25033247).
+
 ## Exact length is unstable in dimensions at least three
 
 On the standard d-torus, d≥3, consider

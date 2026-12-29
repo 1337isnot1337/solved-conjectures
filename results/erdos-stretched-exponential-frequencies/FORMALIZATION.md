@@ -1,5 +1,7 @@
 # Lean formalization of the Gaussian limit for stretched exponential frequencies
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3777) with Claude Opus 5.6.
+
 The Lean development proves the theorem of the [written proof](PROOF.md) in full, together with its consequences for the integer parts and the remarks on the other printed normalizations. No published theorem is assumed. All names below are in the namespace `ErdosStretchedExponentialFrequencies`.
 
 ## The limit theorem

@@ -1,5 +1,7 @@
 # Lean formalization of the classification of continuous rigid functions
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3774) with Claude Opus 5.6.
+
 Both theorems of the [written proof](PROOF.md) are proved in Lean for every number $`n`$ of variables, together with the remarks of its Section 7 on small dimensions, on the rotation and on countable sets of factors. No published theorem is assumed.
 
 [Main Lean file](../../lean/Conjectures/RigidFunctions.lean) · [Classification](../../lean/Conjectures/RigidFunctions/Classification.lean) · [Examples](../../lean/Conjectures/RigidFunctions/Examples.lean)

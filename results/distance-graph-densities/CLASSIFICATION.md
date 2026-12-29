@@ -1,6 +1,6 @@
 # A corrected formula for all parameters
 
-For every integer $k\ge1$ and each $`s\in\{5,7\}`$ we determine the maximum upper density $\alpha(D)$ of a set of integers avoiding all differences in $`D=\{1,k,k+s\}`$. For both families this proves Haralambis's prediction $\alpha(D)=\kappa(D)$, where $`\kappa(D)=\max_{t\in[0,1]}\min_{d\in D}\|dt\|`$ and $`\|\cdot\|`$ is distance to the nearest integer. The prediction for an arbitrary triple is open in the sources checked. [Liu and Robinson, Conjecture 3](https://arxiv.org/abs/1611.03940)
+For every integer $k\ge1$ and each $`s\in\{5,7\}`$ we determine the maximum upper density $\alpha(D)$ of a set of integers avoiding all differences in $`D=\{1,k,k+s\}`$. For both families this proves Haralambis's prediction $\alpha(D)=\kappa(D)$, where $`\kappa(D)=\max_{t\in[0,1]}\min_{d\in D}\|dt\|`$ and $`\|\cdot\|`$ is distance to the nearest integer. For arbitrary triples, see the [general proof in this collection](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/haralambis-three-differences/PROOF.md). [Liu and Robinson, Conjecture 3](https://arxiv.org/abs/1611.03940) gives the general question.
 
 For **gap five**, use Theorem 1 of the [original proof](PROOF.md) and the small cases below. For **gap seven**, the following table gives the density for $k\ge8$ outside the eight listed small cases. Each pair $(P,C)$ denotes $(4P-C)/(9P)$.
 

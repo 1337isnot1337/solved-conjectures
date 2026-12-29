@@ -62,7 +62,7 @@ for large $q$. In fact consider the transfer matrix on $[u_0,t_0]$ in the real-s
 
 ## 2. The central limit on the circle
 
-Let $\gamma=(c-1)(a/(a+c)+b/(b+c))/2$. By [He, Theorem 2, (7)](https://doi.org/10.5281/zenodo.24799315), with $j=n+1$ and $L=\mathrm B(1+a/c,1+b/c)/(a!b!)^{1/c}$,
+Let $\gamma=(c-1)(a/(a+c)+b/(b+c))/2$. By [He, Theorem 2, (7)](https://worldresearchstate.com/research/papers/WRS-P002432/v/1/paper.pdf#page=4), with $j=n+1$ and $L=\mathrm B(1+a/c,1+b/c)/(a!b!)^{1/c}$,
 
 ```math
  [z^{j-1}]F(z)\ \sim\ C_2 (cj)^{-\gamma}\frac{L^{cj}}{(cj+1)!}

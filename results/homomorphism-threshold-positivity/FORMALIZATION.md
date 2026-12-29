@@ -1,5 +1,7 @@
 # Lean formalization
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3775) with Claude Opus 5.6.
+
 All three theorems of the [written proof](PROOF.md), Lemma 4, Proposition 5 and the statement for families in Remark 2 are proved in Lean, without unproved hypotheses. The "only if" part of Theorem 2, which the written proof cites from Gishboliner, Hurley and Wigderson, is proved here too. Several constructions differ from the written ones, see below.
 
 The main file is [HomomorphismThresholdPositivity.lean](../../lean/Conjectures/HomomorphismThresholdPositivity.lean). All names below are in the namespace `HomomorphismThresholdPositivity`. The axioms used are `propext`, `Classical.choice` and `Quot.sound`.

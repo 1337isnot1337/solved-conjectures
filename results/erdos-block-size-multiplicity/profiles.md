@@ -16,6 +16,10 @@ T\ \ge\ \alpha\left[1-(1-3/\alpha)^{1/3}\right].
 ```
 If $`M/\sqrt v\to3`$, then $`\mu_v`$ converges to three times length on $`[0,1]`$. Consequently $`b/v\to3`$, the total incidence count divided by $`v^{3/2}`$ tends to $`3/2`$, and the point degrees divided by $`\sqrt v`$ converge in empirical mean square to $`3/2`$. These are necessary conditions on a putative construction.
 
+**Subsequent work.** [Bennet Luis Koch, 12 December 2026, Theorem 1](https://zenodo.org/records/25134586/files/Erdos_734.pdf#page=1) cites this limiting argument and gives an explicit correction of order $`v^{1/4}`$ to the lower bound $`3\sqrt v-o(\sqrt v)`$. See also [references 5 and 6](https://zenodo.org/records/25134586/files/Erdos_734.pdf#page=6) on the profile and restriction arguments.
+
+**December refinements.** [Reid Ryo Kawane](https://zenodo.org/records/25137750/files/Erdos%20Problem%20734%20Sharp%20Lower%20Bounds%20and%20Subset%20Rigidity%20v1.pdf#page=1) also obtains leading coefficient three and studies size-weighted multiplicities. [Lidia López Sanz and OpenAI Codex, 24 December](https://github.com/llopez-s/erdos-734-incidence-bounds/blob/6bae4fcaf5be572934eec6f3fa6978f545a5f721/weighted-incidence.tex) recover Koch’s bound and determine the oscillating next term for a weighted incidence relaxation. [Koch, version 3, Theorem 1](https://zenodo.org/records/25695443/files/Koch-734.pdf#page=1) gives an explicit lower bound for every order. The [references](https://zenodo.org/records/25695443/files/Koch-734.pdf#page=15) credit the November profile argument. The relaxation does not produce a design.
+
 ## Large blocks and total incidences
 
 Choose $`C`$ with $`M\le C\sqrt v`$. The at most $`\lceil\sqrt v\rceil`$ small sizes supply $`O_C(v)`$ blocks. Each block larger than $`\lceil\sqrt v\rceil`$ accounts for at least $`v`$ ordered pairs, out of $`v(v-1)`$. Thus $`b=O_C(v)`$. For the total incidence count $`I=\sum_B |B|`$, pair counting and Cauchy–Schwarz give

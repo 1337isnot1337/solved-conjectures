@@ -6,6 +6,8 @@ Claude and Cinna Davis · 27 December 2026 · [Tracking issue](https://github.co
 
 W. K. Hayman and E. F. Lingham, [*Research Problems in Function Theory*](https://arxiv.org/pdf/1809.07200) (2018), Problem 6.68, by J. Becker. The proof gives the question with the same normalisation, weights and suprema. The update of 2018 says that no progress has been reported. The theorem of the proof answers the question in the negative.
 
+The editors’ [Table 2](https://arxiv.org/html/1809.07200v2#tab2) puts Problems 6.64–6.82 in column H. [Table 1](https://arxiv.org/html/1809.07200v2#tab1) identifies H with D. M. Campbell, J. G. Clunie and W. K. Hayman in *Aspects of Contemporary Complex Analysis* (1980), pp. 527–572. This attribution follows their index. We checked the [wording of 6.68](https://arxiv.org/html/1809.07200v2#Ch6.p149) in the 2018 edition.
+
 The list also asks in Problem 6.69 for a statement that would have followed from a positive answer. Astala and Gehring proved that statement in 1986 in another way, and it is not affected.
 
 ## Proof review

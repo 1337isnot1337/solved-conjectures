@@ -12,6 +12,8 @@ The source is a general algorithmic question. Its more specific questions about 
 
 The background includes [Ailon and Chazelle's fast transform](https://www.cs.princeton.edu/~chazelle/pubs/stoc06.pdf), the work of Ailon and Liberty, and [Bamberger and Krahmer](https://arxiv.org/abs/1712.01774). See also [Jain, Pillai, Sah, Sawhney and Smith](https://doi.org/10.1214/22-AAP1784), [arXiv:2003.10069v3, Section 5](https://arxiv.org/pdf/2003.10069v3#page=20). Our layers are built from parallel two-coordinate Walsh operations, signs and permutations. They give the requested ranges of dimensions and sparsities with a different schedule and final map. The RIP statement is a consequence of the same JL proof.
 
+[Ailon and Rauhut, Theorem 2.2](https://arxiv.org/pdf/1301.0878v2#page=6) obtain a fast restricted isometry transform for sparsity $`s\le n^{1/2-\mu}`$ with fixed $`\mu>0`$, where $`n`$ is the ambient dimension. The [restricted isometry consequence here](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fast-johnson-lindenstrauss/README.md#restricted-isometry-consequence) gives the fast application bound throughout the sparsity range.
+
 The idea of exposing signs at intermediate cuts grew out of [this repository's earlier fixed-tolerance estimate for a different problem](https://github.com/1337isnot1337/solved-conjectures/blob/0417121fe1a6368fe28390ba328a7cb719179861/research/balan-jiang-factorization/mixing.md). The proof here is self-contained. It uses a different sequence of block sizes, the assignment of wires, a recursion on the input supports and a sign argument to improve a small power. The new estimates give uniform constants as the requested distortion tends to zero.
 
 ## Earlier work and bounded search

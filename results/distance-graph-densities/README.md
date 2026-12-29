@@ -6,6 +6,8 @@
 
 Carraher et al., arXiv Conjecture 38 proved for all admissible parameters. Conjecture 39 fails for every `k=50,59,68,…`. The [corrected formula](CLASSIFICATION.md) gives all densities for gaps five and seven.
 
+**Related work.** The [three-difference theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/haralambis-three-differences/README.md) expresses the density for any three distinct positive integers as a maximum over circle rotations. [Pullagurla](https://zenodo.org/records/25078174/files/motzkin-three-differences-compact-abelian.pdf#page=3) credits that proof and extends the characterization to abelian groups under an infinite-subgroup hypothesis. The formulas here evaluate the densities for two specific families and identify the incorrect branch of Conjecture 39.
+
 ## Proof and sources
 
 Read [the proof](PROOF.md) for the original problem, assumptions, argument, and cited sources.

@@ -10,6 +10,10 @@
 
 [Chaudhury, Garg and Mehlhorn](https://arxiv.org/abs/2002.05119) show why preserving utilities cannot be demanded in the unrestricted problem, even though three-agent existence holds. [Prakash HV et al.](https://arxiv.org/abs/2410.13580) give existence for three agent types. Neither type bound is assumed here. [The monotone counterexample](https://arxiv.org/abs/2604.18216), [the additive chores counterexample](https://arxiv.org/abs/2606.08872), [the four-agent size result](https://arxiv.org/abs/2608.08590) and [the approximation guarantee](https://arxiv.org/abs/2611.41829) have different hypotheses or conclusions.
 
+**Preserving utility and Pareto optimality.** [Mahabadi, Ramakrishnan and Tarnawski, Theorem 1](https://arxiv.org/pdf/2610.29201v3#page=2) give four agents and eight goods with strictly positive valuations for which every complete EFX allocation admits a Pareto improvement. A completion theorem can preserve the starting utilities without selecting a Pareto optimum.
+
+We checked the displayed example separately on 29 December. Assign each good to one of four agents. For each observer and every other nonempty bundle, remove a good of least value to the observer. This leaves the largest value against which EFX must compare the observer’s own bundle. Of $`4^8=65{,}536`$ allocations, 168 pass all comparisons. For every one, the list of 20,301 distinct utility vectors contains a vector at least as large in each coordinate and strictly larger in at least one. The improving allocation need not be EFX.
+
 ## Bounded search
 
 I checked main and research catalogues, research paths, open and closed GitHub issue and PR search, and current claims for EFX, envy-freeness and indivisible goods. [Issue 2451](https://github.com/1337isnot1337/solved-conjectures/issues/2451) is the claim and tracks the unsolved general target. No ranked result is proposed.

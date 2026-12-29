@@ -21,7 +21,7 @@ H\omega(t,X(t,\alpha))\ge \frac1{T-t},
 
 In particular it suffices for continuation that $`(T-t)A_\alpha(t)\to0`$ at every initial zero, with no uniformity in the label. Indeed, bound the last part of the integral by $`\varepsilon^2\int (T-s)^{-2}\,ds`$ and then send $\varepsilon$ to zero. At a finite singularity there must also be times tending to $T$ and arcs shrinking to that same material zero on which the oriented mean vorticity divided by arc length is at least a positive constant times $1/(T-t)$, provided the total absolute vorticity stays bounded. Indeed along a sequence with $(T-t)A_\alpha(t)$ bounded below by a positive constant, near-maximizing displacements have squared length at most a constant times $T-t$ by this mass bound.
 
-The test allows a primitive to have a negative part on both sides of the label. Regularity for all smooth data remains open here. The [two-arc estimate](ARCS.md) gives an additional geometric obstruction for a particular sign pattern.
+The test allows a primitive to have a negative part on both sides of the label. This is a conditional criterion. For a claim of global regularity for all smooth real data on the circle, see [Sun’s subsequent preprint and our scope note](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/de-gregorio-circle/README.md). The [two-arc estimate](ARCS.md) gives an additional geometric obstruction for a particular sign pattern.
 
 ## Selecting the label for arbitrary mean
 

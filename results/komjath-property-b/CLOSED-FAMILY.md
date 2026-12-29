@@ -1,6 +1,6 @@
 # The two-occurrence obstruction can be a closed family of infinite sets
 
-Use the usual Cantor topology on subsets of a countable ground set, identifying a set with its indicator. The subspace $`[X]^\omega`$ consists of its infinite subsets. The [two-occurrence obstruction](PROOF.md) can be made **closed in $`[X]^\omega`$**, hence a $`G_\delta`$ subset of Cantor space. In contrast, every countable union of compact families of infinite sets has a single coloring giving infinitely many points of each color in every member. The ordinary Komjáth property B question is open here. [Original problem](https://www.erdosproblems.com/602)
+Use the usual Cantor topology on subsets of a countable ground set, identifying a set with its indicator. The subspace $`[X]^\omega`$ consists of its infinite subsets. The [two-occurrence obstruction](PROOF.md) can be made **closed in $`[X]^\omega`$**, hence a $`G_\delta`$ subset of Cantor space. In contrast, every countable union of compact families of infinite sets has a single coloring giving infinitely many points of each color in every member. The ordinary requirement of one point of each color has since been [settled affirmatively](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/komjath-property-b/README.md). [Original problem](https://www.erdosproblems.com/602)
 
 Write $`X=2^{<\omega}`$ and fix an enumeration of $`X`$, so that a real $`f\in2^\omega`$ continuously indexes all binary colorings $`c_f`$ of $`X`$. For $`i=0,1`$, set
 

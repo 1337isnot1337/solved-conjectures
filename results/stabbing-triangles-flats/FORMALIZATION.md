@@ -1,5 +1,7 @@
 # Lean formalization of the triangle-stabbing bound
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3784) with Claude Opus 5.6.
+
 The Lean proof covers the point set of the [written proof](PROOF.md) with both of its bounds: the upper bound of Theorem 1 on the number of triangles that a $`(d-2)`$-flat can meet, and Theorem 2 on halfspaces. These parts have no hypothesis. The equality $`c_{d,d-2}=\frac1{24}\bigl(1-(2d-1)^{-2}\bigr)`$ in Theorem 1 also needs the lower bound of Bukh, Matoušek and Nivasch. That bound is a published theorem. It is not proved in Lean and appears as an explicit hypothesis, so the formalization is partial.
 
 Source: [main file](../../lean/Conjectures/StabbingTrianglesFlats.lean), with the modules [Minors](../../lean/Conjectures/StabbingTrianglesFlats/Minors.lean), [Scales](../../lean/Conjectures/StabbingTrianglesFlats/Scales.lean), [Signs](../../lean/Conjectures/StabbingTrianglesFlats/Signs.lean), [Count](../../lean/Conjectures/StabbingTrianglesFlats/Count.lean) and [Diagonal](../../lean/Conjectures/StabbingTrianglesFlats/Diagonal.lean). All names below are in the namespace `StabbingTrianglesFlats`.

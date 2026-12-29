@@ -4,7 +4,7 @@ For eight distinct positive integer speeds relative to a stationary runner, writ
 
 **Theorem.** If $L(v)\le1/9$, then $v$ is a dilation of $`\{1,2,3,4,5,6,7,8\}`$. Conversely every such dilation has $L(v)=1/9$.
 
-The nine-runner lonely runner bound was previously proved. Goddyn and Wong found only the consecutive speeds in their finite nine-runner census. Here we establish the equality classification without a speed cutoff. Our argument uses the established lower bounds for smaller numbers of runners. [Trakulthongchai](https://www.combinatorics.org/ojs/index.php/eljc/article/view/v33i2p46) · [Goddyn and Wong, §1](https://www.sfu.ca/~goddyn/Papers/063tight_lonely_runner.pdf)
+[Matthieu Rosenfeld](https://arxiv.org/abs/2512.01912v2) proved the nine-runner lower bound, corresponding to eight nonzero speeds. Goddyn and Wong found only the consecutive speeds in their finite nine-runner census. Here we establish the equality classification without a speed cutoff. Our argument uses the established lower bounds for smaller numbers of runners. [Trakulthongchai](https://www.combinatorics.org/ojs/index.php/eljc/article/view/v33i2p46) · [Goddyn and Wong, §1](https://www.sfu.ca/~goddyn/Papers/063tight_lonely_runner.pdf)
 
 ## Product bound
 
@@ -45,7 +45,7 @@ The program verifies the assertion for every listed prime. The integer compariso
 
 ## Lifting the direction
 
-For this prime our tuple has no strict witness, so there is a signed permutation $w$ of the consecutive speeds with $w\equiv b v\pmod{6p}$ for an integer $b$. Set $m=6p$. If $v,w$ are independent, $z=(w-bv)/m$ is an integer vector and $v,z$ generate a rational plane. Its torus has loneliness at least $1/8$ by coordinate coalescence and the known bound in at most seven speeds. Every phase on this plane can be represented by $sv+tz$ with $`|t|\le1/2`$, since $z$ is integral. The phase $(s-tb/m)v$ differs from it by $tw/m$, of sup norm at most $8/(2m)$. The loneliness function is 1-Lipschitz. Consequently
+For this prime our tuple has no strict witness, so there is a signed permutation $w$ of the consecutive speeds with $w\equiv b v\pmod{6p}$ for an integer $b$. Set $m=6p$. If $v,w$ are independent, $z=(w-bv)/m$ is an integer vector and $v,z$ generate a rational plane. Its torus has loneliness at least $1/8$ by coordinate coalescence and [Rosenfeld’s eight-runner bound](https://doi.org/10.1090/mcom/4243) and the earlier bounds for fewer than seven speeds. Every phase on this plane can be represented by $sv+tz$ with $`|t|\le1/2`$, since $z$ is integral. The phase $(s-tb/m)v$ differs from it by $tw/m$, of sup norm at most $8/(2m)$. The loneliness function is 1-Lipschitz. Consequently
 
 ```math
  1/8\le L(\mathop{\mathrm{span}}(v,w))\le 1/9+8/(2m)<1/8,

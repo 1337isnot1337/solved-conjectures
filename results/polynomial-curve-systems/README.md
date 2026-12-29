@@ -14,6 +14,8 @@ More generally $`\mathrm{Cr}(g,m)\sim\frac1{4\pi^2}\,\frac{m^2}g\bigl(\log\frac 
 
 The known constants were $`\alpha^2/257`$ from below and $`9\alpha^2/4`$ from above, both from the source paper, and later about $`1.5805\,\alpha^2`$ [from above](https://arxiv.org/abs/2602.02144). The value is $`\alpha^2/(4\pi^2)\approx0.0253\,\alpha^2`$.
 
+**Earlier scale bound.** [Baader, Burrin and Studer, Proposition 1](https://arxiv.org/pdf/2403.05194v1#page=2) bound the number of curves by $`(6+o(1))g^{1+\alpha}`$ when the crossing number is at most $`g^{1+2\alpha}`$ for fixed $`\alpha\ge0`$. The limit here determines the logarithmic factor and the exact leading constant for a prescribed polynomial number of curves.
+
 ## The argument
 
 The proof extends our result on [sparse curve systems](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/sparse-curve-systems/README.md). That theorem gives $`\log m\approx\pi\sqrt{2gF}`$ for the largest number $`m`$ of curves with average crossing number $`F`$, up to an error of order $`\log g`$. For polynomial families the error is as large as the main term, so it had to be removed on both sides.

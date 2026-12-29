@@ -137,7 +137,7 @@ The [focused check](../integrations/mission-proofs/README.md#random-series-and-w
 
 ## Scope and attribution on 29 December
 
-The [follow-up review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/third-catalogue-review-20261228.md#further-comparisons-on-29-december) distinguishes the earlier answers to Rubel and the circuit-system questions from the separate Lean proofs here. The [register](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/third-catalogue-screen-20261228.tsv) lists the rank, scope, proof coverage and source comparisons for each of the 887 entries.
+The [follow-up review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/third-catalogue-review-20261228.md#first-follow-up-on-29-december) distinguishes the earlier answers to Rubel and the circuit-system questions from the separate Lean proofs here. The [later follow-up](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/third-catalogue-review-20261228.md#later-follow-up-on-29-december) compares the earlier answers for planar limit shapes, mixing shifts and Beringer’s Conjecture B. The [register](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/third-catalogue-screen-20261228.tsv) lists the rank, scope, proof coverage and source comparisons for each of the 887 entries.
 
 ## Wood on the width of tree-partitions for given pathwidth
 
@@ -391,7 +391,7 @@ The Lean module [`BbkNonnegativeNumerators.lean`](../lean/Conjectures/BbkNonnega
 
 ## Hayman–Lingham 6.19 on univalent series with a boundary curve of positive area
 
-The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/univalent-positive-area-boundary/PROOF.md) uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/univalent-positive-area-boundary/REVIEW.md) gives the reviewed version, the points checked and a comparison with the [earlier proof](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/04b212e504d03e8a8639e892fe431fcc6d25dd0b/research/opus-research/univalent-wiener-osgood/PROOF.md).
+The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/univalent-positive-area-boundary/PROOF.md) uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/univalent-positive-area-boundary/REVIEW.md) gives the reviewed version, the points checked and a comparison with the [earlier proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/kiwi-sources.md#univalent-functions).
 
 ## Rubel’s light open criterion for functions homeomorphic to harmonic functions
 
@@ -947,6 +947,10 @@ The [minimum proof](https://github.com/1337isnot1337/solved-conjectures/blob/mai
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gorenstein-four-si/PROOF.md) uses the two-section theorem for Gorenstein algebras in at most four variables. It bounds both kernels of a pencil of linear forms and descends a binary factor to a fixed surface. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gorenstein-four-si/AUDIT.md) gives the exact source, the corrected Macaulay threshold and the independent readings. The argument uses no computational search.
 
+The Lean module [`GorensteinFourSI.lean`](../lean/Conjectures/GorensteinFourSI.lean) proves that every SI-sequence beginning with 1, 4 is the Hilbert function of a Gorenstein algebra in four variables over any field of characteristic zero. Only the converse needs the external hypothesis `TwoSection` from Torregrosa Jiménez. It says that after quotienting by two general linear forms, the graded pieces above half the socle degree vanish. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/gorenstein-four-si/FORMALIZATION.md).
+
+The [Lean check](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52622105346/job/162839187781) for [#3880](https://github.com/1337isnot1337/solved-conjectures/pull/3880) covered 27 modules and 12 declarations in `ProofAudit.lean`.
+
 ## Types forcing unimodality for pure O-sequences and level algebras
 
 Run `python3 -I -B results/pure-o-type-five/check.py 30 1` from the repository root. The [program](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pure-o-type-five/check.py) recomputes the counting steps of the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pure-o-type-five/PROOF.md) on a sample of random sets of at most five monomials in three variables and tests unimodality. The arguments are the time in seconds and the seed. With `--control` it gets one wrong count and must exit with status 1. The proof does not depend on it. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pure-o-type-five/AUDIT.md) lists the independent readings.
@@ -1196,7 +1200,7 @@ The Lean module [`EdgeReconstructionMinDegree.lean`](../lean/Conjectures/EdgeRec
 
 ## Weak Lefschetz in three variables
 
-The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ternary-weak-lefschetz/AUDIT.md) gives the checked versions and earlier results. The [growth criteria](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ternary-weak-lefschetz/MIDDLE-GROWTH.md) use the minimal resolution and the restriction of a vector bundle to a line. They were [already public](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/3354ebe13de0c252aa5e91e571d1fe92b492ba41/research/codimension-three-lefschetz/SMALL-RISE.md) and are kept as an independent later proof. The [separation theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ternary-weak-lefschetz/SEPARATION.md) uses families of plane schemes cut out by conics. Both are written partial results. Neither depends on a computational search.
+The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ternary-weak-lefschetz/AUDIT.md) gives the checked versions and earlier results. The [growth criteria](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ternary-weak-lefschetz/MIDDLE-GROWTH.md) use the minimal resolution and the restriction of a vector bundle to a line. They were [already public](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/kiwi-sources.md#lefschetz-criteria) and are kept as an independent later proof. The [separation theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ternary-weak-lefschetz/SEPARATION.md) uses families of plane schemes cut out by conics. Both are written partial results. Neither depends on a computational search.
 
 ## Lipschitz extension on Euclidean products
 
@@ -1236,7 +1240,7 @@ Run `python3 results/standard-simplex/check_tetrahedron.py` for the rational est
 
 ## Frankl’s conjecture: conditional occupancy along induced paths
 
-[Proof and audit](../results/frankl-conditional-path-occupancy/PROOF.md). Conditional bounds, uniform weighted limits and repeated bipartite strips with arbitrary within-color interfaces, plus an explicit counterexample to a claimed auxiliary heavy-column theorem. The unconditioned rare-vertex existence in this class is already known. Direct written audit only; no formal or independent verification.
+[Proof and audit](../results/frankl-conditional-path-occupancy/PROOF.md). Conditional bounds, uniform weighted limits and repeated bipartite strips with arbitrary within-color interfaces. A separate note reproduces [Nelson Daniel Spence’s counterexample](https://doi.org/10.5281/zenodo.20800102) to an auxiliary heavy-column theorem. This matrix is outside the union-closed case. The unconditioned rare-vertex existence in this class is already known. Direct written audit only; no formal or independent verification.
 
 ## Stanley’s tree-isomorphism conjecture: joint core reconstruction
 
@@ -2176,7 +2180,7 @@ For the [comb-or-ladder theorem](../results/gyarfas-sumner-set-defined/hasse/PRO
 
 ## Erdős’s triangle degree-sum problem
 
-The [replay instructions](../results/erdos-1033-triangle-degree-sums/REVIEW.md#reproduce-the-checks) use Python 3.12, SymPy 1.14.0, NumPy 2.2.6 and a C++17 compiler. In `results/erdos-1033-triangle-degree-sums/` run the seven Python checks and the C++ checker with assertions and signed overflow checks enabled. They cover the algebra, Bernstein coefficients, linear certificates and exhaustive interval exclusion in the [proof](../results/erdos-1033-triangle-degree-sums/PROOF.md). No independent review or Lean verification.
+The [replay instructions](../results/erdos-1033-triangle-degree-sums/REVIEW.md#reproduce-the-checks) use Python 3.12, SymPy 1.14.0, NumPy 2.2.6 and a C++17 compiler. In `results/erdos-1033-triangle-degree-sums/` run the seven Python checks and the C++ checker with assertions and signed overflow checks enabled. They cover the algebra, Bernstein coefficients, linear certificates and exhaustive interval exclusion in the [proof](../results/erdos-1033-triangle-degree-sums/PROOF.md). This written argument lacks independent review and a Lean proof in the shared package. [Stephen White’s separate Lean proof](https://doi.org/10.5281/zenodo.25171123) gives the sharp lower bound and a stronger finite upper bound.
 
 ## Erlbacher’s five-positive-summand conjecture
 
@@ -3276,7 +3280,7 @@ Compare [Conjecture 2.2](https://arxiv.org/pdf/2206.02576#page=2) and [Question 
 
 ## Fox–Wigderson on the order and the values of removal thresholds
 
-Compare [Conjecture 4.9 and Question 4.10](https://arxiv.org/pdf/2105.09194#page=15) with the proofs on the [order](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fox-wigderson-removal-thresholds/PROOF.md) and the [values](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fox-wigderson-removal-thresholds/SPECTRUM.md). In the first proof, check in Proposition 3 that a copy of $`H`$ with at most two vertices in the small part makes $`H`$ near-acyclic. In the second, check that the graph in Section 2 remembers the Vega graph, and check the upper bound in Section 4. With Python 3.12 and networkx run `python3 results/fox-wigderson-removal-thresholds/check_small.py 3`, and also with the arguments `4` and `b`. With python-sat run `python3 results/fox-wigderson-removal-thresholds/check_vega.py`. The scripts test finite steps. The proofs do not depend on them. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fox-wigderson-removal-thresholds/REVIEW.md) gives the digests that were read.
+Compare [Conjecture 4.9 and Question 4.10](https://arxiv.org/pdf/2105.09194#page=15) with the proofs on the [order](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fox-wigderson-removal-thresholds/PROOF.md) and the [values](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fox-wigderson-removal-thresholds/SPECTRUM.md). In the first proof, check in Proposition 3 that a copy of $`H`$ with at most two vertices in the small part makes $`H`$ $`r`$-near-acyclic after accounting for the $`r-3`$ independent sets in the construction. In the second, check that the graph in Section 2 remembers the Vega graph, and check the upper bound in Section 4. With Python 3.12 and networkx run `python3 results/fox-wigderson-removal-thresholds/check_small.py 3`, and also with the arguments `4` and `b`. With python-sat run `python3 results/fox-wigderson-removal-thresholds/check_vega.py`. The scripts test finite steps. The proofs do not depend on them. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fox-wigderson-removal-thresholds/REVIEW.md) gives the digests that were read.
 
 The Lean module [`FoxWigdersonRemovalThresholds.lean`](../lean/Conjectures/FoxWigdersonRemovalThresholds.lean) proves every numbered statement in both texts. It rules out one strict order of the four thresholds and gives examples for the other five. For each chromatic number at least four, the linear removal threshold takes infinitely many values. It can increase on an induced subgraph of the same chromatic number. The proofs include the results of Goddard and Lyle and of Łuczak that they use. See the [formalization scope](../results/fox-wigderson-removal-thresholds/FORMALIZATION.md).
 
@@ -5472,7 +5476,7 @@ The Lean module [`RandomClusterRegular.lean`](../lean/Conjectures/RandomClusterR
 
 ## Realizable limit shapes in planar first-passage percolation
 
-Read the [proof](../results/fpp-limit-shapes/PROOF.md) and [audit](../results/fpp-limit-shapes/AUDIT.md). Check that the box exits retained after loop erasure give a lower bound, that rounding preserves the same moment class, and that one class index works through the compactness argument. The proof establishes termination without executing the enumerations. A [second worker](https://github.com/1337isnot1337/solved-conjectures/pull/2474#issuecomment-7718621145) checked the written argument. The [Lean proof](../results/fpp-limit-shapes/FORMALIZATION.md) is part of the `scripts/verify_lean.sh` package gate. No external refereeing.
+[Wentao Li and ChatGPT](https://github.com/VictorLiwentao/fpp-limit-shapes/blob/912139b0eec60475cbcad86ec3563b0e3517da30/fpp-shapes.pdf) gave an earlier criterion for the same shapes. Read the [proof](../results/fpp-limit-shapes/PROOF.md) and [audit](../results/fpp-limit-shapes/AUDIT.md). Check that the box exits retained after loop erasure give a lower bound, that rounding preserves the same moment class, and that one class index works through the compactness argument. The proof establishes termination without executing the enumerations. A [second worker](https://github.com/1337isnot1337/solved-conjectures/pull/2474#issuecomment-7718621145) checked the written argument. The [Lean proof](../results/fpp-limit-shapes/FORMALIZATION.md) is part of the `scripts/verify_lean.sh` package gate. No external refereeing.
 
 ## Féray’s cycle limits for positive non-power words
 
@@ -5831,7 +5835,7 @@ The Lean module [`GemHomThreshold.lean`](https://github.com/1337isnot1337/solved
 
 ## Beringer’s Conjecture B on subdivisions and paradoxical reference graphs
 
-The Lean module [`BeringerConjectureB.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/BeringerConjectureB.lean) proves that Zeng’s digraph is dangerous although every subdigraph of every subdivision of it has a kernel. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/beringer-conjecture-b/FORMALIZATION.md).
+This formalizes a later proof of [He’s counterexample on Zeng’s digraph](https://worldresearchstate.com/research/papers/WRS-P007867/v/1/paper.pdf#page=3). The Lean module [`BeringerConjectureB.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/BeringerConjectureB.lean) proves that Zeng’s digraph is dangerous although every subdigraph of every subdivision of it has a kernel. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/beringer-conjecture-b/FORMALIZATION.md).
 
 ## Colinot–Newman on domination and the fractional dichromatic number of tournaments
 
@@ -5953,7 +5957,7 @@ The Lean module [`KrooNonsymmetricBodies.lean`](https://github.com/1337isnot1337
 
 ## Banakh–Protasov on thin partitions for permutation groups
 
-The Lean module [`ThinPartitionsOnOmega.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/ThinPartitionsOnOmega.lean) proves that Martin’s axiom excludes the group in Problem 6.7 of Banakh and Protasov, and that the continuum hypothesis gives one. The consistency of these hypotheses is not formalized. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/thin-partitions-on-omega/FORMALIZATION.md).
+The Lean module [`ThinPartitionsOnOmega.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/ThinPartitionsOnOmega.lean) proves that under Martin’s axiom and 𝔠 > ℵ₁, no group as in Problem 6.7 of Banakh and Protasov exists. Under the continuum hypothesis, such a group exists. The consistency of these hypotheses is not formalized. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/thin-partitions-on-omega/FORMALIZATION.md).
 
 ## Aljohani–Bamberg–Cameron on forbidden single-point intersections
 
@@ -5969,7 +5973,7 @@ The Lean module [`WeaklyDisjointOperators.lean`](https://github.com/1337isnot133
 
 ## Li–Liao on mixing perturbations of the identity by weighted shifts
 
-The Lean module [`MixingShiftPerturbations.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/MixingShiftPerturbations.lean) proves that the mixing operators are dense among the perturbations of the identity by bilateral weighted shifts with weights in c₀(ℤ). It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mixing-shift-perturbations/FORMALIZATION.md).
+The theorem extends [He’s fixed-space result](https://worldresearchstate.com/research/papers/WRS-P001793/v/1/paper.pdf#page=2) to simultaneous approximation. The Lean module [`MixingShiftPerturbations.lean`](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/MixingShiftPerturbations.lean) proves that the mixing operators are dense among the perturbations of the identity by bilateral weighted shifts with weights in c₀(ℤ). It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mixing-shift-perturbations/FORMALIZATION.md).
 
 ## Lane–Morrison on isolated edges in proper rainbow saturation
 
@@ -6154,6 +6158,12 @@ The Lean module [`FreeGroupsSuitableSets.lean`](../lean/Conjectures/FreeGroupsSu
 The Lean module [`PolynomialRemovalThresholdsDense.lean`](../lean/Conjectures/PolynomialRemovalThresholdsDense.lean) proves the lower bound, the local-to-global theorem and the density of the threshold values. It also proves the homomorphism threshold bound for nonempty finite graphs and the product result for circular colourings. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/polynomial-removal-thresholds-dense/FORMALIZATION.md).
 
 Farzan Ahmed Hossain and Claude Opus 5.6 contributed [#3863](https://github.com/1337isnot1337/solved-conjectures/pull/3863). [Run 52562164736](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52562164736/job/162632181421) checked the 16 modules and audited 21 declarations.
+
+## Erdős on lemniscate area and transfinite diameter
+
+The Lean module [`ErdosContinuumLemniscateArea.lean`](../lean/Conjectures/ErdosContinuumLemniscateArea.lean) proves the lower bound for every connected set, the upper bound with the constant $`16\pi`$ for a segment, the weak fourth-power bound for derivatives of inverse conformal maps with the sharpness of its exponent, and the estimates for zeros in a disk or on a circle. For $`0\lt c\lt 1`$, the infimum over all positive degrees satisfies $`C_1c^2\le a(c)\le s(c)\le16\pi c^2`$. Here $`a(c)`$ allows any continuum of capacity $`1-c`$, and $`s(c)`$ restricts the zeros to a segment of that capacity. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-continuum-lemniscate-area/FORMALIZATION.md).
+
+The [Lean check](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52618138636/job/162825841176) for [#3878](https://github.com/1337isnot1337/solved-conjectures/pull/3878) covered 35 modules and 11 declarations in `ProofAudit.lean`.
 
 ## Pointwise normality in arbitrary real bases
 

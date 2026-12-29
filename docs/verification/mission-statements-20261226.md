@@ -232,7 +232,7 @@ Both starting orders are PSPACE-complete on graphs of diameter two. The Lean lan
 
 [López Pouso–Segura's conjectures](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/lopez-pouso-segura-bessel/README.md) · **Partial**
 
-The direct proofs establish the sign, strict monotonicity and limits for E and K. The proof of K derives the estimates for C internally.
+At this checkpoint the direct proofs established the sign, strict monotonicity and limits for E and K. The proof of K derived the estimates for C internally. [The proof accepted on 28 December](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/GOALS-20261229.md#bessel-weights) now gives C as a separate theorem, completing the three claims.
 
 - [`Prove2MeBesselWeightLimits.e_negative_decreasing`](https://github.com/1337isnot1337/solved-conjectures/blob/61e3ffda6892f690b8901bdc656d91c6cd5a6182/integrations/mission-proofs/e_negative_decreasing.lean) · [Statement](https://github.com/1337isnot1337/solved-conjectures/blob/61e3ffda6892f690b8901bdc656d91c6cd5a6182/integrations/prove2me/missions/lopez-pouso-segura-bessel/e-negative-decreasing.lean) · [Jaaaayden, using Claude Opus 5.6](https://github.com/1337isnot1337/solved-conjectures/pull/2915)
 - [`Prove2MeBesselWeightLimits.k_positive_increasing`](https://github.com/1337isnot1337/solved-conjectures/blob/61e3ffda6892f690b8901bdc656d91c6cd5a6182/integrations/mission-proofs/k_positive_increasing.lean) · [Statement](https://github.com/1337isnot1337/solved-conjectures/blob/61e3ffda6892f690b8901bdc656d91c6cd5a6182/integrations/prove2me/missions/lopez-pouso-segura-bessel/k-positive-increasing.lean) · [Jaaaayden, using Claude Opus 5.6](https://github.com/1337isnot1337/solved-conjectures/pull/2915)

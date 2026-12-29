@@ -1,5 +1,27 @@
 # History
 
+## 29 December 2026 — Partial Lean proof of the Stanley–Iarrobino property in codimension four
+
+New Lean modules prove that [every SI-sequence beginning with 1, 4 is a Gorenstein Hilbert function in characteristic zero](results/gorenstein-four-si/FORMALIZATION.md). They prove the converse assuming the two-section theorem of Torregrosa Jiménez.
+
+## 29 December 2026 — Lean proof on lemniscate area and transfinite diameter
+
+The [Lean proof](results/erdos-continuum-lemniscate-area/FORMALIZATION.md) shows that the infimum of lemniscate area for zeros in a continuum of capacity $`1-c`$ has order $`c^2`$. It also proves the weak fourth-power bound for derivatives of inverse conformal maps and gives the order of the infimum for zeros in a disk.
+
+## 29 December 2026 — Earlier answers on limit shapes, mixing shifts and dangerous digraphs
+
+[Wentao Li and ChatGPT](https://github.com/VictorLiwentao/fpp-limit-shapes/blob/912139b0eec60475cbcad86ec3563b0e3517da30/fpp-shapes.pdf) gave an earlier criterion for planar limit shapes. Zixuan He answered [Li and Liao’s Question 5.9](https://worldresearchstate.com/research/papers/WRS-P001793/v/1/paper.pdf#page=2) and disproved [Beringer’s Conjecture B](https://worldresearchstate.com/research/papers/WRS-P007867/v/1/paper.pdf#page=3). We moved former ranks 51, 400 and 414 to the unranked supplements, retaining the extensions and Lean proofs. The other 621 results keep their relative order.
+
+The [comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/third-catalogue-review-20261228.md#later-follow-up-on-29-december) explains the differences and the [register](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/third-catalogue-screen-20261228.tsv) links all 887 entries to their verification records. We added 38 missing rows for written proofs. The [Erdős comparisons](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/third-catalogue-review-20261228.md#which-proof-is-formalized) separate earlier solutions, new bounds, arguments under additional hypotheses and formalizations of other authors’ work.
+
+## 29 December 2026 — The third Bessel sequence and ten other mission goals
+
+Prove2Me verified [eleven more goals](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/GOALS-20261229.md) on 28 December. @garyholm extracted the assertion for C from Jaaaayden’s Lean proof for K. Together with the proof for E this completes [the three Bessel-weight conjectures](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/lopez-pouso-segura-bessel/README.md) for the stated zero sequence. @vincentmele and @Nickrobbins95 contributed proofs on trees, generators, Pfaffians, permutations, arithmetic fluctuations and random runners. The archive records which proofs extend or port earlier work.
+
+## 29 December 2026 — Scope of unranked Lean proofs
+
+The [formalization guide](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/formalization.md) now counts both sides of the delay-period classification, fixed-index oscillation for the Xi coefficients and the lower general position product gap. It also records partial proofs for convex subsets, ordinal graphs and disjoint-type guessing. All six entries keep their earlier-work credits and remain unranked.
+
 ## 29 December 2026 — Lean proof on pointwise normality in arbitrary real bases
 
 New Lean modules prove that [greedy orbits in any fixed real base are normal at almost every point](results/normality-beyond-pisot/FORMALIZATION.md) for ergodic measures of positive entropy in an independent base, for measures with a suitable scenery distribution, and for self-similar measures with an incommensurable contraction.
@@ -222,7 +244,7 @@ New Lean modules answer [Questions 14, 15 and 16 of Gutev’s survey](results/we
 
 ## 29 December 2026 — Earlier answers to Rubel and the circuit-system questions
 
-[Toppila’s Theorem 2](https://www.acadsci.fi/mathematica/Vol08/vol08pp369-370.pdf#page=1) answered Rubel in 1983. The project’s sector example remains available as a formalized supplement. An [earlier manuscript](https://github.com/kolinhuang0427/open-math-results/blob/5697c5af6a422ea6ded896ee2808414308178443/targets/dochtermann-2609.13361-conj7.5/PROOF.md#L7-L19) states both circuit-system conclusions, so that proof is unranked pending review. Removing the former ranks 227 and 248 leaves 624 results in the same relative order. We retained the [rectangular sumset result](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rectangular-kneser/README.md) for its stronger conclusion allowing density-zero errors. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/third-catalogue-review-20261228.md#further-comparisons-on-29-december) gives the comparison and the [register](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/third-catalogue-screen-20261228.tsv) records the changes by entry.
+[Toppila’s Theorem 2](https://www.acadsci.fi/mathematica/Vol08/vol08pp369-370.pdf#page=1) answered Rubel in 1983. The project’s sector example remains available as a formalized supplement. An [earlier manuscript](https://github.com/kolinhuang0427/open-math-results/blob/5697c5af6a422ea6ded896ee2808414308178443/targets/dochtermann-2609.13361-conj7.5/PROOF.md#L7-L19) states both circuit-system conclusions, so that proof is unranked pending review. Removing the former ranks 227 and 248 leaves 624 results in the same relative order. We retained the [rectangular sumset result](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rectangular-kneser/README.md) for its stronger conclusion allowing density-zero errors. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/02c739a0a8eddf4d352fd8a4f4f481ccb19c992d/docs/verification/third-catalogue-review-20261228.md#further-comparisons-on-29-december) gives the comparison and the [register](https://github.com/1337isnot1337/solved-conjectures/blob/02c739a0a8eddf4d352fd8a4f4f481ccb19c992d/docs/third-catalogue-screen-20261228.tsv) records the changes by entry.
 
 ## 28 December 2026 — Lean proof on discriminants and capacity
 
@@ -1182,11 +1204,11 @@ Claude and Cinna Davis answer the question in [Problem 9.3 of Caprace and Monod]
 
 ## 27 December 2026 — An earlier proof for Hayman–Lingham 6.19
 
-The Kiwi collection by Adrián Vázquez Velasco and contributors posted a [complete proof](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/04b212e504d03e8a8639e892fe431fcc6d25dd0b/research/opus-research/univalent-wiener-osgood/PROOF.md) for [Problem 6.19 of Hayman and Lingham](https://arxiv.org/pdf/1809.07200) on 25 December 2026, two days before ours. We read it and found no gap. Our [entry](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/univalent-positive-area-boundary/README.md) is removed from the ranked results and does not count as a new resolution. The files stay as a later proof, and the [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/univalent-positive-area-boundary/REVIEW.md#earlier-work) compares the two.
+The Kiwi collection by Adrián Vázquez Velasco and contributors posted a [complete proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/kiwi-sources.md#univalent-functions) for [Problem 6.19 of Hayman and Lingham](https://arxiv.org/pdf/1809.07200) on 25 December 2026, two days before ours. We read it and found no gap. Our [entry](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/univalent-positive-area-boundary/README.md) is removed from the ranked results and does not count as a new resolution. The files stay as a later proof, and the [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/univalent-positive-area-boundary/REVIEW.md#earlier-work) compares the two.
 
 ## 27 December 2026 — Earlier proof of the growth criteria for weak Lefschetz
 
-The growth criteria in our page on [weak Lefschetz in three variables](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ternary-weak-lefschetz/README.md) were not new. aadrianvv’s collection has them in [SMALL-RISE](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/3354ebe13de0c252aa5e91e571d1fe92b492ba41/research/codimension-three-lefschetz/SMALL-RISE.md), [EVEN-CENTER](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/3354ebe13de0c252aa5e91e571d1fe92b492ba41/research/codimension-three-lefschetz/EVEN-CENTER.md) and [SPERNER](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/3354ebe13de0c252aa5e91e571d1fe92b492ba41/research/codimension-three-lefschetz/SPERNER.md), committed on 14 December 2026. Our search missed these files. The pages now credit them, and our proof stays as an independent later one. The [separation theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ternary-weak-lefschetz/SEPARATION.md) is not affected. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ternary-weak-lefschetz/AUDIT.md) compares the statements.
+The growth criteria in our page on [weak Lefschetz in three variables](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ternary-weak-lefschetz/README.md) were not new. aadrianvv’s collection has them in [SMALL-RISE](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/kiwi-sources.md#lefschetz-criteria), [EVEN-CENTER](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/kiwi-sources.md#lefschetz-criteria) and [SPERNER](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/kiwi-sources.md#lefschetz-criteria), committed on 14 December 2026. Our search missed these files. The pages now credit them, and our proof stays as an independent later one. The [separation theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ternary-weak-lefschetz/SEPARATION.md) is not affected. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ternary-weak-lefschetz/AUDIT.md) compares the statements.
 
 ## 27 December 2026 — Triangles stabbed by a flat of codimension two
 
@@ -1344,7 +1366,7 @@ OpenAI Codex and Cinna Davis [show](https://github.com/1337isnot1337/solved-conj
 
 Claude and Cinna Davis answer [Problem 6.19](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/univalent-positive-area-boundary/README.md) of [Hayman and Lingham](https://arxiv.org/pdf/1809.07200). A univalent power series with absolutely summable coefficients can map the unit circle onto a set of positive area. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/univalent-positive-area-boundary/PROOF.md) grows a tree of thin channels whose Taylor coefficients cancel because of a product structure.
 
-**Corrected 27 December 2026.** This answer was not the first. An [earlier proof](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/04b212e504d03e8a8639e892fe431fcc6d25dd0b/research/opus-research/univalent-wiener-osgood/PROOF.md) was posted on 25 December 2026. The entry is no longer ranked.
+**Corrected 27 December 2026.** This answer was not the first. An [earlier proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/kiwi-sources.md#univalent-functions) was posted on 25 December 2026. The entry is no longer ranked.
 
 ## 27 December 2026 — Intersecting families with bounded chains
 
@@ -2695,7 +2717,7 @@ New Lean modules prove the [negative answer to Cohen’s logarithmic question](r
 
 ## 22 December 2026 — Lean proof of the edge-polytope Ehrhart counterexamples
 
-New Lean modules prove the [disproof of Ferroni–Higashitani’s Conjecture 4.9(i)](results/ferroni-higashitani-edge-polytope-ehrhart/FORMALIZATION.md), including for connected graphs. The connected family has a negative linear Ehrhart coefficient for every $`a\ge15`$ and $`4K_a`$ for every $`a\ge14`$. The lattice counts are proved for every dilate of the real convex hull. The entry’s Lean status is now full. Conjecture 4.9(ii) remains open. The modules use only the standard axioms.
+New Lean modules prove the [disproof of Ferroni–Higashitani’s Conjecture 4.9(i)](results/ferroni-higashitani-edge-polytope-ehrhart/FORMALIZATION.md), including for connected graphs. The connected family has a negative linear Ehrhart coefficient for every $`a\ge15`$ and $`4K_a`$ for every $`a\ge14`$. The lattice counts are proved for every dilate of the real convex hull. The entry’s Lean status is now full. For the different polytopes in part (ii), [Jaime Nistal reported a counterexample](https://aixiv.online/pdf/2612.04104v2#page=1) on 12 December. The modules use only the standard axioms.
 
 ## 22 December 2026 — Lean proof of the weighted fourth moment for trifferent codes
 
@@ -2805,7 +2827,7 @@ All nine results at ranks 1 and 5 now have Lean proofs of their stated theorems.
 
 - For [Erdős 176](results/erdos-176-proportional/), one signing works for every sufficiently large length up to the stated exponential bound on the step.
 - The [fast Johnson–Lindenstrauss proof](results/fast-johnson-lindenstrauss/) covers all dimensions and sparsities, with the arithmetic cost.
-- The [Costello–Elvin proof](results/costello-elvin-interval-limit/) gives the two-color limit for every homogeneous integer equation.
+- The [Costello–Elvin proof](results/costello-elvin-interval-limit/) gives the two-color limit for every homogeneous linear equation with integer coefficients.
 - The [odd-length theorem](results/odd-linear-equations/) gives one balanced coloring for a finite list of equations.
 - The [Saxton–Yu proof](results/saxton-yu/) gives the weighted theorem, the minimum essential cover of the cube and the sharp term-rank bound.
 - The [Faust–Tait proof](results/faust-tait-postage-limit/) gives convergence at each fixed order for integer and nonnegative denominations.

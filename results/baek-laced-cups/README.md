@@ -19,6 +19,8 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 The [source comparison and reviews](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/baek-laced-cups/REVIEW.md) separate the previously known boundary cases from the range $`3\le k\le n-2`$. Two independent OpenAI Codex reviews checked the written argument. The general statement is [proved in Lean](FORMALIZATION.md).
 
 This answers the lacing question. [Erdős 107](https://www.erdosproblems.com/107) asks for a sharp convex polygon threshold in the plane and remains open.
+
+[Mack Grenfell, Wilhelm Klopp and Dave Askey](https://hexagonmath.org/pdf/2612.08903v1#page=1) obtain the Erdős–Tuza–Valtr planar estimate up to a polynomial factor when both cup and cap parameters are at least a fixed positive fraction of the polygon size. That estimate addresses the planar extremal question. The lacing assertion here applies to arbitrary ordered triple colourings.
 **Lean status:** complete. The general theorem is [proved in Lean](FORMALIZATION.md). The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/baek-laced-cups) is a statement with a proof placeholder.
 
 <details>

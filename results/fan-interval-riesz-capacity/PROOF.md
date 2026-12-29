@@ -323,9 +323,9 @@ compares Minkowski sums at a fixed exponent, and identifies
 a prior technical report for the opposite, two-point
 maximality problem. Neither of those statements compares
 a compact set's normalized capacities across the exponents
-in (1). Searches for the exact interval ratio, the Fan
-conjecture number, and the posterior-interval method did not
-identify a previous proof. The conventional interval
-equilibrium and the abstract information-comparison terminology
-are credited above; the new ingredient here is the explicit
-log-odds observation and its ordered exponential-rate mixture.
+in (1). The [2 November proof credited to GPT-6 Astra](https://github.com/TommyMaHaoKun/Quod-Erat-Demonstrandum-ex-Machina/blob/9852daec91c78a1cee3dd9cbc5701df559828070/interval-minimizes-negative-riesz-capacity-ratios/paper/main.tex#L60-L78)
+already treats Fan’s range $`0<r<s<1`$, including equality, and also
+uses logistic coordinates. The proof here uses an explicit log-odds
+observation and an ordered mixture of exponential rates. It extends
+the comparison to $`-1<r\le0`$ with $`r<s<1`$. See the
+[comparison of the methods](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fan-interval-riesz-capacity/AUDIT.md#source-update-29-december-2026).

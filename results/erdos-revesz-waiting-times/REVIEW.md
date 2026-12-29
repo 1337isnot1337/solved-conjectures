@@ -14,7 +14,7 @@ For dimension one see Z. Shi, *A problem of Erdős–Révész on one-dimensional
 
 ## Typical waits and long waits
 
-Adrián Vázquez Velasco’s *kiwi-math-slopdrop*, S0194, *The Rayleigh logarithmic law for the planar wait to a new site*, §4, <https://github.com/aadrianvv/kiwi-math-slopdrop/blob/69279361e565ff31d9214a0658c08e4cbc53d80b/results/analysis-probability-and-optimization/s0194-erdos-revesz-planar-fresh-range-joint-beta-law/erdos-revesz-next-new-site-rayleigh-log-law.md#L72-L75>, gives the transient reversal argument and weak limit. Its limiting tail is exactly $`q(t)`$ in (2). It also gives a finite inclusion–exclusion formula, a total variation estimate and $`q(t)\le C t^{1-d/2}`$. In particular the typical wait has a finite limiting law. To control maxima we need the tail when $`t`$ grows and a sufficiently short past realizing that tail.
+Adrián Vázquez Velasco’s *kiwi-math-slopdrop*, S0194, *The Rayleigh logarithmic law for the planar wait to a new site*, §4, [Kiwi S0194 citation](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/kiwi-sources.md#s0194), gives the transient reversal argument and weak limit. Its limiting tail is exactly $`q(t)`$ in (2). It also gives a finite inclusion–exclusion formula, a total variation estimate and $`q(t)\le C t^{1-d/2}`$. In particular the typical wait has a finite limiting law. To control maxima we need the tail when $`t`$ grows and a sufficiently short past realizing that tail.
 
 The logarithmic power alone can already be deduced from older results. We give the deduction to distinguish it from the equivalent in (1). Let $`n`$ run over powers of two.
 

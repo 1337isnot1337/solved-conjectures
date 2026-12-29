@@ -18,7 +18,7 @@ Exactly the integers $`40\le z\le45`$ work. The first differences through the mi
 
 ## Why the differences satisfy Macaulay growth
 
-The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gorenstein-four-si/PROOF.md) uses [Torregrosa Jiménez's two-section theorem](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/445650e66fc7b0d0820f1601bf4938e8b31c83d9/results/algebra-and-coding/r402-codimension-four-unimodality/supporting/codimension-four-gorenstein-unimodality-high-characteristic.md). Killing two general linear forms leaves nothing above the middle degree. This gives control over multiplication on the kernel of the first linear form.
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gorenstein-four-si/PROOF.md) uses [Torregrosa Jiménez’s two-section theorem](https://doi.org/10.5281/zenodo.25493846). Killing two general linear forms leaves nothing above the middle degree. This gives control over multiplication on the kernel of the first linear form. The public abstract states the result. The [source review](AUDIT.md) identifies which steps use the separate Kiwi notes and which texts were unavailable at the latest check.
 
 Suppose the first differences grow too fast. Restricting the equations to a general line and moving a pencil of linear forms gives two bounds on the size of this kernel. For the bounds to agree, a large part of the restricted system must consist of multiples of the same binary form. The key step is to show that these forms on different lines come from a single surface. Comparing the ring on that surface with the quotient by the annihilator of the surface equation then contradicts the assumed growth.
 
@@ -36,3 +36,5 @@ The terms with $`b\notin\Omega`$ vanish on the points. Those with $`b\in\Omega`$
 Let $`\phi`$ be the sum of the point evaluations in degree $`e`$. Quotient by the forms $`f`$ of each degree $`r\le e`$ satisfying $`\phi(fg)=0`$ for all $`g`$ of degree $`e-r`$, and by all higher degrees. This is a homogeneous ideal and the induced pairings are perfect, giving a Gorenstein quotient. For $`r\le m`$ the evaluations in degree $`e-r`$ are surjective. Thus the rank of the pairing is the evaluation rank in degree $`r`$, which is $`h_r`$ by summing the differences. Symmetry gives the remaining entries.
 
 The [source and review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gorenstein-four-si/AUDIT.md) describes the exact proof versions and dependencies. The result concerns Hilbert functions in characteristic zero. It makes no assertion that every algebra realizing one of them has the weak Lefschetz property.
+
+**Lean status:** partial. The [Lean formalization](FORMALIZATION.md) constructs a Gorenstein algebra for each SI-sequence beginning with 1, 4 in characteristic zero. The converse assumes the two-section theorem of Torregrosa Jiménez.

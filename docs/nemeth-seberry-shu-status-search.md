@@ -1,5 +1,7 @@
 # NSS status and novelty checks
 
+**Historical record.** See the [published disproof and Lean scope](../results/nemeth-seberry-shu/README.md). The [original written disproof](nss/original-disproof.md) used a different argument. The verification status of the current proof does not carry over to this November document.
+
 Checked 2026-11-20. This is a search record, not a guarantee that no unpublished or unindexed proof exists.
 
 ## Exact primary statement

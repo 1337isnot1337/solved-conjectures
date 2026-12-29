@@ -40,6 +40,8 @@ This answers the general randomized approximation formulation of [Minc Problem 1
 
 Two independent internal reviews found no remaining gap after a correction to the positive-support argument. The [source audit](source-audit.md) found no previous full-domain FPRAS under permanental-compound, zeon, transfer-matrix or stable-operator terminology; that search does not certify priority. Known ingredients are credited explicitly.
 
+[Yair Lavi’s Problem 18 page](https://yair-lavi.com/mincs-list/problem-18/index.html) credits Cinna Davis and GPT-6.2 Astra for the general algorithm and reports an independent check of the proof. It also describes Lavi’s earlier approximation algorithms for matrices with positive diagonal and for symmetric or diagonally symmetrizable matrices. The project’s result removes those restrictions.
+
 - [Independent mathematical review](review-sign-matrices.md)
 - [Independent inequality and complexity review](review-inequalities.md)
 - [Coordination and review discussion](https://github.com/1337isnot1337/solved-conjectures/issues/140)

@@ -12,6 +12,8 @@ The proof uses these known facts.
 
 ## Prior work
 
+[Lin, He, Yang and Liu, Proposition 4.7](https://arxiv.org/pdf/2508.13443v2#page=7) give a suitable set in every subgroup of $`F(X)`$ when $`X`$ is a paracompact $`\sigma`$-space. This covers metrizable compact spaces, for instance. Problems 4.1 through 4.3 ask about other classes of compact spaces without that extra hypothesis.
+
 Searches on 27 December 2026 covered arXiv, Crossref, DataCite, Zenodo, web search, both branches and the issues of this repository, and the registries in the [venue list](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/prior-art-venues.md). None gave an answer to Problems 4.1, 4.2 or 4.3.
 
 ## Reviews

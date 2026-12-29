@@ -14,6 +14,10 @@ How close can a graph of high degree come to the Moore bound? We hold the girth 
 
 At every fixed even girth from fourteen on we obtain a lower bound by a positive power of $`d`$. Girth ten needs a separate argument using the two clusters obtained after squaring the adjacency eigenvalues.
 
+[Filipovski, Corollary 3](https://arxiv.org/pdf/2612.29653#page=3) shows that at any even girth a regular graph of sufficiently small relative excess must be bipartite. In particular, at girths eight and twelve [all cages of sufficiently large degree are bipartite](https://arxiv.org/pdf/2612.29653#page=4) (Corollary 4). These two girths are exceptions in Biggs and Ito’s question. The excess bounds above apply also to bipartite graphs at the indicated girths.
+
+**A related Biggs–Ito question.** [Adriaensen, Bamberg and Williford](https://arxiv.org/pdf/2611.17855v1#page=1) study regular antipodal planes, the case of nearly generalized triangles. The corresponding bipartite graphs have girth six, one of the excluded girths above. The fixed-girth result here gives no obstruction in that case.
+
 On p. 2 they also ask about the smallest **positive** excess for girths six, eight and twelve. We prove growth at eight and twelve. The method isolates the part of the adjacency spectrum on which the matrix of missing endpoints is nonzero. An integer determinant and a trace estimate give incompatible bounds on its mass near zero. Girth six remains open here.
 
 The same proof works for the defect below the bipartite Moore bound at diameter at most $`h`$ and maximum degree at most $`d`$. In both settings, for $`h=4,5,6`$ a positive gap is at least $`\tfrac14(\log(d-1))^{1/8}`$ for all sufficiently large $`d`$. When $`h=5`$ we also exclude zero. When $`h\ge7`$ the gap is at least a positive power of $`d`$.
