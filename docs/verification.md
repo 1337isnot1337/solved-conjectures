@@ -306,6 +306,8 @@ The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/mai
 
 The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hadamard-gap-lower-growth/PROOF.md) covers every Hadamard gap series with unbounded coefficients and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hadamard-gap-lower-growth/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
 
+The Lean module [`HadamardGapLowerGrowth.lean`](../lean/Conjectures/HadamardGapLowerGrowth.lean) proves that the lower limit is zero for almost every angle when the largest term tends to infinity. It also verifies the two lemmas and an example in which the ratio tends to infinity along the positive real axis. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/hadamard-gap-lower-growth/FORMALIZATION.md).
+
 ## The last case of the Ulam–Zahorski interpolation problem
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ulam-zahorski-d1-d2/PROOF.md) is written and uses no computation, so there is no checker. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ulam-zahorski-d1-d2/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
@@ -6074,9 +6076,9 @@ The Lean module [`SubmaximalMinorsGin.lean`](../lean/Conjectures/SubmaximalMinor
 
 The Lean module [`ErdosTuranConjugacyClassOrders.lean`](../lean/Conjectures/ErdosTuranConjugacyClassOrders.lean) proves the limit law, Theorems A and B with their rates and the prime number theorem with the remainder that they use. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-turan-conjugacy-class-orders/FORMALIZATION.md).
 
-## The Gnuschke–Pommerenke question on the lower radial growth of Hadamard gap series
+## Bukh–Nivasch on the depth of flats in the stretched grid
 
-The Lean module [`HadamardGapLowerGrowth.lean`](../lean/Conjectures/HadamardGapLowerGrowth.lean) proves the theorem for every Hadamard gap series whose largest term tends to infinity, both lemmas and the example with an exceptional radius. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/hadamard-gap-lower-growth/FORMALIZATION.md).
+The Lean module [`StretchedGridFlats.lean`](../lean/Conjectures/StretchedGridFlats.lean) proves both upper bounds on the depth of flats, the gluing lemma and the proposition on families of affine functions. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/stretched-grid-flats/FORMALIZATION.md).
 
 ## The separable derangement limit
 

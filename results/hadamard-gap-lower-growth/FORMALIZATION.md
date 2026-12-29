@@ -1,6 +1,8 @@
 # Lean formalization
 
-The theorem of the [written proof](PROOF.md) is formalized without assumptions beyond its hypotheses, and so are its two lemmas, the statement (8) and the mathematical statements in its remarks. The answer to the question of Gnuschke and Pommerenke is `HadamardGapLowerGrowth.exceptional_set_null`. The main file is [HadamardGapLowerGrowth.lean](../../lean/Conjectures/HadamardGapLowerGrowth.lean). No published theorem is assumed.
+[Farzan Ahmed Hossain](https://github.com/1337isnot1337/solved-conjectures/pull/3852) contributed the Lean formalization with Claude Opus 5.6. Claude found and wrote the proof for Cinna Davis’s project.
+
+The theorem of the [written proof](PROOF.md) is formalized without assumptions beyond its hypotheses, and so are its two lemmas, statement (8) and the results in the remarks listed below. The answer to the question of Gnuschke and Pommerenke is `HadamardGapLowerGrowth.exceptional_set_null`. The main file is [HadamardGapLowerGrowth.lean](../../lean/Conjectures/HadamardGapLowerGrowth.lean). No published theorem is assumed.
 
 ## Statements
 
@@ -30,7 +32,7 @@ theorem exceptional_set_null (hq : 1 < q) (hf : IsGapSeries q n a f)
 * `ae_frequently_lt` is the same theorem without lower limits: for almost every $`\theta`$ and every $`\varepsilon\gt0`$ there are $`r\lt1`$ arbitrarily close to 1 with $`|f(re^{i\theta})|\lt\varepsilon m_0(r)`$.
 * `exceptional_set_null` says that the set of Problem 5.67, on which the lower limit is positive, has measure 0.
 
-**The remarks.** The first, second and fifth statement below assume $`q\gt1`$ and $`m_0(r)\to\infty`$.
+**The remarks.** The first, second and fifth statements below assume $`q\gt1`$ and $`m_0(r)\to\infty`$.
 
 * `liminf_eq_zero_const_add`: the theorem holds for $`w+f(z)`$ with any constant term $`w`$. The largest term is then $`\max(|w|,m_0(r))`$.
 * `exists_maxTerm`: for $`0\lt r\lt1`$ the maximum in $`m_0(r)`$ is attained.

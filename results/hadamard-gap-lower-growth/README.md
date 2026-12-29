@@ -23,4 +23,6 @@ Seen from a typical radius, the values $`f(re^{i\theta})/m_0(r)`$ behave like a 
 
 ## Verification
 
-The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hadamard-gap-lower-growth/PROOF.md) is complete and uses no computation. **Lean status:** full. The theorem, both lemmas and the remarks are [formalized in Lean](FORMALIZATION.md) without assumptions. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hadamard-gap-lower-growth/REVIEW.md) describes the independent readings and the search for earlier answers. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3322).
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hadamard-gap-lower-growth/PROOF.md) is complete and uses no computation.
+
+**Lean status:** full. The [Lean proof](FORMALIZATION.md) covers the theorem, both lemmas and the exceptional direction in the example. It also proves that unbounded coefficients are equivalent to divergence of the largest term as the radius tends to one. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hadamard-gap-lower-growth/REVIEW.md) describes the independent readings and the search for earlier answers. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3322).

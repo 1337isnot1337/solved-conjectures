@@ -4,6 +4,10 @@
 
 New Lean modules prove [the answer to the question of Gnuschke and Pommerenke](results/hadamard-gap-lower-growth/FORMALIZATION.md). For a Hadamard gap series whose largest term tends to infinity, the lower limit of the modulus divided by the largest term is zero on almost every radius.
 
+## 29 December 2026 — Lean proof on the depth of flats in the stretched grid
+
+New Lean modules prove [the conjecture of Bukh and Nivasch on the stretched grid](results/stretched-grid-flats/FORMALIZATION.md) in every dimension and for flats of every dimension. They also prove that the constant in the centerflat conjecture cannot be larger than conjectured.
+
 ## 29 December 2026 — Partial Lean proof on self-normal numbers from the Cantor set
 
 New Lean modules derive [the answer to Bugeaud’s Problem 10.60](results/bugeaud-cantor-self-normal/FORMALIZATION.md) and both general theorems from Shmerkin’s convolution theorem. That published theorem is an explicit hypothesis, and every other step is proved.
