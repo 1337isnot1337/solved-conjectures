@@ -26,4 +26,6 @@ If all groups $`P`$ are simple, then $`M`$ is topologically simple. Two such tow
 
 ## Verification
 
-This is a written proof, with no Lean formalization or external refereeing. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/just-infinite-commensurator-types/AUDIT.md) records the independent internal readings and the search for earlier work.
+This is a written proof without external refereeing.
+
+**Lean status:** full. Both theorems and all four lemmas are [formalized in Lean](FORMALIZATION.md) without assumptions. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/just-infinite-commensurator-types/AUDIT.md) records the independent internal readings and the search for earlier work.

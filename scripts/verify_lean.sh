@@ -11958,6 +11958,18 @@ modules=(
   Conjectures.CantorMahlerKoksma.StageLow
   Conjectures.CantorMahlerKoksma.StageTwo
   Conjectures.CantorMahlerKoksma
+  Conjectures.JustInfiniteCommensuratorTypes.Basic
+  Conjectures.JustInfiniteCommensuratorTypes.Factors
+  Conjectures.JustInfiniteCommensuratorTypes.LemmaFour
+  Conjectures.JustInfiniteCommensuratorTypes.LemmaOne
+  Conjectures.JustInfiniteCommensuratorTypes.Linear
+  Conjectures.JustInfiniteCommensuratorTypes.TheoremOne
+  Conjectures.JustInfiniteCommensuratorTypes.TheoremTwo
+  Conjectures.JustInfiniteCommensuratorTypes.Tower
+  Conjectures.JustInfiniteCommensuratorTypes.TowerOne
+  Conjectures.JustInfiniteCommensuratorTypes.TowerTwo
+  Conjectures.JustInfiniteCommensuratorTypes.Wreath
+  Conjectures.JustInfiniteCommensuratorTypes
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

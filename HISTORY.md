@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Lean proof on commensurators of just infinite groups
+
+New Lean modules prove [the answers to Questions 4, 5 and 6 of Barnea, Ershov and Weigel](results/just-infinite-commensurator-types/FORMALIZATION.md). A hereditarily just infinite profinite group can have mysterious type. One of simple type need not be of Lie type and can have two topologically simple envelopes.
+
 ## 29 December 2026 — Lean proof on unequal approximation exponents in the Cantor set
 
 New Lean modules prove [the answer to Bugeaud’s Problem 10.38 on the middle-third Cantor set](results/cantor-mahler-koksma/FORMALIZATION.md). They cover the theorem with prescribed exponents in finitely many degrees and the theorem for all degrees at once, with the stated dimensions.
