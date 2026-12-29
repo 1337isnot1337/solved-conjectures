@@ -22,6 +22,8 @@ The [verification run](https://github.com/1337isnot1337/solved-conjectures/issue
 
 ## Earlier bounds
 
+**Earlier bipartite result.** [Ke Wang, Theorem 1.3](https://zenodo.org/records/22083624/files/Wiki239_submit_v1.pdf#page=2) gives $`R(G)\le k`$ for a bipartite graph with parts $A,B$ when $`k\ge3`$, $`|A|\le2k`$ and $`\binom{|B|}{2}<2^{k-1}`$. This can give a stronger estimate in its range. The half-order theorem above applies without the bipartite hypothesis.
+
 **The sharp bound holds for all three-colorable graphs.** For $`n\ge4`$ each such graph has a representing word with exactly $`\lfloor n/2\rfloor`$ copies per letter. The [proof](slots.md) uses three matchings to schedule delays and advances of letters in the color classes. The crown graphs with a universal vertex show sharpness at every odd order from five onwards.
 
 **Two further sharp bounds.** For $`n\ge4`$, the same half-order bound holds for every [triangle-free word-representable graph](covers.md) and for every word-representable graph with [independent-set surplus at most two](forest.md). The former includes all cover graphs of finite posets. The latter includes every graph in the problem with a matching missing at most two vertices.
