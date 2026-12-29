@@ -5929,6 +5929,10 @@ The Lean module [`AbelianMinimumCovers.lean`](../lean/Conjectures/AbelianMinimum
 
 The Lean module [`SubmaximalMinorsGin.lean`](../lean/Conjectures/SubmaximalMinorsGin.lean) proves the answer to Question 2, the explicit generic initial ideal and the strong Lefschetz property for submaximal minors. The list for all other sizes assumes Yu’s published results. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/submaximal-minors-gin/FORMALIZATION.md).
 
+## Hou–Wang’s expanded trees with shared minimum-degree neighbors
+
+The Lean module [`HouWangSharedNeighbors.lean`](../lean/Conjectures/HouWangSharedNeighbors.lean) proves the exact Turán number and the list of all extremal families for large orders, including the tie between the two core constructions. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/hou-wang-shared-neighbors/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

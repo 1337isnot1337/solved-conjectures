@@ -11399,6 +11399,33 @@ modules=(
   Conjectures.ConstantWeightStrongWom.PolyTime
   Conjectures.ConstantWeightStrongWom.Rate
   Conjectures.ConstantWeightStrongWom
+  Conjectures.HouWangSharedNeighbors.Arith
+  Conjectures.HouWangSharedNeighbors.Balance
+  Conjectures.HouWangSharedNeighbors.Cases
+  Conjectures.HouWangSharedNeighbors.Constructions
+  Conjectures.HouWangSharedNeighbors.Copies
+  Conjectures.HouWangSharedNeighbors.Cores
+  Conjectures.HouWangSharedNeighbors.CountingLemma
+  Conjectures.HouWangSharedNeighbors.Defs
+  Conjectures.HouWangSharedNeighbors.Embed
+  Conjectures.HouWangSharedNeighbors.Final
+  Conjectures.HouWangSharedNeighbors.GraphBound
+  Conjectures.HouWangSharedNeighbors.InnerGraph
+  Conjectures.HouWangSharedNeighbors.Losses
+  Conjectures.HouWangSharedNeighbors.Lower
+  Conjectures.HouWangSharedNeighbors.Offsite
+  Conjectures.HouWangSharedNeighbors.PairCount
+  Conjectures.HouWangSharedNeighbors.Patterns
+  Conjectures.HouWangSharedNeighbors.Rich
+  Conjectures.HouWangSharedNeighbors.Sizes
+  Conjectures.HouWangSharedNeighbors.Sparse
+  Conjectures.HouWangSharedNeighbors.Stability
+  Conjectures.HouWangSharedNeighbors.Stars
+  Conjectures.HouWangSharedNeighbors.Triangles
+  Conjectures.HouWangSharedNeighbors.TwoStars
+  Conjectures.HouWangSharedNeighbors.Uniqueness
+  Conjectures.HouWangSharedNeighbors.Upper
+  Conjectures.HouWangSharedNeighbors
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

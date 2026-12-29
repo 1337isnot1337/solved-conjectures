@@ -19681,7 +19681,14 @@ run_cmd do
     `ConstantWeightStrongWom.coolingWeight_min,
     `ConstantWeightStrongWom.card_cooling_message_le,
     `ConstantWeightStrongWom.cooling_rate_tendsto,
-    `ConstantWeightStrongWom.cooling_rate_optimal]
+    `ConstantWeightStrongWom.cooling_rate_optimal,
+    `HouWangSharedNeighbors.extremizers,
+    `HouWangSharedNeighbors.turan_number,
+    `HouWangSharedNeighbors.classification,
+    `HouWangSharedNeighbors.parameter_bound,
+    `HouWangSharedNeighbors.excluded_pairs,
+    `HouWangSharedNeighbors.counting_lemma,
+    `HouWangSharedNeighbors.stability]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
