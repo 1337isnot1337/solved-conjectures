@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Partial Lean proof on missing-digit measures in independent bases
+
+New Lean modules prove [several components of the argument on independent bases](results/chow-yu-independent-bases/FORMALIZATION.md), among them the product bound for the Fourier transform and the second moment of orbit sums. The three main results have no Lean proof.
+
 ## 29 December 2026 — Lean proof on the rate of equidistribution for self-similar measures
 
 New Lean modules prove [a discrepancy rate for self-similar measures without atoms](results/effective-self-similar-normality/FORMALIZATION.md) in every integer base for which some contraction ratio has irrational logarithm. This answers Problem 4.1 of Algom. The joint and power-saving versions are included.

@@ -6053,6 +6053,10 @@ The Lean module [`ErdosTuranConjugacyClassOrders.lean`](../lean/Conjectures/Erdo
 
 The Lean module [`EffectiveSelfSimilarNormality.lean`](../lean/Conjectures/EffectiveSelfSimilarNormality.lean) proves the discrepancy rate, its joint and power-saving versions, the bounds for continuous functions and functions of bounded variation, and the absence of a rate common to all continuous functions. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/effective-self-similar-normality/FORMALIZATION.md).
 
+## Chow and Yu on missing-digit measures in independent bases
+
+The Lean module [`ChowYuIndependentBases.lean`](../lean/Conjectures/ChowYuIndependentBases.lean) proves components of the written argument: the Fourier product bound, the step that uses independence of the bases, the second moment of orbit sums and two abstract almost sure steps. The visit count, the Fourier sum and the central limit theorem are not proved. One auxiliary estimate takes Matveev’s theorem as an explicit hypothesis. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/chow-yu-independent-bases/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 624 ranked results:** ✅ 413 verified · 🟡🟢 92 partial · ⬜ 119 none
+**Lean proofs of the 624 ranked results:** ✅ 413 verified · 🟡🟢 93 partial · ⬜ 118 none
 ## Results
 
 The table counts results. A single entry can address several questions or strengthen an earlier answer. The symbols describe Lean coverage of the listed result. See [proof credits](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/prior-art-audit-20261214/lean-credit.md), [third catalogue review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/third-catalogue-review-20261228.md) and [priority corrections](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/priority-20261228.md).
@@ -36,7 +36,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **21.** [Biggs and Ito’s even-girth question and fixed-radius Moore bounds](results/moore-fixed-radius/) | ✅ | **46.** [Hindman–Strauss on images in dense sets and J-sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-density-j/README.md) | ✅ |
 | **22.** [Regular-simplex sphere covering conjecture](results/simplex-sphere-cover/) | 🟡 | **47.** [Erdős on lemniscate area and transfinite diameter](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-continuum-lemniscate-area/README.md) | ⬜ |
 | **23.** [Steinke–Zakynthinou agnostic threshold problem](results/steinke-zakynthinou-thresholds/) | ✅ | **48.** [Erdős’s weighted lemniscate maximum](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-lemniscate-integral-maximum/README.md) | 🟡 |
-| **24.** [Erdős–Révész on the longest wait for a new site](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-waiting-times/README.md) | ⬜ | **49.** [Chow and Yu on missing-digit measures in independent bases](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/chow-yu-independent-bases/README.md) | ⬜ |
+| **24.** [Erdős–Révész on the longest wait for a new site](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-waiting-times/README.md) | ⬜ | **49.** [Chow and Yu on missing-digit measures in independent bases](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/chow-yu-independent-bases/README.md) | 🟡 |
 | **25.** [Distel and coauthors on treewidth-two blowups of minor-closed classes](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/apex-forest-blowups/README.md) | ⬜ | **50.** [Dvoretzky–Erdős on convergence of random power series](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-random-series-convergence/README.md) | ✅ |
 
 <details>
