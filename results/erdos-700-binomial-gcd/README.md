@@ -2,7 +2,7 @@
 
 **Partial theorem for [Erdős #700(iii)](https://www.erdosproblems.com/700).** The pointwise problem remains open.
 
-**Lean status of part (iii) here:** none. The proof is written, with finite arithmetic checks and no independent mathematical review.
+**Lean status:** none for our part (iii) result. The proof is written, with finite arithmetic checks and no independent mathematical review.
 
 **Two equality questions.** Write $`f(n)`$ for the minimum below, $`P(n)`$ for the largest prime factor and $`Q(n)`$ for the largest prime power dividing $n$. [Yoshiharu Onishi’s preprint dated 20 November 2026](https://github.com/yoshiyoyoyo44/erdos700/blob/675bb7a082106356cf01c1623672a3cec49d19ca/paper/erdos-700.tex#L35-L55) gives criteria for both $`f(n)=n/P(n)`$ and $`f(n)=n/Q(n)`$. They differ already at $`n=12`$, where $`f(12)=3=12/Q(12)`$ while $`12/P(12)=4`$. See [Onishi’s Lean statement of both criteria](https://github.com/yoshiyoyoyo44/erdos700/blob/675bb7a082106356cf01c1623672a3cec49d19ca/Erdos700/AnswerSets.lean#L38-L45) and [the comparison with later papers](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-700-binomial-gcd/audit.md#equality-results).
 
