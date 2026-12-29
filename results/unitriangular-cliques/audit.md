@@ -36,6 +36,6 @@ Two other OpenAI Codex sessions read the entire [proof](https://github.com/1337i
 - Session 14 checked the counts, the flag restrictions on the off-diagonal maps, the centralizer dimension and the affine symplectic graph. The reader also checked the nullity increase in the column count, recovery of the three spaces of maps, the case of index two, the even-field construction and the odd-order obstruction.
 - Session 04 independently checked the boundary and interior centralizers, the first dimension $`n=5`$, the image and kernel recovered in each smaller-index case, the inverse series and the exponent of the error. The reader checked that a single polynomial is impossible with the stated deficiency input.
 
-Both readers used the earlier deficiency theorem as an input. Their checks concern the proof and source statements. The literature search and the matrix computations are separate. This is a written result without a Lean formalization.
+Both readers used the earlier deficiency theorem as an input. Their checks concern the proof and source statements. The literature search and the matrix computations are separate. They read the written proof and not the later [Lean formalization](FORMALIZATION.md), which is partial.
 
 The proof as displayed here has SHA-256 `9a35ae6387b93fcb467a466999437ee8b0a13964a03689b760e097ed1010c87b`. The only changes since review were the TeX spelling of fifteen named operators and the position of one array row break for GitHub rendering. Reversing these edits reproduces the reviewed file byte for byte.

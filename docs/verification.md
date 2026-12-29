@@ -784,7 +784,9 @@ The [plane check](https://github.com/1337isnot1337/solved-conjectures/blob/main/
 
 ## Barnea and coauthors on commensurators of free pro-p groups of different ranks
 
-Read the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/free-pro-p-commensurator-rank/PROOF.md). It uses no computation, so there is no program to run. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/free-pro-p-commensurator-rank/AUDIT.md) lists the results it takes from the literature and the independent readings.
+Read the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/free-pro-p-commensurator-rank/PROOF.md). The written proof uses no numerical computation. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/free-pro-p-commensurator-rank/AUDIT.md) lists the results it takes from the literature and the independent readings.
+
+The Lean module [`FreeProPCommensuratorRank.lean`](../lean/Conjectures/FreeProPCommensuratorRank.lean) proves the theorem and both corollaries for all primes and finite ranks at least two. The proof of Lemma 3 uses the Baire category theorem in place of the scale function. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/free-pro-p-commensurator-rank/FORMALIZATION.md).
 
 ## Barnea, Ershov and Weigel on commensurators of just infinite groups
 
@@ -6019,6 +6021,10 @@ The Lean module [`SubmaximalMinorsGin.lean`](../lean/Conjectures/SubmaximalMinor
 ## Erdős–Turán on orders of conjugacy classes
 
 The Lean module [`ErdosTuranConjugacyClassOrders.lean`](../lean/Conjectures/ErdosTuranConjugacyClassOrders.lean) proves the limit law, Theorems A and B with their rates and the prime number theorem with the remainder that they use. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-turan-conjugacy-class-orders/FORMALIZATION.md).
+
+## Anil Kumar–Prajapati on noncommuting sets in unitriangular groups
+
+The Lean module [`UnitriangularCliques.lean`](../lean/Conjectures/UnitriangularCliques.lean) proves the asymptotic formula, the exact count for the largest two nilpotency indices and the failure of a single polynomial, without hypotheses. The sharper inequality on odd orders is derived from the written deficiency theorem for partial ovoids, which is an explicit hypothesis. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/unitriangular-cliques/FORMALIZATION.md).
 
 ## Liu–Song–Yuan on triple expansions of edge-critical trees
 

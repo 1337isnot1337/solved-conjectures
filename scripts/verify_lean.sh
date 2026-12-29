@@ -11711,6 +11711,41 @@ modules=(
   Conjectures.WiredMinimalSpanningForestEnds.Lines
   Conjectures.WiredMinimalSpanningForestEnds.OneEnd
   Conjectures.WiredMinimalSpanningForestEnds
+  Conjectures.UnitriangularCliques.Asymptotic
+  Conjectures.UnitriangularCliques.Attach
+  Conjectures.UnitriangularCliques.Basic
+  Conjectures.UnitriangularCliques.Chain
+  Conjectures.UnitriangularCliques.Collinear
+  Conjectures.UnitriangularCliques.Component
+  Conjectures.UnitriangularCliques.Conic
+  Conjectures.UnitriangularCliques.Counting
+  Conjectures.UnitriangularCliques.Counts
+  Conjectures.UnitriangularCliques.Deficiency
+  Conjectures.UnitriangularCliques.Factor
+  Conjectures.UnitriangularCliques.Families
+  Conjectures.UnitriangularCliques.Group
+  Conjectures.UnitriangularCliques.Hyperbola
+  Conjectures.UnitriangularCliques.Inner
+  Conjectures.UnitriangularCliques.InnerBlocks
+  Conjectures.UnitriangularCliques.Lines
+  Conjectures.UnitriangularCliques.Long
+  Conjectures.UnitriangularCliques.OddBound
+  Conjectures.UnitriangularCliques.Ovoid
+  Conjectures.UnitriangularCliques.Pencil
+  Conjectures.UnitriangularCliques.Rays
+  Conjectures.UnitriangularCliques.Small
+  Conjectures.UnitriangularCliques.SmallCount
+  Conjectures.UnitriangularCliques.Squares
+  Conjectures.UnitriangularCliques.Tangents
+  Conjectures.UnitriangularCliques.Top
+  Conjectures.UnitriangularCliques
+  Conjectures.FreeProPCommensuratorRank.Commensurated
+  Conjectures.FreeProPCommensuratorRank.Facts
+  Conjectures.FreeProPCommensuratorRank.FreeFactor
+  Conjectures.FreeProPCommensuratorRank.Graph
+  Conjectures.FreeProPCommensuratorRank.Topology
+  Conjectures.FreeProPCommensuratorRank.Transport
+  Conjectures.FreeProPCommensuratorRank
   Conjectures.EdgeCriticalTreeTriples.Allowance
   Conjectures.EdgeCriticalTreeTriples.Bounded
   Conjectures.EdgeCriticalTreeTriples.Broom
