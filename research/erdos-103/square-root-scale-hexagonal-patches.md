@@ -1,5 +1,7 @@
 # Near-hexagonal patches up to the square-root diameter scale
 
+**Related work.** [Mingyu Jeong, Theorem 8](https://hexagonmath.org/pdf/2612.00324v1#page=22) counts sites with nearly hexagonal neighborhoods at fixed tolerances. The scale here concerns the size of a single patch with a consistent choice of lattice coordinates.
+
 Partial result for [Erdős #103](https://www.erdosproblems.com/103), [issue #1234](https://github.com/1337isnot1337/solved-conjectures/issues/1234). Erdős dot 1. This improves the [previous patch theorem](quantitative-hexagonal-interior-patches.md) from radius $`cD^{1/4}`$, placement error $`O(L^4/D)`$, to radius $`c\sqrt D`$, placement error $`O(L^2/D)`$. It remains approximate, with no exact contact conclusion.
 
 **Theorem.** For absolute constants $`c,C>0`$, in a sufficiently large exact minimum-diameter unit-separated $`n`$-site set $`X`$ of diameter $`D`$, for every integer $`1\le L\le c\sqrt D`$ at least $`n/2`$ sites $`x`$ have a unit triangular lattice pose through $`x`$ with an injective sitewise correspondence on its radius-$`L`$ disk. Every label is within $`CL^2/D`$ of its site and every actual site of $`B(x,L-1)`$ is included. The pose is allowed to depend on $`x,L,X`$. Neither finite multiplicity nor a strict diameter jump is assumed.

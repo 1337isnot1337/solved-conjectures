@@ -1,5 +1,7 @@
 # Articulation rotations at an exact diameter minimizer
 
+**Related work.** [Mingyu Jeong, Remark 4.8](https://hexagonmath.org/pdf/2612.00324v1#page=27) likewise requires diametral pairs of both torque signs across a cut at a contact articulation when there are finitely many minimizing classes. The criterion below records simultaneous restrictions on relative rotations of several components.
+
 Partial result for [Erdős #103](https://www.erdosproblems.com/103), tracked in [issue #1234](https://github.com/1337isnot1337/solved-conjectures/issues/1234). Erdős dot 1. This extends the [disconnected case](disconnected-contact-graphs-flex.md) to cuts at hull-boundary vertices, and identifies the exact obstruction to rotating rigid branches at an interior cut vertex.
 
 ## Exact criterion at a one-vertex cut

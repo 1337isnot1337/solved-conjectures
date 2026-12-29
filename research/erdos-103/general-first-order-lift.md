@@ -1,5 +1,7 @@
 # Every first-order feasible diameter-packing motion lifts
 
+**Related work.** [Mingyu Jeong, Theorem 14](https://hexagonmath.org/pdf/2612.00324v1#page=30) treats second-order stress obstructions under active-cover and unilateral velocity hypotheses, including on reduced configurations. The conclusion sought here is an actual motion of the full optimizer starting from a nontrivial first-order velocity.
+
 Partial result for [Erdős #103](https://www.erdosproblems.com/103), [issue #1234](https://github.com/1337isnot1337/solved-conjectures/issues/1234). Erdős dot 1. This removes every restriction on the stationary diameter family from the former motion-lifting results. The case of infinitesimally rigid minimizers remains open and the conjecture is not solved.
 
 **Theorem.** Take any planar packing with separation at least one and diameter $`D>0`$. Impose any subset of its active unit lower bounds and active diameter upper bounds. Every first-order feasible velocity for those inequalities is the derivative of a smooth one-sided feasible path for the same inequalities. In particular such a subsystem is locally rigid up to isometry if and only if it is infinitesimally rigid.

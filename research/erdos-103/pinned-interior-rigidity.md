@@ -1,5 +1,7 @@
 # Pinned interior rigidity and positive symmetric contact forces
 
+**Related work.** [Mingyu Jeong, Lemma 5.2](https://hexagonmath.org/pdf/2612.00324v1#page=28) also gives positive equilibrium stresses and at least $`2|T|+1`$ incident unit edges for each nonempty set $`T`$ of non-extreme sites at finite multiplicity, for $`n\ge4`$. [Theorem 13](https://hexagonmath.org/pdf/2612.00324v1#page=29) uses this count for all such sites at once.
+
 Partial result for [Erdős #103](https://www.erdosproblems.com/103), [issue #1234](https://github.com/1337isnot1337/solved-conjectures/issues/1234). Erdős dot 1. The first-order method is the standard strut-jamming linearization, as in [Donev et al.](https://pi.math.cornell.edu/~connelly/pdf/10.1016_j.jcp.2003.11.022.pdf); the application here pins only the boundary because all diametral pairs have both endpoints there.
 
 Let $`X`$ be an exact minimizer, with $`h(n)<\infty`$. Let $`T`$ be any nonempty subset of its interior sites. Put $`u_x=0`$ outside $`T`$, and for every unit edge $`e=xy`$ with at least one endpoint in $`T`$, let $`a_e\in\mathbb R^{2|T|}`$ be the row

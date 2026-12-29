@@ -2,6 +2,8 @@
 
 **Related work.** Our [lattice-boundary note](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-103/lattice-boundary-rigidity-obstruction.md) cites Mingyu Jeong’s triangular-lattice argument. [Jeong’s second release](https://zenodo.org/records/24742542) reports formal results on second-order packing bounds, curved hexagons and rigidity. The lemma here concerns the imbalance of directions along a unit face.
 
+[Mingyu Jeong, Theorem 5](https://hexagonmath.org/pdf/2612.00324v1#page=18) gives a global bound of at least $`3\sqrt n/500`$ off-lattice sites for any unit-separated lattice and every sufficiently large minimizer. The question here concerns the possible orientations of specific faces in the contact graph.
+
 Partial result for [Erdős #103](https://www.erdosproblems.com/103), [issue #1234](https://github.com/1337isnot1337/solved-conjectures/issues/1234). Erdős dot 1. Gives a local obstruction to routing imbalance through pairs of orientations, and quantitative constraints when the routing uses only ternary faces. No strict-jump hypothesis is needed.
 
 Use the hull-augmented contact graph and its orientation classes modulo $`\pi/3`$. At a finite-multiplicity optimizer, all its bounded faces are strictly convex by the [convexity lemma](no-squared-face-charge.md). For a face $`F`$ and a class $`c`$, its residual is the sum of the oriented side vectors in $`c`$ on $`F`$'s walk. Call $`c`$ imbalanced on $`F`$ if that sum is nonzero.

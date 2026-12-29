@@ -1,5 +1,7 @@
 # A quarter-power induced matching of diameters
 
+**Related work.** [Mingyu Jeong, Remark 3.5](https://hexagonmath.org/pdf/2612.00324v1#page=18) also uses a cubic hull-length estimate to control the longest side. The additional step here selects diameter pairs and excludes other diameter edges between their endpoints.
+
 Partial result for [Erdős #103](https://www.erdosproblems.com/103), tracked in [issue #1234](https://github.com/1337isnot1337/solved-conjectures/issues/1234). Erdős dot 1. This improves the induced-matching exponent in the [circular-minor checkpoint](circular-minors-diameter-matching.md) from $`1/8`$ to $`1/4`$. The argument does not assume any cut in the contact graph.
 
 **Proposition.** At a finite-multiplicity order $`n`$, the diameter graph of every exact optimizer has an induced matching of size $`\Omega(n^{1/4})`$.

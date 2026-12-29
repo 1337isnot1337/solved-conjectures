@@ -1,5 +1,7 @@
 # Disconnected contact graphs give infinitely many exact diameter minimizers
 
+**Related work.** [Mingyu Jeong, Theorem 11](https://hexagonmath.org/pdf/2612.00324v1#page=26) has the same connectivity conclusion by contraposition. If one minimum-diameter packing has a disconnected contact graph, the order has infinitely many minimizing classes.
+
 Partial result for [Erdős #103](https://www.erdosproblems.com/103), [issue #1234](https://github.com/1337isnot1337/solved-conjectures/issues/1234). This removes the interlocked-components case left in the [cut-width note](locked-cut-width.md).
 
 **Proposition.** If an optimal unit-separated planar set has a disconnected unit-contact graph, its cardinality admits infinitely many incongruent optimal sets. In particular, at any order with finitely many minimizers, the contact graph of every minimizer is connected.

@@ -1,5 +1,7 @@
 # A minimum-diameter packing has a large unit-contact component
 
+**Related work.** [Mingyu Jeong, Theorem 11](https://hexagonmath.org/pdf/2612.00324v1#page=26) gives connectivity of the entire contact graph when the number of minimizing classes is finite. The enclosing-radius bound below applies even at orders with infinitely many classes.
+
 Partial result for [Erdős #103](https://www.erdosproblems.com/103), [tracking issue #1234](https://github.com/1337isnot1337/solved-conjectures/issues/1234). This covers arbitrary exact optimizers, not just rigid, lattice, or finite-order examples. It does not establish eventual nonuniqueness.
 
 **Proposition.** Let A be a planar unit-separated set of at least two points attaining the least diameter D for its cardinality. Its unit-contact graph joins two vertices precisely when they are at distance one. Some connected component has enclosing radius at least D/2, diameter at least sqrt(3) D/2, and at least 1+sqrt(3) D/2 vertices (with the last bound interpreted integrally).

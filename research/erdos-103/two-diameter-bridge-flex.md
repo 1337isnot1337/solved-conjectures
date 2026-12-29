@@ -1,5 +1,7 @@
 # A nonpendant unit bridge needs at least three cross diameters
 
+**Related work.** [Mingyu Jeong, Remark 4.8](https://hexagonmath.org/pdf/2612.00324v1#page=27) requires at least two diametral pairs across any contact bridge for $`n\ge3`$ at finite multiplicity. The result below requires at least three when both sides have size at least two.
+
 Partial result for [Erdős #103](https://www.erdosproblems.com/103), [issue #1234](https://github.com/1337isnot1337/solved-conjectures/issues/1234). Erdős dot 1.
 
 **Proposition.** Let $`X=S\sqcup T`$ be an exact minimum-diameter unit-separated planar packing, with $`|S|,|T|\ge2`$, and suppose exactly one unit edge $`xy`$ crosses the cut, where $`x\in S,y\in T`$. If at most two diametral pairs cross the cut, then this order has infinitely many incongruent exact minimizers.

@@ -1,5 +1,7 @@
 # A robust side-length band obstruction for crystalline interiors
 
+**Related work.** [Mingyu Jeong, Remark 3.5](https://hexagonmath.org/pdf/2612.00324v1#page=18) bounds the longest hull side. The estimate here measures the total deviation from one length and counts off-lattice sites after excluding the true hull vertices. That exclusion also matters in comparing [Theorem 5](https://hexagonmath.org/pdf/2612.00324v1#page=18), which counts all off-lattice sites.
+
 Partial result for [Erdős #103](https://www.erdosproblems.com/103), [issue #1234](https://github.com/1337isnot1337/solved-conjectures/issues/1234). Erdős dot 1. Unlike the [periodic-rim result](crystalline-interior-periodic-rims.md), this allows arbitrary switching of lengths, as long as the average absolute deviation from one length is sufficiently small.
 
 **Proposition.** There are absolute $`c_0,c_1>0`$ such that the following holds. For any sufficiently large exact minimum-diameter unit-separated set $`X`$ of diameter $`D`$, any pose $`\Lambda`$ of the unit triangular lattice, and any nominal side length $`1\le a\le c_0D^{1/6}`$, write $`m`$ for the number of true hull vertices, $`\ell_j`$ for the hull side lengths, and $`b`$ for the number of off-lattice points of $`X`$ other than true hull vertices. Then

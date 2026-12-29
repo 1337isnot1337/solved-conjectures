@@ -1,5 +1,7 @@
 # Quantitative hexagonal patches without assuming a lattice core
 
+**Related work.** [Mingyu Jeong, Theorem 8](https://hexagonmath.org/pdf/2612.00324v1#page=22) bounds the numbers of exceptional sites at fixed local tolerances $`1/10`$ and $`1/7`$ by $`475D`$ and $`190D`$, respectively. Here the correspondence with a triangular lattice is required to hold over a growing patch.
+
 Partial result for [Erdős #103](https://www.erdosproblems.com/103), [issue #1234](https://github.com/1337isnot1337/solved-conjectures/issues/1234). Erdős dot 1. This supplies a lattice-free starting point for crystallinity arguments. It is an approximation theorem about local patches, not an exact crystallization theorem or a multiplicity bound.
 
 **Proposition.** There are absolute constants $`c,C>0`$ with the following property. Let $`X`$ be a sufficiently large exact minimum-diameter unit-separated configuration, of diameter $`D`$. For each integer $`1\le L\le cD^{1/4}`$, at least $`n/2`$ sites $`x`$ have a unit triangular lattice pose $`\Lambda_x`$ through $`x`$ and a pointwise correspondence with error at most $`CL^4/D`$: every point of $`\Lambda_x\cap B(x,L)`$ corresponds to a distinct site of $`X`$, and every site of $`X\cap B(x,L-1)`$ is one of these corresponding sites. The pose can depend on both the center and the optimizer. In particular the error tends to zero on growing scales $`L=o(D^{1/4})`$. No strict diameter jump or finite-multiplicity hypothesis is used.

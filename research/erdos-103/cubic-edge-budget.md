@@ -1,5 +1,7 @@
 # A cubic hull-edge budget, and larger deep branches
 
+**Related work.** [Mingyu Jeong, Remark 3.5](https://hexagonmath.org/pdf/2612.00324v1#page=18) uses the cubic sum of hull lengths to bound each length by $`5D^{2/3}`$ unconditionally. With finite multiplicity the same remark gives the stronger bound $`2\sqrt{2D-1}`$ with strict inequality.
+
 Partial result for [Erdős #103](https://www.erdosproblems.com/103), tracked in [issue #1234](https://github.com/1337isnot1337/solved-conjectures/issues/1234). Erdős dot 1. This improves the deep-branch exponent in the [angular-width checkpoint](deep-pin-angular-width.md) from $`1/8`$ to $`1/4`$.
 
 ## A sum-of-cubes inequality for a polygon of fixed diameter

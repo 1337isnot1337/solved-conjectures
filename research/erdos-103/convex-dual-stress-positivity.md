@@ -1,5 +1,7 @@
 # A convex dual polygon proves positivity of every diameter equilibrium
 
+**Related work.** [Mingyu Jeong, Theorem 14](https://hexagonmath.org/pdf/2612.00324v1#page=30) constructs a blocking stress for a specified admissible velocity on the full optimizer or a reduced configuration satisfying the active-cover hypotheses. The positivity statement here concerns the quadratic form of a mixed stress on arbitrary velocities.
+
 Partial result for [Erdős #103](https://www.erdosproblems.com/103), [issue #1234](https://github.com/1337isnot1337/solved-conjectures/issues/1234). Erdős dot 1. This removes all cardinality, angular, matching, and short-split restrictions from the **stress positivity** step. It does not establish multiplicity of diameter minimizers.
 
 **Theorem.** For a planar unit-separated packing, take any nonnegative equilibrium of unit struts and diameter cables. Its scalar signed stress is PSD. For a nonzero equilibrium, the circular split weights of the boundary resistances distinguish two cases on its connected positive unit support.

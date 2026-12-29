@@ -1,5 +1,7 @@
 # A uniform lattice-boundary obstruction to finite multiplicity
 
+**Related work.** [Mingyu Jeong, Theorem 5](https://hexagonmath.org/pdf/2612.00324v1#page=18) quantifies the obstruction. For all sufficiently large $`n`$, every optimizer has at least $`3\sqrt n/500`$ points outside every isometric copy of every unit-separated lattice. This includes the triangular lattice and requires no assumption on multiplicity.
+
 Partial result for [Erdős #103](https://www.erdosproblems.com/103), [issue #1234](https://github.com/1337isnot1337/solved-conjectures/issues/1234). Erdős dot 1. This is a consequence at exact optimizing orders, not a statement that general optimal packings are lattice-shaped.
 
 **Theorem.** Fix $`A\ge0`$. At a finite-multiplicity order, let an exact optimizer have diameter $`D`$ and $`m`$ hull vertices. Suppose $`m-b`$ of these vertices lie in $`k`$ translates of one rank-two lattice $`\Lambda`$, whose shortest nonzero vector has length at least $`D^{-A}`$. Then for every $`\eta>0`$, uniformly in the lattice, the $`k`$ translates and the order,

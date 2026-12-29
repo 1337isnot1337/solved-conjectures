@@ -1,5 +1,7 @@
 # Hull size and active diameter constraints
 
+**Related work.** [Mingyu Jeong, Theorem 4](https://hexagonmath.org/pdf/2612.00324v1#page=17) gives the same $`\Omega(n^{1/4})`$ lower bound on the number of extreme points without a multiplicity hypothesis. The first argument below uses finite multiplicity to identify the boundary sites as diameter endpoints.
+
 Partial result for [Erdős #103](https://www.erdosproblems.com/103), [issue #1234](https://github.com/1337isnot1337/solved-conjectures/issues/1234). Erdős dot 1. None of the conclusions below gives a multiplicity lower bound at orders where all the stated necessary conditions hold.
 
 ## Every boundary point must be a diameter endpoint at a finite-multiplicity order
