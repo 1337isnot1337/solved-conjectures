@@ -2888,4 +2888,7 @@ import Conjectures.HadamardGapLowerGrowth
 import Conjectures.LiftingsRespectCoordinates
 import Conjectures.CantorMahlerKoksma
 import Conjectures.HegartyEssentialSubsets
+import Conjectures.Erdos450DivisorWindows
+import Conjectures.JustInfiniteCommensuratorTypes
+import Conjectures.ErdosBalogDistinctCircumradii
 import Conjectures.WeltonKhudairiTuiteTerminalSet

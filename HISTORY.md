@@ -1,12 +1,24 @@
 # History
 
-## 29 December 2026 — Partial Lean proof on Hegarty’s essential subsets
-
-New Lean modules prove [the combinatorial part of the argument on Hegarty’s conjecture](results/hegarty-essential-subsets/FORMALIZATION.md). They bound the number of essential subsets from both sides by the largest number of primes whose minimum diameters have a bounded sum, with a power saving in the error. The asymptotic formula has no Lean proof.
-
 ## 29 December 2026 — Lean proof on the terminal-set conjecture
 
 New Lean modules prove that [some connected graphs of diameter four have no terminal set](results/welton-khudairi-tuite-terminal-set/FORMALIZATION.md), which disproves a conjecture of Welton, Khudairi and Tuite. At every sufficiently large order there is a graph where every general-position set leaves a fixed positive fraction of the vertices unwitnessed.
+
+## 29 December 2026 — Partial Lean proof on distinct circumradii
+
+New Lean modules derive [the minimum number of distinct circumradii and all minimizers](results/erdos-balog-distinct-circumradii/FORMALIZATION.md) for large point sets from the subquadratic bound for unit circles in Erdős Problem 104. That bound is an explicit hypothesis, and every other step is proved.
+
+## 29 December 2026 — Lean proof on commensurators of just infinite groups
+
+New Lean modules prove [the answers to Questions 4, 5 and 6 of Barnea, Ershov and Weigel](results/just-infinite-commensurator-types/FORMALIZATION.md). A hereditarily just infinite profinite group can have mysterious type. One of simple type need not be of Lie type and can have two topologically simple envelopes.
+
+## 29 December 2026 — Partial Lean proof of the quantitative bounds for Erdős 450
+
+New Lean modules derive [both quantitative bounds for Erdős 450](results/erdos-450-divisor-windows/FORMALIZATION.md) from two published theorems of Ford on integers with a divisor in a short interval. These two theorems are explicit hypotheses, and every other step is proved.
+
+## 29 December 2026 — Partial Lean proof on Hegarty’s essential subsets
+
+New Lean modules prove [the combinatorial part of the argument on Hegarty’s conjecture](results/hegarty-essential-subsets/FORMALIZATION.md). They bound the number of essential subsets from both sides by the largest number of primes whose minimum diameters have a bounded sum, with a power saving in the error. The asymptotic formula has no Lean proof.
 
 ## 29 December 2026 — Lean proof on unequal approximation exponents in the Cantor set
 

@@ -26,4 +26,6 @@ If all groups $`P`$ are simple, then $`M`$ is topologically simple. Two such tow
 
 ## Verification
 
-This is a written proof, with no Lean formalization or external refereeing. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/just-infinite-commensurator-types/AUDIT.md) records the independent internal readings and the search for earlier work.
+This is a written proof without external refereeing.
+
+**Lean status:** full. The [Lean formalization](FORMALIZATION.md) proves both theorems and the four lemmas. For Question 5 it rules out a continuous embedding into any general linear group over a nonarchimedean local field. The deduction for algebraic groups is given in writing. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/just-infinite-commensurator-types/AUDIT.md) records the independent internal readings and the search for earlier work.

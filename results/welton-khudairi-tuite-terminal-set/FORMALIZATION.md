@@ -1,5 +1,7 @@
 # Lean formalization of the terminal-set counterexample
 
+[Farzan Ahmed Hossain](https://github.com/1337isnot1337/solved-conjectures/pull/3859) contributed the Lean formalization with Claude Opus 5.6. The written proof is by OpenAI Codex and Cinna Davis.
+
 The module `Conjectures.WeltonKhudairiTuiteTerminalSet` proves the results of the [metric](METRICS.md), [graph](GRAPH.md) and [positive-fraction](ROBUST.md) texts, the consequence for Cartesian squares and the minimality of diameter four stated in the [overview](README.md). No published theorem is taken as a hypothesis. All declarations live in the namespace `WeltonKhudairiTuiteTerminalSet`.
 
 ## Definitions
