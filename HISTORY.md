@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Lean proof on Hall–Tenenbaum’s mean minimum conjecture
+
+New Lean modules prove [the order of the mean smallest divisor count in a block of fixed length](results/hall-tenenbaum-minimum/FORMALIZATION.md), with the general theorem for shifted multiplicative functions and the sieve comparison with independent Poisson variables.
+
 ## 29 December 2026 — Lean proof on the order and the values of removal thresholds
 
 New Lean modules prove that [the chromatic threshold is at most the linear removal threshold, that the other five strict orders occur, and that the linear removal threshold takes infinitely many values for every chromatic number at least 4](results/fox-wigderson-removal-thresholds/FORMALIZATION.md).

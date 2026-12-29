@@ -25,6 +25,9 @@ applies to intervals starting at $x$ of length between $`x^\delta`$ and
 $x$ for every fixed $`0\lt\delta\le1`$.
 
 **Verification.** Self-reviewed written argument. No independent
-mathematical review, external refereeing or Lean verification.
+mathematical review or external refereeing.
+
+**Lean status:** full. The conjecture, the general theorem for shifted multiplicative functions and the comparison theorem are [formalized in Lean](FORMALIZATION.md). The Lean proofs include the Mertens estimates, sieve bounds and Stirling estimates they use.
+
 [Source match and audit](REVIEW.md) · [Finite checks](check.py) ·
 [Research thread](https://github.com/1337isnot1337/solved-conjectures/issues/1629).
