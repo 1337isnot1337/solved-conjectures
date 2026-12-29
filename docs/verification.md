@@ -5888,6 +5888,10 @@ The Lean module [`DurenTauberianCoefficients.lean`](../lean/Conjectures/DurenTau
 
 The Lean module [`NonPeakPointsFinitePaths.lean`](../lean/Conjectures/NonPeakPointsFinitePaths.lean) proves both theorems for every compact plane set, with the cited facts on peak points and Gleason parts. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/non-peak-points-finite-paths/FORMALIZATION.md).
 
+## Rosen’s greedy pair count (Erdős 954)
+
+The Lean module [`Erdos954RosenSequence.lean`](../lean/Conjectures/Erdos954RosenSequence.lean) proves the bound with the factor 5/4 for every n and the limiting factor 1.247. The finite checks run in the Lean kernel. The fourth-root estimate stays open. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-954-rosen-sequence/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

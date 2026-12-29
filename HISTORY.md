@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Lean proof of the bounds for Rosen’s greedy pair count
+
+New Lean modules prove [the bound with the factor 5/4](results/erdos-954-rosen-sequence/FORMALIZATION.md) for the pair count of Rosen’s sequence (Erdős problem 954) and the limiting factor 1.247. The question of Erdős stays open.
+
 ## 28 December 2026 — Lean proof on discriminants and capacity
 
 New Lean modules prove [both bounds for the discriminants of compact plane sets](results/discriminants-and-capacity/FORMALIZATION.md). They answer both questions in Problem 7.1 of Hayman and Lingham with the exponents in Pommerenke’s paper.

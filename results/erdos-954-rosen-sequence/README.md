@@ -25,7 +25,9 @@ This improves the uniform factor $`\sqrt 2`$ of [Javi Lopez](https://github.com/
 
 ## Proof and checks
 
-OpenAI Codex developed the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-954-rosen-sequence/PROOF.md). Two other Codex sessions independently checked its overlapping sections, including a static review of the [Python verifier](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-954-rosen-sequence/src/check_rosen_rows.py). The proof uses two finite checks through 16,000,000. Both passed with integer arithmetic. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-954-rosen-sequence/AUDIT.md) records the argument each reader checked, the source versions and how to repeat the run. There is no Lean formalization.
+OpenAI Codex developed the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-954-rosen-sequence/PROOF.md). Two other Codex sessions independently checked its overlapping sections, including a static review of the [Python verifier](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-954-rosen-sequence/src/check_rosen_rows.py). The proof uses two finite checks through 16,000,000. Both passed with integer arithmetic. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-954-rosen-sequence/AUDIT.md) records the argument each reader checked, the source versions and how to repeat the run. 
+
+**Lean status:** full. The bound $`n\le R(n)\le\frac54n`$ and the limiting factor 1.247 are [formalized in Lean](FORMALIZATION.md), with the finite checks up to 1,000,000 that the Lean proof needs. The fourth-root estimate stays open.
 
 [Research history and open question](https://github.com/1337isnot1337/solved-conjectures/issues/1152)
 
