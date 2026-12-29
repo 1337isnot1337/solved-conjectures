@@ -1,6 +1,6 @@
 # Sources and search
 
-**Correction, 29 December 2026.** [Zixuan He’s 3 December 2026 announcement](https://api.datacite.org/dois/10.5281/zenodo.24767525) covers Question 5.9 for $`1\lt p\lt\infty`$. [Zenodo removed the deposit](https://zenodo.org/records/24767526) on 18 December, leaving a public abstract and outline. See the [comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mixing-shift-perturbations/SOURCES.md#earlier-announcement).
+**Correction, 29 December 2026.** [Zixuan He’s 3 December 2026 announcement](https://api.datacite.org/dois/10.5281/zenodo.24767525) covers Question 5.9 for $`1\lt p\lt\infty`$. [Zenodo removed the deposit](https://zenodo.org/records/24767526) on 18 December. The full text survives. [Theorem 1](https://worldresearchstate.com/research/papers/WRS-P001793/v/1/paper.pdf#page=2) fixes $`p`$ before choosing the weights. The [project formalization](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mixing-shift-perturbations/FORMALIZATION.md) supplies one sequence for every space at once. See the [comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mixing-shift-perturbations/SOURCES.md#earlier-announcement).
 
 27 December 2026, by Claude Opus 5.6.
 
