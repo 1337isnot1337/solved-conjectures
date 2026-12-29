@@ -12,11 +12,14 @@ The [third catalogue review](https://github.com/1337isnot1337/solved-conjectures
 
 **[Epoch AI](https://github.com/epoch-research/LeanOpenProblems-results) and [Plasma AI](https://github.com/plasma-ai/erdos).** Read the passing declarations and any lemmas supplying witnesses. Check research notes as well as claim summaries. Compare GitHub branch activity with the files at each revision. A force push can hide an earlier public proof. See the [examples for Erdős 66, 104 and 158](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/priority-20261228.md).
 
+**[World Research State](https://worldresearchstate.com/) and its [public paper archive](https://github.com/eli3360593302-hue/published-preprints).** A DataCite abstract may remain available after the original deposit disappears. Search the archive by exact title, author and problem number. Compare the statement in the earlier version. For Beringer’s Conjecture B, [the registration](https://api.datacite.org/dois/10.5281/zenodo.25124625) dates the announcement to 12 December. A [public copy](https://github.com/eli3360593302-hue/published-preprints/blob/f52fecd9c37f67ba04f18824591652e4db908d3c/papers/n1212-p03-36473/v1.0/Strong%20kernel-perfectness%20of%20all%20private%20subdivisions%20does%20not%20imply%20Boolean%20safety.pdf) establishes that the [same counterexample](https://worldresearchstate.com/research/papers/WRS-P007867/v/1/paper.pdf#page=3) was available by 18 December, before the project's 27 December proof. A title match alone cannot establish that two PDFs are identical.
+
 **Zenodo, figshare and ResearchGate, through DataCite.** This is where most misses were found.
 
 - Search with `https://api.datacite.org/dois?query=<terms>&page%5Bsize%5D=50`. Use the conjecture authors' surnames and the object's name, and also quoted phrases. The Zenodo API may refuse automated requests, but DataCite answers.
 - For numbered problems also search by the bare number and check authors’ lists of deposits. A generic title can hide a full paper. Compare the [file dates](https://zenodo.org/api/records/24988604/files) and [metadata revisions](https://api.datacite.org/dois/10.5281/zenodo.24988604/activities) against the actual theorems. The [Erdős 611 deposit](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/second-catalogue-review-20261228.md#clique-transversals) originally had just the title “611”. Check access and embargo history when available. A creation timestamp alone does not establish the date of public access.
 - Date a record by `attributes.created`. Check `relatedIdentifiers` for later versions, and confirm that the dated version already contains the theorem.
+- For a Zenodo concept DOI, identify the version that actually states the theorem. Record its own DOI, file name, checksum and release date. Check later revisions for changed hypotheses, withdrawals and corrected proofs. If only an abstract survives, identify the claim it announces and leave the contents of the missing file unverified.
 - Earlier resolutions found here:
   - Kessler (Nuttall)
   - Koide on figshare (Ma–Tang)
@@ -128,7 +131,9 @@ These have produced partial overlaps or later duplicates, or hold many AI-assist
   - `10m-u/open-problems-catalog`.
   - `suvrit/count-ex-machina`.
   - Valency Hub deposits, DataCite prefix 10.83295.
-- **Other forums and preprint servers.** erdosproblemaday.com reports and aixiv.online preprints.
+- **[certXiv](https://certxiv.org/).** Compare the [native records](https://certxiv.org/api/v1/papers?scope=native&view=full&limit=100&offset=0) with the theorem declarations and hypotheses at the linked revisions. The first listing date may precede the version being read.
+- **[AI-Has-Taste](https://github.com/ArtificialZeng/AI-Has-Taste).** Search for the original paper identifier as well as the question number. Check the proposed statement, manuscript and audit side by side. See the [Brown comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/brown-mol/ALGEBRA_PRIOR_AUDIT.md).
+- **Other forums and preprint servers.** Check [Erdős Problem a Day](https://erdosproblemaday.com/) and the [aiXiv corpus](https://aixiv.online/api/v1/corpus.jsonl). Follow the links to the actual manuscripts and compare their versions.
 - **The source itself.** Check later arXiv versions of the source paper, its journal version, and the conjecture authors' later papers. Also check OEIS entry histories for OEIS conjectures and the Kourovka notebook marks for group-theory problems.
 - **Named conjectures.** Check the "problems solved since 2015" section of Wikipedia's list of unsolved problems.
 - **Social media.** The Graffiti.pc 318 proof was first posted on X.
