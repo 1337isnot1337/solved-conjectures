@@ -6086,6 +6086,10 @@ The Lean module [`ErdosTuranConjugacyClassOrders.lean`](../lean/Conjectures/Erdo
 
 The Lean module [`StretchedGridFlats.lean`](../lean/Conjectures/StretchedGridFlats.lean) proves both upper bounds on the depth of flats, the gluing lemma and the proposition on families of affine functions. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/stretched-grid-flats/FORMALIZATION.md).
 
+## Quantitative bounds for Erdős 450
+
+The Lean module [`Erdos450DivisorWindows.lean`](../lean/Conjectures/Erdos450DivisorWindows.lean) derives the order of the density in translated windows and the order of the logarithmic threshold from two published estimates of Ford. The two estimates are explicit hypotheses. The sieve, the local bound, the decomposition and the inversion are proved. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-450-divisor-windows/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

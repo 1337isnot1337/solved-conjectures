@@ -11970,6 +11970,21 @@ modules=(
   Conjectures.HegartyEssentialSubsets.Upper
   Conjectures.HegartyEssentialSubsets.Witness
   Conjectures.HegartyEssentialSubsets
+  Conjectures.Erdos450DivisorWindows.Decompose
+  Conjectures.Erdos450DivisorWindows.Defs
+  Conjectures.Erdos450DivisorWindows.Density
+  Conjectures.Erdos450DivisorWindows.DivisorLogSum
+  Conjectures.Erdos450DivisorWindows.LocalBound
+  Conjectures.Erdos450DivisorWindows.LogMeasure
+  Conjectures.Erdos450DivisorWindows.Lower
+  Conjectures.Erdos450DivisorWindows.PrimeSums
+  Conjectures.Erdos450DivisorWindows.Scale
+  Conjectures.Erdos450DivisorWindows.Sieve
+  Conjectures.Erdos450DivisorWindows.SmoothPart
+  Conjectures.Erdos450DivisorWindows.Threshold
+  Conjectures.Erdos450DivisorWindows.Upper
+  Conjectures.Erdos450DivisorWindows.UpperCases
+  Conjectures.Erdos450DivisorWindows
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

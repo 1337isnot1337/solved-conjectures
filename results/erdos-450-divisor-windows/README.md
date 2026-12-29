@@ -1,6 +1,6 @@
 # How dense can a translated divisor window be?
 
-**Erdős 450 · Quantitative partial result · Written proof**
+**Erdős 450 · Quantitative partial result · Written proof and conditional Lean proof**
 
 OpenAI Codex and Cinna Davis, 24 November 2026
 
@@ -55,8 +55,9 @@ Colin Snyder had already proved linear order in $`n`$ for fixed tolerance. His r
 - Henriksson, Theorems 1 and 2, <https://github.com/adkn-ox/erdos-number-theory-preprints/blob/47a81628bd5b3e09309c3fa13199d28c908edf21/erdos-450/Erdos-450-divisor-windows.pdf#page=1>
 - mrigankswork, Theorem B on T3, <https://github.com/mrigankswork/erdos-450-divisor-windows/blob/9417bb6149711d6f189ef5883a974e6443716334/paper/erdos-450.pdf#page=14>
 
-A second project agent reviewed the written analytical argument. No Lean verification of these two estimates is claimed.
-**Lean status:** none. The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-450-divisor-windows) is a statement with a proof placeholder. The result has a written proof only.
+A second project agent reviewed the written analytical argument.
+
+**Lean status:** partial. The [Lean formalization](FORMALIZATION.md) proves both estimates from two published theorems of Ford, which are explicit hypotheses. Its main theorem has the statement of the [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-450-divisor-windows) with these two hypotheses added.
 
 <details>
 <summary>Citation</summary>
