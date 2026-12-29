@@ -2878,4 +2878,7 @@ import Conjectures.EdgeCriticalTreeTriples
 import Conjectures.UpeHigherMixing
 import Conjectures.HindmanStraussLargeness
 import Conjectures.EffectiveSelfSimilarNormality
+import Conjectures.ZakGraphPacking
+import Conjectures.QuadraticApnMaskBound
+import Conjectures.CameronBiplaneExtremal
 import Conjectures.ChowYuIndependentBases

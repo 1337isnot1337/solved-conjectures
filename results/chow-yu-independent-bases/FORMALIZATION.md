@@ -1,5 +1,7 @@
 # Lean formalization of the Chow–Yu independent-bases results
 
+[Farzan Ahmed Hossain](https://github.com/1337isnot1337/solved-conjectures/pull/3843) contributed the Lean formalization with Claude Opus 5.6. The written proof is by OpenAI Codex and Cinna Davis.
+
 This is a **partial** formalization. The module `ChowYuIndependentBases` proves several components of the written argument. It does not prove the three main results of [PROOF.md](PROOF.md): the moving-target visit theorem, the Fourier sum over $`k`$, and the central limit theorem with almost sure orbit bounds. It also does not prove the digit-sum estimate (1) of [DIGITS.md](DIGITS.md).
 
 [Lean source](../../lean/Conjectures/ChowYuIndependentBases.lean) and [submodules](../../lean/Conjectures/ChowYuIndependentBases/).

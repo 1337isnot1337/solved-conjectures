@@ -34,4 +34,4 @@ The [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob
 
 OpenAI Codex developed the arguments and wrote the proof. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/chow-yu-independent-bases/REVIEW.md) lists the exact texts and scope of the independent AI readings. There is no external referee report.
 
-**Lean status:** partial. The [Lean formalization](FORMALIZATION.md) proves several components of the argument, among them the product bound for the Fourier transform and the second moment of orbit sums. The visit count, the Fourier sum and the central limit theorem have no Lean proof.
+**Lean status:** partial. The [Lean formalization](FORMALIZATION.md) proves several components of the argument, among them the product bound for the Fourier transform and the second moment of orbit sums. The digit-sum estimate, the visit count, the Fourier sum over the frequencies and the central limit theorem have no Lean proof. One auxiliary bound assumes the stated rational case of Matveev’s theorem.
