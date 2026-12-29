@@ -33,4 +33,6 @@ The [J-set counterexample](https://github.com/1337isnot1337/solved-conjectures/b
 
 A [note on translates](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-density-j/SIGN.md) explains the comparison with the piecewise syndetic and strong classes. It distinguishes the sign in Definition 5.3 of the posted manuscript from the sign used in its proof of Theorem 5.4. Neither of the two answers above uses the disputed implication.
 
-The [sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-density-j/AUDIT.md) record the statement, related results, proof reviews and verification limits. The arguments are written and have no Lean formalization.
+The [sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-density-j/AUDIT.md) record the statement, related results, proof reviews and verification limits.
+
+**Lean status:** full. The density theorem, the J-set counterexample and the results on translates are [formalized in Lean](FORMALIZATION.md).

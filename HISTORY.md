@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Lean proof on discriminants and capacity
+
+New Lean modules prove [both bounds for the discriminants of compact plane sets](results/discriminants-and-capacity/FORMALIZATION.md). They answer both questions in Problem 7.1 of Hayman and Lingham with the exponents in Pommerenke’s paper.
+
 ## 28 December 2026 — Lean proof on Pach’s selection constant
 
 New Lean modules prove [the order of growth of Pach’s selection constant](results/pach-selection-constant/FORMALIZATION.md), with a proof of the known upper bound.
@@ -11,6 +15,10 @@ New Lean modules prove [the answer to Bugeaud’s Problem 10.41](results/bugeaud
 ## 28 December 2026 — Lean proof on interleaving points on convex curves
 
 Farzan Ahmed Hossain and Claude Opus 5.6 formalized [the bound with the constant 13](results/interleaving-convex-curves/FORMALIZATION.md), the lower bound on the moment curve and the corollaries on weak nets and alternating Tverberg partitions. The linear bound was first proved by Infinilux, and the entry stays unranked.
+
+## 28 December 2026 — Lean proof on images in dense sets and J-sets
+
+New Lean modules prove [the answers to Question 5.7 of Hindman and Strauss](results/hindman-strauss-density-j/FORMALIZATION.md) for positive upper Banach density and for J-sets, and the note on translates. They include a proof of the density Hales–Jewett theorem.
 
 ## 28 December 2026 — Lean proof on paths that end at a non-peak point
 

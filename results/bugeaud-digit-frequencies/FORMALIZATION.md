@@ -1,6 +1,8 @@
 # Lean formalization of Theorem 1
 
-The Lean development proves all of Theorem 1 of the [written proof](PROOF.md), which answers Bugeaud's Problem 10.41. It uses no unproved hypotheses. Theorems 2 to 4 and Corollary 5, which concern a fixed constant of bad approximation, are not formalized.
+[Farzan Ahmed Hossain](https://github.com/1337isnot1337/solved-conjectures/pull/3795) contributed the Lean formalization with Claude Opus 5.6. The written proofs are by OpenAI Codex and Cinna Davis.
+
+The Lean development proves all of Theorem 1 of the [written proof](PROOF.md), which answers Bugeaud's Problem 10.41. It also proves convergence along the constants $`1/(n+1)`$. The sharp rate of convergence, Theorems 2 to 4 and Corollary 5 remain outside the formalization.
 
 ## Definitions
 
