@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Lean proof on unequal approximation exponents in the Cantor set
+
+New Lean modules prove [the answer to Bugeaud’s Problem 10.38 on the middle-third Cantor set](results/cantor-mahler-koksma/FORMALIZATION.md). They cover the theorem with prescribed exponents in finitely many degrees and the theorem for all degrees at once, with the stated dimensions.
+
 ## 29 December 2026 — Lean proof on liftings that respect coordinates
 
 New Lean modules prove that [every product of probability spaces has a lifting that respects coordinates](results/liftings-respect-coordinates/FORMALIZATION.md). This answers Problem 346Z(a) of Fremlin’s *Measure Theory*. The Lean proof does not use Maharam’s theorem.
