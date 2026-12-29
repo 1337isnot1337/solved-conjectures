@@ -50,9 +50,9 @@ Thus the 33 degrees are integers between 0 and 32 with sum $`3L`$. Sort them in 
 
 ```math
 \begin{aligned}
-\lceil 3Li/33\rceil &\le S_i\le\min(32i,3L),\\
-S_i &\le L+i(i-1),\\
-S_i+S_j &\le 3L+i(j-1)\qquad(1\le i\le j\le33).
+\lceil 3Li/33\rceil &\le S_i\le\min(32i,3L),
+\\ S_i &\le L+i(i-1),
+\\ S_i+S_j &\le 3L+i(j-1)\qquad(1\le i\le j\le33).
 \end{aligned}
 ```
 
