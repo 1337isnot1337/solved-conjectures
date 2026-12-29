@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Lean proof on blocks for generalized crowns
+
+New Lean modules prove [the lower bound and the exact ratio for Ramani's crown blocks](results/ramani-crown-blocks/FORMALIZATION.md), with the classification of optimal pairs and the exception of order eight. Ramani's transfer to the linear Turán number is proved as well.
+
 ## 29 December 2026 — Lean proof of Bukh's conjecture on graph eigenvalue multiplicity
 
 New Lean modules prove [the limiting multiplicity of every totally real algebraic integer](results/bukh-graph-multiplicity/FORMALIZATION.md), the error estimate and the results on the size of the second term. No published theorem is assumed.
