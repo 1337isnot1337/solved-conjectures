@@ -5,7 +5,11 @@ exact positive support of every gamma increment. The [Lean proof](MixedDifferenc
 starts from Zhang's recurrence. This establishes the coefficient assertion
 in [issue 190](https://github.com/1337isnot1337/solved-conjectures/issues/190).
 
-The full conjecture has reported counterexamples.
+[Zixuan He’s 3 December 2026 abstract](https://api.datacite.org/dois/10.5281/zenodo.24797604) already states nonnegativity and nonvanishing of the increment for all allowed pairs. He counts chains that use the last column and gives a singleton witness. The mixed-difference result here adds coefficientwise supermodularity and exact positive support. The [Zenodo deposit](https://zenodo.org/records/24797605) was removed on 18 December. We could check the surviving abstract only.
+
+## Counterexamples and their growth
+
+He reports nonreal zeros of $\Gamma_{1200,1200}$, which prevent interlacing at $(1200,1201)$, and of the increment $\Delta_{3000,3001}$ itself.
 [Conjecture Desk](https://github.com/jmadeiros/conjecture-desk/blob/c17da0f3eed4cd8f15eeb0c96c295840925b6f50/zhang-2.14-counterexample/finder/COUNTEREXAMPLE.md)
 gives an interlacing failure at (165,165).
 [Per Alexandersson](https://github.com/PerAlexandersson/RealRooted/issues/2970#issuecomment-8013047944)

@@ -1,5 +1,7 @@
 # Eventual bulk log-concavity of all four q-Stirling families
 
+**Related work.** [Zixuan He’s 3 December 2026 abstract](https://api.datacite.org/dois/10.5281/zenodo.24801898) reports a strictly concave limiting logarithmic profile in the proportional regime and a relative asymptotic for interior coefficients. Strict concavity of a limit by itself does not settle the inequality between three consecutive coefficients below. The [deposit](https://zenodo.org/records/24801899) was removed on 18 December. This comparison uses the abstract.
+
 This is a partial result toward [Sagan–Swanson, *q-Stirling numbers in type B*, Conjectures 7.4 and 7.5](https://users.math.msu.edu/users/bsagan/Papers/Old/qStB-pub.pdf#page=31). It does not establish either all-order conjecture. It proves **ordinary** (not just parity) log-concavity in the bulk even for type B, where some small rows are not even ordinarily unimodal.
 
 **Theorem.** Fix $`0<\eta<1/2`$ and $`0<\varepsilon<1/2`$. Write $`P(q)`$ for any of the four $`q`$-Stirling polynomials $`c[n,k],c_B[n,k],S[n,k],S_B[n,k]`$, $`D=\deg P`$, and $`p_j=[q^j]P(q)`$. For all sufficiently large $`n`$, uniformly over $`\eta\le k/n\le1-\eta`$ and integers $`\varepsilon D\le j\le(1-\varepsilon)D`$,

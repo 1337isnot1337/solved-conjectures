@@ -3,8 +3,9 @@
 [Jiahao Zhang's Conjecture 2.14](https://arxiv.org/html/2610.33037v1#S2.SS6)
 asks three questions about the gamma increment. We prove the coefficient
 assertion for all layer sizes and determine exactly which coefficients
-are positive. The [two reported counterexamples](README.md) concern the
-other assertions, real-rootedness and interlacing.
+are positive.
+
+[Zixuan He’s 3 December 2026 abstract](https://api.datacite.org/dois/10.5281/zenodo.24797604) gives an earlier chain argument for coefficient nonnegativity and nonvanishing of $\Delta_{a,b}$ outside $(1,1)$. The theorem below specifies the support and also controls the mixed difference $M_{a,b}$. The [Zenodo deposit](https://zenodo.org/records/24797605) was removed on 18 December. We could check the surviving abstract only. The [reported counterexamples](README.md) concern real-rootedness and interlacing.
 
 ## Theorem
 
