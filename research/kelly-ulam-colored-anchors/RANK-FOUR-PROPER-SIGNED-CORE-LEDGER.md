@@ -48,7 +48,7 @@ Each representative is a zero-based increasing list of retained row indices, e.g
 | 7c | F4:0124567 | 2 | 3 | 2 | [reconstructed](RANK-FOUR-F4-MISSING-H-RECONSTRUCTION.md) |
 | 7d | F5:0123567 | 1 | 4 | 1 | [excluded](RANK-FOUR-F5-MISSING-H-RECONSTRUCTION.md) |
 | 7e | F5:0234567 | 2 | 4 | 1 | [reconstructed](RANK-FOUR-F5-MISSING-K-RECONSTRUCTION.md) |
-| 7f | F6:0123567 | 18 | 3 | 2 | [scalar](RANK-FOUR-SEVEN-GRID-PENCIL.md) and [shared-root](RANK-FOUR-SEVEN-GRID-SHARED-ROOT-EXCLUSION.md) excluded; nineteen disjoint mixed-root size arrays remain |
+| 7f | F6:0123567 | 18 | 3 | 2 | [excluded](RANK-FOUR-SEVEN-GRID-MIXED-ROOT-EXCLUSION.md) |
 
 In particular 7b covers both F4 omissions of an h±k mixed type and the eighteen F6 two-cell omissions in one row or column. The F6 two-cell omissions in different rows and columns have two switching classes of nine each, merged by global sign as 7f. This follows from the explicit signed-isomorphism calculation, not simply the unsigned grid symmetry (an odd permutation in one tensor factor can reverse all signs).
 
@@ -86,8 +86,8 @@ for(let n=5;n<=7;n++){
 console.log(JSON.stringify(out,null,2));
 ```
 
-The code verifies the finite organization of **structural types** only. The result of reconstructing any given type must still be proved for arbitrary multiplicities and exterior. The five completed seven-type proofs do that. The 7e reduction and final conjugate-rotation obstruction close its last two-site branch; the other table entries remain unproved. The four-type connected path, unbalanced four-cycle, disconnected pair of rectangles and rank-two discrepancies at walk corank four also remain to be handled.
+The code verifies the finite organization of **structural types** only. The result of reconstructing any given type must still be proved for arbitrary multiplicities and exterior. The six completed seven-type proofs do that. The 7e reduction and final conjugate-rotation obstruction close its last two-site branch; the other table entries remain unproved. The four-type connected path, unbalanced four-cycle, disconnected pair of rectangles and rank-two discrepancies at walk corank four also remain to be handled.
 
 ## 4. Attribution and limits
 
-The underlying signed star-complement classification is credited to [Zoran Stanić, Characterization of signed graphs with rank at most four using star complements, accepted July 31 2026](https://doi.org/10.26493/1855-3974.3666.43a). The [ProofAtlas Graph Reconstruction Conjecture record](https://www.proofatlas.ai/collaboration/graph-reconstruction-conjecture/) credits earlier low-corank spectral/finite-core routes and keeps the full problem open. Its retained proof is inaccessible. No claim of novelty for the classification, no complete prior-art priority guarantee, and no independent audit or formal verification of our ordinary-deck proofs yet. The ledger and the five closed seven-type branches remain on research.
+The underlying signed star-complement classification is credited to [Zoran Stanić, Characterization of signed graphs with rank at most four using star complements, accepted July 31 2026](https://doi.org/10.26493/1855-3974.3666.43a). The [ProofAtlas Graph Reconstruction Conjecture record](https://www.proofatlas.ai/collaboration/graph-reconstruction-conjecture/) credits earlier low-corank spectral/finite-core routes and keeps the full problem open. Its retained proof is inaccessible. No claim of novelty for the classification, no complete prior-art priority guarantee, and no independent audit or formal verification of our ordinary-deck proofs yet. The ledger and the six closed seven-type branches remain on research.
