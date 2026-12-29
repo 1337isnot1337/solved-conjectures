@@ -1,14 +1,14 @@
 # Full formalization campaign
 
-Farzan Ahmed Hossain and Claude Opus 5.6 added the [Hall–Tenenbaum proof](../results/hall-tenenbaum-minimum/FORMALIZATION.md), [three proofs, two partial](verification.md#continued-fractions-apex-forests-and-matrix-rings) and the [graph removal thresholds](https://github.com/1337isnot1337/solved-conjectures/pull/3863).
+Farzan Ahmed Hossain and Claude Opus 5.6 formalized [Fox–Wigderson](https://github.com/1337isnot1337/solved-conjectures/pull/3874), [Hall–Tenenbaum](../results/hall-tenenbaum-minimum/FORMALIZATION.md), [three proofs, two partial](verification.md#continued-fractions-apex-forests-and-matrix-rings) and [graph removal](https://github.com/1337isnot1337/solved-conjectures/pull/3863).
 
-[Eleven proofs by Jayden with Claude Opus 5.6](https://github.com/1337isnot1337/solved-conjectures/pull/3845) complete three ranked entries with prior work and verify the fan-gain obstruction. See the [scope and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/README.md#reproduce-the-checks).
+[Jayden and Claude Opus 5.6](https://github.com/1337isnot1337/solved-conjectures/pull/3845) used 11 proofs and prior work to complete three ranked entries and verify the fan-gain obstruction. [Checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/README.md#reproduce-the-checks).
 
 [Jayden’s six missions](https://github.com/1337isnot1337/solved-conjectures/pull/3800) cover the visit-class limit, fair-coin test and three-colour covers. Favourite sites and edge deletion are partial.
 
 [Random series and part of the lemniscate bound](verification.md#random-series-and-weighted-lemniscates).
 
-Farzan Ahmed Hossain and Claude Opus 5.6 added [ten results, four partial](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification.md#flats-and-liftings) after [six, three partial](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification.md#rates-and-packing) and [three proofs](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification.md#trees-matrices-and-entropy). See [two group results](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification.md#group-results), one partial, [five more](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification.md#three-lean-proofs-and-two-partial-results) and [twelve more](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification.md#twelve-lean-formalizations).
+Hossain and Claude added [ten results, four partial](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification.md#flats-and-liftings) after [six, three partial](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification.md#rates-and-packing) and [three proofs](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification.md#trees-matrices-and-entropy). See [two group results](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification.md#group-results), one partial, [five more](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification.md#three-lean-proofs-and-two-partial-results) and [twelve more](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification.md#twelve-lean-formalizations).
 
 [Eleven proofs](https://github.com/1337isnot1337/solved-conjectures/pull/3756) cover odd-degree ovals, crossings and cube centres at fixed times. Record times remain open in Lean.
 
