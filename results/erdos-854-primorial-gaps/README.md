@@ -10,6 +10,8 @@ The original density argument and initial interval bound come from the [11 Decem
 
 **Earlier transfers between levels.** [Yi Yu’s 2 December paper](https://zenodo.org/records/24738882/files/ext_erdosproblems_854_i_sc.pdf#page=1) transfers every positive even length through the old maximum $`M_k`$ to a later primorial. The [3 December pattern theorem](https://zenodo.org/records/24767092/files/ext_erdosproblems_854_i_sc_ext1.pdf#page=1) includes a lag of $`\lceil M_k^{13/16}\rceil`$ for pairs and also treats larger admissible patterns. Both statements allow extra primes. The density-one result below compares lengths and the maximum at the same index.
 
+**Mixed moments.** [Muhamad Wakid](https://hexagonmath.org/pdf/2612.04761v1#page=1) studies cyclic averages of products of two normalized gaps at a given lag. These statistics weight a gap by its frequency. The question here counts each distinct length once and compares that count with the largest gap.
+
 ## Density-one theorem
 
 For each fixed $`\delta>0`$ and $`0\lt\rho\lt1/4`$, all but $`O_{\delta,\rho}(K/((\log K)^{3/4-\rho}\log\log K))`$ indices $`k\in[K,2K]`$ satisfy

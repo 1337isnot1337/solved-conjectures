@@ -4,6 +4,8 @@
 
 [Jafari and Moghaddamzadeh, pp. 2–3](https://hexagonmath.org/pdf/2612.05078v1#page=2) credit Wu and Yang for the weighted theorem and Davis for a separate proof. They give another final step and treat positive characteristic under further hypotheses. [Pullagurla’s corrected preprint](https://zenodo.org/records/25597835) identifies special cases of their positive-characteristic results. The theorem on this page assumes characteristic zero.
 
+**Subsequent use in positive characteristic.** [Nazeeh Abdul-Hadi, Theorem 1.1 and the discussion on p. 2](https://hexagonmath.org/pdf/2612.08827v1#page=2) credits the characteristic-zero proof by OpenAI Codex in Cinna Davis’s project. For an invertible matrix over a field of characteristic $`p\ge5`$, the paper obtains a nonzero permanent by selecting a full set of rows from two copies and also gives affine avoidance. The matroid on the coordinate forms and the matrix rows must have cyclic width at most two or admit a fundamental basis. This does not extend the entire weighted theorem to positive characteristic.
+
 [Proof](PROOF.md) · [Sources and author audit](AUDIT.md) · [Finite checks](check.py) · [Issue 1935](https://github.com/1337isnot1337/solved-conjectures/issues/1935)
 
 **Written proof, 14 December 2026. [Lean proof](../../lean/Conjectures/SaxtonMain.lean), 18 December 2026.** Over a field of characteristic zero, if every set of $k$ rows of a matrix meets at least $2k-1$ columns in nonzero entries, some square submatrix using every row has nonzero permanent. The proof allows arbitrary signs and complex coefficients. It gives the full weighted statement of [Yu, L7.3](https://www.preprints.org/manuscript/202603.0035).
