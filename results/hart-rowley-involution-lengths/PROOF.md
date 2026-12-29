@@ -6,7 +6,7 @@ even length, and at the odd lengths otherwise. This sequence is
 weakly increasing up to some index and weakly decreasing thereafter.
 
 This is the type B assertion of [Hart and Rowley, Conjecture 6.2(i), p. 18](https://eprints.bbk.ac.uk/id/eprint/49281/1/1-s2.0-S0022404922001864-main.pdf#page=18).
-Together with the [type A consequence of the proof for Kurşungöz](https://github.com/1337isnot1337/solved-conjectures/blob/cf249ff037cedc786a45d7a0e90f3eb0ade44dc9/research/kursungoz-generalized-q-bessel/PROOF.md)
+Together with the [type A consequence of the proof for Kurşungöz](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kursungoz-generalized-q-bessel/PROOF.md)
 this would give all of part (i). The result on type A is used below
 at the boundary. We count one class at a time. Part (ii) adds different
 classes together and is outside the theorem.
@@ -47,7 +47,7 @@ since a shift and multiplication by an interval preserve unimodality
 as proved in [the small cases](SMALL.md).
 
 Mode locations may differ. Following the induction idea from
-[the type A argument](https://github.com/1337isnot1337/solved-conjectures/blob/cf249ff037cedc786a45d7a0e90f3eb0ade44dc9/research/kursungoz-generalized-q-bessel/PROOF.md),
+[the type A argument](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kursungoz-generalized-q-bessel/PROOF.md),
 take $`w=16/25`$ and set
 
 ```math
