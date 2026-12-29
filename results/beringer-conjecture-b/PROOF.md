@@ -8,7 +8,7 @@ Conjecture B of Beringer (Conjecture 2.8.8 of his 2025 dissertation) says: *if e
 
 ## Definitions
 
-A Boolean network on a digraph $`G=(V,E)`$ assigns to each vertex $`v`$ a function $`f_v:2^{N^+(v)}\to 2`$, where $`N^+(v)`$ is the set of out-neighbours of $`v`$. A fixed point is $`x\in 2^V`$ with $`x_v=f_v(x\restriction N^+(v))`$ for every $`v`$. The digraph is **safe** if every Boolean network on it has a fixed point, and **dangerous** otherwise.
+We take the arcs to be a relation on the vertex set, so there are no parallel arcs. A Boolean network on a digraph $`G=(V,E)`$ assigns to each vertex $`v`$ a function $`f_v:2^{N^+(v)}\to 2`$, where $`N^+(v)`$ is the set of out-neighbours of $`v`$. A fixed point is $`x\in 2^V`$ with $`x_v=f_v(x\restriction N^+(v))`$ for every $`v`$. The digraph is **safe** if every Boolean network on it has a fixed point, and **dangerous** otherwise.
 
 A **kernel** of $`D`$ is a set $`K`$ of vertices with no arc inside $`K`$ such that every vertex outside $`K`$ has an arc into $`K`$. Equivalently, its indicator satisfies
 

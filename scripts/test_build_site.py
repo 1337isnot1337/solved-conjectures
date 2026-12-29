@@ -149,6 +149,11 @@ class StatusChecks(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, 'Missing Lean status page'):
                     b.check_authoritative_statuses(results)
 
+    def test_later_proofs_of_previously_answered_questions(self):
+        for slug in ('beringer-conjecture-b', 'fpp-limit-shapes', 'mixing-shift-perturbations'):
+            with self.subTest(slug=slug):
+                self.assertEqual(catalogue_scope(slug), 'supplement')
+
     def test_priority_and_later_work_are_unranked(self):
         b, results = self.builder()
         self.assertEqual(catalogue_scope('circuit-systems-unique-union'), 'priority')

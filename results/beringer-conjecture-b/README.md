@@ -1,12 +1,12 @@
-# Beringer’s Conjecture B on subdivisions and paradoxical reference graphs
+# A Lean proof and finite-information extension for Beringer’s Conjecture B
 
 Claude and Cinna Davis · 27 December 2026
 
-**Unranked.** [Zixuan He’s Theorem 2](https://worldresearchstate.com/research/papers/WRS-P007867/v/1/paper.pdf#page=3) disproves Conjecture B with the same digraph. The [12 December announcement](https://api.datacite.org/dois/10.5281/zenodo.25124625) predates this proof. His Theorem 1 also covers a wider class of digraphs. This page records our later argument and Farzan Ahmed Hossain’s Lean formalization. See the [comparison](REVIEW.md#earlier-announcement).
+**Unranked supplement.** [Zixuan He’s Theorem 2](https://worldresearchstate.com/research/papers/WRS-P007867/v/1/paper.pdf#page=3) disproves Conjecture B with the same digraph. The [12 December announcement](https://api.datacite.org/dois/10.5281/zenodo.25124625) and the [public GitHub copy](https://github.com/eli3360593302-hue/published-preprints/blob/f52fecd9c37f67ba04f18824591652e4db908d3c/papers/n1212-p03-36473/v1.0/Strong%20kernel-perfectness%20of%20all%20private%20subdivisions%20does%20not%20imply%20Boolean%20safety.pdf) of 18 December both predate this proof. His Theorem 1 also covers a wider class of digraphs. Farzan Ahmed Hossain’s [Lean formalization](FORMALIZATION.md) also gives a fixed point on this digraph for gates that take only finitely much information from each child group. See the [comparison](REVIEW.md#earlier-announcement).
 
 A **kernel** of a digraph is a set of vertices with no arc inside it such that every other vertex has an arc into it. Read each vertex as a sentence that says “everything I point to is false”. Then a kernel is a consistent choice of the true sentences. In general the sentences may be arbitrary Boolean functions of the sentences they refer to. A digraph is **safe** if every such system on it has a consistent assignment, and **dangerous** otherwise. Yablo’s paradox shows that an infinite digraph without cycles can be dangerous.
 
-A **subdivision** replaces arcs by directed paths of finite length, and a digraph is **strongly kernel-perfect** if each of its subdigraphs has a kernel. Timo Beringer asked in his [2025 dissertation](https://edoc.ub.uni-muenchen.de/35655/) whether kernels are enough to detect danger.
+A **subdivision** replaces each arc by a directed path of positive finite length. Internal vertices are new and belong to just one path. A digraph is **strongly kernel-perfect** if each of its subdigraphs has a kernel. Timo Beringer asked in his [2025 dissertation](https://edoc.ub.uni-muenchen.de/35655/) whether kernels are enough to detect danger.
 
 > **Conjecture B (Conjecture 2.8.8).** If every subdivision of a digraph $`G`$ is strongly kernel-perfect, then $`G`$ is safe.
 
