@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Lean proof of the skew-tableau normality conjecture
+
+New Lean modules prove [the Gaussian criterion for the major index on skew tableaux](results/bks-skew-normality/FORMALIZATION.md), which is Conjecture 8.6 of Billey, Konvalinka and Swanson, and the limit laws at the boundary. The hook formula for straight shapes is adapted from the mission proof by Jaaaayden.
+
 ## 29 December 2026 — Lean proof of Bukh's conjecture on graph eigenvalue multiplicity
 
 New Lean modules prove [the limiting multiplicity of every totally real algebraic integer](results/bukh-graph-multiplicity/FORMALIZATION.md), the error estimate and the results on the size of the second term. No published theorem is assumed.

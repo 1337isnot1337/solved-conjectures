@@ -19752,7 +19752,32 @@ run_cmd do
     `BukhGraphMultiplicity.deficit_isTheta_sqrt,
     `BukhGraphMultiplicity.representable_of_deg_two,
     `BukhGraphMultiplicity.deficit_bounded,
-    `BukhGraphMultiplicity.deficit_isTheta_of_deg_two]
+    `BukhGraphMultiplicity.deficit_isTheta_of_deg_two,
+    `BksSkewNormality.normal_iff,
+    `BksSkewNormality.boundary,
+    `BksSkewNormality.unif_standard,
+    `BksSkewNormality.schur_expansion,
+    `BksSkewNormality.coupling,
+    `BksSkewNormality.card_shape,
+    `BksSkewNormality.mult_tr,
+    `BksSkewNormality.exists_col,
+    `BksSkewNormality.first_row,
+    `BksSkewNormality.choose_bound,
+    `BksSkewNormality.variance_content,
+    `BksSkewNormality.Prof.mean_content,
+    `BksSkewNormality.rowTop_le,
+    `BksSkewNormality.colTop_le,
+    `BksSkewNormality.lines_rows,
+    `BksSkewNormality.lines_cols,
+    `BksSkewNormality.hook_bound,
+    `BksSkewNormality.straight.small,
+    `BksSkewNormality.sd_mix,
+    `BksSkewNormality.var_mean_le_sharp,
+    `BksSkewNormality.dominant,
+    `BksSkewNormality.straight.D12_row,
+    `BksSkewNormality.concentration,
+    `BksSkewNormality.skew_iff_sdiff,
+    `BksSkewNormality.longest_eq_arm_leg]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

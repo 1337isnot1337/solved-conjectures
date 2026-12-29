@@ -32,4 +32,4 @@ Run [the checker](check_skew.py) with Python 3 and assertions enabled. On homela
 
 The same script checks the cut conditions directly on each horizontal and vertical covering relation. It uses all 13,699 pairs of a diagram through nine cells and a positive cutoff no greater than half the largest row size, then 2,000 seeded examples allowing empty lines. These checks are finite. The asymptotic conclusions rely on the written estimates.
 
-The work is an author-checked written proof under the [owner's temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264). No independent mathematical review, external refereeing or Lean verification has been performed.
+The work is an author-checked written proof under the [owner's temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264). No independent mathematical review or external refereeing has been performed. A [Lean formalization](FORMALIZATION.md) was added later.
