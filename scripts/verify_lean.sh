@@ -11454,6 +11454,16 @@ modules=(
   Conjectures.DisjointConvexTilings.Smooth
   Conjectures.DisjointConvexTilings.TheoremOne
   Conjectures.DisjointConvexTilings
+  Conjectures.HilbertRenormingPackingConstant.Basic
+  Conjectures.HilbertRenormingPackingConstant.Bessel
+  Conjectures.HilbertRenormingPackingConstant.Density
+  Conjectures.HilbertRenormingPackingConstant.Hilbert
+  Conjectures.HilbertRenormingPackingConstant.L2Split
+  Conjectures.HilbertRenormingPackingConstant.Lemma3
+  Conjectures.HilbertRenormingPackingConstant.Step
+  Conjectures.HilbertRenormingPackingConstant.Step1
+  Conjectures.HilbertRenormingPackingConstant.Theorem1
+  Conjectures.HilbertRenormingPackingConstant
   Conjectures.BukhGraphMultiplicity.Blowup
   Conjectures.BukhGraphMultiplicity.Companion
   Conjectures.BukhGraphMultiplicity.Concentration

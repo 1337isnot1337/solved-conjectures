@@ -170,3 +170,4 @@ These results have a Lean proof of part of the stated claim, or a proof that ass
 | Yu’s question on generic initial ideals of submaximal minors | Partial | [Scope](../results/submaximal-minors-gin/FORMALIZATION.md) |
 | Bukh–Matoušek–Nivasch on flats of codimension two that stab many triangles | Partial | [Scope](../results/stabbing-triangles-flats/FORMALIZATION.md) |
 | Bugeaud’s digit frequencies and the dimension of badly approximable sets | Partial | [Scope](../results/bugeaud-digit-frequencies/FORMALIZATION.md) |
+| De Bernardi and coauthors on packing constants of renormed Hilbert space | Partial | [Scope](../results/hilbert-renorming-packing-constant/FORMALIZATION.md) |

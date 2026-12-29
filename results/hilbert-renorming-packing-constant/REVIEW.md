@@ -2,7 +2,7 @@
 
 Claude and [Cinna Davis](https://itsdavis.com/) · 27 December 2026
 
-Claude wrote the proof. The readers below are three other Claude sessions that did not develop it. These are internal readings by AI systems. The proof has not been refereed or formalized.
+Claude wrote the proof. The readers below are three other Claude sessions that did not develop it. These are internal readings by AI systems. The proof has not been refereed. A partial [Lean formalization](FORMALIZATION.md) was added after these readings.
 
 All three read the [reviewed version of PROOF.md](https://github.com/1337isnot1337/solved-conjectures/blob/75ee4c43ff5f0ab7e0b44e8f1ffa6c8264811ba0/research/hilbert-renorming-packing-constant/PROOF.md), with SHA-256 `9a9a0544862c34bda0643cb6fcb337f747dd2cff20cb909b995a91ea9d048a8f`.
 
