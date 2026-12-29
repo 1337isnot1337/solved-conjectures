@@ -19909,7 +19909,29 @@ run_cmd do
     `ChenDiameterConjecture.Core.transport_sum,
     `ChenDiameterConjecture.Core.sum_sq_coeff_le,
     `ChenDiameterConjecture.Core.localSD_ballAvg,
-    `ChenDiameterConjecture.Core.localSD_sphAvg]
+    `ChenDiameterConjecture.Core.localSD_sphAvg,
+    `MetricCompletionsInd.theorem_1,
+    `MetricCompletionsInd.corollary_2,
+    `MetricCompletionsInd.corollary_2_completions,
+    `MetricCompletionsInd.kulesza_question_2,
+    `MetricCompletionsInd.spaceY_one_completions,
+    `MetricCompletionsInd.lemma_1,
+    `MetricCompletionsInd.lemma_2,
+    `MetricCompletionsInd.CutSystem.lemma_3,
+    `MetricCompletionsInd.CutSystem.lemma_4,
+    `MetricCompletionsInd.CutSystem.lemma_5,
+    `MetricCompletionsInd.CutSystem.lemma_6,
+    `MetricCompletionsInd.CutSystem.dimLE_Y,
+    `MetricCompletionsInd.CutSystem.not_dimLE_Y,
+    `MetricCompletionsInd.lavrentieff,
+    `MetricCompletionsInd.poincare_miranda,
+    `MetricCompletionsInd.ind_cube,
+    `MetricCompletionsInd.covDim_cube,
+    `MetricCompletionsInd.dimLE_of_decomposition,
+    `MetricCompletionsInd.menger_nobeling,
+    `MetricCompletionsInd.ind_completion_sumY,
+    `MetricCompletionsInd.one_le_ind_completion_spaceY,
+    `MetricCompletionsInd.covDim_sumY]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

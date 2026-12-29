@@ -281,7 +281,9 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 
 ## Kulesza’s question on metric completions and dimension
 
-The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/metric-completions-ind/PROOF.md) is written and uses no computation, so there is no checker. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/metric-completions-ind/REVIEW.md) gives the reviewed version, the points checked, the theorems used without checking and the search for earlier work.
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/metric-completions-ind/PROOF.md) uses no numerical computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/metric-completions-ind/REVIEW.md) gives the reviewed version, the points checked, the theorems used without checking and the search for earlier work.
+
+The Lean module [`MetricCompletionsInd.lean`](../lean/Conjectures/MetricCompletionsInd.lean) proves that all completions of one metrizable space of small inductive dimension zero have infinite small inductive dimension. They also contain a copy of every finite-dimensional separable metrizable space. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/metric-completions-ind/FORMALIZATION.md).
 
 ## Constantinescu’s question on the stability of hyperbolic sewings
 

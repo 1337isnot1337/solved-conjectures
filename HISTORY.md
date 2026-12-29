@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Lean proof on metric completions and dimension
+
+New Lean modules answer [Kulesza’s question on completions](results/metric-completions-ind/FORMALIZATION.md): some metric spaces with small inductive dimension zero have only completions of infinite dimension. The theorems of Lavrentieff, Poincaré–Miranda and Menger–Nöbeling are proved as well.
+
 ## 29 December 2026 — Lean proof of the diameter bound for neighbor counts
 
 New Lean modules prove [the linear and logarithmic diameter bounds](results/chen-diameter-conjecture/FORMALIZATION.md) for graphs with two local intersection numbers, with explicit constants.

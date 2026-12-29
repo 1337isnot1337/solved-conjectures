@@ -11607,6 +11607,14 @@ modules=(
   Conjectures.ChenDiameterConjecture.TwoDegrees
   Conjectures.ChenDiameterConjecture.Variance
   Conjectures.ChenDiameterConjecture
+  Conjectures.MetricCompletionsInd.CoveringDimension
+  Conjectures.MetricCompletionsInd.CubeDimension
+  Conjectures.MetricCompletionsInd.Cuts
+  Conjectures.MetricCompletionsInd.Decomposition
+  Conjectures.MetricCompletionsInd.Embedding
+  Conjectures.MetricCompletionsInd.Lavrentieff
+  Conjectures.MetricCompletionsInd.Space
+  Conjectures.MetricCompletionsInd
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
