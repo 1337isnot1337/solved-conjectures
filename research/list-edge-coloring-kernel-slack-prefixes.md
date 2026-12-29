@@ -2,6 +2,8 @@
 
 **Scope:** a quantitative barrier to one fixed kernel orientation, not a list-chromatic-index lower bound. Direct written self-audit only; no independent review, formal verification, or priority claim.
 
+**Complete graphs.** [Amir Jafari, Theorems 1.1 and 1.2](https://arxiv.org/pdf/2608.22895#page=2) proves that $`K_{p-1}`$ and $`K_{2p}`$ have list and online edge-chromatic indices $`p-2`$ and $`2p-1`$, respectively, for every odd prime $`p`$. This illustrates why an obstruction to a particular orientation certificate does not give a lower bound above the ordinary chromatic index.
+
 Use the [incidence-sign refinement](https://github.com/1337isnot1337/solved-conjectures/blob/8db509c8142a080409e876254f18f47f1abc91e2/research/list-edge-coloring-balanced-kernel-barrier.md) on a finite simple k-regular graph G: center the local outgoing ranks of an ordinary kernel-perfect line orientation, keep arcs between opposing signs or neutral incidences, and delete edges with two like strict signs. Include both arcs at a zero–zero edge. Let s be the total positive outdegree excess above k−1 and set c=1 when k is odd, c=2 when k is even.
 
 The same proof gives two simultaneous facts: at most cs edges were deleted, and **every** union S of an initial segment of a topological order of the auxiliary strong components satisfies |δ_G(S)|≤cs. The source-cut accounting uses only that there are no incoming auxiliary arcs to S, not that S is one component. The retained underlying graph of each auxiliary strong component is bipartite.

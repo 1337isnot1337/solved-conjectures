@@ -2,6 +2,8 @@
 
 **Scope:** an exact list-edge-colouring theorem on a structural class, with a polynomial certificate test for a one-sided band. It does not settle the unrestricted conjecture. Direct written self-audit only; no independent review, formal verification, or priority claim.
 
+**Complete graphs.** [Amir Jafari, Theorems 1.1 and 1.2](https://arxiv.org/pdf/2608.22895#page=2) proves that $`K_{p-1}`$ and $`K_{2p}`$ have list and online edge-chromatic indices $`p-2`$ and $`2p-1`$, respectively, for every odd prime $`p`$. This illustrates why an obstruction to a particular orientation certificate does not give a lower bound above the ordinary chromatic index.
+
 ## A two-sided certificate
 
 Let G be a loopless multigraph, A,B a partition of its vertices, and c a proper ordinary edge-colouring with colours 1 through k. Write H for its crossing bipartite multigraph. At each vertex of A, require that every internal incident edge have lower c-colour than every crossing edge incident there. At each vertex of B, require the opposite separation. Also require that the c-colours of A-internal edges be at most the floor of (k+1)/2 and those of B-internal edges be at least the ceiling of (k+1)/2. Under these conditions, G is k-list-edge-colourable. If k is already its ordinary chromatic index, the conjectured equality holds for G.
