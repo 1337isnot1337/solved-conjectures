@@ -1,6 +1,6 @@
 # Erdős’s binomial prime-divisor conjecture, uniformly at density one
 
-**Uniformity and error terms.** [Yi Yu’s 3 December deposit, Theorem 1](https://zenodo.org/records/24766256/files/ext_erdosproblems_685_i_sc_ext1.pdf#page=2) also gives a density-one asymptotic, uniformly for $`n^\varepsilon\le k\le n^{1-\varepsilon}`$, with quantitative estimates for prime cutoffs. For $`k\ge n^{12/17+\eta}`$ in this range the full-cutoff estimate holds without an exceptional set. The density-one statement below includes fixed $`k`$ and powers of $`\log n`$ on the same set of integers.
+**Uniformity and error terms.** Fix $`0<\varepsilon<1/2`$ and $`\eta>0`$. [Yi Yu’s 3 December deposit, Theorem 1](https://zenodo.org/records/24766256/files/ext_erdosproblems_685_i_sc_ext1.pdf#page=2) gives a density-one asymptotic on $`X\le n\le2X`$ as $`X\to\infty`$, uniformly for $`n^\varepsilon\le k\le n^{1-\varepsilon}`$, with quantitative estimates for prime cutoffs. For $`k\ge n^{12/17+\eta}`$ in this range the full-cutoff estimate holds without an exceptional set. The density-one statement below includes fixed $`k`$ and powers of $`\log n`$ on the same set of integers.
 
 **Theorem.** Fix $`0<\varepsilon<1`$. There is a set $`E_\varepsilon\subseteq\mathbb N`$ of natural density one such that
 ```math

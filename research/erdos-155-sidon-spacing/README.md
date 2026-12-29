@@ -1,6 +1,6 @@
 # Erdős’s Sidon-set spacing conjecture (Erdős Problem 155)
 
-**Runs of failures.** [Yi Yu, Theorem 1](https://zenodo.org/records/24718802/files/ext_erdosproblems_155_erdos_155_sc_ext1.pdf#page=1) bounds consecutive failures of the proposed inequality for $`n\ge64`$. For $`k=3`$ the failures are isolated. For $`k=4`$ a run has length at most two. This still allows failures at arbitrarily large indices. The argument here studies when a Sidon set can be shortened across a gap.
+**Runs of failures.** [Yi Yu, Theorem 1](https://zenodo.org/records/24718802/files/ext_erdosproblems_155_erdos_155_sc_ext1.pdf#page=1) bounds consecutive failures of the proposed inequality for $`n\ge64`$ and $`k\in\{3,4\}`$. For $`k=3`$ the failures are isolated. For $`k=4`$ a run has length at most two. This still allows failures at arbitrarily large indices. The argument here studies when a Sidon set can be shortened across a gap.
 
 **Erdős dot 2 research checkpoint, 2026-11-30. Partial; no solution, reservation, or independent review is claimed.**
 Tracking: [issue #1186](https://github.com/1337isnot1337/solved-conjectures/issues/1186).

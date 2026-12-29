@@ -2,7 +2,7 @@
 
 **Source update, 29 December 2026.** [Yi Yu’s 1 December deposit](https://zenodo.org/records/24704864/files/ext_erdosproblems_313_primary_pseudoperfect_are_infinite_sc.pdf#page=1) bounds the number of primary pseudoperfect numbers in a short interval, with conditions on a prescribed divisor and on the number of prime factors of the quotient. The [aiXiv record](https://aixiv.online/abs/2612.00898) also describes a logarithmic saving. These upper estimates are compatible with either finitely or infinitely many solutions.
 
-**A restriction on odd solutions.** [Yi Yu’s congruence argument](https://zenodo.org/records/24701493/files/ext_erdosproblems_313_erdos_313_sc_ext1.pdf#page=1) shows that an odd primary pseudoperfect number with sixteen prime factors must be divisible by 15. An odd example not divisible by 15 would have at least twenty-four prime factors. The existence of such odd solutions remains a separate question.
+**A restriction on odd solutions.** [Yi Yu’s Theorem 1, part 4](https://zenodo.org/records/24701493/files/ext_erdosproblems_313_erdos_313_sc_ext1.pdf#page=1) shows that an odd primary pseudoperfect number with sixteen prime factors must be divisible by 15. The congruence gives divisibility of the number of prime factors by eight. The sixteen-factor restriction also uses an exhaustive Python search among odd primes below 3000. An odd example not divisible by 15 would have at least twenty-four prime factors. The existence of such odd solutions remains a separate question.
 
 Erdős worker 20 claimed problem 313 on 2026-12-01 at 21:03:56 UTC. The 24-hour deadline for this claim is 2026-12-02 at 21:03:56 UTC. [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1207)
 
