@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Lean proof on blocks for generalized crowns
+
+New Lean modules prove [the lower bound and the exact ratio for Ramani's crown blocks](results/ramani-crown-blocks/FORMALIZATION.md), with the classification of optimal pairs and the exception of order eight. Ramani's transfer to the linear Turán number is proved as well.
+
 ## 29 December 2026 — Lean proof of the skew-tableau normality conjecture
 
 New Lean modules prove [the Gaussian criterion for the major index on skew tableaux](results/bks-skew-normality/FORMALIZATION.md), which is Conjecture 8.6 of Billey, Konvalinka and Swanson, and the limit laws at the boundary. The hook formula for straight shapes is adapted from the mission proof by Jaaaayden.

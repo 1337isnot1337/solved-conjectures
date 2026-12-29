@@ -25,7 +25,7 @@ Two arithmetic checks illustrate the endpoints. At $`q=3,h=2`$ the first constru
 
 The publication version has SHA-256 `04347a965a39ee6827ca0b13d2d109ce2639f3066e62f25156dd2303f0f13c69`. In the displayed Turán bound the operator for the extremal number uses the TeX spelling supported by GitHub. Replacing that one operator with its original spelling recovers the reviewed bytes exactly.
 
-The argument is by hand. It uses no search certificate or numerical optimization. There has been no Lean verification or external refereeing.
+The argument is by hand. It uses no search certificate or numerical optimization. There has been no external refereeing. A [Lean formalization](FORMALIZATION.md) was added after these readings.
 
 ## Search for an earlier answer
 

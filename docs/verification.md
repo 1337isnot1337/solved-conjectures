@@ -5958,6 +5958,10 @@ The Lean module [`AbelianMinimumCovers.lean`](../lean/Conjectures/AbelianMinimum
 
 The Lean module [`SubmaximalMinorsGin.lean`](../lean/Conjectures/SubmaximalMinorsGin.lean) proves the answer to Question 2, the explicit generic initial ideal and the strong Lefschetz property for submaximal minors. The list for all other sizes assumes Yu’s published results. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/submaximal-minors-gin/FORMALIZATION.md).
 
+## Ramani’s truncated-plane question for generalized crowns
+
+The Lean module [`RamaniCrownBlocks.lean`](../lean/Conjectures/RamaniCrownBlocks.lean) proves the lower bound, the exact ratio in the stated range, the classification of the optimal pairs, the exception of order eight and the bound for the linear Turán number. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/ramani-crown-blocks/FORMALIZATION.md).
+
 ## Billey–Konvalinka–Swanson’s skew-tableau normality conjecture
 
 The Lean module [`BksSkewNormality.lean`](../lean/Conjectures/BksSkewNormality.lean) proves the criterion for all skew shapes and the limit for a fixed number of cells outside a longest line. The combinatorial theorems that the written proof cites are proved as well. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/bks-skew-normality/FORMALIZATION.md).
