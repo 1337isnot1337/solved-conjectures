@@ -18,6 +18,8 @@ This addresses part of the question raised separately for Steiner quasigroups in
 
 The same exclusion applies to Steiner triple systems where every cycle graph consists of hexagons. The [circumference conjecture of Ganschow and Schroeder](https://www.sciencedirect.com/science/article/pii/S0012365X26000853) also allows four-cycles. The proof here requires those to be absent.
 
+[Yufeng Liu’s example of order 81](https://zenodo.org/records/25437599/files/kw-problem6.pdf#page=1) answers Kinyon and Wanless’s Problem 6. The associated Steiner quasigroups of this van Rees loop all fail the van Rees property. This blocks one proposed reduction to the Steiner case. The question about the possible orders of van Rees Latin squares remains separate.
+
 ## Checks and priority limits
 
 The [claim record](https://github.com/1337isnot1337/solved-conjectures/issues/3107) gives the search for prior solutions and distinguishes neighboring problems from the order question. Further searches on 27 December under uniform Steiner systems, six-cycle decompositions, anti-Pasch systems, the orders 33 and 51, nine-point subsystems and the residue $`15\bmod18`$ did not locate this exclusion. [Marczak's ternary polynomial theorem](https://matwbn.icm.edu.pl/ksiazki/cm/cm74/cm74112.pdf) assumes a stronger identity for the twenty-seven-point structure. His theorem and the distinction between the two varieties are discussed in [Kinyon and Wanless, Section 6](https://arxiv.org/pdf/1103.0054v2#page=11). The search is bounded and cannot certify priority.

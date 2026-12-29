@@ -2,7 +2,7 @@
 
 **Source update, 29 December 2026.** [Ximing Wang’s preprint](https://zenodo.org/records/25126306/files/borcea-p1-asymptotic-mean-deviation.pdf#page=1), dated 8 December and [deposited 12 December](https://doi.org/10.5281/zenodo.25126306), reports the sharp constant one for $p=1$ at every root in every degree $`n\ge10^{3500}`$. The condition below also applies in smaller degrees, for roots close enough to a median. We compared the statement with this November note. We have not reviewed Wang’s proof.
 
-[Scott Schubr](https://zenodo.org/records/25109672/files/Borcea_mean_deviation_quartics.pdf#page=1) reports the bound at every root for all quartics and for polynomials of any degree with at most three distinct zeros. His [12 December record](https://doi.org/10.5281/zenodo.25109672) covers those cases without the proximity assumption below.
+[Scott Schubr](https://zenodo.org/records/25109672/files/Borcea_mean_deviation_quartics.pdf#page=1) reports the bound at every root for all quartics and for polynomials of any degree with at most three distinct zeros. His [12 December record](https://doi.org/10.5281/zenodo.25109672) covers those cases without the proximity assumption below. See [Theorems 1.2 and 1.3 in the second edition](https://zenodo.org/records/25605196/files/borcea_mean_deviation_conjecture_quartics_three_distinct_zeros_ed2.pdf#page=3) for the three-atom formulation and the quartic result.
 
 **Status:** a sharp-constant result for a restricted, degree-dependent regime, not a resolution of the full conjecture. The result is invariant under translations and rescalings, holds without restrictions on multiplicities or angles, and improves the elementary product test's near-median scale from $`(\log n)/n`$ to $`\sqrt{(\log n)/n}`$.
 

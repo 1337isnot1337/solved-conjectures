@@ -4,6 +4,8 @@
 
 The initial search for [issue 3132](https://github.com/1337isnot1337/solved-conjectures/issues/3132) found an older entry about Problem 5 in the same repository. It missed the separate entry on Problem 3, which appeared on inspecting the current catalogue before promotion. Our [27 December calculation](https://github.com/1337isnot1337/solved-conjectures/blob/9179f0013919eaf9b1bb17b4f997868e54fb88bc/research/diassociative-van-rees/PROOF.md) independently obtained a counterexample with the same order and properties. It has no priority claim. It is archived in the research history and excluded from the discovery count. We stopped the queued supplemental computation and the publication process. No result was added to the main collection.
 
+[Yufeng Liu’s example of order 81](https://zenodo.org/records/25437599/files/kw-problem6.pdf#page=1) answers Kinyon and Wanless’s Problem 6. The associated Steiner quasigroups of this van Rees loop all fail the van Rees property. Problem 3 asks about the Moufang identity under diassociativity.
+
 ## The separate central quotient calculation
 
 [The earlier research lemma](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/diassociative-van-rees/CENTRAL.md) proves the positive implication when the quotient by a central subloop is an abelian group. [Its review record](https://github.com/1337isnot1337/solved-conjectures/issues/3132#issuecomment-8113688511) concerns that special case only. It is retained as a research note without a separate discovery claim.
