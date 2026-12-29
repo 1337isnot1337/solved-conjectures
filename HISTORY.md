@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Partial Lean proof on packing constants of renormed Hilbert space
+
+New Lean modules prove [the theorem on products with a finite-dimensional space](results/hilbert-renorming-packing-constant/FORMALIZATION.md) without assumptions. The explicit norm on Hilbert space is covered under Levenshtein's published bound for sphere packings.
+
 ## 29 December 2026 — Six mission proofs by Jayden
 
 [Jayden](https://github.com/Jaaaayden) used Claude Opus 5.6 to prove [six statements](https://github.com/1337isnot1337/solved-conjectures/pull/3800). They settle the ranked claims about the largest visit class, ties among the longest head runs and three-colour clique covers. Two further proofs give an eventual polylogarithmic bound for distinct favourite sites and uniform bounds for edge deletion. The cubic order of the favourite-site count remains open in Lean.

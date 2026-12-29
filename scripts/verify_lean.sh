@@ -11399,6 +11399,16 @@ modules=(
   Conjectures.ConstantWeightStrongWom.PolyTime
   Conjectures.ConstantWeightStrongWom.Rate
   Conjectures.ConstantWeightStrongWom
+  Conjectures.HilbertRenormingPackingConstant.Basic
+  Conjectures.HilbertRenormingPackingConstant.Bessel
+  Conjectures.HilbertRenormingPackingConstant.Density
+  Conjectures.HilbertRenormingPackingConstant.Hilbert
+  Conjectures.HilbertRenormingPackingConstant.L2Split
+  Conjectures.HilbertRenormingPackingConstant.Lemma3
+  Conjectures.HilbertRenormingPackingConstant.Step
+  Conjectures.HilbertRenormingPackingConstant.Step1
+  Conjectures.HilbertRenormingPackingConstant.Theorem1
+  Conjectures.HilbertRenormingPackingConstant
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

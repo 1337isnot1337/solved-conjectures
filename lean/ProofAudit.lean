@@ -19681,7 +19681,21 @@ run_cmd do
     `ConstantWeightStrongWom.coolingWeight_min,
     `ConstantWeightStrongWom.card_cooling_message_le,
     `ConstantWeightStrongWom.cooling_rate_tendsto,
-    `ConstantWeightStrongWom.cooling_rate_optimal]
+    `ConstantWeightStrongWom.cooling_rate_optimal,
+    `HilbertRenormingPackingConstant.theorem1,
+    `HilbertRenormingPackingConstant.theorem1_uniform,
+    `HilbertRenormingPackingConstant.sqrt_two_le_gamma_prod,
+    `HilbertRenormingPackingConstant.gamma_prod_eq_sqrt_two,
+    `HilbertRenormingPackingConstant.sqrt_two_lt_gamma_prod_iff,
+    `HilbertRenormingPackingConstant.corollary2,
+    `HilbertRenormingPackingConstant.corollary2_lp,
+    `HilbertRenormingPackingConstant.corollary2_l2,
+    `HilbertRenormingPackingConstant.problem_7_4,
+    `HilbertRenormingPackingConstant.corollary2_lp_eventually,
+    `HilbertRenormingPackingConstant.besselZero_200_isLeast,
+    `HilbertRenormingPackingConstant.besselJ_eq_complex,
+    `HilbertRenormingPackingConstant.eventually_rpow_le_gamma_euclidean,
+    `HilbertRenormingPackingConstant.norm_toMaxNorm_equiv]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
