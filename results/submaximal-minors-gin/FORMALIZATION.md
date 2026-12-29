@@ -2,7 +2,7 @@
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3783) with Claude Opus 5.6.
 
-The module [SubmaximalMinorsGin](../../lean/Conjectures/SubmaximalMinorsGin.lean) proves Theorem 1 of the [written proof](PROOF.md) without any assumption beyond its hypotheses. This includes the positive answer to Question 2 of [Yu](https://arxiv.org/abs/2506.05193). Corollary 2 is proved under one explicit assumption, `YuResults K`, which contains Yu's results for the other matrix sizes. The formalization is therefore partial.
+The module [SubmaximalMinorsGin](../../lean/Conjectures/SubmaximalMinorsGin.lean) proves Theorem 1 of the [written proof](PROOF.md) without any assumption beyond its hypotheses. This includes the positive answer to Question 2 of [Yu](https://arxiv.org/abs/2506.05193). Corollary 2 is proved under one explicit assumption, `YuResults K`, which includes both orientations of the rectangular cases. The formalization is therefore partial.
 
 ## Main statements
 
@@ -44,7 +44,7 @@ The definitions are in [Defs.lean](../../lean/Conjectures/SubmaximalMinorsGin/De
 
 ## The assumption
 
-`YuResults K` has four fields. All of them concern quotients by the initial ideal of the $`t`$-minors for diagonal orders.
+`YuResults K` has four fields. The classification for $`2\le t\lt\min(m,n)`$ uses `not_hasWLP`, `small` and `four_five`. Only the rectangular maximal-minor case uses `maximal`. All four fields concern quotients by the initial ideal of the $`t`$-minors for diagonal orders.
 
 - `maximal`: the SLP for $`t=\min(m,n)\ge2`$ and $`m\ne n`$ (Main Theorem of Yu).
 - `not_hasWLP`: for $`2\le t\lt\min(m,n)`$ the weak Lefschetz property (WLP) fails if $`t=2`$ and $`mn\ge16`$, if $`t=3`$ and $`mn\ge24`$, or if $`t\ge4`$ and $`mn\ge(t+1)(t+2)`$ (Main Theorem of Yu).

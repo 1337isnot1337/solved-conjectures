@@ -64,7 +64,7 @@ The first theorem also gives the equality cases. They are the sets with `IsRotat
 * `class_difference_bound`. This is estimate (3) of the source, $`\lvert D\rvert\ge(2-1/k)m`$ for $`k`$ classes, multiplied by $`k`$.
 * `fixed_class_minimum` and `fixed_class_attained`. Fix $`k\ge2`$. For large $`m`$, sets with exactly $`k`$ classes have at least $`b_k(\lceil m/k\rceil)`$ radii, with the equality cases of the source. The value is attained for every $`m\ge3k^2`$ by an admissible set that is not a centered selection.
 * `one_class_iff`. With at least four circle points, there is one class exactly when some regular polygon supports the set.
-* `stability_sharp`. If $`m>0`$ and $`12\mid m`$, two full regular $`(m/2)`$-gons and their center give exactly $`3m/4-1`$ radii, and no regular polygon supports them.
+* `stability_sharp`. If $`m>0`$ and $`12\mid m`$, two full regular $`(m/2)`$-gons can be placed on one circle an irrational number of turns apart. Together with their center they give exactly $`3m/4-1`$ radii, and no regular polygon supports them.
 
 ## Differences from the written proof
 

@@ -18,7 +18,7 @@ A graded algebra has the *weak Lefschetz property* if multiplication by a genera
 | $`a=b`$ | $`d\ge a`$ | holds exactly when $`a-1`$ divides $`d`$, by Favacchio and Migliore |
 | $`a\lt b`$ | $`d\ge a`$ | **fails**, Conjecture 8.1 |
 
-So the question is now decided for all grids. The proof also gives a lower bound for the size of the failure. Write $`d=(a-1)q+r`$ with $`1\le r\le a-1`$. Up to degree $`d+q-1`$ the multiplication maps have kernels of total dimension at least $`q\binom{a-r+1}2`$, although none of them is surjective.
+So the question is now decided for all grids. For nonsquare grids in the last row of the table, the proof also gives a lower bound for the size of the failure. Write $`d=(a-1)q+r`$ with $`1\le r\le a-1`$. Up to degree $`d+q-1`$ the multiplication maps have kernels of total dimension at least $`q\binom{a-r+1}2`$, although none of them is surjective.
 
 ## Idea of the proof
 
