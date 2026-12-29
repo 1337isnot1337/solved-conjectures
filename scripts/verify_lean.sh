@@ -12187,6 +12187,18 @@ modules=(
   Conjectures.RandomGraphRigidity.Sparse
   Conjectures.RandomGraphRigidity.Tensor
   Conjectures.RandomGraphRigidity
+  Conjectures.HouWangEvenLinearStars.AlmostRegular
+  Conjectures.HouWangEvenLinearStars.Config
+  Conjectures.HouWangEvenLinearStars.Core
+  Conjectures.HouWangEvenLinearStars.Count
+  Conjectures.HouWangEvenLinearStars.Defs
+  Conjectures.HouWangEvenLinearStars.Endgame
+  Conjectures.HouWangEvenLinearStars.Exact
+  Conjectures.HouWangEvenLinearStars.Lower
+  Conjectures.HouWangEvenLinearStars.Matching
+  Conjectures.HouWangEvenLinearStars.Spread
+  Conjectures.HouWangEvenLinearStars.Upper
+  Conjectures.HouWangEvenLinearStars
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

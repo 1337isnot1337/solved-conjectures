@@ -20621,7 +20621,19 @@ run_cmd do
     `RandomGraphRigidity.beta_tendsto,
     `RandomGraphRigidity.lemma_eight,
     `RandomGraphRigidity.lemma_nine,
-    `RandomGraphRigidity.lemma_ten]
+    `RandomGraphRigidity.lemma_ten,
+    `HouWangEvenLinearStars.star_extremizers,
+    `HouWangEvenLinearStars.star_turan_number,
+    `HouWangEvenLinearStars.star_pair_extremizers,
+    `HouWangEvenLinearStars.star_pair_turan_number,
+    `HouWangEvenLinearStars.tree_extremizers,
+    `HouWangEvenLinearStars.tree_turan_number,
+    `HouWangEvenLinearStars.core_graph,
+    `HouWangEvenLinearStars.extra_trace_card,
+    `HouWangEvenLinearStars.extra_trace_four,
+    `HouWangEvenLinearStars.allowed_four_counts,
+    `HouWangEvenLinearStars.coreSize_four,
+    `HouWangEvenLinearStars.star_turan_number_four]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

@@ -2900,3 +2900,4 @@ import Conjectures.MauldinMatrixSubrings
 import Conjectures.HallTenenbaumMinimum
 import Conjectures.FoxWigdersonRemovalThresholds
 import Conjectures.RandomGraphRigidity
+import Conjectures.HouWangEvenLinearStars

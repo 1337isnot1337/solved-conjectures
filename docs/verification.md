@@ -6147,6 +6147,10 @@ The Lean module [`PolynomialRemovalThresholdsDense.lean`](../lean/Conjectures/Po
 
 Farzan Ahmed Hossain and Claude Opus 5.6 contributed [#3863](https://github.com/1337isnot1337/solved-conjectures/pull/3863). [Run 52562164736](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52562164736/job/162632181421) checked the 16 modules and audited 21 declarations.
 
+## Hou–Wang’s even linear stars and expanded trees
+
+The Lean module [`HouWangEvenLinearStars.lean`](../lean/Conjectures/HouWangEvenLinearStars.lean) proves the exact maximum and the classification of all extremal families for large orders, for linear stars, for linear stars together with pairs of disjoint smaller stars, and for expanded trees. Direct arguments replace the cited theorems of Chung–Frankl and Füredi–Jiang, and no published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/hou-wang-even-linear-stars/FORMALIZATION.md).
+
 ## Krivelevich–Lew–Michaeli on the rigidity of random graphs
 
 The Lean module [`RandomGraphRigidity.lean`](../lean/Conjectures/RandomGraphRigidity.lean) proves the theorem for all edge probabilities with $`np/\log n\to\infty`$, its version for global rigidity, the sharpness of the constant and every numbered statement of the written proof. No published theorem is assumed. A finite variance argument replaces the Aldous–Hoover theorem. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/random-graph-rigidity/FORMALIZATION.md).

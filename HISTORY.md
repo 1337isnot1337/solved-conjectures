@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Lean proof on Hou–Wang’s even linear stars and expanded trees
+
+New Lean modules prove [the exact maximum and all extremal families for linear stars with an even number of petals and for expanded trees](results/hou-wang-even-linear-stars/FORMALIZATION.md) for large orders. Direct arguments replace the theorems of Chung–Frankl and Füredi–Jiang.
+
 ## 29 December 2026 — Lean proof on the rigidity of random graphs
 
 New Lean modules prove that [random graphs are rigid in almost every dimension that their number of edges allows](results/random-graph-rigidity/FORMALIZATION.md), with the version for global rigidity and the sharpness of the constant. A finite variance argument replaces the Aldous–Hoover theorem.
