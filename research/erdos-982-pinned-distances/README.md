@@ -1,5 +1,7 @@
 # Erdős’s convex-polygon pinned-distance conjecture
 
+**Source update, 29 December 2026.** [Peiwei Wu and Qian Peng](https://zenodo.org/records/24991624/files/pinned-distances-constant-width-bodies-obstructions-erdos-982.pdf#page=1) give Fishburn’s summed lower bound $`\binom n2`$ for points on a boundary of constant width, allowing corners. Averaging and rounding then give a pin with at least $`\lfloor n/2\rfloor`$ distinct positive distances. The same manuscript discusses polygons approaching ellipses. These conditions differ from the two-cap hypothesis below. The general polygon problem is outside the scope of both results.
+
 Tracking issue: [#318](https://github.com/1337isnot1337/solved-conjectures/issues/318). See also [near-injective pinned distances via curvature](CURVATURE.md).
 
 **Status: partial result, not a resolution.** Started 2026-11-24 at 07:20:09 UTC. We prove the full floor(n/2) target at every order for convex polygons admitting a two-cap partition. This covers arbitrary finite strictly convex samples on the boundary of a centrally symmetric body, even when the selected points themselves have no symmetry. The classical cap lemma is not ours. We have not established priority for the application of that lemma below.

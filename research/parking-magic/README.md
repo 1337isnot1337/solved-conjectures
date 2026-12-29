@@ -1,5 +1,9 @@
 # Hill–Luo–Trinh–Vindas-Meléndez's conjecture
 
+**Source update, 29 December 2026.** [Edwin Chan](https://aixiv.online/abs/2611.03093) and [Scott Schubr](https://zenodo.org/records/25136128/files/Parking_Function_Polytopes_Magic_Positivity_ed3.pdf#page=1) report counterexamples to Conjecture 8.1 in dimension 14. Both first versions date to 26 November. Schubr’s third edition also proves magic positivity in dimensions 3 through 13. A negative magic coefficient alone does not decide whether the Ehrhart numerator has only real zeros.
+
+[Khaled Abdelli’s paper](https://zenodo.org/records/25154714/files/b_parking_magic.pdf#page=1) treats dimensions through six. [Vlad Podoliako’s second version](https://zenodo.org/records/25423316/files/parking_paper_v2.pdf#page=1) gives a negative quadratic Ehrhart coefficient in each dimension from 14 through 40. His [revision notice](https://doi.org/10.5281/zenodo.25423316) withdraws the proposed monotone interlacing in version 1.
+
 Research checkpoint, 2026-11-21. Issue:
 <https://github.com/1337isnot1337/solved-conjectures/issues/172>.
 No complete resolution is claimed or counted.
@@ -44,7 +48,7 @@ n. Every latter coefficient is at least one. A theorem preserving
 magic positivity under these increments would settle the conjecture;
 no such theorem has been established here.
 
-## Prior-resolution search
+## Prior-resolution search on 21 November 2026
 
 Exact title, author, conjecture, and magic-positivity searches in both
 search engines found the original paper, the July partial-permutohedron

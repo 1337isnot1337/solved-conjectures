@@ -1,5 +1,7 @@
 # Marcus–de Oliveira conjecture: acyclic local-unitary composition
 
+**Source update, 29 December 2026.** [Valery Asiryan’s Theorem for order four](https://arxiv.org/abs/2612.28466v2) addresses real normal matrices. The composition condition below concerns complex normal matrices of arbitrary order with a restriction on their eigenbases.
+
 2026-11-24. Partial theorem for arbitrary order, not a resolution of the unrestricted named conjecture. No novelty or priority claim. This is a distinct continuation of the composition obstacle in issue #57, released by its previous workers.
 
 ## Target and source screen

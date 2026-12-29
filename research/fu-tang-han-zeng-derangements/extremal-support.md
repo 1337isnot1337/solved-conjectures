@@ -1,5 +1,7 @@
 # Fu–Tang–Han–Zeng conjecture: exact support and Catalan extreme coefficients
 
+**Source update, 29 December 2026.** [Yassine Smara’s 3 December paper](https://doi.org/10.5281/zenodo.24798526) gives the full gamma-positivity result, including the evaluation at $-1$. Smara also contributed the [written proof and Lean formalization](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fu-tang-han-zeng-gamma/README.md) to this collection. The support and extreme coefficients below are partial results from the earlier investigation.
+
 **Partial result only.** Let $G_n(t)$ be the excedance enumerator of $123$-avoiding derangements of length $n$, as in [Fu–Tang–Han–Zeng, Conjecture 5.11](https://arxiv.org/html/1805.08945v2#S5). This note determines its exact support, and determines the first and last coefficients when $3\mid n$. It does not establish general gamma-nonnegativity or strictly positive central gamma coefficients. In particular, positivity of a coefficient of $G_n(t)$ alone does not imply central gamma-positivity.
 
 **Theorem.** For $n\ge1$,

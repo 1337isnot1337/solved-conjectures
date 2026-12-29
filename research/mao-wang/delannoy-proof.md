@@ -322,4 +322,4 @@ Every real root is strictly negative by (10). This proves the theorem.
 
 ## Scope of the conclusion
 
-The proof establishes the full Delannoy clause for all $n\geq0$, assuming no numerical root data or unproved recurrence property. It does not establish the Eulerian clause, any higher matrix power, or consecutive interlacing of the squared rows. The full Mao–Wang conjecture remains an active target.
+The proof establishes the full Delannoy clause for all $n\geq0$, assuming no numerical root data or unproved recurrence property. It does not establish the Eulerian clause, any higher matrix power, or consecutive interlacing of the squared rows. [Qihang Xie’s 28 November deposit](https://doi.org/10.5281/zenodo.24630779) also reports both square cases. See the comparison of statements above.
