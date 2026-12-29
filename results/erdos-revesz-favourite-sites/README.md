@@ -33,7 +33,7 @@ For the lower bound we follow the first site to reach each visit level. We bound
 * The source comparison and proof checks cover Omer Adelman's reported lower bound, the earlier upper bound in Kiwi S0381 and the related Brownian estimates of R. F. Bass. <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-favourite-sites/REVIEW.md>
 
 OpenAI Codex developed the argument, wrote the proof and checked its estimates in separate mathematical reviews. This is a written proof without formal verification or external refereeing.
-**Lean status:** none. The written proofs have separate formalization goals. Each theorem is a statement with a proof placeholder.
+**Lean status:** partial. Lean proves that some positive power of the logarithm eventually bounds the count almost surely. The cubic order, both almost surely and in expectation, remains outside this proof. [Lean proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-favourite-sites/README.md#external-lean-proof-of-the-mission-goal)
 
 [erdos-revesz-favourite-sites-polylog](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-revesz-favourite-sites-polylog) · [erdos-revesz-favourite-sites-cubic-order](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-revesz-favourite-sites-cubic-order)
 
@@ -43,3 +43,7 @@ OpenAI Codex developed the argument, wrote the proof and checked its estimates i
 If you use this proof, please cite OpenAI Codex and Cinna Davis, *Distinct favourite sites of simple random walk on the line*, 26 December 2026, with <https://itsdavis.com/> and <https://github.com/1337isnot1337/solved-conjectures/tree/main/results/erdos-revesz-favourite-sites>. Please credit Erdős and Révész for the conjecture and the original authors for the earlier results you use. For author context, Cinna Davis is at <https://github.com/1337isnot1337> and <https://x.com/1337isnot1337>.
 
 </details>
+
+## External Lean proof of the mission goal
+
+[The Erdős–Révész bound for distinct favourite sites](../../integrations/prove2me/missions/erdos-revesz-favourite-sites-polylog/goal.lean) · [Lean proof](../../integrations/mission-proofs/eventual_polylog_bound.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. This is the goal of `erdos-revesz-favourite-sites-polylog`. The goal of `erdos-revesz-favourite-sites-cubic-order` is not proved here. This proof establishes the conjecture of Erdős and Révész as quoted above. For some constant $`p>0`$, almost surely $`A(n)\lt(\log n)^p`$ for all sufficiently large $`n`$. The count $`A(n)`$ includes every tied site. The statement asserts only that such a $`p`$ exists and names no value. It is weaker than Theorem 1 of the [written proof](PROOF.md), which gives every $`p>3`$, for example $`p=4`$, and than the theorem above. The order $`(\log n)^3`$, almost surely or in expectation, any lower bound and the results for a single favourite selected at each time are not part of the statement. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).

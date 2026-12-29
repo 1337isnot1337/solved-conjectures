@@ -115,6 +115,12 @@ MISSIONS = [
     "erdos-lovasz-simmons-straus-line-crossings/goal",
     "erdos-ney-random-intervals/goal",
     "erdos-revesz-cube-centres-records/erdos-revesz-cube-centres-uniform-law",
+    "erdos-revesz-local-time-histogram/goal",
+    "erdos-revesz-favourite-sites-polylog/goal",
+    "erdos-revesz-longest-head-runs/goal",
+    "erdos-three-color-clique-cover-maximum/goal",
+    "erdos-three-color-clique-cover-maximum/erdos-three-color-clique-cover-equality",
+    "erdos-uniform-dichromatic/goal",
 ]
 
 

@@ -1,5 +1,7 @@
 # Full formalization campaign
 
+[Jayden’s six mission proofs](https://github.com/1337isnot1337/solved-conjectures/pull/3800) cover the visit-class limit, the fair-coin tie test and three-colour covers, with partial results on favourite sites and edge deletion.
+
 Lean covers the [random series and part of the lemniscate bound](verification.md#random-series-and-weighted-lemniscates).
 
 Farzan Ahmed Hossain and Claude Opus 5.6 formalized Zanello’s threshold, rigid functions, homomorphism thresholds, independence degeneracy and Erdős’s Gaussian limit. See [twelve more formalizations](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification.md#twelve-lean-formalizations).

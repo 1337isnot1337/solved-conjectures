@@ -2,7 +2,7 @@
 
 [Lean source](../../lean/Conjectures/ErdosVertexCriticalOrientations.lean) · [Written proof](README.md)
 
-The theorem of the written proof for a fixed number of colours is formalized, including the statements for two colours and one colour. The [balanced estimate](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-vertex-critical-orientations/README.md#external-lean-proof-of-the-mission-goal) has a separate Lean proof. The [uniform estimates](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-vertex-critical-orientations/PATHS.md) still have a written proof only.
+The theorem of the written proof for a fixed number of colours is formalized, including the statements for two colours and one colour. The [balanced estimate](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-vertex-critical-orientations/README.md#external-lean-proof-of-the-mission-goal) has a separate Lean proof. A [separate Lean proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-vertex-critical-orientations/README.md#external-lean-proof-of-uniform-bounds) gives two uniform bounds as the dichromatic number grows. The [path-host estimates](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-vertex-critical-orientations/PATHS.md) and the lower bound in terms of host order still rely on the written proof.
 
 ## Definitions
 

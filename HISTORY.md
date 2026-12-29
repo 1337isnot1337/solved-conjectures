@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Six mission proofs by Jayden
+
+[Jayden](https://github.com/Jaaaayden) used Claude Opus 5.6 to prove [six statements](https://github.com/1337isnot1337/solved-conjectures/pull/3800). They settle the ranked claims about the largest visit class, ties among the longest head runs and three-colour clique covers. Two further proofs give an eventual polylogarithmic bound for distinct favourite sites and uniform bounds for edge deletion. The cubic order of the favourite-site count remains open in Lean.
+
 ## 28 December 2026 — Random series and weighted lemniscates
 
 OpenAI Codex completed the [Dvoretzky–Erdős majorant proof](results/erdos-random-series-convergence/README.md#lean-verification) using Jaaaayden’s formalization of the distinct-frequency theorem with Claude Opus 5.6. A [separate Lean proof](results/erdos-lemniscate-integral-maximum/README.md#lean-verification) rules out the monomial as a maximizer in every degree at least four. The classification of maximizers remains a written result.

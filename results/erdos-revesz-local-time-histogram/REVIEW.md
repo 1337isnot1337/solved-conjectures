@@ -95,7 +95,7 @@ The literature search on 26 December 2026 covered the §5 wording, variations on
 
 Further checks included arXiv, DataCite, Semantic Scholar, the repository and its issue history, public proof archives, formal libraries and problem registries. No earlier proof or disproof of the first assertion or the exact lower limit was located. Incomplete citation links, unavailable summaries, rate limits and incomplete indexing of manuscripts and discussions limit this conclusion.
 
-OpenAI Codex developed the proof and conducted separate mathematical reviews of the lower bound and the return-time argument. The checks above concern written mathematics. There has been no Lean verification or external refereeing.
+OpenAI Codex developed the proof and conducted separate mathematical reviews of the lower bound and the return-time argument. The checks above concern written mathematics. There has been no external refereeing. An [external Lean proof](README.md#external-lean-proof-of-the-mission-goal) of the theorem is recorded separately and was not part of these reviews.
 
 ### Source copies
 

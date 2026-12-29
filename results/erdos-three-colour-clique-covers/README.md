@@ -26,7 +26,7 @@ The paper leaves rounding and the range of orders unspecified. Our theorem gives
 * The review compares the printed question with the theorem, checks the argument and describes the scope of the literature search. <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-three-colour-clique-covers/REVIEW.md>
 
 OpenAI Codex developed the proof and checked the argument in separate review passes. This is a written proof without Lean verification or external refereeing.
-**Lean status:** none. The [formalization plan](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-three-color-clique-cover-maximum) groups the statements from this paper. Each theorem awaits a proof.
+**Lean status:** full. Lean proves the eventual maximum and characterizes all extremizers. The proof gives no explicit threshold or value at 15 vertices. [Maximum](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-three-colour-clique-covers/README.md#external-lean-proof-of-the-mission-goal) · [Equality cases](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-three-colour-clique-covers/README.md#external-lean-proof-of-a-mission-statement)
 
 <details>
 <summary>Citation</summary>
@@ -34,3 +34,11 @@ OpenAI Codex developed the proof and checked the argument in separate review pas
 If you use this proof, please cite OpenAI Codex and Cinna Davis, *Monochromatic clique covers of three-coloured complete graphs*, 26 December 2026, with <https://itsdavis.com/> and <https://github.com/1337isnot1337/solved-conjectures/tree/main/results/erdos-three-colour-clique-covers>. Please credit the 1986 authors for the question and R. E. Greenwood and A. M. Gleason for the finite-field colouring used at order 15. For author context, see <https://github.com/1337isnot1337> and <https://x.com/1337isnot1337>.
 
 </details>
+
+## External Lean proof of the mission goal
+
+[Monochromatic clique covers of three-coloured complete graphs](../../integrations/prove2me/missions/erdos-three-color-clique-cover-maximum/goal.lean) · [Lean proof](../../integrations/mission-proofs/eventual_maximum.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. This proves the value of the maximum. There is an $`N`$ such that for every $`n\ge N`$ the edges of every three-coloured $`K_n`$ can be covered by at most $`\lfloor2n^2/5\rfloor+5`$ monochromatic cliques, and some three-colouring needs exactly that many. The statement gives no value for $`N`$. It does not describe the colourings that attain the maximum. The equality statement below does. The value 105 at $`n=15`$ is not part of either statement. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).
+
+## External Lean proof of a mission statement
+
+[Every extremal three-colouring has the five-part form](../../integrations/prove2me/missions/erdos-three-color-clique-cover-maximum/erdos-three-color-clique-cover-equality.lean) · [Lean proof](../../integrations/mission-proofs/eventual_equality_iff.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. This is an additional goal of the same mission. There is an $`N`$ such that for every $`n\ge N`$ a three-colouring of $`K_n`$ has cover number exactly $`\lfloor2n^2/5\rfloor+5`$ if and only if, up to permuting the colours, it comes from the five-part construction above with the allowed green changes. On its own this does not say that the value is the maximum. Together with the mission goal above, it gives the theorem in §1 of the [written proof](PROOF.md), with the maximum and all maximisers for all sufficiently large $`n`$. The statement gives no value for $`N`$. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).

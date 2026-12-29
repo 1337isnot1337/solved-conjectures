@@ -36,7 +36,7 @@ For the upper bound, stop at the $`K`$th return to zero. The edge crossings on e
 * The source comparison and proof checks discuss the second assertion about the minimum, earlier results on once-visited sites and the methods used here. <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-local-time-histogram/REVIEW.md>
 
 OpenAI Codex developed the argument, wrote the proof and checked the estimates. This is a written proof without Lean verification or external refereeing.
-**Lean status:** none. The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-revesz-local-time-histogram) is a statement with a proof placeholder. The result has a written proof only.
+**Lean status:** full. Lean proves the almost sure limit inferior of one half with visits counted from step one. The remark about counting the starting visit is separate. [Lean proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-local-time-histogram/README.md#external-lean-proof-of-the-mission-goal)
 
 <details>
 <summary>Citation</summary>
@@ -44,3 +44,7 @@ OpenAI Codex developed the argument, wrote the proof and checked the estimates. 
 If you use this proof, please cite OpenAI Codex and Cinna Davis, *The lower envelope of the largest class of equally visited sites*, 26 December 2026, with <https://itsdavis.com/> and <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-local-time-histogram/PROOF.md>. Please credit Erdős and Révész for the question and cite the original sources for earlier results you use. For author context, Cinna Davis is at <https://github.com/1337isnot1337> and <https://x.com/1337isnot1337>.
 
 </details>
+
+## External Lean proof of the mission goal
+
+[The largest class of equally visited sites on the line](../../integrations/prove2me/missions/erdos-revesz-local-time-histogram/goal.lean) · [Lean proof](../../integrations/mission-proofs/liminf_eq_half_almost_surely.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. This proves the theorem above. For the walk started at 0, with visits counted from step 1 through step $`n`$, almost surely the lower limit of $`M_n\log\log n/\log n`$ is $`1/2`$. The Lean statement says that, almost surely, for every $`\varepsilon>0`$ the ratio is eventually above $`1/2-\varepsilon`$ and infinitely often below $`1/2+\varepsilon`$. The remark that the maximum $`M_n^{(0)}`$, which also counts the starting visit, has the same normalized lower limit is not part of the statement. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).
