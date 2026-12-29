@@ -24,19 +24,19 @@ Each representative is a zero-based increasing list of retained row indices, e.g
 
 | ID | Representative | Count | qdim | minSupport | Status |
 |---|---|---:|---:|---:|---|
-| 5a | F4:01236 | 56 | 5 | 1 | open |
+| 5a | F4:01236 | 56 | 5 | 1 | [excluded](RANK-FOUR-F4-LEAF-CUBIC-MOMENT.md) |
 | 5b | F4:01246 | 48 | 5 | 1 | open |
 | 5c | F4:01346 | 50 | 5 | 1 | open |
-| 5d | F4:01256 | 12 | 5 | 1 | open |
-| 5e | F4:02456 | 8 | 5 | 1 | open |
-| 5f | F4:12456 | 8 | 5 | 1 | open |
+| 5d | F4:01256 | 12 | 5 | 1 | [excluded](RANK-FOUR-F4-LEAF-CUBIC-MOMENT.md) |
+| 5e | F4:02456 | 8 | 5 | 1 | [excluded](RANK-FOUR-F4-LEAF-CUBIC-MOMENT.md) |
+| 5f | F4:12456 | 8 | 5 | 1 | [reflection, open](RANK-FOUR-F4-LEAF-CUBIC-MOMENT.md) |
 | 5g | F4:02467 | 11 | 5 | 2 | open |
 | 5h | F5:23567 | 1 | 5 | 1 | open |
 | 6a | F4:012346 | 48 | 4 | 1 | [excluded](RANK-FOUR-SIX-TYPE-ISOLATED-LEAF-PENCILS.md) |
-| 6b | F4:012356 | 6 | 5 | 1 | open |
+| 6b | F4:012356 | 6 | 5 | 1 | [excluded](RANK-FOUR-F4-LEAF-CUBIC-MOMENT.md) |
 | 6c | F4:012456 | 8 | 4 | 1 | [excluded](RANK-FOUR-SIX-TYPE-ISOLATED-LEAF-PENCILS.md) |
 | 6d | F4:023456 | 8 | 4 | 1 | [excluded](RANK-FOUR-SIX-TYPE-ISOLATED-LEAF-PENCILS.md) |
-| 6e | F4:123456 | 4 | 5 | 1 | open |
+| 6e | F4:123456 | 4 | 5 | 1 | [reflection, open](RANK-FOUR-F4-LEAF-CUBIC-MOMENT.md) |
 | 6f | F4:012467 | 40 | 4 | 2 | open |
 | 6g | F4:013467 | 7 | 4 | 2 | open |
 | 6h | F4:024567 | 1 | 4 | 2 | open |
@@ -86,8 +86,8 @@ for(let n=5;n<=7;n++){
 console.log(JSON.stringify(out,null,2));
 ```
 
-The code verifies the finite organization of **structural types** only. The result of reconstructing any given type must still be proved for arbitrary multiplicities and exterior. The six completed seven-type proofs do that. The 7e reduction and final conjugate-rotation obstruction close its last two-site branch. The isolated-leaf pencil theorem excludes 6a, 6c and 6d and decouples 6i and 6j. The subsequent F5 arm theorem reconstructs 6i and bounds 6j; the minimal signed-cycle and extension dimension theorem then reconstructs 6j. The remaining entries marked open are unproved. The four-type connected path, unbalanced four-cycle, disconnected pair of rectangles and rank-two discrepancies at walk corank four also remain to be handled.
+The code verifies the finite organization of **structural types** only. The result of reconstructing any given type must still be proved for arbitrary multiplicities and exterior. The six completed seven-type proofs do that. The 7e reduction and final conjugate-rotation obstruction close its last two-site branch. The isolated-leaf pencil theorem excludes 6a, 6c and 6d and decouples 6i and 6j. The subsequent F5 arm theorem reconstructs 6i and bounds 6j; the minimal signed-cycle and extension dimension theorem then reconstructs 6j. The cubic diagonal-moment theorem excludes 6b and 5a/5d/5e; it also gives the two-shore reflection and active-support bounds for 6e and 5f, still open. The remaining entries marked open are unproved. The four-type connected path, unbalanced four-cycle, disconnected pair of rectangles and rank-two discrepancies at walk corank four also remain to be handled.
 
 ## 4. Attribution and limits
 
-The underlying signed star-complement classification is credited to [Zoran Stanić, Characterization of signed graphs with rank at most four using star complements, accepted July 31 2026](https://doi.org/10.26493/1855-3974.3666.43a). The [ProofAtlas Graph Reconstruction Conjecture record](https://www.proofatlas.ai/collaboration/graph-reconstruction-conjecture/) credits earlier low-corank spectral/finite-core routes and keeps the full problem open. Its retained proof is inaccessible. No claim of novelty for the classification, no complete prior-art priority guarantee, and no independent audit or formal verification of our ordinary-deck proofs yet. The ledger, six closed seven-type branches, and the five closed six-type branches remain on research.
+The underlying signed star-complement classification is credited to [Zoran Stanić, Characterization of signed graphs with rank at most four using star complements, accepted July 31 2026](https://doi.org/10.26493/1855-3974.3666.43a). The [ProofAtlas Graph Reconstruction Conjecture record](https://www.proofatlas.ai/collaboration/graph-reconstruction-conjecture/) credits earlier low-corank spectral/finite-core routes and keeps the full problem open. Its retained proof is inaccessible. No claim of novelty for the classification, no complete prior-art priority guarantee, and no independent audit or formal verification of our ordinary-deck proofs yet. The ledger, six closed seven-type branches, and the six closed six-type branches and three closed five-type branches remain on research.
