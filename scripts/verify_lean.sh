@@ -11615,6 +11615,39 @@ modules=(
   Conjectures.MetricCompletionsInd.Lavrentieff
   Conjectures.MetricCompletionsInd.Space
   Conjectures.MetricCompletionsInd
+  Conjectures.ErdosTuranConjugacyClassOrders.Approx
+  Conjectures.ErdosTuranConjugacyClassOrders.Asymp
+  Conjectures.ErdosTuranConjugacyClassOrders.Bands
+  Conjectures.ErdosTuranConjugacyClassOrders.Conditioning
+  Conjectures.ErdosTuranConjugacyClassOrders.Contour
+  Conjectures.ErdosTuranConjugacyClassOrders.Decay
+  Conjectures.ErdosTuranConjugacyClassOrders.Defs
+  Conjectures.ErdosTuranConjugacyClassOrders.Euler
+  Conjectures.ErdosTuranConjugacyClassOrders.Events
+  Conjectures.ErdosTuranConjugacyClassOrders.Exponents
+  Conjectures.ErdosTuranConjugacyClassOrders.Factor
+  Conjectures.ErdosTuranConjugacyClassOrders.HighSum
+  Conjectures.ErdosTuranConjugacyClassOrders.Limit
+  Conjectures.ErdosTuranConjugacyClassOrders.Local
+  Conjectures.ErdosTuranConjugacyClassOrders.LowSum
+  Conjectures.ErdosTuranConjugacyClassOrders.Mean
+  Conjectures.ErdosTuranConjugacyClassOrders.Model
+  Conjectures.ErdosTuranConjugacyClassOrders.Perron
+  Conjectures.ErdosTuranConjugacyClassOrders.PoissonCells
+  Conjectures.ErdosTuranConjugacyClassOrders.PrimeRemainder
+  Conjectures.ErdosTuranConjugacyClassOrders.PrimeSums
+  Conjectures.ErdosTuranConjugacyClassOrders.ProductTV
+  Conjectures.ErdosTuranConjugacyClassOrders.Sparse
+  Conjectures.ErdosTuranConjugacyClassOrders.Sums
+  Conjectures.ErdosTuranConjugacyClassOrders.TheoremA
+  Conjectures.ErdosTuranConjugacyClassOrders.TheoremB
+  Conjectures.ErdosTuranConjugacyClassOrders.ThresholdSums
+  Conjectures.ErdosTuranConjugacyClassOrders.Thresholds
+  Conjectures.ErdosTuranConjugacyClassOrders.Uniform
+  Conjectures.ErdosTuranConjugacyClassOrders.ZetaLower
+  Conjectures.ErdosTuranConjugacyClassOrders.ZetaRegion
+  Conjectures.ErdosTuranConjugacyClassOrders.ZetaStrip
+  Conjectures.ErdosTuranConjugacyClassOrders
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

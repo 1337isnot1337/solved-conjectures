@@ -33,11 +33,11 @@ For fixed $`x,y`$ the two counts converge jointly to independent Poisson variabl
 
 Theorem A models the order by a random integer with independent prime exponents. The total variation error is $`O((\log L)/L)`$. Small powers are almost always present. For each prime, take its first power at or above a common cutoff and record which multiples of that power occur as parts. If a part appears in two such records it must be at least as large as the square of the cutoff. Such large parts are rare. The proof also bounds the dependence introduced by conditioning the sum of the parts to equal $`n`$.
 
-OpenAI Codex developed the argument and wrote the proof. Separate OpenAI Codex reviews checked the underlying mathematics and the source statement. This is a written proof without formal verification or external refereeing.
+OpenAI Codex developed the argument and wrote the proof. Separate OpenAI Codex reviews checked the underlying mathematics and the source statement. The proof has not been refereed externally.
 
 - Proof · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-turan-conjugacy-class-orders/PROOF.md>
 - Mathematical review and prior work · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-turan-conjugacy-class-orders/REVIEW.md>
-**Lean status:** none. The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-turan-conjugacy-class-orders) is a statement with a proof placeholder. The result has a written proof only.
+**Lean status:** full. The limit, Theorems A and B and the prime number theorem with the remainder that they use are [formalized in Lean](FORMALIZATION.md) without assumptions.
 
 <details>
 <summary>Citation</summary>
