@@ -38,7 +38,7 @@ New Lean modules prove [the answer to the question of Gnuschke and Pommerenke](r
 
 ## 29 December 2026 — Lean proof on the depth of flats in the stretched grid
 
-New Lean modules prove [the conjecture of Bukh and Nivasch on the stretched grid](results/stretched-grid-flats/FORMALIZATION.md) in every dimension and for flats of every dimension. They also prove that the constant in the centerflat conjecture cannot be larger than conjectured.
+New Lean modules prove [the conjecture of Bukh and Nivasch on the stretched grid](results/stretched-grid-flats/FORMALIZATION.md) for $`0\le k\lt d`$. A single point set works for all these dimensions in the second theorem. The upper bound shows that the proposed constant in the centerflat conjecture cannot be increased.
 
 ## 29 December 2026 — Partial Lean proof on self-normal numbers from the Cantor set
 

@@ -1,5 +1,7 @@
 # Lean formalization of the depth of flats in the stretched grid
 
+[Farzan Ahmed Hossain](https://github.com/1337isnot1337/solved-conjectures/pull/3851) contributed the Lean formalization with Claude Opus 5.6. The written proof is by Claude and Cinna Davis.
+
 Both theorems of the [written proof](PROOF.md) are proved in Lean 4 with Mathlib, together with its gluing lemma and its proposition on families of affine functions. No published theorem is assumed. The axioms are `propext`, `Classical.choice` and `Quot.sound`.
 
 [Main Lean source](../../lean/Conjectures/StretchedGridFlats.lean)
@@ -28,7 +30,7 @@ theorem depth_stretchedGrid_le {d k : ℕ} (hk : k < d) {ε : ℝ} (hε : 0 < ε
       (depth (stretchedGrid d m) F : ℝ) ≤ ((k + 1 : ℝ) / (k + d + 1) + ε) * (m : ℝ) ^ d
 ```
 
-**Theorem 2** is `exists_points`. For $`d\ge1`$ and every $`n`$ there is a set of $`n`$ points in $`\mathbb R^d`$ in which every $`k`$-flat has depth at most the following number.
+**Theorem 2** is `exists_points`. For $`d\ge1`$ and every $`n`$ there is a set of $`n`$ points in $`\mathbb R^d`$ in which every $`k`$-flat with $`0\le k\lt d`$ has depth at most the following number.
 
 ```math
 \frac{k+1}{k+d+1}\,n+2^d-1

@@ -30,6 +30,23 @@
 | [Disjoint convex tilings](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/disjoint-convex-tilings/FORMALIZATION.md) | The regularity theorem rules out disjoint tilings in weakly compactly generated Banach spaces, including Hilbert spaces. | [#3805](https://github.com/1337isnot1337/solved-conjectures/pull/3805) | [Run 52432621531](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52432621531/job/162195888571) |
 | [Packing and covering constants](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hilbert-renorming-packing-constant/FORMALIZATION.md) | Partial. Lean proves the product theorem. The norm using 400 coordinates and the answer to Problem 7.4 assume Levenshtein’s packing bound. | [#3806](https://github.com/1337isnot1337/solved-conjectures/pull/3806) | [Run 52433590502](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52433590502/job/162199153510) |
 
+## Flats and liftings
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed these ten Lean formalizations with Claude Opus 5.6.
+
+| Result | What Lean proves | Contribution | Lean check |
+| --- | --- | --- | --- |
+| [Depth of flats](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stretched-grid-flats/FORMALIZATION.md) | One point set gives upper bounds for every flat dimension below the ambient dimension. The matching lower bound for arbitrary point sets is a separate question. | [#3851](https://github.com/1337isnot1337/solved-conjectures/pull/3851) | [Run 52530103647](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52530103647/job/162521257996) |
+| [Hadamard gap series](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hadamard-gap-lower-growth/FORMALIZATION.md) | Lean proves the lower radial growth theorem for unbounded coefficients and checks the exceptional direction in the example. | [#3852](https://github.com/1337isnot1337/solved-conjectures/pull/3852) | [Run 52534151764](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52534151764/job/162535304988) |
+| [Liftings of product measures](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/liftings-respect-coordinates/FORMALIZATION.md) | A single lifting of the completed product measure works for every subset of the coordinates. The factors may be incomplete probability spaces. | [#3853](https://github.com/1337isnot1337/solved-conjectures/pull/3853) | [Run 52535345002](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52535345002/job/162539332074) |
+| [Approximation in the Cantor set](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cantor-mahler-koksma/FORMALIZATION.md) | The finite-degree example has positive Hausdorff dimension. The simultaneous example has full packing dimension in the Cantor set and Hausdorff dimension zero. | [#3854](https://github.com/1337isnot1337/solved-conjectures/pull/3854) | [Run 52536461581](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52536461581/job/162543240778) |
+| [Essential subsets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hegarty-essential-subsets/FORMALIZATION.md) | Partial. Lean bounds the maximum in terms of the number of primes that fit the diameter budget. The asymptotic formula remains a written result. | [#3855](https://github.com/1337isnot1337/solved-conjectures/pull/3855) | [Run 52537946075](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52537946075/job/162548236772) |
+| [Erdős 450](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-450-divisor-windows/FORMALIZATION.md) | Partial and unranked. Lean derives the window density and logarithmic threshold estimates assuming two bounds of Ford. | [#3856](https://github.com/1337isnot1337/solved-conjectures/pull/3856) | [Run 52545070790](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52545070790/job/162572755048) |
+| [Commensurators](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/just-infinite-commensurator-types/FORMALIZATION.md) | Lean constructs the two groups. It rules out a faithful continuous linear representation over a nonarchimedean local field. The implication for algebraic groups is in writing. | [#3857](https://github.com/1337isnot1337/solved-conjectures/pull/3857) | [Run 52547494235](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52547494235/job/162581293967) |
+| [Distinct circumradii](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-balog-distinct-circumradii/FORMALIZATION.md) | Partial. The large-set classification assumes the unit-circle bound from Erdős 104. The polygon counts do not require it. | [#3858](https://github.com/1337isnot1337/solved-conjectures/pull/3858) | [Run 52549059582](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52549059582/job/162586546137) |
+| [Terminal sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/welton-khudairi-tuite-terminal-set/FORMALIZATION.md) | Diameter four is the minimum for a finite connected graph without a terminal set. Counterexamples exist at every sufficiently large order. | [#3859](https://github.com/1337isnot1337/solved-conjectures/pull/3859) | [Run 52550145584](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52550145584/job/162590326513) |
+| [Suitable sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/free-groups-suitable-sets/FORMALIZATION.md) | Partial. For the case below the continuum, Lean proves both conditional statements. The consistency proof by forcing remains in writing. | [#3860](https://github.com/1337isnot1337/solved-conjectures/pull/3860) | [Run 52551561643](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52551561643/job/162595239909) |
+
 ## Rates and packing
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed these six Lean formalizations with Claude Opus 5.6.
@@ -459,6 +476,8 @@ The Lean module [`PachSelectionConstant.lean`](../lean/Conjectures/PachSelection
 ## Bukh–Nivasch on the depth of flats in the stretched grid
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stretched-grid-flats/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stretched-grid-flats/REVIEW.md) gives the reviewed versions, the points checked and the search for earlier work.
+
+The Lean module [`StretchedGridFlats.lean`](../lean/Conjectures/StretchedGridFlats.lean) proves both upper bounds on the depth of $`k`$-flats for $`0\le k\lt d`$, the gluing lemma and the proposition on families of affine functions. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/stretched-grid-flats/FORMALIZATION.md).
 
 ## Bukh–Matoušek–Nivasch on flats of codimension two that stab many triangles
 
@@ -6083,10 +6102,6 @@ The Lean module [`SubmaximalMinorsGin.lean`](../lean/Conjectures/SubmaximalMinor
 ## Erdős–Turán on orders of conjugacy classes
 
 The Lean module [`ErdosTuranConjugacyClassOrders.lean`](../lean/Conjectures/ErdosTuranConjugacyClassOrders.lean) proves the limit law, Theorems A and B with their rates and the prime number theorem with the remainder that they use. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-turan-conjugacy-class-orders/FORMALIZATION.md).
-
-## Bukh–Nivasch on the depth of flats in the stretched grid
-
-The Lean module [`StretchedGridFlats.lean`](../lean/Conjectures/StretchedGridFlats.lean) proves both upper bounds on the depth of flats, the gluing lemma and the proposition on families of affine functions. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/stretched-grid-flats/FORMALIZATION.md).
 
 ## Quantitative bounds for Erdős 450
 
