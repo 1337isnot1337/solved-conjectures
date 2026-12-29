@@ -6,6 +6,8 @@
 
 Every r-outregular oriented graph on 3r vertices with indegree at least r−1 contains a directed triangle if the induced digraph on the vertices of indegree r−1 is acyclic. This is a structural partial result over all r; the full conjecture remains open.
 
+**General degree bound.** [Anders Houlberg’s 23 December preprint](https://zenodo.org/records/25554266/files/caccetta_haggkvist_96a_palomar_v1.pdf#page=1) reports a Lean proof that minimum outdegree at least $`16933n/50000`$ forces a directed triangle. The threshold is still above $`n/3`$, where the structural assumptions here matter.
+
 [Proof and direct audit](PROOF.md) · [Research record](https://github.com/1337isnot1337/solved-conjectures/issues/302)
 
 [Deficient cycle cores and local attachments](CYCLE-CORES.md). The cycle-core supplement permits induced directed cycle components with bounded attachments and gives a separate local induced-cycle criterion.

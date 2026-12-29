@@ -2,9 +2,13 @@
 
 **Outside results.** [Steven Heilman’s submission](https://hexagonmath.org/2612.02085v2) reports a computer-assisted proof for all finite posets in the conjecture. It credits GPT Astra 6.3 and a strategy suggested by Swee Hong Chan. The bounded-incomparability results here are separate. We have not reproduced the outside computation.
 
-**Status:** Earlier partial result.
+**Status:** Earlier partial result. The papers below place the local comparison and rank-one arguments in context.
 
 **Lean status:** none.
+
+**Earlier comparison theorem.** [Kevin Fathi’s September paper, Theorem 38.9](https://zenodo.org/records/23002022/files/Balanced_Pairs_in_Eight_Thin_Posets%20%281%29.pdf#page=168), [deposited 27 September 2026](https://zenodo.org/records/23002022), already bounds the change in a pair’s comparison probability after deleting distant elements from either or both ends. Its error decays exponentially with the buffer size at fixed incomparability degree. Our reset argument controls total variation for the whole segment of the extension between two ranks. We claim no priority for exponential locality of comparisons.
+
+Fathi also gave an earlier [rank-one constraint](https://zenodo.org/records/23002022/files/Balanced_Pairs_in_Eight_Thin_Posets%20%281%29.pdf#page=109) on exterior weights. See the [comparison of the two factorizations](RANK-ONE-BOUNDARY.md).
 
 When each element is incomparable to at most a fixed number of elements, deleting remote ends of a reference linear extension changes a local comparison probability by an exponentially small amount. The proof gives a sharp local reset probability, an exact finite test that does not require slack above one-third, and a conditional finite-state criterion for a cutoff among posets avoiding a specified list of such local tests. It gives neither a new universal balance constant nor a new result at a particular thinness.
 
