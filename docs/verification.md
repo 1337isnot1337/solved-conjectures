@@ -6020,6 +6020,10 @@ The Lean module [`SubmaximalMinorsGin.lean`](../lean/Conjectures/SubmaximalMinor
 
 The Lean module [`ErdosTuranConjugacyClassOrders.lean`](../lean/Conjectures/ErdosTuranConjugacyClassOrders.lean) proves the limit law, Theorems A and B with their rates and the prime number theorem with the remainder that they use. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-turan-conjugacy-class-orders/FORMALIZATION.md).
 
+## Anil Kumar–Prajapati on noncommuting sets in unitriangular groups
+
+The Lean module [`UnitriangularCliques.lean`](../lean/Conjectures/UnitriangularCliques.lean) proves the asymptotic formula, the exact count for the largest two nilpotency indices and the failure of a single polynomial, without hypotheses. The sharper inequality on odd orders is derived from the written deficiency theorem for partial ovoids, which is an explicit hypothesis. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/unitriangular-cliques/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite
