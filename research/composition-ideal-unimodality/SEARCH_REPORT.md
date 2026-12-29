@@ -1,5 +1,7 @@
 # Exact counterexample search for composition ideals
 
+[Baris Ari’s 22 December paper](https://hexagonmath.org/pdf/2612.05927v1#page=1) reports a proof of Vatter’s Conjecture 2.6 for **every finite composition**. The [Lean statement](https://github.com/barislabs/vatter-unimodality/blob/c80f5add42c1dacda49ad869366b3fa64190de61/lean/VatterResult.lean#L40-L81) counts distinct words by weight, as in our search. The [project credits](https://github.com/barislabs/vatter-unimodality/blob/c80f5add42c1dacda49ad869366b3fa64190de61/README.md) describe the role of Codex in the proof and formalization. We compared the statement without rebuilding it. Our November computation covers only the hosts tested.
+
 Run date 27 November 2026. The target is a host composition whose principal ideal has a strict decrease followed by a strict increase in its rank counts. This would refute [Vatter's Conjecture 2.6](https://arxiv.org/html/2602.16355v3). Vatter reports exhaustive coverage through host weight 34. Chen reports a proof through six parts, and Zhang and Zhang give proofs for one-descent and bitonic hosts. [Chen](https://ssrn.com/abstract=7385218) · [Zhang and Zhang, Theorem 1.1](https://arxiv.org/html/2611.28619v1)
 
 ## Exact counting

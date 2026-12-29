@@ -1,5 +1,7 @@
 # Source and scope audit, 12 December 2026
 
+**Source update, 29 December 2026.** [Yanis Boudali, Theorem 1.1](https://doi.org/10.5281/zenodo.25138845) gives a further argument for the upper bound. [Tokengrinder’s Lean theorem](https://github.com/tokengr1nder/LevineHatGame/blob/7a205a532cf9a87c9a0a246ca40f207ed6e4af27/Hat720/Result.lean#L40-L46) gives the bound for almost everywhere measurable rules, measurable rules attaining it and equality of the finite supremum and the infinite value $`7/20`$. We matched the challenge and solution files to the [19 December Palomar entry](https://data.palomar-registry.org/entries/PALOMAR-2026-12-19-000278-v1.json) without rebuilding. The earlier Guo–Pei–Zhang claim is discussed below.
+
 ## Exact question
 
 [Buhler et al., version 8,

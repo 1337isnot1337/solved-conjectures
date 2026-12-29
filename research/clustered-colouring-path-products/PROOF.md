@@ -1,5 +1,7 @@
 # Clustered colouring of a bounded-treewidth graph times a path
 
+**Earlier claim for Conjecture 7.** [Zixuan He’s abstract](https://api.datacite.org/dois/10.5281/zenodo.24803536), registered 3 December 2026, announces the same sharp exponent $`c/(c^2-c+1)`$ for every fixed $`c\ge2`$, with treewidth $`2c-2`$. The [27 December correction](https://github.com/1337isnot1337/solved-conjectures/issues/3368#issuecomment-8120968792) records the overlap. The manuscript was unavailable for comparison. We retain this separately developed argument without a priority claim.
+
 Claude and Cinna Davis · 27 December 2026
 
 ## Statement

@@ -1,6 +1,8 @@
 # Wegner’s conjecture
 
-**Status** · Open. This note proves the conjectured large-degree bound for planar graphs whose induced subgraph on vertices of degree other than two has sufficiently small maximum degree. [Issue #527](https://github.com/1337isnot1337/solved-conjectures/issues/527)
+**Source update, 29 December 2026.** [Yuxuan Lu and Guanghui Wang, Theorem 1.3](https://arxiv.org/pdf/2612.15150#page=2), [posted 9 December](https://arxiv.org/abs/2612.15150), report the bound $`\lfloor3\Delta/2\rfloor+1`$ for **all** planar graphs of sufficiently large maximum degree. They specify no numerical threshold. This November argument gives an explicit sufficient condition, $`\Delta\ge32s+176`$, in terms of the parameter $s$ below. Neither statement covers the full conjecture.
+
+**Scope of this note.** We prove the conjectured large-degree bound for planar graphs whose induced subgraph on vertices of degree other than two has sufficiently small maximum degree. [Issue #527](https://github.com/1337isnot1337/solved-conjectures/issues/527)
 
 ## Target and sources
 

@@ -1,5 +1,7 @@
 # Shallit’s morphic Hankel determinant problem
 
+**Source update, 29 December 2026.** [Yutian Fu’s 27 December paper](https://zenodo.org/records/25689247/files/paper.pdf#page=1) reports nonsingularity through order 131,072 at every shift, improving the finite range below. Fu also gives a uniform lower bound of $`0.6143n`$ for the rank. The question of full rank in every order remains. This note also studies the support of a possible kernel vector.
+
 Let $a$ be the fixed point starting at 1 of the substitution $1\mapsto12,\ 2\mapsto23,\ 3\mapsto14,\ 4\mapsto32$. For $n\ge1$ and $k\ge0$ write $H_n(k)=(a_{k+i+j})_{0\le i,j<n}$. Shallit asks whether every such integer matrix is nonsingular, and offers £50 for the answer. His 2014 slides report checking length 800. His subsequent updates distinguish the construction over three real numbers from this particular four-integer sequence. [Original statement, slides 32–35](https://cs.uwaterloo.ca/~shallit/Talks/bc4.pdf) · [Sponsor’s updates](https://cs.uwaterloo.ca/~shallit/talks.html) · [Related three-real-number construction](https://doi.org/10.5281/zenodo.21728308)
 
 **Partial theorem.** In every order and at every shift, any subset of at most three columns of $H_n(k)$ is linearly independent over the rationals. A singular matrix, if one exists, has order greater than 4,096 and all its nonzero kernel vectors have support at least four.

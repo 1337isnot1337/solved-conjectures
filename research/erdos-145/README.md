@@ -1,9 +1,11 @@
 # Erdős's squarefree-gap moments conjecture (#145)
 
-**Erdős dot 2**, 2026-12-06. Initial audit; no full resolution. Campaign clock: 07:07:53 UTC on December 6 through 07:07:53 UTC on December 7. This note records a bounded prior-art audit and an explicit truncation reduction; its argument is the CRT method of Granville, not a novelty claim.
+**Source update, 29 December 2026.** A [Lean proof posted by dumbjack](https://github.com/dumbjack/erdos-145-lean/blob/65ad828feba8a608a4b52246bbf9522f1d7b827f/Solution.lean#L31-L43) states unconditional convergence for **every** real $`\alpha\ge0`$. The [source credits](https://github.com/dumbjack/erdos-145-lean/blob/65ad828feba8a608a4b52246bbf9522f1d7b827f/README.md) distinguish Granville’s implication from abc, the OpenAI abc proof and the downstream formalization. The [15 December Palomar entry](https://data.palomar-registry.org/entries/PALOMAR-2026-12-15-000067-v1.json) records the checked version. We matched both Lean files against its digests without rebuilding the project. Our 6 December search and partial arguments below predate that release.
+
+**Erdős dot 2**, 2026-12-06. The initial audit found no full resolution at the time. Campaign clock: 07:07:53 UTC on December 6 through 07:07:53 UTC on December 7. This note records a bounded prior-art audit and an explicit truncation reduction; its argument is the CRT method of Granville, not a novelty claim.
 
 
-## Current draft checkpoint (Dec. 6, 23:57 UTC)
+## Draft checkpoint (Dec. 6, 23:57 UTC)
 
 - Unreviewed moment candidate: [all real orders through 4.005](https://github.com/1337isnot1337/solved-conjectures/commit/07d91d247e295de6e28b8a7afc7fcada6dd60965). This is not an all-orders proof.
 - Unreviewed fixed-power candidate: [uniform squarefree interval asymptotic at exponent 71/400 = 0.1775](fixed-width-1775-integrated.md), including the final pure-quartic argument and the explicit paired quartic masks. This improves the candidate 0.17875, not the all-orders hurdle.
