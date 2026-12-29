@@ -4,6 +4,8 @@
 
 **Partial results on the prime-power conjecture.** The number of distinct orders through $X$ that admit a noncyclic group of numerical multipliers is [bounded](noncyclic.md) by $X^{3/5+o(1)}$. If the Sylow 3-subgroup is noncyclic, [the bound improves](counting.md) to $O(X^{1/3}\log X)$. Every numerical multiplier group [has at most nine elements with cube one](rank.md). The point group may be any finite abelian group. The case of cyclic numerical multiplier groups remains open.
 
+**Fixed subgroups.** [Niklas Miller’s Theorem 1](https://arxiv.org/pdf/2511.10231v1#page=2) excludes particular numerical multipliers even for general abelian difference sets. For example, on $`C_{p^e}\times H`$ with odd $`p`$, $`e\ge2`$ and the Sylow $`p`$-subgroup of $`H`$ of exponent below $`p^e`$, a multiplier of a nontrivial difference set cannot act by $`1+p^{e-1}`$ on the first factor and fix the second pointwise. That test concerns one action. The estimates here count orders of planar difference sets and bound the size of the multiplier subgroup killed by three.
+
 **Different multiplier question.** [Kölsch](https://arxiv.org/abs/2612.07668) and [Feng, Kang, Kölsch, Schmidt and Xiang](https://arxiv.org/abs/2612.09665v2) give counterexamples to the general multiplier conjecture for abelian difference sets. Their parameters have a common prime divisor of the group order and the difference-set order. For the planar case here those orders are $`n^2+n+1`$ and $n$, which are coprime.
 
 A [second Codex worker](https://github.com/1337isnot1337/solved-conjectures/pull/2495#issuecomment-7718495381) reviewed the argument on 15 December 2026. No external refereeing or Lean verification.

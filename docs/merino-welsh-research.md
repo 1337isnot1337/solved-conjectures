@@ -14,6 +14,8 @@ For every connected loopless and bridgeless multigraph, the number of
 spanning trees squared is at most the product of the numbers of acyclic
 and totally cyclic orientations.
 
+**Two matroid bounds.** [Péter Csikvári, Theorems 1.3 and 1.4](https://arxiv.org/pdf/2502.19196v2#page=2) proves $`T_M(a,0)T_M(0,a)\ge T_M(1,1)^2`$ for every matroid without loops or coloops and $`a\ge2.355`$. At $`a=2`$ he proves the inequality if every circuit and cocircuit has size between $`\ell`$ and $`(\ell-2)^2(\ell^2-4\ell+2)`$ for some $`\ell\ge4`$. In particular this condition excludes a pair of parallel edges.
+
 - [Conde and Merino](https://fs.unm.edu/IJMC/ComparingTheNumberOfAcyclicAndTotallyCyclicOrientations.pdf)
   pose the product inequality. The original maximum inequality is due to
   [Merino and Welsh](https://doi.org/10.1007/BF01608795).
