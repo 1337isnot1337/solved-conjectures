@@ -6,7 +6,7 @@ Date: 21 November 2026. The complete written proof passes this independent mathe
 
 I read Ferreira and Simon, *Mittag-Leffler functions and convex ordering*, arXiv:2512.04940v1, Remark 7(b), printed page 18. The conjecture is the usual stochastic decrease of M_alpha/Gamma(1-alpha) throughout the entire interval 0<alpha<1. It is stronger than the already known comparison with a unit exponential variable, and different from the mean-normalized convex ordering proved in Theorem C.
 
-Primary source: https://arxiv.org/pdf/2512.04940 .
+Primary source: https://arxiv.org/pdf/2512.04940v1#page=18 .
 
 ## Independent reconstruction
 

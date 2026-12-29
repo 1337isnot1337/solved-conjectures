@@ -1,6 +1,6 @@
 # Source, scope and prior work
 
-**28 December comparison.** [Kang, Kim and Zhang](https://arxiv.org/pdf/2612.33206#page=2) give a packing theorem for graphs of bounded fractional chromatic number. Applied to the $`d`$-cube and the complement of the host, its degree-product condition allows a missing fraction on the scale of $`(\log d)/d`$. Erdős 1035 asks for a **fixed** positive fraction independent of $`d`$.
+**28 December comparison.** [Theorem 1.3 of Kang, Kim and Zhang](https://arxiv.org/pdf/2612.33206v1#page=2) assumes a uniform bound on the fractional chromatic numbers of the open neighborhoods in one graph. The neighborhoods of a cube are independent sets. Applied to the $`d`$-cube and the complement of the host, its degree-product condition allows a missing fraction on the scale of $`(\log d)/d`$. Erdős 1035 asks for a **fixed** positive fraction independent of $`d`$.
 
 ## Statement
 

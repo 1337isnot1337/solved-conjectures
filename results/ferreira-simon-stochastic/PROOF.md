@@ -12,7 +12,7 @@ Rui A. C. Ferreira and Thomas Simon, *Mittag-Leffler functions and convex orderi
 ```
 
 
-is non-increasing in the usual stochastic order on $`(0,1)`$. Here $`Z_\alpha`$ is the standard positive stable random variable with Laplace transform $`\mathbb E e^{-tZ_\alpha}=e^{-t^\alpha}`$, and $`M_\alpha=Z_\alpha^{-\alpha}`$ has moment-generating function $`E_\alpha`$, the classical Mittag–Leffler function. Primary source: https://arxiv.org/pdf/2512.04940 .
+is non-increasing in the usual stochastic order on $`(0,1)`$. Here $`Z_\alpha`$ is the standard positive stable random variable with Laplace transform $`\mathbb E e^{-tZ_\alpha}=e^{-t^\alpha}`$, and $`M_\alpha=Z_\alpha^{-\alpha}`$ has moment-generating function $`E_\alpha`$, the classical Mittag–Leffler function. Primary source: https://arxiv.org/pdf/2512.04940v1#page=18 .
 
 The usual stochastic order is $`X\leq_{\mathrm{st}}Y`$ if $`\mathbb P(X>u)\leq\mathbb P(Y>u)`$ for every real $`u`$. We prove the conjecture by a simultaneous almost surely strictly decreasing coupling.
 

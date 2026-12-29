@@ -6,6 +6,8 @@
 
 The proof works more generally for a summable union of scaled shifted-power sets. The finite colors permit a thin-rectangle edge bound, and the remaining colors have arbitrarily small density at the smaller exponent’s scale.
 
+**Subsequent generalization.** [Boyang Hu and Chi Hoi Yip, Theorem 1.4 and Corollary 1.5](https://arxiv.org/html/2612.34858v1#S1.Thmtheorem4), treat a summable family of coefficients and a fixed nonzero shift. They exclude even finite unions of nontrivial product sets. With exponent $`k`$, the assumption of $`o(X^{1/k})`$ points outside the target forces the entire union to have that size. This contradicts the positive upper limit for retained points used here. The corollary treats shifted monomials in any finite number of variables.
+
 - [Complete proof and stronger theorem](PROOF.md)
 - [Independent audit and prior work](AUDIT.md)
 - [Exact Lean scope and reproduction](FORMALIZATION.md)

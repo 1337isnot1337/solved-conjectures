@@ -4,9 +4,11 @@
 
 **Prior work.** The order-type transfer and the resulting independence statement were already public, with a Lean proof, in [mnn31/erdos-lean](https://github.com/mnn31/erdos-lean/commit/e7de340be9c1828da18538feb254ee9dfcf3af42) and [google-deepmind/formal-conjectures pull request 7250](https://github.com/google-deepmind/formal-conjectures/pull/7250), both of 13 October 2026. Cite that work for the result. This page records a later derivation first committed on 26 November 2026. It is unranked and is not counted as a new resolution. [Details](PROOF.md)
 
-The order-type transfer preserves chromatic number at any regular uncountable cardinal. It connects the exact 1969 question with the cardinal-local forcing results of Baumgartner and Foreman–Laver. The separate $`\aleph_1`$ follow-up has conditional positive answers and is not settled here in ZFC.
+The order-type transfer preserves chromatic number at any regular uncountable cardinal. It connects the exact 1969 question with the cardinal-local forcing results of Baumgartner and Foreman–Laver. The proof here treats the separate $`\aleph_1`$ follow-up conditionally.
 
-A later theorem characterizes every possible vertex order for the two chromatic numbers at successive cardinals, conditional on the corresponding graph of that cardinality existing. The smaller-chromatic-number existence question remains open. The review distinguishes the classical ordinal decomposition from the new mixed-order construction. [Classification](MIXED-ORDER-SPECTRUM.md) · [Independent review](MIXED-ORDER-REVIEW.md)
+**Later result on the second question.** On 20 December 2026 [DotCSV and OpenAI Codex](https://github.com/dotcsv/ErdosProblems/blob/efbf9a1aee8aa74fde1d88ffca8554f38b807448/problems/919/README.md) reported a [ZFC proof in Lean](https://github.com/dotcsv/ErdosProblems/blob/efbf9a1aee8aa74fde1d88ffca8554f38b807448/problems/919/lean/Solution.lean#L22-L29) for chromatic number $`\aleph_1`$ on $`\omega_2^2`$. It uses [Manan Gupta’s transfer](https://github.com/google-deepmind/formal-conjectures/pull/7250). The statement covers all smaller order types. Its authors report local checking and pending specialist review. This leaves the independence statement for $`\aleph_2`$ unchanged.
+
+A later theorem characterizes every possible vertex order for the two chromatic numbers at successive cardinals, conditional on the corresponding graph of that cardinality existing. The general classification retains that existence hypothesis. The review distinguishes the classical ordinal decomposition from the new mixed-order construction. [Classification](MIXED-ORDER-SPECTRUM.md) · [Independent review](MIXED-ORDER-REVIEW.md)
 
 **Lean status:** none in the shared package.
 
@@ -14,7 +16,7 @@ A later theorem characterizes every possible vertex order for the two chromatic 
 
 ## External Lean proof of the mission goal
 
-[Two successive cardinals and the exact mixed ordinal powers](../../integrations/prove2me/missions/erdos-hajnal-ordinal-square-chromatic/goal.lean) · [Lean proof](../../integrations/mission-proofs/mixed_orders.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. The theorem is conditional on a graph of the smaller chromatic number on the cardinal itself. Whether ZFC proves that such a graph exists remains open. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).
+[Two successive cardinals and the exact mixed ordinal powers](../../integrations/prove2me/missions/erdos-hajnal-ordinal-square-chromatic/goal.lean) · [Lean proof](../../integrations/mission-proofs/mixed_orders.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. The theorem is conditional on a graph of the smaller chromatic number on the cardinal itself. The [external construction](https://github.com/dotcsv/ErdosProblems/blob/efbf9a1aee8aa74fde1d88ffca8554f38b807448/problems/919/lean/Solution.lean#L22-L29) addresses this hypothesis for $`\aleph_1`$ on $`\omega_2`$. Higher cardinals are separate. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).
 
 ## External Lean proof of a mission statement
 

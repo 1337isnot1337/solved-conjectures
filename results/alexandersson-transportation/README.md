@@ -4,6 +4,8 @@ Per Alexandersson conjectured that the Ehrhart $`h^*`$-polynomial of a classical
 
 **Result.** The conjecture is false. For every $m\ge2$, take row sums $(1,1,m)$ and column sums $(2,1^m)$. The numerator is $\sum_{j=0}^m\binom mj^2 z^j-mz$. At $m=12$ it violates the Laguerre inequality at $z=-1/5$, and exactly two of its twelve roots are nonreal. The polytope has dimension 24 and all 39 cells are available. For all sufficiently large $m$, the same family has at least a constant times $\sqrt{m\log m}$ nonreal zeros.
 
+**The same example in the literature.** [Alexandersson’s catalogue](https://github.com/PerAlexandersson/symmetricfunctions.com/blob/c99f6aa4da5e9d584c62203228f734d67c5acb33/tex-source/realRootedOpenProblems.tex#L1014-L1024) credits [Blake Stone](https://github.com/blakestone-x/math/blob/c71faf6e00f9cf2d9b9a12dc1c8e8edafd090a7d/Transportation-polytopes/manuscript.tex) with the same margins up to row order and the same certificate at $`z=-1/5`$. Stone gives the exact real-rooted range $`2\le m\le11`$. The growth bound here includes an extra factor of $`\sqrt{\log m}`$.
+
 [Written proof](proof.md) · [Exact checker](check.py) · [Source and priority](sources.md) · [Research issue](https://github.com/1337isnot1337/solved-conjectures/issues/814)
 
 **Review status.** The independent reviewer checked the margin count, the exact failure of the Laguerre inequality, the Sturm count and the proof for all sufficiently large $m$. [Review receipt](https://github.com/1337isnot1337/solved-conjectures/issues/814#issuecomment-7192093350)

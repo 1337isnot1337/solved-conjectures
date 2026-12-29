@@ -5,6 +5,8 @@
 
 ## Claim and evidence
 
+**Later comparison.** [Scott Schubr, edition 12, 12 December](https://research.luminaryoddities.org/LO-2026-0395/v/12) reports all multiplicity vectors for cycle lengths at most six, including all involution classes in type A. He credits the method of Davis and contributors and gives separate certificates. The length cutoff matters for the unbounded conjecture.
+
 The claim is an affirmative answer to Kurşungöz's entire conjecture.
 The proof concerns the coefficients of one polynomial at a time, for
 every permitted vector. The analytic estimates and computations are

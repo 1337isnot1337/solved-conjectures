@@ -32,6 +32,8 @@ reciprocal sum below two. We do not claim the conjecture in full.
 
 **Later result.** [Erdős Ledger](https://erdosledger.com/problems/124) reports approval of [Elias’s proof](https://conjectures.io/results/1d135701-6935-4607-853d-8f4d1301e859) of cofiniteness at every fixed positive cutoff for finite families of bases $`d_i\ge3`$ with gcd one and $`\sum_i 1/(d_i-1)\ge1`$. The denominator uses the base indexed by the summation variable. The split count above and the general sequence problem below are separate questions.
 
+[Will Howe, Grant Huffman, Jensen Kohlmeyer and Liam Kruer, Theorem 1](https://github.com/Ghuffy1/erdos-124/blob/aed32fe1e1c16954c178fa384f08855624f92984/paper/Powers.tex#L55-L85), dated 12 December 2026, also give cofiniteness after deleting any finite set of labels, under the same hypotheses with all bases at least three. This includes equality in the reciprocal sum. One may choose the cutoff above all deleted exponents. Conversely a fixed cutoff deletes only finitely many labels. [Plasma AI’s account](https://erdosproblems.ai/wiki/problems/diophantine_problems/E0124/claims/2026_12_12_howe_huffman_kohlmeyer_kruer) records the manuscript’s AI assistance and explains why the available times do not settle priority between the two reports. Neither cofiniteness statement alone gives the split count above.
+
 ## Density for general sequences
 
 In 1989 Erdős asked whether bounded gaps alone imply that the subset sums

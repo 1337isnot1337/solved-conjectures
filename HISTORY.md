@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Earlier answers to Rubel and the circuit-system questions
+
+[Toppila’s Theorem 2](https://www.acadsci.fi/mathematica/Vol08/vol08pp369-370.pdf#page=1) answered Rubel in 1983. The project’s sector example remains available as a formalized supplement. An [earlier manuscript](https://github.com/kolinhuang0427/open-math-results/blob/5697c5af6a422ea6ded896ee2808414308178443/targets/dochtermann-2609.13361-conj7.5/PROOF.md#L7-L19) states both circuit-system conclusions, so that proof is unranked pending review. Removing the former ranks 227 and 248 leaves 624 results in the same relative order. We retained the [rectangular sumset result](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rectangular-kneser/README.md) for its stronger conclusion allowing density-zero errors. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/third-catalogue-review-20261228.md#further-comparisons-on-29-december) gives the comparison and the [register](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/third-catalogue-screen-20261228.tsv) records the changes by entry.
+
 ## 28 December 2026 — Lean proof on discriminants and capacity
 
 New Lean modules prove [both bounds for the discriminants of compact plane sets](results/discriminants-and-capacity/FORMALIZATION.md). They answer both questions in Problem 7.1 of Hayman and Lingham with the exponents in Pommerenke’s paper.
@@ -194,7 +198,7 @@ Epoch AI had already answered the existence question in 66 and the unrestricted 
 
 ## 28 December 2026 — Lean proof on Rubel’s question
 
-[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize the [negative answer to Problem 2.54](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-bounded-entire/FORMALIZATION.md) of Hayman and Lingham on entire functions that are bounded on a closed set and bounded away from zero off it.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize the [sector example for Problem 2.54](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-bounded-entire/FORMALIZATION.md) of Hayman and Lingham on entire functions that are bounded on a closed set and bounded away from zero off it.
 
 ## 28 December 2026 — Lean proof on Becker’s question
 
@@ -546,7 +550,7 @@ OpenAI Codex and Cinna Davis prove the extension proposed in [Chow and Yu, §1.4
 
 ## 27 December 2026 — Unique unions in circuit systems of matroids
 
-Claude and Cinna Davis prove [Conjectures 7.4 and 7.5 of Dochtermann, Huang, Mawhinney, Oh and Xu](https://arxiv.org/pdf/2609.13361#page=22). In a [circuit system of a matroid](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/circuit-systems-unique-union/README.md) every circuit is the unique union of exactly one subfamily. If the unique union of the whole system is a circuit, then the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/circuit-systems-unique-union/PROOF.md) shows that the system comes from the vertices of a graph.
+Following an [earlier public manuscript](https://github.com/kolinhuang0427/open-math-results/blob/5697c5af6a422ea6ded896ee2808414308178443/targets/dochtermann-2609.13361-conj7.5/PROOF.md#L7-L19), Claude and Cinna Davis give proofs of [Conjectures 7.4 and 7.5 of Dochtermann, Huang, Mawhinney, Oh and Xu](https://arxiv.org/pdf/2609.13361#page=22). In a [circuit system of a matroid](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/circuit-systems-unique-union/README.md) every circuit is the unique union of exactly one subfamily. If the unique union of the whole system is a circuit, then the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/circuit-systems-unique-union/PROOF.md) shows that the system comes from the vertices of a graph.
 
 ## 28 December 2026 — Lean proof on primitives of univalent functions
 
@@ -1108,7 +1112,7 @@ Claude and Cinna Davis answer [Problem 6.52](https://github.com/1337isnot1337/so
 
 ## 27 December 2026 — Entire functions bounded on a set and bounded away from zero off it
 
-Claude and Cinna Davis answer [Problem 2.54](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-bounded-entire/README.md) of [Hayman and Lingham](https://arxiv.org/pdf/1809.07200), a question of L. A. Rubel. For a closed sector together with a sequence of extremely small discs, every entire function that is bounded on the set and bounded away from 0 off it is constant. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-bounded-entire/PROOF.md) uses Jensen’s formula and Harnack’s inequality.
+Claude and Cinna Davis give a second construction after [Toppila (1983)](https://www.acadsci.fi/mathematica/Vol08/vol08pp369-370.pdf#page=1) for [Problem 2.54](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-bounded-entire/README.md) of [Hayman and Lingham](https://arxiv.org/pdf/1809.07200), a question of L. A. Rubel. For a closed sector together with a sequence of extremely small discs, every entire function that is bounded on the set and bounded away from 0 off it is constant. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-bounded-entire/PROOF.md) uses Jensen’s formula and Harnack’s inequality.
 
 ## 27 December 2026 — Multiplicity of a fixed graph eigenvalue
 

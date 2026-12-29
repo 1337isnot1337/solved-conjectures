@@ -4,7 +4,7 @@
 
 We consider **Conjecture 5.4 (`conj:speed`)** from:
 
-> Hacene Djellout and Sen Yang, *Moderate Deviations and the One-Gap Phenomenon for the Hayashi-Yoshida Estimator under Poisson Sampling*, arXiv:2612.07201 (December 2026).
+> Hacene Djellout and Sen Yang, *Moderate Deviations and the One-Gap Phenomenon for the Hayashi-Yoshida Estimator under Poisson Sampling*, [arXiv:2612.07201v1](https://arxiv.org/pdf/2612.07201v1#page=10) (December 2026). The same statement is [Conjecture 5.5 in v2](https://arxiv.org/pdf/2612.07201v2#page=23).
 
 ### Model and Notation (Sections 3 and 5 of arXiv:2612.07201)
 
