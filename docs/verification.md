@@ -1,5 +1,9 @@
 # Verification
 
+## Random series and weighted lemniscates
+
+The [focused check](../integrations/mission-proofs/README.md#random-series-and-weighted-lemniscates) compares both random-series declarations with the original goals, checks the axioms and replays the kernel. Independent Codex reviews compared the [series theorem](../results/erdos-random-series-convergence/README.md#lean-verification) with the quantifiers in the paper and the [lemniscate estimates](../results/erdos-lemniscate-integral-maximum/README.md#lean-verification) with the original connected sublevel set and area measure. The estimates settle only part of the latter claim.
+
 ## Scope and attribution on 29 December
 
 The [follow-up review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/third-catalogue-review-20261228.md#further-comparisons-on-29-december) distinguishes the earlier answers to Rubel and the circuit-system questions from the separate Lean proofs here. The [register](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/third-catalogue-screen-20261228.tsv) lists the rank, scope, proof coverage and source comparisons for each of the 887 entries.

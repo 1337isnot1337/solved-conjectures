@@ -1,16 +1,18 @@
 # Full formalization campaign
 
+[Random series and weighted lemniscates](verification.md#random-series-and-weighted-lemniscates) have a complete and a partial Lean proof, respectively.
+
 Farzan Ahmed Hossain and Claude Opus 5.6 formalized Zanello’s threshold, rigid functions, homomorphism thresholds, independence degeneracy and Erdős’s Gaussian limit.
 
 On 28 December [eleven proofs](https://github.com/1337isnot1337/solved-conjectures/pull/3756) completed five ranked claims. They also cover the two ovals in odd degrees, two line-crossing bounds and the law for cube centres at a fixed time. The record-time law remains separate.
 
-The [nine mission proofs checked on 28 December](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/README.md#reproduce-the-checks) cover results in analysis, graph theory, set theory and geometry. The [partial proof table](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/lean-status-partial.md) records the remaining gaps.
+The [nine mission proofs checked on 28 December](../integrations/mission-proofs/README.md#reproduce-the-checks) cover results in analysis, graph theory, set theory and geometry. The [partial proof table](lean-status-partial.md) records the remaining gaps.
 
-The [GitHub proof review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/mission-statements-20261226.md) compares mission statements with catalogue claims. The [ranked scope review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/prove2me-20261226.md) lists Prove2Me proofs and gaps.
+The [GitHub proof review](verification/mission-statements-20261226.md) compares mission statements with catalogue claims. The [ranked scope review](verification/prove2me-20261226.md) lists Prove2Me proofs and gaps.
 
 [Recent Lean proofs and their scope](../HISTORY.md). The [half-rank test](https://github.com/1337isnot1337/solved-conjectures/pull/3109) for ideal clutters now has a shared Lean proof. Prove2Me accepted the [upper-tail bound for restricted two-stamp bases](https://prove2.me/submissions/b85119d8-92c9-40f3-9301-b7fb91e1d0be) and its three supporting lemmas.
 
-The [28 December scope review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/lean-scope-20261228.md) covers eight partial Lean formalizations. It identifies the hypotheses and remaining gaps in each proof.
+The [28 December scope review](verification/lean-scope-20261228.md) covers eight partial Lean formalizations. It identifies the hypotheses and remaining gaps in each proof.
 
 ## Balachandran–Mathew–Mishra’s linear rank question
 
@@ -1061,7 +1063,7 @@ are complete. Their actual matrix, signed-group, field, integer, and ideal
 definitions are connected internally; the final statements retain no
 unproved structural or number-theoretic hypotheses.
 
-The [eight verification records](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/lean-receipts-20261227.md#hadamard) list each source revision, the modules checked by kernel replay and the theorem counts for the axiom audit.
+The [eight verification records](lean-receipts-20261227.md#hadamard) list each source revision, the modules checked by kernel replay and the theorem counts for the axiom audit.
 
 The closures overlap; these counts are not additive. Their union has 37 proof
 source modules, excluding import-only candidate wrappers. All are registered

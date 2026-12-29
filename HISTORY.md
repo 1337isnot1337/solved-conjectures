@@ -1,5 +1,9 @@
 # History
 
+## 28 December 2026 — Random series and weighted lemniscates
+
+OpenAI Codex completed the [Dvoretzky–Erdős majorant proof](results/erdos-random-series-convergence/README.md#lean-verification) using Jaaaayden’s formalization of the distinct-frequency theorem with Claude Opus 5.6. A [separate Lean proof](results/erdos-lemniscate-integral-maximum/README.md#lean-verification) rules out the monomial as a maximizer in every degree at least four. The classification of maximizers remains a written result.
+
 ## 29 December 2026 — Lean proof on constant-weight strong write-once memory codes
 
 New Lean modules prove [that an explicit code attains the capacity in polynomial time](results/constant-weight-strong-wom/FORMALIZATION.md), with programs for construction, encoding and decoding in a small language with counted cost. They also cover low-power cooling codes.

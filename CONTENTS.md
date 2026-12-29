@@ -571,7 +571,7 @@ These entries have later solutions, pending claims or earlier work that affects 
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Erdős’s weighted lemniscate maximum](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-lemniscate-integral-maximum/README.md) | In each degree $`n\ge2`$, the maximum of the integral of $`\lvert P\rvert`$ over $`\lvert P\rvert\le1`$ occurs precisely for $`P(z)=(z-c)^n+b`$ with a unique optimal modulus $`0\lt\lvert b\rvert\lt1`$. The monomial gives a strictly smaller integral. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-lemniscate-integral-maximum/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-lemniscate-integral-maximum/REVIEW.md) |
+| [Erdős’s weighted lemniscate maximum](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-lemniscate-integral-maximum/README.md) | In each degree $`n\ge2`$, the maximum of the integral of $`\lvert P\rvert`$ over $`\lvert P\rvert\le1`$ occurs precisely for $`P(z)=(z-c)^n+b`$ with a unique optimal modulus $`0\lt\lvert b\rvert\lt1`$. The monomial gives a strictly smaller integral. | 🟡 Partial | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-lemniscate-integral-maximum/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-lemniscate-integral-maximum/REVIEW.md) · [Lean scope](results/erdos-lemniscate-integral-maximum/README.md#lean-verification) |
 
 ## An exact approximation rate for entire functions
 
@@ -613,7 +613,7 @@ These entries have later solutions, pending claims or earlier work that affects 
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Dvoretzky–Erdős on convergence of random power series](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-random-series-convergence/README.md) | A logarithmic energy condition admits an explicit larger coefficient sequence for which the randomly signed series almost surely takes every prescribed value on a set of Hausdorff dimension one in every arc. | 🟡 Partial | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-random-series-convergence/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-random-series-convergence/REVIEW.md) · [Lean scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-random-series-convergence/README.md#external-lean-proof-of-a-mission-statement) |
+| [Dvoretzky–Erdős on convergence of random power series](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-random-series-convergence/README.md) | A logarithmic energy condition admits an explicit larger coefficient sequence for which the randomly signed series almost surely takes every prescribed value on a set of Hausdorff dimension one in every arc. | ✅ Complete | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-random-series-convergence/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-random-series-convergence/REVIEW.md) · [Lean scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-random-series-convergence/README.md#lean-verification) |
 
 ## Bugeaud’s irrationality exponent problem for lacunary binary sums
 

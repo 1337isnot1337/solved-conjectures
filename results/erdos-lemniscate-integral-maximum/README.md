@@ -37,8 +37,21 @@ All maximizers have connected sublevel sets, even if we drop connectedness from 
 * The direct counterexample is in §2, the scalar maximization in §3 and the representation and equality cases in §§4–7 of <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-lemniscate-integral-maximum/PROOF.md>.
 * The source pages, related results and mathematical checks are in <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-lemniscate-integral-maximum/REVIEW.md>.
 
-OpenAI Codex developed the proof, wrote the manuscript and checked the arguments in separate mathematical reviews. No Lean verification was performed.
-**Lean status:** none. The [formalization plan](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-lemniscate-weighted-area-maximum) groups the statements from this paper. Each theorem awaits a proof.
+OpenAI Codex developed the proof, wrote the manuscript and checked the arguments in separate mathematical reviews.
+
+## Lean verification
+
+**Lean status:** partial. OpenAI Codex proved [the monomial formula and a family of counterexamples](../../integrations/mission-proofs/lemniscate_shift.lean) using the [mission definitions](../../integrations/prove2me/Definitions/Def_Prove2MeErdosLemniscate.lean). Lean checks integrability, $`I(z^n)=2\pi/(n+2)`$ for $`n\ge1`$ and the value $`2\pi/3`$ for every monic linear polynomial.
+
+For $`|b|\le1`$ and $`n\ge1`$, the sublevel set of $`z^n+b`$ is star-shaped about zero. If $`R\ge0`$ and $`R^n+|b|\le1`$, it contains the disc of radius $`R`$. By rotation the integral of $`z^n`$ on the disc vanishes, so the triangle inequality gives
+
+```math
+I(z^n+b)\ge\pi R^2 |b|.
+```
+
+Taking $`R=5/6`$ proves strict improvement over the monomial for every $`|b|=1/2`$ and $`n\ge4`$. Taking $`R=19/20`$ proves the comparison in §2 for $`b=-1/4`$ and $`n\ge7`$.
+
+The comparison for degrees two and three, the quarter shift in degrees two through six, the exact maximum, the equality cases and the asymptotics remain unverified. [Statements](../../integrations/prove2me/missions/erdos-lemniscate-weighted-area-maximum/) · [Checks](../../integrations/mission-proofs/README.md#random-series-and-weighted-lemniscates)
 
 <details>
 <summary>Citation</summary>

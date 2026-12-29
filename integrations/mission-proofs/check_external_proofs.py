@@ -95,6 +95,7 @@ MISSIONS = [
     "pantone-bona-second-largest-terminal/all-pattern-lengths",
     "pantone-bona-second-largest-terminal/goal",
     "dvoretzky-erdos-random-power-series/random-fourier-series-full-dimensional-fibers",
+    "dvoretzky-erdos-random-power-series/goal",
     "erdos-503-isosceles/parity",
     "erdos-balanced-dichromatic/goal",
     "erdos-contracted-zeros/goal",
