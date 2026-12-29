@@ -6,7 +6,7 @@ The [theorem proved here](README.md) is uniform over arbitrary edge-by-edge seri
 
 ## Subsequent results
 
-Jungang Chen gives the strict inequality for [loopless bridgeless multigraphs of minimum degree at least three](https://arxiv.org/abs/2612.32558) (19 December 2026) and the weak inequality for [bridgeless simple graphs and full two-subdivisions](https://arxiv.org/abs/2612.39953) (23 December). These cover the simple bridgeless cubic cores without local restrictions. Mixed replacements here can create both parallel edges and degree-two vertices. The quantitative conclusion in (1) concerns growth of the ratio per core vertex. We make no claim of priority for the qualitative inequality.
+Jungang Chen gives the strict inequality for [loopless bridgeless multigraphs of minimum degree at least three](https://arxiv.org/abs/2612.32558) (19 December 2026). Carlos M. da Fonseca and Dev D. Goyal give the weak inequality for [bridgeless simple graphs and full two-subdivisions](https://arxiv.org/abs/2612.39953) (23 December). These cover the simple bridgeless cubic cores without local restrictions. Mixed replacements here can create both parallel edges and degree-two vertices. The quantitative conclusion in (1) concerns growth of the ratio per core vertex. We make no claim of priority for the qualitative inequality.
 
 ## Separation from earlier results
 

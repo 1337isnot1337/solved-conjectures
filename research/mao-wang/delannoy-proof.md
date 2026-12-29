@@ -35,6 +35,8 @@ This argument must therefore be read as a completion of that already public rout
 
 Later sources include [the weighted product theorem deposited by Chengyi Fang](https://hexagonmath.org/2611.01343v1), which includes the unweighted square, and [Khaled Abdelli’s proof and reported Lean formalization](https://doi.org/10.5281/zenodo.25539380). [Qihang Xie’s version 2](https://aixiv.online/abs/2612.03519v2) claims both the Delannoy and Eulerian clauses. It labels the conjecture 4.15, whereas the first arXiv version cited here labels it 4.1. This source check did not referee the arguments or replay the formalization.
 
+[Zixuan He’s 5 December abstract](https://api.datacite.org/dois/10.5281/zenodo.24872543) reports that all rows of the weighted Delannoy matrix square are real-rooted exactly for diagonal weights $k\ge5/27$. At unit weight it also claims strict interlacing between consecutive rows, beyond the conclusion of this November argument. The [deposit](https://zenodo.org/records/24872544) was removed on 18 December, so this comparison uses the surviving abstract.
+
 ## 1. Ordinary Delannoy roots
 
 The initial rows and recurrence are
