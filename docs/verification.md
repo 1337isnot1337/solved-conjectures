@@ -6035,6 +6035,10 @@ The Lean module [`SubmaximalMinorsGin.lean`](../lean/Conjectures/SubmaximalMinor
 
 The Lean module [`ErdosTuranConjugacyClassOrders.lean`](../lean/Conjectures/ErdosTuranConjugacyClassOrders.lean) proves the limit law, Theorems A and B with their rates and the prime number theorem with the remainder that they use. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-turan-conjugacy-class-orders/FORMALIZATION.md).
 
+## Zhang–Zhou on uniformly positive entropy and threefold mixing
+
+The Lean module [`UpeHigherMixing.lean`](../lean/Conjectures/UpeHigherMixing.lean) constructs the minimal subshift for every $`k\ge2`$, proves its uniformly positive entropy of order $`k`$ and the failure of order $`k+1`$, and negates the statement of Problem 7.4. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/upe-higher-mixing/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

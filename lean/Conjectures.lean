@@ -2875,3 +2875,4 @@ import Conjectures.WiredMinimalSpanningForestEnds
 import Conjectures.UnitriangularCliques
 import Conjectures.FreeProPCommensuratorRank
 import Conjectures.EdgeCriticalTreeTriples
+import Conjectures.UpeHigherMixing

@@ -621,6 +621,7 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 | Barnea and coauthors on perfect automorphism groups of free pro-p groups | Complete | [Scope](../results/free-pro-p-perfect-automorphisms/FORMALIZATION.md) |
 | Barnea and coauthors on commensurators of free pro-p groups of different ranks | Complete | [Scope](../results/free-pro-p-commensurator-rank/FORMALIZATION.md) |
 | Liu–Song–Yuan on triple expansions of edge-critical trees | Complete | [Scope](../results/edge-critical-tree-triples/FORMALIZATION.md) |
+| Zhang–Zhou on uniformly positive entropy and threefold mixing | Complete | [Scope](../results/upe-higher-mixing/FORMALIZATION.md) |
 
 The full verification receipts are collected in [Lean verification checkpoints, part 1](lean-checkpoints-1.md), [Lean verification checkpoints, part 2](lean-checkpoints-2.md).
 
