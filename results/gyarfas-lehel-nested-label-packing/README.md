@@ -1,6 +1,6 @@
 # Gyárfás–Lehel tree packing conjecture: nested labels
 
-**Status:** Partial result on an open problem.
+**Partial result on [Erdős 743](https://www.erdosproblems.com/743).** Can a complete graph on $`n`$ vertices be decomposed into any prescribed trees of orders $`2,\ldots,n`$?
 
 **Lean status:** none. Direct written self-audit only; no independent review or priority claim.
 
