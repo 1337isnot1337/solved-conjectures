@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Partial Lean proof on suitable sets in free topological groups
+
+New Lean modules prove [the answers to Problems 4.1 to 4.3 of Tkachenko’s survey](results/free-groups-suitable-sets/FORMALIZATION.md), except for one forcing step. For compact spaces of cardinality less than the continuum, the negative answer is proved from a combinatorial principle whose consistency has no Lean proof.
+
 ## 29 December 2026 — Partial Lean proof on Hegarty’s essential subsets
 
 New Lean modules prove [the combinatorial part of the argument on Hegarty’s conjecture](results/hegarty-essential-subsets/FORMALIZATION.md). They bound the number of essential subsets from both sides by the largest number of primes whose minimum diameters have a bounded sum, with a power saving in the error. The asymptotic formula has no Lean proof.
