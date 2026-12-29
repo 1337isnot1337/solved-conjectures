@@ -784,7 +784,9 @@ The [plane check](https://github.com/1337isnot1337/solved-conjectures/blob/main/
 
 ## Barnea and coauthors on commensurators of free pro-p groups of different ranks
 
-Read the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/free-pro-p-commensurator-rank/PROOF.md). It uses no computation, so there is no program to run. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/free-pro-p-commensurator-rank/AUDIT.md) lists the results it takes from the literature and the independent readings.
+Read the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/free-pro-p-commensurator-rank/PROOF.md). The written proof uses no numerical computation. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/free-pro-p-commensurator-rank/AUDIT.md) lists the results it takes from the literature and the independent readings.
+
+The Lean module [`FreeProPCommensuratorRank.lean`](../lean/Conjectures/FreeProPCommensuratorRank.lean) proves the theorem and both corollaries for all primes and finite ranks at least two. The proof of Lemma 3 uses the Baire category theorem in place of the scale function. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/free-pro-p-commensurator-rank/FORMALIZATION.md).
 
 ## Barnea, Ershov and Weigel on commensurators of just infinite groups
 

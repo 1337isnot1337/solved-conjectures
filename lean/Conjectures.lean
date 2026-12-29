@@ -2873,3 +2873,4 @@ import Conjectures.FreeProPPerfectAutomorphisms
 import Conjectures.BbkNonnegativeNumerators
 import Conjectures.WiredMinimalSpanningForestEnds
 import Conjectures.UnitriangularCliques
+import Conjectures.FreeProPCommensuratorRank
