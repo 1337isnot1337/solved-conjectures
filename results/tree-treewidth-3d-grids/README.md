@@ -29,4 +29,4 @@ Step 4 is a case of a theorem of Norin on two-dimensional brambles. The proof he
 - [Full proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-treewidth-3d-grids/PROOF.md).
 - [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-treewidth-3d-grids/REVIEW.md).
 
-**Lean status.** Not formalized. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3411).
+**Lean status:** partial. [The Lean formalization](FORMALIZATION.md) proves both bounds for triangulated grids and the answer to the open problem without assumptions. For the published graphs of maximum degree $`7`$, the bound is proved from their quoted properties. That graphs of maximum degree $`7`$ have unbounded tree-treewidth is proved without assumptions, with a different family of graphs. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3411).

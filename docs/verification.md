@@ -5958,6 +5958,10 @@ The Lean module [`AbelianMinimumCovers.lean`](../lean/Conjectures/AbelianMinimum
 
 The Lean module [`SubmaximalMinorsGin.lean`](../lean/Conjectures/SubmaximalMinorsGin.lean) proves the answer to Question 2, the explicit generic initial ideal and the strong Lefschetz property for submaximal minors. The list for all other sizes assumes Yu’s published results. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/submaximal-minors-gin/FORMALIZATION.md).
 
+## Liu–Norin–Wood on tree-decompositions of 3-dimensional grids
+
+The Lean module [`TreeTreewidthGrids.lean`](../lean/Conjectures/TreeTreewidthGrids.lean) proves both bounds for triangulated grids and the answer to the open problem. The bound for the published graphs of maximum degree seven is proved from their quoted properties, which are hypotheses. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/tree-treewidth-3d-grids/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

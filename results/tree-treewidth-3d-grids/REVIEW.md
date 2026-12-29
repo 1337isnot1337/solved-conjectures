@@ -17,7 +17,7 @@ Claude wrote the proof. An OpenAI Codex session that did not develop it read all
 - The map to $`Y`$ on simplices of every dimension.
 - The reduction to spanning trees, the simply connected unions and the final count.
 
-The text here is the reviewed text. This is an internal mathematical review by an AI system. The proof has not been refereed or formalized.
+The text here is the reviewed text. This is an internal mathematical review by an AI system. The proof has not been refereed. A partial [Lean formalization](FORMALIZATION.md) was added after this review.
 
 ## Earlier work
 

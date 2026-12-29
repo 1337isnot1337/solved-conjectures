@@ -11487,6 +11487,19 @@ modules=(
   Conjectures.BukhGraphMultiplicity.Spectral
   Conjectures.BukhGraphMultiplicity.Trace
   Conjectures.BukhGraphMultiplicity
+  Conjectures.TreeTreewidthGrids.Chains
+  Conjectures.TreeTreewidthGrids.DegreeSeven
+  Conjectures.TreeTreewidthGrids.Filling
+  Conjectures.TreeTreewidthGrids.FixedPoint
+  Conjectures.TreeTreewidthGrids.Gadget
+  Conjectures.TreeTreewidthGrids.Glue
+  Conjectures.TreeTreewidthGrids.Hitting
+  Conjectures.TreeTreewidthGrids.Induced
+  Conjectures.TreeTreewidthGrids.Overlap
+  Conjectures.TreeTreewidthGrids.Planes
+  Conjectures.TreeTreewidthGrids.Realization
+  Conjectures.TreeTreewidthGrids.Theorems
+  Conjectures.TreeTreewidthGrids
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

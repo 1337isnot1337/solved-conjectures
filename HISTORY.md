@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Partial Lean proof on tree-decompositions of three-dimensional grids
+
+New Lean modules prove [that triangulated grids have unbounded tree-treewidth](results/tree-treewidth-3d-grids/FORMALIZATION.md), with both bounds. The published graphs of maximum degree seven are covered through their quoted properties. A second, explicit family of maximum degree seven is treated in full.
+
 ## 29 December 2026 — Lean proof of Bukh's conjecture on graph eigenvalue multiplicity
 
 New Lean modules prove [the limiting multiplicity of every totally real algebraic integer](results/bukh-graph-multiplicity/FORMALIZATION.md), the error estimate and the results on the size of the second term. No published theorem is assumed.
