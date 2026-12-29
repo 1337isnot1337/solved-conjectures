@@ -5,6 +5,7 @@
 [Issue #1352](https://github.com/1337isnot1337/solved-conjectures/issues/1352) · [Sources and self-audit](REVIEW.md) · [Finite checks](check.py)
 
 [Lean proof of the two real square spans](SQUARES.md) verifies Section 4 of the ordered-edge argument, including the dimensions 595 and 594.
+[Square defects and walk parity](defects/README.md) gives the bound of 27 vertices and both walk parities between any two ordered edges.
 
 **Partial result.** Suppose a graph on 99 points has exactly one common neighbor for each adjacent pair and two for each distinct nonadjacent pair. Start at an edge with an arrow drawn on it. Move to the opposite edge of a square, keeping the arrow parallel. **All 1,386 ordered edges must be reachable**, including the initial edge with its arrow reversed.
 
