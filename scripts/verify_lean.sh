@@ -11497,6 +11497,18 @@ modules=(
   Conjectures.RamaniCrownBlocks.Range
   Conjectures.RamaniCrownBlocks.Turan
   Conjectures.RamaniCrownBlocks
+  Conjectures.AcyclicGenusUniversal.Bound
+  Conjectures.AcyclicGenusUniversal.Bridge
+  Conjectures.AcyclicGenusUniversal.Chord
+  Conjectures.AcyclicGenusUniversal.Defs
+  Conjectures.AcyclicGenusUniversal.Degree
+  Conjectures.AcyclicGenusUniversal.Genus
+  Conjectures.AcyclicGenusUniversal.Gluing
+  Conjectures.AcyclicGenusUniversal.Order
+  Conjectures.AcyclicGenusUniversal.Product
+  Conjectures.AcyclicGenusUniversal.Ring
+  Conjectures.AcyclicGenusUniversal.Sparse
+  Conjectures.AcyclicGenusUniversal
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

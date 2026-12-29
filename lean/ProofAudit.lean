@@ -19779,7 +19779,26 @@ run_cmd do
     `RamaniCrownBlocks.planeExists_of_isPrimePow,
     `RamaniCrownBlocks.crownFree_iff,
     `RamaniCrownBlocks.isMinTransversal_iff_forall,
-    `RamaniCrownBlocks.PlaneExists.of_plane]
+    `RamaniCrownBlocks.PlaneExists.of_plane,
+    `AcyclicGenusUniversal.exists_universal,
+    `AcyclicGenusUniversal.maxAcyclic_le_of_contains,
+    `AcyclicGenusUniversal.exists_universal_planar,
+    `AcyclicGenusUniversal.question_answer,
+    `AcyclicGenusUniversal.universal_bounds,
+    `AcyclicGenusUniversal.lemma_one,
+    `AcyclicGenusUniversal.lemma_two,
+    `AcyclicGenusUniversal.lemma_three,
+    `AcyclicGenusUniversal.lemma_four,
+    `AcyclicGenusUniversal.plusGraph_genus,
+    `AcyclicGenusUniversal.isGreatest_maxAcyclic,
+    `AcyclicGenusUniversal.maxAcyclic_le_rpow,
+    `AcyclicGenusUniversal.hasAcyclicColoring_of_degree,
+    `AcyclicGenusUniversal.genus_cut,
+    `AcyclicGenusUniversal.product_colouring,
+    `AcyclicGenusUniversal.genusAtMost_iff,
+    `AcyclicGenusUniversal.genusAtMost_iff_contained,
+    `AcyclicGenusUniversal.two_le_genus_eight,
+    `AcyclicGenusUniversal.card_disjoint_nonplanar_le]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
