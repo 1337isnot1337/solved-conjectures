@@ -54,7 +54,10 @@ modules=(GPProfiles GPPaths GPClones GPJoins GPGeodesics GPShortJoins GPLongJoin
          GPAlmostRotate GPAlmostFinish GPAlmostIsolated GPAlmost
          GPCycleBase GPCyclePaths GPCycleBands GPCycleInterval GPCycleCover
          GPCycleTransit GPCycleSelection GPCycleSplits GPCycleWeights GPCycleGates
-         GPCycleExterior GPCycleThird GPCycleLong GPCycleShort GPCycleMinimum)
+         GPCycleExterior GPCycleThird GPCycleLong GPCycleShort GPCycleMinimum
+         GPModuleDefs GPModuleGlue GPModuleLift GPModuleEnds GPModuleHigh
+         GPModuleMiddle GPModulePath GPModuleRoutes GPModuleCases GPModuleMoveBase
+         GPModuleMove GPModuleSmall GPModuleThree GPModule GPModuleExample)
 cat > Audit.lean <<'LEAN'
 import GPGeodesics
 import GPValueTwo
@@ -90,6 +93,7 @@ import GPApexGeoSpectrum
 import GPAlmost
 import GPCycleCover
 import GPCycleMinimum
+import GPModuleExample
 
 open GPInterval Finset
 variable {V : Type*} [Fintype V]
@@ -904,6 +908,57 @@ example {m i j k : ℕ} (C : Copies.Cycle V m) (hm : 5 ≤ m) (top : C.Top i j k
     (big : 2 ≤ C.size i) (one : C.size j = 1) (t : ℕ) :
     (∃ D, Orients C.graph D ∧ score D = t) ↔ (C.size i + 1)/2 + 1 ≤ t ∧ t ≤ Fintype.card V - m%2 :=
   C.one_enlarged hm top big one t
+
+omit adj in
+example (z : V) (path : HasPath U (univ \ {z})) (touch : ∃ v, U z v)
+    (s : ℕ) (lo : 3 ≤ s) (hi : s ≤ Fintype.card V)
+    (ends : ∀ r, PathOrder U (univ \ {z}) r →
+      Pair.Clique U (Pair.before (univ \ {z}) r (s-2)) ∧
+      ∀ x ∈ Pair.before (univ \ {z}) r (s-2), ¬ U z x) :
+    ∃ D S, Orients U D ∧ (∀ x, ¬ D z x) ∧ General D S ∧ z ∈ S ∧
+      S.card = s ∧ score D = s :=
+  Pair.Top.apex_selected_sink sym loopless z path touch s lo hi ends
+
+omit adj in
+example (A B : Finset V) (cover : A ∪ B = univ) (dis : Disjoint A B)
+    (hom : ∀ a ∈ A, ∀ b ∈ B, ∀ c ∈ B, U a b ↔ U a c)
+    (z : V) (hz : z ∈ B) (D : Arcs V) (o : Orients U D)
+    (into : ∀ a ∈ A, ∀ b ∈ B, U a b → D a b) :
+    score D = max (scoreOn D A) (Pair.Top.sinkScore U D A z + scoreOn D B) :=
+  Pair.Top.module_score ⟨sym,loopless,cover,dis,hom⟩ hz o into
+
+omit adj in
+example (A B : Finset V) (cover : A ∪ B = univ) (dis : Disjoint A B)
+    (hom : ∀ a ∈ A, ∀ b ∈ B, ∀ c ∈ B, U a b ↔ U a c)
+    (path : HasPath U A) (bn : B.Nonempty)
+    (t : ℕ) (lo : cap U B + 2 ≤ t) (hi : t ≤ cap U univ) :
+    ∃ D, Orients U D ∧ score D = t :=
+  module_upper_band U sym loopless A B cover dis hom path bn t lo hi
+
+omit adj in
+example (A B : Finset V) (cover : A ∪ B = univ) (dis : Disjoint A B)
+    (hom : ∀ a ∈ A, ∀ b ∈ B, ∀ c ∈ B, U a b ↔ U a c)
+    (path : HasPath U A) (other : HasPath U B) (touch : ∃ a ∈ A, ∃ b ∈ B, U a b)
+    (t : ℕ) (lo : 3 ≤ t) (hi : t ≤ cap U univ) :
+    ∃ D, Orients U D ∧ score D = t :=
+  traceable_module_band U sym loopless A B cover dis hom path other touch t lo hi
+
+omit adj in
+example (A B : Finset V) (cover : A ∪ B = univ) (dis : Disjoint A B)
+    (hom : ∀ a ∈ A, ∀ b ∈ B, ∀ c ∈ B, U a b ↔ U a c)
+    (path : HasPath U A) (other : HasPath U B) :
+    ∀ D E, Orients U D → Orients U E → ∀ t, score D ≤ t → t ≤ score E →
+      ∃ F, Orients U F ∧ score F = t :=
+  traceable_module_interval U sym loopless A B cover dis hom path other
+
+omit sym loopless adj [DecidableEq V] in
+example (T : Finset (Fin 7)) (path : HasPath Pair.Top.ThreeArms.graph T) : T.card ≤ 5 :=
+  Pair.Top.ThreeArms.path_bound T path
+
+omit sym loopless adj [DecidableEq V] in
+example (t : ℕ) :
+    (∃ D, Orients Pair.Top.ThreeArms.graph D ∧ score D = t) ↔ 3 ≤ t ∧ t ≤ 7 :=
+  Pair.Top.ThreeArms.spectrum t
 LEAN
 lean --version | grep -F 'version 4.35.0,'
 for module in "${modules[@]}"; do
@@ -921,12 +976,12 @@ for module in "${modules[@]}"; do
         /^theorem / {print "#print axioms " ns "." $2}
     ' "$module.lean" >> Audit.lean
 done
-test "${#modules[@]}" -eq 236
+test "${#modules[@]}" -eq 251
 grep -Fxq '#print axioms GPInterval.Rank.Pair.Top.mem_remaining' Audit.lean
-test "$(grep -c '^example ' Audit.lean)" -eq 112
-test "$(grep -c '^#print axioms ' Audit.lean)" -eq 794
+test "$(grep -c '^example ' Audit.lean)" -eq 119
+test "$(grep -c '^#print axioms ' Audit.lean)" -eq 853
 lean -j1 -M2200 -DwarningAsError=true Audit.lean | tee audit.txt
 allowed='does not depend on any axioms$|depends on axioms: \[propext(, Classical\.choice)?(, Quot\.sound)?\]$'
-test "$(grep -Ec "$allowed" audit.txt)" -eq 794
-echo 'Checked 112 conclusions and 794 axiom reports.'
+test "$(grep -Ec "$allowed" audit.txt)" -eq 853
+echo 'Checked 119 conclusions and 853 axiom reports.'
 leanchecker -v "${modules[@]}"
