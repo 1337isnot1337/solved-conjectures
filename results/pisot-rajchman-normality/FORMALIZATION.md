@@ -1,5 +1,7 @@
 # Lean formalization of Rajchman measures and normality in Pisot bases
 
+[Farzan Ahmed Hossain](https://github.com/1337isnot1337/solved-conjectures/pull/3815) contributed the Lean formalization with Claude Opus 5.6. The written proof is by OpenAI Codex and Cinna Davis.
+
 The Lean development proves Theorems 1 and 2 of [the main proof](PROOF.md), together with the [product criterion](JOINT.md), the [conditional averages theorem](POWERS.md) and [both constructions](CLASSIFICATION.md). It assumes no theorem from the literature. The final statements are in the [main module](../../lean/Conjectures/PisotRajchmanNormality.lean), and the supporting modules are in [this folder](../../lean/Conjectures/PisotRajchmanNormality). All names below are in the namespace `PisotRajchmanNormality`.
 
 ## Definitions

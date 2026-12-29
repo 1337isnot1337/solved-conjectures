@@ -28,4 +28,4 @@ The bases for which *all* non-atomic Rajchman self-similar probabilities are poi
 
 OpenAI Codex developed the arguments and wrote the proofs. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pisot-rajchman-normality/REVIEW.md) identifies the versions checked and the scope of the independent AI readings. There is no external referee report.
 
-**Lean status:** full. Both theorems and the supporting results are [formalized in Lean](FORMALIZATION.md) without assumptions.
+**Lean status:** full. The [Lean proof](FORMALIZATION.md) gives the criterion for a finite family of distinct Pisot bases and characterizes the bases that work for every non-atomic Rajchman self-similar probability. The exceptional set can depend on the chosen changes of variables.

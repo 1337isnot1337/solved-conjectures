@@ -1,12 +1,20 @@
 # History
 
-## 29 December 2026 — Partial Lean proof on tree-decompositions of three-dimensional grids
-
-New Lean modules prove [that triangulated grids have unbounded tree-treewidth](results/tree-treewidth-3d-grids/FORMALIZATION.md), with both bounds. The published graphs of maximum degree seven are covered through their quoted properties. A second, explicit family of maximum degree seven is treated in full.
-
 ## 29 December 2026 — Lean proof on Rajchman measures in Pisot bases
 
 New Lean modules prove [joint normality in finitely many Pisot bases](results/pisot-rajchman-normality/FORMALIZATION.md) for self-similar Rajchman measures without atoms, which answers Algom's Problem 4.3. The Pisot numbers are the only bases with this property.
+
+## 29 December 2026 — Lean proof of the bounds for zero-sum triples on the sphere
+
+New Lean modules prove [the asymptotic bound and the nine fixed bounds](results/bukh-zero-sum-sphere/FORMALIZATION.md) for the area of a set on the sphere without three points of sum zero. Bukh's question about one half stays open.
+
+## 29 December 2026 — Lean proof of the skew-tableau normality conjecture
+
+New Lean modules prove [the Gaussian criterion for the major index on skew tableaux](results/bks-skew-normality/FORMALIZATION.md), which is Conjecture 8.6 of Billey, Konvalinka and Swanson, and the limit laws at the boundary. The hook formula for straight shapes is adapted from the mission proof by Jaaaayden.
+
+## 29 December 2026 — Partial Lean proof on tree-decompositions of three-dimensional grids
+
+New Lean modules prove [that triangulated grids have unbounded tree-treewidth](results/tree-treewidth-3d-grids/FORMALIZATION.md), with both bounds. The published graphs of maximum degree seven are covered through their quoted properties. A second, explicit family of maximum degree seven is treated in full.
 
 ## 29 December 2026 — Lean proof of a universal graph for each Euler genus
 

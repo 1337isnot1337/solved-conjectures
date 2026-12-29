@@ -256,7 +256,7 @@ lemma cover_count (n : ℕ) : ∀ u ∈ Set.Icc (0 : ℝ) 1,
       exact_mod_cast Int.floor_nonneg.2 (mul_nonneg (by linarith : (0 : ℝ) ≤ b) hu.1)
     rw [sum_range_succ', sum_congr rfl fun j _ => fullCount_succ hb j hu, sum_add_distrib,
       ← mul_sum]
-    have h5 := mul_le_mul_of_nonneg_left 
+    have h5 := mul_le_mul_of_nonneg_left
       (by linarith : b ^ n ≤ ∑ j ∈ range (n + 1), (fullCount b j 1 : ℝ)) hfl
     have h6 : b ^ (n + 1) * u = ⌊b * u⌋ * b ^ n + b ^ n * greedy b u := by
       linear_combination (-(b ^ n)) * floor_add_greedy b u
