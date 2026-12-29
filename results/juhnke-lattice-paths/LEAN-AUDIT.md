@@ -27,15 +27,13 @@ preceding Conjecture 5.
 The argument formalized here is the repository’s existing
 [`PROOF.md`](PROOF.md), introduced in commit
 [`2080aced`](https://github.com/1337isnot1337/solved-conjectures/commit/2080aced)
-by Cinna Davis. The repository credits its mathematical work to OpenAI Codex
-and Cinna Davis; the Juhnke entry does not identify a different external
-proof author. The original proposer is Martina Juhnke. The polynomial
+by Cinna Davis. OpenAI Codex and Cinna Davis worked on this later argument.
+[Principia Math’s MathDB solution](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/juhnke-lattice-paths/README.md) already gave a proof and a Lean formalization. The original proposer is Martina Juhnke. The polynomial
 translation criterion is attributed in that argument to Francesco Brenti,
 [*Unimodal, Log-Concave and Pólya Frequency Sequences in Combinatorics*](https://doi.org/10.1090/memo/0413).
 The Lean proof establishes the required translation result directly through
-the operators `I + ε d/dz` and a coefficientwise limit. The repository’s
-reported search did not locate an earlier exact resolution; this
-formalization makes no stronger priority claim.
+the operators `I + ε d/dz` and a coefficientwise limit. The original
+search missed the earlier solution to MathDB problem 405093.
 
 ## Source audit
 
