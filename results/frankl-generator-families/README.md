@@ -30,6 +30,12 @@ records all five hosted receipts.
 
 ## Prove2Me submissions
 
+**Incidence girth at least sixteen**
+
+[Statement](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/prove2me/missions/frankl-generator-high-girth/goal.lean) · [@Nickrobbins95](https://prove2.me/submissions/ee86512d-e987-4a62-949b-b24278625f6f) · [Lean proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/live/frankl-generator-high-girth.lean) · [Scope and source](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/GOALS-20261229.md#generator-frequency)
+
+Every point occurs in at least 51.8208% of the distinct unions, including the empty union in the denominator. This requires uniform size at least three, three generators per point and incidence girth at least 16. Prove2Me verified this proof on 28 December 2026.
+
 **Cyclic span four**
 
 [Statement](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/prove2me/missions/frankl-generator-families/goal.lean) · [@Nickrobbins95](https://prove2.me/submissions/4262f401-976f-477c-a34f-409083b5582d) · 27 December 2026 · [Lean proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/live/frankl-generator-families.lean) · [Dependencies](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/SUPPORT.md#cyclic-generators)

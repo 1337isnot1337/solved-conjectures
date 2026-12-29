@@ -21,3 +21,9 @@ The formalization follows the recorded repository argument, credits Steinerberge
 ## External Lean proof of a mission statement
 
 [Exact Fourier magnitude for every positive frequency](../../integrations/prove2me/missions/steinerberger-greedy-fourier/exact-frequency.lean) · [Lean proof](../../integrations/mission-proofs/exact_frequency.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. For every greedy sequence, whatever its first point and tie-breaking, and every positive frequency $`\ell`$ with dyadic valuation $`k`$, the modulus of the Fourier sum over the first $`n`$ points equals $`2^{k+1}`$ times the distance from $`n/2^{k+1}`$ to the nearest integer. The sharp limsup constant $`1/(6\log 2)`$, the mission goal, is not part of the statement. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).
+
+## Prove2Me verification on 28 December 2026
+
+[Statement](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/prove2me/missions/steinerberger-greedy-fourier/goal.lean) · [@garyholm](https://prove2.me/submissions/001f107f-8ff3-4f75-929a-2e4a3c2b99ed) · [Lean proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/live/steinerberger-greedy-fourier.lean) · [Scope and source](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/GOALS-20261229.md#greedy-fourier-sum)
+
+For every greedy sequence the limsup of the weighted Fourier sum divided by $`(\log n)^2`$ is $`1/(6\log 2)`$. The argument uses Jaaaayden’s [exact frequency formula](https://github.com/1337isnot1337/solved-conjectures/blob/660f80b8aa75a573f1bc283cbe1c57db55e24dbc/integrations/mission-proofs/exact_frequency.lean) and estimates the dyadic sums.

@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — The third Bessel sequence and ten other mission goals
+
+Prove2Me verified [eleven more goals](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/GOALS-20261229.md) on 28 December. @garyholm extracted the assertion for C from Jaaaayden’s Lean proof for K. Together with the proof for E this completes [the three Bessel-weight conjectures](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/lopez-pouso-segura-bessel/README.md) for the stated zero sequence. @vincentmele and @Nickrobbins95 contributed proofs on trees, generators, Pfaffians, permutations, arithmetic fluctuations and random runners. The archive records which proofs extend or port earlier work.
+
 ## 29 December 2026 — Scope of unranked Lean proofs
 
 The [formalization guide](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/formalization.md) now counts both sides of the delay-period classification, fixed-index oscillation for the Xi coefficients and the lower general position product gap. It also records partial proofs for convex subsets, ordinal graphs and disjoint-type guessing. All six entries keep their earlier-work credits and remain unranked.

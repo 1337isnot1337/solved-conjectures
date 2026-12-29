@@ -2,6 +2,8 @@
 
 A solution may use a theorem already proved on Prove2Me. The platform exports its statement as a separate module with a placeholder. The files under `Theorems/` are these interfaces. The table links the corresponding proof files under `Solutions/`. The [goal index](GOALS.md) covers the final submissions.
 
+The [28 December proofs](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/GOALS-20261229.md#imported-statements) have a separate table for the Li tree, the terminal-pattern estimates and the revstack polynomials.
+
 ## Cyclic generators
 
 [@Nickrobbins95](https://prove2.me/submissions/4262f401-976f-477c-a34f-409083b5582d) split the [cyclic span-four theorem](https://prove2.me/theorems/df483039-f1b6-582d-93e7-65d8b3ba98e3?view=graph) at length 11. The proof for lengths at most 10 uses two further results, for lengths up to 9 and for length 10. Prove2Me accepted all four proofs by @Nickrobbins95 on 27 December 2026. The links below distinguish the statement interfaces from the proofs.

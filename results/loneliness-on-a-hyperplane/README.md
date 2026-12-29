@@ -23,3 +23,9 @@ The exact 72-module closure passed fresh strict source checks, an audit of
 all 1,403 owned declarations including private declarations, and 72 stock
 kernel replays. All 106 required endpoints have theorem kind. See the
 [checked statements and immutable evidence](LEAN.md).
+
+## Prove2Me verification on 28 December 2026
+
+[Statement](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/prove2me/missions/loneliness-on-a-hyperplane/goal.lean) · [@vincentmele](https://prove2.me/submissions/8972fc87-08c6-4d44-b12c-4cdf344602d5) · [Lean proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/live/loneliness-on-a-hyperplane.lean) · [Scope and source](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/GOALS-20261229.md#hyperplane)
+
+For each admissible primitive normal the bound holds for every sampled speed and shift. For fixed positive tolerance, the failure fraction is $`O(1/N)`$ and the sample is eventually nonempty. The submission ports the [original Lean argument](https://github.com/1337isnot1337/solved-conjectures/tree/63769c6281f5d47c3a71d7af4c062648b277f25b/results/loneliness-on-a-hyperplane).
