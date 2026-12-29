@@ -1,5 +1,7 @@
 # Lean formalization of the apex-forest theorem
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the Lean formalization with Claude Opus 5.6 in [#3869](https://github.com/1337isnot1337/solved-conjectures/pull/3869). Claude and Cinna Davis wrote the original proof.
+
 The main file is [ApexForestBlowups.lean](../../lean/Conjectures/ApexForestBlowups.lean). All names below are in the namespace `ApexForestBlowups` unless another one is given. The proofs use no `sorry` and only the axioms `propext`, `Classical.choice` and `Quot.sound`. No published theorem is assumed.
 
 ## Results

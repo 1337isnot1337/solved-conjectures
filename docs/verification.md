@@ -457,6 +457,8 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/apex-forest-blowups/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/apex-forest-blowups/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
 
+The Lean module [`ApexForestBlowups.lean`](../lean/Conjectures/ApexForestBlowups.lean) proves both theorems, the corollary, Lemma 1 for every proper minor-closed class and the lower bound for forests. No published theorem is assumed, and the excluded grid theorem is proved. Remark 1, on trees of height $`O(\log\log n)`$, is not covered. The package check in `scripts/verify_lean.sh` compiles and replays the new modules. See the [formalization scope](../results/apex-forest-blowups/FORMALIZATION.md).
+
 ## Aljohani–Bamberg–Cameron on forbidden single-point intersections
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-intersection-cocliques/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-intersection-cocliques/REVIEW.md) gives the reviewed version and the search for earlier work. As a cross-check, run `python3 -I -B results/one-intersection-cocliques/check_exact.py`. It needs only the standard library and takes under a second. It checks the eigenvalues for $`4\le k\le80`$, the quadratic averages with random weights, and the excluded case $`k=3`$ by exhaustion.
@@ -6121,11 +6123,13 @@ The Lean module [`FreeGroupsSuitableSets.lean`](../lean/Conjectures/FreeGroupsSu
 
 ## Gishboliner–Jin–Sudakov on the values of polynomial removal thresholds
 
-The Lean module [`PolynomialRemovalThresholdsDense.lean`](../lean/Conjectures/PolynomialRemovalThresholdsDense.lean) proves every numbered statement: the lower bound by the circular chromatic number, the structure theorem for graphs of large minimum degree, and the density of the values. The theorem of Gishboliner, Jin and Sudakov on homomorphism thresholds and the theorem of Tardif on products are proved too. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/polynomial-removal-thresholds-dense/FORMALIZATION.md).
+The Lean module [`PolynomialRemovalThresholdsDense.lean`](../lean/Conjectures/PolynomialRemovalThresholdsDense.lean) proves the lower bound, the local-to-global theorem and the density of the threshold values. It also proves the homomorphism threshold bound for nonempty finite graphs and the product result for circular colourings. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/polynomial-removal-thresholds-dense/FORMALIZATION.md).
 
-## Distel and coauthors on treewidth-two blowups of minor-closed classes
+Farzan Ahmed Hossain and Claude Opus 5.6 contributed [#3863](https://github.com/1337isnot1337/solved-conjectures/pull/3863). [Run 52562164736](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52562164736/job/162632181421) checked the 16 modules and audited 21 declarations.
 
-The Lean module [`ApexForestBlowups.lean`](../lean/Conjectures/ApexForestBlowups.lean) proves both theorems, the corollary, Lemma 1 for every proper minor-closed class and the lower bound for forests. No published theorem is assumed, and the excluded grid theorem is proved. Remark 1, on trees of height $`O(\log\log n)`$, is not covered. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/apex-forest-blowups/FORMALIZATION.md).
+## Queffélec’s question on normal continued fractions and low digit complexity
+
+The Lean module [`QueffelecContinuedFractionNormal.lean`](../lean/Conjectures/QueffelecContinuedFractionNormal.lean) proves the construction with continuum many examples, the full interval of complexity limits, the sharp bound under gap drops, and the lower-bound theorem with its word lemma and corollary. No published theorem is assumed. The computability of one example for computable $`\theta`$ and $`A`$ is not formalized. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/queffelec-continued-fraction-normal/FORMALIZATION.md).
 
 ## The separable derangement limit
 

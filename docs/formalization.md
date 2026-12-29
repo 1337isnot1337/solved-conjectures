@@ -1,5 +1,7 @@
 # Full formalization campaign
 
+Farzan Ahmed Hossain and Claude Opus 5.6 proved in Lean that [polynomial removal thresholds of 3-chromatic graphs are dense from 0 to 1/3](https://github.com/1337isnot1337/solved-conjectures/pull/3863).
+
 [Eleven proofs by Jayden with Claude Opus 5.6](https://github.com/1337isnot1337/solved-conjectures/pull/3845) complete three ranked entries with prior work and verify the fan-gain obstruction. See the [scope and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/README.md#reproduce-the-checks).
 
 [Jayden’s six missions](https://github.com/1337isnot1337/solved-conjectures/pull/3800) cover the visit-class limit, fair-coin test and three-colour covers. Favourite sites and edge deletion are partial.
