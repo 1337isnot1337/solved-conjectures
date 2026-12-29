@@ -6,6 +6,8 @@
 
 **Lean status:** none.
 
+**Extremal examples.** [Dolores-Cuenca and Mendoza-Cortés, Theorem 2.1](https://arxiv.org/pdf/2612.29035v2#page=2) give a width-two poset on 23 points with smaller balance constant than every ladder with broken rungs on 23 points. This refutes Peczarski’s proposed extremal family. Their limiting examples approach about $`0.34884346`$, above one third. Peczarski’s two-comparison question is separate.
+
 **Earlier comparison theorem.** [Kevin Fathi’s September paper, Theorem 38.9](https://zenodo.org/records/23002022/files/Balanced_Pairs_in_Eight_Thin_Posets%20%281%29.pdf#page=168), [deposited 27 September 2026](https://zenodo.org/records/23002022), already bounds the change in a pair’s comparison probability after deleting distant elements from either or both ends. Its error decays exponentially with the buffer size at fixed incomparability degree. Our reset argument controls total variation for the whole segment of the extension between two ranks. We claim no priority for exponential locality of comparisons.
 
 Fathi also gave an earlier [rank-one constraint](https://zenodo.org/records/23002022/files/Balanced_Pairs_in_Eight_Thin_Posets%20%281%29.pdf#page=109) on exterior weights. See the [comparison of the two factorizations](RANK-ONE-BOUNDARY.md).

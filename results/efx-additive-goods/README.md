@@ -43,6 +43,8 @@ If no good has such an obstruction, **every partial EFX allocation has a complet
 
 There is no limit on the number of different agent valuations, item values or goods. Completion allows reassignment of old goods. It makes no Pareto optimality claim.
 
+**Preserving utility and Pareto optimality.** [Mahabadi, Ramakrishnan and Tarnawski, Theorem 1](https://arxiv.org/pdf/2610.29201v3#page=2) give four agents and eight goods with strictly positive valuations for which every complete EFX allocation admits a Pareto improvement. A completion theorem can preserve the starting utilities without selecting a Pareto optimum.
+
 Two immediate cases illustrate the scope.
 
 * **Lower convex boundary.** Suppose each good $g$ minimizes $v_t$ among all individual goods for some parameter $t$, which may depend on the good and need not be an agent. If $p\lt q$, at every parameter at least one of $D,F$ is strictly cheaper than $g$. At a minimizing parameter this is impossible by nonnegativity and nonemptiness. Geometrically, each point $(a(g),b(g))$ has a supporting line from below with nonnegative normal. This allows arbitrarily many column directions. For example, take any distinct positive numbers $x$ and goods with coordinates $(x,1/x)$. The functional with weights $(1,x^2)$ is minimized at that good by the arithmetic–geometric mean inequality.
