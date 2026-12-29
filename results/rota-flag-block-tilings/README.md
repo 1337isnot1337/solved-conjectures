@@ -8,7 +8,7 @@
 
 **Rectangular arrays.** [Sidhartha Mani and Pranjal Mittal, Theorem 1.1](https://hexagonmath.org/pdf/2612.06446v2#page=1) obtain $`m`$ rainbow bases from any $`m\ge36r`$ bases of a rank-$`r`$ matroid. Repeated elements have separate occurrences. The square case here has $`m=r`$.
 
-**Large girth.** [Saman Farhat, Theorem 1.1](https://hexagonmath.org/pdf/2612.09660v1#page=2) gives a square rainbow decomposition for $`n`$ disjoint bases of a rank-$`n`$ matroid of girth at least $`n-q+1`$. It suffices that $`n\ge(q+1)(2q-1)`$ for $`q\ge3`$, or $`n\ge11`$ for $`q=2`$. This is a condition on independence of small sets, separate from prescribing the flag blocks.
+**Large girth.** [Saman Farhat, Theorem 1.1](https://hexagonmath.org/pdf/2612.09660v1#page=2) gives a square rainbow decomposition for $`n`$ disjoint bases of a rank-$`n`$ matroid of girth at least $`n-q+1`$. For an integer $`q\ge2`$ it suffices that $`n\ge(q+1)(2q-1)`$ for $`q\ge3`$, or $`n\ge11`$ for $`q=2`$. Equivalently, the girth hypothesis asks that every set of at most $`n-q`$ elements of the union be independent. The project instead prescribes the flag blocks.
 
 **Lean status:** partial. [`RotaFlagBlockTilings.lean`](../../lean/Conjectures/RotaFlagBlockTilings.lean) proves the prescribed-block criterion, its sharpness, the separate-budget criterion and the flag transfer with only the standard axioms. The transfer takes the square Rota statement for each nonunit quotient layer as an explicit hypothesis, as the written proof does. The other notes are not formalized. See the [formalization scope](FORMALIZATION.md).
 
