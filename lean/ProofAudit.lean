@@ -19931,7 +19931,21 @@ run_cmd do
     `MetricCompletionsInd.menger_nobeling,
     `MetricCompletionsInd.ind_completion_sumY,
     `MetricCompletionsInd.one_le_ind_completion_spaceY,
-    `MetricCompletionsInd.covDim_sumY]
+    `MetricCompletionsInd.covDim_sumY,
+    `BbkNonnegativeNumerators.lemma_1,
+    `BbkNonnegativeNumerators.split_of_large,
+    `BbkNonnegativeNumerators.lemma_2,
+    `BbkNonnegativeNumerators.proposition_3,
+    `BbkNonnegativeNumerators.split_of_le_fifteen,
+    `BbkNonnegativeNumerators.hasNonnegNumerators_of_small,
+    `BbkNonnegativeNumerators.hasNonnegNumerators_of_small',
+    `BbkNonnegativeNumerators.hasNonnegNumerators_of_large,
+    `BbkNonnegativeNumerators.split_of_firstProofEstimates,
+    `BbkNonnegativeNumerators.split_of_estimates,
+    `BbkNonnegativeNumerators.hasNonnegNumerators_of_estimates,
+    `BbkNonnegativeNumerators.coeff_geom_nonneg,
+    `BbkNonnegativeNumerators.HasNonnegNumerators.coeff_nonneg,
+    `BbkNonnegativeNumerators.not_uniform_numerators]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Partial Lean proof on nonnegative numerators
+
+New Lean modules prove [cases of the conjecture of Banerjee, Bringmann and Keith on nonnegative numerators](results/bbk-nonnegative-numerators/FORMALIZATION.md): all pairs with n at most 15 or k at most 17, and the pairs in which one parameter is large compared with the other. The general statement is derived from a finite computation and the estimates of an earlier written proof, which are not proved in Lean.
+
 ## 29 December 2026 — Lean proof on metric completions and dimension
 
 New Lean modules answer [Kulesza’s question on completions](results/metric-completions-ind/FORMALIZATION.md): some metric spaces with small inductive dimension zero have only completions of infinite dimension. The theorems of Lavrentieff, Poincaré–Miranda and Menger–Nöbeling are proved as well.

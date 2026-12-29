@@ -11615,6 +11615,28 @@ modules=(
   Conjectures.MetricCompletionsInd.Lavrentieff
   Conjectures.MetricCompletionsInd.Space
   Conjectures.MetricCompletionsInd
+  Conjectures.BbkNonnegativeNumerators.Basic
+  Conjectures.BbkNonnegativeNumerators.Certs13to15
+  Conjectures.BbkNonnegativeNumerators.Certs5to12
+  Conjectures.BbkNonnegativeNumerators.Checker
+  Conjectures.BbkNonnegativeNumerators.Criterion
+  Conjectures.BbkNonnegativeNumerators.DepthChain
+  Conjectures.BbkNonnegativeNumerators.Filtration
+  Conjectures.BbkNonnegativeNumerators.Generic
+  Conjectures.BbkNonnegativeNumerators.Graded
+  Conjectures.BbkNonnegativeNumerators.LargeA
+  Conjectures.BbkNonnegativeNumerators.LargeB
+  Conjectures.BbkNonnegativeNumerators.Packed
+  Conjectures.BbkNonnegativeNumerators.Pairs
+  Conjectures.BbkNonnegativeNumerators.PartialFractions
+  Conjectures.BbkNonnegativeNumerators.Reciprocity
+  Conjectures.BbkNonnegativeNumerators.Residues
+  Conjectures.BbkNonnegativeNumerators.Rounding
+  Conjectures.BbkNonnegativeNumerators.Semigroup
+  Conjectures.BbkNonnegativeNumerators.SmallA
+  Conjectures.BbkNonnegativeNumerators.Sumset
+  Conjectures.BbkNonnegativeNumerators.Unmixed
+  Conjectures.BbkNonnegativeNumerators
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

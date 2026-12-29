@@ -5996,6 +5996,10 @@ The Lean module [`AbelianMinimumCovers.lean`](../lean/Conjectures/AbelianMinimum
 
 The Lean module [`SubmaximalMinorsGin.lean`](../lean/Conjectures/SubmaximalMinorsGin.lean) proves the answer to Question 2, the explicit generic initial ideal and the strong Lefschetz property for submaximal minors. The list for all other sizes assumes Yu’s published results. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/submaximal-minors-gin/FORMALIZATION.md).
 
+## Banerjee–Bringmann–Keith’s conjecture on nonnegative numerators
+
+The Lean module [`BbkNonnegativeNumerators.lean`](../lean/Conjectures/BbkNonnegativeNumerators.lean) proves the conjecture for $`n\le15`$ or $`k\le17`$, for $`k`$ large compared with $`n`$ and for $`n`$ large compared with $`k`$. It derives the general statement from two explicit hypotheses: the finite computation for $`16\le a\le80`$ and the estimates of the first proof for $`a\ge81`$. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/bbk-nonnegative-numerators/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite
