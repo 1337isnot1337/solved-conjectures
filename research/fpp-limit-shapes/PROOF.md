@@ -1,5 +1,7 @@
 # Which planar bodies occur in i.i.d. first-passage percolation?
 
+**Earlier answer.** [Wentao Li and ChatGPT](https://github.com/VictorLiwentao/fpp-limit-shapes/blob/912139b0eec60475cbcad86ec3563b0e3517da30/fpp-shapes.pdf) gave a radial criterion for the same planar shapes on 11 December 2026, before [this project’s 14 December proof](https://github.com/1337isnot1337/solved-conjectures/pull/2474). Both constructions associate finite laws with the listed polygons. Li and ChatGPT bound the Hausdorff error for polar bodies. Our support tests give relative inner and outer bounds for the original shapes in each fixed class $`K_j`$.
+
 ## A characterization by rational inequalities
 
 Write $`s_B(u)=\max_{x\in B} u\cdot x`$ for the support function of a nonempty compact convex set in the plane. For each pair of integers $`j\ge 3`$, $`r\ge 1`$, the algorithm below produces a **finite nonempty list of rational polygons** $`\mathcal P_{j,r}`$. Its inputs are just the two integers. Put $`\delta=2^{-r}`$ and $`U_r=\{u\in\mathbb Z^2:0\lt\lVert u\rVert_\infty\le r\}`$.
