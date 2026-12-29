@@ -11,6 +11,12 @@ The classical triangular arrangement packs $n_k$ centers
 in side $k$. The conjecture says that side $k$ is still
 required for $n_k-1$ centers.
 
+## External claims
+
+The [iimizu project’s 1 December 2026 release](https://github.com/iimizu/ai-math-results/releases/tag/v0.3.0) claims the unrestricted bound. Its $`m(m+3)/2`$ points at $m=k$ give exactly $`n_k-1`$ here. The project [reports reproducing the finite calculations](https://github.com/iimizu/ai-math-results/blob/e2a6c1615a4fa58c3a4032a80d16f2bf8a705b2c/results/2026-12-01-erdos-oler/README.md). The geometric argument that every packing under consideration reaches one of the enumerated cases still needs independent review.
+
+[Guoqing Wang, Jun Yue and Xiangneng Zeng, Theorem 1.1](https://arxiv.org/pdf/2612.21789v1#page=1) also state the full bound. The [15 December withdrawal](https://arxiv.org/abs/2612.21789v2) cites the earlier Japanese manuscript. It identifies no mathematical error. See [issue 62](https://github.com/1337isnot1337/solved-conjectures/issues/62#issuecomment-8111698663) for the source comparison. The lattice and rigidity results below cover restricted cases.
+
 ## Literature
 
 - [Oler (1961)](https://doi.org/10.4153/CMB-1961-018-7)

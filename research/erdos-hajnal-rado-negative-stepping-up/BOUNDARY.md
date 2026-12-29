@@ -12,7 +12,7 @@ Independently well-order the entire binary domain. On any triple declare blue if
 
 For r+1≥3, colour a set by the colour of its first three points in the auxiliary well-order. If an (r+2)-set were blue, pad each triple of its first four points with the same last r−2 points, giving a blue 4-set in the original triple colouring. If a set of cardinality λ⁺ were red, discard its final r−2 points when present (or pass to its first λ⁺ points), so each triple in the resulting λ⁺-set can be padded. This would give an impossible red λ⁺-set.
 
-Now assign red to an index with κ_i>λ and blue to any distinct index. The blue target is at least r+2 and unused colours cannot yield their targets. Hence the entire proposed upper arrow is false. This addresses the oversized-target concern in the [catalogue discussion](https://www.erdosproblems.com/forum/thread/1167); it is not a disproof of the range-corrected question.
+Now assign red to an index with κ_i>λ and blue to any distinct index. The blue target is at least r+2 and unused colours cannot yield their targets. Hence the entire proposed upper arrow is false. [Rafik Zeraoulia’s 31 January post](https://www.erdosproblems.com/forum/thread/1167#post-4009) and [note](https://doi.org/10.13140/RG.2.2.22305.06242) raise the oversized-target issue using one colour. The argument here needs a second colour. Under the hypotheses above, the oversized target already makes the premise false. The range-corrected question remains separate.
 
 ## A palette at least λ also makes the premise false
 
