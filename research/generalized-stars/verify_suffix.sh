@@ -1609,7 +1609,7 @@ run_cmd do
         throwError m!"Unexpected axiom {ax} in {name}"
     logInfo m!"{name} uses {axs}"
 LEAN
-lean -j1 -M2500 -DwarningAsError=true --stdin <<'LEAN'
+lean -j1 -M5000 -DwarningAsError=true --stdin <<'LEAN'
 import StarGreedySharp
 open Finset Stars Stars.Extras
 
