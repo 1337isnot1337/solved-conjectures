@@ -38,7 +38,7 @@ Each representative is a zero-based increasing list of retained row indices, e.g
 | 6d | F4:023456 | 8 | 4 | 1 | [excluded](RANK-FOUR-SIX-TYPE-ISOLATED-LEAF-PENCILS.md) |
 | 6e | F4:123456 | 4 | 5 | 1 | [reflection, open](RANK-FOUR-F4-LEAF-CUBIC-MOMENT.md) |
 | 6f | F4:012467 | 40 | 4 | 2 | open |
-| 6g | F4:013467 | 7 | 4 | 2 | [nonscalar even reflection, open](RANK-FOUR-SIX-TYPE-F4-BIPARTITE-SCALAR-CLOSURE.md) |
+| 6g | F4:013467 | 7 | 4 | 2 | [nonscalar reflection, each shore at most eight, open](RANK-FOUR-SIX-TYPE-F4-NONSCALAR-SHORE-BOUND.md) |
 | 6h | F4:024567 | 1 | 4 | 2 | open |
 | 6i | F5:023567 | 2 | 4 | 1 | [reconstructed](RANK-FOUR-SIX-TYPE-F5-ARMS.md) |
 | 6j | F5:234567 | 1 | 4 | 1 | [reconstructed](RANK-FOUR-SIX-TYPE-F5-CLOSURE.md) |
@@ -86,7 +86,7 @@ for(let n=5;n<=7;n++){
 console.log(JSON.stringify(out,null,2));
 ```
 
-The code verifies the finite organization of **structural types** only. The result of reconstructing any given type must still be proved for arbitrary multiplicities and exterior. The six completed seven-type proofs do that. The 7e reduction and final conjugate-rotation obstruction close its last two-site branch. The isolated-leaf pencil theorem excludes 6a, 6c and 6d and decouples 6i and 6j. The subsequent F5 arm theorem reconstructs 6i and bounds 6j; the minimal signed-cycle and extension dimension theorem then reconstructs 6j. The cubic diagonal-moment theorem excludes 6b and 5a/5d/5e; it also gives the two-shore reflection and active-support bounds for 6e and 5f, still open. The bipartite-pencil theorem splits and bounds 6g into reflection and scalar alternatives; the subsequent odd-size reconstruction theorem reduces scalar to the all-two pattern and nonscalar to even sizes. The overlapping reciprocity theorem closes the last scalar pattern; only the nonscalar even reflection remainder is open. The remaining entries marked open are unproved. The four-type connected path, unbalanced four-cycle, disconnected pair of rectangles and rank-two discrepancies at walk corank four also remain to be handled.
+The code verifies the finite organization of **structural types** only. The result of reconstructing any given type must still be proved for arbitrary multiplicities and exterior. The six completed seven-type proofs do that. The 7e reduction and final conjugate-rotation obstruction close its last two-site branch. The isolated-leaf pencil theorem excludes 6a, 6c and 6d and decouples 6i and 6j. The subsequent F5 arm theorem reconstructs 6i and bounds 6j; the minimal signed-cycle and extension dimension theorem then reconstructs 6j. The cubic diagonal-moment theorem excludes 6b and 5a/5d/5e; it also gives the two-shore reflection and active-support bounds for 6e and 5f, still open. The bipartite-pencil theorem splits and bounds 6g into reflection and scalar alternatives; the subsequent odd-size reconstruction theorem reduces scalar to the all-two pattern and nonscalar to even sizes. The overlapping reciprocity theorem closes the last scalar pattern; only the nonscalar even reflection remainder is open. The subsequent full-support/skew-saturation theorem bounds each nonscalar shore by eight active sites, so each has size triple (2,2,2) or a permutation of (4,2,2). The remaining entries marked open are unproved. The four-type connected path, unbalanced four-cycle, disconnected pair of rectangles and rank-two discrepancies at walk corank four also remain to be handled.
 
 ## 4. Attribution and limits
 
