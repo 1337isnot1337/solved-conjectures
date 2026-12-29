@@ -1,0 +1,200 @@
+// Weighted marked triples and coarsenings. See cost-one.md.
+#include <algorithm>
+#include <cassert>
+#include <cstdio>
+
+#define COST_ONE
+namespace starting {
+#include "avoidance.cpp"
+
+constexpr int data[4][9] = {
+    {2, 2, 7, 7350, 7350, 280, 4039, 4039, 0},
+    {2, 3, 6, 6650, 2300, 330, 5500, 1710, 221},
+    {2, 4, 5, 7200, 970, 550, 5900, 680, 365},
+    {3, 4, 4, 2170, 865, 865, 1660, 628, 628}
+};
+
+// Sorted excess degrees of the 33 vertices, in a band for the top three.
+// State (s,d) maximizes the square sum for prefix sum s and last entry >= d.
+int square_bound(int lost, int a) {
+    static int dp[2][1057][33];
+    int total = 3 * lost;
+    for (int d = 0; d <= 32; ++d) dp[0][0][d] = 0;
+    int lo = 0, hi = 0;
+    for (int i = 1; i <= 33; ++i) {
+        int cap = min({32 * i, total, lost + i * (i - 1),
+                       (total + i * (i - 1)) / 2,
+                       total + min(i, 3) * (max(i, 3) - 1) - a});
+        int floor_sum = (i * total + 32) / 33;
+        if (i == 3) {
+            cap = min(cap, a + 3);
+            floor_sum = max(floor_sum, a);
+        }
+        if (cap < floor_sum) return -1;
+        for (int s = floor_sum; s <= cap; ++s) {
+            int best = -1;
+            for (int d = 32; d >= 0; --d) {
+                if (lo <= s - d && s - d <= hi) {
+                    int prev = dp[(i - 1) % 2][s - d][d];
+                    if (prev >= 0) best = max(best, prev + d * d);
+                }
+                dp[i % 2][s][d] = best;
+            }
+        }
+        lo = floor_sum;
+        hi = cap;
+    }
+    return dp[1][total][0];
+}
+
+I disjoint_lower() {
+    int lost = 528 - m, bound = -1;
+    for (int a = 9 * lost / 33; a <= min(96, lost + 6); a += 4)
+        bound = max(bound, square_bound(lost, a));
+    assert(bound >= 0);
+    I A = 33 * 48 * 48 - 96 * 3 * lost + bound;
+    return m * (m - 1) - (432 * A + 9 * m * m) / 496;
+}
+
+Table lower[8];
+
+// Minimum avoidance product plus the fixed linear penalty. Retain units of 1e-8.
+I minimum(const int* x, const int* price) {
+    const Table &a = lower[x[0]], &b = lower[x[1]], &c = lower[x[2]];
+    I value = inf;
+    for (int i = a.first; i <= a.last; ++i) if (a.value[i] >= 0)
+        for (int j = b.first; j <= b.last; ++j) if (b.value[j] >= 0) {
+            I ab = a.value[i] * b.value[j] / scale;
+            I base = 1000LL * (price[0] * i + price[1] * j);
+            for (int l = c.first; l <= c.last; ++l) if (c.value[l] >= 0) {
+                I w = ab * c.value[l] / scale;
+                value = min(value, w + base + 1000LL * l * price[2]);
+            }
+        }
+    assert(value != inf);
+    return value;
+}
+
+void supports() {
+    for (const auto &row : data) {
+        for (int val : row) std::printf("%d ", val);
+        std::putchar('\n');
+    }
+    for (m = 176; m <= 528; ++m) {
+        I initial = avoid(33, 0, false, disjoint_lower()).value[m];
+        assert(0 <= initial && initial <= scale);
+        I start = 2 * initial;
+        for (int k = 2; k <= 5; ++k) start -= cuts(k);
+        Table p = avoid(30, 0, true);
+        I upper = -1;
+        for (int h = max(m - 136, p.first); h <= p.last; ++h)
+            upper = max(upper, p.value[h]);
+        assert(0 <= upper && upper <= scale);
+        std::printf("%d %lld %lld", m, start, upper);
+        for (int k = 2; k <= 7; ++k) {
+            Table &t = lower[k] = avoid(3 * k, 0, false);
+            if (k % 2) t.first = max(t.first, 3 * k / 2);
+            if (k == 2) t.last = min(t.last, 12);
+        }
+        for (const auto &row : data)
+            for (int j : {3, 6}) std::printf(" %lld", minimum(row, row + j));
+        std::putchar('\n');
+    }
+}
+
+}  // namespace starting
+
+namespace repairs {
+#include "repair.cpp"
+
+struct Events {
+    Int base = 0, one[13] = {}, two[13][13][4] = {};
+};
+Events bucket[6][2][8];
+
+void observe_charge(int k, int z, int g, int mask, int graph[12][12], Int weight) {
+    if (weight == 0) return;
+    Events &e = bucket[k][z][g];
+    int type[12], vertices[12], n = 0;
+    e.base += weight;
+    for (int v = 1; v <= m; ++v) {
+        if ((mask >> v) & 1) continue;
+        int r = 0;
+        for (int s = mask; s; s &= s - 1) r += graph[v][__builtin_ctz(s)];
+        int t = 8 * graph[v][0] + 4 * graph[v][v] + r;
+        assert(0 <= t && t < 13);
+        e.one[t] += weight;
+        for (int j = 0; j < n; ++j) {
+            int a = graph[v][vertices[j]];
+            e.two[t][type[j]][a] += weight;
+            e.two[type[j]][t][a] += weight;
+        }
+        type[n] = t;
+        vertices[n++] = v;
+    }
+    assert(n == 11 - k);
+}
+
+// Pair this connected larger side with every connected smaller side.
+void observe_side(int b, int y, int graph[12][12], Int weight) {
+    int k = 11 - m;
+    const Row &r = table[All][k];
+    Int sum = 0;
+    for (int a = 0; a <= 5; ++a)
+        for (int x = 0; x < 20; ++x) {
+            if (!sides[k][a][x]) continue;
+            int v = r.price(32, 3 * k - k % 2, 3 * k - a, 33 - 3 * k - b,
+                            9 * k * (k - 1) / 2 - 3 * k / 2 + a);
+            int repairs = 9 * k * (11 - k) - x * y;
+            sum += sides[k][a][x] * std::max(0, r.norm + v - 2 * repairs * unit);
+        }
+    observe_charge(k, k % 2, 3 * k / 2, 0, graph, weight * sum);
+}
+
+void decimal(Int n) {
+    assert(n >= 0);
+    if (n >= 10) decimal(n / 10);
+    putchar('0' + int(n % 10));
+}
+
+void write_events() {
+    for (m = 2; m <= 11; ++m) {
+        if (m == 10) continue;
+        total = 0;
+        degree[0] = m % 2;
+        std::fill(degree + 1, degree + m + 1, 3);
+        generate(m % 2 ? 0 : 1, 1, m % 2 ? 1 : 2, 0);
+        assert(total == connected(m));
+    }
+    for (int k = 2; k <= 5; ++k)
+        for (int z = 0; z <= 1; ++z)
+            for (int g = 0; g <= (3 * k - z) / 2; ++g) {
+                const Events &e = bucket[k][z][g];
+                auto print = [&](int t, int u, int a, Int v) {
+                    if (v) {
+                        std::printf("%d %d %d %d %d %d ", k, z, g, t, u, a);
+                        decimal(v);
+                        std::putchar('\n');
+                    }
+                };
+                if (2 * g + z == 3 * k) {
+                    Int den = pairs(3 * k + z) * pairs(34 - 3 * k - z);
+                    assert(ceil_ratio(1000 * e.base, den) == failed(k, All, 0));
+                } else {
+                    assert(e.base == excess[All][k][z][g]);
+                }
+                print(-1, -1, -1, e.base);
+                for (int t = 0; t < 13; ++t) {
+                    print(t, -1, -1, e.one[t]);
+                    for (int u = 0; u < 13; ++u)
+                        for (int a = 0; a <= 3; ++a) print(t, u, a, e.two[t][u][a]);
+                }
+            }
+}
+
+}  // namespace repairs
+
+int main() {
+    starting::supports();
+    repairs::write_events();
+}

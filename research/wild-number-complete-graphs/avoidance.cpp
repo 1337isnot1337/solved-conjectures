@@ -69,7 +69,8 @@ struct Table {
 
 int m; // number of distinct forbidden triples
 
-Table avoid(int q, int j, bool upper) {
+// An optional lower bound on the ordered disjoint count at this level only.
+Table avoid(int q, int j, bool upper, I extra = 0) {
     Table a{};
     if (!q) {
         a.value[0] = upper ? up(scale, j) : down(scale, j);
@@ -91,7 +92,7 @@ Table avoid(int q, int j, bool upper) {
         a.value[h] = -1; // infeasible unless a child distribution is possible
         int first = max({b.first, h - 3 * s + 2, h - 136});
         int last = min({b.last, h - 1, h - 3 * r + 8});
-        I lo = h * first, hi = h * last;
+        I lo = max(extra, I(h) * first), hi = h * last;
         if (q >= 6) {
             int y = max({h, 3 * h - spare, c - pairs(p)});
             int t = 12 * h - 3 * y;
@@ -162,6 +163,7 @@ I cuts(int k) {
     return up(value * n * choose(11, k), choose(33, q));
 }
 
+#ifndef COST_ONE
 int main() {
     I least = scale;
     int arg = 0;
@@ -181,3 +183,4 @@ int main() {
         }
     }
 }
+#endif

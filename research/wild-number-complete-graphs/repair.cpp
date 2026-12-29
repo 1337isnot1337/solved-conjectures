@@ -72,6 +72,12 @@ int m; // ordinary triples, root 0 present exactly when m is odd
 int degree[12], from[17], to[17];
 Int total, excess[Cases][6][2][8], sides[10][6][20];
 
+#ifdef COST_ONE
+// Optional weighted counts on one and two marked triples.
+void observe_side(int loops, int ends, int graph[12][12], Int weight);
+void observe_charge(int k, int z, int g, int mask, int graph[12][12], Int weight);
+#endif
+
 void evaluate() {
     // Count the vertex labellings and assignments of three ports to each triple.
     Int weight = 1;
@@ -128,6 +134,9 @@ void evaluate() {
         int u = 2 * bridges - m % 2;
         assert(0 <= u && u < 20 && loops <= 5);
         sides[m][loops][u] += weight;
+#ifdef COST_ONE
+        if (m >= 6) observe_side(loops, u, graph, weight);
+#endif
         if (m < 7 || m % 2 == 0) return;
     }
 
@@ -164,6 +173,10 @@ void evaluate() {
                 if (test == Protect) v += 2 * std::max(0, d - r.t);
                 int charge = std::max(0, unit * v - r.price(1, z, l, h, e));
                 excess[test][k][z][l + e] += weight * charge;
+#ifdef COST_ONE
+                if (test == All && charge > 0)
+                    observe_charge(k, z, l + e, s, graph, weight * charge);
+#endif
             }
         }
     }
@@ -320,6 +333,7 @@ int bound(int test, int extra = 0) {
     return bad;
 }
 
+#ifndef COST_ONE
 int main() {
     for (m = 2; m <= 11; ++m) {
         if (m == 10) continue;
@@ -345,3 +359,4 @@ int main() {
     assert(bound(Protect, 6) <= 61369);
     assert(bound(Protect, 51) <= 41460);
 }
+#endif
