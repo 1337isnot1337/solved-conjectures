@@ -174,3 +174,4 @@ These results have a Lean proof of part of the stated claim, or a proof that ass
 | Liu–Norin–Wood on tree-decompositions of 3-dimensional grids | Partial | [Scope](../results/tree-treewidth-3d-grids/FORMALIZATION.md) |
 | Banerjee–Bringmann–Keith’s conjecture on nonnegative numerators | Partial | [Scope](../results/bbk-nonnegative-numerators/FORMALIZATION.md) |
 | Lyons–Peres–Schramm on one-ended trees in the wired minimal spanning forest | Partial | [Scope](../results/wired-minimal-spanning-forest-ends/FORMALIZATION.md) |
+| Anil Kumar–Prajapati on noncommuting sets in unitriangular groups | Partial | [Scope](../results/unitriangular-cliques/FORMALIZATION.md) |

@@ -1,5 +1,7 @@
 # Lean formalization of the commensurator theorem
 
+[Farzan Ahmed Hossain](https://github.com/1337isnot1337/solved-conjectures/pull/3827) contributed the Lean formalization with Claude Opus 5.6. The written proof is by Claude and Cinna Davis.
+
 The Lean development proves all results of the [written proof](PROOF.md): the facts of Section 2, Lemmas 1 to 5, the Theorem, and Corollaries 1 and 2. No published theorem is assumed. The facts that the written proof cites, including Lubotzky's pro-$`p`$ form of a theorem of M. Hall, are proved.
 
 The [main file](../../lean/Conjectures/FreeProPCommensuratorRank.lean) imports the [supporting modules](../../lean/Conjectures/FreeProPCommensuratorRank). The definitions of free pro-$`p`$ groups and of the commensurator, and Schreier bases for normal subgroups of index $`p`$, come from the [development on determinants](../../lean/Conjectures/FreeProPPerfectAutomorphisms.lean). All names below are in the namespace `FreeProPCommensuratorRank`, unless they are attributed to that development.
