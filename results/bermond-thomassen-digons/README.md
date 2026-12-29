@@ -6,7 +6,7 @@
 
 **Status:** Partial result.
 
-**Lean status:** partial. [`BermondThomassenDigons.lean`](../../lean/Conjectures/BermondThomassenDigons.lean) proves the [main theorem](PROOF.md), its sharpness construction and the triangle-rescue range under their stated graph and parameter restrictions. It uses only the standard axioms. The companion notes are not formalized. See the [formalization scope](FORMALIZATION.md).
+**Lean status:** partial. [`BermondThomassenDigons.lean`](../../lean/Conjectures/BermondThomassenDigons.lean) proves the [main theorem](PROOF.md), its sharpness construction and the triangle-rescue range under their stated graph and parameter restrictions. It uses only the standard axioms. A separate [research module](https://github.com/1337isnot1337/solved-conjectures/blob/208d0bf9d53a0646fe021e3204fcd2ee4e784e59/research/bermond-thomassen-digons/ExtremalDigons.lean) gives both directions of the degree–order threshold for digons. See the [formalization scope](FORMALIZATION.md).
 
 The exact minimum out-degree threshold gives a sharp digon-only conclusion when the order is near its minimum. A larger order range still gives the desired cycle packing using at most one directed triangle.
 
@@ -67,4 +67,4 @@ The exact minimum out-degree threshold gives a sharp digon-only conclusion when 
 - [Local cycle-conflict transversals](LOCAL-CYCLE-CONFLICT-TRANSVERSALS.md)
 - [Audit and prior art](AUDIT.md)
 
-Direct written self-audit only; no independent mathematical review or priority claim. The main theorem is [proved in Lean](FORMALIZATION.md); the other notes are not formalized.
+Direct written self-audit only; no independent mathematical review or priority claim. The main theorem is [proved in Lean](FORMALIZATION.md); the [degree–order extension](https://github.com/1337isnot1337/solved-conjectures/blob/208d0bf9d53a0646fe021e3204fcd2ee4e784e59/research/bermond-thomassen-digons/ENDPOINTS.md) has separate Lean sources on the research branch.
