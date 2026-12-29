@@ -44,4 +44,4 @@ Suppose that $`D`$ has all distances at least 2 and comes within almost $`\sqrt2
 
 The proof is indirect and does not say how far above $`\sqrt2`$ the constant is. It does not determine the supremum of $`\gamma`$ over all equivalent norms on $`\ell_2`$. The number 400 is not optimal.
 
-**Lean status.** Not formalized. The theorem has a written, self-contained proof. The example uses published upper bounds for sphere packing densities. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3435).
+**Lean status:** partial. [The Lean formalization](FORMALIZATION.md) proves Theorem 1 on products. The proof of the 400-coordinate example and the answer to Problem 7.4 take Levenshtein’s bound for sphere packings as an explicit hypothesis. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3435).
