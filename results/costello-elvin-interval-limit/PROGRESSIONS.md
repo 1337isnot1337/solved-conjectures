@@ -6,7 +6,11 @@ This page gives two applications to [Erdős 1186](https://www.erdosproblems.com/
 
 [Parrilo, Robertson and Saracino](https://arxiv.org/abs/math/0609532) bounded the three-term density below by $`1675/32768`$ and above by $`117/2192`$. [Carlos Toledo’s report](https://carlostoledo.co/reports/delta3.html) claims the upper value is exact and credits Star Fleet Math with an earlier public claim by July 2026. The normalization counts a progression once, with positive common difference.
 
+[Chandler Snively’s October paper](https://aixiv.online/pdf/2610.02762#page=1) reports a Lean formalization of Toledo’s argument for length three. The [final declaration](https://github.com/dreadpiratechan/erdos-1186/blob/0b0155ead09841892690b9f9c469d1ff0edaff4c/lean/Erdos/Proofs/P1186ExFinal.lean#L21-L28) gives $`\delta_3=117/2192`$. The [source notes](https://github.com/dreadpiratechan/erdos-1186/blob/0b0155ead09841892690b9f9c469d1ff0edaff4c/README.md#L29-L51) distinguish this adaptation from Snively’s separate lower bound of $`14324135/268435456`$. The paper credits the AI systems used for those proofs. We checked the statement at the tagged release without replaying the build.
+
 For length four, [@tunaovul’s certificate](https://github.com/tunaovul/erdos1186-delta4-certificate/blob/378a0dbb7849d388ad5ca65e3480ade84cede8d6/PROOF.md#L1-L7) gives a proposed lower bound above $`0.0047`$. [Max Marquardt](https://github.com/incrediblecrab/armchair-mathematics/blob/86b93c52dfdad2a52f9aec28e0dea82f6edc87c4/results/erdos-1186/README.md#L66-L96) reports interval upper bounds for several fixed lengths. We have not checked these certificates here.
+
+For comparison, Sonny’s [first archive](https://doi.org/10.5281/zenodo.24632701) and [packing argument](https://doi.org/10.5281/zenodo.25430834) report lower bounds of $`1230461/9531180832`$ and more than $`1/933`$, respectively, counting increasing progressions and dividing by $`n^2`$.
 
 The profile theorem below gives existence of the limit for each fixed length. The circle coloring gives an upper bound as the length grows. Neither step requires a proposed value at a specific length.
 
