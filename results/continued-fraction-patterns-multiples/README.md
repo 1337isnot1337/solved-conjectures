@@ -24,4 +24,4 @@ We can even choose a [perfect power](https://github.com/1337isnot1337/solved-con
 
 The [sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/continued-fraction-patterns-multiples/SOURCES.md) compare this argument with the known quadratic case and the stronger frequency results under an entropy hypothesis. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/continued-fraction-patterns-multiples/REVIEW.md) describes the independent readings and the correction to the determinant calculation.
 
-**Lean status.** Not formalized. The [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3177) records the research and publication history.
+**Lean status:** partial. The [Lean formalization](FORMALIZATION.md) proves the recurrence theorem and the uniform theorem with its frequency corollary, each from one cited published theorem that is an explicit hypothesis. The theorems on perfect powers and on lower frequency are not formalized. The [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3177) records the research and publication history.

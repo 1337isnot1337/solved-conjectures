@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Partial Lean proof on continued fraction patterns in integer multiples
+
+New Lean modules prove that [every finite pattern recurs in the continued fraction of some multiple of a badly approximable number](results/continued-fraction-patterns-multiples/FORMALIZATION.md), assuming a theorem of Einsiedler, Fishman and Shapira. The uniform version is proved assuming a theorem of Einsiedler and Lindenstrauss.
+
 ## 29 December 2026 — Partial Lean proof of the Stanley–Iarrobino property in codimension four
 
 New Lean modules prove that [every SI-sequence beginning with 1, 4 is a Gorenstein Hilbert function in characteristic zero](results/gorenstein-four-si/FORMALIZATION.md). They prove the converse assuming the two-section theorem of Torregrosa Jiménez.
