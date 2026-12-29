@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Lean proof on the rigidity of random graphs
+
+New Lean modules prove that [random graphs are rigid in almost every dimension that their number of edges allows](results/random-graph-rigidity/FORMALIZATION.md), with the version for global rigidity and the sharpness of the constant. A finite variance argument replaces the Aldous–Hoover theorem.
+
 ## 29 December 2026 — Lean proof on Hall–Tenenbaum’s mean minimum conjecture
 
 New Lean modules prove [the order of the mean smallest divisor count in a block of fixed length](results/hall-tenenbaum-minimum/FORMALIZATION.md), with the general theorem for shifted multiplicative functions and the sieve comparison with independent Poisson variables.

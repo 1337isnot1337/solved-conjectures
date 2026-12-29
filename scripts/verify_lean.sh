@@ -12130,6 +12130,27 @@ modules=(
   Conjectures.HallTenenbaumMinimum.UpperSum
   Conjectures.HallTenenbaumMinimum.UpperWeights
   Conjectures.HallTenenbaumMinimum
+  Conjectures.RandomGraphRigidity.Absorb
+  Conjectures.RandomGraphRigidity.Clique
+  Conjectures.RandomGraphRigidity.Closure
+  Conjectures.RandomGraphRigidity.Copies
+  Conjectures.RandomGraphRigidity.Core
+  Conjectures.RandomGraphRigidity.Deficit
+  Conjectures.RandomGraphRigidity.Dense
+  Conjectures.RandomGraphRigidity.Density
+  Conjectures.RandomGraphRigidity.Dual
+  Conjectures.RandomGraphRigidity.Facts
+  Conjectures.RandomGraphRigidity.Isotropic
+  Conjectures.RandomGraphRigidity.LinRank
+  Conjectures.RandomGraphRigidity.Main
+  Conjectures.RandomGraphRigidity.Pattern
+  Conjectures.RandomGraphRigidity.Process
+  Conjectures.RandomGraphRigidity.Products
+  Conjectures.RandomGraphRigidity.Rand
+  Conjectures.RandomGraphRigidity.Rounds
+  Conjectures.RandomGraphRigidity.Sparse
+  Conjectures.RandomGraphRigidity.Tensor
+  Conjectures.RandomGraphRigidity
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

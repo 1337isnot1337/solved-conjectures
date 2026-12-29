@@ -20585,7 +20585,23 @@ run_cmd do
     `HallTenenbaumMinimum.summable_powFn,
     `HallTenenbaumMinimum.crude_bound,
     `HallTenenbaumMinimum.lower_comparison,
-    `HallTenenbaumMinimum.upper_comparison]
+    `HallTenenbaumMinimum.upper_comparison,
+    `RandomGraphRigidity.random_graph_isRigid,
+    `RandomGraphRigidity.random_graph_globallyRigid,
+    `RandomGraphRigidity.random_graph_not_isRigid,
+    `RandomGraphRigidity.random_graph_isRigid_littleO,
+    `RandomGraphRigidity.random_graph_half,
+    `RandomGraphRigidity.isRigid_iff_exists_rank,
+    `RandomGraphRigidity.locallyRigid_of_isRigid,
+    `RandomGraphRigidity.fact_two,
+    `RandomGraphRigidity.rank_min_degree,
+    `RandomGraphRigidity.exists_clique,
+    `RandomGraphRigidity.lemma_five,
+    `RandomGraphRigidity.lemma_six,
+    `RandomGraphRigidity.beta_tendsto,
+    `RandomGraphRigidity.lemma_eight,
+    `RandomGraphRigidity.lemma_nine,
+    `RandomGraphRigidity.lemma_ten]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
