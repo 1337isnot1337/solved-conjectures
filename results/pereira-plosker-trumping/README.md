@@ -69,4 +69,11 @@ and its submodules prove the multiplier and catalyst criteria, the
 counterexamples and the Dini and holomorphic cases, with only the
 standard axioms and no assumed theorem. The [catalyst entropy
 note](catalysts.md) is not formalized. See the
-[formalization scope](FORMALIZATION.md).
+[formalization scope](FORMALIZATION.md). An [external Lean proof](#external-lean-proof-of-the-mission-goal)
+outside the shared package proves the criterion for a catalyst of finite
+entropy in §1 of that note. Its statement does not include the pair whose
+catalysts all have infinite entropy or the power-sum criterion in §2.
+
+## External Lean proof of the mission goal
+
+[When does a countable catalyst have finite Shannon entropy?](../../integrations/prove2me/missions/pereira-plosker-trumping/goal.lean) · [Lean proof](../../integrations/mission-proofs/criterion.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. This proves the criterion in §1 of the [catalyst entropy note](catalysts.md). Let $`x,y`$ be probability vectors of finite entropy with $`H(x)>H(y)`$ and $`\sum x_i^s\lt\sum y_i^s`$ for all real $`s>1`$. A catalyst of finite entropy exists if and only if $`\int_0^\infty t\,U(t)_-\,dt\lt\infty`$, where $`U(t)=\sum_{y_i\ge e^{-t}}y_i-\sum_{x_i\ge e^{-t}}x_i`$ and $`a_-=\max(0,-a)`$. Vectors are indexed by the natural numbers, with zeros allowed. Majorization is stated as $`\sum(x_ic_j-p)_+\le\sum(y_ic_j-p)_+`$ for all $`p\ge0`$. The shared theorems `countable_catalyst_iff` and `exists_catalyst` say nothing about the entropy of the catalyst. The pair whose catalysts all have infinite entropy and the power-sum criterion in §2 are not part of the statement. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).

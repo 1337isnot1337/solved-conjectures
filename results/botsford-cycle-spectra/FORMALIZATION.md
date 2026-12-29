@@ -1,6 +1,6 @@
 # Lean formalization of the interval-difference count (partial)
 
-The target is the [main theorem](DIFFERENCES.md): $`d(m)=\Theta(2^{m/2})`$, where $`d(m)`$ counts the distinct positive difference sets $`\Delta(A)=\{x-y:x,y\in A,\ x>y\}`$ of subsets $`A`$ of an interval of $`m`$ integers. The module `BotsfordCycleSpectra` proves the lower half, the reduction to inputs with fixed endpoints and the parity-case count. **It does not prove the upper half unconditionally.** The stability estimate and the interval-case count use hypergraph containers, Green's arithmetic removal lemma and the boundary estimate (8). They appear only as named hypotheses.
+The target is the [main theorem](DIFFERENCES.md): $`d(m)=\Theta(2^{m/2})`$, where $`d(m)`$ counts the distinct positive difference sets $`\Delta(A)=\{x-y:x,y\in A,\ x>y\}`$ of subsets $`A`$ of an interval of $`m`$ integers. The module `BotsfordCycleSpectra` proves the lower half, the reduction to inputs with fixed endpoints and the parity-case count. **It does not prove the upper half unconditionally.** The stability estimate and the interval-case count use hypergraph containers, Green's arithmetic removal lemma and the boundary estimate (8). They appear only as named hypotheses. An [external Lean proof](README.md#external-lean-proof-of-the-mission-goal) of both bounds without these hypotheses, outside this module, is recorded separately. It does not prove `StabilityEstimate`.
 
 [Lean source](../../lean/Conjectures/BotsfordCycleSpectra.lean)
 

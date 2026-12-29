@@ -1,6 +1,6 @@
 # Lean verification
 
-The Lean module verifies the **counterexample** side of the [written resolution](PROOF.md). It does not formalize the separate general positivity theorem for standard periodic partition boundaries. The combined catalogue entry is therefore marked partial.
+The Lean module verifies the **counterexample** side of the [written resolution](PROOF.md). It does not formalize the separate general positivity theorem for standard periodic partition boundaries. The combined catalogue entry is therefore marked partial. An [external Lean proof](README.md#external-lean-proof-of-the-mission-goal) of the standard-boundary theorem, outside this module, is recorded separately. Its statement does not include the consequences for order polytopes.
 
 The counterexample addresses the relaxed seam inequalities (7.1) of [Ferroni–Morales–Panova, Conjecture 7.9](https://doi.org/10.1112/plms.70204), read with the unpinned wrap described in §7.2 and in [Morales's Conjecture 4](https://ems.press/content/serial-article-files/53596?nt=1#page=68). The listed shape has outer partition `(9,9,8,6,2)`, inner partition `(7,7,6,1,0)`, and period shift 6. Its 13 cells satisfy the relaxed seam condition; it is not a counterexample under the stronger standard seam. See the [source audit](AUDIT.md) for the boundary-convention distinction and attribution.
 

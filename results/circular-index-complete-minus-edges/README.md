@@ -8,7 +8,7 @@
 
 **Contributor:** [@aadrianvv](https://github.com/aadrianvv).
 
-**Lean status:** partial. Lean checks all 32 labelled colourings, including 14 exact indices, six strict upper-half examples and the counterexample on 11 vertices. The other exclusions and the general single-edge theorem are separate. [Sources and verification](FORMALIZATION.md).
+**Lean status:** partial. Lean checks all 32 labelled colourings, including 14 exact indices, six strict upper-half examples and the counterexample on 11 vertices. The other exclusions and the general single-edge theorem are separate. [Sources and verification](FORMALIZATION.md). An [external Lean proof](#external-lean-proof-of-the-mission-goal) outside the shared package gives the exact index $`32/3`$ for one labelled copy of $`K_{11}-2K_2`$. Its statement covers no other row of the table below.
 
 Primary source: J. Mazák and F. Zrubák, *Circular chromatic index of small graphs*, [arXiv:2603.08822](https://arxiv.org/abs/2603.08822), Conjecture 2 and the remark in the open-problems section on graphs with $`\chi'_c\in(\Delta+1/2,\Delta+1)`$.
 
@@ -80,3 +80,7 @@ Optional checks, not run by CI:
 - [`verify_sat.py`](verify_sat.py): SAT exclusions for $`n=7`$ and $`n=9`$.
 - [`drat/`](drat): DRUP certificate generator and results.
 - [`review/`](review): the referee reports and scripts.
+
+## External Lean proof of the mission goal
+
+[The circular chromatic index is exactly 32/3](../../integrations/prove2me/missions/circular-index-complete-minus-edges/goal.lean) · [Lean proof](../../integrations/mission-proofs/index_eleven.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. This proves one row of the table of exact values. The complete graph on the vertices $`0,\ldots,10`$ with the edges $`\{0,1\}`$ and $`\{2,3\}`$ deleted has circular chromatic index $`32/3`$, defined as the infimum of the real $`r`$ that admit a circular $`r`$-edge-colouring. For the same labelled graph the shared theorem `CircularIndex.Deleted.Witness10.bounds` has the upper bound $`32/3`$, which already refutes Conjecture H, and the lower bound $`53/5`$. This adds the lower bound $`32/3`$. The other rows, Theorem A, Lemma B, Corollary B1, the examples with 15 or more vertices and Conjecture H′ are not part of the statement. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).

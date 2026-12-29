@@ -2,7 +2,7 @@
 
 [Hodor, Illingworth, Micek and Steiner](https://github.com/RaphaelSteiner21/gyarfas-sumner/blob/403d60e417e1c7c0c7c25b18bb2e7962ab4c2104/Solution.lean#L9-L14) give the general qualitative theorem for all finite graphs. The results here concern restricted classes. In particular, the edge-stable argument gives polynomial dependence on the clique bound for a fixed forest and fixed dimension.
 
-**Lean status:** partial. [`GyarfasSumnerSetDefined.lean`](../../lean/Conjectures/GyarfasSumnerSetDefined.lean) proves the [theorem for arbitrary set-defined classes](PROOF.md) for a finite forbidden forest, using only the standard axioms. The shift-subgraph, edge-stable, algebraic and comb-or-ladder results are not formalized. See the [formalization scope](FORMALIZATION.md).
+**Lean status:** partial. [`GyarfasSumnerSetDefined.lean`](../../lean/Conjectures/GyarfasSumnerSetDefined.lean) proves the [theorem for arbitrary set-defined classes](PROOF.md) for a finite forbidden forest, using only the standard axioms. The shift-subgraph, edge-stable, algebraic and comb-or-ladder results are not formalized. See the [formalization scope](FORMALIZATION.md). An [external Lean proof](#external-lean-proof-of-the-mission-goal) outside the shared package proves the edge-stable bound in terms of neighborhood Littlestone dimension. Its statement does not include the half-graph formulation or the geometric applications.
 
 **Polynomial bound for every edge-stable class.** Fix a finite forest
 $`F`$ and an upper bound $`D`$ on neighborhood Littlestone dimension.
@@ -103,3 +103,7 @@ Zamaraev. Where author context helps, link to Cinna Davis on
 [X (Twitter)](https://x.com/1337isnot1337).
 
 </details>
+
+## External Lean proof of the mission goal
+
+[Polynomial Gyárfás–Sumner for bounded neighborhood dimension](../../integrations/prove2me/missions/gyarfas-sumner-set-defined/goal.lean) · [Lean proof](../../integrations/mission-proofs/polynomial_bound.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. This proves the theorem of the [edge-stable proof](edge-stable/PROOF.md) in terms of neighborhood Littlestone dimension. For every finite forest $`F`$ and $`D\ge0`$ there are $`C`$ and $`k`$ such that every finite graph of dimension at most $`D`$ with no induced $`F`$ and $`\omega(G)\le w`$ has a proper coloring with $`C(w+1)^k`$ colors. The statement gives no values for $`C`$ and $`k`$. The shared theorem `gyarfas_sumner_set_defined` concerns graphs given by equality tests on $`d`$-tuples, with exponent $`2^d-1`$. The half-graph formulation, the explicit recurrence, the line and sphere applications and the shift-subgraph and Hasse diagram results are not part of the statement. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).
