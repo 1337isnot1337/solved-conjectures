@@ -8,6 +8,10 @@ Let $`\Omega`$ be a nonempty bounded open subset of $`\mathbb R^2`$, invariant u
 
 **Main consequence.** If $`N`$ is even, then Payne's inequality holds whenever $`N\nmid k`$. If $`N`$ is odd, it holds whenever $`2N\nmid k`$. In either case the universal odd-index result and the tied case $`\Lambda_k=\Lambda_{k+1}`$ also remain available. The theorem below gives a possibly larger index shift from the multiplicity profile of the first $`k`$ buckling modes.
 
+**Same index range in a later paper, checked 29 December 2026.** For planar sets with $`N`$-fold rotational symmetry, [Eren Ercan, Theorem 1.1 and Corollary 1.3(iii)](https://hexagonmath.org/pdf/2612.11181v1#page=3) give the comparison whenever $`\operatorname{lcm}(2,N)\nmid k`$. This is exactly the parity split below. Ercan obtains it for open sets of finite measure and more general polyharmonic spectra. His Theorem 1.2 tests the trace of a symmetry on the first $`k`$ modes. This note also uses their multiplicities to compute a shift $`G`$ in the planar buckling problem.
+
+**Convex domains without symmetry.** [Peiwei Wu and Qian Peng, 17 December](https://github.com/zxcipo753/payne-eigenvalue-comparison-planar-convex-domains/blob/5fba94ef0b36b3c10658d3e872f7b3071c9b4c83/README.md#L9-L15) report computer-assisted strict comparisons $`\lambda_3<\Lambda_2`$ and $`\lambda_5<\Lambda_4`$ on every bounded nonempty planar convex open set. We have not repeated their interval calculations. Their assumption of convexity is independent of the rotational symmetry used here.
+
 ## Quantitative statement
 
 First suppose $`\Lambda_k<\Lambda_{k+1}`$. Let $`E`$ be the complex span of the first $`k`$ buckling modes. Let $`R`$ act by $`R u(x)=u(Q^{-1}x)`$, where $`Q`$ is counterclockwise rotation through $`2\pi/N`$; set $`\zeta=e^{2\pi i/N}`$. Write $`E_j=\{u\in E:Ru=\zeta^j u\}`$ and $`d_j=\dim_{\mathbb C}E_j`$ for $`j\in\mathbb Z/N\mathbb Z`$. Conjugation maps $`E_j`$ to $`E_{-j}`$, so $`d_j=d_{-j}`$. Put

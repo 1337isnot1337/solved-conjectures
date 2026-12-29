@@ -1,5 +1,7 @@
 # Caccetta–Häggkvist conjecture: average bounds for abelian cyclic layers
 
+**Proposed improvement for general digraphs.** [Junru Li, Theorem 1.1](https://hexagonmath.org/pdf/2612.09243v1#page=1) reports a computer-assisted bound of $`\lceil n/r\rceil+1`$ for every nonempty loopless simple digraph on $`n`$ vertices with minimum outdegree at least $`r\ge1`$. At $`n=3r`$ this allows a four-cycle and does not force a triangle. The paper describes how GPT-6.3 Astra contributed and states that its author has not understood the intermediate proof steps. We have not checked its certificates.
+
 14 December 2026. Exact structural directed-girth theorem, not a resolution of the unrestricted conjecture. Direct written self-audit only; no independent review, formal certification, or priority claim.
 
 ## Statement

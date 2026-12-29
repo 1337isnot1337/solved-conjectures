@@ -1,5 +1,7 @@
 # An online last-row theorem for sparse reference-basis dependencies
 
+**Two final arrivals.** [David Ganz, Theorem 1.1](https://hexagonmath.org/pdf/2612.10658v1#page=3) allows the last two bases to arrive separately, with each placement irrevocable. The first $`n-2`$ bases must be adapted to a common flag with rank increments two. The ambient matroid must satisfy Ingleton’s inequality, be almost entropic, or have a pseudomodular lattice of flats. These restrictions matter when comparing online placement criteria.
+
 **Status.** Structural partial result on Rota's basis conjecture, allowing an arbitrary last basis after the other rows have been placed. No unrestricted resolution, independent review, formal verification, or priority claim.
 
 ## Statement
