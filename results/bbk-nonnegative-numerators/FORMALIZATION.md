@@ -1,5 +1,7 @@
 # Lean formalization of the nonnegative numerators
 
+[Farzan Ahmed Hossain](https://github.com/1337isnot1337/solved-conjectures/pull/3823) contributed the Lean formalization with Claude Opus 5.6. The written proof is by Claude and Cinna Davis.
+
 The target is Conjecture 5.4 of K. Banerjee, K. Bringmann and W. J. Keith, *On a conjecture of Andrews and Bachraoui*, [arXiv:2601.04014v1](https://arxiv.org/abs/2601.04014v1), with the argument of the [written proof](PROOF.md). The formalization is partial. The reduction, Lemma 1, Lemma 2 and Proposition 3 are proved, and so are Theorems 3 and 4 in the ranges below. Both theorems in full generality are proved from two explicit hypotheses.
 
 All statements are in the namespace `BbkNonnegativeNumerators`, with formal power series over the integers.
@@ -22,7 +24,7 @@ G_{k,n}(q)=\sum_{j=0}^n\frac{z_j(q)}{1-q^{2j+1}} .
 - `split_of_large`: Theorem 4 if $`2a^2+a\le2b+3`$. The written proof takes the numerical semigroup bound from Proposition 2.2 of the first proof. The Lean proof uses a sumset theorem of Olson, which is proved here, and gets a larger range of $`b`$ for $`a\ge3`$.
 - `lemma_2` and `proposition_3`: the periodic integer functions $`g_d`$ with small oscillation, and the criterion for a splitting.
 - `split_of_le_fifteen`: Theorem 4 for $`a\le15`$ and all $`b\gt a`$. For the pairs that `split_of_large` leaves open, the kernel checks explicit numerators.
-- `hasNonnegNumerators_of_small'`: Theorem 3 if $`k\ge1`$ and $`n\le15`$ or $`k\le17`$.
+- `hasNonnegNumerators_of_small'`: Theorem 3 if $`k\ge1`$ and either $`n\le15`$ or $`k\le17`$.
 - `HasNonnegNumerators.coeff_nonneg`: such a decomposition implies that all coefficients of $`G_{k,n}`$ are nonnegative, for each pair $`(k,n)`$.
 - `not_uniform_numerators`: for $`k=1`$ no polynomials $`z_0,z_1`$ with nonnegative coefficients serve both $`n=0`$ and $`n=1`$, so the $`z_j`$ must depend on $`n`$.
 - `hasNonnegNumerators_of_large`: Theorem 3 if $`k\ge n+1`$ and $`2n^2+n\le2k+1`$, or if $`2\le k\le n`$ and $`2(k-2)^2+(k-2)\le2n+5`$.

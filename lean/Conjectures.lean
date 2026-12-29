@@ -2868,4 +2868,6 @@ import Conjectures.PisotRajchmanNormality
 import Conjectures.ChenDiameterConjecture
 import Conjectures.MetricCompletionsInd
 import Conjectures.ErdosTuranConjugacyClassOrders
+import Conjectures.PathwidthFourBlowups
+import Conjectures.FreeProPPerfectAutomorphisms
 import Conjectures.BbkNonnegativeNumerators

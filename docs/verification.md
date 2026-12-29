@@ -312,6 +312,8 @@ The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/mai
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bbk-nonnegative-numerators/PROOF.md) depends on two programs, listed with their commands on the [result page](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bbk-nonnegative-numerators/README.md#verification), and on the programs for the q-product positivity conjectures. `steps.cpp` computes coefficients in integers. `tails.py` compares them with outward rounded bounds and checks 48 listed decompositions in integers. It needs `mpmath`. The hosted workflow runs both over the complete ranges. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bbk-nonnegative-numerators/REVIEW.md#computations-the-proof-depends-on) gives the outputs.
 
+The Lean module [`BbkNonnegativeNumerators.lean`](../lean/Conjectures/BbkNonnegativeNumerators.lean) proves the conjecture for positive $`k`$ when $`n\le15`$ or $`k\le17`$. It also proves two explicit ranges where one parameter is large relative to the other. The general statement still assumes the finite computation for $`16\le a\le80`$ and the estimates of the first proof for $`a\ge81`$. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/bbk-nonnegative-numerators/FORMALIZATION.md).
+
 ## Hayman–Lingham 6.19 on univalent series with a boundary curve of positive area
 
 The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/univalent-positive-area-boundary/PROOF.md) uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/univalent-positive-area-boundary/REVIEW.md) gives the reviewed version, the points checked and a comparison with the [earlier proof](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/04b212e504d03e8a8639e892fe431fcc6d25dd0b/research/opus-research/univalent-wiener-osgood/PROOF.md).
@@ -586,6 +588,8 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pathwidth-four-blowups/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pathwidth-four-blowups/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
 
+The Lean module [`PathwidthFourBlowups.lean`](../lean/Conjectures/PathwidthFourBlowups.lean) proves the three lemmas and the bound of four on the host graph’s pathwidth for every proper minor-closed class. The final step uses a sweep and two rounds of separators. The published separator and partition theorems that Lemma 2 cites are proved in the form that is needed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/pathwidth-four-blowups/FORMALIZATION.md).
+
 ## Huang–Rao on the largest degrees in intersecting families
 
 The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/intersecting-family-degree/PROOF.md) uses deletion and the spectrum of the disjointness graph to find a point in almost every member of a hypothetical counterexample. For bounded gaps the argument also uses the influence inequality on a slice. Counting incidences in two shadows excludes the remaining exceptions. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/intersecting-family-degree/REVIEW.md) covers the boundary case, both shadow estimates and the order of quantifiers. The universal gap of three remains open.
@@ -817,6 +821,8 @@ Read the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/r
 ## Barnea and coauthors on perfect automorphism groups of free pro-p groups
 
 Run `python3 -I -B results/free-pro-p-perfect-automorphisms/check_determinants.py` from the repository root. The [program](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/free-pro-p-perfect-automorphisms/check_determinants.py) computes exact determinants on finite-index subgroups for small primes and ranks and compares them with the formulas in the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/free-pro-p-perfect-automorphisms/PROOF.md). The proof does not depend on it. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/free-pro-p-perfect-automorphisms/AUDIT.md) lists the independent readings.
+
+The Lean module [`FreeProPPerfectAutomorphisms.lean`](../lean/Conjectures/FreeProPPerfectAutomorphisms.lean) proves both theorems and the three lemmas for free pro-p groups of finite rank at least two. Corollary C gives a nontrivial finite abelian quotient when the prime is at least five or when it is three and the rank is odd. The development constructs these groups and their abstract commensurators. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/free-pro-p-perfect-automorphisms/FORMALIZATION.md).
 
 ## Zanello on the first half of level Hilbert functions
 
@@ -5999,10 +6005,6 @@ The Lean module [`SubmaximalMinorsGin.lean`](../lean/Conjectures/SubmaximalMinor
 ## Erdős–Turán on orders of conjugacy classes
 
 The Lean module [`ErdosTuranConjugacyClassOrders.lean`](../lean/Conjectures/ErdosTuranConjugacyClassOrders.lean) proves the limit law, Theorems A and B with their rates and the prime number theorem with the remainder that they use. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-turan-conjugacy-class-orders/FORMALIZATION.md).
-
-## Banerjee–Bringmann–Keith’s conjecture on nonnegative numerators
-
-The Lean module [`BbkNonnegativeNumerators.lean`](../lean/Conjectures/BbkNonnegativeNumerators.lean) proves the conjecture for $`n\le15`$ or $`k\le17`$, for $`k`$ large compared with $`n`$ and for $`n`$ large compared with $`k`$. It derives the general statement from two explicit hypotheses: the finite computation for $`16\le a\le80`$ and the estimates of the first proof for $`a\ge81`$. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/bbk-nonnegative-numerators/FORMALIZATION.md).
 
 ## The separable derangement limit
 
