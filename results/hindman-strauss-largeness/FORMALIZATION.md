@@ -1,5 +1,7 @@
 # Lean formalization
 
+[Farzan Ahmed Hossain](https://github.com/1337isnot1337/solved-conjectures/pull/3832) contributed the Lean formalization with Claude Opus 5.6. The written proofs are by OpenAI Codex and Cinna Davis.
+
 The Lean development proves the theorem of the [proof for D-sets and quasi-central sets](PROOF.md) and the theorem of the [proof for strongly central sets](STRONG.md). No published theorem is assumed. The density Hales–Jewett theorem, which the first proof cites, is proved in this repository as [`HindmanStraussDensityJ.density_hales_jewett`](../../lean/Conjectures/HindmanStraussDensityJ/DensityHalesJewett.lean).
 
 [Main Lean file](../../lean/Conjectures/HindmanStraussLargeness.lean). The other files are in the folder with the same name. All names below are in the namespace `HindmanStraussLargeness`, unless another one is given.

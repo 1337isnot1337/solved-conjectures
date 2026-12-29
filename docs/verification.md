@@ -1758,7 +1758,9 @@ Check in the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/ma
 
 ## Matrix preimages of large sets
 
-The [first proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-largeness/PROOF.md) uses a uniform density bound in (6) and a fixed compact minimal left ideal in (8). Check how the diagonal rows and the extra grid transfer both conclusions to the input variables. In the [strong centrality proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-largeness/STRONG.md), the interval selector is constant on each minimal left ideal, and the obstruction uses every nonzero relation among distinct rows. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-largeness/AUDIT.md) distinguishes the rank question from Question 4.11. Both proofs are written, with no computational certificate or Lean verification.
+The [first proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-largeness/PROOF.md) uses a uniform density bound in (6) and a fixed compact minimal left ideal in (8). Check how the diagonal rows and the extra grid transfer both conclusions to the input variables. In the [strong centrality proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-largeness/STRONG.md), the interval selector is constant on each minimal left ideal, and the obstruction uses every nonzero relation among distinct rows. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-largeness/AUDIT.md) distinguishes the rank question from Question 4.11.
+
+The Lean module [`HindmanStraussLargeness.lean`](../lean/Conjectures/HindmanStraussLargeness.lean) proves both matrix classifications and the consequences for Schur pairs. Image partition regularity characterizes preservation of D-sets and of quasi-central sets. For strongly central sets the entries must be nonnegative and the distinct rows must be linearly independent. These conditions also suffice. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/hindman-strauss-largeness/FORMALIZATION.md).
 
 ## Four strictly different conclusions of the central sets theorem
 
@@ -6035,9 +6037,9 @@ The Lean module [`SubmaximalMinorsGin.lean`](../lean/Conjectures/SubmaximalMinor
 
 The Lean module [`ErdosTuranConjugacyClassOrders.lean`](../lean/Conjectures/ErdosTuranConjugacyClassOrders.lean) proves the limit law, Theorems A and B with their rates and the prime number theorem with the remainder that they use. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-turan-conjugacy-class-orders/FORMALIZATION.md).
 
-## Hindman–Strauss on matrix preimages of large sets
+## Zhang–Zhou on uniformly positive entropy and threefold mixing
 
-The Lean module [`HindmanStraussLargeness.lean`](../lean/Conjectures/HindmanStraussLargeness.lean) proves both classifications, for D-sets and quasi-central sets and for strongly central sets, and the consequences for Schur pairs. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/hindman-strauss-largeness/FORMALIZATION.md).
+The Lean module [`UpeHigherMixing.lean`](../lean/Conjectures/UpeHigherMixing.lean) constructs the minimal subshift for every $`k\ge2`$, proves its uniformly positive entropy of order $`k`$ and the failure of order $`k+1`$, and negates the statement of Problem 7.4. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/upe-higher-mixing/FORMALIZATION.md).
 
 ## The separable derangement limit
 

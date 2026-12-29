@@ -11789,6 +11789,11 @@ modules=(
   Conjectures.EdgeCriticalTreeTriples.TriangleStability
   Conjectures.EdgeCriticalTreeTriples.TripleCount
   Conjectures.EdgeCriticalTreeTriples
+  Conjectures.UpeHigherMixing.Blocks
+  Conjectures.UpeHigherMixing.Columns
+  Conjectures.UpeHigherMixing.Construction
+  Conjectures.UpeHigherMixing.Entropy
+  Conjectures.UpeHigherMixing
   Conjectures.HindmanStraussLargeness.FirstEntries
   Conjectures.HindmanStraussLargeness.Ideals
   Conjectures.HindmanStraussLargeness.Necessity
