@@ -6020,6 +6020,10 @@ The Lean module [`SubmaximalMinorsGin.lean`](../lean/Conjectures/SubmaximalMinor
 
 The Lean module [`ErdosTuranConjugacyClassOrders.lean`](../lean/Conjectures/ErdosTuranConjugacyClassOrders.lean) proves the limit law, Theorems A and B with their rates and the prime number theorem with the remainder that they use. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-turan-conjugacy-class-orders/FORMALIZATION.md).
 
+## Liu–Song–Yuan on triple expansions of edge-critical trees
+
+The Lean module [`EdgeCriticalTreeTriples.lean`](../lean/Conjectures/EdgeCriticalTreeTriples.lean) proves the theorems of all three written files: the counterexample for every $`n\ge21`$, the exact maximum with uniqueness for large $`n`$, both stability theorems and the eventual formulas for triples and triangles. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/edge-critical-tree-triples/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

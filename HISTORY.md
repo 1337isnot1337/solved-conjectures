@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Lean proof on expansions of edge-critical trees
+
+New Lean modules prove [the counterexample to a question of Liu, Song and Yuan on triple expansions of edge-critical trees](results/edge-critical-tree-triples/FORMALIZATION.md), its exact maximum n² − 41 with the unique extremal system, both stability theorems and the eventual quadratic formulas.
+
 ## 29 December 2026 — Partial Lean proof on wired minimal spanning forests
 
 New Lean modules prove [a condition under which every tree of the wired minimal spanning forest has one end](results/wired-minimal-spanning-forest-ends/FORMALIZATION.md), without any symmetry of the graph. The answer for nonunimodular transitive graphs is derived from two published percolation theorems, which are not proved in Lean.

@@ -28,4 +28,4 @@ The coefficients depend on the tree. The proof reduces each problem to a finite 
 
 [Sources and internal reviews](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/edge-critical-tree-triples/AUDIT.md) · [Research issue](https://github.com/1337isnot1337/solved-conjectures/issues/3181)
 
-All three proofs are written arguments. None has been formalized in Lean.
+**Lean status:** full. The theorems of all three written proofs are [formalized in Lean](FORMALIZATION.md) without assumptions.
