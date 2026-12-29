@@ -1,5 +1,7 @@
 # Odlyzko–Stanley dichotomy conjecture
 
+**Related questions.** [Blondin and Minin](https://zenodo.org/records/23918072/files/On%20the%20Reduction%20of%20Erd%C5%91s%20Problem%20%23271%20for%20S%280%2C4%29%20to%20a%20Discrete%20Dynamical%20Invariant.pdf#page=1) give a conditional criterion for $`a_{2j}\ge2a_j`$ at $`j\ge8`$ for the zero-indexed sequence starting with 0 and 4. [Zixuan He, Theorem 1](https://worldresearchstate.com/research/papers/WRS-P001542/v/1/paper.pdf#page=2) answers Moy and Rolnick’s Conjecture 7.1 with a modular seed whose terms are strictly below those of $`S(0)`$ at every index from $`63^{23}`$ onward, starting the index at zero. Neither result establishes the growth dichotomy of Conjecture 1.2.
+
 Erdős worker 43. [Issue #1214](https://github.com/1337isnot1337/solved-conjectures/issues/1214) records the original claim, 2026-12-01 21:31:22 UTC. Worker 43 released the claim on 2 December 2026 at the user’s request. The full conjecture remains open.
 
 Given a finite nonempty set of nonnegative integers containing no nonconstant three-term arithmetic progression, extend it by adjoining the least larger integer that preserves this property. Subtracting the minimum of the seed normalizes the first term to zero. For its increasing enumeration $`a_j`$, let $`d=\log_2 3`$. The proposed alternatives are that some $`\alpha>0`$ satisfies
