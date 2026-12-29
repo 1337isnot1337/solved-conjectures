@@ -101,6 +101,18 @@ I cross-checked these five totals for each input by enumerating the 15,400 parti
 
 **Why an anchor-by-anchor proof cannot work as stated.** In the last input the anchor consisting of points 2, 6 and 12 has counts 3282, 2152, 490, 50 and 1. Its contribution is $-3422$ despite the positive global sum. One needs a joint inequality or further information about which graphs occur.
 
+## Three teams of seven at orders 21 and 22
+
+Suppose the 21 vertices of a minimum proper colouring of $`K_{21}`$ can be divided into three teams of seven so that at least 18 colours pair the team of the unmatched point internally and pair the other teams across. The wild number is **14**. At order 22 the same value follows when some vertex deletion meets this condition.
+
+| Hypothesis | Winning partitions, at least | Verification of the partition bound |
+| --- | ---: | --- |
+| [At least 19 regular colours](three-teams.md) | 228,096 | [Lean](WildThree.lean) |
+| [At least 18 regular colours and exceptions in at most two homes](three-exceptions.md) | 8,451 | [Lean](WildEighteen.lean) |
+| [At least 18 regular colours](distinct-homes.md) | 1,008 | [Lean](WildProjection.lean) |
+
+For all three rows, [Lean proves both bounds directly for proper colourings](WildThreeExact.lean), including the order-22 statement on all vertices. See the [examples](three-teams.md#distinguishing-the-hypotheses) and [verification scope](three-teams.md#what-lean-verifies). The unrestricted cases at both orders remain open.
+
 ## Repairs at orders 33 and 34
 
 Partition the 33 ordinary points into triples, keeping a prescribed singleton at order 34. Call a partition eligible when just one colour fails and its two components each meet at least two triples. The [starting count](avoidance.md) raises Krystian Boruszewski’s [guarantee](https://github.com/NOELOO6/wild-number/tree/94729409d8ef452d4998e4e6e83ae3c95839bf37/cases/two-triple-cuts/one-failure) for winning or eligible partitions from 25,898 to **33,260 per million**.
