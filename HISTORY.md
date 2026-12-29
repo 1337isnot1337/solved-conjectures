@@ -2,7 +2,7 @@
 
 ## 29 December 2026 — Lean proof on lemniscate area and transfinite diameter
 
-New Lean modules prove that [the smallest area of a lemniscate with zeros in a continuum of capacity $`1-c`$ has order $`c^2`$](results/erdos-continuum-lemniscate-area/FORMALIZATION.md), the weak fourth-power bound for derivatives of inverse conformal maps, and the order of the smallest area for zeros in a disk.
+The [Lean proof](results/erdos-continuum-lemniscate-area/FORMALIZATION.md) shows that the infimum of lemniscate area for zeros in a continuum of capacity $`1-c`$ has order $`c^2`$. It also proves the weak fourth-power bound for derivatives of inverse conformal maps and gives the order of the infimum for zeros in a disk.
 
 ## 29 December 2026 — Lean proof on Hou–Wang’s even linear stars and expanded trees
 
