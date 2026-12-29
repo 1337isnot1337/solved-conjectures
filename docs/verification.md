@@ -6049,6 +6049,10 @@ The Lean module [`SubmaximalMinorsGin.lean`](../lean/Conjectures/SubmaximalMinor
 
 The Lean module [`ErdosTuranConjugacyClassOrders.lean`](../lean/Conjectures/ErdosTuranConjugacyClassOrders.lean) proves the limit law, Theorems A and B with their rates and the prime number theorem with the remainder that they use. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-turan-conjugacy-class-orders/FORMALIZATION.md).
 
+## Cameron’s extremal problem related to biplanes
+
+The Lean module [`CameronBiplaneExtremal.lean`](../lean/Conjectures/CameronBiplaneExtremal.lean) proves the asymptotic value for every fixed $`\lambda\ge2`$, with distinct blocks and with repeated blocks, and Cameron’s lower bound with its equality case. No published theorem is assumed. The primes in short intervals of a residue class are obtained by a Wiener–Ikehara argument. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/cameron-biplane-extremal/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Lean proof on Cameron’s extremal problem related to biplanes
+
+New Lean modules prove that [the least number of blocks is asymptotic to the number of points](results/cameron-biplane-extremal/FORMALIZATION.md) for every fixed $`\lambda\ge2`$. For $`\lambda=2`$ this is Problem BCC17.4 of Gutin and Cameron.
+
 ## 29 December 2026 — Lean proof on matrix preimages of large sets
 
 New Lean modules prove [which rational matrices preserve D-sets, quasi-central sets and strongly central sets](results/hindman-strauss-largeness/FORMALIZATION.md). This gives the affirmative answer to Question 4.11 of Hindman and Strauss.

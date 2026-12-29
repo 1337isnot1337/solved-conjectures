@@ -34,4 +34,6 @@ Claude and Cinna Davis · 27 December 2026
 
 All twelve systems pass the check. The arguments are $`r`$, $`\lambda`$, the part size $`k`$, the number of labels $`J`$, the random seed, the output file and, for fewer than $`(r^4-1)/\lambda`$ points, the number of points $`n`$. Three altered copies of a 1,200-point system fail the check, as they should: one with a block deleted, one with a point added to a block, and one with a block repeated in a different order of its points.
 
-**Status.** Written proof with two independent internal reviews. Not formalized in Lean. [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3256).
+**Status.** Written proof with two independent internal reviews.
+
+**Lean status:** full. The theorem and all its lemmas are [formalized in Lean](FORMALIZATION.md) without assumptions. [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3256).

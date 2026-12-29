@@ -11801,6 +11801,21 @@ modules=(
   Conjectures.HindmanStraussLargeness.Rotation
   Conjectures.HindmanStraussLargeness.Sufficiency
   Conjectures.HindmanStraussLargeness
+  Conjectures.CameronBiplaneExtremal.Basic
+  Conjectures.CameronBiplaneExtremal.Bounds
+  Conjectures.CameronBiplaneExtremal.Construction
+  Conjectures.CameronBiplaneExtremal.Deletion
+  Conjectures.CameronBiplaneExtremal.Equality
+  Conjectures.CameronBiplaneExtremal.Fans
+  Conjectures.CameronBiplaneExtremal.Grouping
+  Conjectures.CameronBiplaneExtremal.Kernel
+  Conjectures.CameronBiplaneExtremal.Orbits
+  Conjectures.CameronBiplaneExtremal.Parts
+  Conjectures.CameronBiplaneExtremal.Primes
+  Conjectures.CameronBiplaneExtremal.Spread
+  Conjectures.CameronBiplaneExtremal.Traces
+  Conjectures.CameronBiplaneExtremal.TypeTwo
+  Conjectures.CameronBiplaneExtremal
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

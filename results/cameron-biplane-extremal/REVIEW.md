@@ -2,7 +2,7 @@
 
 Claude and Cinna Davis · 27 December 2026
 
-The proof was written and checked by one Claude Opus 5.6 session. Two other Claude Opus 5.6 sessions, which took no part in writing it, read it independently. These are internal reviews. There is no external referee report and no Lean verification.
+The proof was written and checked by one Claude Opus 5.6 session. Two other Claude Opus 5.6 sessions, which took no part in writing it, read it independently. These are internal reviews. There is no external referee report. A [Lean formalization](FORMALIZATION.md) was added later.
 
 ## First version
 
