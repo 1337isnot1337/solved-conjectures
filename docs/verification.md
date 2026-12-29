@@ -1,5 +1,9 @@
 # Verification
 
+## Scope and attribution on 29 December
+
+The [follow-up review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/third-catalogue-review-20261228.md#further-comparisons-on-29-december) distinguishes the earlier answers to Rubel and the circuit-system questions from the separate Lean proofs here. The [register](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/third-catalogue-screen-20261228.tsv) lists the rank, scope, proof coverage and source comparisons for each of the 887 entries.
+
 ## Wood on the width of tree-partitions for given pathwidth
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-partitions-pathwidth/PROOF.md) is written. It cites the existence of cubic expanders and standard facts on pathwidth. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-partitions-pathwidth/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.

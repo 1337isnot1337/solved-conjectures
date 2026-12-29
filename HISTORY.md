@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Earlier answers to Rubel and the circuit-system questions
+
+[Toppila’s Theorem 2](https://www.acadsci.fi/mathematica/Vol08/vol08pp369-370.pdf#page=1) answered Rubel in 1983. The project’s sector example remains available as a formalized supplement. An [earlier manuscript](https://github.com/kolinhuang0427/open-math-results/blob/5697c5af6a422ea6ded896ee2808414308178443/targets/dochtermann-2609.13361-conj7.5/PROOF.md#L7-L19) states both circuit-system conclusions, so that proof is unranked pending review. Removing the former ranks 227 and 248 leaves 624 results in the same relative order. We retained the [rectangular sumset result](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rectangular-kneser/README.md) for its stronger conclusion allowing density-zero errors. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/third-catalogue-review-20261228.md#further-comparisons-on-29-december) gives the comparison and the [register](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/third-catalogue-screen-20261228.tsv) records the changes by entry.
+
 ## 28 December 2026 — Lean proof on discriminants and capacity
 
 New Lean modules prove [both bounds for the discriminants of compact plane sets](results/discriminants-and-capacity/FORMALIZATION.md). They answer both questions in Problem 7.1 of Hayman and Lingham with the exponents in Pommerenke’s paper.
