@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Partial Lean proof on Hegarty’s essential subsets
+
+New Lean modules prove [the combinatorial part of the argument on Hegarty’s conjecture](results/hegarty-essential-subsets/FORMALIZATION.md). They bound the number of essential subsets from both sides by the largest number of primes whose minimum diameters have a bounded sum, with a power saving in the error. The asymptotic formula has no Lean proof.
+
 ## 29 December 2026 — Lean proof on unequal approximation exponents in the Cantor set
 
 New Lean modules prove [the answer to Bugeaud’s Problem 10.38 on the middle-third Cantor set](results/cantor-mahler-koksma/FORMALIZATION.md). They cover the theorem with prescribed exponents in finitely many degrees and the theorem for all degrees at once, with the stated dimensions.

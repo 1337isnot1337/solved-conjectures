@@ -2887,3 +2887,4 @@ import Conjectures.StretchedGridFlats
 import Conjectures.HadamardGapLowerGrowth
 import Conjectures.LiftingsRespectCoordinates
 import Conjectures.CantorMahlerKoksma
+import Conjectures.HegartyEssentialSubsets
