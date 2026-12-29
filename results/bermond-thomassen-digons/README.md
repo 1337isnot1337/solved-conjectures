@@ -1,6 +1,8 @@
 # Bermond–Thomassen conjecture
 
-**Related work.** [Ai and Yi](https://arxiv.org/abs/2612.36586) report the full $`2k-1`$ threshold for $`k\ge10^{9000}`$. Their result allows long cycles. This project controls cycle lengths near minimum order.
+**Related work.** [Ai and Yi](https://arxiv.org/abs/2612.36586) report the full $`2k-1`$ threshold for $`k\ge10^{9000}`$. They also prove the sharp fractional cycle-packing bound $`\nu^*(D)\ge(d+1)/2`$ at minimum out-degree $`d\ge1`$. This improves the strict inequality in our [fractional note](STRICT-FRACTIONAL.md).
+
+[Toru Tanaka’s Lean submission](https://data.palomar-registry.org/entries/PALOMAR-2026-12-18-000128-v1.json) gives $`f(k)\le13k`$ for every $`k\ge1`$, with $`f(4)\le16`$ and $`f(5)\le22`$. Here $`f(k)`$ is the least minimum out-degree forcing $`k`$ vertex-disjoint directed cycles. These thresholds allow long cycles. This project controls cycle lengths near minimum order.
 
 **Status:** Partial result.
 
