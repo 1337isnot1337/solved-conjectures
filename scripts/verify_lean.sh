@@ -11509,6 +11509,32 @@ modules=(
   Conjectures.AcyclicGenusUniversal.Ring
   Conjectures.AcyclicGenusUniversal.Sparse
   Conjectures.AcyclicGenusUniversal
+  Conjectures.PisotRajchmanNormality.Average
+  Conjectures.PisotRajchmanNormality.Basic
+  Conjectures.PisotRajchmanNormality.Bremont
+  Conjectures.PisotRajchmanNormality.Circle
+  Conjectures.PisotRajchmanNormality.Code
+  Conjectures.PisotRajchmanNormality.Converse
+  Conjectures.PisotRajchmanNormality.Criterion
+  Conjectures.PisotRajchmanNormality.Example
+  Conjectures.PisotRajchmanNormality.Forward
+  Conjectures.PisotRajchmanNormality.FullWords
+  Conjectures.PisotRajchmanNormality.Greedy
+  Conjectures.PisotRajchmanNormality.Hankel
+  Conjectures.PisotRajchmanNormality.Homogeneous
+  Conjectures.PisotRajchmanNormality.Localize
+  Conjectures.PisotRajchmanNormality.Mixing
+  Conjectures.PisotRajchmanNormality.Overshoot
+  Conjectures.PisotRajchmanNormality.Parry
+  Conjectures.PisotRajchmanNormality.Phase
+  Conjectures.PisotRajchmanNormality.Pisot
+  Conjectures.PisotRajchmanNormality.PisotTheorem
+  Conjectures.PisotRajchmanNormality.Powers
+  Conjectures.PisotRajchmanNormality.Reduction
+  Conjectures.PisotRajchmanNormality.SelfSim
+  Conjectures.PisotRajchmanNormality.Slab
+  Conjectures.PisotRajchmanNormality.Wiener
+  Conjectures.PisotRajchmanNormality
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

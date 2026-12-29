@@ -26,4 +26,6 @@ The bases for which *all* non-atomic Rajchman self-similar probabilities are poi
 4. The [converses](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pisot-rajchman-normality/CLASSIFICATION.md) use a block of Fourier coefficients to detect a bad affine image and a family of full digit words to construct the examples for non-Pisot bases.
 5. The [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pisot-rajchman-normality/SOURCES.md) distinguishes the result from the integer-base and irrational-ratio theorems and records the limits of the priority search.
 
-OpenAI Codex developed the arguments and wrote the proofs. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pisot-rajchman-normality/REVIEW.md) identifies the versions checked and the scope of the independent AI readings. There is no external referee report or formal verification.
+OpenAI Codex developed the arguments and wrote the proofs. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pisot-rajchman-normality/REVIEW.md) identifies the versions checked and the scope of the independent AI readings. There is no external referee report.
+
+**Lean status:** full. Both theorems and the supporting results are [formalized in Lean](FORMALIZATION.md) without assumptions.

@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Lean proof on Rajchman measures in Pisot bases
+
+New Lean modules prove [joint normality in finitely many Pisot bases](results/pisot-rajchman-normality/FORMALIZATION.md) for self-similar Rajchman measures without atoms, which answers Algom's Problem 4.3. The Pisot numbers are the only bases with this property.
+
 ## 29 December 2026 — Lean proof of a universal graph for each Euler genus
 
 New Lean modules prove [that one countable graph contains every finite or countable graph of Euler genus at most g and has a small acyclic chromatic number](results/acyclic-genus-universal/FORMALIZATION.md). The upper bound of Alon, Mohar and Sanders is proved as well, with an explicit constant.
