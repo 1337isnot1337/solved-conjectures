@@ -5958,6 +5958,10 @@ The Lean module [`AbelianMinimumCovers.lean`](../lean/Conjectures/AbelianMinimum
 
 The Lean module [`SubmaximalMinorsGin.lean`](../lean/Conjectures/SubmaximalMinorsGin.lean) proves the answer to Question 2, the explicit generic initial ideal and the strong Lefschetz property for submaximal minors. The list for all other sizes assumes Yu’s published results. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/submaximal-minors-gin/FORMALIZATION.md).
 
+## Ramani’s truncated-plane question for generalized crowns
+
+The Lean module [`RamaniCrownBlocks.lean`](../lean/Conjectures/RamaniCrownBlocks.lean) proves the lower bound, the exact ratio in the stated range, the classification of the optimal pairs, the exception of order eight and the bound for the linear Turán number. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/ramani-crown-blocks/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

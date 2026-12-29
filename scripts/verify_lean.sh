@@ -11487,6 +11487,16 @@ modules=(
   Conjectures.BukhGraphMultiplicity.Spectral
   Conjectures.BukhGraphMultiplicity.Trace
   Conjectures.BukhGraphMultiplicity
+  Conjectures.RamaniCrownBlocks.Arc
+  Conjectures.RamaniCrownBlocks.ArcPlane
+  Conjectures.RamaniCrownBlocks.Basic
+  Conjectures.RamaniCrownBlocks.Bounds
+  Conjectures.RamaniCrownBlocks.Completion
+  Conjectures.RamaniCrownBlocks.Pencil
+  Conjectures.RamaniCrownBlocks.Planes
+  Conjectures.RamaniCrownBlocks.Range
+  Conjectures.RamaniCrownBlocks.Turan
+  Conjectures.RamaniCrownBlocks
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
