@@ -18,6 +18,10 @@ be the largest number of edges in a simple r-graph on n vertices avoiding this s
   See the [complete rule allowing ones](small.md) and [integer evaluator](examples.py). These bounds use a computer-assisted ordering lemma in exact real arithmetic.
 * For **uniformity six** the [sharp formula](six.md) for every branching list adds three terms to the four- and five-uniform rule. Each can improve its order by a polynomial factor. The [finite verification](six_order.py) checks the upper bound by counting projections. [Lean](SupportCount.lean) proves the general counting steps. The [integer evaluator](six_examples.py) includes examples where the new terms are needed.
 * For **uniformity seven** the [product formula](seven.md) gives the constant-factor order for every degree list. Its proof uses [sums on groups](grouped-sums.md), [shared indices](seven-indices.md) and a computer-assisted projection count.
+* Suppose **exactly two levels** $`a\lt b`$ split. Write $`A=d_a`$, $`B=d_b`$ and $`D=AB\le n`$.
+  * With [four positions after the first split](four-tail.md), $`a=r-4`$ and $`r\ge8`$, the order is the larger of $`n^aD^4`$ and $`n^bB^{r-b}`$, with one exception. For consecutive splits in ranks eight and nine, also include $`n^{r-3}D\min(A,B)^2`$ in the maximum. The [exact relation maximum](StarFourTransfer.lean) equals this third term whenever it dominates or ties both others.
+  * For [consecutive splits](nested.md) with $`r>2b`$ the [exact relation maximum](StarNestedLower.lean) is $`\max\{n^{r-b-1}D^{b+1},n^{r-b}D^{b-1}A\}`$. A strengthened intersection lemma supplies a nested pair of terminal sets.
+  * In both ranges Lean verifies the bounds for relations and the corresponding order of the Turán number when $`n\ge r`$.
 * In **every uniformity**, with at least two genuine splits, write D for the product of all degrees and B for the larger of the two products obtained by removing the first or last split. For $`D\lt n`$ we give an [explicit maximum of monomials G](large.md) with
 ```math
  G\ll_r E_r(n,d)\ll_r\max\{G,n^{r-2}B^2\}.
