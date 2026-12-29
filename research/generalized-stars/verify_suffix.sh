@@ -63,9 +63,9 @@ export LEAN_NUM_THREADS=1
 lean --version | grep -F 'version 4.35.0,'
 for module in "${modules[@]}"; do
     cp "$here/$module.lean" .
-    lean -j1 -M2500 -DwarningAsError=true -o "$module.olean" "$module.lean"
+    lean -j1 -M5000 -DwarningAsError=true -o "$module.olean" "$module.lean"
 done
-lean -j1 -M2950 -DwarningAsError=true --stdin <<'LEAN'
+lean -j1 -M5000 -DwarningAsError=true --stdin <<'LEAN'
 import SuffixBounds
 import StarUpper
 import StarMaxima
@@ -1160,7 +1160,7 @@ run_cmd do
     logInfo m!"{name} uses {axs}"
 LEAN
 # Check the smaller-set estimates separately to limit peak memory.
-lean -j1 -M2500 -DwarningAsError=true --stdin <<'LEAN'
+lean -j1 -M5000 -DwarningAsError=true --stdin <<'LEAN'
 import SuffixSmallerBoundsLong
 import SuffixSmallerBoundsMax
 
@@ -1401,7 +1401,7 @@ run_cmd do
     logInfo m!"{name} uses {axs}"
 LEAN
 
-lean -j1 -M2500 -DwarningAsError=true --stdin <<'LEAN'
+lean -j1 -M5000 -DwarningAsError=true --stdin <<'LEAN'
 import StarFourTransfer
 open Stars Finset
 
@@ -1506,7 +1506,7 @@ run_cmd do
     logInfo m!"{name} uses {axs}"
 LEAN
 
-lean -j1 -M2500 -DwarningAsError=true --stdin <<'LEAN'
+lean -j1 -M5000 -DwarningAsError=true --stdin <<'LEAN'
 import StarNestedLower
 
 open Finset
