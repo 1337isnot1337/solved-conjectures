@@ -1,5 +1,7 @@
 # Lean formalization of the bounds for zero-sum triples on the sphere
 
+[Farzan Ahmed Hossain](https://github.com/1337isnot1337/solved-conjectures/pull/3814) contributed the Lean formalization with Claude Opus 5.6. The written proof is by OpenAI Codex and Cinna Davis.
+
 The target is [Bukh's Problem 9](https://www.borisbukh.org/problems.html). The module proves the theorems of [the fixed-dimension note](PROOF.md) and [the frame argument](frames.md). No published result is assumed as a hypothesis.
 
 [Lean source](../../lean/Conjectures/BukhZeroSumSphere.lean), with its parts in `lean/Conjectures/BukhZeroSumSphere/`.

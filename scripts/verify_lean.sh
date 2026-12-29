@@ -11509,6 +11509,48 @@ modules=(
   Conjectures.AcyclicGenusUniversal.Ring
   Conjectures.AcyclicGenusUniversal.Sparse
   Conjectures.AcyclicGenusUniversal
+  Conjectures.TreeTreewidthGrids.Chains
+  Conjectures.TreeTreewidthGrids.DegreeSeven
+  Conjectures.TreeTreewidthGrids.Filling
+  Conjectures.TreeTreewidthGrids.FixedPoint
+  Conjectures.TreeTreewidthGrids.Gadget
+  Conjectures.TreeTreewidthGrids.Glue
+  Conjectures.TreeTreewidthGrids.Hitting
+  Conjectures.TreeTreewidthGrids.Induced
+  Conjectures.TreeTreewidthGrids.Overlap
+  Conjectures.TreeTreewidthGrids.Planes
+  Conjectures.TreeTreewidthGrids.Realization
+  Conjectures.TreeTreewidthGrids.Theorems
+  Conjectures.TreeTreewidthGrids
+  Conjectures.BksSkewNormality.Count
+  Conjectures.BksSkewNormality.Coupling
+  Conjectures.BksSkewNormality.Defs
+  Conjectures.BksSkewNormality.DetCount
+  Conjectures.BksSkewNormality.Dominant
+  Conjectures.BksSkewNormality.FirstRow
+  Conjectures.BksSkewNormality.Fixed
+  Conjectures.BksSkewNormality.Greene
+  Conjectures.BksSkewNormality.GreeneV
+  Conjectures.BksSkewNormality.Hook
+  Conjectures.BksSkewNormality.HookBound
+  Conjectures.BksSkewNormality.Insertion
+  Conjectures.BksSkewNormality.Law
+  Conjectures.BksSkewNormality.Limit
+  Conjectures.BksSkewNormality.Lines
+  Conjectures.BksSkewNormality.LinesCount
+  Conjectures.BksSkewNormality.Lists
+  Conjectures.BksSkewNormality.Mix
+  Conjectures.BksSkewNormality.Moments
+  Conjectures.BksSkewNormality.Relax
+  Conjectures.BksSkewNormality.Schur
+  Conjectures.BksSkewNormality.Shape
+  Conjectures.BksSkewNormality.Sinc
+  Conjectures.BksSkewNormality.SmallArc
+  Conjectures.BksSkewNormality.Trace
+  Conjectures.BksSkewNormality.Transpose
+  Conjectures.BksSkewNormality.Variance
+  Conjectures.BksSkewNormality.Words
+  Conjectures.BksSkewNormality
   Conjectures.BukhZeroSumSphere.Asymptotic
   Conjectures.BukhZeroSumSphere.Defs
   Conjectures.BukhZeroSumSphere.Eigen

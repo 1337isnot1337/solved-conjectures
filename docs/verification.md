@@ -30,6 +30,17 @@
 | [Disjoint convex tilings](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/disjoint-convex-tilings/FORMALIZATION.md) | The regularity theorem rules out disjoint tilings in weakly compactly generated Banach spaces, including Hilbert spaces. | [#3805](https://github.com/1337isnot1337/solved-conjectures/pull/3805) | [Run 52432621531](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52432621531/job/162195888571) |
 | [Packing and covering constants](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hilbert-renorming-packing-constant/FORMALIZATION.md) | Partial. Lean proves the product theorem. The norm using 400 coordinates and the answer to Problem 7.4 assume Levenshtein’s packing bound. | [#3806](https://github.com/1337isnot1337/solved-conjectures/pull/3806) | [Run 52433590502](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52433590502/job/162199153510) |
 
+## Crown blocks, universal graphs, grids and skew tableaux
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) formalized these results with Claude Opus 5.6.
+
+| Result and proof scope | What Lean proves | Contribution | Lean check |
+| --- | --- | --- | --- |
+| [Crown blocks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ramani-crown-blocks/FORMALIZATION.md) | Lean proves the sharp ratio in the stated range, classifies the optimal pairs and gives the exceptional ratio 64/37 at order eight with h = 5. The linear Turán result is a lower bound. | [#3810](https://github.com/1337isnot1337/solved-conjectures/pull/3810) | [Run 52450439315](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52450439315/job/162255174072) |
+| [A universal graph for surfaces](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/acyclic-genus-universal/FORMALIZATION.md) | Lean constructs a countable induced universal graph with at most 21 colours above the finite optimum. For countable inputs, every finite induced subgraph must satisfy the genus bound. | [#3811](https://github.com/1337isnot1337/solved-conjectures/pull/3811) | [Run 52452342694](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52452342694/job/162261394427) |
+| [Tree-treewidth of triangulated grids](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-treewidth-3d-grids/FORMALIZATION.md) | Lean proves both grid bounds. A separate construction gives unbounded tree-treewidth at maximum degree seven. The bound for the published family still assumes its quoted properties. | [#3812](https://github.com/1337isnot1337/solved-conjectures/pull/3812) | [Run 52453012111](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52453012111/job/162263625514) |
+| [The major index on skew tableaux](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bks-skew-normality/FORMALIZATION.md) | The Gaussian criterion requires eventually positive standard deviation. With a fixed positive number of cells outside a longest row or column and the size tending to infinity, the limit is a standardized sum of independent uniform variables. | [#3813](https://github.com/1337isnot1337/solved-conjectures/pull/3813) | [Run 52453905068](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52453905068/job/162266499067) |
+
 ## Graph eigenvalue multiplicity
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) formalized these results with Claude Opus 5.6.
@@ -175,6 +186,8 @@ The Lean module [`NonPeakPointsFinitePaths.lean`](../lean/Conjectures/NonPeakPoi
 ## Liu–Norin–Wood on tree-decompositions of 3-dimensional grids
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-treewidth-3d-grids/PROOF.md) is written and self-contained, apart from the remark on maximum degree $`7`$. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-treewidth-3d-grids/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
+
+The Lean module [`TreeTreewidthGrids.lean`](../lean/Conjectures/TreeTreewidthGrids.lean) proves both bounds for triangulated grids and the answer to the open problem. The bound for the published degree-seven family assumes its quoted properties. A separate construction proves unbounded tree-treewidth at maximum degree seven. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/tree-treewidth-3d-grids/FORMALIZATION.md).
 
 ## Cameron’s question on inverses of cliques in Cayley graphs
 
@@ -435,6 +448,8 @@ The [limiting argument](https://github.com/1337isnot1337/solved-conjectures/blob
 ## Zero-sum triples on the sphere
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-zero-sum-sphere/PROOF.md) bounds a spherical averaging operator on even functions. The table gives rational checks for the first few modes and one inequality for the entire tail in each dimension. The [independent reading and two sample calculations](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-zero-sum-sphere/REVIEW.md) cover the strict thresholds. See the [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-zero-sum-sphere/PRIOR-ART.md) for which dimensions improve. The [asymptotic proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-zero-sum-sphere/frames.md) compares two latitude averages. See the [independent reading](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-zero-sum-sphere/frames-review.md) for the spectral and small-denominator estimates.
+
+The Lean module [`BukhZeroSumSphere.lean`](../lean/Conjectures/BukhZeroSumSphere.lean) proves the asymptotic bound with an absolute constant and nine strict bounds that each apply from a specified dimension onward. The question whether the density is one half stays open. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/bukh-zero-sum-sphere/FORMALIZATION.md).
 
 ## Squares of totally real quintics
 
@@ -1613,6 +1628,8 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ramani-crown-blocks/PROOF.md) counts uncovered pairs and incidences with points of full degree. It recovers the deleted pencil at equality and checks the ten-line construction at order eight in both directions. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ramani-crown-blocks/REVIEW.md) gives the source, proof digest, independent readings and limits of the result. There is no computational dependency.
 
+The Lean module [`RamaniCrownBlocks.lean`](../lean/Conjectures/RamaniCrownBlocks.lean) proves the lower bound, the exact ratio in the stated range, the classification of the optimal pairs, the exception of order eight and the bound for the linear Turán number. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/ramani-crown-blocks/FORMALIZATION.md).
+
 ## Liu–Song–Yuan on triple expansions of edge-critical trees
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/edge-critical-tree-triples/PROOF.md) computes the two covering parameters and excludes embeddings by bounding the matching size in each vertex link. The [sharp bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/edge-critical-tree-triples/EXACT.md) uses the Tutte–Berge formula and a direct count on eight or nine vertices. The [general proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/edge-critical-tree-triples/STABILITY.md) bounds the number of exceptions and reduces the maxima to finitely many constructions. See the [sources and reviews](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/edge-critical-tree-triples/AUDIT.md).
@@ -1799,7 +1816,9 @@ Read the [proof](../results/bks-skew-normality/PROOF.md) with the [mixture calcu
 python3 results/bks-skew-normality/check_skew.py
 ```
 
-The script compares the insertion-shape major-index counts and determinant identities on all diagrams through seven cells after deleting empty lines. The convergence claims use the written proof.
+The script compares the insertion-shape major-index counts and determinant identities on all diagrams through seven cells after deleting empty lines. The finite checks do not test convergence.
+
+The Lean module [`BksSkewNormality.lean`](../lean/Conjectures/BksSkewNormality.lean) proves the Gaussian criterion for sequences with eventually positive standard deviation. If the size tends to infinity and the number of cells outside a longest row or column is eventually a fixed positive integer, Lean proves the corresponding limit law. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/bks-skew-normality/FORMALIZATION.md).
 
 ## Billey–Konvalinka–Swanson’s tableau log-concavity conjecture
 
@@ -5959,14 +5978,6 @@ The Lean module [`AbelianMinimumCovers.lean`](../lean/Conjectures/AbelianMinimum
 ## Yu’s question on generic initial ideals of submaximal minors
 
 The Lean module [`SubmaximalMinorsGin.lean`](../lean/Conjectures/SubmaximalMinorsGin.lean) proves the answer to Question 2, the explicit generic initial ideal and the strong Lefschetz property for submaximal minors. The list for all other sizes assumes Yu’s published results. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/submaximal-minors-gin/FORMALIZATION.md).
-
-## Ramani’s truncated-plane question for generalized crowns
-
-The Lean module [`RamaniCrownBlocks.lean`](../lean/Conjectures/RamaniCrownBlocks.lean) proves the lower bound, the exact ratio in the stated range, the classification of the optimal pairs, the exception of order eight and the bound for the linear Turán number. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/ramani-crown-blocks/FORMALIZATION.md).
-
-## Zero-sum triples on the sphere
-
-The Lean module [`BukhZeroSumSphere.lean`](../lean/Conjectures/BukhZeroSumSphere.lean) proves the asymptotic bound with an absolute constant and the nine fixed bounds. The question whether the density is one half stays open. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/bukh-zero-sum-sphere/FORMALIZATION.md).
 
 ## The separable derangement limit
 
