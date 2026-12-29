@@ -1,8 +1,10 @@
 # Lean formalization of the uniform divisor-window order
 
+[Farzan Ahmed Hossain](https://github.com/1337isnot1337/solved-conjectures/pull/3856) contributed the Lean formalization with Claude Opus 5.6. The written proof is by OpenAI Codex and Cinna Davis.
+
 This page covers the module for [the written proof](UNIFORM-WINDOW-ORDER.md). The status is **partial**: the module derives both theorems of the note from two published estimates of Ford, which it assumes as named hypotheses. Everything else, including the uniform rough-number sieve, is proved in Lean.
 
-The final statement is `Erdos450DivisorWindows.uniform_density_and_log_threshold`. Under the hypotheses `FordDivisorLogSum` and `FordCorollary2Lower`, its conclusion is the statement of the formalization goal `integrations/prove2me/missions/erdos-450-divisor-windows/goal.lean`. The goal's definitions are copied verbatim into `Erdos450DivisorWindows.Defs`:
+The final statement is `Erdos450DivisorWindows.uniform_density_and_log_threshold`. Under the hypotheses `FordDivisorLogSum` and `FordCorollary2Lower`, its conclusion is the statement of the formalization goal `integrations/prove2me/missions/erdos-450-divisor-windows/goal.lean`. The definitions used by the goal appear in `Erdos450DivisorWindows.Defs`:
 
 - `Marked n m`: $`m`$ has a divisor $`d`$ with $`n \lt d \lt 2n`$.
 - `openDensity n x y` and `halfOpenDensity n x y`: the number of marked integers in $`(x,x+y)`$ with $`x`$ natural, or in $`(x,x+y]`$ with $`x`$ real, divided by $`y`$.
@@ -28,7 +30,7 @@ and also $`\text{halfOpenDensity}(n,x,y)\le CF(H)`$ for every real $`x\ge0`$. Th
 aU(\epsilon)\le\log(Y/n)\le bU(\epsilon).
 ```
 
-The least threshold exists; Lean finds it with `Nat.find`.
+Lean proves existence of the least threshold in this range using `Nat.find`.
 
 `log_threshold_order_uniform` gives (2) in the simultaneous range of the [review](REVIEW.md). There are $`K>0`$ and $`0\lt\epsilon_0\lt1`$ such that the same bounds hold for all $`n\ge3`$ with $`KF(n)\le\epsilon\le\epsilon_0`$. They hold for the least threshold for $`D_n(y)\le\epsilon`$ and for the one with strict inequality.
 
@@ -59,7 +61,7 @@ def FordCorollary2Lower : Prop :=
       Real.log (Real.log (min y (x / y) + 3)) ^ ((3 : ℝ) / 2)) ≤ fordH x y (2 * y)
 ```
 
-Both statements follow from the cited theorems. Each has only existential constants and a satisfiable range, so neither is inconsistent or stronger than its source. For example, at $`x=2`$, $`y=1`$ the corollary needs only $`c\le0.096`$.
+For the first estimate, the proof of the [upper bound in (1.1)](https://ford126.web.illinois.edu/wwwpapers/hxy2y.pdf#page=11) sums the bounds on $`T_k(y)`$ over all $`k`$, including $`T_0(y)=\log 2`$. For the second, take the interval multiplier $`2`$ in [Corollary 2](https://annals.math.princeton.edu/wp-content/uploads/annals-v168-n2-p01.pdf#page=6). Its lower endpoint condition becomes $`y\ge1`$. The positive constant in `FordCorollary2Lower` is the implied lower-bound constant, independent of $`x`$ and $`y`$.
 
 ## What is proved
 

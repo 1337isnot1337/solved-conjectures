@@ -11958,6 +11958,18 @@ modules=(
   Conjectures.CantorMahlerKoksma.StageLow
   Conjectures.CantorMahlerKoksma.StageTwo
   Conjectures.CantorMahlerKoksma
+  Conjectures.HegartyEssentialSubsets.Count
+  Conjectures.HegartyEssentialSubsets.Crowded
+  Conjectures.HegartyEssentialSubsets.Defs
+  Conjectures.HegartyEssentialSubsets.Gaps
+  Conjectures.HegartyEssentialSubsets.Intervals
+  Conjectures.HegartyEssentialSubsets.Lower
+  Conjectures.HegartyEssentialSubsets.LowerMain
+  Conjectures.HegartyEssentialSubsets.LowerOrder
+  Conjectures.HegartyEssentialSubsets.Sandwich
+  Conjectures.HegartyEssentialSubsets.Upper
+  Conjectures.HegartyEssentialSubsets.Witness
+  Conjectures.HegartyEssentialSubsets
   Conjectures.Erdos450DivisorWindows.Decompose
   Conjectures.Erdos450DivisorWindows.Defs
   Conjectures.Erdos450DivisorWindows.Density
