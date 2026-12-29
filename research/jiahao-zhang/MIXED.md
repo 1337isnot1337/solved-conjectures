@@ -5,7 +5,7 @@ asks three questions about the gamma increment. We prove the coefficient
 assertion for all layer sizes and determine exactly which coefficients
 are positive.
 
-[Zixuan He’s 3 December 2026 abstract](https://api.datacite.org/dois/10.5281/zenodo.24797604) gives an earlier chain argument for coefficient nonnegativity and nonvanishing of $\Delta_{a,b}$ outside $(1,1)$. The theorem below specifies the support and also controls the mixed difference $M_{a,b}$. The [Zenodo deposit](https://zenodo.org/records/24797605) was removed on 18 December. We could check the surviving abstract only. The [reported counterexamples](README.md) concern real-rootedness and interlacing.
+[Zixuan He’s Proposition 2](https://worldresearchstate.com/research/papers/WRS-P002245/v/1/paper.pdf#page=3) gives an earlier chain argument for coefficient nonnegativity and nonvanishing of $\Delta_{a,b}$ outside $(1,1)$. The theorem below specifies the support and also controls the mixed difference $M_{a,b}$. The [Zenodo deposit](https://zenodo.org/records/24797605) was removed on 18 December. [DataCite registered the announcement](https://api.datacite.org/dois/10.5281/zenodo.24797604) on 3 December 2026. The [counterexamples](README.md) concern real-rootedness and interlacing.
 
 ## Theorem
 

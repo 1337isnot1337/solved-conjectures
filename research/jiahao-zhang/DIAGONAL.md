@@ -23,7 +23,7 @@ diagonal size. The characteristic Chow polynomial $H_{(n,n)}$ has exactly
 $2\nu(C_n)$ nonreal zeros. The estimates do not identify the first failing
 index.
 
-[Zixuan He’s 3 December 2026 abstract](https://api.datacite.org/dois/10.5281/zenodo.24797604) reports a nonreal zero of $C_{1200}$ and one of $\Delta_{3000,3001}$. The second example is off the diagonal. The [Zenodo deposit](https://zenodo.org/records/24797605) was removed on 18 December. We could check the surviving abstract only.
+[Zixuan He’s Theorem 1](https://worldresearchstate.com/research/papers/WRS-P002245/v/1/paper.pdf#page=2) reports a nonreal zero of $C_{1200}$ and one of $\Delta_{3000,3001}$. The second example is off the diagonal. The [Zenodo deposit](https://zenodo.org/records/24797605) was removed on 18 December. [DataCite registered the announcement](https://api.datacite.org/dois/10.5281/zenodo.24797604) on 3 December 2026.
 [Per Alexandersson's certificates](https://github.com/PerAlexandersson/RealRooted/issues/2970#issuecomment-8013047944)
 report nonreal zeros of $C_{1096}$ and $E_{1103}$.
 [Conjecture Desk](https://github.com/jmadeiros/conjecture-desk/blob/c17da0f3eed4cd8f15eeb0c96c295840925b6f50/zhang-2.14-counterexample/finder/COUNTEREXAMPLE.md)

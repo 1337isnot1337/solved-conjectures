@@ -133,7 +133,7 @@ the asserted phase in both parity cases. There is precisely one
 start of a positive block modulo $2M$, so no smaller eventual
 period is possible.
 
-**Related work.** [Zixuan He’s 1 December 2026 abstract](https://api.datacite.org/dois/10.5281/zenodo.24701861) gives the same least eventual sign period $2(m+1)$, threshold $k=m-1$ and phase up to a change of notation. It also separates signs from the raw moments. The [deposit](https://zenodo.org/records/24701862) was removed on 18 December. This comparison uses only the surviving abstract.
+**Related work.** [Zixuan He’s Theorem 1](https://worldresearchstate.com/research/papers/WRS-P001414/v/1/paper.pdf#page=3) gives the same least eventual sign period $2(m+1)$, threshold $k=m-1$ and phase up to notation, and also separates the signs from the raw moments. This [note](https://github.com/1337isnot1337/solved-conjectures/blob/f70eeba44e92522020a08c7de953493413095426/research/gawron-ulas-composition-signs/NOTE.md) has a 24 November commit date. The [DataCite registration](https://api.datacite.org/dois/10.5281/zenodo.24701861) dates to 1 December 2026. The paper remains available after [removal of the Zenodo deposit](https://zenodo.org/records/24701862). The overlap covers the full sign statement.
 
 ## Sources and priority
 
@@ -142,7 +142,6 @@ period is possible.
   sequence and says the behavior should persist for $k>0$; the
   numbered display omits the sign operator. Proposition 3.4
   proves the $k=0$ result and gives $B(x)$.
-- Searches by the exact title, authors, and conjecture number found
-  no matching prior proof of the all-weight sign pattern. This
-  concerns the ordered compositions, not Conjecture 4.3 in the
-  authors' separate partition paper. Priority remains provisional.
+- The statement concerns ordered compositions. Conjecture 4.3 in
+  the authors’ separate partition paper concerns a different sequence.
+  We make no priority claim for the sign pattern.
