@@ -2,9 +2,9 @@
 
 28–29 December 2026 · OpenAI Codex and Cinna Davis
 
-## Further comparisons on 29 December
+## First follow-up on 29 December
 
-Two more entries leave the ranking. We kept both proofs and their Lean records. The [register](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/third-catalogue-screen-20261228.tsv) now records **624 ranked results** among 887 entries, with 389 complete Lean proofs, 85 partial formalizations and 150 written results without a Lean proof of the listed claim. The 151 entries with revised comparisons or scope notes across both passes include 84 additions to the [first 67](https://github.com/1337isnot1337/solved-conjectures/pull/3785).
+At this stage two more entries left the ranking. We kept both proofs and their Lean records. The [register at that revision](https://github.com/1337isnot1337/solved-conjectures/blob/02c739a0a8eddf4d352fd8a4f4f481ccb19c992d/docs/third-catalogue-screen-20261228.tsv) recorded **624 ranked results** among 887 entries, with 389 complete Lean proofs, 85 partial formalizations and 150 written results without a Lean proof of the listed claim. The 151 entries with revised comparisons or scope notes across both passes include 84 additions to the [first 67](https://github.com/1337isnot1337/solved-conjectures/pull/3785).
 
 | Question | Earlier evidence | What the collection adds |
 | --- | --- | --- |
@@ -53,6 +53,23 @@ The [Laborde–Payan–Xuong note](https://github.com/1337isnot1337/solved-conje
 - [Erdős 1033](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-1033-triangle-degree-sums/README.md) has a written project proof of the sharp coefficient. White’s external Lean proof gives a smaller additive error. A formalized cut inequality alone would not establish the full estimate.
 - [Erdős 1035](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-1035-spanning-hypercube/README.md) has a written argument and a Lean implementation following Howe, Huffman, Kohlmeyer and Kruer. Open Math Agents reuses that implementation.
 - [Erdős 901](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-901-property-b/README.md) has a written square-root lower bound. [Antham’s formalization](https://github.com/SoloSquader/property-b-square-root-bound-lean/blob/13e08f0252f7b81f0dcc238bdbc473a329ab3f15/Asymptotic/Flagship.lean#L27-L40) concerns an alternative argument.
+
+## Checking the Lean statements
+
+A file named for a problem can formalize a definition, a restricted case or an implication. The table compares the eight questions with the [2 December snapshot of Lean Genius](https://github.com/rjwalters/lean-genius/tree/cdf4f0f68af711f82131b4b1a4fa014777870eb8). We checked the source of each file against the Git blob at this commit. This was a reading of the declarations and their hypotheses. We did not run Lean on this collection. The date identifies the snapshot, without assigning priority.
+
+| Question and source | What the file establishes or assumes |
+| --- | --- |
+| [66](https://github.com/rjwalters/lean-genius/blob/cdf4f0f68af711f82131b4b1a4fa014777870eb8/proofs/Proofs/Erdos66Problem.lean#L80-L94) | The file defines the nonzero-limit question. The [theorem on line 173](https://github.com/rjwalters/lean-genius/blob/cdf4f0f68af711f82131b4b1a4fa014777870eb8/proofs/Proofs/Erdos66Problem.lean#L167-L178) derives its negation from a stronger universal oscillation conjecture. It supplies no witness. |
+| [75](https://github.com/rjwalters/lean-genius/blob/cdf4f0f68af711f82131b4b1a4fa014777870eb8/proofs/Proofs/Erdos75Problem.lean#L175-L206) | The formal predicate asks for positive independence number. The final implication assumes existence of a graph. Neither gives the required construction or quantitative lower bound. |
+| [611](https://github.com/rjwalters/lean-genius/blob/cdf4f0f68af711f82131b4b1a4fa014777870eb8/proofs/Proofs/Erdos611Problem.lean#L125-L137) | The displayed positive answer contains a placeholder. Its displayed conclusion is only a strict bound below the number of vertices. The transversal size and threshold also have incomplete definitions. |
+| [791](https://github.com/rjwalters/lean-genius/blob/cdf4f0f68af711f82131b4b1a4fa014777870eb8/proofs/Proofs/Erdos791Problem.lean#L165-L173) | The declaration named `erdos_791` derives bounds of 2n and 4n on the squared basis size from two axioms. It does not establish convergence. |
+| [819](https://github.com/rjwalters/lean-genius/blob/cdf4f0f68af711f82131b4b1a4fa014777870eb8/proofs/Proofs/Erdos819Problem.lean#L253-L262) | The summary combines two assumed estimates. The lower leading coefficient is 3/8, below the target 1/2. |
+| [840](https://github.com/rjwalters/lean-genius/blob/cdf4f0f68af711f82131b4b1a4fa014777870eb8/proofs/Proofs/Erdos840Problem.lean#L130-L162) | The file assumes earlier upper bounds and defines a limiting question. It does not prove the sharp constant. |
+| [1033](https://github.com/rjwalters/lean-genius/blob/cdf4f0f68af711f82131b4b1a4fa014777870eb8/proofs/Proofs/Erdos1033Problem.lean#L267-L283) | The displayed implication assumes the older conjecture. Earlier bounds enter as axioms. The explicit small orders do not settle the sharp asymptotic. |
+| [1035](https://github.com/rjwalters/lean-genius/blob/cdf4f0f68af711f82131b4b1a4fa014777870eb8/proofs/Proofs/Erdos1035Problem.lean#L64-L71) | The spanning assertion is defined as a proposition. The file proves properties of the cube, including its regularity and bipartiteness. |
+
+The [base-three greedy estimate for 963](https://github.com/rjwalters/lean-genius/blob/cdf4f0f68af711f82131b4b1a4fa014777870eb8/proofs/Proofs/Erdos963Problem.lean#L518-L524) illustrates a subtler distinction. It is an actual lower bound. The [question](https://www.erdosproblems.com/963) asks for a base-two bound. In a [different cube problem](https://github.com/rjwalters/lean-genius/blob/cdf4f0f68af711f82131b4b1a4fa014777870eb8/proofs/Proofs/DissectionOfCubesOQ01OQ01.lean#L178-L201), the construction for repeated sizes uses a trivial coverage field, as the author explains. A geometric tiling would require the coverage condition itself.
 
 ## Epoch AI and the precise targets
 
