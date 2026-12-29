@@ -6096,6 +6096,10 @@ The Lean module [`Erdos450DivisorWindows.lean`](../lean/Conjectures/Erdos450Divi
 
 The Lean module [`ErdosBalogDistinctCircumradii.lean`](../lean/Conjectures/ErdosBalogDistinctCircumradii.lean) derives the inverse theorem, the stability theorem, the minimum and all minimizers for sufficiently large $`n`$ from the bound $`U(n)=o(n^2)`$ for unit circles in Erdős Problem 104, which is an explicit hypothesis. The exact counts for sets of a center and circle points, the table of the minimum and the needed bound for rich lines are proved without it. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-balog-distinct-circumradii/FORMALIZATION.md).
 
+## Welton–Khudairi–Tuite terminal-set conjecture
+
+The Lean module [`WeltonKhudairiTuiteTerminalSet.lean`](../lean/Conjectures/WeltonKhudairiTuiteTerminalSet.lean) proves the finite metric without a terminal set, the graph of diameter four, the positive fraction of unwitnessed vertices and the consequence for Cartesian squares. Diameter four is minimal for a finite connected graph without a terminal set. Explicit finite structures replace the extension theorem of Siniora and Solecki used in the text. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/welton-khudairi-tuite-terminal-set/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

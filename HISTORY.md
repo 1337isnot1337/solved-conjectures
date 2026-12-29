@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Lean proof on the terminal-set conjecture
+
+New Lean modules prove that [some connected graphs of diameter four have no terminal set](results/welton-khudairi-tuite-terminal-set/FORMALIZATION.md), which disproves a conjecture of Welton, Khudairi and Tuite. At every sufficiently large order there is a graph where every general-position set leaves a fixed positive fraction of the vertices unwitnessed.
+
 ## 29 December 2026 — Partial Lean proof on distinct circumradii
 
 New Lean modules derive [the minimum number of distinct circumradii and all minimizers](results/erdos-balog-distinct-circumradii/FORMALIZATION.md) for large point sets from the subquadratic bound for unit circles in Erdős Problem 104. That bound is an explicit hypothesis, and every other step is proved.

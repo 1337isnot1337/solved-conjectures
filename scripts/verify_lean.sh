@@ -12015,6 +12015,12 @@ modules=(
   Conjectures.ErdosBalogDistinctCircumradii.Segments
   Conjectures.ErdosBalogDistinctCircumradii.Threshold
   Conjectures.ErdosBalogDistinctCircumradii
+  Conjectures.WeltonKhudairiTuiteTerminalSet.Basic
+  Conjectures.WeltonKhudairiTuiteTerminalSet.Graph
+  Conjectures.WeltonKhudairiTuiteTerminalSet.Metrics
+  Conjectures.WeltonKhudairiTuiteTerminalSet.Ramsey
+  Conjectures.WeltonKhudairiTuiteTerminalSet.Transfer
+  Conjectures.WeltonKhudairiTuiteTerminalSet
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
