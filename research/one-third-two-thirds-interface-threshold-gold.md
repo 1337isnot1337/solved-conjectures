@@ -1,5 +1,7 @@
 # Poset balance: exact golden criteria at interface thresholds
 
+**External status, 29 December 2026.** [Heilman](https://hexagonmath.org/2612.02085v2) and [Aguilera](https://arxiv.org/pdf/2612.27594v1#page=1) report full proofs. See the [scope of the two Lean developments](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/one-third-two-thirds/steps/README.md). The notes here concern specific structural cases.
+
 **Scope.** The crossing event of a two-chain interface need not cover the right certificate. Choosing a smaller threshold event gives a golden partition under explicit exposed-chain conditions. This is an all-size sufficient condition, not an unrestricted resolution.
 
 ## An adaptive comparison lemma

@@ -1,5 +1,7 @@
 # Poset balance: a chain-star seam across an ordinal cut
 
+**External status, 29 December 2026.** [Heilman](https://hexagonmath.org/2612.02085v2) and [Aguilera](https://arxiv.org/pdf/2612.27594v1#page=1) report full proofs. See the [scope of the two Lean developments](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/one-third-two-thirds/steps/README.md). The notes here concern specific structural cases.
+
 **Scope.** A structural sufficient condition for exact one-third balance in finite posets of arbitrary size and width. It does not prove the full 1/3–2/3 conjecture. Written proof and direct audit only; no independent review, formalization, or priority claim.
 
 Let a finite poset have a partition into nonempty sides L and R respecting an ordinal order except for a single chain-star: there is an element x in L and a nonempty chain S in R such that the only incomparable cross pairs are x paired with an element of S. All other cross pairs are directed from L to R. If either induced side has an exactly half-balanced pair, then the full poset has a one-third-balanced pair. More generally, if the larger of the two within-side balance constants is d, then the full balance constant is at least d/(1+d). The order-dual cut also satisfies the assertion.

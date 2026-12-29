@@ -1,5 +1,7 @@
 # Erdős #677 search and replay
 
+**Earlier coverage.** [Thomas Julsgaard, Theorem 1.1 and Section 10](https://ndownloader.figshare.com/files/72236554), [version 3 released 4 December 2026](https://doi.org/10.6084/m9.figshare.35163202.v3), treats **every** start at lengths five and six. For seven, the paper rules out earlier offsets $`0\le n\le 2^{134217728}`$ in its convention $`n+1,\ldots,n+k`$. Our first entry is $`a=n+1`$. Thus the finite checks at lengths five through seven lie inside the reported ranges. They remain useful for reproducing the search. The comparison gives no priority conclusion for lengths eight through twenty-four.
+
 Can two disjoint intervals of consecutive positive integers with the same length have the same least common multiple? A counterexample consists of positive integers $`a,b,k`$ with $`b\ge a+k`$ and
 ```math
 \mathop{\mathrm{lcm}}(a,\ldots,a+k-1)=\mathop{\mathrm{lcm}}(b,\ldots,b+k-1).

@@ -1,5 +1,7 @@
 # Heterogeneous palettes in negative stepping-up
 
+**Related stepping-up theorem.** [Yi Yu’s December manuscript](https://zenodo.org/records/24715695/files/ext_erdosproblems_1167_erdos_1167_sc.pdf#page=1) includes the infinite-palette implication at $`r\ge3`$ and also treats palettes with an infinite target $`\chi`$ satisfying $`\chi\to(\chi,5)^4`$. The second clause here concerns $`r=2`$.
+
 [Issue #1091](https://github.com/1337isnot1337/solved-conjectures/issues/1091) tracks the nondegenerate [Erdős #1167](https://www.erdosproblems.com/1167). Assume at least two colours and every target κ_i>r; the addition in κ_i+1 is cardinal. The elementary one-colour or small-target loopholes of the broader catalogue wording are not part of the claim.
 
 **Theorem.** The implication 2^λ→(κ_i+1)^({r+1})_(i∈I) ⇒ λ→(κ_i)^r_(i∈I) holds in either of the following settings:

@@ -1,5 +1,7 @@
 # Poset balance: exact boundary mixtures have a rank-one constraint
 
+**External status, 29 December 2026.** [Heilman](https://hexagonmath.org/2612.02085v2) and [Aguilera](https://arxiv.org/pdf/2612.27594v1#page=1) report full proofs. See the [scope of the two Lean developments](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/one-third-two-thirds/steps/README.md). The notes here concern specific structural cases.
+
 **Earlier factorization.** [Kevin Fathi, Theorem 33.6](https://zenodo.org/records/23002022/files/Balanced_Pairs_in_Eight_Thin_Posets%20%281%29.pdf#page=109) already factors exterior multiplicities as a rank-one matrix indexed by left and right profiles. Corollary 33.8 uses that restriction in a test for feasible laws. Here the indices are two boundary ideals. The rank-one property concerns the weights after dividing by the number of bridge orders. We claim no priority for the factorization principle.
 
 **Scope.** A strengthened local sufficient certificate for the 1/3–2/3 conjecture, not a new numerical balance bound or a full proof. It is an exact finite reduction for each fixed reference window. Written self-audit only; no independent review, formalization, or priority claim.

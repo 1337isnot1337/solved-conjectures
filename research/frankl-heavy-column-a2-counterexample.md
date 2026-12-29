@@ -1,5 +1,7 @@
 # A counterexample to the Heavy Column Theorem used in a claimed proof of Frankl's conjecture
 
+**Primary statement.** The auxiliary assertion also appears in [J. K. Abdurakhmanov’s separate paper, Algorithm 2 and Theorem 2](https://arxiv.org/pdf/2601.18450#page=9). The displayed matrix has distinct rows, distinct nonzero columns and five rows in total. The recursion below uses the split, singleton return and strict column filter printed on pages 9–10. Its successful return contradicts that theorem’s asserted implication.
+
 **Scope.** This refutes the published auxiliary assertion about arbitrary binary matrices and the printed Algorithm A2. The matrix is not closed under bitwise OR. It does not refute Frankl's conjecture or rule out a stronger theorem that uses union closure directly. Direct written audit only; no independent review, formal verification, or priority claim.
 
 In [J. K. Abdurakhmanov, *An Algorithmic Proof of Frankl's Union-Closed Sets Conjecture*](https://www.researchgate.net/publication/400159567_AN_ALGORITHMIC_PROOF_OF_FRANKL%27S_UNION-CLOSED_SETS_CONJECTURE), January 2026, pp. 3–4, Theorem 1 asserts that a binary matrix with distinct rows, distinct nonzero columns, and A2 output True must have a column containing at least half ones. The application on pp. 6–8 uses this implication.

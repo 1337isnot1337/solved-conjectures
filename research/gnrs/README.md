@@ -1,5 +1,7 @@
 # Edge sums of graphs that become bounded-genus after one vertex deletion
 
+**Full conjecture.** [Andrew Kim, version 4](https://hexagonmath.org/pdf/2612.09501v4#page=1) reports a proof for every excluded minor using prescribed heights. See the [formalization record](https://github.com/akim330/gnrs/blob/2bb463a7ee2e48b2731ad334bca5ea28e739f700/README.md#L3-L7). This earlier project argument treats a particular class of edge sums.
+
 [GNRS campaign, issue 2449](https://github.com/1337isnot1337/solved-conjectures/issues/2449) · [ProofAtlas 299](https://www.proofatlas.ai/open-problems/#problem-gnrs-conjecture) · 14 December 2026
 
 **Research result.** Fix $`g\ge 0`$. Consider any finite tree of graph pieces. Each piece admits deletion of at most one vertex after which each component embeds on an orientable surface of genus at most $`g`$. Join the pieces by identifying vertices or edges, with optional deletion of joining edges. Every connected graph so obtained, with arbitrary positive edge lengths, has a shortest-path metric admitting an embedding into real $`L_1`$ with distortion bounded solely in terms of $`g`$. Equivalently the nonuniform fractional multicommodity flow-cut gap is bounded on this class.

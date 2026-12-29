@@ -1,5 +1,7 @@
 # Erdős #468: average size and tails of new divisor prefixes
 
+**Pointwise growth.** [Wen Zhang, version 2](https://hexagonmath.org/pdf/2612.01571v2#page=1) proves that every sufficiently large dyadic interval $`[t/2,t]`$ contains many integers with at least $`c(\log t\log\log t)^{1/6}`$ new prefix sums. This supplies unbounded values. The estimates below concern the average and upper tails.
+
 Write $`D_m`$ for the sums of nonempty initial segments of the increasing list of divisors of $`m`$ larger than 1, as in [Erdős #468](https://www.erdosproblems.com/468). Put
 ```math
 D'_m=D_m\setminus\bigcup_{u\lt m}D_u,\qquad b_m=|D'_m|.
