@@ -26,6 +26,8 @@ Start with the even speeds up to $2(n+1)$. Following [MV2 of Munim's constructio
 
 Sort the speeds. The shifts in that order are the integers in `shift_num` divided by `shift_den` in the [data](new-covers.json). The 81-runner substitution follows the multiplication at the largest base speed in MV2's 65-runner example. For 84 the substitution uses the penultimate speed. At a time $k/168$ with $k$ odd, $588t$ is half-integral. This is why the search placed the phase of this runner near a half.
 
+[MV2’s 15 December release](https://doi.org/10.5281/zenodo.25250741) also records the division of credit. The speed pattern comes from the 79-runner example. The two extensions were posted on 12 December for [81 runners](https://github.com/1337isnot1337/solved-conjectures/issues/110#issuecomment-7653632827) and [84 runners](https://github.com/1337isnot1337/solved-conjectures/issues/110#issuecomment-7653645030).
+
 ## Proof by rational intervals
 
 All the functions have period one. With a trial radius $g$ and a shift $s_i$, runner $i$ covers the intervals

@@ -8,7 +8,7 @@
 
 [Zixuan He, Theorem 1](https://worldresearchstate.com/research/papers/WRS-P007736/v/1/paper.pdf#page=3) gives Conjecture 1, including the case of an odd number of vertices of eccentricity at least three. [Theorem 2](https://worldresearchstate.com/research/papers/WRS-P007736/v/1/paper.pdf#page=5) addresses a prescribed count $`2\le m\le n-2`$. Neither statement is the minimum over complementary diameter-three pairs in Conjecture 2. The [12 December registration](https://api.datacite.org/dois/10.5281/zenodo.25123329) concerns unweighted graphs. The result here is weighted.
 
-**Earlier work.** [David Martin Venti’s July paper](https://doi.org/10.5281/zenodo.21350056) deduces the unweighted inequality from Conjecture 1 and proves equality along a family of one-edge interpolations. The result here includes arbitrary weights and the stated equality classification.
+**Earlier work.** [David Martin Venti’s July paper](https://doi.org/10.5281/zenodo.21350056) deduces the unweighted inequality from Conjecture 1 and proves equality along a family of one-edge interpolations. [Version 3, Theorem 14.1 and Corollary 14.2](https://zenodo.org/records/21670564/files/paper_bk_v3.pdf#page=14) covers the case in which either connectivity is zero or at least one. The result here also treats $`0\lt x,y\lt1`$ and gives the stated equality classification.
 
 The proof reduces arbitrary real weights to endpoints of a one-edge interpolation. It uses an analytic estimate for all orders at least 36 and reproducible integer certificates below that threshold. This is a computer-assisted proof of the full conjecture, not a finite-order confirmation. There is no external referee report.
 
