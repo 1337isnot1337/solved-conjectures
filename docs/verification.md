@@ -6165,6 +6165,10 @@ The Lean module [`ErdosContinuumLemniscateArea.lean`](../lean/Conjectures/ErdosC
 
 The [Lean check](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52618138636/job/162825841176) for [#3878](https://github.com/1337isnot1337/solved-conjectures/pull/3878) covered 35 modules and 11 declarations in `ProofAudit.lean`.
 
+## White’s question on Volterra values of holomorphic operator functions
+
+The Lean module [`VolterraValues.lean`](../lean/Conjectures/VolterraValues.lean) proves without assumptions the negative answer to White’s question, the characterization by relatively closed polar sets on plane domains, and the answers to Problems F and G. For several parameters one implication and the first part of Corollary 3 are proved from three theorems in Hörmander’s book, stated as the hypotheses `HullTheorem`, `OkaWeil` and `CousinOne`. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/volterra-values/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

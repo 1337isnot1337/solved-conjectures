@@ -12261,6 +12261,24 @@ modules=(
   Conjectures.GorensteinFourSI.Swap
   Conjectures.GorensteinFourSI.TwoSection
   Conjectures.GorensteinFourSI
+  Conjectures.VolterraValues.Defs
+  Conjectures.VolterraValues.Elementary
+  Conjectures.VolterraValues.Entire
+  Conjectures.VolterraValues.Family
+  Conjectures.VolterraValues.General
+  Conjectures.VolterraValues.Interp
+  Conjectures.VolterraValues.Multi
+  Conjectures.VolterraValues.Operators
+  Conjectures.VolterraValues.Planar
+  Conjectures.VolterraValues.Potential
+  Conjectures.VolterraValues.Pseudo
+  Conjectures.VolterraValues.Psh
+  Conjectures.VolterraValues.Series
+  Conjectures.VolterraValues.Shift
+  Conjectures.VolterraValues.Small
+  Conjectures.VolterraValues.Spectral
+  Conjectures.VolterraValues.Step
+  Conjectures.VolterraValues
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

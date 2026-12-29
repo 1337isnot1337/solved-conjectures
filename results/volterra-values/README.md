@@ -23,4 +23,4 @@ For the disc, Eremenko’s theorem already provides such functions, and with the
 - [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/volterra-values/PROOF.md). Section 6 has a short elementary construction for one sequence.
 - [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/volterra-values/REVIEW.md).
 
-**Lean status.** Not formalized. No computation is used. Problems C, D and E of Baribeau and Ransford are not settled here. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3276).
+**Lean status:** partial. The [Lean formalization](FORMALIZATION.md) proves the answers and the full characterization for one parameter without assumptions. For several parameters one implication is proved from three theorems in Hörmander’s book, which are explicit hypotheses. No computation is used. Problems C, D and E of Baribeau and Ransford are not settled here. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3276).

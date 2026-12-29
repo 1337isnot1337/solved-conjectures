@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Partial Lean proof on Volterra values of holomorphic operator functions
+
+New Lean modules answer [White’s question on compact operator functions](results/volterra-values/FORMALIZATION.md) and Problems F and G of Baribeau and Ransford, and prove the characterization by closed polar sets for plane domains, all without assumptions. One implication for several parameters assumes three theorems from Hörmander’s book.
+
 ## 29 December 2026 — Partial Lean proof of the Stanley–Iarrobino property in codimension four
 
 New Lean modules prove that [every SI-sequence beginning with 1, 4 is a Gorenstein Hilbert function in characteristic zero](results/gorenstein-four-si/FORMALIZATION.md). They prove the converse assuming the two-section theorem of Torregrosa Jiménez.
