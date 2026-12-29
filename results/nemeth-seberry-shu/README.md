@@ -2,6 +2,8 @@
 
 The 1979 conjecture predicted only $O(p)$ distinct permanent values among all binary circulants of prime order $p$. The proof gives $V(p)\ge cp^2$ for some absolute $c>0$ and all sufficiently large primes, so $V(p)/p\to\infty$. It counts across row sums close to $p$. It does not settle the separate Resta–Sburlati conjecture for a fixed sparse row sum.
 
+[Yair Lavi’s entry for Minc Conjecture 27](https://yair-lavi.com/mincs-list/conjecture-27/index.html) credits Cinna Davis and GPT-6.2 Astra for the 20 November disproof and its quadratic refinement. The entry reports an independent check and distinguishes the question with a fixed number of ones per row. It describes the November arguments, which are separate from the current Lean proof.
+
 - [Proof, checked in Lean](PROOF.md)
 - [Original written disproof](../../docs/nss/original-disproof.md)
 - [Lean bound on weighted counts of numbered cores](../../lean/Conjectures/NemethSeberryShuCoreCountBounds.lean) for the middle-density refinement by OpenAI Codex and Cinna Davis. It converts a count of numbered encodings into the weighted majorant.
