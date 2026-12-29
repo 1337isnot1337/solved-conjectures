@@ -19693,7 +19693,14 @@ run_cmd do
     `PsEarPurity.exists_matroid_of_card_vertices_eq,
     `PsEarPurity.sharp_thresholds,
     `PsEarPurity.not_isPureOSequence_four,
-    `PsEarPurity.not_isPureOSequence_three]
+    `PsEarPurity.not_isPureOSequence_three,
+    `HouWangSharedNeighbors.extremizers,
+    `HouWangSharedNeighbors.turan_number,
+    `HouWangSharedNeighbors.classification,
+    `HouWangSharedNeighbors.parameter_bound,
+    `HouWangSharedNeighbors.excluded_pairs,
+    `HouWangSharedNeighbors.counting_lemma,
+    `HouWangSharedNeighbors.stability]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

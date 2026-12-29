@@ -67,4 +67,6 @@ In Family 2 every set containing at least three vertices of $`W`$ is present, an
 
 [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hou-wang-shared-neighbors/PROOF.md) · [Pair counting lemma](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hou-wang-shared-neighbors/PAIRS.md) · [Sources and review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hou-wang-shared-neighbors/AUDIT.md) · [Finite checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hou-wang-shared-neighbors/check.py) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3164)
 
-**Verification.** Independently reviewed written proof within the project. The finite checks are supplementary. No Lean proof.
+**Verification.** Independently reviewed written proof within the project. The finite checks are supplementary.
+
+**Lean status:** full. For the trees and uniformities above, the [Lean proof](FORMALIZATION.md) gives the exact Turán number and all extremal families for every sufficiently large order. It does not give an explicit threshold.

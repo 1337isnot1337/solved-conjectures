@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Lean proof on expanded trees with shared minimum-degree neighbors
+
+New Lean modules prove [the exact Turán number and all extremal families](results/hou-wang-shared-neighbors/FORMALIZATION.md) for Hou and Wang's expanded trees with shared minimum-degree neighbors. The published inputs of the written proof are proved directly.
+
 ## 29 December 2026 — Lean disproof of Klee and Nugent's conjecture on PS ear decompositions
 
 New Lean modules prove [the counterexamples in every dimension from five on](results/ps-ear-purity/FORMALIZATION.md), and that two added balls, dimension five and ten vertices are the least possible in the sense of the written result.
