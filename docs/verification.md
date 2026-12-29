@@ -579,13 +579,17 @@ It tests the matrices of the proof on known product systems with up to 625 pairs
 
 ## Krivelevich–Lew–Michaeli on the rigidity of random graphs
 
-The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/random-graph-rigidity/PROOF.md) is written. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/random-graph-rigidity/REVIEW.md) records who read it. The following check uses only the Python standard library.
+Read the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/random-graph-rigidity/PROOF.md) alongside the [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/random-graph-rigidity/REVIEW.md). The following check uses only the Python standard library.
 
 ```sh
 python3 -I -B results/random-graph-rigidity/check_random.py
 ```
 
 It tests two identities of the proof and six sample graphs with up to 30 vertices. The theorem is asymptotic, and the check does not prove it.
+
+The Lean module [`RandomGraphRigidity.lean`](../lean/Conjectures/RandomGraphRigidity.lean) proves every numbered statement of the written proof. Write $`b_n=(1-\sqrt{1-p})n`$. When $`np/\log n\to\infty`$, rigidity and global rigidity hold for every $`d\le (1-\varepsilon)b_n`$ with probability tending to one, for each fixed $`0\lt\varepsilon\lt1`$. The sharpness theorem needs only $`np\to\infty`$. For each fixed $`\varepsilon\gt0`$, the probability tends to one that the graph fails to be rigid for every $`(1+\varepsilon)b_n\le d\lt n`$. See the [formalization scope](../results/random-graph-rigidity/FORMALIZATION.md).
+
+Run `scripts/verify_lean.sh` for the package. The [Lean check](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52608591458/job/162792883147) for [#3875](https://github.com/1337isnot1337/solved-conjectures/pull/3875) covered 21 modules and 16 declarations in `ProofAudit.lean`.
 
 ## Krivelevich–Lew–Michaeli on codegree and rigidity
 
@@ -1763,6 +1767,10 @@ The Lean module [`EdgeCriticalTreeTriples.lean`](../lean/Conjectures/EdgeCritica
 ## Hou–Wang’s even linear stars and expanded trees
 
 The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hou-wang-even-linear-stars/PROOF.md) is independent of the [finite checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hou-wang-even-linear-stars/check.py). Run `python3 -I -B results/hou-wang-even-linear-stars/check.py` from the repository root to check all nonempty core subsets for four, six and eight petals and all arrow patterns on four through seven points. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hou-wang-even-linear-stars/AUDIT.md) includes the expected counts and a separate four-petal calculation.
+
+The Lean module [`HouWangEvenLinearStars.lean`](../lean/Conjectures/HouWangEvenLinearStars.lean) gives the maximum and all extremal families for even $`k\ge4`$, uniformity $`r\ge4`$ and sufficiently large orders. Forbidding two disjoint stars with $`k-1`$ petals in addition to a $`k`$-star leaves the same extremizers. For an expanded tree, $`k`$ is the minimum degree on the smaller color class. Direct proofs replace the cited results of Chung–Frankl and Füredi–Jiang. See the [formalization scope](../results/hou-wang-even-linear-stars/FORMALIZATION.md).
+
+Run `scripts/verify_lean.sh` for the package. The [Lean check](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52610609013/job/162799839928) for [#3877](https://github.com/1337isnot1337/solved-conjectures/pull/3877) covered 12 modules and 12 declarations in `ProofAudit.lean`.
 
 ## Hou–Wang’s expanded trees with shared minimum-degree neighbors
 
@@ -6146,10 +6154,6 @@ The Lean module [`FreeGroupsSuitableSets.lean`](../lean/Conjectures/FreeGroupsSu
 The Lean module [`PolynomialRemovalThresholdsDense.lean`](../lean/Conjectures/PolynomialRemovalThresholdsDense.lean) proves the lower bound, the local-to-global theorem and the density of the threshold values. It also proves the homomorphism threshold bound for nonempty finite graphs and the product result for circular colourings. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/polynomial-removal-thresholds-dense/FORMALIZATION.md).
 
 Farzan Ahmed Hossain and Claude Opus 5.6 contributed [#3863](https://github.com/1337isnot1337/solved-conjectures/pull/3863). [Run 52562164736](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52562164736/job/162632181421) checked the 16 modules and audited 21 declarations.
-
-## Krivelevich–Lew–Michaeli on the rigidity of random graphs
-
-The Lean module [`RandomGraphRigidity.lean`](../lean/Conjectures/RandomGraphRigidity.lean) proves the theorem for all edge probabilities with $`np/\log n\to\infty`$, its version for global rigidity, the sharpness of the constant and every numbered statement of the written proof. No published theorem is assumed. A finite variance argument replaces the Aldous–Hoover theorem. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/random-graph-rigidity/FORMALIZATION.md).
 
 ## The separable derangement limit
 

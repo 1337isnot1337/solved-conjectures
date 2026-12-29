@@ -17,4 +17,6 @@ The proof counts extensions of pairs through vertex links. It then uses the [thr
 
 [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hou-wang-even-linear-stars/PROOF.md) · [Sources and review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hou-wang-even-linear-stars/AUDIT.md) · [Small cases](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hou-wang-even-linear-stars/check.py) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3159)
 
-**Verification.** Independently reviewed written proof within the project. The small cases are supplementary. No Lean proof.
+**Verification.** Independently reviewed written proof within the project. The small cases are supplementary.
+
+**Lean status:** full. The maximum and all extremal families in both star problems and in the tree problem are [formalized in Lean](FORMALIZATION.md). The Lean proofs include the bounds attributed to Chung–Frankl and Füredi–Jiang.

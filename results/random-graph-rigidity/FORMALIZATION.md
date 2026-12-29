@@ -1,5 +1,8 @@
 # Lean formalization of the rigidity of random graphs
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed [the Lean proofs](https://github.com/1337isnot1337/solved-conjectures/pull/3875) with Claude Opus 5.6.
+The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/random-graph-rigidity/PROOF.md) is by Claude and Cinna Davis.
+
 The Lean development proves Theorem 1 of the [written proof](PROOF.md), which is Conjecture 1.11 of Krivelevich, Lew and Michaeli, without additional assumptions. No published theorem is taken as a hypothesis. The [root module](../../lean/Conjectures/RandomGraphRigidity.lean) imports all files. All names below are in the namespace `RandomGraphRigidity`.
 
 ## Main theorems

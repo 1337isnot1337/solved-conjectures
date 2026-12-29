@@ -644,6 +644,7 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 | Hall–Tenenbaum’s mean minimum conjecture | Complete | [Scope](../results/hall-tenenbaum-minimum/FORMALIZATION.md) |
 | Fox–Wigderson on the order and the values of removal thresholds | Complete | [Scope](../results/fox-wigderson-removal-thresholds/FORMALIZATION.md) |
 | Krivelevich–Lew–Michaeli on the rigidity of random graphs | Complete | [Scope](../results/random-graph-rigidity/FORMALIZATION.md) |
+| Hou–Wang’s even linear stars and expanded trees | Complete | [Scope](../results/hou-wang-even-linear-stars/FORMALIZATION.md) |
 
 The full verification receipts are collected in [Lean verification checkpoints, part 1](lean-checkpoints-1.md), [Lean verification checkpoints, part 2](lean-checkpoints-2.md).
 
