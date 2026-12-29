@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Lean proof on matrix preimages of large sets
+
+New Lean modules prove [which rational matrices preserve D-sets, quasi-central sets and strongly central sets](results/hindman-strauss-largeness/FORMALIZATION.md). This gives the affirmative answer to Question 4.11 of Hindman and Strauss.
+
 ## 29 December 2026 — Lean proof on expansions of edge-critical trees
 
 New Lean modules prove [the counterexample to a question of Liu, Song and Yuan on triple expansions of edge-critical trees](results/edge-critical-tree-triples/FORMALIZATION.md) for every n ≥ 21. For sufficiently large n, they prove the exact maximum n² − 41 and uniqueness up to relabeling. They also prove both stability theorems and the eventual quadratic formulas.

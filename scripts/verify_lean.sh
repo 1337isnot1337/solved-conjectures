@@ -11789,6 +11789,13 @@ modules=(
   Conjectures.EdgeCriticalTreeTriples.TriangleStability
   Conjectures.EdgeCriticalTreeTriples.TripleCount
   Conjectures.EdgeCriticalTreeTriples
+  Conjectures.HindmanStraussLargeness.FirstEntries
+  Conjectures.HindmanStraussLargeness.Ideals
+  Conjectures.HindmanStraussLargeness.Necessity
+  Conjectures.HindmanStraussLargeness.Quasi
+  Conjectures.HindmanStraussLargeness.Rotation
+  Conjectures.HindmanStraussLargeness.Sufficiency
+  Conjectures.HindmanStraussLargeness
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
