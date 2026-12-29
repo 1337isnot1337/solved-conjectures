@@ -2,7 +2,9 @@
 
 ## Root checkpoint: the symmetric-input approach fails
 
-Status: the Eulerian-square clause is still open in this investigation.
+**Update, 29 December.** [The 1 November 2026 paper in *Quod Erat Demonstrandum ex Machina*](https://github.com/TommyMaHaoKun/Quod-Erat-Demonstrandum-ex-Machina/blob/1f107d3da3f431eb9e1fed0c985f625842fd450b/real-and-simple-zeros-of-the-squared-eulerian-triangle/paper-source/main.tex#L22-L45) credits Claude Opus 5.5 and GPT-6 Astra. Its main theorem gives a simple root at zero and $`n-1`$ distinct negative roots for row $`n\ge1`$ of the ordinary Eulerian matrix square. This covers the Eulerian clause before the November investigation here.
+
+The attempt below did not settle the Eulerian clause.
 The completed Delannoy argument in this directory does not resolve both
 clauses of the conjecture.
 

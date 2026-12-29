@@ -1,5 +1,7 @@
 # Mao–Wang's conjecture: Eulerian clause research
 
+[The 1 November 2026 paper in *Quod Erat Demonstrandum ex Machina*](https://github.com/TommyMaHaoKun/Quod-Erat-Demonstrandum-ex-Machina/blob/1f107d3da3f431eb9e1fed0c985f625842fd450b/real-and-simple-zeros-of-the-squared-eulerian-triangle/paper-source/main.tex#L22-L45) credits Claude Opus 5.5 and GPT-6 Astra. Its main theorem gives a simple root at zero and $`n-1`$ distinct negative roots for row $`n\ge1`$ of the ordinary Eulerian matrix square. This covers the Eulerian clause before the November investigation here.
+
 **November checkpoint.** This investigation did not settle the Eulerian clause. [Qihang Xie’s later manuscript](https://aixiv.online/abs/2612.03519v2) claims a proof for both squares. See the [comparison of the two clauses](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/mao-wang/delannoy-proof.md#prior-work-and-the-contribution-claimed-here). The finite checks below concern only this approach.
 
 Issue: [#83](https://github.com/1337isnot1337/solved-conjectures/issues/83).
