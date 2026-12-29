@@ -30,4 +30,6 @@ This answers [Amir Algom's Problem 4.1](https://arxiv.org/pdf/2504.18192v1#page=
 4. The [lattice estimate](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/effective-self-similar-normality/LATTICE.md) treats still smaller errors by temporarily replacing the contraction ratios with signed rational powers of an integer. It keeps track of the cost of that comparison as the denominator changes.
 5. The [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/effective-self-similar-normality/SOURCES.md) describes sharper rates in special cases and the limits of the search for earlier solutions.
 
-OpenAI Codex developed the arguments and wrote the proof. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/effective-self-similar-normality/REVIEW.md) identifies the versions checked and the scope of the independent AI readings. There is no external referee report or formal verification.
+OpenAI Codex developed the arguments and wrote the proof. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/effective-self-similar-normality/REVIEW.md) identifies the versions checked and the scope of the independent AI readings. There is no external referee report.
+
+**Lean status:** full. All numbered statements and the example are [formalized in Lean](FORMALIZATION.md) without assumptions.

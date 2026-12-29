@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Lean proof on the rate of equidistribution for self-similar measures
+
+New Lean modules prove [a discrepancy rate for self-similar measures without atoms](results/effective-self-similar-normality/FORMALIZATION.md) in every integer base for which some contraction ratio has irrational logarithm. This answers Problem 4.1 of Algom. The joint and power-saving versions are included.
+
 ## 29 December 2026 — Lean proof on Cameron’s extremal problem related to biplanes
 
 New Lean modules prove that [the least number of blocks is asymptotic to the number of points](results/cameron-biplane-extremal/FORMALIZATION.md) for every fixed $`\lambda\ge2`$. For $`\lambda=2`$ this is Problem BCC17.4 of Gutin and Cameron.

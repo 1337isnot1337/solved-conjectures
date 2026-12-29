@@ -11801,6 +11801,34 @@ modules=(
   Conjectures.HindmanStraussLargeness.Rotation
   Conjectures.HindmanStraussLargeness.Sufficiency
   Conjectures.HindmanStraussLargeness
+  Conjectures.EffectiveSelfSimilarNormality.Asymp
+  Conjectures.EffectiveSelfSimilarNormality.Averages
+  Conjectures.EffectiveSelfSimilarNormality.Azuma
+  Conjectures.EffectiveSelfSimilarNormality.Conditional
+  Conjectures.EffectiveSelfSimilarNormality.Consequences
+  Conjectures.EffectiveSelfSimilarNormality.Delay
+  Conjectures.EffectiveSelfSimilarNormality.Discrepancy
+  Conjectures.EffectiveSelfSimilarNormality.Energy
+  Conjectures.EffectiveSelfSimilarNormality.Example
+  Conjectures.EffectiveSelfSimilarNormality.Freeze
+  Conjectures.EffectiveSelfSimilarNormality.Interval
+  Conjectures.EffectiveSelfSimilarNormality.Joint
+  Conjectures.EffectiveSelfSimilarNormality.Lattice
+  Conjectures.EffectiveSelfSimilarNormality.Lazy
+  Conjectures.EffectiveSelfSimilarNormality.Majorant
+  Conjectures.EffectiveSelfSimilarNormality.NoRate
+  Conjectures.EffectiveSelfSimilarNormality.Observables
+  Conjectures.EffectiveSelfSimilarNormality.Orbit
+  Conjectures.EffectiveSelfSimilarNormality.Radical
+  Conjectures.EffectiveSelfSimilarNormality.Rate
+  Conjectures.EffectiveSelfSimilarNormality.Smooth
+  Conjectures.EffectiveSelfSimilarNormality.Spread
+  Conjectures.EffectiveSelfSimilarNormality.Sums
+  Conjectures.EffectiveSelfSimilarNormality.Transfer
+  Conjectures.EffectiveSelfSimilarNormality.Visit
+  Conjectures.EffectiveSelfSimilarNormality.Walk
+  Conjectures.EffectiveSelfSimilarNormality.WalkScale
+  Conjectures.EffectiveSelfSimilarNormality
   Conjectures.CameronBiplaneExtremal.Basic
   Conjectures.CameronBiplaneExtremal.Bounds
   Conjectures.CameronBiplaneExtremal.Construction

@@ -623,6 +623,7 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 | Liu–Song–Yuan on triple expansions of edge-critical trees | Complete | [Scope](../results/edge-critical-tree-triples/FORMALIZATION.md) |
 | Zhang–Zhou on uniformly positive entropy and threefold mixing | Complete | [Scope](../results/upe-higher-mixing/FORMALIZATION.md) |
 | Hindman–Strauss on matrix preimages of large sets | Complete | [Scope](../results/hindman-strauss-largeness/FORMALIZATION.md) |
+| Algom’s problem on the rate of equidistribution for self-similar measures | Complete | [Scope](../results/effective-self-similar-normality/FORMALIZATION.md) |
 | Cameron’s extremal problem related to biplanes | Complete | [Scope](../results/cameron-biplane-extremal/FORMALIZATION.md) |
 
 The full verification receipts are collected in [Lean verification checkpoints, part 1](lean-checkpoints-1.md), [Lean verification checkpoints, part 2](lean-checkpoints-2.md).
