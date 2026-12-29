@@ -12,6 +12,8 @@ The graph $B$, the sets $D,U_x,R_x$ and the degree $d_x$ are exactly those of Se
 
 The independent set problem here differs from the original conjecture at https://www.erdosproblems.com/167 and https://www.proofatlas.ai/open-problems/#problem-tuza-conjecture-on-triangle-covering-and-packing . In fact the examples have a cover of size $\nu$. The counterexample concerns the proof method. The conjecture for arbitrary graphs remains outside this result.
 
+**Split graphs.** [Yilong Meng and Kailin Liu](https://hexagonmath.org/pdf/2612.03486v1#page=1) bound the cost of covering triangles in terms of the clique size and the maximum number of edge-disjoint triangles meeting the independent part. In a split graph the clique itself can contain triangles. Jandhyala assumes an independent set meeting every triangle and asks for a gain certificate on a maximum packing.
+
 ## The numerical inequality follows from earlier work
 
 **Correction, 26 December 2026.** Our initial search missed a direct consequence of Gregory J. Puleo’s [Lemma 2.2](https://arxiv.org/pdf/1308.2211v3#page=4) and [Lemma 4.4](https://arxiv.org/pdf/1308.2211v3#page=10) in *Tuza’s Conjecture for Graphs with Maximum Average Degree less than 7*. These lemmas apply without the degree bound in the title. For **every** graph with an independent set $`S`$ meeting every triangle, they imply $`\tau\le 2\nu`$ without any list or degree restriction.
