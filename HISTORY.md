@@ -8,6 +8,10 @@ Prove2Me verified [eleven more goals](https://github.com/1337isnot1337/solved-co
 
 The [formalization guide](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/formalization.md) now counts both sides of the delay-period classification, fixed-index oscillation for the Xi coefficients and the lower general position product gap. It also records partial proofs for convex subsets, ordinal graphs and disjoint-type guessing. All six entries keep their earlier-work credits and remain unranked.
 
+## 29 December 2026 — Lean proof on orders of random conjugacy classes
+
+New Lean modules prove [the limit law asked for by Erdős and Turán](results/erdos-turan-conjugacy-class-orders/FORMALIZATION.md) for the first prime power that does not divide the order of a random conjugacy class, with both total variation theorems. The prime number theorem with a remainder term is proved as well.
+
 ## 29 December 2026 — Lean proof on metric completions and dimension
 
 New Lean modules answer [Kulesza’s question on completions](results/metric-completions-ind/FORMALIZATION.md): some metric spaces with small inductive dimension zero have only completions of infinite dimension. The theorems of Lavrentieff, Poincaré–Miranda and Menger–Nöbeling are proved as well.

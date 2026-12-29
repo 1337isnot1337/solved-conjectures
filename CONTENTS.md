@@ -722,7 +722,7 @@ These entries have later solutions, pending claims or earlier work that affects 
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Erdős–Turán on orders of conjugacy classes](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-turan-conjugacy-class-orders/README.md) | For a uniformly chosen conjugacy class the probability that the element order contains every prime power through the Erdős–Turán cutoff tends to $`\exp(-8\sqrt\pi\,e^{-x/2})`$ for every fixed real $`x`$. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-turan-conjugacy-class-orders/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-turan-conjugacy-class-orders/REVIEW.md) |
+| [Erdős–Turán on orders of conjugacy classes](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-turan-conjugacy-class-orders/README.md) | For a uniformly chosen conjugacy class the probability that the element order contains every prime power through the Erdős–Turán cutoff tends to $`\exp(-8\sqrt\pi\,e^{-x/2})`$ for every fixed real $`x`$. | ✅ Complete | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-turan-conjugacy-class-orders/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-turan-conjugacy-class-orders/REVIEW.md) · [Lean scope](results/erdos-turan-conjugacy-class-orders/FORMALIZATION.md) |
 
 ## The last length with equal cyclic and dihedral radii
 
