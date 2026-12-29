@@ -30,6 +30,17 @@
 | [Disjoint convex tilings](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/disjoint-convex-tilings/FORMALIZATION.md) | The regularity theorem rules out disjoint tilings in weakly compactly generated Banach spaces, including Hilbert spaces. | [#3805](https://github.com/1337isnot1337/solved-conjectures/pull/3805) | [Run 52432621531](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52432621531/job/162195888571) |
 | [Packing and covering constants](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hilbert-renorming-packing-constant/FORMALIZATION.md) | Partial. Lean proves the product theorem. The norm using 400 coordinates and the answer to Problem 7.4 assume Levenshtein’s packing bound. | [#3806](https://github.com/1337isnot1337/solved-conjectures/pull/3806) | [Run 52433590502](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52433590502/job/162199153510) |
 
+## Normality, completions and two unranked bounds
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed these four Lean proofs with Claude Opus 5.6.
+
+| Result and proof scope | What Lean proves | Contribution | Lean check |
+| --- | --- | --- | --- |
+| [Zero-sum triples on the sphere](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-zero-sum-sphere/FORMALIZATION.md) | The asymptotic estimate holds from dimension three on. Lean also proves nine strict bounds for fixed dimensions. Bukh’s exact half-measure question stays open. This entry remains unranked. | [#3814](https://github.com/1337isnot1337/solved-conjectures/pull/3814) | [Run 52455617487](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52455617487/job/162272205526) |
+| [Joint normality in Pisot bases](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pisot-rajchman-normality/FORMALIZATION.md) | Lean proves the criterion for finite lists of distinct Pisot bases and characterizes the universal bases. The exceptional null set may depend on the chosen changes of variables. | [#3815](https://github.com/1337isnot1337/solved-conjectures/pull/3815) | [Run 52456471060](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52456471060/job/162274985878) |
+| [Diameter and neighbor counts](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/chen-diameter-conjecture/FORMALIZATION.md) | The linear bound uses a count no larger than the maximum degree. The logarithmic bound needs both scale and count at least three. The earlier five-cycle example in Armchair Mathematics remains credited. This entry stays unranked. | [#3817](https://github.com/1337isnot1337/solved-conjectures/pull/3817) | [Run 52457325574](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52457325574/job/162277863876) |
+| [Completions of metric spaces](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/metric-completions-ind/FORMALIZATION.md) | One metrizable space of small inductive dimension zero has only completions of infinite small inductive dimension. Each contains a copy of every finite-dimensional separable metrizable space. | [#3818](https://github.com/1337isnot1337/solved-conjectures/pull/3818) | [Run 52458124362](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52458124362/job/162280375697) |
+
 ## Crown blocks, universal graphs, grids and skew tableaux
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) formalized these results with Claude Opus 5.6.
@@ -281,7 +292,9 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 
 ## Kulesza’s question on metric completions and dimension
 
-The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/metric-completions-ind/PROOF.md) is written and uses no computation, so there is no checker. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/metric-completions-ind/REVIEW.md) gives the reviewed version, the points checked, the theorems used without checking and the search for earlier work.
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/metric-completions-ind/PROOF.md) uses no numerical computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/metric-completions-ind/REVIEW.md) gives the reviewed version, the points checked, the theorems used without checking and the search for earlier work.
+
+The Lean module [`MetricCompletionsInd.lean`](../lean/Conjectures/MetricCompletionsInd.lean) proves that all completions of one metrizable space of small inductive dimension zero have infinite small inductive dimension. They also contain a copy of every finite-dimensional separable metrizable space. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/metric-completions-ind/FORMALIZATION.md).
 
 ## Constantinescu’s question on the stability of hyperbolic sewings
 
@@ -679,7 +692,9 @@ The [scenery theorem and self-similar application](https://github.com/1337isnot1
 
 ## Algom’s question on Rajchman measures in Pisot bases
 
-The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pisot-rajchman-normality/PROOF.md) combines the [Pisot product criterion](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pisot-rajchman-normality/JOINT.md) with [conditional power averages](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pisot-rajchman-normality/POWERS.md). The [two converses](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pisot-rajchman-normality/CLASSIFICATION.md) distinguish failure for some affine image from failure for the original measure and construct examples for every non-Pisot base. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pisot-rajchman-normality/REVIEW.md) gives the versions and scope of the independent readings. The [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pisot-rajchman-normality/SOURCES.md) records earlier results and the limits of the priority search. There is no Lean verification.
+The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pisot-rajchman-normality/PROOF.md) combines the [Pisot product criterion](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pisot-rajchman-normality/JOINT.md) with [conditional power averages](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pisot-rajchman-normality/POWERS.md). The [two converses](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pisot-rajchman-normality/CLASSIFICATION.md) distinguish failure for some affine image from failure for the original measure and construct examples for every non-Pisot base. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pisot-rajchman-normality/REVIEW.md) gives the versions and scope of the independent readings. The [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pisot-rajchman-normality/SOURCES.md) records earlier results and the limits of the priority search.
+
+The Lean module [`PisotRajchmanNormality.lean`](../lean/Conjectures/PisotRajchmanNormality.lean) proves the joint normality criterion for finite lists of distinct Pisot bases and characterizes the universal bases. For each fixed family of changes of variables, the exceptional set has measure zero. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/pisot-rajchman-normality/FORMALIZATION.md).
 
 ## Algom’s problem on the rate of equidistribution for self-similar measures
 
@@ -4004,6 +4019,8 @@ The same command checks ranks 22–24 of the [length-372 witness](../results/mcn
 ## Chen’s diameter bound for neighbor counts
 
 Run `python3 results/chen-diameter-conjecture/check.py` from the repository root. It checks the ball comparison on every directed edge in 14 examples and the variance identities in the regular examples at scales at least three. The [proof](../results/chen-diameter-conjecture/PROOF.md) is analytic. See the [source and scope audit](../results/chen-diameter-conjecture/REVIEW.md) for the empty-layer convention and the limits of the tests.
+
+The Lean module [`ChenDiameterConjecture.lean`](../lean/Conjectures/ChenDiameterConjecture.lean) proves the linear bound for $`s\ge2`$, $`2\le c\le k`$ and $`a\le c`$. It proves the logarithmic bound when both $`s`$ and $`c`$ are at least three. Odd cycles show why an unrestricted label on an empty layer cannot give the linear bound. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/chen-diameter-conjecture/FORMALIZATION.md).
 
 ## Xu–Zhou’s diameter–Laplacian conjecture
 

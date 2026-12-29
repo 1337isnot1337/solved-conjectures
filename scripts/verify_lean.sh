@@ -11569,6 +11569,52 @@ modules=(
   Conjectures.BukhZeroSumSphere.Spectral
   Conjectures.BukhZeroSumSphere.Tail
   Conjectures.BukhZeroSumSphere
+  Conjectures.PisotRajchmanNormality.Average
+  Conjectures.PisotRajchmanNormality.Basic
+  Conjectures.PisotRajchmanNormality.Bremont
+  Conjectures.PisotRajchmanNormality.Circle
+  Conjectures.PisotRajchmanNormality.Code
+  Conjectures.PisotRajchmanNormality.Converse
+  Conjectures.PisotRajchmanNormality.Criterion
+  Conjectures.PisotRajchmanNormality.Example
+  Conjectures.PisotRajchmanNormality.Forward
+  Conjectures.PisotRajchmanNormality.FullWords
+  Conjectures.PisotRajchmanNormality.Greedy
+  Conjectures.PisotRajchmanNormality.Hankel
+  Conjectures.PisotRajchmanNormality.Homogeneous
+  Conjectures.PisotRajchmanNormality.Localize
+  Conjectures.PisotRajchmanNormality.Mixing
+  Conjectures.PisotRajchmanNormality.Overshoot
+  Conjectures.PisotRajchmanNormality.Parry
+  Conjectures.PisotRajchmanNormality.Phase
+  Conjectures.PisotRajchmanNormality.Pisot
+  Conjectures.PisotRajchmanNormality.PisotTheorem
+  Conjectures.PisotRajchmanNormality.Powers
+  Conjectures.PisotRajchmanNormality.Reduction
+  Conjectures.PisotRajchmanNormality.SelfSim
+  Conjectures.PisotRajchmanNormality.Slab
+  Conjectures.PisotRajchmanNormality.Wiener
+  Conjectures.PisotRajchmanNormality
+  Conjectures.ChenDiameterConjecture.Basic
+  Conjectures.ChenDiameterConjecture.Branches
+  Conjectures.ChenDiameterConjecture.Commute
+  Conjectures.ChenDiameterConjecture.Degrees
+  Conjectures.ChenDiameterConjecture.Diameter
+  Conjectures.ChenDiameterConjecture.EmptyLayer
+  Conjectures.ChenDiameterConjecture.Iteration
+  Conjectures.ChenDiameterConjecture.ScaleTwo
+  Conjectures.ChenDiameterConjecture.Transport
+  Conjectures.ChenDiameterConjecture.TwoDegrees
+  Conjectures.ChenDiameterConjecture.Variance
+  Conjectures.ChenDiameterConjecture
+  Conjectures.MetricCompletionsInd.CoveringDimension
+  Conjectures.MetricCompletionsInd.CubeDimension
+  Conjectures.MetricCompletionsInd.Cuts
+  Conjectures.MetricCompletionsInd.Decomposition
+  Conjectures.MetricCompletionsInd.Embedding
+  Conjectures.MetricCompletionsInd.Lavrentieff
+  Conjectures.MetricCompletionsInd.Space
+  Conjectures.MetricCompletionsInd
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

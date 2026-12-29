@@ -8,6 +8,18 @@ Prove2Me verified [eleven more goals](https://github.com/1337isnot1337/solved-co
 
 The [formalization guide](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/formalization.md) now counts both sides of the delay-period classification, fixed-index oscillation for the Xi coefficients and the lower general position product gap. It also records partial proofs for convex subsets, ordinal graphs and disjoint-type guessing. All six entries keep their earlier-work credits and remain unranked.
 
+## 29 December 2026 — Lean proof on metric completions and dimension
+
+New Lean modules answer [Kulesza’s question on completions](results/metric-completions-ind/FORMALIZATION.md): some metric spaces with small inductive dimension zero have only completions of infinite dimension. The theorems of Lavrentieff, Poincaré–Miranda and Menger–Nöbeling are proved as well.
+
+## 29 December 2026 — Lean proof of the diameter bound for neighbor counts
+
+New Lean modules prove [the linear and logarithmic diameter bounds](results/chen-diameter-conjecture/FORMALIZATION.md) for graphs with two local intersection numbers, with explicit constants.
+
+## 29 December 2026 — Lean proof on Rajchman measures in Pisot bases
+
+New Lean modules prove [joint normality in finitely many Pisot bases](results/pisot-rajchman-normality/FORMALIZATION.md) for self-similar Rajchman measures without atoms, which answers Algom's Problem 4.3. The Pisot numbers are the only bases with this property.
+
 ## 29 December 2026 — Lean proof of the bounds for zero-sum triples on the sphere
 
 New Lean modules prove [the asymptotic bound and the nine fixed bounds](results/bukh-zero-sum-sphere/FORMALIZATION.md) for the area of a set on the sphere without three points of sum zero. Bukh's question about one half stays open.

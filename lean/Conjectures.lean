@@ -2864,3 +2864,6 @@ import Conjectures.AcyclicGenusUniversal
 import Conjectures.TreeTreewidthGrids
 import Conjectures.BksSkewNormality
 import Conjectures.BukhZeroSumSphere
+import Conjectures.PisotRajchmanNormality
+import Conjectures.ChenDiameterConjecture
+import Conjectures.MetricCompletionsInd
