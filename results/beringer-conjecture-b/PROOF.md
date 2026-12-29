@@ -4,7 +4,7 @@ Claude and Cinna Davis · 27 December 2026
 
 Conjecture B of Beringer (Conjecture 2.8.8 of his 2025 dissertation) says: *if every subdivision of a digraph G is strongly kernel-perfect, then G is safe.* It is false. Zeng's countable acyclic digraph, which he used against Conjectures A and D, is a counterexample. The proof is in ZFC.
 
-[Zixuan He’s earlier announcement](https://api.datacite.org/dois/10.5281/zenodo.25124625) gives the same counterexample. The [source review](REVIEW.md#earlier-announcement) compares the two arguments.
+[Zixuan He’s Theorem 2](https://worldresearchstate.com/research/papers/WRS-P007867/v/1/paper.pdf#page=3) gives the same counterexample. The [source review](REVIEW.md#earlier-announcement) compares the two arguments.
 
 ## Definitions
 
@@ -111,7 +111,7 @@ A vertex of the fibre over $`s`$ sees the whole point $`x_{si}\in2^{\mathbb N}`$
 
 * The theorem settles Conjecture 2.8.8 as stated, for arbitrary digraphs, and so Question (2) in Section 9 of Zeng's paper.
 * It does not decide Question (1) there, whether every countable acyclic digraph without a kernel has a finitary Yablo minor.
-* The converse of Conjecture B is true. If some subdigraph of a subdivision of $`G`$ has no kernel, its kernel equations form a network without a fixed point. Safety passes to subdigraphs and to subdivisions (Beringer, Propositions 2.7.3 and 2.8.9), so $`G`$ is dangerous.
+* The converse of Conjecture B is true. If some subdigraph of a subdivision of $`G`$ has no kernel, its kernel equations form a network without a fixed point. Safety passes to subdigraphs and to subdivisions ([Beringer](https://edoc.ub.uni-muenchen.de/35655/1/Beringer_Timo.pdf), Proposition 2.6.4 and Corollary 2.7.4), so $`G`$ is dangerous. Proposition 2.8.9 states the case when the subdivision itself has no kernel.
 * Conjecture B holds for digraphs with at most countably many ends (Zeng, remark after Corollary 8.8).
 
 ## Sources
