@@ -4,6 +4,10 @@
 
 New Lean modules prove [the order of the mean smallest divisor count in a block of fixed length](results/hall-tenenbaum-minimum/FORMALIZATION.md), with the general theorem for shifted multiplicative functions and the sieve comparison with independent Poisson variables.
 
+## 29 December 2026 — Lean proof on the order and the values of removal thresholds
+
+New Lean modules prove that [the chromatic threshold is at most the linear removal threshold, that the other five strict orders occur, and that the linear removal threshold takes infinitely many values for every chromatic number at least 4](results/fox-wigderson-removal-thresholds/FORMALIZATION.md).
+
 ## 29 December 2026 — Partial Lean proof on Mauldin’s matrix-ring dimension problem
 
 New Lean modules prove that [Borel subrings of the real two-by-two matrices have the dimensions 2, 3 and 4 above dimension one](results/mauldin-matrix-subrings/FORMALIZATION.md), assuming a Fourier decay theorem of Orponen, de Saxcé and Shmerkin. Frostman’s lemma for analytic sets and the Edgar–Miller theorems are proved.

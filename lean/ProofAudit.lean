@@ -20585,7 +20585,27 @@ run_cmd do
     `HallTenenbaumMinimum.summable_powFn,
     `HallTenenbaumMinimum.crude_bound,
     `HallTenenbaumMinimum.lower_comparison,
-    `HallTenenbaumMinimum.upper_comparison]
+    `HallTenenbaumMinimum.upper_comparison,
+    `FoxWigdersonRemovalThresholds.chromaticThreshold_le_linRemovalThreshold,
+    `FoxWigdersonRemovalThresholds.sixth_order_impossible,
+    `FoxWigdersonRemovalThresholds.threshold_constraints,
+    `FoxWigdersonRemovalThresholds.theorem_2,
+    `FoxWigdersonRemovalThresholds.le_linRemovalThreshold_of_not_near,
+    `FoxWigdersonRemovalThresholds.lemma_4,
+    `FoxWigdersonRemovalThresholds.lemma_5,
+    `FoxWigdersonRemovalThresholds.lemma_6,
+    `FoxWigdersonRemovalThresholds.fwPolyRemovalThreshold_eq,
+    `FoxWigdersonRemovalThresholds.fwPolyRemovalThreshold_sum,
+    `FoxWigdersonRemovalThresholds.fwPolyRemovalThreshold_pathStars,
+    `FoxWigdersonRemovalThresholds.spectrum_theorem_1,
+    `FoxWigdersonRemovalThresholds.infinite_linSpectrum,
+    `FoxWigdersonRemovalThresholds.accPt_linSpectrum,
+    `FoxWigdersonRemovalThresholds.spectrum_theorem_9,
+    `FoxWigdersonRemovalThresholds.prop_6,
+    `FoxWigdersonRemovalThresholds.lemma_7,
+    `FoxWigdersonRemovalThresholds.prop_8,
+    `FoxWigdersonRemovalThresholds.goddard_lyle,
+    `FoxWigdersonRemovalThresholds.Luczak.exists_target]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
