@@ -15,4 +15,4 @@ The reader compared [Bukh, Theorem 7 and Sections 5.6 and 7](https://arxiv.org/p
 * For the degree-six example, set $`p(x)=x^3+x^2-2x-1`$. Multiplication gives $`p(x^3-3x)=(x^3+x^2-2x-1)(x^6-x^5-6x^4+6x^3+8x^2-8x+1)`$. The degree and absence of an interlacer are as in Yatsyna’s result.
 * For $`T=-1`$ the bottom block of $`H`$ is $`-I`$. Adding $`C`$ removes its diagonal. Copies of this part of $`C`$ in the other blocks join distinct vertices and create no loops.
 
-No computational search or formal verification is needed for the proof. There is no Lean formalization.
+The written proof needs no computational search. The [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-graph-multiplicity/FORMALIZATION.md) came after this reading.
