@@ -1,5 +1,7 @@
 # Zamir’s modular linear hashing problem
 
+**Stronger large-prime bound.** [Or Zamir, Theorem 1.1](https://hexagonmath.org/pdf/2612.03054v1#page=1) gives expected maximum load at most $`n^{1/4+o(1)}`$ for $`p\ge n^{10000}`$ and a linear number of bins, even maximizing over the additive shift. This improves the large-prime exponent in the range where both bounds apply. The small-prime estimate above and the real-hashing argument are separate.
+
 **Partial theorems.** For $`n`$ distinct keys modulo a prime $`p>n`$, the expected size of the fullest of $`n`$ bins under affine modular linear hashing is
 ```math
  O\left((p\log(2n))^{1/5}\right).

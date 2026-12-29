@@ -1,5 +1,7 @@
 # Prescribed half-flow pairs from odd-factor cut conditions
 
+**A related existence theorem.** [Nikolay Ulyanov, *Graph Puzzles V.6-preview*, Theorem 1.1](https://hexagonmath.org/pdf/2612.09768v1#page=2) reports a nowhere-zero 5-flow for every bridgeless cubic graph of weak oddness at most four. This means some spanning even factor has at most four odd-order components, counting isolates. Existence of a flow does not specify a half-flow pair compatible with a given factor.
+
 **Status.** Restricted theorem for the half-flow-pair approach to Tutte's 5-flow conjecture. Direct written audit only; no independent mathematical review, formal verification, or priority claim. This does not improve the best edge-connectivity threshold for the ordinary 5-flow statement.
 
 ## Theorem

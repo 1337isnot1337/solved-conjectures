@@ -1,5 +1,7 @@
 # Relay channels, initial slope and exponential converse
 
+**Computability, checked 29 December 2026.** [Xuyang Peng, Theorem 1.1(2)](https://hexagonmath.org/pdf/2612.02428v1#page=2) reports that instances with relay capacity strictly below a supplied integer do not form a recursively enumerable set. The claim already applies when the strictly causal relay observes only independent fair bits and the destination output depends deterministically on those bits and the two inputs. If correct, this rules out a uniform algorithm to approximate general relay capacity to arbitrary accuracy. The binary observations in the initial-slope problem below instead carry information about the input.
+
 **Status** Partial result on [ProofAtlas 129](https://www.proofatlas.ai/open-problems/#problem-capacity-of-the-general-discrete-memoryless-relay-channel). The full general relay capacity problem remains open.
 
 **Lean status:** none. Written proof with an author audit, without independent review.
