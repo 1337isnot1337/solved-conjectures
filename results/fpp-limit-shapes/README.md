@@ -1,5 +1,7 @@
 # Realizable limit shapes in planar first-passage percolation
 
+**Earlier answer.** [Wentao Li and ChatGPT, Theorem 1.1](https://github.com/VictorLiwentao/fpp-limit-shapes/blob/912139b0eec60475cbcad86ec3563b0e3517da30/fpp-shapes.pdf), gave a radial criterion on 11 December, before this project’s 14 December argument. Both characterize the same planar limit shapes. We removed the question from the ranking. Our [support-value construction](PROOF.md#a-stronger-approximation-statement) gives relative-error bounds for the shapes in each fixed class and associates a finite law with every polygon on the list. See the [comparison](AUDIT.md#the-earlier-radial-criterion).
+
 **Related work.** [Zhang and Yang](https://hexagonmath.org/pdf/2612.05026v1#page=2) credit this project’s countable support-value criterion. Their subsequent paper describes the planar shapes using boundary normals.
 
 Which compact convex sets can arise when all edges of the square lattice have independent times with the same law? This is the planar case of [Auffinger, Damron and Hanson, (2.12)](https://arxiv.org/pdf/1511.03262v2#page=21), as specified in [ProofAtlas entry 306](https://www.proofatlas.ai/open-problems/#problem-which-compact-convex-sets-are-realizable-as-limit-shapes-in-two-dimensional-first-passage-percolation). Times are nonnegative and finite. The atom at zero must be smaller than one half and the minimum of four independent times must have finite second moment.

@@ -30,7 +30,7 @@ Lean verifies [existence of the limit](https://github.com/1337isnot1337/solved-c
 
 ## Realizable limit shapes in planar first-passage percolation
 
-The [geometric criterion](../results/fpp-limit-shapes/) has a complete [Lean proof](../results/fpp-limit-shapes/FORMALIZATION.md).
+The [support-value criterion](../results/fpp-limit-shapes/) has a complete [Lean proof](../results/fpp-limit-shapes/FORMALIZATION.md). [Li and ChatGPT’s earlier radial criterion](../results/fpp-limit-shapes/AUDIT.md#the-earlier-radial-criterion) answers the same question.
 
 ## Féray’s cycle limits for positive non-power words
 
