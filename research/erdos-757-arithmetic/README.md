@@ -1,6 +1,8 @@
 # Erdős 757 via the graph of endpoints
 
-[Issue 1345](https://github.com/1337isnot1337/solved-conjectures/issues/1345#issuecomment-7632521750) · 11 December 2026 · partial result, self-checked draft. The universal constant remains open.
+**Update, 29 December 2026.** [Xiru An’s Lean result](https://data.palomar-registry.org/entries/PALOMAR-2026-12-22-000012-v1.json) gives the sharp proportion $`5/9`$ for finite sets of reals with at least five distinct positive distances on every four-point subset. The [earlier $`95/174`$ bound from this project](https://github.com/1337isnot1337/solved-conjectures/issues/1345#issuecomment-8011259136) is a partial result. We compared statements without rebuilding the external proof.
+
+[Issue 1345](https://github.com/1337isnot1337/solved-conjectures/issues/1345#issuecomment-7632521750) · 11 December 2026 · partial result, self-checked draft. This draft gives a partial bound.
 
 A finite set of reals is a $(4,5)$-set if every four of its points determine at least five positive distances. [Erdős 757](https://www.erdosproblems.com/757) asks for the greatest $c$ guaranteeing a Sidon subset of size at least $c n$ in every such set of size $n$. A Sidon set has distinct sums of unordered pairs, including repeated summands. The [known interval](https://teorth.github.io/optimizationproblems/constants/5b.html) is $8/15 \le c \le 5/9$.
 

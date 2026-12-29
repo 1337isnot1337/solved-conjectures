@@ -1,6 +1,8 @@
 # Alexandersson's Catalan-word peak conjecture
 
-Status: unresolved research checkpoint, 20 November 2026. The target is the whole sequence, including consecutive interlacing. This file adds reductions to the earlier [research note](../../docs/alexandersson-catalan-peaks-research.md). It does not claim a solution.
+**Update, 29 December 2026.** ProgramComputer’s [Lean theorem](https://github.com/ProgramComputer/open-math-research/blob/312293aa850010e9d9509d6850a482b9c7b7966f/topics/catalan-word-peaks/lean/CatalanStrictPeaksAllInterlacing.lean#L30-L42), [published on 26 November](https://doi.org/10.5281/zenodo.24552076), gives real-rootedness and strict consecutive interlacing for every length. See [the source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/alexandersson-catalan-peaks-research.md) for the relation to the eventual theorem here.
+
+**Research checkpoint, 20 November 2026.** The target is the whole sequence, including consecutive interlacing. This file adds reductions to the earlier [research note](../../docs/alexandersson-catalan-peaks-research.md). It does not claim a solution.
 
 ## Statement and conventions
 
@@ -147,4 +149,4 @@ Alexandersson–Leite's 2026 paper on peaks and peak-nestings on unit interval g
 
 ## Status
 
-The Narayana diagonal identity is a proved reduction. Two broad multiplier invariants are disproved. The named real-rootedness-and-interlacing conjecture remains open in this research lane. Finite computations are not counted as a solution.
+The Narayana diagonal identity is a proved reduction. Two broad multiplier invariants are disproved. These reductions alone do not establish real-rootedness and interlacing for all lengths. Finite computations are not counted as a solution.

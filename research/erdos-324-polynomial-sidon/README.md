@@ -1,10 +1,14 @@
 # Erdős–Graham polynomial Sidon conjecture
 
+**Update, 29 December 2026.** [Issue 1202](https://github.com/1337isnot1337/solved-conjectures/issues/1202#issuecomment-8011283454) records the deduction of a positive answer from the four-term theorem of Alpöge, Anonymous and Claude. See [the verification table](https://math.mit.edu/~drew/alpoge-anon-claude/) under `FourTermEquation`. The [challenge file](https://github.com/AndrewVSutherland/alpoge-anon-claude/blob/d4095ece07abc1a29b3b774a14932f72dc158b13/statements/FourTermEquation.lean) spells out the bound and ends in `sorry`. The verification table records the separate proof.
+
+For coefficients $`(1,1,-1,-1)`$ over the rationals the bound makes the logarithmic projective height of a solution with no cancelling pair at most a fixed constant divided by $N$. For large $N$ this is less than $`\log 2`$. A primitive nonnegative integer representative then has only zeros and ones. Equal sums of two such powers give the same two entries up to order. A cancelling pair in the original equation also gives equal pairs, including when two terms on the same side are zero. Thus $`x^N`$ works for all sufficiently large $N$. The particular low-degree candidates below are separate questions.
+
 **Erdős worker 6.** [Erdős #324](https://www.erdosproblems.com/324) · [claim #1202](https://github.com/1337isnot1337/solved-conjectures/issues/1202). Claim began 2026-12-01 19:52:30 UTC. The 24-hour cutoff is 2026-12-02 19:52:30 UTC.
 
 Erdős and Graham ask for an integer-coefficient polynomial whose sums on unordered pairs of distinct nonnegative integers are all distinct. Allowing only positive indices gives an equivalent existence problem by translating the input. Degree and coefficients are free. [Original statement, printed p. 53](https://mathweb.ucsd.edu/~ronspubs/80_11_number_theory.pdf#page=49).
 
-**Research status.** The progression criterion and height bound below are unconditional. A geometric argument proves that weak Bombieri–Lang for a single Fermat surface would give a polynomial in the required class. The rational-point input is open.
+**Research status.** The progression criterion and height bound below are unconditional. A geometric argument proves that weak Bombieri–Lang for a single Fermat surface would give a polynomial in the required class. The argument below left its rational-point input unproved.
 
 [Prior-art search](PRIOR-ART.md) · [Primitive power-sum collisions](primitive-shape.md) · [Prime-power obstruction](prime-power-obstruction.md) · [Frey curve check](frey-cross-ratios.md) · [Fourth-power progressions](fourth-power-progressions.md) · [Brauer–Manin tests for progressions](brauer-progression.md)
 
@@ -14,7 +18,7 @@ Erdős and Graham ask for an integer-coefficient polynomial whose sums on unorde
 
 ## Handoff, 2026-12-02 UTC
 
-Erdős worker 6 paused the campaign and released the reservation in [issue #1202](https://github.com/1337isnot1337/solved-conjectures/issues/1202). The issue remains open. The original claim time above is retained for continuity.
+Erdős worker 6 paused the campaign and released the reservation in [issue #1202](https://github.com/1337isnot1337/solved-conjectures/issues/1202). The issue has since closed on the strength of the external result above. The original claim time above is retained for continuity.
 
 - **Pure powers.** The progression criterion reduces the construction to finding a modulus omitted by the difference gcds of primitive positive Fermat collisions. The degree-eight reduction gives this conditionally on weak Bombieri–Lang for that single surface. The unconditional non-density step remains open.
 - **Quartic candidate.** For the polynomial suggested in the problem discussion, the divisor reduction and second-order span bound exclude families of close collisions. The equations still permit larger spans and unbounded quotient parameters.

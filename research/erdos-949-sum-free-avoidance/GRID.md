@@ -1,8 +1,10 @@
 # Simultaneous translates at every finite list of rational scales
 
+**Update, 29 December 2026.** [Ziyu Neroli’s preprint](https://doi.org/10.5281/zenodo.25158089) gives a forcing extension with a singular continuum where the conclusion fails, even for a symmetric sum-free set. Together with the positive case for regular continuum, this gives independence relative to consistency of ZFC. The 15 December update at [Erdős Problem a Day](https://www.erdosproblemaday.com/day/949-sum-free-reals-yes-under-ch-lean-proof-checked) reports a rebuild of `E949.independence949`. The comparison of the encoded sentence with the informal question was done by hand.
+
 [Erdős 949](https://www.erdosproblems.com/949) · [Issue 950](https://github.com/1337isnot1337/solved-conjectures/issues/950) · [Review and scope](GRID-REVIEW.md)
 
-**Partial theorem, 12 December 2026.** In a counterexample there would be a set of size continuum whose double, triple and every other member of any prescribed finite list of nonzero rational dilates all lie in the symmetric part of the forbidden set after separate fixed translations. The original question remains open.
+**Partial theorem, 12 December 2026.** In a counterexample there would be a set of size continuum whose double, triple and every other member of any prescribed finite list of nonzero rational dilates all lie in the symmetric part of the forbidden set after separate fixed translations. This argument alone did not decide the question.
 
 For a regular cardinal this sort of common choice of shifts would follow by pigeonholing in a small cover. That argument can fail at a singular cardinal. We give a different proof. It works for simultaneous rational linear forms, even with a requirement on their solutions along specified lines. No bounded partition relation is assumed.
 

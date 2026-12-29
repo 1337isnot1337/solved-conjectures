@@ -1,8 +1,10 @@
 # Stability in the Sidon subset problem
 
+**Update, 29 December 2026.** [Xiru An’s Lean result](https://data.palomar-registry.org/entries/PALOMAR-2026-12-22-000012-v1.json) gives the sharp proportion $`5/9`$ for finite sets of reals with at least five distinct positive distances on every four-point subset. The [earlier $`95/174`$ bound from this project](https://github.com/1337isnot1337/solved-conjectures/issues/1345#issuecomment-8011259136) is a partial result. We compared statements without rebuilding the external proof.
+
 [Tracking issue 1345](https://github.com/1337isnot1337/solved-conjectures/issues/1345) · [Source and overlap audit](SOURCES.md) · [Proof](PACKING.md) · [Two-sided strengthening](TWO-SIDED.md)
 
-**Research draft, 12 December 2026.** The sharp constant in [Erdős #757](https://www.erdosproblems.com/757) remains open here. The [bounds ledger](https://teorth.github.io/optimizationproblems/constants/5b.html) records the interval from 7/13 to 5/9. No independent review or Lean verification of this draft.
+**Research draft, 12 December 2026.** The sharp constant in [Erdős #757](https://www.erdosproblems.com/757) was undetermined in this draft. The [bounds ledger](https://teorth.github.io/optimizationproblems/constants/5b.html) records the interval from 7/13 to 5/9. No independent review or Lean verification of this draft.
 
 Suppose every four points of a finite set of reals determine at least five distances. Draw a triple for every three-term progression. Let $N$ count all points, $n$ the nonisolated points, $m$ the triples, and $c$ the nontrivial components. Let $h$ be the largest size of a subset with all positive distances distinct.
 

@@ -1,8 +1,10 @@
 # Transversal inequalities for Erdős 757
 
+**Update, 29 December 2026.** [Xiru An’s Lean result](https://data.palomar-registry.org/entries/PALOMAR-2026-12-22-000012-v1.json) gives the sharp proportion $`5/9`$ for finite sets of reals with at least five distinct positive distances on every four-point subset. The [earlier $`95/174`$ bound from this project](https://github.com/1337isnot1337/solved-conjectures/issues/1345#issuecomment-8011259136) is a partial result. We compared statements without rebuilding the external proof.
+
 [Joint tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1345) · [Sources and scope](SOURCES.md) · [Proof of the degree reduction](DEGREE.md)
 
-**12 December 2026.** The [new argument](GENERAL.md) proves Ouahchi's proposed transversal inequality in full generality. Its [finite checks](check_general.py) build on the [sparse I11 proof](../erdos-757-stability/THIRTY-THREE.md). There has been no independent review or Lean verification. The exact density in Erdős 757 remains open.
+**12 December 2026.** The [new argument](GENERAL.md) proves Ouahchi's proposed transversal inequality in full generality. Its [finite checks](check_general.py) build on the [sparse I11 proof](../erdos-757-stability/THIRTY-THREE.md). There has been no independent review or Lean verification. This draft gives a partial bound.
 
 [Erdős 757](https://www.erdosproblems.com/757) asks for the best fraction of a finite set of real points that can always be retained with all positive distances distinct, assuming that any four points determine at least five distances. The [constant 5b ledger](https://teorth.github.io/optimizationproblems/constants/5b.html) records the 7/13 report and the 5/9 construction. Our sparse theorem gives 6/11.
 

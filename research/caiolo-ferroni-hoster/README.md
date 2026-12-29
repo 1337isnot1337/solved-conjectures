@@ -1,6 +1,8 @@
 # Caiolo–Ferroni–Hoster conjecture
 
-Status: unresolved. This checkpoint contains exact reductions and diagnostics,
+**Update, 29 December 2026.** [The counterexample on main](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/caiolo-ferroni-hoster/README.md) refutes Conjecture 7.3 and its augmented analogue. It uses the hyperplane coalescence construction of Bérczi, Coron, Eur and Li in rank five for every prime power at least 17. The separate Lean disproof uses the witness at 17.
+
+**Earlier research.** This checkpoint contains exact reductions and diagnostics,
 not a proof or a counterexample. Issue: [#111](https://github.com/1337isnot1337/solved-conjectures/issues/111).
 
 ## Statement and sources

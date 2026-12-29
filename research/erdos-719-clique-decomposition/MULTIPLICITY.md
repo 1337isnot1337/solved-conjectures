@@ -1,5 +1,7 @@
 # The Erdős–Sauer bound at multiplicity three and up to order r log r
 
+**Update, 29 December 2026.** Javi Lopez subsequently proved the exact bound at every order in high rank. The [written Corollary 2](https://github.com/Javilop/erdos-719/blob/69bb43f8622b1102a768cbc9881cd54a67a9cbc0/supplements/marked-pairs/paper.pdf) assumes $`r\ge16\,383`$ and the [Lean theorem](https://github.com/Javilop/erdos-719-large-rank/blob/126dbd6f2eb681180f7837d8fc80ca2bd547385a/formal/Explicit.lean#L49-L56) assumes $`r+1\ge2^{1024}`$. His [rank-three paper](https://github.com/Javilop/erdos-719-active-points/blob/85f60db9339614b4ae4e3e0ee00d597688df08da/paper.pdf) covers 27 vertices. The papers cite this project’s [link reduction](LINK-REDUCTION.md). See the [comparison of the ranges](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/erdos-sauer-research.md#subsequent-results-on-the-exact-bound). Lower ranks at arbitrary order remain a separate question.
+
 **Partial theorem, 12 December 2026.** In [Erdős's question, §IV.3](https://www.renyi.hu/~p_erdos/1981-16.pdf#page=8), let $`G`$ be any simple $`r`$-uniform hypergraph on $`n`$ vertices. A simplex is a complete $`r`$-graph on $`r+1`$ vertices. Let $`D`$ bound the number of simplices containing any one edge of $`G`$. For $`r\ge3`$, the edges can be partitioned into single edges and simplices using at most $`\mathrm{ex}_r(n,K_{r+1}^{(r)})`$ pieces in **each** of the following cases.
 
 1. $`D\le3`$, including three tetrahedra through a triple when $`r=3`$.

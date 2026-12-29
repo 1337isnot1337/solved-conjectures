@@ -1,5 +1,7 @@
 # Erdős 949 at singular continuum
 
+**Update, 29 December 2026.** [Ziyu Neroli’s preprint](https://doi.org/10.5281/zenodo.25158089) gives a forcing extension with a singular continuum where the conclusion fails, even for a symmetric sum-free set. Together with the positive case for regular continuum, this gives independence relative to consistency of ZFC. The 15 December update at [Erdős Problem a Day](https://www.erdosproblemaday.com/day/949-sum-free-reals-yes-under-ch-lean-proof-checked) reports a rebuild of `E949.independence949`. The comparison of the encoded sentence with the informal question was done by hand.
+
 Research check on 11 December 2026 for [issue 950](https://github.com/1337isnot1337/solved-conjectures/issues/950). The full problem is the target. None of the special cases below settles it.
 
 ## Statement and remaining case

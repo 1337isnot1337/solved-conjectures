@@ -3,7 +3,7 @@
 This is a partial Lean formalization for [the Tutte growth problem](https://github.com/1337isnot1337/solved-conjectures/issues/1937).
 It covers finite identities and estimates used in the
 [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/random-cluster-regular/signed.md).
-The pressure limit and the full Tutte growth result remain open in Lean.
+**Update, 29 December 2026.** This folder stops at the root messages. [Farzan Ahmed Hossain’s formalization with Claude Sonnet 5.6](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/random-cluster-regular/FORMALIZATION.md) proves existence and sequence independence of the limit, including the boundary cases with the hypotheses given there. An explicit formula for the limit lies outside that formalization.
 
 ## One edge at a time
 

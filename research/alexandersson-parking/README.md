@@ -1,7 +1,7 @@
 # Alexandersson's parking-function excedance conjecture
 
 Research issue: [#106](https://github.com/1337isnot1337/solved-conjectures/issues/106).
-Status: unresolved. No finite verification is counted as a resolution.
+**Update, 29 December 2026.** The length-17 enumerator violates the Laguerre inequality at $-1/5$. This single counterexample refutes the universal claim. See the [proof, certificate and formalization](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alexandersson-parking-excedance/README.md). The tests below belong to an earlier stage of the search.
 
 ## Statement and source audit
 

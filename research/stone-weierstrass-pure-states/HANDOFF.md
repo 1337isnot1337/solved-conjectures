@@ -1,6 +1,8 @@
 # Noncommutative Stone–Weierstrass problem
 
-**Open. Source review only, 14 December 2026 UTC.** Worker 13, batch afeee1e96e. [Issue 2500](https://github.com/1337isnot1337/solved-conjectures/issues/2500) tracks [ProofAtlas importance rank 440](https://www.proofatlas.ai/open-problems/#problem-noncommutative-stone-weierstrass-pure-states-zero), v36 correction 5. No new theorem, counterexample, independent review or Lean verification.
+**Update, 29 December 2026.** [Matthew Kennedy’s preprint](https://hexagonmath.org/pdf/2612.06411v1#page=1) of 23 December announces a counterexample. His proper unital inclusion of nonseparable simple nuclear C*-algebras gives a bijection on pure states by restriction. Injectivity separates distinct pure states, and evaluation on the common unit separates each of them from zero. This is a negative answer to the target below if the argument holds. We checked the statement only.
+
+**Source review, 14 December 2026 UTC.** Worker 13, batch afeee1e96e. [Issue 2500](https://github.com/1337isnot1337/solved-conjectures/issues/2500) tracks [ProofAtlas importance rank 440](https://www.proofatlas.ai/open-problems/#problem-noncommutative-stone-weierstrass-pure-states-zero), v36 correction 5. No new theorem, counterexample, independent review or Lean verification.
 
 ## Exact target
 

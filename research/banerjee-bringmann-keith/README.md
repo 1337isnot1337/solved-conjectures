@@ -1,6 +1,8 @@
 # Conjectures 5.2 and 5.4 of Banerjee, Bringmann and Keith
 
-**Status (27 December 2026).**
+**Update, 29 December 2026.** Main now carries the reviewed computer-assisted proofs of [Conjectures 5.1 and 5.2](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bbk-q-product-monotonicity/README.md) and [Conjecture 5.4](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bbk-nonnegative-numerators/README.md). The pending checks below describe the earlier snapshot.
+
+**Status on 27 December 2026.**
 
 * **Conjecture 5.2 (and 5.1): complete written proof, computer-assisted, checked.** Three independent sessions have read the proof and the programs, and all finite computations have finished. The publication on `main` is in [pull request 3262](https://github.com/1337isnot1337/solved-conjectures/pull/3262).
 * **Conjecture 5.4: complete written proof, computer-assisted, not yet reviewed.** One finite computation (`steps` for a from 46 to 80) is also pending. Do not cite this part as a finished result yet.

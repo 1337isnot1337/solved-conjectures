@@ -1,6 +1,10 @@
 # Alon–Jaeger–Tarsi conjecture
 
-**Status: unresolved.** The results below are a structural reduction, not a proof of the conjecture, a newly solved named conjecture, or a record finite-dimensional bound. Written proof; no Lean verification claimed. Research checkpoint, 2026-11-23 CST.
+**Update, 29 December 2026.** Guoqing Wang and Wenkai Yang [claim a proof of the remaining field case](https://hexagonmath.org/pdf/2612.08926v2#page=2) in version 2 of their preprint. Their Theorem 1 starts with any invertible $n$ by $n$ matrix $A$ over $`\mathbb F_5`$ and any shifts $a,b$. It gives an $x$ such that $x-a$ and $Ax-b$ are both nowhere zero. Taking both shifts zero gives the conjectured conclusion in every dimension over that field. The introduction cites the earlier proofs for the other field sizes. We checked the statement and its scope. This project has not independently reviewed the argument.
+
+An earlier [theorem of Nazeeh Abdul-Hadi](https://zenodo.org/records/25643548/files/critical.pdf#page=1), Theorem 1.1(3), also avoids one extra nonzero linear form in dimensions through 20. The extra constraint matters when comparing the two results. The source survey below records the position in November.
+
+**November checkpoint.** The results below are a structural reduction, not a proof of the conjecture, a newly solved named conjecture, or a record finite-dimensional bound. Written proof; no Lean verification claimed. Research checkpoint, 2026-11-23 CST.
 
 ## Exact target and source audit
 

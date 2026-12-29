@@ -1,5 +1,7 @@
 # Alon–Tarsi conjecture
 
+**Update, 29 December 2026.** [Nils Juenemann](https://hexagonmath.org/pdf/2612.00604v1#page=1) reports nonvanishing at the ten further even orders 120, 146, 188, 206, 218, 248, 290, 300, 324 and 344. These are full sums at particular orders. The calculation here concerns restricted sums. [Jon McBee’s result on odd orders](https://hexagonmath.org/pdf/2612.01436v1#page=1) concerns the extended conjecture.
+
 **Partial research.** A sign-reversing trade cancels entire stabilizer classes of reduced Latin squares under odd permutation groups. This gives a general odd-prime divisibility bound for the reduced signed sum. In the regular abelian prime-power action that extends Drisko’s symmetry, the fixed signed contribution is nonzero with an exact valuation and an explicit normalized residue modulo $p^2$. For a proper prime power this contribution vanishes modulo $p$, so that congruence leaves the unrestricted signed sum undetermined. The full conjecture remains open. [Issue #366](https://github.com/1337isnot1337/solved-conjectures/issues/366)
 
 ## Target and sources

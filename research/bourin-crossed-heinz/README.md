@@ -1,6 +1,6 @@
 # Bourin's conjecture
 
-Research only. The full conjecture remains unresolved in this checkpoint. No result is added to the collection's resolution count, and no priority claim is made for the endpoint lemmas or route obstructions below. Coordination: [issue 214](https://github.com/1337isnot1337/solved-conjectures/issues/214).
+**Update, 29 December 2026.** [Yulong Tian and Jinli Xu, Theorem 1.1](https://arxiv.org/pdf/2611.35532v1#page=1) give the full crossed-Heinz inequality for every matrix size, every unitarily invariant norm and every parameter strictly between zero and one. This checkpoint concerns supplementary estimates. No result is added to the collection's resolution count, and no priority claim is made for the endpoint lemmas or route obstructions below. Coordination: [issue 214](https://github.com/1337isnot1337/solved-conjectures/issues/214).
 
 A reviewed [common-shift theorem](COMMON-SHIFT.md) gives the uniform leading deficit at every rank. A [dimension-free spectral interval](UNIFORM-BAND.md) gives an explicit sufficient bound independent of the pair. [Review and sources](SHIFT-REVIEW.md) · [Exact checks](verify_common_shift.py)
 

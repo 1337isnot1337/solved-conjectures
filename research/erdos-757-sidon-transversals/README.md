@@ -1,7 +1,9 @@
 # Erdős 757 and perfect matchings
 
+**Update, 29 December 2026.** [Xiru An’s Lean result](https://data.palomar-registry.org/entries/PALOMAR-2026-12-22-000012-v1.json) gives the sharp proportion $`5/9`$ for finite sets of reals with at least five distinct positive distances on every four-point subset. The [earlier $`95/174`$ bound from this project](https://github.com/1337isnot1337/solved-conjectures/issues/1345#issuecomment-8011259136) is a partial result. We compared statements without rebuilding the external proof.
+
 Research for [issue 1345](https://github.com/1337isnot1337/solved-conjectures/issues/1345),
-11 December 2026. **Open.** This folder gives a reduction in one class,
+11 December 2026. **Partial result.** This folder gives a reduction in one class,
 with no improvement claimed to either universal bound.
 
 ## Target
@@ -57,8 +59,8 @@ The starting identity and earlier matching arguments are credited in the
 proof. The extra step is to count incidences for **every subcollection**
 of exposed components, use Hall's theorem, and preserve the assignments
 on the Gallai–Edmonds separator. The test leaves open the existence of
-a suitable choice at that size. It also leaves the higher-degree and
-less dense cases of the original problem open.
+a suitable choice at that size. It does not treat the higher-degree and
+less dense cases of the original problem.
 
 ## Prior work checked
 
