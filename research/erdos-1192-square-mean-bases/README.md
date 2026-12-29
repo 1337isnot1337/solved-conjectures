@@ -1,5 +1,7 @@
 # Erdős’s square-mean additive basis conjecture
 
+**Source update, 29 December 2026.** [C. M. Hong, Theorem 4](https://zenodo.org/records/25606644/files/Signed_Sums_and_the_Square_Mean_of_Additive_Bases.pdf#page=4) gives a lower bound greater than $`60.01`$ for the upper mean square of ordered representation counts at order three. A finite lower bound still permits the finite upper mean square sought in [Erdős #1192](https://www.erdosproblems.com/1192). See also the [comparison of repair estimates](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-1192-square-mean-bases/INTERVALS-REVIEW.md#repair-and-restricted-constructions) and [the two published finite results](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-1192-quadratic-energy/README.md).
+
 [Research claim #802](https://github.com/1337isnot1337/solved-conjectures/issues/802) · [Erdős problem #1192](https://www.erdosproblems.com/1192)
 
 **Status: open for general order.** This note proves a finite reformulation and an all-order logarithmic upper bound. It does not prove the requested linear bound. No Lean work.

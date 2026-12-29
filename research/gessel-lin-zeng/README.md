@@ -1,6 +1,12 @@
 # Gessel–Lin–Zeng conjecture
 
-Status: open in this investigation. The work below derives a usable recurrence and rejects two possible stronger invariants. It does not prove or disprove the conjecture.
+**Source update, 29 December 2026.** [Tang and Ding, Theorem 1.1](https://zenodo.org/records/24660096/files/GLZ-Preprint.pdf#page=1) report a computer-assisted proof of Conjecture 15 for every $`k\ge1`$ and $`0\le i\le k`$. The [29 November archive](https://doi.org/10.5281/zenodo.24660096) includes Lean sources. The theorem concerns the sum with equal weights over all deletion sets of size $i$. A failure for other positive weights does not contradict it.
+
+[MathLab’s 26 December correction](https://github.com/the-omega-institute/trureturing-requests/issues/1462#issuecomment-8097658492) credits Tang and Ding for all orders. Its [account of the replay](https://github.com/F1Justin/MathLab/blob/109176f02291f385b0a7748e01bd07e8af1b55b5/research/phase-twelve/glz/README.md) separates the finite calculation from the argument for $`2k-i\ge400`$. We compared the statements and did not rerun either check.
+
+For comparison, [MathLab’s five-deletion example](https://github.com/F1Justin/MathLab/blob/5bd50398a4d0ca6a79a05ec85216b35c79f55931/research/phase-eleven/gessel-lin-zeng/README.md#L75-L91) uses the two extreme deletion sets at $`k=16`$. [Schubr’s third edition](https://doi.org/10.5281/zenodo.25612229) gives endpoint estimates and credits the full result to Tang and Ding.
+
+**November investigation.** The work below derives a usable recurrence and rejects two possible stronger invariants. It does not prove or disprove the conjecture.
 
 ## Statement and literature
 
@@ -23,7 +29,7 @@ Primary source: Ira Gessel, Zhicong Lin and Jiang Zeng, *Jacobi-Stirling polynom
 
 A recent partial result is Shi-Mei Ma and Ming-Xin Wang, *Binomial expansions of Jacobi-Stirling numbers and real-rootedness of Jacobi-Stirling descent polynomials*, [arXiv:2610.03111](https://arxiv.org/abs/2610.03111), October 2026. It covers $`i\in\{1,2,3,k-2,k-1\}`$, in fact all nonnegative combinations over the corresponding fixed-size deletion sets. The endpoints $`i=0,k`$ were known. The abstract and the author's maintained [SymCat statement](https://www.symmetricfunctions.com/realRootedSetPartitions.htm) were checked; direct retrieval of the recent full paper was unavailable. The original 2012 paper was read in full text.
 
-Both search engines were used for the exact author names, `Jacobi-Stirling real-rooted conjecture`, `Conjecture 15`, the 2026 paper title, and later proof or counterexample queries. No full resolution was located. This bounded search does not establish priority or certify that no unpublished result exists.
+Both search engines were used for the exact author names, `Jacobi-Stirling real-rooted conjecture`, `Conjecture 15`, the 2026 paper title, and later proof or counterexample queries. That search predated the 29 November preprint above. This bounded search does not establish priority or certify that no unpublished result exists.
 
 ## Exact insertion recurrence
 

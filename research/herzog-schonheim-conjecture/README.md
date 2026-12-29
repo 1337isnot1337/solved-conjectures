@@ -1,6 +1,10 @@
 # Herzog–Schönheim conjecture: quotient lifting
 
-Status: **partial result; the unrestricted conjecture is not solved.** Research checkpoint, 2026-11-24, issue #324. Written proof with exact finite arithmetic checked locally. No Lean formalization or independent referee verification. AI-assisted derivation; priority is not established.
+**Source update, 29 December 2026.** [Petkov, Theorem 1.2](https://hexagonmath.org/pdf/2612.01969v1#page=2) reports the conjecture for all finite almost simple groups, which includes the almost simple groups with socle $`\mathrm{PSL}_2(q)`$ treated in Theorem 2 below. His verification table separates the Lean component from the computation and group-theoretic inputs.
+
+[Heugh’s 16 December announcement](https://doi.org/10.5281/zenodo.25273388) concerns arbitrary groups. The [28 December version 3 manuscript](https://zenodo.org/records/25619696/files/01-Heugh-274-v3-main.pdf#page=1) proposes a computer-assisted proof for every partition into finitely many left cosets, with at least two parts. Heugh describes it as unrefereed. We checked the statements, without verifying either proof or rerunning the computations. [Erdős #274](https://www.erdosproblems.com/274) concerns these coset partitions.
+
+**Partial result on quotient lifting.** Research checkpoint, 2026-11-24, issue #324. Written proof with exact finite arithmetic checked locally. No Lean formalization or independent referee verification. AI-assisted derivation; priority is not established.
 
 ## Literature and scope
 
@@ -12,7 +16,7 @@ The conjecture of Herzog and Schönheim (1974, Canadian Mathematical Bulletin 17
 - White, *Character degrees of extensions of PSL2(q)*, section on automorphisms, https://www.math.kent.edu/~white/papers/autpsl2.pdf (outer automorphism order and structure).
 - Dickson's classification in Guralnick and Zieve, *Polynomials with PSL(2) monodromy*, Theorem A.1, https://annals.math.princeton.edu/wp-content/uploads/annals-v172-n2-p11-p.pdf.
 
-No unrestricted resolution was located. The exact lifting criterion and its rank-one application below are new derivations in this research checkpoint, not certified first discoveries. The published results and the Menon preprint are dependencies, not results claimed here.
+The November search predated the two December preprints above. The exact lifting criterion and its rank-one application below are new derivations in this research checkpoint, not certified first discoveries. The published results and the Menon preprint are dependencies, not results claimed here.
 
 ## Theorem 1 (normal-subgroup lifting criterion)
 
@@ -134,4 +138,4 @@ Garonzi–Margolis, Remark 5.1, exhibits S=PSL(2,2^a) with a the product of the 
 - The finite checks use subgroup-order supersets, not an assumption that all divisors correspond to subgroups. The q=9 exclusion is justified separately.
 - The finite enumeration only closes the small-field range of an all-q theorem; it is not a search for finite counterexamples.
 - The result depends on Menon's November 2026 preprint. His proof has a reported formalization; it was not independently rebuilt here. If that theorem is not accepted as established, Theorem 1 can be stated with the extra explicit hypothesis that Q is HS. In the almost simple PSL2 case Q is abelian, so the classical finite abelian HS theorem suffices, and no reliance on the new solvable-group theorem is necessary.
-- The theorem neither treats all almost simple groups nor proves the general conjecture. A plausible next step is to obtain uniform index-sum estimates for other simple socles, then handle multiple nonabelian composition factors. No first-priority claim is made.
+- The theorem neither treats all almost simple groups nor proves the general conjecture. The November plan was to obtain uniform index-sum estimates for other simple socles, then handle multiple nonabelian composition factors. No first-priority claim is made.

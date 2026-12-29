@@ -1,5 +1,7 @@
 # Kostrykin–Makarov–Motovilov subspace perturbation conjectures
 
+**Source update, 29 December 2026.** The [published account](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kmm-subspace-perturbation/README.md) now links Lean proofs of both thresholds and compares Ezzeri Esa’s 15 December work on [the half-gap case](https://github.com/ajt60gaibb/OpenProblemsInNLA/tree/340d261da9607b99d0bdf60c9ffa1289cd3c5f52/eigenvalues-and-inverse-problems/SP-01) and [off-diagonal case](https://github.com/ajt60gaibb/OpenProblemsInNLA/tree/340d261da9607b99d0bdf60c9ffa1289cd3c5f52/eigenvalues-and-inverse-problems/SP-02). A [20 December preprint, Theorem 1.4](https://doi.org/10.5281/zenodo.25464911) reports a sharp pointwise bound in the general half-gap regime.
+
 **Proposed proofs of both sharp thresholds.** Let $`A`$ be self-adjoint,
 possibly unbounded, with spectrum split into two nonempty closed sets
 $`\sigma`$ and $`\Sigma`$ at distance $`d>0`$. Put $`P=E_A(\sigma)`$
@@ -53,8 +55,7 @@ so it passes to the unbounded case.
 
 ## Verification
 
-Both proofs are written and self-checked. They are not formalized in Lean
-and have had no independent mathematical review. Neither script is
+The 12 December draft had written proofs and author checks. The published version links the formalization and records its scope. Neither script is
 needed for the argument. From this directory run
 
 ```sh

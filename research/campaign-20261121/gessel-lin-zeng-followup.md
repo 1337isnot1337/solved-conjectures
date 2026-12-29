@@ -1,6 +1,8 @@
 # Gessel–Lin–Zeng: follow-up on the insertion route
 
-Status: unresolved. This note supplements the existing research/gessel-lin-zeng package; no finite positive check is counted as a result.
+**Source update, 29 December 2026.** [Tang and Ding, Theorem 1.1](https://zenodo.org/records/24660096/files/GLZ-Preprint.pdf#page=1) report a computer-assisted proof of Conjecture 15 for every $`k\ge1`$ and $`0\le i\le k`$. The [29 November archive](https://doi.org/10.5281/zenodo.24660096) includes Lean sources. The theorem concerns the sum with equal weights over all deletion sets of size $i$. A failure for other positive weights does not contradict it. [Comparison of the other results and checks](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/gessel-lin-zeng/README.md).
+
+**Earlier investigation.** This note supplements the existing research/gessel-lin-zeng package; no finite positive check is counted as a result.
 
 ## Full recent source now inspected
 
