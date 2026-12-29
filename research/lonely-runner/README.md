@@ -39,6 +39,8 @@ The finite consequence uses [Jiaxuan Ren, study L6, Theorem 1.1](https://github.
 
 The method starts from the rational grids of [Dumitru and Nacu, Theorem 1.2 and Section 6](https://hexagonmath.org/pdf/2612.01658v1). Their stability theorem at height two requires no subtraction hypothesis. Here grids below the population force integer heights, and grids above it yield partitions in a varying cyclic group. A logarithmic average makes it possible to use the lower grids in the presence of nearly half the speeds at uncontrolled heights.
 
+**Other height hypotheses.** Write $`k=N-1`$ for the number of moving speeds. When $`2k+1`$ is prime, [Weston Bettner and Anthony Rizzo](https://zenodo.org/records/25588808/files/Bettner_Rizzo_2026_Speeds_up_to_3k_plus_2_v1.2.pdf#page=1) prove the conjecture for $`k\ge3`$ distinct positive speeds up to $`3k+2`$ excluding $`2k+1`$. [Zhonghan Wang](https://zenodo.org/records/25623755/files/lonely-runner-height.pdf#page=1) bounds the largest primitive speed by $`\exp(Ck)`$ when loneliness is at most $`1/(k+1)`$ and the conjecture holds at all smaller counts. The stability conclusion here concerns distance from a dilated interval under a majority and subtraction hypothesis.
+
 ## A logarithmic average for one speed
 
 Use times
