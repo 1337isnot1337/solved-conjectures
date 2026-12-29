@@ -6074,6 +6074,10 @@ The Lean module [`SubmaximalMinorsGin.lean`](../lean/Conjectures/SubmaximalMinor
 
 The Lean module [`ErdosTuranConjugacyClassOrders.lean`](../lean/Conjectures/ErdosTuranConjugacyClassOrders.lean) proves the limit law, Theorems A and B with their rates and the prime number theorem with the remainder that they use. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-turan-conjugacy-class-orders/FORMALIZATION.md).
 
+## Hegarty’s conjecture on essential subsets in integer bases
+
+The Lean module [`HegartyEssentialSubsets.lean`](../lean/Conjectures/HegartyEssentialSubsets.lean) proves the reduction of the exact-order maximum to a budget problem over primes, with upper and lower bounds. The diameter estimate, the asymptotic formula and the extensions to monoids and groups are not proved. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/hegarty-essential-subsets/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

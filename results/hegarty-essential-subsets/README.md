@@ -56,4 +56,8 @@ The question about [Hegarty's Theorem 4.4](https://www.math.chalmers.se/~hegarty
 * [Uniform bounds over infinite abelian groups](universal.md) gives both sharp exponents, removing a logarithmic loss at fixed order and matching the known upper exponent at fixed size.
 * [Source comparison and checks](REVIEW.md) records attribution, the interpretation of the source, the bounded literature search and [finite examples](check.py).
 
-This is a written proof with self-review, without independent mathematical review or Lean verification. The finite checks are supplementary. [Issue 1790](https://github.com/1337isnot1337/solved-conjectures/issues/1790) tracks the result.
+This is a written proof with self-review, without independent mathematical review. The finite checks are supplementary.
+
+**Lean status:** partial. The [Lean formalization](FORMALIZATION.md) bounds $`E(h,k)`$ from both sides by a sum over primes of minimum diameters. Hegarty's asymptotic formula itself has no Lean proof.
+
+ [Issue 1790](https://github.com/1337isnot1337/solved-conjectures/issues/1790) tracks the result.
