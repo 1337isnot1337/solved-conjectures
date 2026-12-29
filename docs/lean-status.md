@@ -637,6 +637,7 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 | Welton–Khudairi–Tuite terminal-set conjecture | Complete | [Scope](../results/welton-khudairi-tuite-terminal-set/FORMALIZATION.md) |
 | Gishboliner–Jin–Sudakov on the values of polynomial removal thresholds | Complete | [Scope](../results/polynomial-removal-thresholds-dense/FORMALIZATION.md) |
 | Distel and coauthors on treewidth-two blowups of minor-closed classes | Complete | [Scope](../results/apex-forest-blowups/FORMALIZATION.md) |
+| Fox–Wigderson on the order and the values of removal thresholds | Complete | [Scope](../results/fox-wigderson-removal-thresholds/FORMALIZATION.md) |
 
 The full verification receipts are collected in [Lean verification checkpoints, part 1](lean-checkpoints-1.md), [Lean verification checkpoints, part 2](lean-checkpoints-2.md).
 

@@ -12102,6 +12102,42 @@ modules=(
   Conjectures.MauldinMatrixSubrings.Retention
   Conjectures.MauldinMatrixSubrings.Selection
   Conjectures.MauldinMatrixSubrings
+  Conjectures.FoxWigdersonRemovalThresholds.CliqueEdges
+  Conjectures.FoxWigdersonRemovalThresholds.Cluster
+  Conjectures.FoxWigdersonRemovalThresholds.CopiesThrough
+  Conjectures.FoxWigdersonRemovalThresholds.CriticalGadget
+  Conjectures.FoxWigdersonRemovalThresholds.Defs
+  Conjectures.FoxWigdersonRemovalThresholds.Doubling
+  Conjectures.FoxWigdersonRemovalThresholds.Embed
+  Conjectures.FoxWigdersonRemovalThresholds.FiveCycle
+  Conjectures.FoxWigdersonRemovalThresholds.GoddardLyle
+  Conjectures.FoxWigdersonRemovalThresholds.HajnalGraph
+  Conjectures.FoxWigdersonRemovalThresholds.Halves
+  Conjectures.FoxWigdersonRemovalThresholds.LemmaFive
+  Conjectures.FoxWigdersonRemovalThresholds.LemmaFour
+  Conjectures.FoxWigdersonRemovalThresholds.LemmaSeven
+  Conjectures.FoxWigdersonRemovalThresholds.LemmaSix
+  Conjectures.FoxWigdersonRemovalThresholds.LowerBounds
+  Conjectures.FoxWigdersonRemovalThresholds.Luczak
+  Conjectures.FoxWigdersonRemovalThresholds.PropEight
+  Conjectures.FoxWigdersonRemovalThresholds.PropSix
+  Conjectures.FoxWigdersonRemovalThresholds.RandomGraph
+  Conjectures.FoxWigdersonRemovalThresholds.Rate
+  Conjectures.FoxWigdersonRemovalThresholds.Shatter
+  Conjectures.FoxWigdersonRemovalThresholds.SparseGadget
+  Conjectures.FoxWigdersonRemovalThresholds.Spectrum
+  Conjectures.FoxWigdersonRemovalThresholds.Supersaturation
+  Conjectures.FoxWigdersonRemovalThresholds.Template
+  Conjectures.FoxWigdersonRemovalThresholds.TheoremOne
+  Conjectures.FoxWigdersonRemovalThresholds.TheoremTwo
+  Conjectures.FoxWigdersonRemovalThresholds.Tools
+  Conjectures.FoxWigdersonRemovalThresholds.Tree
+  Conjectures.FoxWigdersonRemovalThresholds.UpperForest
+  Conjectures.FoxWigdersonRemovalThresholds.UpperForestBound
+  Conjectures.FoxWigdersonRemovalThresholds.UpperNear
+  Conjectures.FoxWigdersonRemovalThresholds.UpperTuran
+  Conjectures.FoxWigdersonRemovalThresholds.Vega
+  Conjectures.FoxWigdersonRemovalThresholds
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

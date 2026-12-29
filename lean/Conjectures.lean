@@ -2897,3 +2897,4 @@ import Conjectures.PolynomialRemovalThresholdsDense
 import Conjectures.QueffelecContinuedFractionNormal
 import Conjectures.ApexForestBlowups
 import Conjectures.MauldinMatrixSubrings
+import Conjectures.FoxWigdersonRemovalThresholds

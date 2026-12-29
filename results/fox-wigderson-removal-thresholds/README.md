@@ -18,7 +18,7 @@ The graph removal lemma says that a graph with few copies of $`H`$ can be made $
 
 [Review](REVIEW.md) · Tracking issues: [order](https://github.com/1337isnot1337/solved-conjectures/issues/3330), [values](https://github.com/1337isnot1337/solved-conjectures/issues/3345)
 
-**Lean status.** Not formalized.
+**Lean status:** full. Every numbered statement of both texts is [formalized in Lean](FORMALIZATION.md) without assumptions.
 
 ## How the proofs work
 
