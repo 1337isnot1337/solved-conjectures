@@ -2,6 +2,8 @@
 
 **Update, 29 December 2026.** [Ziyu Neroli’s preprint](https://doi.org/10.5281/zenodo.25158089) gives a forcing extension with a singular continuum where the conclusion fails, even for a symmetric sum-free set. Together with the positive case for regular continuum, this gives independence relative to consistency of ZFC. The 15 December update at [Erdős Problem a Day](https://www.erdosproblemaday.com/day/949-sum-free-reals-yes-under-ch-lean-proof-checked) reports a rebuild of `E949.independence949`. The comparison of the encoded sentence with the informal question was done by hand.
 
+The [26 December revision](https://zenodo.org/records/25646991/files/Q418-000-Two-Line.pdf#page=1) identifies the continuum in the negative model as $`\aleph_{\omega_1}`$ and credits ChatGPT 6.3 Astra with the mathematics and writing. The earlier rebuild report does not check this later release.
+
 [Erdős 949](https://www.erdosproblems.com/949) · [Issue 950](https://github.com/1337isnot1337/solved-conjectures/issues/950) · [Review and scope](GRID-REVIEW.md)
 
 **Partial theorem, 12 December 2026.** In a counterexample there would be a set of size continuum whose double, triple and every other member of any prescribed finite list of nonzero rational dilates all lie in the symmetric part of the forbidden set after separate fixed translations. This argument alone did not decide the question.

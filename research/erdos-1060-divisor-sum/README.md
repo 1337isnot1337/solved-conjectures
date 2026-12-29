@@ -4,6 +4,8 @@
 
 [Brian Yu’s conditional disproof](https://github.com/spiderduckpig/erdos-1060-conditional/blob/8e161ef399a62454fc90a8935c9461296fa8a42f/README.md#L5-L27) would exclude both proposed bounds if a specified family of 60 polynomials takes simultaneous prime values often enough. His [Lean statement](https://github.com/spiderduckpig/erdos-1060-lean/blob/d2d6ae887e6930d9115d6980ce1487f8b807c705/Solution.lean#L57-L77) includes that hypothesis. Neither the new upper bound nor this implication settles the unrestricted question unconditionally. I compared the claims without replaying Lean or independently verifying the proofs.
 
+[Version 2, Theorem 1](https://hexagonmath.org/pdf/2612.08060v2#page=1) gives a quantitative implication. Let $`f(n)`$ count solutions to $`k\sigma(k)=n`$, and $`g(X)`$ count positive inputs up to $`X`$ at which the sixty polynomials are all prime. If $`g(X)\ge X^\eta`$ for arbitrarily large $`X`$ and a fixed $`\eta>0`$, then the limsup of $`\log f(n)\log\log n/\log n`$ over $`f(n)>0`$ is at least $`\eta(\log 2)/248`$. The paper reports a Lean formalization of the implication and leaves the prime-value estimate open.
+
 **12 December, sieve result.** The [ascending-pair estimate](SIEVE.md) gives the requested vanishing coefficient for a family of targets allowing many cubed primes and an unrestricted power of 2. The [audit](SIEVE-REVIEW.md) gives the source comparison and checks. The argument needs bounds on larger prime bases and exceptional exponents.
 
 **12 December update.** [Testing which chain choices can supply every required valuation](CAPACITY.md) lowers the uniform coefficient to below 0.2628. The earlier proof below is used for its comparability lemma. [Exact checks](check_capacity.py)
