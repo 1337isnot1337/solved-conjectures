@@ -20,14 +20,28 @@ Claude and [Cinna Davis](https://itsdavis.com/) · 27 December 2026
 
 The inequality in Lemma 1 is the classical Minkowski–Radon inequality. The exact formula there is a short calculation, and we do not claim that it is new.
 
-## Prior-art search, 27 December 2026
+## Earlier announcements
+
+**29 December 2026.** Three public abstracts by Zixuan He match statements in the [27 December draft](https://github.com/1337isnot1337/solved-conjectures/blob/f126e22d0296700c80272d2427def2766f3652b4/research/centroid-alignment-of-convex-bodies/PROOF.md). The dates below are the creation times in DataCite. Each linked Zenodo version records removal on 18 December. This comparison uses the statements and proof outlines that survive in the metadata.
+
+| Draft | Earlier statement | Scope |
+| --- | --- | --- |
+| Theorem A, Question 19 | [5 December, 09:52 UTC](https://api.datacite.org/dois/10.5281/zenodo.24858623) · [removed version](https://zenodo.org/records/24858624) | The infimum for $`m`$ bodies in dimension $`n`$ equals $`(2/(n+1))^n`$ exactly when $`m\ge n`$. This includes the negative answer for two bodies in dimension at least three. The abstract leaves the exact values for $`2\le m\lt n`$ open. |
+| Theorem E, Remark 17 | [5 December, 09:52 UTC](https://api.datacite.org/dois/10.5281/zenodo.24858630) · [removed version](https://zenodo.org/records/24858631) | For a body $`A`$ centred at its centroid the core is $`\mathrm{conv}(nA\cup(A-A))/(n+1)`$. This equals $`nA/(n+1)`$ exactly when $`-A\subseteq(n-1)A`$. |
+| Theorem D, Question 22 | [10 December, 02:11 UTC](https://api.datacite.org/dois/10.5281/zenodo.25029550) · [removed version](https://zenodo.org/records/25029551) | The sharp guarantee for the integral of a product of $`m`$ nonnegative log-concave functions on $`\mathbb R^n`$, each with positive finite integral, is $`e^{-n(m-1)}`$. |
+
+The statements on arbitrary selectors (Question 20) and quantitative stability (Question 21) require separate review. The three abstracts above do not settle those questions. We checked the abstract text as well as the titles, including variants of the term *offcenter core*. This search supplies no general assurance of priority.
+
+## Earlier search, 27 December 2026
+
+The search log below predates the correction. In particular the DataCite search missed the three records above.
 
 | Place | Search | Outcome |
 | --- | --- | --- |
 | This repository | issues, pull requests, `main` and `research` by arXiv number and terms | nothing on these questions |
 | arXiv | the source, centroid alignment, maximum overlap, Steiner point and intersections, selectors, offcenter, newest first | only the source paper |
 | Semantic Scholar | papers citing the source | none |
-| Zenodo, DataCite | centroid, convex bodies, translates, alignment | no match. Some DataCite title searches returned an error |
+| Zenodo, DataCite | centroid, convex bodies, translates, alignment | incomplete on 27 December. Some DataCite title searches returned an error. See the 29 December correction above. |
 | GitHub issues, code and repositories | `2608.04516`, title and terms | no match |
 | Collections of computer-assisted results (Kiwi, Omega and others) | centroid, Steiner point, maximum overlap, common intersection, Minkowski–Radon, Feldman | no match on these questions |
 | Web search | statements of the questions and of the answers | only the source paper |
