@@ -6,7 +6,7 @@ New Lean modules prove [when the commensurators of two free pro-p groups of fini
 
 ## 29 December 2026 — Partial Lean proof on noncommuting sets in unitriangular groups
 
-New Lean modules answer [both questions of Anil Kumar and Prajapati on noncommuting sets in unitriangular groups](results/unitriangular-cliques/FORMALIZATION.md): the leading term in every fixed dimension, and the failure of a single polynomial. The sharper inequality on odd orders is derived from a written theorem on partial ovoids that has no Lean proof.
+New Lean modules answer [both questions of Anil Kumar and Prajapati on noncommuting sets in unitriangular groups](results/unitriangular-cliques/FORMALIZATION.md): the leading term in each fixed dimension at least five and the failure of a single polynomial for all sufficiently large prime powers. The sharper inequality on odd orders is derived from a written theorem on partial ovoids that has no Lean proof.
 
 ## 29 December 2026 — Partial Lean proof on wired minimal spanning forests
 
