@@ -1,5 +1,7 @@
 # Lean formalization of the area estimate
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed [the Lean proofs](https://github.com/1337isnot1337/solved-conjectures/pull/3878) with Claude Opus 5.6. OpenAI Codex and Cinna Davis wrote the [mathematical proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-continuum-lemniscate-area/PROOF.md).
+
 The Lean development proves Theorem 1, the estimate (1), Theorem 2 and Proposition 3 of the [written proof](PROOF.md). No published theorem is assumed. All names below are in the namespace `ErdosContinuumLemniscateArea`.
 
 [Lean source](../../lean/Conjectures/ErdosContinuumLemniscateArea.lean)

@@ -41,7 +41,7 @@ OpenAI Codex developed the argument and wrote the manuscript. Separate OpenAI Co
 - Full proof · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-continuum-lemniscate-area/PROOF.md>
 - Source comparison and checks · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-continuum-lemniscate-area/REVIEW.md>
 
-**Lean status:** full. The area estimate, the weak fourth-power bound for inverse derivatives and the estimates for zeros in a disk are [formalized in Lean](FORMALIZATION.md) without assumptions.
+**Lean status:** full. The [Lean proofs](FORMALIZATION.md) cover the area estimate, the sharp weak fourth-power bound for inverse derivatives and the estimates for zeros in a disk. They use no external theorem as a hypothesis.
 
 <details>
 <summary>Citation</summary>
