@@ -5996,6 +5996,10 @@ The Lean module [`AbelianMinimumCovers.lean`](../lean/Conjectures/AbelianMinimum
 
 The Lean module [`SubmaximalMinorsGin.lean`](../lean/Conjectures/SubmaximalMinorsGin.lean) proves the answer to Question 2, the explicit generic initial ideal and the strong Lefschetz property for submaximal minors. The list for all other sizes assumes Yu’s published results. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/submaximal-minors-gin/FORMALIZATION.md).
 
+## Distel and coauthors on blowups of graphs of bounded pathwidth
+
+The Lean module [`PathwidthFourBlowups.lean`](../lean/Conjectures/PathwidthFourBlowups.lean) proves the theorem for every proper minor-closed class and its three lemmas. The published separator and partition theorems that Lemma 2 cites are proved in the form that is needed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/pathwidth-four-blowups/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

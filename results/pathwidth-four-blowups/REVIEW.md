@@ -22,7 +22,7 @@ After these readings four passages were changed as the readers suggested. The pr
 
 A [program](https://github.com/1337isnot1337/solved-conjectures/blob/cc92032649519a3a69f030a6b1dfb5c5fb22ab7b/research/distel-bounded-pathwidth-blowups/check_sweep.py) ran the recursion of Lemma 3 on square grids with up to 1.44 million vertices. The function changed by at most one along every edge and the separators and balance were as stated. The proof does not depend on this run.
 
-These are internal mathematical reviews by AI systems. The proof has not been refereed or formalized.
+These are internal mathematical reviews by AI systems. The proof has not been refereed. A [Lean formalization](FORMALIZATION.md) was added after these reviews.
 
 ## Earlier work
 
