@@ -11551,6 +11551,50 @@ modules=(
   Conjectures.BksSkewNormality.Variance
   Conjectures.BksSkewNormality.Words
   Conjectures.BksSkewNormality
+  Conjectures.BukhZeroSumSphere.Asymptotic
+  Conjectures.BukhZeroSumSphere.Defs
+  Conjectures.BukhZeroSumSphere.Eigen
+  Conjectures.BukhZeroSumSphere.Fixed
+  Conjectures.BukhZeroSumSphere.Formulas
+  Conjectures.BukhZeroSumSphere.Frames
+  Conjectures.BukhZeroSumSphere.Gauss
+  Conjectures.BukhZeroSumSphere.Haar
+  Conjectures.BukhZeroSumSphere.Kernel
+  Conjectures.BukhZeroSumSphere.Moments
+  Conjectures.BukhZeroSumSphere.Normal
+  Conjectures.BukhZeroSumSphere.Operator
+  Conjectures.BukhZeroSumSphere.Quad
+  Conjectures.BukhZeroSumSphere.Scalars
+  Conjectures.BukhZeroSumSphere.Score
+  Conjectures.BukhZeroSumSphere.Spectral
+  Conjectures.BukhZeroSumSphere.Tail
+  Conjectures.BukhZeroSumSphere
+  Conjectures.PisotRajchmanNormality.Average
+  Conjectures.PisotRajchmanNormality.Basic
+  Conjectures.PisotRajchmanNormality.Bremont
+  Conjectures.PisotRajchmanNormality.Circle
+  Conjectures.PisotRajchmanNormality.Code
+  Conjectures.PisotRajchmanNormality.Converse
+  Conjectures.PisotRajchmanNormality.Criterion
+  Conjectures.PisotRajchmanNormality.Example
+  Conjectures.PisotRajchmanNormality.Forward
+  Conjectures.PisotRajchmanNormality.FullWords
+  Conjectures.PisotRajchmanNormality.Greedy
+  Conjectures.PisotRajchmanNormality.Hankel
+  Conjectures.PisotRajchmanNormality.Homogeneous
+  Conjectures.PisotRajchmanNormality.Localize
+  Conjectures.PisotRajchmanNormality.Mixing
+  Conjectures.PisotRajchmanNormality.Overshoot
+  Conjectures.PisotRajchmanNormality.Parry
+  Conjectures.PisotRajchmanNormality.Phase
+  Conjectures.PisotRajchmanNormality.Pisot
+  Conjectures.PisotRajchmanNormality.PisotTheorem
+  Conjectures.PisotRajchmanNormality.Powers
+  Conjectures.PisotRajchmanNormality.Reduction
+  Conjectures.PisotRajchmanNormality.SelfSim
+  Conjectures.PisotRajchmanNormality.Slab
+  Conjectures.PisotRajchmanNormality.Wiener
+  Conjectures.PisotRajchmanNormality
   Conjectures.ChenDiameterConjecture.Basic
   Conjectures.ChenDiameterConjecture.Branches
   Conjectures.ChenDiameterConjecture.Commute

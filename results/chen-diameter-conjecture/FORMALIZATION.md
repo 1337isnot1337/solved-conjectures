@@ -1,5 +1,7 @@
 # Lean formalization of the diameter bound for neighbor counts
 
+[Farzan Ahmed Hossain](https://github.com/1337isnot1337/solved-conjectures/pull/3817) contributed the Lean formalization with Claude Opus 5.6.
+
 Lean proves the theorem of the [written proof](PROOF.md) in full, with the stated constants. No published theorem is assumed. The regularity reduction and the bound at $`s=2`$ for $`a\le c`$, which the written proof cites, are proved in the development. For graphs with two degrees, a variance estimate proved here replaces the cited logarithmic theorem and gives the same final bounds.
 
 The main file is [ChenDiameterConjecture.lean](../../lean/Conjectures/ChenDiameterConjecture.lean). All names below are in the namespace `ChenDiameterConjecture`.

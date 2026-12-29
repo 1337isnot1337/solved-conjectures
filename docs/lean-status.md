@@ -612,6 +612,8 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 | Ramani’s truncated-plane question for generalized crowns | Complete | [Scope](../results/ramani-crown-blocks/FORMALIZATION.md) |
 | Huynh and coauthors on acyclic colouring and universal graphs for surfaces | Complete | [Scope](../results/acyclic-genus-universal/FORMALIZATION.md) |
 | Billey–Konvalinka–Swanson’s skew-tableau normality conjecture | Complete | [Scope](../results/bks-skew-normality/FORMALIZATION.md) |
+| Zero-sum triples on the sphere | Complete | [Scope](../results/bukh-zero-sum-sphere/FORMALIZATION.md) |
+| Algom’s question on Rajchman measures in Pisot bases | Complete | [Scope](../results/pisot-rajchman-normality/FORMALIZATION.md) |
 | Chen’s diameter bound for neighbor counts | Complete | [Scope](../results/chen-diameter-conjecture/FORMALIZATION.md) |
 
 The full verification receipts are collected in [Lean verification checkpoints, part 1](lean-checkpoints-1.md), [Lean verification checkpoints, part 2](lean-checkpoints-2.md).

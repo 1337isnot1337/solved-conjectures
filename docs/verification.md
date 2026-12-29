@@ -30,6 +30,17 @@
 | [Disjoint convex tilings](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/disjoint-convex-tilings/FORMALIZATION.md) | The regularity theorem rules out disjoint tilings in weakly compactly generated Banach spaces, including Hilbert spaces. | [#3805](https://github.com/1337isnot1337/solved-conjectures/pull/3805) | [Run 52432621531](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52432621531/job/162195888571) |
 | [Packing and covering constants](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hilbert-renorming-packing-constant/FORMALIZATION.md) | Partial. Lean proves the product theorem. The norm using 400 coordinates and the answer to Problem 7.4 assume Levenshtein’s packing bound. | [#3806](https://github.com/1337isnot1337/solved-conjectures/pull/3806) | [Run 52433590502](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52433590502/job/162199153510) |
 
+## Crown blocks, universal graphs, grids and skew tableaux
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) formalized these results with Claude Opus 5.6.
+
+| Result and proof scope | What Lean proves | Contribution | Lean check |
+| --- | --- | --- | --- |
+| [Crown blocks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ramani-crown-blocks/FORMALIZATION.md) | Lean proves the sharp ratio in the stated range, classifies the optimal pairs and gives the exceptional ratio 64/37 at order eight with h = 5. The linear Turán result is a lower bound. | [#3810](https://github.com/1337isnot1337/solved-conjectures/pull/3810) | [Run 52450439315](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52450439315/job/162255174072) |
+| [A universal graph for surfaces](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/acyclic-genus-universal/FORMALIZATION.md) | Lean constructs a countable induced universal graph with at most 21 colours above the finite optimum. For countable inputs, every finite induced subgraph must satisfy the genus bound. | [#3811](https://github.com/1337isnot1337/solved-conjectures/pull/3811) | [Run 52452342694](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52452342694/job/162261394427) |
+| [Tree-treewidth of triangulated grids](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tree-treewidth-3d-grids/FORMALIZATION.md) | Lean proves both grid bounds. A separate construction gives unbounded tree-treewidth at maximum degree seven. The bound for the published family still assumes its quoted properties. | [#3812](https://github.com/1337isnot1337/solved-conjectures/pull/3812) | [Run 52453012111](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52453012111/job/162263625514) |
+| [The major index on skew tableaux](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bks-skew-normality/FORMALIZATION.md) | The Gaussian criterion requires eventually positive standard deviation. With a fixed positive number of cells outside a longest row or column and the size tending to infinity, the limit is a standardized sum of independent uniform variables. | [#3813](https://github.com/1337isnot1337/solved-conjectures/pull/3813) | [Run 52453905068](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52453905068/job/162266499067) |
+
 ## Graph eigenvalue multiplicity
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) formalized these results with Claude Opus 5.6.
@@ -438,6 +449,8 @@ The [limiting argument](https://github.com/1337isnot1337/solved-conjectures/blob
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-zero-sum-sphere/PROOF.md) bounds a spherical averaging operator on even functions. The table gives rational checks for the first few modes and one inequality for the entire tail in each dimension. The [independent reading and two sample calculations](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-zero-sum-sphere/REVIEW.md) cover the strict thresholds. See the [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-zero-sum-sphere/PRIOR-ART.md) for which dimensions improve. The [asymptotic proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-zero-sum-sphere/frames.md) compares two latitude averages. See the [independent reading](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-zero-sum-sphere/frames-review.md) for the spectral and small-denominator estimates.
 
+The Lean module [`BukhZeroSumSphere.lean`](../lean/Conjectures/BukhZeroSumSphere.lean) proves the asymptotic bound with an absolute constant and nine strict bounds that each apply from a specified dimension onward. The question whether the density is one half stays open. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/bukh-zero-sum-sphere/FORMALIZATION.md).
+
 ## Squares of totally real quintics
 
 The [even-discriminant proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/quintic-squares/PROOF.md) uses a repeated factor modulo two and a pair of modifications of a unimodular lattice. The [independent reading and examples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/quintic-squares/REVIEW.md) cover the ramified and even-index cases. No computational certificate is needed. See [sources and limits](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/quintic-squares/PRIOR-ART.md) for the remaining odd-discriminant case of [Conjecture 21](https://arxiv.org/pdf/2612.22046v2#page=9).
@@ -666,7 +679,9 @@ The [scenery theorem and self-similar application](https://github.com/1337isnot1
 
 ## Algom’s question on Rajchman measures in Pisot bases
 
-The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pisot-rajchman-normality/PROOF.md) combines the [Pisot product criterion](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pisot-rajchman-normality/JOINT.md) with [conditional power averages](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pisot-rajchman-normality/POWERS.md). The [two converses](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pisot-rajchman-normality/CLASSIFICATION.md) distinguish failure for some affine image from failure for the original measure and construct examples for every non-Pisot base. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pisot-rajchman-normality/REVIEW.md) gives the versions and scope of the independent readings. The [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pisot-rajchman-normality/SOURCES.md) records earlier results and the limits of the priority search. There is no Lean verification.
+The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pisot-rajchman-normality/PROOF.md) combines the [Pisot product criterion](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pisot-rajchman-normality/JOINT.md) with [conditional power averages](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pisot-rajchman-normality/POWERS.md). The [two converses](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pisot-rajchman-normality/CLASSIFICATION.md) distinguish failure for some affine image from failure for the original measure and construct examples for every non-Pisot base. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pisot-rajchman-normality/REVIEW.md) gives the versions and scope of the independent readings. The [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pisot-rajchman-normality/SOURCES.md) records earlier results and the limits of the priority search.
+
+The Lean module [`PisotRajchmanNormality.lean`](../lean/Conjectures/PisotRajchmanNormality.lean) proves the joint normality criterion for finite lists of distinct Pisot bases and characterizes the universal bases. For each fixed family of changes of variables, the exceptional set has measure zero. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/pisot-rajchman-normality/FORMALIZATION.md).
 
 ## Algom’s problem on the rate of equidistribution for self-similar measures
 
@@ -1614,6 +1629,8 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 ## Ramani’s truncated-plane question for generalized crowns
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ramani-crown-blocks/PROOF.md) counts uncovered pairs and incidences with points of full degree. It recovers the deleted pencil at equality and checks the ten-line construction at order eight in both directions. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ramani-crown-blocks/REVIEW.md) gives the source, proof digest, independent readings and limits of the result. There is no computational dependency.
+
+The Lean module [`RamaniCrownBlocks.lean`](../lean/Conjectures/RamaniCrownBlocks.lean) proves the lower bound, the exact ratio in the stated range, the classification of the optimal pairs, the exception of order eight and the bound for the linear Turán number. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/ramani-crown-blocks/FORMALIZATION.md).
 
 ## Liu–Song–Yuan on triple expansions of edge-critical trees
 
@@ -3990,6 +4007,8 @@ The same command checks ranks 22–24 of the [length-372 witness](../results/mcn
 
 Run `python3 results/chen-diameter-conjecture/check.py` from the repository root. It checks the ball comparison on every directed edge in 14 examples and the variance identities in the regular examples at scales at least three. The [proof](../results/chen-diameter-conjecture/PROOF.md) is analytic. See the [source and scope audit](../results/chen-diameter-conjecture/REVIEW.md) for the empty-layer convention and the limits of the tests.
 
+The Lean module [`ChenDiameterConjecture.lean`](../lean/Conjectures/ChenDiameterConjecture.lean) proves the linear bound for $`s\ge2`$, $`2\le c\le k`$ and $`a\le c`$. It proves the logarithmic bound when both $`s`$ and $`c`$ are at least three. Odd cycles show why an unrestricted label on an empty layer cannot give the linear bound. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/chen-diameter-conjecture/FORMALIZATION.md).
+
 ## Xu–Zhou’s diameter–Laplacian conjecture
 
 The [original bound receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/xu-zhou-laplacian-diameter/verification/receipt.json) and [combined sharpness receipt](https://github.com/1337isnot1337/solved-conjectures/blob/7ab4f7d87840/results/xu-zhou-laplacian-diameter/verification/sharpness/receipt.json) record strict compilation, the all-owned axiom audit, and stock-kernel replay for the full literal Laplacian and diameter argument and the family attaining the bound for every `c ≥ 0`. [Statement scope](../results/xu-zhou-laplacian-diameter/FORMALIZATION.md).
@@ -5963,14 +5982,6 @@ The Lean module [`AbelianMinimumCovers.lean`](../lean/Conjectures/AbelianMinimum
 ## Yu’s question on generic initial ideals of submaximal minors
 
 The Lean module [`SubmaximalMinorsGin.lean`](../lean/Conjectures/SubmaximalMinorsGin.lean) proves the answer to Question 2, the explicit generic initial ideal and the strong Lefschetz property for submaximal minors. The list for all other sizes assumes Yu’s published results. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/submaximal-minors-gin/FORMALIZATION.md).
-
-## Ramani’s truncated-plane question for generalized crowns
-
-The Lean module [`RamaniCrownBlocks.lean`](../lean/Conjectures/RamaniCrownBlocks.lean) proves the lower bound, the exact ratio in the stated range, the classification of the optimal pairs, the exception of order eight and the bound for the linear Turán number. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/ramani-crown-blocks/FORMALIZATION.md).
-
-## Chen’s diameter bound for neighbor counts
-
-The Lean module [`ChenDiameterConjecture.lean`](../lean/Conjectures/ChenDiameterConjecture.lean) proves the linear bound, the logarithmic bound at scales at least three and the observation on empty distance layers, with explicit constants. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/chen-diameter-conjecture/FORMALIZATION.md).
 
 ## The separable derangement limit
 
