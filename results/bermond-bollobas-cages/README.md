@@ -21,7 +21,7 @@ There is also a quantitative result. When $`h`$ is a sufficiently large multiple
 
 ## Lean verification
 
-The [progression theorem](../../lean/Conjectures/CageMassResult.lean) verifies the exponential bound for every fixed degree at least three when h is a sufficiently large multiple of 257. It applies to minimum degree and girth at least 2h, and to maximum degree and diameter at most h in bipartite graphs. The [consequence for BB2](../../lean/Conjectures/CageMassEnd.lean) rules out any proposed additive constant at arbitrarily large even girths.
+The [progression theorem](../../lean/Conjectures/CageMassResult.lean) verifies the exponential bound for every fixed degree at least three when h is a sufficiently large multiple of 257. It applies to minimum degree and girth at least 2h, and to maximum degree and diameter at most h in bipartite graphs. The [consequence for BB2](../../lean/Conjectures/CageMassEnd.lean) shows that for every fixed additive constant there are arbitrarily large girths $`2h`$, with $`257\mid h`$, for which the excess exceeds that constant.
 
 The Lean proof tests the [spectral mass](../../lean/Conjectures/CageMassCount.lean) near the 256 selected path roots. A [finite polynomial estimate](../../lean/Conjectures/CageLogResult.lean) bounds the logarithm in place of the integral in the written proof. [Paired multiplicities](../../lean/Conjectures/CagePrimeResult.lean) control the exact roots. The bounds for arbitrary girths and diameters, including BB3, still rely on the written proof.
 

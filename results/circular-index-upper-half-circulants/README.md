@@ -1,6 +1,6 @@
 # Circulants with circular chromatic index in the upper half
 
-**Related work.** [O’Neill, Kirkby and Astra](https://charlesponeill.com/maths-releases/circular-index-denominators/circular-index-denominators.pdf#page=1) give an interval of circular indices for 9-regular graphs and treat upper-half denominators. The construction here gives highly connected $`4g`$-regular examples.
+**Related work.** [O’Neill, Kirkby and Astra, Theorem 1](https://charlesponeill.com/maths-releases/circular-index-denominators/circular-index-denominators.pdf#page=2), answer [Mazák and Zrubák’s Problem 7](https://arxiv.org/pdf/2603.08822) for every reduced denominator greater than two, even for connected regular simple graphs of degree six or nine. Their multigraph example also follows from Gao and Zhu. The construction here gives highly connected $`4g`$-regular examples.
 
 **Lean status:** complete. The two proofs give the regularity, vertex connectivity and exact circular chromatic indices for every member of the 4g-regular family and for the degree-18 graph on 25 vertices. Further search exclusions are separate. [Prove2Me](https://prove2.me/submissions/f51dc838-8043-4a83-99ed-db130e22f37f) · [Second proof](https://prove2.me/submissions/909252e4-5638-4384-b3f3-4cb15c5d6687).
 

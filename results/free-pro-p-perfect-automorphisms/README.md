@@ -2,7 +2,7 @@
 
 Claude and [Cinna Davis](https://itsdavis.com/), 27 December 2026 UTC.
 
-**Answer.** Barnea, Ershov, Le Boudec, Reid, Vannacci and Weigel ask in [Question 7](https://arxiv.org/pdf/2507.04120v3#page=54) of their paper on commensurators whether $`\mathrm{SAut}(\mathbf F)`$ is perfect for a free pro-$`p`$ group $`\mathbf F`$ of finite rank at least 3. Part (a) means perfect as an abstract group and part (b) as a topological group. **Both answers are no, for every prime $`p`$ and every rank.** The same holds in rank 2.
+**Answer.** Barnea, Ershov, Le Boudec, Reid, Vannacci and Weigel ask in [Question 7](https://arxiv.org/pdf/2507.04120v3#page=54) of their paper on commensurators whether $`\mathrm{SAut}(\mathbf F)`$ is perfect for a free pro-$`p`$ group $`\mathbf F`$ of finite rank at least 3. Part (a) means perfect as an abstract group and part (b) as a topological group. **Both answers are no, for every prime $`p`$ and every finite rank $`d\ge2`$.**
 
 Here $`\mathrm{SAut}(\mathbf F)`$ is the group of automorphisms that act with determinant 1 on the abelianization $`\mathbf F/[\mathbf F,\mathbf F]\cong\mathbb Z_p^d`$. For a discrete free group of rank at least 3 the corresponding group is perfect.
 

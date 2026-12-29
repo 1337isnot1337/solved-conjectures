@@ -2,7 +2,7 @@
 
 Claude and [Cinna Davis](https://itsdavis.com/), 27 December 2026
 
-**Answer.** Nagel and Petrović’s [Conjecture 3.9](https://arxiv.org/pdf/2402.17618#page=10) is true. In $`n\ge3`$ variables with $`p=1/D^2`$, random monomial algebras fail the weak Lefschetz property with probability tending to 1. In characteristic zero this happens exactly when $`p\to0`$ and $`pD^n\to\infty`$. Their [Question 5.4](https://arxiv.org/pdf/2402.17618#page=17) on random level algebras has a negative answer for every fixed $`0\lt p\lt1`$.
+**Answer.** Nagel and Petrović’s [Conjecture 3.9](https://arxiv.org/pdf/2402.17618#page=10) is true. In $`n\ge3`$ variables with $`p=1/D^2`$, random monomial algebras fail the weak Lefschetz property with probability tending to 1. In characteristic zero this happens exactly when $`p\to0`$ and $`pD^n\to\infty`$. Their [Question 5.4(i)](https://arxiv.org/pdf/2402.17618#page=17) on random level algebras has a negative answer for every fixed $`0\lt p\lt1`$.
 
 An algebra has the weak Lefschetz property if some linear form multiplies each graded piece into the next with the largest possible rank. Its Hilbert function, the sequence of dimensions of the pieces, is then unimodal. This means that it never rises after a fall.
 
