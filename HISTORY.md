@@ -8,6 +8,10 @@ Prove2Me verified [eleven more goals](https://github.com/1337isnot1337/solved-co
 
 The [formalization guide](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/formalization.md) now counts both sides of the delay-period classification, fixed-index oscillation for the Xi coefficients and the lower general position product gap. It also records partial proofs for convex subsets, ordinal graphs and disjoint-type guessing. All six entries keep their earlier-work credits and remain unranked.
 
+## 29 December 2026 — Lean proof on the values of polynomial removal thresholds
+
+New Lean modules prove that [the polynomial removal thresholds of 3-chromatic graphs are dense in the interval from 0 to 1/3](results/polynomial-removal-thresholds-dense/FORMALIZATION.md), and the lower bound by the circular chromatic number. This answers questions of Gishboliner, Jin and Sudakov.
+
 ## 29 December 2026 — Eleven mission proofs
 
 [Jayden](https://github.com/Jaaaayden) contributed [eleven Lean proofs](https://github.com/1337isnot1337/solved-conjectures/pull/3845) written by Claude Opus 5.6. Three complete ranked results together with earlier proofs. These cover the factorial sequence counterexample, the two boundary conventions for cylindric order polynomials and the growth of block counts in signed sumsets. The fan-gain obstruction now has a partial verification and remains unranked. The other seven proofs extend existing checks.

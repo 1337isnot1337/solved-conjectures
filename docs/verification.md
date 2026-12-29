@@ -6119,6 +6119,12 @@ The Lean module [`WeltonKhudairiTuiteTerminalSet.lean`](../lean/Conjectures/Welt
 
 The Lean module [`FreeGroupsSuitableSets.lean`](../lean/Conjectures/FreeGroupsSuitableSets.lean) constructs scattered and linearly ordered counterexamples and proves existence for Corson and Eberlein compact spaces. For compact spaces of cardinality less than $`\mathfrak c`$ it proves the positive answer under the continuum hypothesis, and the negative answer from the principle (P) and $`\aleph_1\lt\mathfrak c`$. The forcing argument for the consistency of (P) is not formalized. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/free-groups-suitable-sets/FORMALIZATION.md).
 
+## Gishboliner–Jin–Sudakov on the values of polynomial removal thresholds
+
+The Lean module [`PolynomialRemovalThresholdsDense.lean`](../lean/Conjectures/PolynomialRemovalThresholdsDense.lean) proves the lower bound, the local-to-global theorem and the density of the threshold values. It also proves the homomorphism threshold bound for nonempty finite graphs and the product result for circular colourings. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/polynomial-removal-thresholds-dense/FORMALIZATION.md).
+
+Farzan Ahmed Hossain and Claude Opus 5.6 contributed [#3863](https://github.com/1337isnot1337/solved-conjectures/pull/3863). [Run 52562164736](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52562164736/job/162632181421) checked the 16 modules and audited 21 declarations.
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

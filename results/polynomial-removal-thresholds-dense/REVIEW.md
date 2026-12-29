@@ -1,6 +1,6 @@
 # Review of the proof
 
-27 December 2026. This record covers [PROOF.md](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polynomial-removal-thresholds-dense/PROOF.md). All checks were internal to the project and done by reading. There is no external referee report and no Lean verification.
+27 December 2026. This record covers [PROOF.md](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polynomial-removal-thresholds-dense/PROOF.md). All checks were internal to the project and done by reading. There is no external referee report. A [Lean formalization](FORMALIZATION.md) was added later.
 
 ## Who checked what
 

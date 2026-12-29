@@ -16,7 +16,7 @@ The *polynomial removal threshold* $`\delta_{\mathrm{poly}}(H)`$ is the smallest
 
 [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polynomial-removal-thresholds-dense/PROOF.md) · [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polynomial-removal-thresholds-dense/REVIEW.md) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3622)
 
-**Lean status.** Not formalized.
+**Lean status:** full. The [Lean proof](FORMALIZATION.md) establishes the lower bound and the density theorem. It includes proofs of the homomorphism threshold bound and the product theorem used in the argument.
 
 ## How the proof works
 
