@@ -18,7 +18,7 @@ The result does **not** refute the Dahlberg--She--van Willigenburg conjecture th
 [e_2^8e_3^5]X_T=-6304.
 ```
 
-[Foster Tom, Theorem 1.5](https://arxiv.org/pdf/2409.12934v2#page=2) gives a sharp lower bound here. If deleting a cut vertex leaves four components of size at least two, some connected partition type is missing. In a tree with all types, every degree-four vertex must therefore have a leaf neighbor. The unique degree-four vertex of the 31-vertex tree has exactly one. This attains the bound and answers the first part of Li’s Problem 4.6. A tree of maximum degree four with all types can have no degree-four vertex next to two or more leaves.
+[Foster Tom, Theorem 1.5](https://arxiv.org/pdf/2409.12934v2#page=2) gives a sharp lower bound here. If deleting a cut vertex leaves four components of size at least two, some connected partition type is missing. In a tree with all types, every degree-four vertex must therefore have a leaf neighbor. The unique degree-four vertex of the 31-vertex tree has exactly one. This attains the bound and answers the first part of Li’s Problem 4.6. This example realizes every partition type even though no degree-four vertex has two leaf neighbors.
 
 ## The explicit tree
 

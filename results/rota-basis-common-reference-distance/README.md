@@ -4,6 +4,8 @@
 
 **Rank five.** [Ali Uyar’s 12 December paper, version 2](https://zenodo.org/records/25128724/files/rota-basis-conjecture-rank-5.pdf#page=1) reports a Lean proof for five bases of an arbitrary rank-five matroid. The criterion here varies the rank and places extra restrictions on the inputs.
 
+**Few exceptional rows.** [Scott Schubr’s block reduction](https://zenodo.org/records/25646370/files/rotas_basis_conjecture_with_two_exceptional_bases_ed7.pdf#page=1) permits two arbitrary exceptional bases, three when $`n\ne5`$, and four when $`4\mid n`$, with all other bases copies of a common basis. Combining it with Uyar’s rank-five theorem removes the exception for three rows. Here the sum of exchange distances is bounded by $`n`$, so more rows can differ by small amounts.
+
 **Lean status:** none. Direct written audit only; no independent review or priority claim.
 
 For any rank-n matroid, n input bases at total exchange distance at most n from a common reference basis have a full transversal decomposition. The sole relevant Latin-square obstruction is repaired by contracting to rank two and swapping two entries in one row. A separate local-lemma theorem allows superlinear total defects when fundamental-circuit dependencies are sparse. A separate online theorem lets the last basis be chosen from any rank-preserving extension after the earlier rows are arranged, under sparse dependency and shift hypotheses. The unrestricted conjecture remains open.
