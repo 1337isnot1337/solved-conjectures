@@ -1,5 +1,7 @@
 # Erdős Problem 354: phase-swapping above the golden ratio
 
+**Quantifiers.** [Adam Henriksson’s 13 December draft](https://zenodo.org/records/25141425/files/Prescribed-parities-below-two.pdf#page=1) treats a universal reading of problem 354. It claims prescribed parities at bases arbitrarily close to two from below, including an all-even sequence. The author calls for further verification. This note concerns two rays under additional hypotheses. An exceptional coefficient and an almost-everywhere conclusion can coexist.
+
 This addendum to [the sub-golden-ratio criterion](SPECTRAL-CRITERION.md) gives a positive-measure coefficient phase range at some greater bases, including almost every second coefficient at the endpoint of that criterion. It is a metric theorem on a stated region, not the original variable-base conjecture. It uses [Fan's three-set theorem](https://arxiv.org/html/2607.14071v6#S2); the new step is swapping the assignments of the two rays following an isolated deletion. The previously known examples for the existential and universal readings are discussed in the companion note.
 
 **Theorem.** Let `1<γ<2`, fix `α>0`, and let the normalized phase `r=β/α` satisfy

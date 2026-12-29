@@ -1,5 +1,7 @@
 # Poset balance: exact boundary mixtures have a rank-one constraint
 
+**Earlier factorization.** [Kevin Fathi, Theorem 33.6](https://zenodo.org/records/23002022/files/Balanced_Pairs_in_Eight_Thin_Posets%20%281%29.pdf#page=109) already factors exterior multiplicities as a rank-one matrix indexed by left and right profiles. Corollary 33.8 uses that restriction in a test for feasible laws. Here the indices are two boundary ideals. The rank-one property concerns the weights after dividing by the number of bridge orders. We claim no priority for the factorization principle.
+
 **Scope.** A strengthened local sufficient certificate for the 1/3–2/3 conjecture, not a new numerical balance bound or a full proof. It is an exact finite reduction for each fixed reference window. Written self-audit only; no independent review, formalization, or priority claim.
 
 Use the two cuts and their buffer from the [locality theorem](https://github.com/1337isnot1337/solved-conjectures/blob/f8e88c384737d9c1daaedf8121ea2d66b6fcc168/research/one-third-two-thirds-bounded-range-window.md). Suppose the cut distance is at least twice the maximum incomparability degree. Every candidate ideal I at the left cut is contained in every candidate ideal J at the right cut, through the deterministic reference core between the two buffers. Write E(I,J) for the number of linear extensions of the induced bridge J minus I. All these counts are positive and determined by the window.

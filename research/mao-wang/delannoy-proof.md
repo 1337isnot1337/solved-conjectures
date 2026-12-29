@@ -2,6 +2,8 @@
 
 **Earlier resolution.** [Akihiro Koide’s Theorem 1.1](https://doi.org/10.6084/m9.figshare.34293825.v1) of 9 October 2026 proves the Delannoy clause and gives simplicity and a sharp interval for the zeros. This 20 November draft gives a later argument and makes no claim to the first proof. It does not prove the Eulerian clause.
 
+[The Omega Institute’s 10 October Lean contribution](https://github.com/the-omega-institute/trureturing/pull/15117) covers the source correspondence and an upper-circle result. The submitter records it as partial. Koide’s written theorem addresses the full Delannoy clause.
+
 Issue: [#83](https://github.com/1337isnot1337/solved-conjectures/issues/83).
 Date: 2026-11-20.
 

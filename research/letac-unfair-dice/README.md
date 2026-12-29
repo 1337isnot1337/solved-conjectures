@@ -1,5 +1,7 @@
 # Letac’s dice conjecture with at most two representations per sum
 
+**Another sufficient condition.** [Yi Yu, 3 December](https://zenodo.org/records/24767613/files/ext_greensopenproblems_28_green_28_sc_ext2.pdf#page=1) treats at most five atoms of submaximal mass across both variables, as well as a split of one and five. This counts masses below each maximum. Our condition counts representations of each possible sum.
+
 [Green, Problem 28](https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.28) · [Issue #1491](https://github.com/1337isnot1337/solved-conjectures/issues/1491) · 12 December 2026
 
 **Theorem.** Let X and Y be independent random variables with finite supports S and T in the integers. Suppose X + Y is uniform on its support and every integer has at most two representations as $`i+j`$ with $`(i,j)\in S\times T`$. Then X and Y are both uniform on their supports. In fact every attainable sum has exactly one representation.

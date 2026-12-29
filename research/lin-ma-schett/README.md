@@ -1,5 +1,7 @@
 # Lin–Ma conjecture
 
+**Finite comparison.** [The Omega Institute’s 1 December calculation](https://github.com/the-omega-institute/trureturing/issues/36948#issuecomment-7297038776) reports real roots for all 301 nonzero reduced slices of binary multisets with two positive multiplicities totalling at most twelve. The negative verdict in the registration concerns the proposed search for a counterexample in that finite range. The general conjecture remains outside the calculation.
+
 Status: unresolved. This checkpoint gives an exact insertion operator, a proof for singleton insertion, and an obstruction to one stronger approach. It does not prove the full conjecture.
 
 Tracking issue: [#102](https://github.com/1337isnot1337/solved-conjectures/issues/102).

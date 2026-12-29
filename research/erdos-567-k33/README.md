@@ -1,5 +1,7 @@
 # Binary shift sets and Ramsey size linearity
 
+**Different restrictions.** [Yi Yu’s preprint](https://zenodo.org/records/24701922/files/ext_erdosproblems_567_ii_sc_ext2.pdf#page=1) proves linearity for target graphs with a partition and a mixed bound on earlier neighbours in an ordering. Here the restriction is on the binary shift construction of the red graph. Both results concern [Erdős 567(ii)](https://www.erdosproblems.com/567).
+
 [Issue 1574](https://github.com/1337isnot1337/solved-conjectures/issues/1574)
 tracks [Erdős 567(ii)](https://www.erdosproblems.com/567). Does a
 constant $`C`$ satisfy $`R(K_{3,3},G)\le C e(G)`$ for every nonempty

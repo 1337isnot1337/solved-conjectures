@@ -1,5 +1,7 @@
 # Poset balance: the one-sided compactness obstruction
 
+[Fathi’s Theorem 38.9](https://zenodo.org/records/23002022/files/Balanced_Pairs_in_Eight_Thin_Posets%20%281%29.pdf#page=168) gives a uniform estimate when one exterior is deleted, including common reweightings of the other side. We use a reset coupling and pass to an infinite limit.
+
 **Scope.** A reduction of arbitrarily large bounded-incomparability-degree counterexamples to a one-sided infinite limit. This does not settle the 1/3–2/3 conjecture in any new thinness class. Written self-audit only; no independent review, formal verification, or priority claim.
 
 The two-sided infinite Fibonacci poset is the classical interior obstruction: its central comparisons can all have balance below one-third, although its finite restrictions have good boundary comparisons. See [Aires–Chan–Pak–Panova, arXiv:2609.30888v2, §§1.3 and 4](https://arxiv.org/abs/2609.30888v2), which credits Brightwell and Brightwell–Felsner–Trotter. This note keeps the left endpoint in the limit. It does not claim that all one-sided limits are strictly balanced.

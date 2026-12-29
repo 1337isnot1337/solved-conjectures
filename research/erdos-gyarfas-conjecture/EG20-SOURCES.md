@@ -4,6 +4,8 @@ Research screen dated 12 December 2026 UTC for [issue 296](https://github.com/13
 See the [mathematical audit](EXTERNAL-CLAIMS-EG20.md) for the conclusions and checks.
 This is a bounded search. The records of inaccessible texts and incomplete searches below limit any inference from a missing result.
 
+[J. J. Gebendorfer’s May paper](https://zenodo.org/records/20464721/files/dyadic%20extremal%204.pdf#page=1) concerns two families among fourteen cubic bipartite vertex-transitive graphs of girth six with at most 1280 vertices and shortest power-of-two cycle of length 32. This is separate from the [earlier general claim marked falsified by its author](https://zenodo.org/records/18249575).
+
 ## Target and baseline
 
 * The target is a **simple** cycle of length $`2^k`$ for some integer $`k\ge2`$ in **every** nonempty finite simple graph of minimum degree at least three, with no bound on order or maximum degree. See [Erdős, Some of my Favourite Problems in Number Theory, Combinatorics, and Geometry, p. 174](https://revistas.usp.br/resenhasimeusp/article/download/74798/78366/0), [the later problem list](https://doi.org/10.1016/S0012-365X(96)00173-2), [Erdős Problems 64](https://www.erdosproblems.com/64), the [bibliography](https://www.erdosproblems.com/bibliography) and [Gyárfás's home page](https://www.renyi.hu/~gyarfas/). Index aliases include Er93, Er94b, Er95, Er96, Er97b and Er97c.

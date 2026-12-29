@@ -1,5 +1,7 @@
 # Erdős Problem 354: when two sub-golden-ratio rays are strongly complete
 
+**Quantifiers.** [Adam Henriksson’s 13 December draft](https://zenodo.org/records/25141425/files/Prescribed-parities-below-two.pdf#page=1) treats a universal reading of problem 354. It claims prescribed parities at bases arbitrarily close to two from below, including an all-even sequence. The author calls for further verification. This note concerns two rays under additional hypotheses. An exceptional coefficient and an almost-everywhere conclusion can coexist.
+
 **Status.** A research advance for variable base, not the prior resolution of either yes/no reading. We prove a spectral classification below the golden ratio and a full-measure result for every fixed first coefficient. The classification applies more generally to the union of any two essentially disjoint increasing integer sequences with successive ratios bounded strictly below the golden ratio.
 
 ## 1. Original question and known results

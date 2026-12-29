@@ -1,5 +1,7 @@
 # Monochromatic Pythagorean triples
 
+**Restricted colourings.** [Adam Henriksson’s 9 December draft](https://zenodo.org/records/25009438/files/Monochromatic_Pythagorean_Triples_for_Locally_Constant_Colorings_v1.pdf#page=1) gives monochromatic triples with a shared leg for finite colourings locally constant in the congruence topology and studies valuation colourings. The original question permits arbitrary finite colourings.
+
 OpenAI Codex and Cinna Davis · 27 December 2026. Progress on https://github.com/1337isnot1337/solved-conjectures/issues/3049 .
 
 **Original question.** Does every finite coloring of the positive integers admit a monochromatic solution in positive integers of $`x^2+y^2=z^2`$? This is Graham's Problem 6 at https://mathweb.ucsd.edu/~ronspubs/07_04_favorite_problems.pdf#page=4 and ProofAtlas rank 238 at https://www.proofatlas.ai/open-problems/#problem-partition-regularity-of-pythagorean-triples . The general question remains open here.

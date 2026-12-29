@@ -1,5 +1,7 @@
 # Which gaps occur at a primorial?
 
+**Earlier transfers between levels.** [Yi Yu’s 2 December paper](https://zenodo.org/records/24738882/files/ext_erdosproblems_854_i_sc.pdf#page=1) transfers every positive even length through the old maximum $`M_k`$ to a later primorial. The [3 December pattern theorem](https://zenodo.org/records/24767092/files/ext_erdosproblems_854_i_sc_ext1.pdf#page=1) includes a lag of $`\lceil M_k^{13/16}\rceil`$ for pairs and also treats larger admissible patterns. Both statements allow extra primes. The density-one result below compares lengths and the maximum at the same index.
+
 [Research issue #1351](https://github.com/1337isnot1337/solved-conjectures/issues/1351) · [Erdős problem 854](https://www.erdosproblems.com/854) · [Source and status check](sources.md)
 
 **Partial results, December 12, 2026.** The question comparing the number of lengths with the true maximum at every sufficiently large primorial is open in this work. The arguments have a [self-audit](audit.md) and [finite checks](check.py). They have no independent review or Lean verification.
