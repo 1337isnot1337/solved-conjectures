@@ -11985,6 +11985,53 @@ modules=(
   Conjectures.Erdos450DivisorWindows.Upper
   Conjectures.Erdos450DivisorWindows.UpperCases
   Conjectures.Erdos450DivisorWindows
+  Conjectures.JustInfiniteCommensuratorTypes.Basic
+  Conjectures.JustInfiniteCommensuratorTypes.Factors
+  Conjectures.JustInfiniteCommensuratorTypes.LemmaFour
+  Conjectures.JustInfiniteCommensuratorTypes.LemmaOne
+  Conjectures.JustInfiniteCommensuratorTypes.Linear
+  Conjectures.JustInfiniteCommensuratorTypes.TheoremOne
+  Conjectures.JustInfiniteCommensuratorTypes.TheoremTwo
+  Conjectures.JustInfiniteCommensuratorTypes.Tower
+  Conjectures.JustInfiniteCommensuratorTypes.TowerOne
+  Conjectures.JustInfiniteCommensuratorTypes.TowerTwo
+  Conjectures.JustInfiniteCommensuratorTypes.Wreath
+  Conjectures.JustInfiniteCommensuratorTypes
+  Conjectures.ErdosBalogDistinctCircumradii.Basic
+  Conjectures.ErdosBalogDistinctCircumradii.Centered
+  Conjectures.ErdosBalogDistinctCircumradii.CircleCase
+  Conjectures.ErdosBalogDistinctCircumradii.Classes
+  Conjectures.ErdosBalogDistinctCircumradii.Consecutive
+  Conjectures.ErdosBalogDistinctCircumradii.EllipseGrowth
+  Conjectures.ErdosBalogDistinctCircumradii.Growth
+  Conjectures.ErdosBalogDistinctCircumradii.Inverse
+  Conjectures.ErdosBalogDistinctCircumradii.LineCase
+  Conjectures.ErdosBalogDistinctCircumradii.Minimum
+  Conjectures.ErdosBalogDistinctCircumradii.Polygon
+  Conjectures.ErdosBalogDistinctCircumradii.PoorPairs
+  Conjectures.ErdosBalogDistinctCircumradii.ProductGrowth
+  Conjectures.ErdosBalogDistinctCircumradii.RichCurve
+  Conjectures.ErdosBalogDistinctCircumradii.RichLines
+  Conjectures.ErdosBalogDistinctCircumradii.Segments
+  Conjectures.ErdosBalogDistinctCircumradii.Threshold
+  Conjectures.ErdosBalogDistinctCircumradii
+  Conjectures.WeltonKhudairiTuiteTerminalSet.Basic
+  Conjectures.WeltonKhudairiTuiteTerminalSet.Graph
+  Conjectures.WeltonKhudairiTuiteTerminalSet.Metrics
+  Conjectures.WeltonKhudairiTuiteTerminalSet.Ramsey
+  Conjectures.WeltonKhudairiTuiteTerminalSet.Transfer
+  Conjectures.WeltonKhudairiTuiteTerminalSet
+  Conjectures.FreeGroupsSuitableSets.Basic
+  Conjectures.FreeGroupsSuitableSets.Cohen
+  Conjectures.FreeGroupsSuitableSets.Corson
+  Conjectures.FreeGroupsSuitableSets.Duplicate
+  Conjectures.FreeGroupsSuitableSets.Hausdorff
+  Conjectures.FreeGroupsSuitableSets.Lexicographic
+  Conjectures.FreeGroupsSuitableSets.Models
+  Conjectures.FreeGroupsSuitableSets.Pieces
+  Conjectures.FreeGroupsSuitableSets.Scattered
+  Conjectures.FreeGroupsSuitableSets.Thin
+  Conjectures.FreeGroupsSuitableSets
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

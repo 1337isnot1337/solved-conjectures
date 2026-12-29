@@ -52,7 +52,7 @@ q^{\underline h}\,m^h\le |rB-sB|\,r!\,s!.
 
 ## Not covered
 
-* Part 1, the divergence theorem in [divergence.md](divergence.md), is not formalized. Its argument uses weak limits and a zero count for entire functions.
+* Part 1, the divergence theorem in [divergence.md](divergence.md), is outside the construction module. Its argument uses weak limits and a zero count for entire functions. An [external Lean proof](README.md#external-lean-proof-of-the-mission-goal) of part 1, outside this development, is recorded separately. Its statement does not include the location bound for order two.
 * The order-two location bound $`A_n\subseteq[1,(2+o(1))n^2]`$ is not formalized. The Lean sets are positive integers with no bound on their size.
 
 The written result is still recorded as having no independent mathematical review. This formalization checks part 2 by machine. It does not review part 1.

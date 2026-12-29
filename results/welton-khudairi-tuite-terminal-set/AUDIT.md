@@ -26,7 +26,7 @@ Two of the readers compared the exact publication texts with those originals. Th
 
 The additional corollary, blob `08b7dd7d0cd0ed77f2336d558def9ff13b010e4d`, was checked separately by two of the readers. In particular, two neighbour allocations are saved for each distance-two pair, the selected cells work simultaneously for all but at most one copy, and adding unused vertices to a cell preserves the argument at each intervening order.
 
-These are internal mathematical reviews. There is no report from an external referee and no Lean verification.
+These are internal mathematical reviews. There is no report from an external referee. A [Lean formalization](FORMALIZATION.md) was added later.
 
 ## Bounded search for earlier resolutions
 

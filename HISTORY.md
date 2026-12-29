@@ -8,6 +8,26 @@ Prove2Me verified [eleven more goals](https://github.com/1337isnot1337/solved-co
 
 The [formalization guide](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/formalization.md) now counts both sides of the delay-period classification, fixed-index oscillation for the Xi coefficients and the lower general position product gap. It also records partial proofs for convex subsets, ordinal graphs and disjoint-type guessing. All six entries keep their earlier-work credits and remain unranked.
 
+## 29 December 2026 — Eleven mission proofs
+
+[Jayden](https://github.com/Jaaaayden) contributed [eleven Lean proofs](https://github.com/1337isnot1337/solved-conjectures/pull/3845) written by Claude Opus 5.6. Three complete ranked results together with earlier proofs. These cover the factorial sequence counterexample, the two boundary conventions for cylindric order polynomials and the growth of block counts in signed sumsets. The fan-gain obstruction now has a partial verification and remains unranked. The other seven proofs extend existing checks.
+
+## 29 December 2026 — Partial Lean proof on suitable sets in free topological groups
+
+New Lean modules prove [the answers to Problems 4.1 to 4.3 of Tkachenko’s survey](results/free-groups-suitable-sets/FORMALIZATION.md), except for one forcing step. For compact spaces of cardinality less than the continuum, the negative answer is proved from a combinatorial principle whose consistency has no Lean proof.
+
+## 29 December 2026 — Lean proof on the terminal-set conjecture
+
+New Lean modules prove that [some connected graphs of diameter four have no terminal set](results/welton-khudairi-tuite-terminal-set/FORMALIZATION.md), which disproves a conjecture of Welton, Khudairi and Tuite. At every sufficiently large order there is a graph where every general-position set leaves a fixed positive fraction of the vertices unwitnessed.
+
+## 29 December 2026 — Partial Lean proof on distinct circumradii
+
+New Lean modules derive [the minimum number of distinct circumradii and all minimizers](results/erdos-balog-distinct-circumradii/FORMALIZATION.md) for large point sets from the subquadratic bound for unit circles in Erdős Problem 104. That bound is an explicit hypothesis, and every other step is proved.
+
+## 29 December 2026 — Lean proof on commensurators of just infinite groups
+
+New Lean modules prove [the answers to Questions 4, 5 and 6 of Barnea, Ershov and Weigel](results/just-infinite-commensurator-types/FORMALIZATION.md). A hereditarily just infinite profinite group can have mysterious type. One of simple type need not be of Lie type and can have two topologically simple envelopes.
+
 ## 29 December 2026 — Partial Lean proof of the quantitative bounds for Erdős 450
 
 New Lean modules derive [both quantitative bounds for Erdős 450](results/erdos-450-divisor-windows/FORMALIZATION.md) from two published theorems of Ford on integers with a divisor in a short interval. These two theorems are explicit hypotheses, and every other step is proved.
@@ -30,7 +50,7 @@ New Lean modules prove [the answer to the question of Gnuschke and Pommerenke](r
 
 ## 29 December 2026 — Lean proof on the depth of flats in the stretched grid
 
-New Lean modules prove [the conjecture of Bukh and Nivasch on the stretched grid](results/stretched-grid-flats/FORMALIZATION.md) in every dimension and for flats of every dimension. They also prove that the constant in the centerflat conjecture cannot be larger than conjectured.
+New Lean modules prove [the conjecture of Bukh and Nivasch on the stretched grid](results/stretched-grid-flats/FORMALIZATION.md) for $`0\le k\lt d`$. A single point set works for all these dimensions in the second theorem. The upper bound shows that the proposed constant in the centerflat conjecture cannot be increased.
 
 ## 29 December 2026 — Partial Lean proof on self-normal numbers from the Cantor set
 

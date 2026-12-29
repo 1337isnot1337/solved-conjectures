@@ -20,7 +20,9 @@ The proof also answers the product question that motivates the definition. For t
 
 ## Verification
 
-This is a written proof with independent internal mathematical review. There is no Lean verification or external referee report. The construction proves existence without listing the graph. The [source and review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/welton-khudairi-tuite-terminal-set/AUDIT.md) gives the exact scope of the [finite checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/welton-khudairi-tuite-terminal-set/check_transfer.py). Run them from the repository root with
+**Lean status:** full. The [Lean formalization](FORMALIZATION.md) constructs the metric and graph, proves the positive fraction result and verifies the consequence for Cartesian squares. It also proves that every finite connected graph of diameter at most three has a terminal set.
+
+This is a written proof with independent internal mathematical review. There is no external referee report. The construction proves existence without listing the graph. The [source and review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/welton-khudairi-tuite-terminal-set/AUDIT.md) gives the exact scope of the [finite checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/welton-khudairi-tuite-terminal-set/check_transfer.py). Run them from the repository root with
 
 ```sh
 python3 -I -B results/welton-khudairi-tuite-terminal-set/check_transfer.py

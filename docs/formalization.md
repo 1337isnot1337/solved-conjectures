@@ -4,21 +4,23 @@ The [28 December Prove2Me submissions](https://github.com/1337isnot1337/solved-c
 
 On 29 December we compared the archived proofs with six unranked claims. They cover [the delay periods](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/steinerberger-one-sided-delay-rigidity/README.md), [Xi differences](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/wang-yang/README.md) and [the product gap](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/welton-khudairi-tuite-lower-gp-product/README.md) in full. The [convex-subset estimates](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hammer-838/README.md), [ordinal transfer](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-ordinal-square-chromatic/README.md) and [guessing theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/lambie-hanson-uhrik-disjoint-type-guessing/README.md) cover parts of the corresponding entries.
 
+[Eleven proofs by Jayden with Claude Opus 5.6](https://github.com/1337isnot1337/solved-conjectures/pull/3845) complete three ranked entries with prior work and verify the fan-gain obstruction. See the [scope and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/README.md#reproduce-the-checks).
+
 [Jayden’s six missions](https://github.com/1337isnot1337/solved-conjectures/pull/3800) cover the visit-class limit, fair-coin test and three-colour covers. Favourite sites and edge deletion are partial.
 
 [Random series and part of the lemniscate bound](verification.md#random-series-and-weighted-lemniscates).
 
-Farzan Ahmed Hossain and Claude Opus 5.6 added [six results, three partial](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification.md#rates-and-packing) after [three proofs](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification.md#trees-matrices-and-entropy). See [two group results](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification.md#group-results), one partial, [five more](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification.md#three-lean-proofs-and-two-partial-results) and [twelve more](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification.md#twelve-lean-formalizations).
+Farzan Ahmed Hossain and Claude Opus 5.6 added [ten results, four partial](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification.md#flats-and-liftings) after [six, three partial](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification.md#rates-and-packing) and [three proofs](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification.md#trees-matrices-and-entropy). See [two group results](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification.md#group-results), one partial, [five more](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification.md#three-lean-proofs-and-two-partial-results) and [twelve more](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification.md#twelve-lean-formalizations).
 
-[Eleven proofs on 28 Dec](https://github.com/1337isnot1337/solved-conjectures/pull/3756) cover two ovals in odd degrees, crossings and fixed-time cube centres. Record times remain open in Lean.
+[Eleven proofs](https://github.com/1337isnot1337/solved-conjectures/pull/3756) cover odd-degree ovals, crossings and cube centres at fixed times. Record times remain open in Lean.
 
-[Nine checks on 28 Dec](../integrations/mission-proofs/README.md#reproduce-the-checks) cover analysis, graphs, sets and geometry. [Gaps](lean-status-partial.md).
+[Nine checks](../integrations/mission-proofs/README.md#reproduce-the-checks) cover analysis, graphs, sets and geometry. [Gaps](lean-status-partial.md).
 
 [Missions](verification/mission-statements-20261226.md) and [ranks and gaps](verification/prove2me-20261226.md).
 
-[Recent proofs](../HISTORY.md). [Half-rank test](https://github.com/1337isnot1337/solved-conjectures/pull/3109) for ideal clutters. Prove2Me accepted the [upper-tail bound for restricted two-stamp bases](https://prove2.me/submissions/b85119d8-92c9-40f3-9301-b7fb91e1d0be) and three lemmas.
+[History](../HISTORY.md). [Half-rank test](https://github.com/1337isnot1337/solved-conjectures/pull/3109) for ideal clutters. Prove2Me accepted the [upper-tail bound for restricted two-stamp bases](https://prove2.me/submissions/b85119d8-92c9-40f3-9301-b7fb91e1d0be) and three lemmas.
 
-The [review](verification/lean-scope-20261228.md) covers eight partial proofs.
+[Eight partial proofs](verification/lean-scope-20261228.md).
 
 ## Balachandran–Mathew–Mishra’s linear rank question
 
@@ -28,11 +30,11 @@ Complete for the ranked question. Lean proves the [negative answer](https://gith
 
 The [Lean proofs](../results/quadratic-triplicate-functions/FORMALIZATION.md) cover the two-bit projection theorem, its dimension-four counterexample and the compatible-neighbour criterion. The radical test is partial. The step from a good input to an order-three symmetry remains open in Lean.
 
-The [external proof register](verification/prior-art-audit-20261214/lean-credit.md) tracks formalizations of the same statements and of narrower results. Mission checks run separately from the shared package.
+The [external proof register](verification/prior-art-audit-20261214/lean-credit.md) covers matching and narrower claims. Mission checks run separately.
 
 ## Matijasevick’s odd-target conjecture
 
-[The Lean proof](../results/erdos-361/FORMALIZATION.md) now uses Kneser’s theorem to prove the sparse sumset bound. This completes Conjecture 9.4. The uniform theorem for other least nondivisors remains a written result.
+[Lean](../results/erdos-361/FORMALIZATION.md) proves Conjecture 9.4 using Kneser’s theorem for the sparse sumset bound. The uniform case for other least nondivisors remains written.
 
 ## Ruzsa’s question on progressions in uniform sets
 
@@ -70,7 +72,7 @@ Lean proves that, for every sufficiently large planar set with no three collinea
 
 ## Chen–Khare–Sahi’s Jack semiring conjecture
 
-The rank-five counterexample now uses the defining source and target Jack scalar products, including every source-semiring product. [Complete statement](../lean/Conjectures/ChenKhareSahiJackSourceTheorem.lean) · [Proof, attribution and verification](../results/chen-khare-sahi-jack/SOURCE_BRIDGE.md).
+The rank-five Jack witness now has a separate all-rank extension. [Complete statement](../lean/Conjectures/ChenKhareSahiJackSourceTheorem.lean) · [Proof, attribution and verification](../results/chen-khare-sahi-jack/SOURCE_BRIDGE.md).
 
 ## Byrne–Tait’s odd-length Sidon-set question
 
@@ -198,11 +200,7 @@ statements use the original arithmetic count and center at log log n.
 
 ## Novelli–Thibon's conjecture
 
-Partial. Lean checks the finite commutative monomial product and
-actual Jacobi–Trudi/bialternant bridge. The hook coefficients follow
-from an explicit stable ordinary Schur expansion; the existence
-and stability of that expansion remain outside the check.
-[Lean scope and receipt](../results/novelli-thibon/FORMALIZATION.md).
+Partial. Lean verifies the finite product and conditional hook formula. The mission proof supplies a stable expansion at positive parameters. Its connection to the hook theorem remains open. [Lean scope and receipt](../results/novelli-thibon/FORMALIZATION.md).
 
 ## Gamma moments, log-concavity and real zeros for weighted complete graphs
 
@@ -283,7 +281,7 @@ recurrence for the same count at every index.
 
 ## Ekhad–Zeilberger’s most unfair bet conjecture
 
-Partial. Lean proves the exact covariance of two literal word windows, sums it by lag, and identifies the overlap variance expression without an unformalized limit. It proves the maximum and all extremizers of the unrestricted normalized overlap score for every alphabet size and word length in the source range. The probabilistic identification with winning-probability asymptotics and the separate full-alphabet restriction remain written. [Lean scope](../results/ekhad-zeilberger-unfair-bet/FORMALIZATION.md).
+Partial. Lean verifies the finite covariance and overlap optimum. The mission proof gives the leading win gap and all maximizing pairs. The full-alphabet restriction remains written. [Lean scope](../results/ekhad-zeilberger-unfair-bet/FORMALIZATION.md).
 
 ## Higashitani–Kummer–Michałek conjecture
 
@@ -332,7 +330,7 @@ Lean proves general attainment, the lower-degree limit at infinity, the quadrati
 
 ## Ferroni–Morales–Panova’s cylindric Ehrhart-positivity conjecture
 
-Partial for the two-part written resolution. The exact thirteen-cell witness disproves unpinned positivity under both vertical-edge conventions. General standard-boundary positivity is not formalized. [Lean scope](../results/fmp-cylindric/FORMALIZATION.md).
+Complete for acyclic shapes. The standard-boundary positivity proof complements the relaxed-seam counterexample. [Lean scope](../results/fmp-cylindric/FORMALIZATION.md).
 
 ## Csordas–Vishnyakova conjecture
 
@@ -2012,7 +2010,7 @@ Two independent strict replays checked all 35 registered deletion endpoints. [Zh
 
 ## Dospolova–Germanskov–Zaporozhets factorial family
 
-`DospolovaGermanskovZaporozhets` checks all factorial-sequence equalities and strict expected range for an actual Gaussian process, with almost-sure boundedness, nondegenerate increment and deterministic local-range limits explicit. Intrinsic volumes, determinism of those limits, and Vitale’s limit remain unformalized. Strict source compilation, isolated kernel replay and endpoint axiom checks passed; the full repository gate is pending.
+Lean proves the factorial identities and excludes realization of the same sequence as intrinsic volumes. The alternative nonrealizability proof avoids the Gaussian limit argument. The latter still has explicit hypotheses in `DospolovaGermanskovZaporozhets`.
 
 ## Gilmore crossing–nesting matrix and paths
 

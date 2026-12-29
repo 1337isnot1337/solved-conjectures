@@ -27,11 +27,13 @@ Three independent mathematical reviews passed. No computation or Lean verificati
 
 Coordination: [issue #199](https://github.com/1337isnot1337/solved-conjectures/issues/199).
 
-A [partial Lean formalization](../../lean/Conjectures/DospolovaGermanskovZaporozhets.lean) checks the factorial equalities and the strict expected-range inequality against deterministic local-range limits for Gaussian processes under explicit assumptions. Intrinsic volumes, determinism of local limits, and Vitale’s limit remain open in Lean. Strict compilation and isolated kernel replay passed; the full repository gate is pending.
+**Lean status:** full. The proofs below establish the factorial equalities and nonrealizability for the same sequence.
+
+A [partial Lean formalization](../../lean/Conjectures/DospolovaGermanskovZaporozhets.lean) checks the factorial equalities and the strict expected-range inequality against deterministic local-range limits for Gaussian processes under explicit assumptions. That module does not treat intrinsic volumes. The determinism and limit steps of the written argument remain outside the checks. An [external Lean proof](#external-lean-proof-of-the-mission-goal) outside this module proves that no nonempty compact convex set with $`V_1\lt\infty`$ in a separable real Hilbert space, of any dimension, has the intrinsic volumes $`c^k/k!`$ for any $`c>0`$, with intrinsic volumes defined from Steiner’s formula. Its statement does not include the equalities in the conjectured inequalities.
 
 ## Prove2Me submissions
 
-The factorial sequence satisfies all the ultra-log-concavity inequalities with equality. Geometric nonrealizability requires more.
+The factorial sequence satisfies all the ultra-log-concavity inequalities with equality. The next two proofs use the same definition of the factorial sequence.
 
 **Supporting statements**
 
@@ -40,3 +42,7 @@ The factorial sequence satisfies all the ultra-log-concavity inequalities with e
   For every c > 0 the sequence cᵏ/k! starts at 1, is positive and attains equality in every proposed ultra-log-concavity inequality, leaving geometric nonrealizability outside this proof. @jianyq used the factorial recurrence to verify the inequalities of Dospolova, Germanskov and Zaporozhets for the counterexamples of OpenAI Codex and Cinna Davis. [Source](https://github.com/1337isnot1337/solved-conjectures/blob/ca195a285f5c5a8a915d58ec42096e9fb99232c5/results/dospolova-germanskov-zaporozhets/PROOF.md) · [Setup](https://github.com/1337isnot1337/solved-conjectures/blob/9176483da6b36fa8743d425513ad35bbf678b4fc/lean/Conjectures/DospolovaGermanskovZaporozhets.lean)
 
 The [proof archive](../../integrations/mission-proofs/) records the sources and verification scope.
+
+## External Lean proof of the mission goal
+
+[No Gaussian-bounded compact convex body realizes the factorial sequence](../../integrations/prove2me/missions/dospolova-germanskov-zaporozhets/goal.lean) · [Lean proof](../../integrations/mission-proofs/factorial_sequences_impossible.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. This proves the nonrealizability half. For every real $`c>0`$, no nonempty compact convex subset $`K`$ of a separable real Hilbert space with $`V_1(K)\lt\infty`$ has $`V_k(K)=c^k/k!`$ for every $`k\ge0`$. Here $`V_k(K)`$ is the supremum of the $`k`$th Steiner coefficients of finite-dimensional compact convex subsets of $`K`$. The equalities in the proposed inequalities are separate theorems, `ultra_log_concavity_eq` in the shared module and the supporting statement above. The [verification run](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/README.md#reproduce-the-checks) checked the conjunction of jianyq’s equalities and this nonrealizability theorem on the same mission definitions. The shared `local_oscillation_strict_unconditional_bound` concerns Gaussian processes and has no intrinsic volumes. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).

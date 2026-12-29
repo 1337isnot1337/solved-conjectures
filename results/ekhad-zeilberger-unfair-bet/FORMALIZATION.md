@@ -4,7 +4,10 @@
 and completely determines the maximum and equality cases of its unrestricted
 normalized score for all word lengths $k\ge2$ and all alphabet sizes $q\ge2$. It does not identify that score with
 the leading coefficient of the winning-probability difference in Litt's
-game, so the original binary challenge is not yet fully formalized.
+game. The separate proof below reaches the probability maximum directly.
+An [external Lean proof](README.md#external-lean-proof-of-the-mission-goal) of the limit and its maximum for the win
+probabilities, outside the modules listed here, is recorded separately. Its
+statement does not include the full-alphabet restriction.
 
 - [Arithmetic bounds](../../lean/Conjectures/EkhadZeilbergerOverlap.lean) and
   [literal words](../../lean/Conjectures/EkhadZeilbergerWords.lean) build the

@@ -38,4 +38,4 @@ Bukh and Nivasch [conjectured in 2012](https://arxiv.org/pdf/1107.3421#page=9) t
 - [Full proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stretched-grid-flats/PROOF.md).
 - [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stretched-grid-flats/REVIEW.md).
 
-**Lean status:** full. Both theorems, the gluing lemma and the proposition on families of functions are [formalized in Lean](FORMALIZATION.md) without assumptions. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3532).
+**Lean status:** full. The [Lean proof](FORMALIZATION.md) covers both upper bounds for $`0\le k\lt d`$, the gluing lemma and the proposition on families of affine functions. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3532).

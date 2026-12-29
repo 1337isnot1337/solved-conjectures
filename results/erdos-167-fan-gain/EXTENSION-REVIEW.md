@@ -31,4 +31,4 @@ The review covered the tilt by powers of two, the indicator for vertices present
 
 This is positive. At degree 19 the two pairs consume four outgoing edges. At degree 18 the one pair consumes two. Each repeated color is still at an end of the sequence of leaf choices. Thus the earlier charge of at most three applies without change to every maximum packing.
 
-The proofs and checks are written arguments. The blind readings of the proposed Lean statements cover the quantifiers and definitions only.
+The proofs and checks are written arguments. The blind readings of the proposed Lean statements cover the quantifiers and definitions only. An [external Lean proof](README.md#external-lean-proof-of-the-mission-goal) of the obstruction with at most 46 colors per list is recorded separately and was not part of these reviews.
