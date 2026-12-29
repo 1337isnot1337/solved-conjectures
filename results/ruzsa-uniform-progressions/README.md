@@ -11,6 +11,8 @@
 
 For [Erdős 160](https://www.erdosproblems.com/160), let $`h(N)`$ be the minimum palette giving every four-term nonconstant progression at least three colors. Ahraz Arifuddin and Cinna Davis's constructions give the written bound $`\log h(N)=O((\log N)^{13/14}\log\log N)`$ by [minimizing block energy over safe cuts](erdos-160/colouring.md). The [finite constructions](erdos-160/finite.md) give $`h(98)\le8`$ and $`h(N)\le3(N/4)^{\log_{21727}102}`$ for every positive integer $N$. The precise growth rate remains open.
 
+**Stronger four-term bound.** [Danil Pokulevskii’s 13 December research note](https://github.com/555tery/quandle-orbit-series/issues/135#issuecomment-7682550265) gives $`\log h(N)=O((\log N)^{3/4}(\log\log N)^{1/4})`$. His [Palomar record](https://data.palomar-registry.org/entries/PALOMAR-2026-12-18-000083-v1.json) credits the digit argument in [Section 2 of our coloring proof](coloring.md). The check is dated 14 December and registration 18 December. The [formal statement](https://github.com/555tery/palomar-formalization/blob/3bba89d23510420d35233921c1bc1a0ac5fd8077/erdos160-upper/Challenge.lean) concerns four terms. Our first theorem above allows every fixed length and controls repeated pairs even on part of a progression.
+
 ## Lean verification
 
 The [Lean development](../../lean/Conjectures/RuzsaUniform.lean) proves `Conjectures.Ruzsa.coloring`, `Conjectures.Ruzsa.uniformProgressions` and `Conjectures.Ruzsa.ruzsa`. The [audit and reproduction command](audit.md#lean-verification) cover the full proof, including the sum over all nonzero Fourier frequencies. [Verification receipt](../../docs/verification/ruzsa-uniform-20261213/receipt.json).
