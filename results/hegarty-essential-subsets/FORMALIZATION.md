@@ -1,12 +1,14 @@
 # Lean formalization of the finite core of Hegarty's essential-subset estimate
 
-The target is [Hegarty's Conjecture 1.3](https://arxiv.org/pdf/0807.0463v1#page=3), proved in the [written proof](proof.md) as the [prime-sum estimate](README.md#stronger-estimates) $`E(h,k)=V_k(h)+O_k(V_k(h)^{1-\delta_k})`$. The Lean module proves the combinatorial and number-theoretic part of [proof.md](proof.md) without hypotheses. It also proves the reduction of $`E(h,k)`$ to a prime budget problem: with $`S(h,k)`$ the largest number of distinct primes $`q>k`$ whose minimum diameters satisfy $`\sum D_k(q)\le h-1`$, it shows
+[Farzan Ahmed Hossain](https://github.com/1337isnot1337/solved-conjectures/pull/3855) contributed the Lean formalization with Claude Opus 5.6.
+
+The target is [Hegarty's Conjecture 1.3](https://arxiv.org/pdf/0807.0463v1#page=3), proved in the [written proof](proof.md) as the [prime-sum estimate](README.md#stronger-estimates) $`E(h,k)=V_k(h)+O_k(V_k(h)^{1-\delta_k})`$. The Lean module proves the combinatorial and number-theoretic part of [proof.md](proof.md) under the stated hypotheses. It also proves the reduction of $`E(h,k)`$ to a prime budget problem: with $`S(h,k)`$ the largest number of distinct primes $`q>k`$ whose minimum diameters satisfy $`\sum D_k(q)\le h-1`$, it shows
 
 ```math
 S(h,k)\le E(h,k)\le S(h,k)+k+K_k\,h^{(2k-1)/(2k+1)}
 ```
 
-for every $`k\ge2`$ and $`h\ge1`$. The asymptotic evaluation of $`S(h,k)`$ is not formalized. It needs the [diameter estimate](diameter.md), which uses simplex coverings and effective Hecke equidistribution, and the prime number theorem with Cipolla's inversion ([expansion.md](expansion.md)). So Hegarty's asymptotic formula itself, and the expansion of $`E(h,k)`$, are not proved in Lean. No cited published theorem is assumed as a hypothesis anywhere: the module stops before those inputs are needed.
+for each fixed $`k\ge2`$ with some constant $`K_k\gt0`$ valid for every $`h\ge1`$. The asymptotic evaluation of $`S(h,k)`$ is not formalized. It needs the [diameter estimate](diameter.md), which uses simplex coverings and effective Hecke equidistribution, and the prime number theorem with Cipolla's inversion ([expansion.md](expansion.md)). So Hegarty's asymptotic formula itself, and the expansion of $`E(h,k)`$, are not proved in Lean. No cited published theorem is assumed as a hypothesis anywhere: the module stops before those inputs are needed.
 
 - [Main module](../../lean/Conjectures/HegartyEssentialSubsets.lean)
 - [Definitions and the Erdős–Graham criterion](../../lean/Conjectures/HegartyEssentialSubsets/Defs.lean)

@@ -126,7 +126,9 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 
 ## Fremlin’s question on liftings that respect coordinates
 
-The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/liftings-respect-coordinates/PROOF.md) is written and uses no computation, so there is no checker. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/liftings-respect-coordinates/REVIEW.md) gives the reviewed version, the points checked, the theorems used without checking and the search for earlier work.
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/liftings-respect-coordinates/PROOF.md) uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/liftings-respect-coordinates/REVIEW.md) gives the reviewed version, the points checked, the theorems used without checking and the search for earlier work.
+
+The Lean module [`LiftingsRespectCoordinates.lean`](../lean/Conjectures/LiftingsRespectCoordinates.lean) constructs one lifting of the completed product measure that works for all subsets of the index set at once. It includes the reduction to finitely many points, the compatible lower densities and the version for functions. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/liftings-respect-coordinates/FORMALIZATION.md).
 
 ## Fremlin’s question on invariant measures of homogeneous compact spaces
 
@@ -305,6 +307,8 @@ The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/mai
 ## The Gnuschke–Pommerenke question on the lower radial growth of Hadamard gap series
 
 The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hadamard-gap-lower-growth/PROOF.md) covers every Hadamard gap series with unbounded coefficients and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hadamard-gap-lower-growth/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
+
+The Lean module [`HadamardGapLowerGrowth.lean`](../lean/Conjectures/HadamardGapLowerGrowth.lean) proves that the lower limit is zero for almost every angle when the largest term tends to infinity. It also verifies the two lemmas and an example in which the ratio tends to infinity along the positive real axis. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/hadamard-gap-lower-growth/FORMALIZATION.md).
 
 ## The last case of the Ulam–Zahorski interpolation problem
 
@@ -764,7 +768,9 @@ The Lean module [`ChowYuIndependentBases.lean`](../lean/Conjectures/ChowYuIndepe
 
 ## Bugeaud’s unequal approximation exponents on the middle-third Cantor set
 
-The [finite-degree proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cantor-mahler-koksma/PROOF.md) realizes clustered conjugates in the fixed ternary alphabet and uses resultants to bound competing algebraic approximations. The [simultaneous proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cantor-mahler-koksma/ALLDEGREES.md) adds a binomial Hermite–Padé determinant and estimates the number of words removed near unwanted algebraic roots. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cantor-mahler-koksma/REVIEW.md) identifies two independent readings of each proof and the versions checked. The [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cantor-mahler-koksma/SOURCES.md) separates the fixed-set question from earlier ambient results and constructions in other Cantor sets. These are written proofs with no Lean verification.
+The [finite-degree proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cantor-mahler-koksma/PROOF.md) realizes clustered conjugates in the fixed ternary alphabet and uses resultants to bound competing algebraic approximations. The [simultaneous proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cantor-mahler-koksma/ALLDEGREES.md) adds a binomial Hermite–Padé determinant and estimates the number of words removed near unwanted algebraic roots. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cantor-mahler-koksma/REVIEW.md) identifies two independent readings of each proof and the versions checked. The [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cantor-mahler-koksma/SOURCES.md) separates the fixed-set question from earlier ambient results and constructions in other Cantor sets.
+
+The Lean module [`CantorMahlerKoksma.lean`](../lean/Conjectures/CantorMahlerKoksma.lean) proves both theorems on prescribed Mahler and Koksma exponents and their examples in the middle-third Cantor set. The finite-degree example has positive Hausdorff dimension. The simultaneous example has full packing dimension in the Cantor set and Hausdorff dimension zero. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/cantor-mahler-koksma/FORMALIZATION.md).
 
 ## Queffélec’s question on normal continued fractions and low digit complexity
 
@@ -1754,6 +1760,8 @@ Run `python3 -I -B results/strong-colorability/check.py` for the simultaneous se
 ## Essential subsets in integer bases
 
 Run `python3 -I -B results/hegarty-essential-subsets/check.py` for the residue overlap example, linear forms on the plane modulo three, seven binary examples, twelve product quotients and every designated deletion and one-term restoration in those examples. Run `python3 -I -B results/hegarty-essential-subsets/check_diameters.py` for the direct order computations, norm exclusions, diagrams and mixed-radix examples. The [proof and check record](../results/hegarty-essential-subsets/REVIEW.md) separates these examples from the asymptotic argument.
+
+The Lean module [`HegartyEssentialSubsets.lean`](../lean/Conjectures/HegartyEssentialSubsets.lean) bounds the exact-order maximum in terms of the greatest number of distinct primes whose minimum diameters fit the prescribed budget. The diameter estimate, the asymptotic formula and the extensions to monoids and groups are not proved. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/hegarty-essential-subsets/FORMALIZATION.md).
 
 ## Erdős’s additive irreducibility conjecture for perturbed squares
 
@@ -6077,10 +6085,6 @@ The Lean module [`ErdosTuranConjugacyClassOrders.lean`](../lean/Conjectures/Erdo
 ## Bukh–Nivasch on the depth of flats in the stretched grid
 
 The Lean module [`StretchedGridFlats.lean`](../lean/Conjectures/StretchedGridFlats.lean) proves both upper bounds on the depth of flats, the gluing lemma and the proposition on families of affine functions. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/stretched-grid-flats/FORMALIZATION.md).
-
-## Hegarty’s conjecture on essential subsets in integer bases
-
-The Lean module [`HegartyEssentialSubsets.lean`](../lean/Conjectures/HegartyEssentialSubsets.lean) proves the reduction of the exact-order maximum to a budget problem over primes, with upper and lower bounds. The diameter estimate, the asymptotic formula and the extensions to monoids and groups are not proved. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/hegarty-essential-subsets/FORMALIZATION.md).
 
 ## The separable derangement limit
 

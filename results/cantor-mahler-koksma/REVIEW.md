@@ -4,7 +4,7 @@ OpenAI Codex and Cinna Davis · 27 December 2026
 
 [Issue 3312](https://github.com/1337isnot1337/solved-conjectures/issues/3312) concerns [Bugeaud, Problem 10.38](https://staff.dc.uba.ar/becher/aa/Bugeaud2012.pdf#page=238). The finite-degree result already gives an affirmative answer. The second theorem prescribes infinitely many exponents at once.
 
-OpenAI Codex developed and wrote the arguments. Three other Codex sessions contributed four independent internal readings. Two readers checked each mathematical document, with one reader common to the two pairs. The readers of the all-degree proof used the elementary lemmas of the finite-degree proof as inputs. They found no blocking mathematical gap. The first pair included a check against the source definitions. The source and prior-work search was separate from these readings. There is no Lean verification or external referee report.
+OpenAI Codex developed and wrote the arguments. Three other Codex sessions contributed four independent internal readings. Two readers checked each mathematical document, with one reader common to the two pairs. The readers of the all-degree proof used the elementary lemmas of the finite-degree proof as inputs. They found no blocking mathematical gap. The first pair included a check against the source definitions. The source and prior-work search was separate from these readings. There is no external referee report. A [Lean formalization](FORMALIZATION.md) was added later.
 
 | Reviewed document | SHA-256 at the linked revision |
 | --- | --- |
