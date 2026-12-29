@@ -1,4 +1,4 @@
-# Sharp leaf-side support reduction for the F4 cores 6e and 5f
+# Leaf-side support reduction for the F4 cores 6e and 5f
 
 29 December 2026. Structural partial theorem for [Kelly–Ulam #1643](https://github.com/1337isnot1337/solved-conjectures/issues/1643). At ordinary walk corank four and full-rank aligned discrepancy, the open F4 reflection cores 6e and 5f have the following necessary sizes on their two disjoint pure leaf supports. If both supports have at least four sites, both have exactly four. If one has two sites, the other has at most eight. The two-by-two leaf case already reconstructs. In the common scalar quadratic-pencil case only the two-by-four leaf sizes can still remain nontrivial. These bounds are independent of the graph order and unchanged exterior, and substantially reduce the earlier sixteen-site bounds. Neither core is fully resolved. Self-audited; no independent review, formal verification or priority claim.
 
