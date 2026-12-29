@@ -4,6 +4,8 @@
 
 ## Source correction, 29 December 2026
 
+**Earlier sparse case.** [Zongmin Liu’s October deposit](https://zenodo.org/records/23129541/files/Chollet_Structured_Inequalities_CLEAN.pdf#page=3) treats the self-conjugate inequality for every 2-degenerate support graph. Each nonempty induced subgraph must have a vertex of degree at most two. This includes forests and cycles. The [registration date](https://zenodo.org/api/records/23129541) precedes our November notes. This paper and Zhouding Liu’s general claim are separate records.
+
 [Zhouding Liu’s first Zenodo record](https://zenodo.org/records/24132163) dates from 11 November, before this log. The [deposited paper](https://zenodo.org/records/24132163/files/C___Template__8_%20%2833%29.pdf#page=1) already states the inequality for every order and for complex Hermitian positive semidefinite matrices. The 20 November search missed it. The [21 November version](https://zenodo.org/records/24423034/files/Chollet_Submission.pdf#page=1) has the same scope.
 
 [Teng Zhang’s 4 December preprint](https://arxiv.org/pdf/2612.07595v1#page=2) cites Liu and gives an argument without computer-assisted estimates. [Yair Lavi’s list](https://yair-lavi.com/mincs-list/conjecture-30/index.html) now records the November proof. This correction compares statements and dates. We have not refereed either proof. The [border obstruction](chollet-border-obstruction.md) concerns one possible induction.

@@ -2,6 +2,8 @@
 
 20 November 2026. This obstruction concerns the coefficientwise induction. See the [29 December correction on the full inequality](chollet-permanent-research.md#source-correction-29-december-2026) for Liu’s earlier paper and Zhang’s later proof.
 
+**Earlier sparse case.** [Zongmin Liu’s October deposit](https://zenodo.org/records/23129541/files/Chollet_Structured_Inequalities_CLEAN.pdf#page=3) treats the self-conjugate inequality for every 2-degenerate support graph. Each nonempty induced subgraph must have a vertex of degree at most two. This includes forests and cycles. The [registration date](https://zenodo.org/api/records/23129541) precedes our November notes. The failed induction here concerns a coefficientwise inequality. Its failure is compatible with a proof on special support graphs.
+
 After normalizing a positive final diagonal to one, every PSD matrix can be written
 
     A(u) = [[R+u² vv*, uv], [uv*, 1]],
