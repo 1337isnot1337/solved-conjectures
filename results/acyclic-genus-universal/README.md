@@ -23,4 +23,4 @@ Now take one graph that contains all graphs of Euler genus $`g`$ as subgraphs. A
 
 **Scope.** For planar graphs the argument gives 21 colours, where the paper has 35. The paper asks for the least possible number in this case, and that stays open.
 
-**Lean status:** full. The theorem, its four lemmas and the bound $`a(g)=O(g^{4/7})`$ are [formalized in Lean](FORMALIZATION.md) without assumptions. The proof uses no computation. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3353).
+**Lean status:** full. The theorem, its four lemmas and the bound $`a(g)=O(g^{4/7})`$ are [formalized in Lean](FORMALIZATION.md) without assuming a published result. For countable graphs, the Lean statement requires the genus bound on every finite induced subgraph. The written argument explains why an embedding in a surface suffices. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3353).

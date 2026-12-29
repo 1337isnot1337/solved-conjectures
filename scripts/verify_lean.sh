@@ -11487,6 +11487,16 @@ modules=(
   Conjectures.BukhGraphMultiplicity.Spectral
   Conjectures.BukhGraphMultiplicity.Trace
   Conjectures.BukhGraphMultiplicity
+  Conjectures.RamaniCrownBlocks.Arc
+  Conjectures.RamaniCrownBlocks.ArcPlane
+  Conjectures.RamaniCrownBlocks.Basic
+  Conjectures.RamaniCrownBlocks.Bounds
+  Conjectures.RamaniCrownBlocks.Completion
+  Conjectures.RamaniCrownBlocks.Pencil
+  Conjectures.RamaniCrownBlocks.Planes
+  Conjectures.RamaniCrownBlocks.Range
+  Conjectures.RamaniCrownBlocks.Turan
+  Conjectures.RamaniCrownBlocks
   Conjectures.AcyclicGenusUniversal.Bound
   Conjectures.AcyclicGenusUniversal.Bridge
   Conjectures.AcyclicGenusUniversal.Chord

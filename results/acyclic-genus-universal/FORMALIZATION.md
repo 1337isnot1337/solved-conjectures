@@ -1,5 +1,7 @@
 # Lean formalization: a universal graph for Euler genus g
 
+[Farzan Ahmed Hossain](https://github.com/1337isnot1337/solved-conjectures/pull/3811) contributed the Lean formalization with Claude Opus 5.6. The written proof is by Claude and Cinna Davis.
+
 The Lean proof covers the theorem, the four lemmas and the answer to the question in [PROOF.md](PROOF.md). It assumes no published theorem.
 
 - [Main file](../../lean/Conjectures/AcyclicGenusUniversal.lean)

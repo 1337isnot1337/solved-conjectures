@@ -220,6 +220,8 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/acyclic-genus-universal/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/acyclic-genus-universal/REVIEW.md) gives the reviewed versions, the points checked and the limits of the search for earlier work.
 
+The Lean module [`AcyclicGenusUniversal.lean`](../lean/Conjectures/AcyclicGenusUniversal.lean) proves the theorem, its four lemmas and the upper bound for the largest acyclic chromatic number at a given Euler genus. For a countable graph, Lean tests the genus bound on every finite induced subgraph. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/acyclic-genus-universal/FORMALIZATION.md).
+
 ## Dvořák–Wood on blowups for touching graphs of balls
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ball-touching-graph-blowups/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ball-touching-graph-blowups/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
@@ -5958,9 +5960,9 @@ The Lean module [`AbelianMinimumCovers.lean`](../lean/Conjectures/AbelianMinimum
 
 The Lean module [`SubmaximalMinorsGin.lean`](../lean/Conjectures/SubmaximalMinorsGin.lean) proves the answer to Question 2, the explicit generic initial ideal and the strong Lefschetz property for submaximal minors. The list for all other sizes assumes Yu’s published results. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/submaximal-minors-gin/FORMALIZATION.md).
 
-## Huynh and coauthors on acyclic colouring and universal graphs for surfaces
+## Ramani’s truncated-plane question for generalized crowns
 
-The Lean module [`AcyclicGenusUniversal.lean`](../lean/Conjectures/AcyclicGenusUniversal.lean) proves the theorem, its four lemmas and the upper bound for the largest acyclic chromatic number at a given Euler genus. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/acyclic-genus-universal/FORMALIZATION.md).
+The Lean module [`RamaniCrownBlocks.lean`](../lean/Conjectures/RamaniCrownBlocks.lean) proves the lower bound, the exact ratio in the stated range, the classification of the optimal pairs, the exception of order eight and the bound for the linear Turán number. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/ramani-crown-blocks/FORMALIZATION.md).
 
 ## The separable derangement limit
 
