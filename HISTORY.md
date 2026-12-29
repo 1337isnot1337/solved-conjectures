@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Lean proof on the lower radial growth of Hadamard gap series
+
+New Lean modules prove [the answer to the question of Gnuschke and Pommerenke](results/hadamard-gap-lower-growth/FORMALIZATION.md). For a Hadamard gap series whose largest term tends to infinity, the lower limit of the modulus divided by the largest term is zero on almost every radius.
+
 ## 29 December 2026 — Partial Lean proof on self-normal numbers from the Cantor set
 
 New Lean modules derive [the answer to Bugeaud’s Problem 10.60](results/bugeaud-cantor-self-normal/FORMALIZATION.md) and both general theorems from Shmerkin’s convolution theorem. That published theorem is an explicit hypothesis, and every other step is proved.
