@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 624 ranked results:** ✅ 399 verified · 🟡🟢 87 partial · ⬜ 138 none
+**Lean proofs of the 624 ranked results:** ✅ 400 verified · 🟡🟢 87 partial · ⬜ 137 none
 ## Results
 
 The table counts results. A single entry can address several questions or strengthen an earlier answer. The symbols describe Lean coverage of the listed result. See [proof credits](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/prior-art-audit-20261214/lean-credit.md), [third catalogue review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/third-catalogue-review-20261228.md) and [priority corrections](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/priority-20261228.md).
@@ -69,7 +69,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **73.** [Clique-free correspondence packing conjecture](results/clique-free-correspondence-packing/) | ✅ | **360.** [Micheli–Papikian’s Drinfeld isogeny stabilization conjecture](results/micheli-papikian-drinfeld-isogeny-stabilization/) | ⬜ |
 | **74.** [Erdős’s jump conjecture for 4-graphs](results/erdos-1075-uniformity-four/) | ✅ | **361.** [Kovalev’s linear Lipschitz clustering questions](results/kovalev-lipschitz-clustering/) | ✅ |
 | **75.** [Yan–Peng’s linear hypergraph conjecture](results/yan-peng-linear-perfection/) | ⬜ | **362.** [Ackelsberg–Richter’s density sumset stability problem](results/ackelsberg-richter-density-stability/) | ⬜ |
-| **76.** [Bukh’s conjecture on graph eigenvalue multiplicity](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-graph-multiplicity/README.md) | ⬜ | **363.** [Chae–Lee’s vanishing exponent conjecture](results/chae-lee-large-order/) | ✅ |
+| **76.** [Bukh’s conjecture on graph eigenvalue multiplicity](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-graph-multiplicity/README.md) | ✅ | **363.** [Chae–Lee’s vanishing exponent conjecture](results/chae-lee-large-order/) | ✅ |
 | **77.** [Erdős on stretched exponential frequencies](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-stretched-exponential-frequencies/README.md) | ✅ | **364.** [Alon–Pham’s all-density question for random sumsets](results/random-sumset-progressions/) | 🟡 |
 | **78.** [Pairs of Gorenstein Hilbert function entries over every field](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gorenstein-hilbert-minima/README.md) | ✅ | **365.** [Hajdu–Sárközy’s shifted-product total primitivity conjecture](results/hajdu-sarkozy-shifted-products/) | ✅ |
 | **79.** [Alon–Bucić–Sudakov’s fixed-power conjecture for locally Ramsey graphs](results/erdos-805-local-ramsey/) | ✅ | **366.** [Hajdu–Sárközy’s shifted-power perturbation conjecture](results/hajdu-sarkozy-shifted-power-perturbations/) | ✅ |

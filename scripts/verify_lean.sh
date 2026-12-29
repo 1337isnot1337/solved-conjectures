@@ -11454,6 +11454,29 @@ modules=(
   Conjectures.DisjointConvexTilings.Smooth
   Conjectures.DisjointConvexTilings.TheoremOne
   Conjectures.DisjointConvexTilings
+  Conjectures.BukhGraphMultiplicity.Blowup
+  Conjectures.BukhGraphMultiplicity.Companion
+  Conjectures.BukhGraphMultiplicity.Concentration
+  Conjectures.BukhGraphMultiplicity.Conjugates
+  Conjectures.BukhGraphMultiplicity.Cosine
+  Conjectures.BukhGraphMultiplicity.Cyclic
+  Conjectures.BukhGraphMultiplicity.CyclicSmall
+  Conjectures.BukhGraphMultiplicity.Defs
+  Conjectures.BukhGraphMultiplicity.Exceptional
+  Conjectures.BukhGraphMultiplicity.Family
+  Conjectures.BukhGraphMultiplicity.Interlacing
+  Conjectures.BukhGraphMultiplicity.Iterate
+  Conjectures.BukhGraphMultiplicity.Lorentz
+  Conjectures.BukhGraphMultiplicity.Model
+  Conjectures.BukhGraphMultiplicity.Quadratic
+  Conjectures.BukhGraphMultiplicity.RankOne
+  Conjectures.BukhGraphMultiplicity.Rate
+  Conjectures.BukhGraphMultiplicity.Representable
+  Conjectures.BukhGraphMultiplicity.Rounding
+  Conjectures.BukhGraphMultiplicity.Shift
+  Conjectures.BukhGraphMultiplicity.Spectral
+  Conjectures.BukhGraphMultiplicity.Trace
+  Conjectures.BukhGraphMultiplicity
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

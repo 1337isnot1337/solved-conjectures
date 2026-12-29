@@ -19717,7 +19717,28 @@ run_cmd do
     `DisjointConvexTilings.no_disjoint_seminorm_balls,
     `DisjointConvexTilings.ell1_disjointTiling_balls,
     `DisjointConvexTilings.ell1_disjointTiling_rotund,
-    `DisjointConvexTilings.ell1_conclusions_fail]
+    `DisjointConvexTilings.ell1_conclusions_fail,
+    `BukhGraphMultiplicity.tendsto_Es_div,
+    `BukhGraphMultiplicity.Es_le_div,
+    `BukhGraphMultiplicity.exists_matrix,
+    `BukhGraphMultiplicity.isGreatest_mult_of_not_representable,
+    `BukhGraphMultiplicity.rank_one_correction,
+    `BukhGraphMultiplicity.Es_lower,
+    `BukhGraphMultiplicity.exists_matrix_bounded,
+    `BukhGraphMultiplicity.deficit_isTheta_log,
+    `BukhGraphMultiplicity.exceptional_lower,
+    `BukhGraphMultiplicity.exponential_entries,
+    `BukhGraphMultiplicity.rounding_isLittleO,
+    `BukhGraphMultiplicity.interlacers_cosNum_of_squarefree,
+    `BukhGraphMultiplicity.deficit_cosNum_isTheta,
+    `BukhGraphMultiplicity.Es_cos_21,
+    `BukhGraphMultiplicity.bukh_question,
+    `BukhGraphMultiplicity.infinite_deficit_isTheta_log,
+    `BukhGraphMultiplicity.deficit_lower_sqrt,
+    `BukhGraphMultiplicity.deficit_isTheta_sqrt,
+    `BukhGraphMultiplicity.representable_of_deg_two,
+    `BukhGraphMultiplicity.deficit_bounded,
+    `BukhGraphMultiplicity.deficit_isTheta_of_deg_two]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

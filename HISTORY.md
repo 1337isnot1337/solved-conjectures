@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Lean proof of Bukh's conjecture on graph eigenvalue multiplicity
+
+New Lean modules prove [the limiting multiplicity of every totally real algebraic integer](results/bukh-graph-multiplicity/FORMALIZATION.md), the error estimate and the results on the size of the second term. No published theorem is assumed.
+
 ## 29 December 2026 — Lean proof that Hilbert spaces have no disjoint convex tilings
 
 New Lean modules prove [that no weakly compactly generated Banach space has a disjoint tiling by convex bodies](results/disjoint-convex-tilings/FORMALIZATION.md). This includes all Hilbert spaces. The two published theorems used in the written proof are not needed.

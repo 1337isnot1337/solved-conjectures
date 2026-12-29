@@ -5937,6 +5937,10 @@ The Lean module [`SubmaximalMinorsGin.lean`](../lean/Conjectures/SubmaximalMinor
 
 The Lean module [`PsEarPurity.lean`](../lean/Conjectures/PsEarPurity.lean) disproves the conjecture in every dimension from five on and proves the positive results and the thresholds for two added balls. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/ps-ear-purity/FORMALIZATION.md).
 
+## Bukh’s conjecture on graph eigenvalue multiplicity
+
+The Lean module [`BukhGraphMultiplicity.lean`](../lean/Conjectures/BukhGraphMultiplicity.lean) proves the limiting multiplicity, the statement on integer matrices, the error estimate and the results on the second term. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/bukh-graph-multiplicity/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite
