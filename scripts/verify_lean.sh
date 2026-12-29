@@ -11648,6 +11648,16 @@ modules=(
   Conjectures.ErdosTuranConjugacyClassOrders.ZetaRegion
   Conjectures.ErdosTuranConjugacyClassOrders.ZetaStrip
   Conjectures.ErdosTuranConjugacyClassOrders
+  Conjectures.PathwidthFourBlowups.Basic
+  Conjectures.PathwidthFourBlowups.Cuts
+  Conjectures.PathwidthFourBlowups.Host
+  Conjectures.PathwidthFourBlowups.Padded
+  Conjectures.PathwidthFourBlowups.Potential
+  Conjectures.PathwidthFourBlowups.Separator
+  Conjectures.PathwidthFourBlowups.Spread
+  Conjectures.PathwidthFourBlowups.Subdivision
+  Conjectures.PathwidthFourBlowups.Sweep
+  Conjectures.PathwidthFourBlowups
   Conjectures.WiredMinimalSpanningForestEnds.Amenability
   Conjectures.WiredMinimalSpanningForestEnds.Basic
   Conjectures.WiredMinimalSpanningForestEnds.Behind

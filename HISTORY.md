@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Lean proof on blowups of graphs of pathwidth four
+
+New Lean modules prove that [every proper minor-closed class lies in blowups of graphs of pathwidth four](results/pathwidth-four-blowups/FORMALIZATION.md) with parts of the order of the square root of the number of vertices. Spreading weights, padded partitions and a weighted separator theorem for graphs without a fixed minor are proved as well.
+
 ## 29 December 2026 — Partial Lean proof on wired minimal spanning forests
 
 New Lean modules prove [a condition under which every tree of the wired minimal spanning forest has one end](results/wired-minimal-spanning-forest-ends/FORMALIZATION.md), without any symmetry of the graph. The answer for nonunimodular transitive graphs is derived from two published percolation theorems, which are not proved in Lean.
