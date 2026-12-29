@@ -1,4 +1,6 @@
-# Current research state
+# November research checkpoint
+
+See the [29 December source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/minc/README.md#source-comparison-on-29-december-2026) for the later status of four targets, including the general approximation algorithm and the full zero-diagonal minimum.
 
 Research checkpoint, 20 November 2026 (America/Chicago). Coordination: [issue #139](https://github.com/1337isnot1337/solved-conjectures/issues/139).
 

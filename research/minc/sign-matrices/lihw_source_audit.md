@@ -1,5 +1,7 @@
 # Lih--Wang's conjecture: source audit and continuation state
 
+**Update.** [Barry Dilouya’s 27 December project](https://github.com/bdilouya/lih-wang-lean/tree/487a03d2bada0999007a12ee9977d73f56daaab3) reports a Lean proof of the Lih–Wang conjecture in every order. See the [29 December source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/minc/README.md#source-comparison-on-29-december-2026). The search below records the situation in November.
+
 Checked on 2026-11-20. No full proof or counterexample was obtained.
 This note adds no conjecture resolution to the campaign count.
 

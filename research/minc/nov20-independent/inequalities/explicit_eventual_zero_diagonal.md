@@ -1,5 +1,7 @@
 # An explicit eventual zero-diagonal minimum
 
+**Subsequent work.** [Yair Lavi’s 29 November preprint](https://yair-lavi.com/publications/zero-diagonal-permanent-minimum/index.html) treats every order from two. It cites the threshold here on [page 1](https://yair-lavi.com/publications/zero-diagonal-permanent-minimum/paper.pdf#page=1) and credits the project’s centered Gaussian representation on [page 2](https://yair-lavi.com/publications/zero-diagonal-permanent-minimum/paper.pdf#page=2).
+
 Date: 20 November 2026 (America/Chicago).
 
 Status: proof independently [reviewed](../compound/eventual_zero_diagonal_review.md).
@@ -354,8 +356,8 @@ Primary inputs:
    and [uniform local theorem](uniform_radial_permanent.md), with their
    independent reviews and exact diagnostic scripts.
 
-The [live C44 catalogue](https://yair-lavi.com/mincs-list/conjecture-44/index.html)
-already reports multicolumn lower bounds and shrinking confinement.
+On 20 November the [C44 catalogue](https://yair-lavi.com/mincs-list/conjecture-44/index.html)
+already reported multicolumn lower bounds and shrinking confinement.
 Equation (5) is presented as an explicit reconstruction from published
 inputs, not a claim to have originated that method. The application of
 the local theorem to obtain the explicit eventual range is independently

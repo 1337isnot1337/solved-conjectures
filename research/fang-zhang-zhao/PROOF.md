@@ -1,6 +1,6 @@
 # Fang–Zhang–Zhao conjecture
 
-**Withdrawn as a discovery.** [Principia Math in Progress, MathDB 368345](https://github.com/PrincipiaMathOrg/math-solutions/blob/c18609e47b635722206b9a2e9dcd402d0edcfb0a/mathdb/368345/solution.tex) had already disproved the arXiv version of Conjecture 4.3 for every $`m\ge4`$. See the [24 November withdrawal](https://github.com/1337isnot1337/solved-conjectures/issues/160#issuecomment-7125291409). This file preserves the project’s argument of 21 November 2026.
+**Withdrawn as a discovery.** [Principia Math in Progress, MathDB 368345](https://github.com/PrincipiaMathOrg/math-solutions/blob/c18609e47b635722206b9a2e9dcd402d0edcfb0a/mathdb/368345/solution.tex) had already disproved the arXiv version of Conjecture 4.3 for every $`m\ge4`$. See the [21 November withdrawal](https://github.com/1337isnot1337/solved-conjectures/commit/194b5b93fc539fec57926516453b969ad7fd4421) and [24 November issue closure](https://github.com/1337isnot1337/solved-conjectures/issues/160#issuecomment-7125291409). This file preserves the project’s argument of 21 November 2026.
 
 ## Original conjecture
 

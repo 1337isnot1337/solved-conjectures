@@ -2,13 +2,22 @@
 
 Research started 20 November 2026. Coordination: [issue #139](https://github.com/1337isnot1337/solved-conjectures/issues/139).
 
-## Scope
+## Source comparison on 29 December 2026
 
-Only full open entries on [Yair Lavi’s Minc list](https://yair-lavi.com/mincs-list/) are eligible. The source marks 24 entries open at the start of this investigation. A finite-order extension, a conditional implication, a bound, an algorithm that merely enumerates the definition, or a renamed subproblem is not a completed entry. No Lean verification is in scope.
+The assignment table preserves the 24 entries marked open when the November investigation began. [Yair Lavi’s list](https://yair-lavi.com/mincs-list/) now records answers for four of those entries. Twenty still carry the open label. These are the list’s assessments. This check compared the statements and attributions without refereeing the proofs or replaying Lean.
 
-**Completed unqualified entries: 0.** One complete candidate theorem now gives a general FPRAS for the approximation formulation of Problem 18. Its exact scope, proof and priority audit are recorded below. A separate complete proposed proof now resolves the named Pula–Song–Wanless subsidiary conjecture, with a repaired reduction and independent uniqueness proof; it does not count as a full solution of Problems 14 or 15. A further complete proposed proof now resolves Malek's named subpermanent endpoint conjecture in the site's linked survey; its stricter source-chain eligibility limit is stated below. No exact polynomial-time Perron computation is claimed.
+- **Problem 18.** [Lavi’s entry](https://yair-lavi.com/mincs-list/problem-18/index.html) credits Cinna Davis and GPT-6.2 Astra and reports an independent check of the [general randomized approximation algorithm](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/perron-root-permanental-compounds/README.md). The earlier approximation algorithms required positive diagonal or symmetry up to diagonal similarity. Exact polynomial-time computation and Problem 17 on characteristic polynomials are separate questions.
+- **Conjecture 30.** The [11 November deposit by Zhouding Liu](https://zenodo.org/records/24132163) already covers the full inequality for complex Hermitian positive semidefinite matrices. [Teng Zhang](https://arxiv.org/pdf/2612.07595v1#page=2) cites Liu and gives another proof. See [Lavi’s record](https://yair-lavi.com/mincs-list/conjecture-30/index.html). The obstructions in this directory concern particular approaches.
+- **Conjecture 34.** [Barry Dilouya’s 27 December Lean project](https://github.com/bdilouya/lih-wang-lean/tree/487a03d2bada0999007a12ee9977d73f56daaab3) reports the Lih–Wang inequality in every order for the stated range $`1/2\le\alpha\le1`$. It credits OpenAI Codex agents for the mathematics and code. [Lavi’s entry](https://yair-lavi.com/mincs-list/conjecture-34/index.html) gives the same range.
+- **Conjecture 44.** The [20 November project note](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/minc/nov20-independent/inequalities/explicit_eventual_zero_diagonal.md) treats $`n\ge2\cdot10^{13}`$. [Yair Lavi’s 29 November preprint](https://yair-lavi.com/publications/zero-diagonal-permanent-minimum/index.html) proves the minimum and uniqueness from order two. On [page 2](https://yair-lavi.com/publications/zero-diagonal-permanent-minimum/paper.pdf#page=2) Lavi credits the [centered Gaussian representation](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/minc/nov20-independent/sign/centered_permanental_coefficients.md) used in Appendix B.
 
-[Current proof gaps and continuation state](NEXT.md) give a compact reading order for the latest work.
+## Scope of the original investigation
+
+Only full open entries on [Yair Lavi’s Minc list](https://yair-lavi.com/mincs-list/) are eligible. The source marked 24 entries open at the start of this investigation. A finite-order extension, a conditional implication, a bound, an algorithm that merely enumerates the definition, or a renamed subproblem is not a completed entry. No Lean verification is in scope.
+
+**November campaign count under the original rules, 0 unqualified entries.** One complete candidate theorem now gives a general FPRAS for the approximation formulation of Problem 18. Its exact scope, proof and priority audit are recorded below. A separate complete proposed proof now resolves the named Pula–Song–Wanless subsidiary conjecture, with a repaired reduction and independent uniqueness proof; it does not count as a full solution of Problems 14 or 15. A further complete proposed proof now resolves Malek's named subpermanent endpoint conjecture in the site's linked survey; its stricter source-chain eligibility limit is stated below. No exact polynomial-time Perron computation is claimed.
+
+[Original proof gaps and continuation state](NEXT.md) give a compact reading order for the latest work.
 
 ## Rank-two matrices and two row types
 
