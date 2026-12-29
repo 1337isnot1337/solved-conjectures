@@ -10,6 +10,10 @@
 
 **Large girth.** [Saman Farhat, Theorem 1.1](https://hexagonmath.org/pdf/2612.09660v1#page=2) gives a square rainbow decomposition for $`n`$ disjoint bases of a rank-$`n`$ matroid of girth at least $`n-q+1`$. For an integer $`q\ge2`$ it suffices that $`n\ge(q+1)(2q-1)`$ for $`q\ge3`$, or $`n\ge11`$ for $`q=2`$. Equivalently, the girth hypothesis asks that every set of at most $`n-q`$ elements of the union be independent. The project instead prescribes the flag blocks.
 
+**Special matroids.** For $`m\ge r`$ input bases of rank $`r`$, [Yan-Cheng Lin, Theorems 1.1 and 1.2](https://hexagonmath.org/pdf/2612.01857v1#page=1) obtains an exact decomposition for pairwise disjoint bases of a split matroid. With overlaps and repetitions allowed, Lin obtains the same conclusion if the simplification of the restriction to the union of the bases, or its dual, is paving. Both results include $`m=r`$.
+
+**Different matroids.** [Saman Farhat, Theorem 1](https://hexagonmath.org/pdf/2612.09042v1#page=1) allows $`k`$ matroids of rank $`m`$ on the union of $`m`$ disjoint rows, each spanning every matroid. For $`m\ge L(k)`$ with $`L(k)=(2\sqrt{2}+o(1))k^{3/2}`$, one can choose disjoint transversals, one basis for each matroid. This need not use all entries of the rows.
+
 **Lean status:** partial. [`RotaFlagBlockTilings.lean`](../../lean/Conjectures/RotaFlagBlockTilings.lean) proves the prescribed-block criterion, its sharpness, the separate-budget criterion and the flag transfer with only the standard axioms. The transfer takes the square Rota statement for each nonunit quotient layer as an explicit hypothesis, as the written proof does. The other notes are not formalized. See the [formalization scope](FORMALIZATION.md).
 
 An elementary Hall criterion tiles a bipartite grid by square blocks respecting specified row groups. The criterion is sharp under separate bounds on missing row and column adjacencies. It converts local square rearrangements of quotient bases into a full transversal decomposition for bases adapted to a common flag, subject to stated resource conditions. Neither an arbitrary flag instance nor the full conjecture is resolved.

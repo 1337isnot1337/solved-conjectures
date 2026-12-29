@@ -10,6 +10,12 @@
 
 **Few exceptional rows.** [Scott Schubr’s block reduction](https://zenodo.org/records/25646370/files/rotas_basis_conjecture_with_two_exceptional_bases_ed7.pdf#page=1) permits two arbitrary exceptional bases, three when $`n\ne5`$, and four when $`4\mid n`$, with all other bases copies of a common basis. Combining it with Uyar’s rank-five theorem removes the exception for three rows. Here the sum of exchange distances is bounded by $`n`$, so more rows can differ by small amounts.
 
+**Doubling the rows.** [Tomás Correia, Theorem 4(a)](https://zenodo.org/records/25406096/files/rota-basis-four-row-types.pdf#page=2) treats a list of $`n`$ rows of four basis types with arbitrary multiplicities adding to $`n`$. Doubling each row gives a decomposition into $`2n`$ rainbow bases. Theorems 1–3 give results for specified multiplicity patterns without doubling. The exchange-distance condition here uses one copy of each input row and does not bound the number of types.
+
+**Packing and covering.** For $`n`$ bases of any rank-$`n`$ matroid, [Peiwei Wu and Qian Peng, Corollary 2 and Theorem 3](https://zenodo.org/records/25066900/files/main.pdf#page=2) cover all labelled occurrences by at most $`n+O(n^{2/3}(\log(2n))^{1/3})`$ transversal bases and pack at least $`n-O(n^{11/12}(\log(2n))^{1/3})`$ disjoint ones. A decomposition requires exactly $`n`$ disjoint bases.
+
+**Special matroids.** For $`m\ge r`$ input bases of rank $`r`$, [Yan-Cheng Lin, Theorems 1.1 and 1.2](https://hexagonmath.org/pdf/2612.01857v1#page=1) obtains an exact decomposition for pairwise disjoint bases of a split matroid. With overlaps and repetitions allowed, Lin obtains the same conclusion if the simplification of the restriction to the union of the bases, or its dual, is paving. Both results include $`m=r`$.
+
 **Lean status:** none. Direct written audit only; no independent review or priority claim.
 
 For any rank-n matroid, n input bases at total exchange distance at most n from a common reference basis have a full transversal decomposition. The sole relevant Latin-square obstruction is repaired by contracting to rank two and swapping two entries in one row. A separate local-lemma theorem allows superlinear total defects when fundamental-circuit dependencies are sparse. A separate online theorem lets the last basis be chosen from any rank-preserving extension after the earlier rows are arranged, under sparse dependency and shift hypotheses. The unrestricted conjecture remains open.
