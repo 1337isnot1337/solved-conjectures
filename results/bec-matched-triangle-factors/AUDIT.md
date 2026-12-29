@@ -8,6 +8,8 @@ The named conjecture is due to [Bollobás and Eldridge (1978)](https://doi.org/1
 
 The search reports below are dated. On 27 December 2026 [Wu and Peng](https://hexagonmath.org/2612.08993v1) posted a proof claim for all sufficiently large orders under the exact degree-product condition $`(a+1)(b+1)\le n+1`$. Their account assigns Lean proofs to auxiliary results and a written proof to the large-order result. We have not verified that proof. The claim allows possible exceptions at small orders. Our [stability and grid results](README.md) include structural conclusions beyond existence of a packing.
 
+**Versions of the packing claim.** Both Zenodo versions appeared on 26 December. [Wu and Peng’s first version](https://zenodo.org/records/25660217/files/main.pdf#page=1) assumes that both maximum degree bounds are sufficiently large. The [second version](https://zenodo.org/records/25661699/files/main.pdf#page=1) assumes that the order is sufficiently large and includes fixed values of the smaller degree bound. Both impose $`(a+1)(b+1)\le n+1`$. The all-large-orders claim therefore predates the 27 December listing.
+
 Two other December papers treat different restrictions. [Kang, Kim and Zhang](https://arxiv.org/abs/2612.33206) give packing bounds involving fractional chromatic number. See the [triangle-free comparison](../abss-triangle-free-packing/README.md) for the neighborhood condition. [Kim and Xiang](https://arxiv.org/abs/2612.29071) characterize the clique sizes that always allow packing a disjoint union of cliques under an edge degree-sum condition on the other graph.
 
 ## Prior-resolution screen, 11 December 2026

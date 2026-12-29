@@ -4,6 +4,8 @@
 
 In a nontrivial pairwise balanced design on $`v`$ points with a point-transitive abelian automorphism group, at least $`v`$ blocks have one size. A power improvement over the square-root lower bound also holds for finite noncollinear point sets in a projective plane over any field. For $`O(v)`$ blocks cut from boundedly many quadratic layers in large characteristic, a size occurs $`\Omega(v^{3/4})`$ times on any positive-density point set, and $`\Omega(v)`$ times on full rows of positive density.
 
+**The unrestricted problem.** [Jonathan Agustin](https://zenodo.org/records/25118116/files/Agustin_2026_Erdos_734.pdf#page=1) reports that for all sufficiently large $`v`$, every proper pairwise balanced design on $`v`$ points has more than $`(41/25)\sqrt v`$ blocks of one size. This concerns [Erdős 734](https://www.erdosproblems.com/734) without any symmetry assumption. The linear bound here uses the transitive abelian action. We compared the statements only.
+
 **External Lean proof.** [@kaiyue’s Lean proof](https://prove2.me/submissions/9afefaa8-54c5-4913-a3ba-7487328c4911) covers the transitive abelian action theorem. Other design questions have different hypotheses. [Source comparison](../../docs/verification/prior-art-audit-20261214/lean-credit.md).
 
 The abelian bound is attained by the Fano plane. For unrestricted finite linear spaces, it remains open whether every sufficiently large order admits a design with maximum block-size multiplicity of order the square root of the number of points. [Erdős and Purdy, §2](https://users.renyi.hu/~p_erdos/1978-42.pdf)

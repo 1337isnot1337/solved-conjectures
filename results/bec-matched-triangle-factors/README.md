@@ -2,6 +2,8 @@
 
 **Update on 28 December.** [Peiwei Wu and Qian Peng](https://hexagonmath.org/pdf/2612.08993v1#page=1) report a proof for all sufficiently large orders with no restriction on the ratio of the degrees. Their paper credits the stability and grid arguments here. The claim has not been independently checked in this review. It leaves possible small exceptions separate. The status remarks below describe the scope at the time of each partial result.
 
+**Versions of the packing claim.** Both Zenodo versions appeared on 26 December. [Wu and Peng’s first version](https://zenodo.org/records/25660217/files/main.pdf#page=1) assumes that both maximum degree bounds are sufficiently large. The [second version](https://zenodo.org/records/25661699/files/main.pdf#page=1) assumes that the order is sufficiently large and includes fixed values of the smaller degree bound. Both impose $`(a+1)(b+1)\le n+1`$. The all-large-orders claim therefore predates the 27 December listing.
+
 **Lean status:** none.
 
 ## Stability at the degree-product threshold

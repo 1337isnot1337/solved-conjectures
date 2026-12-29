@@ -8,10 +8,12 @@ The search receipt below missed an earlier draft. The [8 December file inventory
 
 [Bennet Luis Koch’s paper](https://zenodo.org/records/25136618/files/Koch-1011.pdf#page=1) credits the project’s ranges and reports two improvements. Its $`M_r(n)`$ is the edge maximum, so the forcing threshold is $`M_r(n)+1`$.
 
-| Colors | This project | Koch, Theorem 1 |
+| Colors | This project | Koch, 12 December, Theorem 1 |
 | --- | --- | --- |
 | Six | Exact formula from order 372 | Same formula from order 170. It fails at every order from 40 through 107. |
 | Seven | $`M_7(n)=\lfloor(n-23)^2/4\rfloor+C_7`$ from order 12,675 with $`-191\le C_7\le276`$ | Same form from order 8,887 with $`-191\le C_7\le241`$ |
+
+**Later comparison.** [Koch’s 27 December revision, Theorem 1](https://zenodo.org/records/25685165/files/Koch-1011.pdf#page=1) reports the same six-color cutoff of 170 as his 12 December paper. For seven colors it reduces his cutoff from 8,887 to 2,987, retaining $`-191\le C_7\le241`$. This gives a range for the constant and a sufficient order for the formula. The exact constant and least such order are separate questions. We have not checked the revised computation.
 
 This comparison uses the stated theorems. We did not replay either external computation.
 
