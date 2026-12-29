@@ -1,5 +1,15 @@
 # Verification
 
+## Continued fractions, apex forests and matrix rings
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed these Lean formalizations with Claude Opus 5.6. The linked guides credit the written arguments separately.
+
+| Proof guide | What Lean checks | Contribution | Modules and declarations checked |
+| --- | --- | --- | --- |
+| [Continued fractions](../results/queffelec-continued-fraction-normal/FORMALIZATION.md) | Partial. The construction uses a nondecreasing unbounded digit bound. Computability of an example remains outside Lean. | [#3867](https://github.com/1337isnot1337/solved-conjectures/pull/3867) | [24 modules, 14 declarations](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52566574277/job/162648437456) |
+| [Apex forests](../results/apex-forest-blowups/FORMALIZATION.md) | Lean proves both theorems and the corollary, including the excluded grid theorem used in the proof. The extra height estimate in Remark 1 remains outside Lean. | [#3869](https://github.com/1337isnot1337/solved-conjectures/pull/3869) | [9 modules, 13 declarations](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52568840784/job/162655513436) |
+| [Matrix subrings](../results/mauldin-matrix-subrings/FORMALIZATION.md) | Partial. The classification and gap theorem use `ODSTheorem` for Fourier decay. The examples and the classification above dimension two do not use it. | [#3870](https://github.com/1337isnot1337/solved-conjectures/pull/3870) | [21 modules, 17 declarations](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52572434018/job/162668154031) |
+
 ## Twelve Lean formalizations
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed these Lean proofs with Claude Opus 5.6. The result links lead to the hypotheses and scope of each proof. The last column links to the check of the submitted Lean declarations.
@@ -795,7 +805,9 @@ The Lean module [`CantorMahlerKoksma.lean`](../lean/Conjectures/CantorMahlerKoks
 
 ## Queffélec’s question on normal continued fractions and low digit complexity
 
-The [construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/queffelec-continued-fraction-normal/PROOF.md) adds four ones at a time. Continued fraction cylinder estimates on translated grids control all sufficiently long prefixes in each new word. Counting the possible offsets gives the full interval of complexity ratios. The [lower bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/queffelec-continued-fraction-normal/LOWER.md) uses a two-sided complexity theorem, a count of one-sided gaps and continued fraction folding. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/queffelec-continued-fraction-normal/REVIEW.md) identifies two independent internal readings of each proof and the versions checked. The [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/queffelec-continued-fraction-normal/SOURCES.md) distinguishes normality for the Gauss map from normality in integer bases. These written proofs have no Lean verification.
+The [construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/queffelec-continued-fraction-normal/PROOF.md) adds four ones at a time. Continued fraction cylinder estimates on translated grids control all sufficiently long prefixes in each new word. Counting the possible offsets gives the full interval of complexity ratios. The [lower bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/queffelec-continued-fraction-normal/LOWER.md) uses a two-sided complexity theorem, a count of one-sided gaps and continued fraction folding. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/queffelec-continued-fraction-normal/REVIEW.md) identifies two independent internal readings of each proof and the versions checked. The [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/queffelec-continued-fraction-normal/SOURCES.md) distinguishes normality for the Gauss map from normality in integer bases.
+
+The Lean module [`QueffelecContinuedFractionNormal.lean`](../lean/Conjectures/QueffelecContinuedFractionNormal.lean) proves the construction for every nondecreasing unbounded digit bound, with continuum many examples, the full interval of complexity limits, the sharp bound under gap drops, and the lower-bound theorem with its word lemma and corollary. No published theorem is assumed. The computability of one example for computable $`\theta`$ and $`A`$ is not formalized. The `scripts/verify_lean.sh` package check includes these modules. See the [formalization scope](../results/queffelec-continued-fraction-normal/FORMALIZATION.md).
 
 ## Recurrent continued fraction patterns in integer multiples
 
@@ -6128,10 +6140,6 @@ The Lean module [`FreeGroupsSuitableSets.lean`](../lean/Conjectures/FreeGroupsSu
 The Lean module [`PolynomialRemovalThresholdsDense.lean`](../lean/Conjectures/PolynomialRemovalThresholdsDense.lean) proves the lower bound, the local-to-global theorem and the density of the threshold values. It also proves the homomorphism threshold bound for nonempty finite graphs and the product result for circular colourings. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/polynomial-removal-thresholds-dense/FORMALIZATION.md).
 
 Farzan Ahmed Hossain and Claude Opus 5.6 contributed [#3863](https://github.com/1337isnot1337/solved-conjectures/pull/3863). [Run 52562164736](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52562164736/job/162632181421) checked the 16 modules and audited 21 declarations.
-
-## Queffélec’s question on normal continued fractions and low digit complexity
-
-The Lean module [`QueffelecContinuedFractionNormal.lean`](../lean/Conjectures/QueffelecContinuedFractionNormal.lean) proves the construction with continuum many examples, the full interval of complexity limits, the sharp bound under gap drops, and the lower-bound theorem with its word lemma and corollary. No published theorem is assumed. The computability of one example for computable $`\theta`$ and $`A`$ is not formalized. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/queffelec-continued-fraction-normal/FORMALIZATION.md).
 
 ## The separable derangement limit
 
