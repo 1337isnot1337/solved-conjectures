@@ -8,6 +8,8 @@ A set $`S`$ of vertices is in general position if no three of them lie on a shor
 
 [Welton, Khudairi and Tuite](https://oro.open.ac.uk/98050/9/98050final.pdf#page=9) asked whether every graph has a terminal set. Their Theorems 4 and 5 cover diameters two and three, and a complete graph is itself a terminal set. Thus four is the smallest possible diameter of a connected counterexample.
 
+**Diameter three.** [Zixuan He, Section 2](https://worldresearchstate.com/research/papers/WRS-P013038/v/1/paper.pdf#page=2) points out a gap in the printed selection rule for Theorem 5 and gives a repair. Choose the least distance vector over the entire candidate pool before taking a maximal clique in that class. The existence statement survives. The diameter-four construction here is independent of this repair.
+
 ## Proof
 
 1. [A finite metric with no terminal set](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/welton-khudairi-tuite-terminal-set/METRICS.md). In a metric with distances two, three and four the only obstruction to general position is a triangle with sides two, two and four. We use a finite extension theorem to put an unwitnessed point outside every possible candidate.

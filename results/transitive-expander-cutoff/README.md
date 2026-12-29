@@ -39,6 +39,8 @@ invariance assumption on the steps.
 
 ## Profiles from a prescribed starting vertex
 
+[Zixuan He’s 14 December paper](https://worldresearchstate.com/research/papers/WRS-P009492/v/1/paper.pdf#page=1) realizes every continuous nonincreasing total-variation profile with limits one and zero for simple random walk in continuous time on Cayley graphs of elementary abelian two-groups. The window $`w_n`$ there satisfies $`\sqrt{t_n}=o(w_n)`$ and $`w_n=o(t_n)`$. The degrees can grow. The result here fixes the degree and the start and studies the $`\sqrt{T}`$ window.
+
 How can the distance from equilibrium change near a large time $`T`$? Fix a degree $`d\ge3`$ and take rate-one continuous-time simple random walks on finite connected simple $`d`$-regular graphs of increasing order $`N`$ with a uniform positive spectral gap. Choose one starting vertex $`x`$ on each graph. Write $`d_x(t)`$ for total variation distance from uniform and put $`v=(d-2)/d`$.
 
 The [classification](profile-realization.md) gives all possible pointwise limits as $`T\to\infty`$. Every such curve is a mixture of translates of a single Gaussian tail,
