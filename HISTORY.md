@@ -8,6 +8,14 @@ Prove2Me verified [eleven more goals](https://github.com/1337isnot1337/solved-co
 
 The [formalization guide](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/formalization.md) now counts both sides of the delay-period classification, fixed-index oscillation for the Xi coefficients and the lower general position product gap. It also records partial proofs for convex subsets, ordinal graphs and disjoint-type guessing. All six entries keep their earlier-work credits and remain unranked.
 
+## 29 December 2026 — Lean proof on automorphisms of free pro-p groups
+
+New Lean modules prove that [the automorphisms of determinant 1 of a free pro-p group do not form a perfect group](results/free-pro-p-perfect-automorphisms/FORMALIZATION.md), and determine the quotient of the commensurator by the subgroup that they generate. Free pro-p groups of finite rank are constructed as well.
+
+## 29 December 2026 — Lean proof on blowups of graphs of pathwidth four
+
+New Lean modules prove that [every proper minor-closed class lies in blowups of graphs of pathwidth four](results/pathwidth-four-blowups/FORMALIZATION.md) with parts of the order of the square root of the number of vertices. Spreading weights, padded partitions and a weighted separator theorem for graphs without a fixed minor are proved as well.
+
 ## 29 December 2026 — Lean proof on orders of random conjugacy classes
 
 New Lean modules prove [the limit law asked for by Erdős and Turán](results/erdos-turan-conjugacy-class-orders/FORMALIZATION.md) for the first prime power that does not divide the order of a random conjugacy class, with both total variation theorems. The prime number theorem with a remainder term is proved as well.

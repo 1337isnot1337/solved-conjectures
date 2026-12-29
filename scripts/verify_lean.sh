@@ -11648,6 +11648,36 @@ modules=(
   Conjectures.ErdosTuranConjugacyClassOrders.ZetaRegion
   Conjectures.ErdosTuranConjugacyClassOrders.ZetaStrip
   Conjectures.ErdosTuranConjugacyClassOrders
+  Conjectures.PathwidthFourBlowups.Basic
+  Conjectures.PathwidthFourBlowups.Cuts
+  Conjectures.PathwidthFourBlowups.Host
+  Conjectures.PathwidthFourBlowups.Padded
+  Conjectures.PathwidthFourBlowups.Potential
+  Conjectures.PathwidthFourBlowups.Separator
+  Conjectures.PathwidthFourBlowups.Spread
+  Conjectures.PathwidthFourBlowups.Subdivision
+  Conjectures.PathwidthFourBlowups.Sweep
+  Conjectures.PathwidthFourBlowups
+  Conjectures.FreeProPPerfectAutomorphisms.Abelianization
+  Conjectures.FreeProPPerfectAutomorphisms.Adapted
+  Conjectures.FreeProPPerfectAutomorphisms.Automorphism
+  Conjectures.FreeProPPerfectAutomorphisms.Basic
+  Conjectures.FreeProPPerfectAutomorphisms.Commensurator
+  Conjectures.FreeProPPerfectAutomorphisms.Cover
+  Conjectures.FreeProPPerfectAutomorphisms.Existence
+  Conjectures.FreeProPPerfectAutomorphisms.Extension
+  Conjectures.FreeProPPerfectAutomorphisms.Family
+  Conjectures.FreeProPPerfectAutomorphisms.Frattini
+  Conjectures.FreeProPPerfectAutomorphisms.Hom
+  Conjectures.FreeProPPerfectAutomorphisms.IndexDet
+  Conjectures.FreeProPPerfectAutomorphisms.Kernel
+  Conjectures.FreeProPPerfectAutomorphisms.LinAlg
+  Conjectures.FreeProPPerfectAutomorphisms.ModP
+  Conjectures.FreeProPPerfectAutomorphisms.Padic
+  Conjectures.FreeProPPerfectAutomorphisms.Quotient
+  Conjectures.FreeProPPerfectAutomorphisms.Schreier
+  Conjectures.FreeProPPerfectAutomorphisms.Volume
+  Conjectures.FreeProPPerfectAutomorphisms
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

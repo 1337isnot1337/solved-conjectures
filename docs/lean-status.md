@@ -621,6 +621,8 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 | Chen’s diameter bound for neighbor counts | Complete | [Scope](../results/chen-diameter-conjecture/FORMALIZATION.md) |
 | Kulesza’s question on metric completions and dimension | Complete | [Scope](../results/metric-completions-ind/FORMALIZATION.md) |
 | Erdős–Turán on orders of conjugacy classes | Complete | [Scope](../results/erdos-turan-conjugacy-class-orders/FORMALIZATION.md) |
+| Distel and coauthors on blowups of graphs of bounded pathwidth | Complete | [Scope](../results/pathwidth-four-blowups/FORMALIZATION.md) |
+| Barnea and coauthors on perfect automorphism groups of free pro-p groups | Complete | [Scope](../results/free-pro-p-perfect-automorphisms/FORMALIZATION.md) |
 
 The full verification receipts are collected in [Lean verification checkpoints, part 1](lean-checkpoints-1.md), [Lean verification checkpoints, part 2](lean-checkpoints-2.md).
 
