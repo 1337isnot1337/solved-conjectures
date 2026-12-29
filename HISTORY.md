@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Lean proof on lemniscate area and transfinite diameter
+
+The [Lean proof](results/erdos-continuum-lemniscate-area/FORMALIZATION.md) shows that the infimum of lemniscate area for zeros in a continuum of capacity $`1-c`$ has order $`c^2`$. It also proves the weak fourth-power bound for derivatives of inverse conformal maps and gives the order of the infimum for zeros in a disk.
+
 ## 29 December 2026 — Earlier answers on limit shapes, mixing shifts and dangerous digraphs
 
 [Wentao Li and ChatGPT](https://github.com/VictorLiwentao/fpp-limit-shapes/blob/912139b0eec60475cbcad86ec3563b0e3517da30/fpp-shapes.pdf) gave an earlier criterion for planar limit shapes. Zixuan He answered [Li and Liao’s Question 5.9](https://worldresearchstate.com/research/papers/WRS-P001793/v/1/paper.pdf#page=2) and disproved [Beringer’s Conjecture B](https://worldresearchstate.com/research/papers/WRS-P007867/v/1/paper.pdf#page=3). We moved former ranks 51, 400 and 414 to the unranked supplements, retaining the extensions and Lean proofs. The other 621 results keep their relative order.

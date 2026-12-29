@@ -919,7 +919,7 @@ These entries have later solutions, pending claims or earlier work that affects 
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Erdős on lemniscate area and transfinite diameter](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-continuum-lemniscate-area/README.md) | If all roots of a monic polynomial lie in a continuum of transfinite diameter $`1-c`$, the area of its closed unit lemniscate is at least a constant times $`c^2`$. Roots on a segment give area at most $`16\pi c^2`$ for a suitable degree, for each $`0\lt c\lt1`$. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-continuum-lemniscate-area/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-continuum-lemniscate-area/REVIEW.md) |
+| [Erdős on lemniscate area and transfinite diameter](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-continuum-lemniscate-area/README.md) | If all roots of a monic polynomial lie in a continuum of transfinite diameter $`1-c`$, the area of its closed unit lemniscate is at least a constant times $`c^2`$. Roots on a segment give area at most $`16\pi c^2`$ for a suitable degree, for each $`0\lt c\lt1`$. | ✅ Complete | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-continuum-lemniscate-area/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-continuum-lemniscate-area/REVIEW.md) · [Lean scope](results/erdos-continuum-lemniscate-area/FORMALIZATION.md) |
 
 ## Do kernels of all subdivisions rule out paradoxes?
 

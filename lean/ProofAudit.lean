@@ -20633,7 +20633,18 @@ run_cmd do
     `HouWangEvenLinearStars.extra_trace_four,
     `HouWangEvenLinearStars.allowed_four_counts,
     `HouWangEvenLinearStars.coreSize_four,
-    `HouWangEvenLinearStars.star_turan_number_four]
+    `HouWangEvenLinearStars.star_turan_number_four,
+    `ErdosContinuumLemniscateArea.theorem_one,
+    `ErdosContinuumLemniscateArea.theorem_one_connected,
+    `ErdosContinuumLemniscateArea.area_infima,
+    `ErdosContinuumLemniscateArea.theorem_two,
+    `ErdosContinuumLemniscateArea.theorem_two_conformal,
+    `ErdosContinuumLemniscateArea.theorem_two_sharp,
+    `ErdosContinuumLemniscateArea.variance_disk,
+    `ErdosContinuumLemniscateArea.proposition_three,
+    `ErdosContinuumLemniscateArea.disk_all_degrees,
+    `ErdosContinuumLemniscateArea.isBounded_of_capacity_pos,
+    `ErdosContinuumLemniscateArea.lemniscateArea_one]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
