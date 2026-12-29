@@ -2878,3 +2878,4 @@ import Conjectures.EdgeCriticalTreeTriples
 import Conjectures.UpeHigherMixing
 import Conjectures.HindmanStraussLargeness
 import Conjectures.EffectiveSelfSimilarNormality
+import Conjectures.BugeaudCantorSelfNormal

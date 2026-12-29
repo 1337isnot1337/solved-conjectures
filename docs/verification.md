@@ -715,7 +715,7 @@ The [general proof](https://github.com/1337isnot1337/solved-conjectures/blob/mai
 
 ## Bugeaud’s self-normality question for Cantor parameters
 
-The [parameter proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-cantor-self-normal/PROOF.md) stops each coding at the orbit scale and bounds the number of branches by a conditional second-moment estimate. It shows that every limiting orbit distribution is invariant and dominated by a mixture of affine images. The [fixed-base proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-cantor-self-normal/RIGIDITY.md) uses full digit cylinders and Shmerkin’s convolution theorem to identify the limit. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-cantor-self-normal/REVIEW.md) gives the exact versions and the scope of the independent internal readings. The [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-cantor-self-normal/SOURCES.md) explains the singular parameter question. These written proofs have no Lean verification.
+The [parameter proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-cantor-self-normal/PROOF.md) stops each coding at the orbit scale and bounds the number of branches by a conditional second-moment estimate. It shows that every limiting orbit distribution is invariant and dominated by a mixture of affine images. The [fixed-base proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-cantor-self-normal/RIGIDITY.md) uses full digit cylinders and Shmerkin’s convolution theorem to identify the limit. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-cantor-self-normal/REVIEW.md) gives the exact versions and the scope of the independent internal readings. The [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-cantor-self-normal/SOURCES.md) explains the singular parameter question. The [Lean formalization](../results/bugeaud-cantor-self-normal/FORMALIZATION.md) is partial and assumes Shmerkin’s theorem.
 
 ## Bugeaud’s digit frequencies and the dimension of badly approximable sets
 
@@ -6052,6 +6052,10 @@ The Lean module [`ErdosTuranConjugacyClassOrders.lean`](../lean/Conjectures/Erdo
 ## Algom’s problem on the rate of equidistribution for self-similar measures
 
 The Lean module [`EffectiveSelfSimilarNormality.lean`](../lean/Conjectures/EffectiveSelfSimilarNormality.lean) proves the discrepancy rate, its joint and power-saving versions, the bounds for continuous functions and functions of bounded variation, and the absence of a rate common to all continuous functions. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/effective-self-similar-normality/FORMALIZATION.md).
+
+## Bugeaud’s self-normality question for Cantor parameters
+
+The Lean module [`BugeaudCantorSelfNormal.lean`](../lean/Conjectures/BugeaudCantorSelfNormal.lean) proves the parameter theorem, the fixed-base theorem and the Cantor case from one explicit hypothesis, Shmerkin’s Theorem 7.2 on convolutions of self-similar measures. The invariant probability is constructed and shown to be unique without the hypothesis. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/bugeaud-cantor-self-normal/FORMALIZATION.md).
 
 ## The separable derangement limit
 

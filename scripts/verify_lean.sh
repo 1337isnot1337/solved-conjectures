@@ -11829,6 +11829,30 @@ modules=(
   Conjectures.EffectiveSelfSimilarNormality.Walk
   Conjectures.EffectiveSelfSimilarNormality.WalkScale
   Conjectures.EffectiveSelfSimilarNormality
+  Conjectures.BugeaudCantorSelfNormal.Avoid
+  Conjectures.BugeaudCantorSelfNormal.Blocks
+  Conjectures.BugeaudCantorSelfNormal.BranchAverage
+  Conjectures.BugeaudCantorSelfNormal.Branches
+  Conjectures.BugeaudCantorSelfNormal.Chernoff
+  Conjectures.BugeaudCantorSelfNormal.Conditioning
+  Conjectures.BugeaudCantorSelfNormal.Core
+  Conjectures.BugeaudCantorSelfNormal.Counting
+  Conjectures.BugeaudCantorSelfNormal.Cylinders
+  Conjectures.BugeaudCantorSelfNormal.Domination
+  Conjectures.BugeaudCantorSelfNormal.Gap
+  Conjectures.BugeaudCantorSelfNormal.Localize
+  Conjectures.BugeaudCantorSelfNormal.Mean
+  Conjectures.BugeaudCantorSelfNormal.Orbit
+  Conjectures.BugeaudCantorSelfNormal.Parameter
+  Conjectures.BugeaudCantorSelfNormal.Reduce
+  Conjectures.BugeaudCantorSelfNormal.Rigidity
+  Conjectures.BugeaudCantorSelfNormal.SelfSimilar
+  Conjectures.BugeaudCantorSelfNormal.Shmerkin
+  Conjectures.BugeaudCantorSelfNormal.SquareLaw
+  Conjectures.BugeaudCantorSelfNormal.Stop
+  Conjectures.BugeaudCantorSelfNormal.Translates
+  Conjectures.BugeaudCantorSelfNormal.Words
+  Conjectures.BugeaudCantorSelfNormal
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

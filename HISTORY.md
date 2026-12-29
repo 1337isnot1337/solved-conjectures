@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Partial Lean proof on self-normal numbers from the Cantor set
+
+New Lean modules derive [the answer to Bugeaud’s Problem 10.60](results/bugeaud-cantor-self-normal/FORMALIZATION.md) and both general theorems from Shmerkin’s convolution theorem. That published theorem is an explicit hypothesis, and every other step is proved.
+
 ## 29 December 2026 — Lean proof on the rate of equidistribution for self-similar measures
 
 New Lean modules prove [a discrepancy rate for self-similar measures without atoms](results/effective-self-similar-normality/FORMALIZATION.md) in every integer base for which some contraction ratio has irrational logarithm. This answers Problem 4.1 of Algom. The joint and power-saving versions are included.
