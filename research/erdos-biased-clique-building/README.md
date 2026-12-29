@@ -2,9 +2,30 @@
 
 **Priority correction, 29 December 2026.** [Didin and Pimenov, Theorem 1 and Section 2](https://zenodo.org/records/21813052/files/clique12_en_v3.pdf#page=1), posted on 5 August, already give the strict $`1:2`$ win for all sufficiently large orders. They use a single greedy strategy combining clique weights and density weights on vertex subsets. Their [Lean release](https://doi.org/10.5281/zenodo.21940324) supplies the explicit threshold $`3^{158}`$. We checked the manuscript and release files without replaying Lean.
 
-At $`q=2`$ the coefficient of $`\log n`$ in the upper bound on Alice’s clique is $`2/\log 3`$ in both arguments. For Bob’s lower bound the August paper gives $`1/\log(5/3)`$, while (1) below approaches $`1/\log(3/2)`$. This comparison concerns leading terms. The question for **every** order at least four remains open.
+At $`q=2`$ the coefficient of $`\log n`$ in the upper bound on Alice’s clique is $`2/\log 3`$ in both arguments. For Bob’s lower bound the August paper gives $`1/\log(5/3)`$, while (1) below approaches $`1/\log(3/2)`$. This comparison concerns leading terms.
 
-**Status: partial.** In the strict $`1:2`$ game Bob wins on $`K_n`$ for all sufficiently large $`n`$. The original assertion asks for every $`n\ge4`$, and the argument does not decide the remaining orders. More generally, the argument works for every fixed $`1:q`$ bias with $`q\ge2`$.
+**The November comparison.** [Didin’s paper 04, Theorem 1](https://zenodo.org/records/24566781/files/04_erdos_1q_joint.pdf#page=1)
+already gives a single strategy for every fixed $`1:q`$. With
+$`L=\log n-\log\log n`$, Bob gets at least $`2L/\log(1+1/q)-O_q(1)`$
+and Alice at most $`2L/\log(q+1)+O_q(1)`$. The leading coefficient
+for Bob is twice the one in (1). [DataCite](https://api.datacite.org/dois/10.5281/zenodo.24566781)
+records registration at 17:19 UTC on 26 November, before the timestamps
+of this project’s [first calculation](https://github.com/1337isnot1337/solved-conjectures/commit/200d08b0bda6e741972090948e62c8f67957d3d6)
+and [batch extension](https://github.com/1337isnot1337/solved-conjectures/commit/7269af3d197d2c592746f6dffd967b2abc07b752)
+that day. This comparison of records cannot date private discovery.
+
+**The all-orders claim.** [Paper 09](https://zenodo.org/records/24566781/files/09_erdos_12_finite.pdf#page=1) gives $`n\ge691`$.
+[Didin’s 17 December paper 02](https://zenodo.org/records/25331825/files/02_EN.pdf#page=1) states a strict win for
+**every** $`n\ge4`$. Black can choose $`k`$ before play and force
+$`W\lt k\le B`$. The [finite checks](https://zenodo.org/records/25331825/files/02_EN.pdf#page=10) are described separately.
+The [22 December Lean submission credited to wamlart and OpenAI GPT-6](https://gist.github.com/wamlat/6c8eb7d02f7a5177f1ed04c5eed1372a/8a3b6dda788f57966febf29de3b50ff12c134704#file-erdos778-lean-L8105-L8113)
+also covers every $`n>3`$, with ties favoring Alice. Its
+[verification record](https://gist.github.com/wamlat/6c8eb7d02f7a5177f1ed04c5eed1372a/8a3b6dda788f57966febf29de3b50ff12c134704#file-verification-txt) reports ten
+`native_decide` checks. We compared statements and game rules without
+refereeing the manuscripts or rerunning the code. Both all-orders
+claims concern the biased game. The $`1:1`$ question is separate.
+
+**Partial result in this note.** In the strict $`1:2`$ game Bob wins on $`K_n`$ for all sufficiently large $`n`$. The original assertion asks for every $`n\ge4`$, and the argument does not decide the remaining orders. More generally, the argument works for every fixed $`1:q`$ bias with $`q\ge2`$.
 
 For arbitrary fixed batch sizes, [the batch proof](BATCHES.md) gives an explicit strict-win criterion and a subquadratic sufficient bias.
 
@@ -66,6 +87,6 @@ Therefore this gives $`\log(n/m)/(-\log s)-O_p(1)`$ blue clique vertices. For ea
 
 ## Source and priority
 
-[Malekshahian–Spiro, Theorem 3 and Conjecture 1](https://doi.org/10.1002/jgt.70061) prove a larger-bias sufficient condition, including eventual $`1:4`$, and ask about every strictly larger bias. [Cambie–Provoost, Theorem 8](https://arxiv.org/html/2505.03497v2) prove $`1:3`$ for every $`n\ge4`$. They state the $`1:2`$ question explicitly, and their Conjecture 17 asks for eventual wins at bias $`(p,p+1)`$. Their use of a balancing strategy controls vertex degrees for the other games, not edge densities on logarithmic-size subsets in the clique game. The joint choice of test families and its use for the strict $`1:2`$ game already appear in the August paper above.
+[Malekshahian and Spiro](https://doi.org/10.1002/jgt.70061) give a [linear sufficient bias, Theorem 3](https://arxiv.org/pdf/2410.18304v2#page=2), including eventual $`1:4`$, and ask about every strictly larger bias. [Cambie–Provoost, Theorem 8](https://arxiv.org/html/2505.03497v2) prove $`1:3`$ for every $`n\ge4`$. They state the $`1:2`$ question explicitly, and their Conjecture 17 asks for eventual wins at bias $`(p,p+1)`$. Their use of a balancing strategy controls vertex degrees for the other games, not edge densities on logarithmic-size subsets in the clique game. The joint choice of test families and its use for the strict $`1:2`$ game already appear in the August paper above.
 
 The [July 2026 working report](https://www.erdosproblemaday.com/report/778) gives finite results up to order seven and identifies the missing uniform argument. The [November finite-strategy release](https://kairossignal.com/proofs/erdos778/) covers orders eight and nine and does not claim an asymptotic result. The November search missed the [August proof claim](https://www.erdosproblems.com/forum/thread/778/proof-claims), as [issue 893 recorded on 3 December](https://github.com/1337isnot1337/solved-conjectures/issues/893#issuecomment-7366428691).
