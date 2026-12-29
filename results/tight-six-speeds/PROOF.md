@@ -62,4 +62,4 @@ Run from the repository root with Python 3.10 or later and a C++20 compiler.
 python3 results/tight-six-speeds/verify.py
 ```
 
-The programs use exact integer arithmetic throughout. The proofs have no Lean formalization.
+The programs use exact integer arithmetic throughout. The arguments here are written proofs. See the [verification record](README.md#verification) for the local partial formalization and Vico Bonfioli’s separate Lean classification of the six-speed sets.

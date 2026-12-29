@@ -1,6 +1,6 @@
 # Proof audit and checks
 
-**11 December 2026.** This is a self-audit of the [written argument](proof.md). The [source and priority screen](sources.md) concerns the original fixed-exponent question. The [research checkpoint](https://github.com/1337isnot1337/solved-conjectures/tree/e44a22f399c10238a1b14481fe79ce3375a6b3cd/research/erdos-584-strong-c6) contains the proof and test program. No outside review, independent AI review, Lean proof or peer review has occurred. Publication uses the repository owner’s [temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264).
+**11 December 2026.** This is a self-audit of the [written argument](proof.md). The [source and priority screen](sources.md) concerns the original fixed-exponent question. The [research checkpoint](https://github.com/1337isnot1337/solved-conjectures/tree/e44a22f399c10238a1b14481fe79ce3375a6b3cd/research/erdos-584-strong-c6) contains the proof and test program. At that stage the proof had no independent review or formalization. The [subsequent Lean proof](README.md#lean-verification) establishes the power saving. Publication uses the repository owner’s [temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264).
 
 ## Points where the proof could fail
 

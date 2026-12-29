@@ -42,6 +42,6 @@ done
 | 9 | 261080 | 247492 | 0 |
 | 10 | 11716571 | 11427974 | 0 |
 
-These checks certify the simple endpoint theorem only at the listed orders. The proof on all larger orders, and the passage to arbitrary real weights, are separate components of the full argument. No Lean check or external refereeing is claimed.
+These checks certify the simple endpoint theorem only at the listed orders. The proof on all larger orders, and the passage to arbitrary real weights, are separate components of the full argument. This review concerns the written proof and makes no claim of external refereeing. See the [subsequent Lean proof](README.md) for the weighted bound and its equality cases.
 
 As a separate arithmetic cross-check, compile [the interval implementation](check_small_graphs_interval.cpp) with `-O3 -std=c++17 -fno-fast-math -ffp-contract=off` and use the same input. It uses outward-rounded IEEE-754 operations instead of scaled integer division. It independently found no uncertified graph at order 10 among the 11,427,974 connected complementary endpoints. The primary result does not depend on this floating-point implementation.

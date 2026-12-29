@@ -2,7 +2,7 @@
 
 [Target and sources](sources.md) · [Construction](construction.md) · [Amplification](amplification.md)
 
-**11 December 2026.** Written proof, reviewed by the author. No independent mathematical review and no Lean verification. The constant-bias proof is independent of the arithmetic walk and of the variable-error argument.
+**11 December 2026.** The author checked the written proof. There was no independent mathematical review at that stage. [Later Lean work](README.md) covers the constant-bias existence theorem and selected extensions. The constant-bias proof is independent of the arithmetic walk and of the variable-error argument.
 
 ## Proof checks
 
