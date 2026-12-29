@@ -18,6 +18,8 @@ A [separate result](https://github.com/1337isnot1337/solved-conjectures/blob/mai
 
 These written results concern existence. They give no Pareto optimality guarantee. The [source audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/efx-additive-goods/FOUR-AUDIT.md) compares earlier bounds and the [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/efx-additive-goods/FOUR-REVIEW.md) records the independent checks. The [integer checker](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/efx-additive-goods/check_rounding.py) tests the rounding step on 10,000 examples. The new results have no Lean proof here. OpenAI Codex developed them for Cinna Davis's project.
 
+**Four new goods.** [Yunpeng Li](https://hexagonmath.org/pdf/2612.11073v1#page=1) allows arbitrary nonnegative additive valuations if at most four goods remain unallocated and each agent values each such good at most as much as every allocated good. An EFX allocation of the old goods then extends to a complete EFX allocation with no loss of utility. Each old bundle stays intact but can change hands. Our completion theorem places conditions on the valuation rows and allows any number of unallocated goods.
+
 ## The result
 
 Consider finitely many indivisible goods and a positive finite number of agents. Allow empty bundles. Scale each nonzero valuation row by a positive constant so the rows have the form
