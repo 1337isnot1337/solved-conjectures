@@ -1,6 +1,10 @@
 # The general position spectrum interval conjecture
 
-**Every finite simple graph with a Hamilton path has an interval spectrum.** For order at least two the spectrum consists of every integer from $`2`$ through $`c(G)`$, the largest order of an induced comparability subgraph. See the [proof](HAMILTON.md), [Lean theorems](GPHamilton.lean) and [verification instructions](INTERVAL.md#lean-verification). This settles the traceable case of [Conjecture 4.30](https://arxiv.org/pdf/2604.15909v1#page=25). The conjecture for arbitrary graphs remains open.
+**A path covering all but one vertex suffices for an interval spectrum.** Suppose $`G-z`$ has a Hamilton path. Every integer from $`3`$ through $`c(G)`$ occurs, where $`c(G)`$ is the largest order of an induced comparability subgraph. See the [proof for an arbitrary omitted vertex](ONE-VERTEX.md), [Lean theorems](GPAlmost.lean) and [replay instructions](INTERVAL.md#lean-verification). This is a partial answer to [Conjecture 4.30](https://arxiv.org/pdf/2604.15909v1#page=25).
+
+If $`z`$ is a leaf, the spectrum starts at two exactly when $`G`$ itself has a Hamilton path. The [leaf proof](LEAF.md) includes a nontraceable example with spectrum $`[3,9]\cap\mathbb Z`$. A [separate path theorem](PATH-TOUCH.md) gives every score above the capacity of a path's complement when an endpoint touches a noncomplete component there.
+
+The [Hamilton path theorem](HAMILTON.md) gives the exact interval from $`2`$ through $`c(G)`$ for every traceable graph of order at least two. The conjecture for arbitrary graphs remains open.
 
 The [source and sink theorems](SOURCE-FORCE.md) also apply to graphs without a Hamilton path. They describe how to prescribe a source while fixing the exterior, and when a terminal set must attain its capacity.
 
