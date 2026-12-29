@@ -11,6 +11,8 @@ How many independent parities does a Boolean function need if its Fourier expans
 
 The first bound also gives the optimal worst-case order for deterministic one-way communication of XOR functions. The second gives a power saving over the square-root upper bound for adaptive queries. The polylogarithmic XOR log-rank conjecture remains open here.
 
+**Adaptive queries.** [Harrison Green, Theorem 2](https://hexagonmath.org/pdf/2612.04765v1#page=1) reports the stronger depth bound $`2^{O(\sqrt{\log_2(2+s)})}`$ for binary inputs. This improves the second row above. The [fixed batch in part 3](https://hexagonmath.org/pdf/2612.04765v1#page=2) halves the sparsity on every answer, but later queries may still depend on those answers. The first row counts queries fixed in advance that determine the function completely. We have not rerun Green’s Lean files.
+
 ## How the argument works
 
 When parities are queried, some Fourier terms fall in the same coset and can be combined. The proof finds a subspace of queries that identifies at least $`s^{1/2+1/4000}`$ terms per dimension on average, for all sufficiently large $`s`$. It allows the queries to work together, which matters because individual shifts can have small overlap with the spectrum.

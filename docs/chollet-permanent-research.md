@@ -2,9 +2,19 @@
 
 2026-11-20. Research notes only. No resolution or novelty claim.
 
-## Literature gate
+## Source correction, 29 December 2026
 
-Chollet's 1982 conjecture is per(A∘B) ≤ per(A)per(B) for complex Hermitian PSD matrices. Original source: J. Chollet, American Mathematical Monthly 89 (1982), 57–58, DOI 10.1080/00029890.1982.11995380. Yair Lavi's updated status page https://yair-lavi.com/mincs-list/conjecture-30/index.html explicitly marks the full problem open, while listing orders through six and rank at most three as covered by recent work. Pant–Singh https://arxiv.org/abs/2604.24192 is a primary 2026 source proving structural classes, not the unrestricted assertion. Searches for full proofs/counterexamples found restricted results and disproofs of other permanent conjectures, not a full resolution of Chollet.
+**Earlier border induction.** [Li, Zhao and Luo, 31 August 2026, Propositions 3.2 and 4.1](https://www.preprints.org/manuscript/202608.2196/v1) give a border argument through order six. They use nonnegative coefficients in two auxiliary polynomials and compare their values at a chosen weight. In particular, for $`t=\sqrt 2`$, the inequality $`t^k\le k+1`$ holds through $`k=5`$ and fails at $`k=6`$. The negative coefficient in our [order-four example](chollet-border-obstruction.md) belongs to the difference of the two sides of the final inequality as the border varies. Their argument does not require nonnegative coefficients of that difference.
+
+**Earlier sparse case.** [Zongmin Liu’s October deposit](https://zenodo.org/records/23129541/files/Chollet_Structured_Inequalities_CLEAN.pdf#page=3) treats the self-conjugate inequality for every 2-degenerate support graph. Each nonempty induced subgraph must have a vertex of degree at most two. This includes forests and cycles. The [registration date](https://zenodo.org/api/records/23129541) precedes our November notes. This paper and Zhouding Liu’s general claim are separate records.
+
+[Zhouding Liu’s first Zenodo record](https://zenodo.org/records/24132163) dates from 11 November, before this log. The [deposited paper](https://zenodo.org/records/24132163/files/C___Template__8_%20%2833%29.pdf#page=1) already states the inequality for every order and for complex Hermitian positive semidefinite matrices. The 20 November search missed it. The [21 November version](https://zenodo.org/records/24423034/files/Chollet_Submission.pdf#page=1) has the same scope.
+
+[Teng Zhang’s 4 December preprint](https://arxiv.org/pdf/2612.07595v1#page=2) cites Liu and gives an argument without computer-assisted estimates. [Yair Lavi’s list](https://yair-lavi.com/mincs-list/conjecture-30/index.html) now records the November proof. This correction compares statements and dates. We have not refereed either proof. The [border obstruction](chollet-border-obstruction.md) concerns one possible induction.
+
+## Literature search on 20 November
+
+Chollet's 1982 conjecture is per(A∘B) ≤ per(A)per(B) for complex Hermitian PSD matrices. Original source: J. Chollet, American Mathematical Monthly 89 (1982), 57–58, DOI 10.1080/00029890.1982.11995380. We recorded Lavi’s list as showing the problem open, with orders through six and rank at most three covered. Pant–Singh https://arxiv.org/abs/2604.24192 is a primary 2026 source proving structural classes, not the unrestricted assertion. Searches for full proofs/counterexamples found restricted results and disproofs of other permanent conjectures, not a full resolution of Chollet.
 
 The standard Cauchy–Schwarz reduction, attributed already to Chollet, is to B=conjugate(A). For permutation products a_sigma, b_sigma, |sum a_sigma b_sigma| ≤ sqrt(sum |a_sigma|² sum |b_sigma|²). Consequently it suffices to prove per(|A|²) ≤ per(A)². This reduction is not new.
 

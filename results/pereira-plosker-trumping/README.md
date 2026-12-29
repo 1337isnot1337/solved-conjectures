@@ -55,6 +55,8 @@ when $c$ can have finite entropy or a finite power sum at a prescribed
 order between zero and one. In particular, some finite-entropy input
 pairs admit catalysts but force every catalyst to have infinite entropy.
 
+**Approximate return of the catalyst.** [Lin Tao](https://hexagonmath.org/pdf/2612.04164v1#page=1) considers positive vectors with equality at a single finite order $`q>1`$. For a quadratic contact, the preprint gives an optimal return error of order $`D^{-(q-1)/q}(\log D)^{1/q}`$ in total variation at dimension at most $D$. The output system must still be exact. Equality at $q$ violates a strict inequality in the exact-return criterion above, so allowing the catalyst to change matters.
+
 **Scope and checks.** Complete proposed written proofs for both specified
 conventions. No assertion about the authors' intended convention, or a
 general characterization when the right derivative fails to exist

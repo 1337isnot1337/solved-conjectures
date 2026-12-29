@@ -27,7 +27,8 @@ a nonnegative scalar table tensored with one positive semidefinite
 matrix or such a tensor separately on each of two rows with
 disjoint column supports. Both forms give equality at all exponents.
 The neighborhood is allowed to depend on *all* the entries. The
-full exponent question remains open.
+full exponent comparison is reported in [Vuong’s Theorem 1.1](https://zenodo.org/records/25179211/files/Schatten%20norm%20compression.pdf#page=1).
+The strict first variation and the equality cases above require a separate argument.
 
 ## 1. The trace-norm equality case
 

@@ -29,7 +29,7 @@ Let $`X,Y`$ be independent copies of the walk and $`P`$ its transition matrix. D
  k(v)=\min\{s\ge1:v\pi_s\le1\}\quad(v>0).
 ```
 
-Reversing the past relative to $`S_j`$ gives $`\Pr(W_j>s)=\Pr\{Y[0,s]\subseteq X[0,j]\}\to q(s)`$ as $`j\to\infty`$. See Adrián Vázquez Velasco’s Kiwi S0194, §4, <https://github.com/aadrianvv/kiwi-math-slopdrop/blob/69279361e565ff31d9214a0658c08e4cbc53d80b/results/analysis-probability-and-optimization/s0194-erdos-revesz-planar-fresh-range-joint-beta-law/erdos-revesz-next-new-site-rayleigh-log-law.md#L72-L75>. Below, $`\pi_s`$ will count beginnings per unit of walk time.
+Reversing the past relative to $`S_j`$ gives $`\Pr(W_j>s)=\Pr\{Y[0,s]\subseteq X[0,j]\}\to q(s)`$ as $`j\to\infty`$. See Adrián Vázquez Velasco’s Kiwi S0194, §4, [Kiwi S0194 citation](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/kiwi-sources.md#s0194). Below, $`\pi_s`$ will count beginnings per unit of walk time.
 
 Use natural logarithms. In estimates $`C,c_0,c_1,\ldots`$ denote positive constants that can change from line to line. Let $`B_1`$ be the Euclidean unit ball, $`|\mathbb S^{d-1}|`$ its surface area, $`\lambda`$ the first Dirichlet eigenvalue of $`-\Delta/(2d)`$ on it and $`g=\sum_{j\ge0}P^j(0,0)`$. Put
 

@@ -18,7 +18,7 @@ Lean proves the [lower bound and both negative answers](../lean/Conjectures/LocR
 
 **Erdős’s nine-color critical graph conjecture**
 
-For every k at least seven, all sufficiently large orders admit edge-critical graphs with the stated quadratic lower coefficient and an explicit error of order three halves. At nine colors this gives 2/5 and disproves the predicted limit 1/3. A separate sequence realizes the coefficient with every proper subgraph colorable in fewer colors. The optimum and the six-color problem remain open. [Proof](../lean/Conjectures/Erdos917Critical.lean) · [Details](verification/shared-lean-20261218.md#erdos917critical)
+For every k at least seven, all sufficiently large orders admit edge-critical graphs with the stated quadratic lower coefficient and an explicit error of order three halves. At nine colors this gives 2/5 and disproves the predicted limit 1/3. A separate sequence realizes the coefficient with every proper subgraph colorable in fewer colors. The [later upper bound reported by Nistal](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-917-critical-graphs/REVIEW.md#comparison-with-later-work) and the six-color problem lie outside this proof. [Proof](../lean/Conjectures/Erdos917Critical.lean) · [Details](verification/shared-lean-20261218.md#erdos917critical)
 
 ## Receipt 4
 

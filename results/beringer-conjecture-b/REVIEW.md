@@ -8,11 +8,21 @@ Timo Beringer, *Reference patterns of semantic paradoxes and the problem of thei
 
 > Conjecture 2.8.8 (Conjecture B). If every subdivision of a digraph G is strongly kernel-perfect, then G is safe.
 
-The definitions of safe digraphs, of subdivisions and of strongly kernel-perfect digraphs (Definition 2.7.1) in the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/beringer-conjecture-b/PROOF.md) agree with those of the dissertation. The same statement is Question (2) in Section 9 of Qianli Zeng, *A Note on Dangerous Acyclic Digraphs without Finitary Yablo Minors*, [arXiv 2612.14981](https://arxiv.org/abs/2612.14981), 9 December 2026.
+The definitions of safe digraphs (Definition 2.6.1), subdivisions (Definition 2.7.1) and strongly kernel-perfect digraphs (Section 2.6.3) in the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/beringer-conjecture-b/PROOF.md) agree with those of the dissertation. The same statement is Question (2) in Section 9 of Qianli Zeng, *A Note on Dangerous Acyclic Digraphs without Finitary Yablo Minors*, [arXiv 2612.14981](https://arxiv.org/abs/2612.14981), 9 December 2026.
 
 ## What is due to Zeng
 
-The digraph and the system without a consistent assignment on it are Zeng’s (his Theorem 4.2). He used them against Beringer’s Conjectures A and D and wrote that Conjecture B stays open. New here is the proof that every subdigraph of every subdivision of this digraph has a kernel. The proof page repeats his argument so that the counterexample can be checked without the paper.
+The digraph and the system without a consistent assignment on it are Zeng’s (his Theorem 4.2). He used them against Beringer’s Conjectures A and D and wrote that Conjecture B stays open. The further assertion needed for Conjecture B is that every subdigraph of every subdivision has a kernel. The proof page repeats his argument so that the counterexample can be checked without the paper.
+
+## Earlier announcement
+
+DataCite registered [Zixuan He, *Strong kernel-perfectness of all private subdivisions does not imply Boolean safety*](https://api.datacite.org/dois/10.5281/zenodo.25124625), on 12 December 2026. The record points to [version 1.0](https://zenodo.org/records/25124626), which Zenodo removed on 18 December. This predates our 27 December write-up. The abstract identifies Zeng’s Question (2) and the same graph. Each vertex $`v_{s,k}`$ points to all vertices in child group $`i`$ when $`i\ge\lfloor k/2\rfloor`$.
+
+The full text is available from [World Research State](https://worldresearchstate.com/research/papers/WRS-P007867/v/1/) and [the author’s archive](https://github.com/eli3360593302-hue/published-preprints/blob/f52fecd9c37f67ba04f18824591652e4db908d3c/papers/n1212-p03-36473/v1.0/Strong%20kernel-perfectness%20of%20all%20private%20subdivisions%20does%20not%20imply%20Boolean%20safety.pdf). GitHub recorded a public push containing this PDF on 18 December at 15:53:48 UTC (event 30771816728). The earlier 12 December date establishes the announcement. Theorem 1 (page 2) partitions the vertices into groups indexed by a countable rooted tree. Arcs run from parent groups to child groups. For each child, only finitely many vertices in its parent may send arcs into it. Every subdigraph of every private finite subdivision then has a kernel. Theorem 2 (page 3) applies this to Zeng’s graph and uses Zeng’s proof of danger to refute Conjecture B.
+
+In both arguments the paths replacing different arcs have disjoint internal vertices. Both reduce the paths by parity and exploit the finite set of parent vertices for each child. On page 5, He intersects decreasing finite sets of possible states at limit stages and shows that the iteration stabilizes at a countable ordinal. Our [proof](PROOF.md) uses an ultrafilter at a limit ordinal.
+
+The [Lean formalization](FORMALIZATION.md) checks the counterexample in this repository. It does not formalize He’s general theorem.
 
 ## Proof review
 
@@ -32,7 +42,7 @@ The proof does not depend on computation. The [program](https://github.com/1337i
 
 ## Earlier work
 
-Searches on 27 December 2026 covered arXiv, DataCite, the citations of Zeng’s paper in Semantic Scholar, OpenAlex, general web search, GitHub code, repository and issue search, the Hexagon and Palomar registries, a local index of public collections of claimed solutions, and both branches and the issues of this repository. No answer to Conjecture B was found.
+Searches on 27 December 2026 covered arXiv, DataCite, the citations of Zeng’s paper in Semantic Scholar, OpenAlex, general web search, GitHub code, repository and issue search, the Hexagon and Palomar registries, a local index of public collections of claimed solutions, and both branches and the issues of this repository. That search missed He’s earlier announcement.
 
 - Zeng proves the conjecture for digraphs with at most countably many ends.
 - Sjur Dyrkolbotn, Claude Fable 5.2 and Michał Walicki, [arXiv 2611.29786](https://arxiv.org/abs/2611.29786), prove that parity-safe digraphs with at most countably many ends are kernel-perfect. The digraph here has uncountably many ends.

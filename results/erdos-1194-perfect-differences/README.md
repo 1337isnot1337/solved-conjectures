@@ -6,6 +6,10 @@ Research for [issue #1422](https://github.com/1337isnot1337/solved-conjectures/i
 
 **Lower bounds across a range of differences.** [Yi Yu’s 1 December Theorem 1](https://zenodo.org/records/24717379/files/ext_erdosproblems_1194_erdos_1194_sc.pdf#page=1) gives a quantitative obstruction for every perfect difference set. For each sufficiently large $`N`$, some $`t\in[\sqrt N,N]`$ has more than $`10^{-3}t/\log(2t)`$ differences $`n\le t`$ with $`a_n\gt10^{-6}n^2/\log(2n)`$. This counts differences with large endpoints. The construction below controls the endpoint for every difference in one set.
 
+In a [second 1 December paper](https://zenodo.org/records/24731915/files/ext_erdosproblems_1194_erdos_1194_sc_ext1.pdf#page=1), Yu’s Theorem 1 improves the endpoint threshold to $`n^2/(2\log(2n))`$ and locates the same lower count in $`t/2<n\le t`$ at some scale $`t\in[\lceil b\sqrt{N\log N}\rceil,N]`$. Here $b$ is independent of the set.
+
+**Finite prefixes.** With least element one, optimize separately for each $`N`$. [Bitmatico’s December report](https://zenodo.org/records/25547491/files/paper.md) tabulates the minimum of $`\max_{d\le N}a_d`$ through $`N=90`$ and the minimum of $`\max_{d\le N}a_d/d`$ through $`N=65`$. The first is one plus the minimum length of a Golomb ruler measuring every distance through $`N`$. The report attributes the work to Claude agents. We did not rerun those computations. The theorem below gives one set for all differences.
+
 **Partial theorem.** There is a single perfect difference set with
 
 ```math

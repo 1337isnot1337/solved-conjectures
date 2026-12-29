@@ -35,7 +35,7 @@ Here $`\log`$ is natural. Only the arguments immediately above and below one nee
 
 Convergence gives only finitely many successes almost surely. The factor $`w_n`$ discounts repeated chances to observe the same tie. The factor $`\exp(-k_nD_n)`$ measures the effect of the discrete run lengths. To skip a date, put $`k_n=n+1`$.
 
-For nondecreasing thresholds Kiwi S0804 already gives the simpler test $`\sum_n 2^{-k_n}/n=\infty`$, with versions for biased coins and Markov chains, <https://github.com/aadrianvv/kiwi-math-slopdrop/blob/95751ea555f398bb035b11d60bb44df673457b4f/results/analysis-probability-and-optimization/s0804-erdos-revesz-longest-run-gap-multiplicity/PROOF.md#L3-L33>. T. F. Móri obtained the marginal laws and almost-sure logarithmic frequencies for fixed multiplicities, <https://doi.org/10.1023/A:1010376707889>.
+For nondecreasing thresholds Kiwi S0804 already gives the simpler test $`\sum_n 2^{-k_n}/n=\infty`$, with versions for biased coins and Markov chains, [Kiwi S0804 citation](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/kiwi-sources.md#s0804). T. F. Móri obtained the marginal laws and almost-sure logarithmic frequencies for fixed multiplicities, <https://doi.org/10.1023/A:1010376707889>.
 
 ## Proof and sources
 

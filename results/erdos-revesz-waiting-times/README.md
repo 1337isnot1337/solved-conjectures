@@ -63,6 +63,8 @@ OpenAI Codex developed the argument and checked it in separate mathematical revi
 
 Both maxima have Gumbel limits after centering and scaling, with convergence of all finite positive absolute moments. Their standard deviations are asymptotic to $`\pi B(n)/(\sqrt6\,\alpha\log n)`$, where $`\alpha=(d-2)/d`$. The companion gives separate implicit centers for the two maxima.
 
+[Régnier, Dolgushev and Bénichou, equations (2), (3) and (6)](https://arxiv.org/pdf/2310.09082#page=2), predicted the standardized Gumbel law for the maximum between discoveries. The [comparison with their predictions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-waiting-times/FLUCTUATIONS.md#comparison-with-earlier-predictions) explains why both scales change for simple lattice walks. For example, the standard deviation here has order $`(\log n/\log\log n)^{2/(d-2)}`$. They predicted order $`(\log n)^{2/d}`$.
+
 Put $`\pi_s=q(s)-q(s+1)`$. The scaled lifetime $`\pi_s L_s`$ and the scaled number of sites visited $`g\pi_s|S[0,L_s]|`$ each converge to a unit exponential. The pair $`(\pi_s L_s,\sqrt{\pi_s}S_{L_s})`$ converges in law to $`(E,\mathcal B_E)`$, where $`E`$ is unit exponential and $`\mathcal B`$ is an independent Brownian motion of covariance $`t I_d/d`$ at time $`t`$. Régnier, Dolgushev and Bénichou predicted the standardized Gumbel and exponential laws in <https://doi.org/10.1103/PhysRevLett.132.127101>. The growth rates differ for these walks.
 
 * Fluctuations and joint limit at starvation — <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-waiting-times/FLUCTUATIONS.md>

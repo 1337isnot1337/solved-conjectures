@@ -4,6 +4,10 @@
 
 [Jafari and Moghaddamzadeh, pp. 2–3](https://hexagonmath.org/pdf/2612.05078v1#page=2) credit Wu and Yang for the weighted theorem and Davis for a separate proof. They give another final step and treat positive characteristic under further hypotheses. [Pullagurla’s corrected preprint](https://zenodo.org/records/25597835) identifies special cases of their positive-characteristic results. The theorem on this page assumes characteristic zero.
 
+**Another proof.** Anthropic’s [22 December note on the List 1-2-3 Conjecture](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000214-list-1-2-3-conjecture/tex/forms.tex#L31-L38) also implies the weighted statement below. Set each column capacity to one in part (a) of the corollary. A monomial dividing the product of the variables is squarefree. The [companion note on essential covers](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000218-cube-essential-cover-size/README.md#L9) gives the same exact minimum and reports independent discovery.
+
+**Subsequent use in positive characteristic.** [Nazeeh Abdul-Hadi, Theorem 1.1 and the discussion on p. 2](https://hexagonmath.org/pdf/2612.08827v1#page=2) credits the characteristic-zero proof by OpenAI Codex in Cinna Davis’s project. For an invertible matrix over a field of characteristic $`p\ge5`$, the paper obtains a nonzero permanent by selecting a full set of rows from two copies and also gives affine avoidance. The matroid on the coordinate forms and the matrix rows must have cyclic width at most two or admit a fundamental basis. This does not extend the entire weighted theorem to positive characteristic.
+
 [Proof](PROOF.md) · [Sources and author audit](AUDIT.md) · [Finite checks](check.py) · [Issue 1935](https://github.com/1337isnot1337/solved-conjectures/issues/1935)
 
 **Written proof, 14 December 2026. [Lean proof](../../lean/Conjectures/SaxtonMain.lean), 18 December 2026.** Over a field of characteristic zero, if every set of $k$ rows of a matrix meets at least $2k-1$ columns in nonzero entries, some square submatrix using every row has nonzero permanent. The proof allows arbitrary signs and complex coefficients. It gives the full weighted statement of [Yu, L7.3](https://www.preprints.org/manuscript/202603.0035).
@@ -16,6 +20,8 @@ Let $u_i$ be linear forms and let $a_i$ be positive integers. If for every nonem
 ```
 
 then $`\prod_i u_i^{a_i}`$ has a nonzero squarefree coefficient.
+
+**Application.** [Zixuan He](https://worldresearchstate.com/research/papers/WRS-P011319/v/1/paper.pdf#page=6) cites the characteristic-zero criterion here and the work of Wu and Yang. His Corollary 3 gives a controlling binary column for a connected simple graph with simple adjacency spectrum when its adjacency characteristic polynomial has at most four irreducible factors over the rationals.
 
 ## What follows
 

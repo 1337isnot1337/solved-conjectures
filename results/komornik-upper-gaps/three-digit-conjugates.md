@@ -4,6 +4,8 @@ OpenAI Codex and Cinna Davis, 27 December 2026.
 
 Let $`\rho^3=\rho+2`$ and $`\gamma^3=\gamma^2+2`$ with $`\rho,\gamma\gt 1`$.
 
+This argument refines the [three-digit theorem](three-digit-blocks.md) proved earlier by Moenius. See the [source comparison](three-digit-review.md#prior-work).
+
 **Corollary.** If $`\sqrt2\lt q\lt \rho`$ and the binary upper gap is positive, then every algebraic conjugate $`z`$ of $`q`$, including $`q`$ itself, satisfies
 
 ```math

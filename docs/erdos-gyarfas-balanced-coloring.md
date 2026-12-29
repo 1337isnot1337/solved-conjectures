@@ -1,13 +1,21 @@
 # Erdős–Gyárfás balanced coloring conjecture
 
-Research log for [issue #45](https://github.com/1337isnot1337/solved-conjectures/issues/45). The general conjecture remains open.
+**External solution.** On 17 December 2026 Will Howe, Grant Huffman, Jensen Kohlmeyer and Liam Kruer released a [manuscript and Lean proof of Erdős 617](https://github.com/H0W4RD-dev/erdos-617-proof/tree/609ef9b72d6d8bcdb7fa8d2207f61ee0ffe61cdf). The [theorem `erdos_617`](https://github.com/H0W4RD-dev/erdos-617-proof/blob/609ef9b72d6d8bcdb7fa8d2207f61ee0ffe61cdf/Lean/Erdos617.lean#L30-L52) covers every $`r\ge3`$. [Papex](https://papex.org/ai-claims/14c7d895/proposed-proof-of-erdos-617-for-every-r-3-with-a-lean-proof) reports a successful Lean kernel replay. See the [closure of issue 45](https://github.com/1337isnot1337/solved-conjectures/issues/45#issuecomment-8011254393). This page preserves the earlier partial arguments.
 
 For every integer $r\ge3$, an $r$-edge-coloring of the complete graph on
 $r^2+1$ vertices must have $r+1$ vertices whose induced edges omit a
 color. Equivalently, its color graphs cannot all have independence number at
 most $r$.
 
-## Literature
+**Earlier fixed cases.** Robert Sneiderman’s July preprints address [five colors on 26 vertices](https://zenodo.org/records/21480766/files/erdos-617-r5.pdf#page=1) and [six colors on 37 vertices](https://zenodo.org/records/21480798/files/erdos-617-r6%20%282%29.pdf#page=1). The [record of the individual cases](https://erdosproblems.ai/wiki/problems/extremal_graph_theory/E0617) also identifies fixed-case formalizations by Kara and Winter’s agents. [Ramazan Kara’s verification](https://zenodo.org/records/21535386/files/erdos617-r5-formal-verification.pdf#page=1) credits Sneiderman for the five-color mathematics. It reports checking a split into 89 cases with LRAT certificates and connecting them to the coloring theorem in Lean. These fixed cases do not cover arbitrary $`r`$.
+
+**Seven to eleven colors.** [Sneiderman’s seven- and eight-color manuscript](https://zenodo.org/records/21480824/files/erdos-617-r7-r8.pdf#page=1) treats 50 and 65 vertices. On [pp. 5–6](https://zenodo.org/records/21480824/files/erdos-617-r7-r8.pdf#page=5) the equality argument passes from a total size of $`ar`$ to size $r$ for each old part. The [record of Nick Winter’s review](https://erdosproblems.ai/wiki/problems/extremal_graph_theory/E0617/claims/2026_07_20_sneiderman_r7_r8) supplies the missing step. A part larger than $r$ would give a forbidden clique of size $`r+1`$. With that possibility excluded, the total forces equality in all $a$ parts. The review also limits a later bound to one degree case and flags the [same inference at nine colors](https://erdosproblems.ai/wiki/problems/extremal_graph_theory/E0617/claims/2026_07_21_sneiderman_r9). [Adam Lee Terpstra’s AI-assisted release](https://github.com/terpstra-research/erdos-617-r10-r11/blob/b0810a0ac878b0fd52c954125db4e98be919081d/README.md#L1-L19) reports the ten- and eleven-color cases on 101 and 122 vertices. We have not rerun these computations.
+
+**Earlier fixed case.** [Qiankai Tong’s 1 November manuscript](https://zenodo.org/records/23856032/files/main.pdf#page=1) proves the twelve-color case on 145 vertices. It explicitly describes its internal checks and lack of human peer review. This predates the general argument above.
+
+**Examples for six colors.** [Andrew Ramos’s archive](https://doi.org/10.5281/zenodo.25243147) reports balanced colorings on 30 and 31 vertices. The note credits Grok Bot for the search and verification code and reports Lean certificates. We have not replayed them. These examples give a lower bound on the maximum order. At six colors the general theorem above rules out order 37.
+
+## Literature checked in November 2026
 
 - [Erdős and Gyárfás, Conjecture 1 and p. 80](https://doi.org/10.1016/S0012-365X(98)00323-9)
   pose the statement, prove the three- and four-color cases, and construct
@@ -16,10 +24,7 @@ most $r$.
   problem and the related threshold where the tested subset size is the
   ceiling of the number of vertices divided by $r$.
 - [Xia and Szeider](https://arxiv.org/abs/2610.24484) give a proof of the
-  five-color case using certified computations. The [Erdős Problems wiki](https://erdosproblems.ai/wiki/problems/extremal_graph_theory/E0617)
-  indexes other fixed-case claims and reviews, including a reported gap in
-  the seven-through-nine-color manuscripts it reviewed. These claims do
-  not cover the general statement.
+  five-color case using certified computations. The fixed cases and their reviews are listed above.
 - [The Erdős Problems wiki research record, §4](https://erdosproblems.ai/wiki/research/erdos_617/independent/small_independence_and_packing_obstructions)
   already excludes $r$ disjoint monochromatic $r$-cliques of a single
   color. This excludes any extension of the affine-plane construction
@@ -34,8 +39,8 @@ most $r$.
 
 The general claim was checked against the original paper, the coauthor's
 retrospective, recent arXiv results, the problem archive and its linked
-research reports, and public code repositories in November 2026. No proof
-or counterexample for the full conjecture was found.
+research reports, and public code repositories in November 2026. This search
+predates the full proof linked above.
 
 ## When the residue forces complete cross matchings
 

@@ -278,3 +278,5 @@ It has the zero $`z=-(\beta+n-1)`$ and belongs to $`U_{n,\beta}`$ because its tr
 ## Scope
 
 This proves the entire radius conjecture, at all degrees and all positive weights. The original sampled-total-positivity statement is its $`\beta=1`$ instance. They are one resolution, not separate counts. The source's different conjectures about a uniformly nearby zero, gaps between real zeros, and intervals of shifts for even powers are not claimed here.
+
+For subsequent work on the separate shift question, see [Zixuan He’s Theorems 1–3](https://worldresearchstate.com/research/papers/WRS-P007288/v/1/paper.pdf#page=2).

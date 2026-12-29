@@ -4,7 +4,7 @@ Every colouring of Euclidean three-space separating points at distance one uses 
 
 ## Three dimensions
 
-**Another proof of the same lower bound.** [Ali Uyar, version 2, Theorem B](https://www.aliuyar.dev/papers/math/chromatic-number-r3-at-least-10.pdf?v=6196c968#page=2), excludes nine measurable independent sets covering almost all of three-space and applies a transfer theorem to arbitrary colourings. His manuscript and the [source note here](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/three-space-chromatic/ten-sources.md) both bear the date 12 December 2026. [Uyar’s account](https://www.aliuyar.dev/math/chromatic-number-r3-at-least-10/) separates the Lean-checked density bound in Theorem A from the geometric proof of Theorem B.
+**Another proof of the same lower bound.** [Ali Uyar’s Theorem B](https://zenodo.org/records/25132596/files/chromatic-number-r3-at-least-10.pdf#page=2) excludes nine measurable independent sets covering almost all of three-space and applies a transfer theorem to arbitrary colourings. His manuscript and the [source note here](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/three-space-chromatic/ten-sources.md) both bear the date 12 December 2026. [Uyar’s account](https://www.aliuyar.dev/math/chromatic-number-r3-at-least-10/) separates the Lean-checked density bound in Theorem A from the geometric proof of Theorem B.
 
 [Proof of the lower bound of ten](ten.md) · [Sources and author audit](ten-sources.md) · [Finite checks](check_ten.py) · [Issue 1688](https://github.com/1337isnot1337/solved-conjectures/issues/1688)
 

@@ -74,6 +74,6 @@ theorem rectangle_estimate (col : α → β → Option γ) (hcol : IsProper col)
 
 ## Credit and duplicate check
 
-The mathematics is from the package in this directory, building on Alon–Pham, the matrix learning methods of Aaronson et al., Conlon–Fox–Pham–Yepremyan, and Wang, Trevisan and Raz–Reingold–Vadhan for the forbidden sums part. No Lean file for this slug was found on `main`, `research` or in open pull requests.
+The mathematics is from the package in this directory, building on Alon–Pham, the matrix learning methods of Aaronson et al., Conlon–Fox–Pham–Yepremyan, and Wang, Trevisan and Raz–Reingold–Vadhan for the forbidden sums part. Before this submission the duplicate check found no Lean file for this entry on `main`, `research` or in open pull requests.
 
 An agent reviewed the statements adversarially against the written proofs; this is not independent human review.

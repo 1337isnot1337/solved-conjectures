@@ -28,7 +28,7 @@ The cutoff may depend on the walk. A deterministic cutoff could never suffice, s
 A(n)=O\!\left(n^{1/4}(\log n)^{5/2+\eta}\right)\quad\text{almost surely}.
 ```
 
-Section 3 also gives $`\mathbb E A(n)=O(n^{1/4}(\log(n+2))^{3/2})`$. See the statement at <https://github.com/aadrianvv/kiwi-math-slopdrop/blob/7bafe3a1eaf4ebaf10025683e5c86c12b88ab036/results/analysis-probability-and-optimization/s0381-favourite-site-tie-density/PROOF.md#L3-L17> and the argument at <https://github.com/aadrianvv/kiwi-math-slopdrop/blob/7bafe3a1eaf4ebaf10025683e5c86c12b88ab036/results/analysis-probability-and-optimization/s0381-favourite-site-tie-density/PROOF.md#L59-L80>.
+Section 3 also gives $`\mathbb E A(n)=O(n^{1/4}(\log(n+2))^{3/2})`$. See the statement at [Kiwi S0381 citation](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/kiwi-sources.md#s0381) and the argument at [Kiwi S0381 citation](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/kiwi-sources.md#s0381).
 
 That manuscript considers independent identically distributed nondegenerate integer increments of mean zero and finite variance. It counts possible first appearances via arrivals at ties and explicitly distinguishes the remaining polylogarithmic question. The present proof uses the nearest-neighbour structure both for the branching law and for the traces on intervals. We make no extension to the full class of walks in S0381. Neither earlier bound is needed as an input here.
 
@@ -106,7 +106,7 @@ SHA-256 digests of the complete files checked on 26 December 2026 identify the v
 * Erdős and Révész, <https://users.renyi.hu/~p_erdos/1987-26.pdf> — `48eaa6054c9bb18889637b0456960e67e4c52fa661387b8dc01ce24226d2ddbc`
 * Shi and Tóth, <https://arxiv.org/pdf/math/0006173> — `849200a032f18ab82ba94bd127e5bc05458b3adb27c75740e701b37ee49cef7a`
 * Bass, <https://arxiv.org/pdf/1303.2040> — `3e809b25438797e792cf7269d1595a50e8f2a7a78cecb38908ceac9322819d63`
-* Kiwi S0381, <https://raw.githubusercontent.com/aadrianvv/kiwi-math-slopdrop/7bafe3a1eaf4ebaf10025683e5c86c12b88ab036/results/analysis-probability-and-optimization/s0381-favourite-site-tie-density/PROOF.md> — `57822d370743d274485b2e703ac280be60c5b1cd763ec4e012bf9c9b82c95602`
+* Kiwi S0381, [Kiwi S0381 citation](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/kiwi-sources.md#s0381) — `57822d370743d274485b2e703ac280be60c5b1cd763ec4e012bf9c9b82c95602`
 
 ## Search scope and verification
 

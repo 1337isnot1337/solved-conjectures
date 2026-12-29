@@ -2,6 +2,8 @@
 
 Screen on 11 and 12 December 2026 for [issue 1345](https://github.com/1337isnot1337/solved-conjectures/issues/1345).
 
+**Earlier finite examples.** [Karam Gill, Theorem 1.1](https://zenodo.org/records/24521014/files/Erdos_757_Sidon_Extremizers%20%282%29.pdf#page=1) constructs integer $`(4,5)`$-sets of size $`12+9k`$ with largest Sidon subset of size $`7+5k`$ for every integer $`k\ge0`$. At $`k=2`$ the resulting upper bound, together with the Henning–Yeo lower bound used by Ma and Tang, gives $`f(30)=17`$. The [November deposit](https://zenodo.org/records/24521014) predates our lower bound. These ratios approach $`5/9`$ from above.
+
 ## Target
 
 The problem is from [Paul Erdős, *Some old and new problems in various branches of combinatorics*, Discrete Mathematics 165/166 (1997), p. 231](https://doi.org/10.1016/S0012-365X%2896%2900173-2). The publisher text was unavailable in this screen. We used the statement reproduced in [Ma and Tang v2, Problem 1.4](https://arxiv.org/pdf/2602.23282v2) and the problem database.

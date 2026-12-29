@@ -2,6 +2,8 @@
 
 **Verdict:** no prior resolution of the two exact Brown–Cameron assertions was located in the sources below. This is a bounded, negative search result, not a guarantee of priority. Two attractive alternative targets *did* have earlier counterexamples, one with the same type of construction considered here. They were excluded before doing computational proof work on them.
 
+**Source update, 29 December 2026.** The 26 November comparison below predates [Zixuan He’s 22 December paper](https://worldresearchstate.com/research/papers/WRS-P012004/v/1/paper.pdf#page=2). Section 1.2 gives the positive answer to Makowsky and Rakita’s Question 4.4 on unimodality. Section 1.3 also uses a Poisson count near the largest occupied size, and adds a second sequence of graph orders to show nonconvergence for log-concavity. The paper does not establish the root-location conclusions. The Lean checks here concern the two project bounds.
+
 ## Targets screened
 
 | Target | Mathematical value and plausible attack | Disposition |

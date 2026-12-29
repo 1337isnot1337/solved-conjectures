@@ -10,6 +10,8 @@ The two orientations of the grid in a single parallelogram are due to Bryce Herd
 
 The numerical count alone does not identify a dissection. For example, 1,600 is a square. The shape-specific counterexamples disprove the stated conjecture without requiring any priority claim for the counts. They do not answer [Erdős 634](https://www.erdosproblems.com/634) in general.
 
+**Prime counts and double angles.** [Bonfioli’s 22 October paper, Theorem 1](https://zenodo.org/records/23556247) excludes a prime number of congruent tiles in a non-equilateral isosceles triangle when the tile angles are $`\alpha,\pi/3-\alpha,2\pi/3`$ and $`\alpha/\pi`$ is irrational. That theorem and the later double-angle conjecture have different hypotheses. For example, our first count is $`5577=3\cdot1859`$.
+
 ## Checks on the argument
 
 - The two legs have length $`gub`$. Their included angle is $`\pi-2\alpha`$, so the area divided by the tile area is $`(gub)^2/(ab)=bg^2`$. The tile sides are primitive since $`\gcd(u^2,v^2-u^2)=1`$.

@@ -1,6 +1,6 @@
 # Large minimum degree need not force a positive fraction of chords
 
-**Written disproof, 11 December 2026.** See [issue 1434](https://github.com/1337isnot1337/solved-conjectures/issues/1434) and the [source and scope record](REVIEW.md). No independent review or formal verification is claimed.
+**Written disproof, 11 December 2026.** See [issue 1434](https://github.com/1337isnot1337/solved-conjectures/issues/1434) and the [source and scope record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/linear-chord-fraction/REVIEW.md). A [later Lean proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/linear-chord-fraction/FORMALIZATION.md) verifies the theorem below. The author checks are separate from independent review.
 
 **Theorem.** For every integer $d\ge1$, every real $\varepsilon\gt0$ and every integer $g_0\ge3$, there are arbitrarily large finite simple bipartite graphs of minimum degree at least $d$ and girth greater than $g_0$ in which every cycle $C$ has fewer than $\varepsilon |C|$ chords.
 

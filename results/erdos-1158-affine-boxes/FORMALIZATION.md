@@ -85,9 +85,13 @@ Formalized completely:
 * the rectangle test, per rectangle and in existential form, for genuine linear functionals and for the dot-product form;
 * the statement that a box-free construction (1) forces $q$ even.
 
-Not formalized:
+### Separate binary argument
 
-* The four-part theorem and the rank obstruction for **even $q$ with $`d\in\{6,7\}`$**. This needs the even-characteristic part of Section 3 of [paired.md](paired.md) (Hurwitz–Radon for $q=2$, and the trace-pairing radical count for $q>2$) and the symplectic argument of [seven.md](seven.md). The README's claim for every $d\ge6$ over every field is therefore only partly formalized, and the theorem names state their hypotheses `8 ≤ d` or `Odd (Fintype.card k)`.
+A separate [research module](https://github.com/1337isnot1337/solved-conjectures/blob/22faa63db307491cc828bb536f8f3b43ceda7021/research/erdos-1158-four-dimensional-box/BinaryBoxes.lean) covers the binary field for $`d\ge6`$. In particular, `paired_hasBox_binary` and `rank_binary` include dimensions six and seven for $`q=2`$ using a different counting argument. The [binary proof and checks](https://github.com/1337isnot1337/solved-conjectures/blob/22faa63db307491cc828bb536f8f3b43ceda7021/research/erdos-1158-four-dimensional-box/BINARY.md) use the shared module as a dependency. They do not extend to larger even fields.
+
+### Outside the shared module
+
+* The four-part theorem and the rank obstruction for **even $q$ with $`d\in\{6,7\}`$**. The written argument uses the even-characteristic part of Section 3 of [paired.md](paired.md) (Hurwitz–Radon for $q=2$, and the trace-pairing radical count for $q>2$) and the symplectic argument of [seven.md](seven.md). The README's claim for every $d\ge6$ over every field is therefore only partly formalized, and the theorem names state their hypotheses `8 ≤ d` or `Odd (Fintype.card k)`.
 * The even-characteristic structure in the three-part theorem: the bijections $u,v,\tau$ with $A(r,c)=\tau(u(r)+v(c))$.
 * The [classification](classification.md) and the [finite-difference line results](skew.md).
 
@@ -95,4 +99,4 @@ Not formalized:
 
 Command: `lake env lean -DwarningAsError=true Conjectures/Erdos1158AffineBoxes.lean` (Lean 4 toolchain and Mathlib as pinned in `lean/`). Result: no errors or warnings. The module contains no `#print` commands, so it prints nothing while building. A separate file containing the module and `#print axioms` lines for `paired_hasBox_of_eight_le`, `paired_hasBox_of_odd`, `table_rank_ge_of_eight_le`, `table_rank_ge_of_odd`, `rank_ge_all_splits_of_paired`, `threePart_hasBox_of_odd`, `rect_test`, `rect_test_at`, `rect_test_dual` and `rect_test_at_dual` reports `[propext, Classical.choice, Quot.sound]` for each. `lean/ProofAudit.lean` audits the same declarations. The module imports narrow Mathlib files, not all of Mathlib. `lean/Conjectures.lean` imports it.
 
-The "Lean status" line on [the landing page](README.md) and the row in `docs/lean-status.md` record this partial formalization.
+The "Lean status" line on [the landing page](README.md) and the row in [the partial verification register](../../docs/lean-status-partial.md) record this partial formalization.

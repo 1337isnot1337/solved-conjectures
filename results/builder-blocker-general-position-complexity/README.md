@@ -4,6 +4,8 @@
 
 **Proved.** The decision problems for both starting orders in the Builder–Blocker general position game are PSPACE-complete, even on graphs of diameter two.
 
+**Endpoint questions.** [Zixuan He, Section 5](https://worldresearchstate.com/research/papers/WRS-P012752/v/1/paper.pdf#page=8) reports PSPACE-completeness on connected diameter-two graphs for each test of equality with the static minimum or maximum, with either player starting. Those four questions compare the score to graph invariants. The reduction here asks whether the score meets a supplied threshold.
+
 This resolves both parts of [Klavžar, Tian and Tuite, Conjecture 11](https://doi.org/10.22049/cco.2024.29122.1854). In the Builder-start game, a large universal clique forces the maximizing player's opening; in the Blocker-start game, a large set of leaves forces the minimizing player's opening. Once the universal vertex is played, the remaining choices simulate the optimization version of Node Kayles.
 
 [Proof](PROOF.md) · [Audit and priority search](AUDIT.md) · [Exact minimax checker](verify.py) · [Tracking issue #916](https://github.com/1337isnot1337/solved-conjectures/issues/916)

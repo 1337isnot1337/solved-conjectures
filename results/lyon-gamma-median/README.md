@@ -4,6 +4,8 @@
 
 **Related proof.** [See Hai Ong’s 17 December preprint](https://hexagonmath.org/pdf/2612.03353v1#page=1) also proves the strict monotonicity below. The project recorded its computer-assisted argument in November.
 
+**A different normalization.** [Zixuan He, Theorem 3](https://worldresearchstate.com/research/papers/WRS-P000105/v/1/paper.pdf#page=4) gives strict increase of Lyon’s Form C. [Page 7](https://worldresearchstate.com/research/papers/WRS-P000105/v/1/paper.pdf#page=7) cites the decrease of Form A proved here and explains why that derivative estimate alone does not give Form C.
+
 The computer-assisted proof establishes the strict decrease of
 
 ```math

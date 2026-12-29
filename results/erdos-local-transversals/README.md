@@ -44,6 +44,8 @@ The upper bound still has $`\log x`$ in place of $`\log\log x`$.
 
 For arbitrary families of $`k`$-sets, if every seven distinct members have a two-point transversal, the [integral bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-local-transversals/fixed-seven/INTEGRAL.md) gives $`\tau\le\max\{6,\lceil29k/34\rceil\}`$. The proof splits both sides of a set of possible hitting pairs across three requests. The maximum with six covers the case of fewer than seven members. [Sources and independent checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-local-transversals/fixed-seven/INTEGRAL-AUDIT.md)
 
+The [Ansatz report, Section 4](https://github.com/uclanlp/continual-graph-memory/blob/23367c6568c344d9c4dbf59be3f39b39f5d54324/results/erdos_644.pdf) outlines an earlier $`6/7`$ bound. [Xiang, Theorems 1.1 and 1.2](https://zenodo.org/records/25719391/files/paper.pdf#page=2) gives $`\lfloor173k/200\rfloor+10`$ for seven and a separate bound for eight. The integral bound here has a smaller leading coefficient for seven. The [audit](fixed-seven/INTEGRAL-AUDIT.md) distinguishes the claims and the checks performed.
+
 For $`r=2`$ and $`p=7`$, a [separate theorem](fixed-seven/README.md) proves the leading coefficient $`3/4`$ when containment of a member is determined by $`d`$ additive score thresholds on disjoint blocks and $`d^2`$ times the largest block size is $`o(k)`$. In particular a block can have its own arbitrary hereditary system of permitted subsets. The argument balances three disjoint choices across seven slots and reserves a few blocks for rounding. [Source comparison and checks](fixed-seven/audit.md)
 
 ## Remaining fixed-sample questions

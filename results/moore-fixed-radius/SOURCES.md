@@ -20,6 +20,10 @@ The screen used the paper identifier and its citations, author names, Moore boun
 
 Before the claim, I checked this repository at main `2f6d08539` and research `2b403096f`, including open and closed work and the project mail and reservation search. Other matches used the Moore bound in proofs of unrelated assertions or studied the degree-57 question. The recheck at research `1d262523c` found no duplicate.
 
+## Later classification at distance two
+
+[Nidhal Mghirbi and Seth Douglas, Theorem 1.1](https://zenodo.org/records/25543056/files/excess_defect_two.pdf#page=1), [22 December](https://doi.org/10.5281/zenodo.25543056), report a classification for every degree at least three and depth at least two. They list four graphs with excess two at odd girth and five with defect two for diameter. Our [fixed-radius estimates](PROOF.md) bound how quickly the gap grows with the degree, for each fixed radius in their range. They do not give this finite classification.
+
 ## Verification
 
 The [Lean verification](README.md#lean-verification) covers the graph bounds. The original written arguments were checked by their author and have no external referee report. The following checks were made by the author of the argument.

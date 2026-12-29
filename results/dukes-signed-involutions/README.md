@@ -13,6 +13,8 @@ number of negative entries. Here the odd counts are always unimodal.
 The even counts fail precisely at rank six, the counterexample
 already found by [Hart and Rowley](https://eprints.bbk.ac.uk/id/eprint/49281/1/1-s2.0-S0022404922001864-main.pdf#page=18).
 
+**Colored involutions.** [Zixuan He, Theorem 1](https://worldresearchstate.com/research/papers/WRS-P008083/v/1/paper.pdf#page=2) gives a recurrence for the inversion distribution in Ahmia, Ramírez and Villamizar’s Open Problem 5.1. [Section 4](https://worldresearchstate.com/research/papers/WRS-P008083/v/1/paper.pdf#page=4) recovers Hart and Rowley’s ordinary and type B length distributions at one and two colors. At two colors the statistic includes the number of negative entries. The first two assertions here omit that term and separate the two sign parities. Even for type B length, finding the distribution still leaves the unimodality question. The [public GitHub copy](https://github.com/eli3360593302-hue/published-preprints/blob/f52fecd9c37f67ba04f18824591652e4db908d3c/papers/p01-colored-involution-inversions/v1.0/Component%20deletion%20for%20inversion%20statistics%20of%20cyclically%20coloured%20involutions.pdf) is present in the push of 18 December 2026 at 15:53:48 UTC (GitHub event 30771816728).
+
 ## Why the two parities can be controlled
 
 Deleting one or two letters gives a recursion with positive coefficients.

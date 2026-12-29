@@ -18,6 +18,8 @@ The first statement follows from an explicit bound. If $`\Delta(F)\le D`$ with $
 
 For $`D`$-regular graphs $`F`$ with $`n\ge4D-1`$ this is an equality, because Maxwell's edge count gives the same upper bound.
 
+**Earlier special case.** [Xiaojian Zeng’s September manuscript](https://github.com/ArtificialZeng/AI-Has-Taste/blob/f3ae144b74f238f22c2b84b5283cb14ce912fd33/reproducible_source_code/BigWIN2/BW2-B65-P04/source/manuscript/main.tex#L91-L101) gives the exact rigidity dimension when $`F`$ consists entirely of disjoint triangles and four-cycles. It also uses symmetric products and a dimension count by matrix rank. Our bound allows arbitrary components and growing maximum degree. [Comparison of the hypotheses and methods](REVIEW.md#earlier-special-case)
+
 ## Idea of the proof
 
 Put $`k=n-1-d`$. The complement of $`F`$ is generically $`d`$-rigid exactly when the symmetric products $`b_i\odot b_j`$, one for each edge $`ij`$ of $`F`$, are linearly independent for generic vectors $`b_1,\dots,b_n`$ in $`\mathbb R^k`$. A dependence is a nonzero symmetric matrix $`W`$ that is supported on the edges of $`F`$ and satisfies $`B^{\mathsf T}WB=0`$.

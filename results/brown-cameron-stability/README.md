@@ -14,6 +14,8 @@ This answers **Problem 2**, “Are almost all graphs stable?”, of Brown and Ca
 
 Choose graph orders where the expected number of independent $k$-sets is a small positive constant. With probability bounded away from zero at least one exists. Larger sets disappear with high probability, and the counts in the three preceding sizes concentrate. The top four coefficients then violate a necessary inequality for polynomials whose roots lie in the closed left half-plane. At $p=1/2$ the lower bounds are about 22.1% for a right-half-plane zero and 39.3% for failure of log-concavity. These are **subsequential** bounds; the proof does not give a limit or show typical failure of unimodality.
 
+**Unimodality and log-concavity.** The second bound here gives a limit superior of at least $`1-e^{-(1-p)}`$ for the probability of failing log-concavity. [Zixuan He, Sections 1.2 and 1.3](https://worldresearchstate.com/research/papers/WRS-P012004/v/1/paper.pdf#page=2) reports that the probability of log-concavity does not converge. It tends to $`e^{-\lambda}`$ along a sequence he constructs where the expected number of independent $`k`$-sets tends to $`\lambda\in(0,1-p)`$, and to one on a different subsequence. Unimodality holds with probability tending to one. These are results about the coefficients. The stability question concerns the real parts of the zeros.
+
 | File | Contents |
 | --- | --- |
 | [Proof](PROOF.md) | Deterministic root obstruction, overlap estimates, and the probability bounds; includes the labelled and unlabelled conventions. |

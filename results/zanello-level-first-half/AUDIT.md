@@ -10,7 +10,7 @@ An OpenAI Codex session found the argument for Theorem 1. A Claude session check
 
 | Part | Question | Status |
 | --- | --- | --- |
-| (1) | unimodal | [answered earlier](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/bb866afeefe7afbbde7af0769469b76014a8c250/results/algebra-and-coding/s0144-zanello-ternary-level-log-concavity/PROOF.md) by a log-concavity theorem |
+| (1) | unimodal | [answered earlier](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/kiwi-sources.md#s0144) by a log-concavity theorem |
 | (2) | flawless | **yes**, here |
 | (3) | differentiable first half | **yes**, here |
 | (4) | Interval Conjecture | [this collection](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-interval/README.md) treats the general conjecture. Its counterexamples have larger codimension |
@@ -51,9 +51,9 @@ python3 -I -B check.py --control
 The search ran on 27 December 2026. It covered both branches, the issues and pull requests of this repository, arXiv listings for level algebras, DataCite, Hexagon, Palomar, and an index of eight public proof collections that includes Kiwi, Principia, Omega, Mathlib and wispiANt. We used the author names, the arXiv number, and the words level, flawless, differentiable, codimension three, Lefschetz and Gorenstein.
 
 * [Semantic Scholar](https://api.semanticscholar.org/graph/v1/paper/ARXIV:2210.09447/citations?fields=title,publicationDate,externalIds&limit=200) lists four papers citing the source. One [proves log-concavity](https://arxiv.org/abs/2605.22763) for monomial algebras of type two. None treats parts (2) or (3).
-* The [log-concavity theorem](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/bb866afeefe7afbbde7af0769469b76014a8c250/results/algebra-and-coding/s0144-zanello-ternary-level-log-concavity/PROOF.md) for type two says that it makes no assertion about flawlessness, differentiability or the Lefschetz property.
+* The [log-concavity theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/kiwi-sources.md#s0144) for type two says that it makes no assertion about flawlessness, differentiability or the Lefschetz property.
 * [Javadekar](https://arxiv.org/abs/2608.27232) proves the weak Lefschetz property for ternary Gorenstein algebras with at least three peaks over any infinite field. [Other work](https://doi.org/10.5281/zenodo.24908681) proves it in small socle degree in characteristic zero. These cases do not give the statement for all level algebras.
 * GitHub code search for the arXiv number and for the words flawless and level algebra finds results on log-concavity and pure O-sequences, including [answers to Zanello’s Question 9](https://github.com/estirner/pure-o-sequence-log-concavity) and [formal proofs by AlphaProof Nexus](https://github.com/google-deepmind/alphaproof-nexus-results). None treats parts (2) or (3).
-* We also searched 360 notes on algebra and Lefschetz properties in the Kiwi collection, including its folder on [ternary Gorenstein algebras](https://github.com/aadrianvv/kiwi-math-slopdrop/tree/3354ebe13de0c252aa5e91e571d1fe92b492ba41/research/codimension-three-lefschetz). That folder proves weak Lefschetz under growth conditions and does not contain these theorems.
+* We also searched 360 notes on algebra and Lefschetz properties in the Kiwi collection, including its folder on [ternary Gorenstein algebras](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/kiwi-sources.md#lefschetz-criteria). That folder proves weak Lefschetz under growth conditions and does not contain these theorems.
 
 The search can miss new or unindexed work.

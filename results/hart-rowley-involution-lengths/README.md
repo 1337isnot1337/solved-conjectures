@@ -34,7 +34,7 @@ For each individual conjugacy class of involutions in the symmetric
 or signed permutation groups, read the length counts in the parity
 of that class. The proposed proof shows that the counts rise weakly
 to a mode and fall weakly thereafter. Type A follows from the
-[proposed proof of Kurşungöz’s generalized q-Bessel conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/cf249ff037cedc786a45d7a0e90f3eb0ade44dc9/research/kursungoz-generalized-q-bessel/PROOF.md).
+[proposed proof of Kurşungöz’s generalized q-Bessel conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kursungoz-generalized-q-bessel/PROOF.md).
 The type B proof below uses that result when the fixed points have
 one sign.
 

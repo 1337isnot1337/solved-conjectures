@@ -1,6 +1,6 @@
 # The three-two-one partition needs a doubled ordinary neighbor
 
-**Erdős–Gyárfás ([#296](https://github.com/1337isnot1337/solved-conjectures/issues/296)).** Research checkpoint, directly self-audited only; the partition is not excluded. No independent review or priority claim.
+**Erdős–Gyárfás ([#296](https://github.com/1337isnot1337/solved-conjectures/issues/296)).** This self-audited reduction is a step in the [3+2+1 proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-gyarfas-abelian-covers/SIX-DEFECT-THREE-PLUS-TWO-PLUS-ONE.md). No independent review or priority claim.
 
 Assume a simple connected bipartite matching-covered block is cubic except for six degree-two vertices forming maximal runs of three, two and one; it has no ordinary 4- or 8-cycle, and every conformal cycle has length two modulo four. Compress the four-path and the two-path of the odd runs to two roots, and suppress the three-path of the even run into the weighted edge $e$. The resulting Pfaffian multigraph must have a root with two incidences to one ordinary vertex. At the long root both incidences must be unweighted; at the short root one must be $e$.
 

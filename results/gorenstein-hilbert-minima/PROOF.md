@@ -4,7 +4,7 @@ OpenAI Codex and [Cinna Davis](https://itsdavis.com/), 27 December 2026 · [Issu
 
 [Migliore, Nagel and Zanello, Question 12](https://arxiv.org/pdf/math/0609414v3#page=7) ask when their lower bound on the degree two entry is sharp. We give a finite binomial test for every codimension and socle degree. More generally, the least possible value of any one entry in the first half, given any one earlier entry, is independent of the field.
 
-[The earlier projection theorem R401](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/bb866afeefe7afbbde7af0769469b76014a8c250/results/algebra-and-coding/r401-gorenstein-hilbert-projections/PROOF.md) proves these minima and more in characteristic zero and characteristic greater than the socle degree. We use its numerical description of a drop and its construction. The problem in small characteristic is necessity. We replace the pencil of powers and its Taylor coefficients by a subspace of maximal dimension loss and a linear form with noncommuting coefficients. The quotient by that form is a module. Its standard monomials suffice.
+[The earlier projection theorem R401](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/kiwi-sources.md#r401) proves these minima and more in characteristic zero and characteristic greater than the socle degree. We use its numerical description of a drop and its construction. The problem in small characteristic is necessity. We replace the pencil of powers and its Taylor coefficients by a subspace of maximal dimension loss and a linear form with noncommuting coefficients. The quotient by that form is a module. Its standard monomials suffice.
 
 ## 1. The answer
 
@@ -48,7 +48,7 @@ with a binomial zero if the lower index is negative or exceeds the upper index. 
  \boxed{L\text{ is sharp if and only if }s+\sum_{l=0}^{D-1}b_l(s)+1+b_1(s)\le r.} \tag{2}
 ```
 
-Indeed $`T(s)\ge s`$ now means $`P(s)+s\le r`$ and gives $`T(s)=s`$. The cost $`P(s)+s`$ is increasing. The original lower bound applies here by (1), since the minimum equals its value in characteristic zero, where one may use an infinite field. Thus attaining a drop at least $`r-L`$ is exactly sharpness. This is the adjacent threshold in [R401, §7](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/bb866afeefe7afbbde7af0769469b76014a8c250/results/algebra-and-coding/r401-gorenstein-hilbert-projections/PROOF.md) applied without any characteristic restriction. For a drop of one the first $`s`$ is $`4`$, with $`b_l(4)=\min(l+1,4)`$ and cost $`4e-3`$. Thus at $`e=4`$ the pair $`r=10,L=9`$ fails, whereas $`r=13,L=12`$ succeeds.
+Indeed $`T(s)\ge s`$ now means $`P(s)+s\le r`$ and gives $`T(s)=s`$. The cost $`P(s)+s`$ is increasing. The original lower bound applies here by (1), since the minimum equals its value in characteristic zero, where one may use an infinite field. Thus attaining a drop at least $`r-L`$ is exactly sharpness. This is the adjacent threshold in [R401, §7](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/kiwi-sources.md#r401) applied without any characteristic restriction. For a drop of one the first $`s`$ is $`4`$, with $`b_l(4)=\min(l+1,4)`$ and cost $`4e-3`$. Thus at $`e=4`$ the pair $`r=10,L=9`$ fails, whereas $`r=13,L=12`$ succeeds.
 
 ## 2. A square-zero subspace
 
@@ -157,11 +157,11 @@ By (7), $`\sum_{l=m}^D x_l\ge c_D-c_{m-1}=\Delta`$. Delete maximal monomials in 
        =\Delta-c_j+c_i\ge\delta . \tag{8}
 ```
 
-These are the two numerical constraints in [R401, §3](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/bb866afeefe7afbbde7af0769469b76014a8c250/results/algebra-and-coding/r401-gorenstein-hilbert-projections/PROOF.md). We have obtained them in arbitrary characteristic.
+These are the two numerical constraints in [R401, §3](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/kiwi-sources.md#r401). We have obtained them in arbitrary characteristic.
 
 ## 5. Computing and realizing the minimum
 
-We use Macaulay’s characterization of monomial counts. A finite nonnegative integer sequence beginning with $`x_0=1`$ is realized by monomials closed under divisors precisely when $`x_{l+1}\le F_l(x_l)`$ for every $`l\ge1`$, with zeros appended. Equivalently, one may take the first $`x_l`$ monomials in colex order in each degree. See [Migliore, Nagel and Zanello, Theorem 2](https://arxiv.org/pdf/math/0609414v3#page=3) for the growth bound and [R401, §2](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/bb866afeefe7afbbde7af0769469b76014a8c250/results/algebra-and-coding/r401-gorenstein-hilbert-projections/PROOF.md) for the colex count.
+We use Macaulay’s characterization of monomial counts. A finite nonnegative integer sequence beginning with $`x_0=1`$ is realized by monomials closed under divisors precisely when $`x_{l+1}\le F_l(x_l)`$ for every $`l\ge1`$, with zeros appended. Equivalently, one may take the first $`x_l`$ monomials in colex order in each degree. See [Migliore, Nagel and Zanello, Theorem 2](https://arxiv.org/pdf/math/0609414v3#page=3) for the growth bound and [R401, §2](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/kiwi-sources.md#r401) for the colex count.
 
 Given (8), put $`s=x_m`$, positive since $`\Delta>0`$. Then $`x_l\ge b_l(s)`$ for $`l\le m`$ and $`x_l\le F_{m,l}(s)`$ for $`l\ge m`$. The total from $`m`$ up is at most $`T(s)`$, by both the cost in (8) and the growth bound. Therefore $`s\le T(s)`$ and $`\delta\le T(s)-Q(s)`$. This proves the lower bound in (1).
 
@@ -177,7 +177,7 @@ Adjoin a homogenizing variable $`y`$, one variable $`z_T`$ for each $`T\in\mathc
  z_T y^{e-1-\deg T}T\quad(T\in\mathcal O),\qquad u_a^e\quad(1\le a\le w)
 ```
 
-and zero to all other monomials. Quotient $`S`$ in degree $`r`$ by the left kernel of $`\phi(fg)`$ on $`S_r\times S_{e-r}`$, killing degrees above $`e`$. These kernels form an ideal by associativity. The quotient has one-dimensional top and perfect pairings, so it is Gorenstein. This is the construction of [R401, §5](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/bb866afeefe7afbbde7af0769469b76014a8c250/results/algebra-and-coding/r401-gorenstein-hilbert-projections/PROOF.md) written with a coefficient functional to avoid factorials.
+and zero to all other monomials. Quotient $`S`$ in degree $`r`$ by the left kernel of $`\phi(fg)`$ on $`S_r\times S_{e-r}`$, killing degrees above $`e`$. These kernels form an ideal by associativity. The quotient has one-dimensional top and perfect pairings, so it is Gorenstein. This is the construction of [R401, §5](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/kiwi-sources.md#r401) written with a coefficient functional to avoid factorials.
 
 For $`i\le r\le D`$ the rank of the pairing is
 

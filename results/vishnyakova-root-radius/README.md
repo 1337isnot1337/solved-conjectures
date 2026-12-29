@@ -20,6 +20,8 @@ The proof extends an earlier equal-parameter tridiagonal argument to complex upp
 
 The original source is Anna Vishnyakova, *Polynomials interpolated totally positive sequences*, arXiv:2607.06207v1, Open Problem 6.2. The weighted source is her *Polynomially Deformed Normalized Pochhammer Sequences Having Generating Functions With Only Real Non-positive Zeros*, arXiv:2608.03723v1, Open Problem 7.2. Full source links and exact scope are in the audit.
 
+**Related work on shifts.** [Zixuan He](https://worldresearchstate.com/research/papers/WRS-P007288/v/1/paper.pdf#page=1) distinguishes this inverse-transform radius from the problem of finding the admissible shifts for the forward transform. [Theorems 1–3](https://worldresearchstate.com/research/papers/WRS-P007288/v/1/paper.pdf#page=2) treat the full quartic interval and the limiting radii for even powers. The disk bound here gives a necessary condition in that setting.
+
 ## Lean verification
 
 Lean verifies both the original sampled-sequence theorem and the weighted
@@ -44,7 +46,7 @@ All 66 required endpoints passed. See the
 [verification receipt](https://github.com/1337isnot1337/solved-conjectures/blob/8ee7de041cd5/docs/verification/lean-vishnyakova-20261121/complete-receipt.json),
 [original theorem](../../lean/Conjectures/VishnyakovaOriginal.lean), and
 [weighted theorem](../../lean/Conjectures/VishnyakovaTransform.lean).
-The combined repository gate remains a separate pending check.
+The 21 November receipt covers these modules and endpoints. It records no result for the combined repository check.
 
 ## Prove2Me submissions
 

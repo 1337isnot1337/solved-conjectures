@@ -2,7 +2,7 @@
 
 **Erdős–Gyárfás ([#296](https://github.com/1337isnot1337/solved-conjectures/issues/296)).** A completed partial theorem. Direct audit only; no independent review, priority claim, or full resolution.
 
-Under the [fully supported two-block hypotheses](https://github.com/1337isnot1337/solved-conjectures/blob/81b0357ec752c423c6b9ac9033dc023c327b3fa5/research/erdos-gyarfas-conjecture/AT-MOST-TWO-MATCHING-COMPONENTS.md), in the odd three-mark sign case with three physical length-three contact chains and no ordinary 16-cycle, **neither matching block is planar**. The exact dyadic question and the odd case with two nonplanar blocks remain open. The new step is an unsigned six-endpoint matching-overlay identity and its comparison with signed Laplace expansion.
+Under the [fully supported two-block hypotheses](https://github.com/1337isnot1337/solved-conjectures/blob/81b0357ec752c423c6b9ac9033dc023c327b3fa5/research/erdos-gyarfas-conjecture/AT-MOST-TWO-MATCHING-COMPONENTS.md), in the odd three-mark sign case with three physical length-three contact chains and no ordinary 16-cycle, **neither matching block is planar**. The [nonplanar-block argument](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-gyarfas-abelian-covers/NO-TWO-NONPLANAR-BLOCKS-FULL-SUPPORT.md) excludes two nonplanar blocks under the full support and chain hypotheses. The exact dyadic question remains open. The new step is an unsigned six-endpoint matching-overlay identity and its comparison with signed Laplace expansion.
 
 ## Setup
 

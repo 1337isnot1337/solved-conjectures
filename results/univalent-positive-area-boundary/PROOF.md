@@ -1,6 +1,6 @@
 # A univalent power series with absolutely convergent coefficients whose boundary curve has positive area
 
-**Prior work (noted 27 December 2026).** The Kiwi collection by Adrián Vázquez Velasco and contributors posted a [complete proof](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/04b212e504d03e8a8639e892fe431fcc6d25dd0b/research/opus-research/univalent-wiener-osgood/PROOF.md) of the same answer on 25 December 2026, two days before this one. Its function is also injective on the closed disc, so the boundary is a Jordan curve. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/univalent-positive-area-boundary/REVIEW.md#earlier-work) compares the two proofs.
+**Prior work (noted 27 December 2026).** The Kiwi collection by Adrián Vázquez Velasco and contributors posted a [complete proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/kiwi-sources.md#univalent-functions) of the same answer on 25 December 2026, two days before this one. Its function is also injective on the closed disc, so the boundary is a Jordan curve. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/univalent-positive-area-boundary/REVIEW.md#earlier-work) compares the two proofs.
 
 ## Question
 

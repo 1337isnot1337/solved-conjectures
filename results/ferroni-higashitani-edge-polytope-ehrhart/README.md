@@ -7,7 +7,9 @@ Given a finite simple graph $`G=(V,E)`$ on $`n=\lvert V\rvert`$ vertices, its ed
 - **Connected simple family $`G_{\mathrm{conn}}(4,a)`$** (four vertex-disjoint copies of $`K_a`$ joined to a single hub vertex $`v_0`$): fails Ehrhart positivity for every integer $`a\ge15`$ (with $`G_{\mathrm{conn}}(15,15,15,14)`$ on 60 vertices, dimension 59, giving $`[t^1]E \approx -0.194085`$, $`G_{\mathrm{conn}}(4,15)`$ on 61 vertices giving $`[t^1]E \approx -0.628769`$, and $`G_{\mathrm{conn}}(4,16)`$ having both $`[t^1]E \lt 0`$ and $`[t^2]E \lt 0`$). Crucially, $`P_{G_{\mathrm{conn}}(4,a)}`$ is **spanning** ($`\mathbb{Z}A_G = \{x\in\mathbb{Z}^{4a+1} : \sum x_v \equiv 0 \pmod{2}\}`$), so $`tP_G\cap\mathbb{Z}^n = tP_G\cap\mathbb{Z}A_G`$ for every $`t\ge0`$: the disproof holds identically under both the ambient-lattice convention of Ferroni–Higashitani and the vertex-generated sublattice convention of toric commutative algebra.
 - **Disconnected family $`4K_a`$**: fails Ehrhart positivity for every integer $`a\ge14`$ (and $`K_{14}\sqcup K_{14}\sqcup K_{14}\sqcup K_{13}`$ on 55 vertices, dimension 54, gives $`[t^1]E \approx -0.097397`$) under Ferroni–Higashitani’s ambient-lattice definition $`E_{P_G}(m) = \#(mP_G\cap\mathbb{Z}^n)`$.
 
-Conjecture 4.9(ii) (Ehrhart positivity of *symmetric* edge polytopes) remains open. [Complete proof](PROOF.md)
+[Complete proof of part (i)](PROOF.md)
+
+**Symmetric edge polytopes.** Part (ii) replaces the edge sums $`e_u+e_v`$ with the signed differences $`\pm(e_u-e_v)`$. On [12 December 2026](https://aixiv.online/abs/2612.04104), [Jaime Nistal, Theorem 1](https://aixiv.online/pdf/2612.04104v2#page=1) reported a 211-vertex graph whose symmetric edge polytope has negative linear Ehrhart coefficient. His paper credits this project for the ordinary case in part (i).
 
 **Lean status:** full for Conjecture 4.9(i).
 

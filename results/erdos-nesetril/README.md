@@ -4,6 +4,10 @@
 
 **Lean status:** none. Written partial results. The unrestricted conjecture remains open.
 
+**Other degrees.** [Liu, Wang and Shao](https://arxiv.org/abs/2612.33441) prove the sharp bound of 20 colors for maximum degree four. Their critical partitions are the starting point for our degree-five argument. [Runze Wang, Theorem 1.1](https://arxiv.org/pdf/2609.33945#page=2) gives 57 colors for maximum degree at most six. [Runze Wang, Theorem 1.2](https://arxiv.org/pdf/2612.02357#page=1) earlier obtained $`1.333168\Delta^2`$ for sufficiently large maximum degree. [Cheng and Wang](https://arxiv.org/abs/2612.29989) prove the parity-refined conjecture for maximum degree at least 1,275.
+
+[Garcia, Lidický and Methuku, Theorems 1.2 and 1.3](https://hexagonmath.org/pdf/2612.03776v1#page=2) give the parity-refined bound $`\Delta^2+\lfloor\Delta/2\rfloor^2`$ for all sufficiently large maximum degrees and the fractional bound $`5\Delta^2/4`$ at every positive maximum degree. Their [Lean proof of Theorem 1.2](https://github.com/methuku-git-hub/erdos-nesetril-lean/blob/2928ef5789f42bd9859f6dc562f6d54288f79431/ENPalomar/Solution.lean) and [subsequent verification report](https://github.com/methuku-git-hub/erdos-nesetril-lean/blob/9b8a972a72b5f5337629a5cf64d084ad276eb24d/README.md#verification) concern that external project. We did not rerun their checks.
+
 **Degree five.** [Hu, Kong and Xue](https://arxiv.org/pdf/2611.25381#page=1) give 28 colors when the sum of endpoint degrees on every edge is at most nine. In maximum degree five this means no two degree-five vertices are adjacent. The bound of 31 here permits such edges.
 
 A strong edge coloring assigns different colors to edges that meet

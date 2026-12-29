@@ -56,7 +56,7 @@ Executed `prior_art_check.py --arxiv 2611.25270 "2611.25270" "triangular D(n)" "
 | HexagonMath, Palomar, `openai/math` | 0 hits |
 | GitHub (`solved-conjectures`, `trureturing`, `open-math-agents`, `formal-conjectures`, `PrincipiaMathOrg/math-solutions`, `open-math-results`, `sniper`, `clank-lab`, `solved-problems`, global code search) | Only `Javiops/open-lemma` catalog entry (marked open) and arXiv feed trackers; `grandchallenge/MATHSOLVE` predates `2611.25270`. **0 prior solutions.** |
 
-**Prior-art status:** **CLEAN** — no prior resolution exists anywhere.
+**Prior work.** The search above found no earlier resolution in the sources it covered. It cannot establish priority.
 
 ---
 

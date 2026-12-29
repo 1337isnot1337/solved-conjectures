@@ -12,7 +12,7 @@ One may fix any number of colors and any finite list of homogeneous linear syste
 
 The proof uses the Gowers inverse theorem and the quantitative Leibman theorem. It separates slow variation from periodic data and replaces the remaining polynomial orbit by rational orbits whose full periods have the same limiting statistics. A vector of colors indexed by small-prime factors handles proportional coordinates before this transfer.
 
-For [Erdős 1186](https://www.erdosproblems.com/1186) this gives a limiting density for every fixed length. A [separate application of the paired scales](PROGRESSIONS.md) bounds these densities from above as the length grows. We do not determine their order as a function of the length or classify the equations for which the random coloring is optimal.
+See the [earlier three-term bounds and other fixed-length comparisons](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/costello-elvin-interval-limit/PROGRESSIONS.md#comparisons-at-particular-lengths). For [Erdős 1186](https://www.erdosproblems.com/1186) this gives a limiting density for every fixed length. A [separate application of the paired scales](PROGRESSIONS.md) bounds these densities from above as the length grows. We do not determine their order as a function of the length or classify the equations for which the random coloring is optimal.
 
 ## Verification
 

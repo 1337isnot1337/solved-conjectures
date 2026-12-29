@@ -9,6 +9,8 @@
 - [Discovery issue #479](https://github.com/1337isnot1337/solved-conjectures/issues/479)
 - [Exact finite certificate](check.py)
 
+**Later work.** [Jingzhi Chen, Theorem 1.1](https://zenodo.org/records/25438513/files/43-Plactic.pdf#page=1) credits the counterexample and the limiting mode here. Chen compares each of the two counts with the number of unrestricted packed words on the same alphabet. The logarithm of either ratio is $`-(1+o(1))\sqrt n\log n`$, uniformly for $`k/n`$ in compact subintervals of $`(0,1)`$.
+
 ## Prove2Me submissions
 
 - [All maximizing indices have the same asymptotic proportion](../../integrations/prove2me/missions/sagan-wilson-plactic-mode/goal.lean) · [@vincentmele](https://prove2.me/submissions/a336ba2f-6610-4fd3-aedc-6acf4f4d38a6) · 2026-12-24 · [Lean proof](../../integrations/mission-proofs/live/sagan-wilson-plactic-mode.lean)

@@ -1,12 +1,14 @@
 # Alexandersson's Catalan-word peak conjecture: research checkpoint
 
-Status: target screened, no solution claimed. All n is the target.
+**Resolved externally.** ProgramComputer’s [Lean theorem](https://github.com/ProgramComputer/open-math-research/blob/312293aa850010e9d9509d6850a482b9c7b7966f/topics/catalan-word-peaks/lean/CatalanStrictPeaksAllInterlacing.lean#L30-L42), [published 26 November 2026](https://doi.org/10.5281/zenodo.24552076), gives real-rootedness and strict consecutive interlacing for **every length**. It combines a finite check below 150 with an argument from 150 onward. See [issue 59](https://github.com/1337isnot1337/solved-conjectures/issues/59#issuecomment-7677910968) for the connection to this project’s [eventual result](https://github.com/1337isnot1337/solved-conjectures/blob/f7e08852870eaebf7636d3a56e51791a955e2b3a/research/alexandersson-catalan-peaks/EVENTUAL-ZEROS.md).
+
+The following notes describe the earlier search.
 
 ## Exact target and convention
 
 A Catalan word is w_1...w_n with w_1=0 and 0<=w_(i+1)<=w_i+1. A peak here means a *strict local* peak w_(i-1)<w_i>w_(i+1). In Baril et al. this is called a short peak, not their plateau-permitting statistic called peak. Let C_n(t) sum t to this statistic.
 
-Alexandersson's current SymCat page states that C_n is real-rooted and interlaces C_(n+1). Source: https://www.symmetricfunctions.com/realRootedOpenProblems.htm . Its current stated test range is n<=40; no all-index proof is supplied there.
+The [SymCat page](https://www.symmetricfunctions.com/realRootedOpenProblems.htm) seen in the initial search asked for real-rootedness and consecutive interlacing and recorded tests through length 40.
 
 The primary enumerative source is Baril, Harris, Harry, McClinton, Ramirez, Enumerating runs, valleys, and peaks in Catalan words, https://arxiv.org/html/2404.05672v1 , Theorem5.1 specialized to ell=1. SymCat cites the published version as Theorem18; the linked arXiv v1 labels the same result Theorem5.1. The paper gives the generating function, not a real-rootedness assertion (full HTML searched for real-root). The first rows match A116424: C3=4+t, C4=9+5t, C5=22+19t+t^2.
 
@@ -34,7 +36,7 @@ Writing B_n(u)=C_n(1+u), its coefficient is equivalently
 
 for 0<=i<=floor((n-1)/2). This factorial-ratio form suggests finite multiplier-sequence/total-positivity methods, but none has yet been proved to apply. Establishing real-rootedness of B_n alone gives real-rootedness of C_n; coefficient positivity of C_n then forces negative roots. Consecutive interlacing remains an additional obligation.
 
-## Current routes, unproved
+## Routes explored in November
 
 1. Convert the quadratic GF to an orthogonal-polynomial or compatible recurrence. A quadratic algebraic GF alone does not guarantee real-rooted coefficient polynomials.
 2. Recognize the factorial-ratio row as a Schur-Szego composition of real-rooted rows. Ordinary coefficientwise products do not preserve real-rootedness without the correct binomial normalization.

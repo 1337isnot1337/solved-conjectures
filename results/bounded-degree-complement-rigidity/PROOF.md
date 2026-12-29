@@ -290,6 +290,7 @@ The second equivalence holds because $`k(k+1)=(n-1-d)(n-d)=n(n-1)-2dn+d(d+1)`$. 
 
 - For $`D=1`$ Corollary 4 is the conjecture of Lew on complete graphs without a perfect matching, which Haslegrave, Michaeli and Nixon proved. For $`D=2`$ and $`e(F)\ge22`$ Corollary 5 removes the condition in their Theorem 1.4 that $`F`$ has no component $`C_3`$ or $`C_4`$.
 - The smallest open case of (1.1) is $`n=18`$, $`d=8`$, $`\delta(G)=12`$. Here (5.1) proves $`\dim X_\rho\le c(\rho)`$ for all $`\rho`$ except $`\rho\in\{6,8,10,12\}`$, where it gives $`\dim X_\rho\le c(\rho)+1`$.
+- [Xiaojian Zeng’s earlier argument](https://github.com/ArtificialZeng/AI-Has-Taste/blob/f3ae144b74f238f22c2b84b5283cb14ce912fd33/reproducible_source_code/BigWIN2/BW2-B65-P04/source/manuscript/main.tex#L91-L101) gives the exact value when $`F`$ consists of triangles and four-cycles. It also uses linear independence of symmetric products and a dimension bound at fixed rank. For $`D=2`$, Corollary 4 includes mixtures with longer cycles.
 - The method gives the result for generic frameworks only. It gives no explicit rigid framework.
 
 ## Sources

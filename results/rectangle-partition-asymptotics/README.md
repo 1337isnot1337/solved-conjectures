@@ -8,6 +8,8 @@
 
 This answers the part of Gajdzica–Zakarczemny’s Remark 5.9 where the shorter side grows. The ratio of the logarithm of the tiling count to the explicit expression in the proof tends to one as `h → ∞`, uniformly for `w ≥ h`. Gajdzica and Zakarczemny treated the fixed-height regime separately in Theorem 1.1 of their follow-up paper. [Remark 5.9](https://arxiv.org/html/2608.08762#S5.Thmthm9) · [Fixed-height theorem](https://arxiv.org/html/2608.22955#S1.Thmthm1).
 
+**When does the fixed-height formula still work?** For height $h$ and width $w$, [loning’s 1 December result](https://github.com/the-omega-institute/trureturing/issues/37103#issuecomment-7300801534) gives a sharp condition for that formula to approximate the count itself with ratio tending to one. It requires $`h^7 H_h=o(w)`$, where $`H_h`$ is the harmonic number of order $`h`$. [Scott Schubr’s seventh edition](https://zenodo.org/records/25644846/files/sharp_height_threshold_rectangle_partition_asymptotic_ed7.pdf#page=1) credits this criterion and adds a relative error bound. The November result above compares logarithms and allows every $`w\ge h`$ as $h$ grows.
+
 ## Proof and sources
 
 Read [the proof](PROOF.md) for the original problem, assumptions, argument, and cited sources.

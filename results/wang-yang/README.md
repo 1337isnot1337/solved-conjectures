@@ -4,7 +4,9 @@
 
 Disproof of the author-manuscript Conjecture 1.10: for every fixed coefficient index, the signed forward differences of the Xi coefficients have infinitely many values of each strict sign. Final journal wording has not been checked; the adjacent logarithmic conjecture is separate.
 
-**Review.** The proof passed internal review. The shared Lean package does not cover this result, and there is no claim of exclusive priority.
+**Review.** The written proof passed internal review.
+
+**Lean status:** full. Prove2Me verified [@garyholm’s submission](https://github.com/1337isnot1337/solved-conjectures/blob/660f80b8aa75a573f1bc283cbe1c57db55e24dbc/integrations/mission-proofs/GOALS-20261227.md#L33) of Jaaaayden’s proof. For each fixed index, including zero, the signed differences take each strict sign infinitely often. This refutes Conjecture 1.10 in the author manuscript. The adjacent logarithmic conjecture is separate.
 
 - [Full proof and original independent reviews](PROOF.md)
 - [Publication audit and provenance](AUDIT.md)

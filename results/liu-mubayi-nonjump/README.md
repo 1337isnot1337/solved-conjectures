@@ -1,6 +1,6 @@
 # Liu and Mubayi’s conjecture on jumps below 4/9
 
-**Related work.** [Ledesma Márquez](https://doi.org/10.5281/zenodo.25370845) reports a smaller non-jump near $`0.24041768`$ and intervals of non-jumps near $`0.24310448`$. See the [theorem statements](https://github.com/AbrahamCete/erdos-837-lean/blob/a6031663ed9df8a16b42b973cc20ed2f5d253fb5/README.md). Neither example decides the endpoint $`2/9`$.
+**Related work.** [Ledesma Márquez](https://doi.org/10.5281/zenodo.25370845) reports a smaller non-jump near $`0.24041768`$ and intervals of non-jumps near $`0.24310448`$. The [18 December paper, p. 2](https://zenodo.org/records/25370845/files/erdos-837-nonjumps-2026-12-18.pdf#page=2) credits the earlier Davis–Codex construction for the marked chain and branching ideas. Its numerical estimates are separate. See the [theorem statements](https://github.com/AbrahamCete/erdos-837-lean/blob/a6031663ed9df8a16b42b973cc20ed2f5d253fb5/README.md). Neither example decides the endpoint $`2/9`$.
 
 **Disproof.** For ordinary densities in simple 3-uniform hypergraphs, there is a non-jump strictly between $`0.33025`$ and $`0.331`$. Each of the intervals $`(0.4,0.405)`$ and $`(5/12,3/7)`$ contains a closed interval of positive length consisting entirely of non-jumps. Every density sufficiently close to $`4/9`$ from below is also a non-jump. Each conclusion contradicts the lower assertion of [Liu and Mubayi, Conjecture 1.2](https://arxiv.org/pdf/2605.13567v1#page=3).
 
