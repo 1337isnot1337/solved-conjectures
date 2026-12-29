@@ -6,7 +6,9 @@ P_{m,n}(q)=\prod_{j=1}^n\frac{1-q^{F_{m+j}}}{1-q^{F_j}}
 ```
 is unimodal. If $n\ge4$, its coefficients strictly increase up to the middle (and then strictly decrease, apart from the central equal pair of an odd degree).
 
-Here $F_1=F_2=1$ are the Fibonacci numbers. The [Bergeron–Ceballos–Küstner conjecture](https://sigma-journal.com/2020/076/sigma20-076.pdf#page=4), Conjecture 2.5, asks unimodality for all $m,n$; [Connelly–Ito–Martinez–Shevchenko–Yang](https://arxiv.org/html/2605.12822v1#S1) prove it for all $m$ when $n\le3$. We prove the theorem for every $n\ge4$. The threshold here can depend on $n$, so the full conjecture remains open in this note.
+Here $F_1=F_2=1$ are the Fibonacci numbers. The [Bergeron–Ceballos–Küstner conjecture](https://sigma-journal.com/2020/076/sigma20-076.pdf#page=4), Conjecture 2.5, asks unimodality for all $m,n$; [Connelly–Ito–Martinez–Shevchenko–Yang](https://arxiv.org/html/2605.12822v1#S1) prove it for all $m$ when $n\le3$. We prove the theorem for every $n\ge4$. The threshold here can depend on $n$.
+
+**Earlier result.** [Shutao Jiang, Theorem 1.1](https://zenodo.org/records/23260785/files/q_fibonomial_en.pdf#page=1) (9 October 2026) proves unimodality for **all** widths and strict increase to the middle when both parameters are at least nine. This 24 November argument therefore gives a later proof in a restricted range. For widths four through eight its eventual **strict** conclusion goes beyond the strict range stated in that theorem. We claim no priority for those cases.
 
 ## 1. Exact pole estimate
 

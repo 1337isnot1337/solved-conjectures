@@ -1,6 +1,8 @@
 # Graham's pebbling conjecture
 
-Status: OPEN. Research checkpoint, 2026-11-24; associated issue #309. None of the results below resolves Graham's conjecture. Written proofs with finite cross-checks, not Lean-verified. Attribution for Graham's conjecture is to Ronald Graham as recorded by Fan Chung; the tree formula is classical (Chung, Fact 10). The present deductions are independent calculations in this session; priority for them is not established.
+**Status updated 29 December 2026.** Graham's conjecture is false. [Qiyuan (Alex) Gu](https://hexagonmath.org/pdf/2612.02445v1#page=1) gives a counterexample with one factor $`K_2`$. [Sulaiman Appozai](https://hexagonmath.org/pdf/2612.03582v1#page=1) gives Cartesian squares of connected bipartite graphs with unbounded additive excess. See [issue 309](https://github.com/1337isnot1337/solved-conjectures/issues/309#issuecomment-8011274672), [Gu’s Lean proof](https://github.com/fireflyprotector/graham-pebbling-lean/tree/52a1a00a0d73bd28150dfe844b048105d9d7f19a) and [its verification record](https://data.palomar-registry.org/entries/PALOMAR-2026-12-24-000186-v1.json).
+
+**Partial results from 24 November.** These concern special cases and rooted completions. Written proofs with finite cross-checks, not Lean-verified. Attribution for Graham's conjecture is to Ronald Graham as recorded by Fan Chung; the tree formula is classical (Chung, Fact 10). The present deductions are independent calculations in this session; priority for them is not established.
 
 ## Target and priority screen
 

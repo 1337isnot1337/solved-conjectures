@@ -4,7 +4,9 @@
 ```math
 P_{m,n}(q)=\prod_{i=1}^n\frac{1-q^{F_{m+i}}}{1-q^{F_i}}
 ```
-strictly increase up to the middle and strictly decrease thereafter, except for the equal central pair in odd degree. Together with the [fixed-width result](NOTE.md) and the symmetry $P_{m,n}=P_{n,m}$, this implies that the [Bergeron–Ceballos–Küstner unimodality conjecture](https://sigma-journal.com/2020/076/sigma20-076.pdf#page=4) has at most finitely many exceptions. We do not certify the remaining finite range or claim the conjecture fully proved.
+strictly increase up to the middle and strictly decrease thereafter, except for the equal central pair in odd degree. Together with the [fixed-width result](NOTE.md) and the symmetry $P_{m,n}=P_{n,m}$, this implies that the [Bergeron–Ceballos–Küstner unimodality conjecture](https://sigma-journal.com/2020/076/sigma20-076.pdf#page=4) has at most finitely many exceptions. We do not certify the remaining finite range here.
+
+**Earlier result.** [Shutao Jiang, Theorem 1.1](https://zenodo.org/records/23260785/files/q_fibonomial_en.pdf#page=1) (9 October 2026) proves the full conjecture and gives the explicit bound $N_0=9$ for the strict increase above. This is a later asymptotic argument, dated 24 November.
 
 All implicit constants below are absolute. We write $\varphi=(1+\sqrt5)/2$. Powers of $\varphi$ are used to express exponential scales; from Binet's formula, $F_i=\varphi^{i+O(1)}$ for $i\ge1$.
 

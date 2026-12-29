@@ -4,6 +4,10 @@
 
 The [theorem proved here](README.md) is uniform over arbitrary edge-by-edge series or parallel replacements on simple cubic cores with a vanishing density of short cycles. It does not handle arbitrary cores or exclude every finite cubic counterexample. In particular a sequence of larger and larger examples could have many short core cycles. No claim of priority, independent review or Lean verification is made.
 
+## Subsequent results
+
+Jungang Chen gives the strict inequality for [loopless bridgeless multigraphs of minimum degree at least three](https://arxiv.org/abs/2612.32558) (19 December 2026) and the weak inequality for [bridgeless simple graphs and full two-subdivisions](https://arxiv.org/abs/2612.39953) (23 December). These cover the simple bridgeless cubic cores without local restrictions. Mixed replacements here can create both parallel edges and degree-two vertices. The quantitative conclusion in (1) concerns growth of the ratio per core vertex. We make no claim of priority for the qualitative inequality.
+
 ## Separation from earlier results
 
 * [Chen, Jin and Ma, Theorem 5.9](https://arxiv.org/pdf/2610.27706#page=17) analyzes minimum-size **matroid** counterexamples. [Knauer, Martínez-Sandoval and Merino](https://arxiv.org/abs/2609.38047) study inflated matroids and decorated cores. These motivate the size-two case. The numerical bounds for minimum matroid counterexamples would not in themselves bound a minimum graphic counterexample. The proof here needs no minimality reduction.

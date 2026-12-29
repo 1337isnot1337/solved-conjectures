@@ -1,5 +1,7 @@
 # Merino–Welsh for arbitrary edge replacements of locally tree-like cubic graphs
 
+**Later work.** See the [comparison with Chen’s December results](AUDIT.md#subsequent-results) for the scope of the qualitative inequality.
+
 **Partial theorem for [issue 44](https://github.com/1337isnot1337/solved-conjectures/issues/44).** For a connected loopless multigraph write $A,C,T$ for its numbers of acyclic orientations, totally cyclic orientations and spanning trees. These are $T_G(2,0),T_G(0,2),T_G(1,1)$, respectively. In a connected graph a totally cyclic orientation is exactly a strongly connected orientation. Parallel edges are distinguishable, and a directed digon is a cycle.
 
 Let $H$ range along any sequence of connected simple cubic graphs with $n=|V(H)|\to\infty$ such that for every fixed $L$ the number of cycles of length at most $L$ is $o(n)$. Independently for each core edge, choose one of the following replacements.

@@ -1,6 +1,6 @@
 # Graham's pebbling conjecture: further rooted completion theorems
 
-Status: partial research only. The conjecture is not resolved. These results use the completion terminology and conventions in [README.md](README.md). No priority claim is made for the intermediate rooted pebbling-number formula.
+**Partial results from November 2026.** Gu and Appozai subsequently gave [counterexamples to the general conjecture](https://github.com/1337isnot1337/solved-conjectures/issues/309#issuecomment-8011274672). These results use the completion terminology and conventions in [README.md](README.md). No priority claim is made for the intermediate rooted pebbling-number formula.
 
 ## Independent distance-two layer
 
