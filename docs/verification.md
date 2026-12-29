@@ -6165,6 +6165,10 @@ The Lean module [`ErdosContinuumLemniscateArea.lean`](../lean/Conjectures/ErdosC
 
 The [Lean check](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52618138636/job/162825841176) for [#3878](https://github.com/1337isnot1337/solved-conjectures/pull/3878) covered 35 modules and 11 declarations in `ProofAudit.lean`.
 
+## Pointwise normality in arbitrary real bases
+
+The Lean module [`NormalityBeyondPisot.lean`](../lean/Conjectures/NormalityBeyondPisot.lean) proves the theorem for measures of positive entropy in an independent base, the scenery theorem with its spectral form, the theorem for self-similar measures with overlaps, and the three common steps. No published theorem is assumed. The self-similar case uses a disintegration by independent coin flips instead of the cited one. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/normality-beyond-pisot/FORMALIZATION.md).
+
 ## White’s question on Volterra values of holomorphic operator functions
 
 The Lean module [`VolterraValues.lean`](../lean/Conjectures/VolterraValues.lean) proves without assumptions the negative answer to White’s question, the characterization by relatively closed polar sets on plane domains, and the answers to Problems F and G. For several parameters one implication and the first part of Corollary 3 are proved from three theorems in Hörmander’s book, stated as the hypotheses `HullTheorem`, `OkaWeil` and `CousinOne`. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/volterra-values/FORMALIZATION.md).
