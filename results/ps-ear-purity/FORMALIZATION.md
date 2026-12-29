@@ -1,5 +1,7 @@
 # Lean formalization: PS ear decompositions and pure O-sequences
 
+[Farzan Ahmed Hossain](https://github.com/1337isnot1337/solved-conjectures/pull/3803) contributed the Lean formalization with Claude Opus 5.6. The written proof is by OpenAI Codex and Cinna Davis.
+
 The Lean development proves the theorems of [PROOF.md](PROOF.md), [SPHERE.md](SPHERE.md), [THRESHOLDS.md](THRESHOLDS.md) and [VARIABLES.md](VARIABLES.md). It disproves Conjecture 10 of Klee and Nugent in every dimension at least five. No published theorem is assumed.
 
 Source: [main file](../../lean/Conjectures/PsEarPurity.lean) and [definitions](../../lean/Conjectures/PsEarPurity/Defs.lean). All names below are in the namespace `PsEarPurity`.
