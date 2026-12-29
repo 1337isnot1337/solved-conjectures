@@ -11906,6 +11906,24 @@ modules=(
   Conjectures.BugeaudCantorSelfNormal.Translates
   Conjectures.BugeaudCantorSelfNormal.Words
   Conjectures.BugeaudCantorSelfNormal
+  Conjectures.StretchedGridFlats.Basis
+  Conjectures.StretchedGridFlats.Depth
+  Conjectures.StretchedGridFlats.Glue
+  Conjectures.StretchedGridFlats.Induction
+  Conjectures.StretchedGridFlats.Statements
+  Conjectures.StretchedGridFlats.Step
+  Conjectures.StretchedGridFlats.Transfer
+  Conjectures.StretchedGridFlats
+  Conjectures.HadamardGapLowerGrowth.Density
+  Conjectures.HadamardGapLowerGrowth.Final
+  Conjectures.HadamardGapLowerGrowth.Finite
+  Conjectures.HadamardGapLowerGrowth.Levels
+  Conjectures.HadamardGapLowerGrowth.Limit
+  Conjectures.HadamardGapLowerGrowth.LogStep
+  Conjectures.HadamardGapLowerGrowth.Moments
+  Conjectures.HadamardGapLowerGrowth.Rescale
+  Conjectures.HadamardGapLowerGrowth.Variance
+  Conjectures.HadamardGapLowerGrowth
   Conjectures.LiftingsRespectCoordinates.Basic
   Conjectures.LiftingsRespectCoordinates.Coins
   Conjectures.LiftingsRespectCoordinates.Compat

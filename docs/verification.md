@@ -126,7 +126,9 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 
 ## Fremlin’s question on liftings that respect coordinates
 
-The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/liftings-respect-coordinates/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/liftings-respect-coordinates/REVIEW.md) gives the reviewed version, the points checked, the theorems used without checking and the search for earlier work.
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/liftings-respect-coordinates/PROOF.md) uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/liftings-respect-coordinates/REVIEW.md) gives the reviewed version, the points checked, the theorems used without checking and the search for earlier work.
+
+The Lean module [`LiftingsRespectCoordinates.lean`](../lean/Conjectures/LiftingsRespectCoordinates.lean) constructs one lifting of the completed product measure that works for all subsets of the index set at once. It includes the reduction to finitely many points, the compatible lower densities and the version for functions. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/liftings-respect-coordinates/FORMALIZATION.md).
 
 ## Fremlin’s question on invariant measures of homogeneous compact spaces
 
@@ -305,6 +307,8 @@ The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/mai
 ## The Gnuschke–Pommerenke question on the lower radial growth of Hadamard gap series
 
 The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hadamard-gap-lower-growth/PROOF.md) covers every Hadamard gap series with unbounded coefficients and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hadamard-gap-lower-growth/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
+
+The Lean module [`HadamardGapLowerGrowth.lean`](../lean/Conjectures/HadamardGapLowerGrowth.lean) proves that the lower limit is zero for almost every angle when the largest term tends to infinity. It also verifies the two lemmas and an example in which the ratio tends to infinity along the positive real axis. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/hadamard-gap-lower-growth/FORMALIZATION.md).
 
 ## The last case of the Ulam–Zahorski interpolation problem
 
@@ -6074,9 +6078,9 @@ The Lean module [`SubmaximalMinorsGin.lean`](../lean/Conjectures/SubmaximalMinor
 
 The Lean module [`ErdosTuranConjugacyClassOrders.lean`](../lean/Conjectures/ErdosTuranConjugacyClassOrders.lean) proves the limit law, Theorems A and B with their rates and the prime number theorem with the remainder that they use. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-turan-conjugacy-class-orders/FORMALIZATION.md).
 
-## Fremlin’s question on liftings that respect coordinates
+## Bukh–Nivasch on the depth of flats in the stretched grid
 
-The Lean module [`LiftingsRespectCoordinates.lean`](../lean/Conjectures/LiftingsRespectCoordinates.lean) proves the theorem for every family of probability spaces and every index set. It includes the reduction to finitely many points, the compatible lower densities and the version for functions. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/liftings-respect-coordinates/FORMALIZATION.md).
+The Lean module [`StretchedGridFlats.lean`](../lean/Conjectures/StretchedGridFlats.lean) proves both upper bounds on the depth of flats, the gluing lemma and the proposition on families of affine functions. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/stretched-grid-flats/FORMALIZATION.md).
 
 ## The separable derangement limit
 

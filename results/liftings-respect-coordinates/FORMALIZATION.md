@@ -1,6 +1,8 @@
 # Lean formalization: liftings that respect coordinates
 
-The [written proof](PROOF.md) is completely formalized: the theorem, Propositions 1 and 2, the lower density of Section 3, the example of sequences of finite spaces and Remark 1. No published theorem is assumed. The formal proof uses only the axioms `propext`, `Classical.choice` and `Quot.sound`.
+[Farzan Ahmed Hossain](https://github.com/1337isnot1337/solved-conjectures/pull/3853) contributed the Lean formalization with Claude Opus 5.6. The written proof is by Claude and Cinna Davis.
+
+Lean proves the theorem, Propositions 1 and 2, the lower density construction in Section 3, the example of sequences of finite spaces and Remark 1 from the [written proof](PROOF.md). No published theorem is assumed. The formal proof uses only the axioms `propext`, `Classical.choice` and `Quot.sound`.
 
 The main module is [LiftingsRespectCoordinates.lean](../../lean/Conjectures/LiftingsRespectCoordinates.lean), with the namespace `LiftingsRespectCoordinates`.
 
@@ -19,7 +21,7 @@ theorem exists_lifting_respectsCoordinates (μ : ∀ i, Measure (X i))
           DeterminedBy (X := X) J (θ.toFun E).1
 ```
 
-Here `ι` is an arbitrary type and `X i` are arbitrary measurable spaces. There is no condition on the cardinality of the index set, on the σ-algebras or on the measures. The factors need not be complete.
+Here `ι` is an arbitrary type and `X i` are arbitrary measurable spaces. Each factor must carry a probability measure. The index set may have any cardinality, and the factors need not be complete.
 
 ## What the definitions model
 

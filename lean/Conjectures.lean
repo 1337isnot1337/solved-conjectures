@@ -2883,4 +2883,6 @@ import Conjectures.QuadraticApnMaskBound
 import Conjectures.CameronBiplaneExtremal
 import Conjectures.ChowYuIndependentBases
 import Conjectures.BugeaudCantorSelfNormal
+import Conjectures.StretchedGridFlats
+import Conjectures.HadamardGapLowerGrowth
 import Conjectures.LiftingsRespectCoordinates
