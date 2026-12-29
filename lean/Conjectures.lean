@@ -2898,3 +2898,4 @@ import Conjectures.QueffelecContinuedFractionNormal
 import Conjectures.ApexForestBlowups
 import Conjectures.MauldinMatrixSubrings
 import Conjectures.HallTenenbaumMinimum
+import Conjectures.HouWangEvenLinearStars

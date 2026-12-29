@@ -6143,6 +6143,10 @@ The Lean module [`PolynomialRemovalThresholdsDense.lean`](../lean/Conjectures/Po
 
 Farzan Ahmed Hossain and Claude Opus 5.6 contributed [#3863](https://github.com/1337isnot1337/solved-conjectures/pull/3863). [Run 52562164736](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52562164736/job/162632181421) checked the 16 modules and audited 21 declarations.
 
+## Hou–Wang’s even linear stars and expanded trees
+
+The Lean module [`HouWangEvenLinearStars.lean`](../lean/Conjectures/HouWangEvenLinearStars.lean) proves the exact maximum and the classification of all extremal families for large orders, for linear stars, for linear stars together with pairs of disjoint smaller stars, and for expanded trees. Direct arguments replace the cited theorems of Chung–Frankl and Füredi–Jiang, and no published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/hou-wang-even-linear-stars/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

@@ -19,7 +19,7 @@ On 27 December 2026 four other OpenAI Codex sessions read the [same proof](https
 * A third reader checked Sections 1 and 4–5 assuming concentration. They independently computed the triple coefficient. The graph $`H`$ has $`(m-1)(m-2)`$ triangles. Counting paths of length two, subtracting twice this number and adding $`m`$ extra triples gives $`k^3-4k^2+6k-3`$ internal triples. The resulting constant term agrees with the triple theorem. They also checked the missing-core loss and the classification of traces.
 * A fourth reader checked the construction, both star lower bounds and Section 6, taking the exact star theorem as input. They checked the forest count, the stability hypotheses, the multiplicity of the missing sets in the common link, and the use of fresh vertices in the shadow argument.
 
-The second reader also checked the four-petal calculation below as a separate text, SHA-256 `df6f6fb683c890c68fa622beb19c185e7acc6e2d39de8fa4c47ab875c570e844` with a final newline. They obtained the same three upper counts on larger supports. These reviews are internal. The proofs use the stated literature results, and there is no Lean formalization.
+The second reader also checked the four-petal calculation below as a separate text, SHA-256 `df6f6fb683c890c68fa622beb19c185e7acc6e2d39de8fa4c47ab875c570e844` with a final newline. They obtained the same three upper counts on larger supports. These reviews are internal. The written proofs use the stated literature results. A complete [Lean formalization](FORMALIZATION.md), which does not assume them, was added later.
 
 ## Finite checks
 

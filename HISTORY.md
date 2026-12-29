@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Lean proof on Hou–Wang’s even linear stars and expanded trees
+
+New Lean modules prove [the exact maximum and all extremal families for linear stars with an even number of petals and for expanded trees](results/hou-wang-even-linear-stars/FORMALIZATION.md) for large orders. Direct arguments replace the theorems of Chung–Frankl and Füredi–Jiang.
+
 ## 29 December 2026 — Lean proof on Hall–Tenenbaum’s mean minimum conjecture
 
 New Lean modules prove [the order of the mean smallest divisor count in a block of fixed length](results/hall-tenenbaum-minimum/FORMALIZATION.md), with the general theorem for shifted multiplicative functions and the sieve comparison with independent Poisson variables.
