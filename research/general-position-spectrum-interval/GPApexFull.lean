@@ -45,19 +45,25 @@ theorem apex_full (ctx : LeafCtx U t z X P r e x p) (ord : PathOrder U P s)
   have size : (insert z X).card + 1 = t := by
     rw [card_insert_of_notMem ctx.out]
     exact ctx.size
-  have high := score_bound D _ gen
-  rw [card_insert_of_notMem away, size] at high
   rw [← ctx.cover] at rank
-  have dis : Disjoint X P := by
-    rw [ctx.cover]
-    exact disjoint_left.mpr fun _ hx h => (mem_sdiff.mp h).2 (mem_insert_of_mem hx)
   obtain ⟨k, inj, mono⟩ := entry_tiebreak f
-  obtain ⟨E, S, oe, fixed, g, big, fwd⟩ := force_off ctx.sym ctx.miss st.o high
-    (fun a b hb ab => (rank.step a b hb ab).1) dis k (fun _ _ _ _ h => inj h)
-  have re : Ranked E P s P.card :=
-    ⟨rank.lt, rank.onto, fun u hu v hv eq => (fixed _ _ hv).mpr (rank.next u hu v hv eq),
-      fun u v hv uv => rank.step u v hv ((fixed _ _ hv).mp uv)⟩
+  -- Keep an explicit witness containing z. Score alone would not
+  -- suffice when the excluded value is conditional on selecting z.
+  let C (F : Arcs V) := Orients U F ∧ Ranked F P s P.card ∧
+    ∃ T, General F T ∧ z ∈ T ∧ T.card = t
+  have init : C D := ⟨st.o, rank, _, gen, mem_insert_of_mem (mem_insert_self ..),
+    by rw [card_insert_of_notMem away,size]⟩
+  obtain ⟨E, ⟨oe,re,T,gT,zt,ct⟩, best⟩ :=
+    extremal U ctx.sym X k (fun _ _ _ _ h => inj h) C ⟨D,init⟩ (fun _ h => h.1)
   have state : Bip.State U (insert z X) E := ⟨oe, s, path, by rw [← ctx.cover]; exact re⟩
+  have sink (u : V) (zu : E z u) : False := by
+    have edge := (oe _ _).1 zu
+    rcases mem_insert.mp (state.closed (mem_insert_self ..) zu) with rfl | ux
+    · exact ctx.loopless _ edge
+    exact ctx.anti u ux edge
+  obtain ⟨S,g,n⟩ := score_max E
+  have ne := ctx.miss.avoid E oe sink T gT zt ct
+  have init_size := score_bound E T gT
   have few := state.path_count g
   have split := card_inter_add_card_sdiff S (insert z X)
   have bound : (S ∩ insert z X).card ≤ (insert z X).card := card_le_card inter_subset_right
@@ -67,7 +73,28 @@ theorem apex_full (ctx : LeafCtx U t z X P r e x p) (ord : PathOrder U P s)
   · rw [ctx.cover, ← inter_sdiff_assoc, inter_univ]
     omega
   intro u hu v hv uv
-  exact mono _ _ (fwd u (mem_inter.mpr ⟨all (mem_insert_of_mem hu), hu⟩) v hv uv)
+  have us := all (mem_insert_of_mem hu)
+  obtain ⟨F,of',out,src,rest⟩ := Track.make_source U (Bip.rev E) ctx.sym
+    (Bip.orients_rev ctx.sym oe) u S (Bip.general_rev g) us
+  have same : Outside E (Bip.rev F) u := fun a b au bu => out b a bu au
+  have orient := Bip.orients_rev ctx.sym of'
+  have up : u ∉ P := by simp [ctx.cover,hu]
+  have fixed (a b : V) (hb : b ∈ P) : E a b ↔ Bip.rev F a b := by
+    by_cases au : a = u
+    · subst a
+      exact iff_of_false (fun ub => up (re.step _ _ hb ub).1) (src b)
+    exact same _ _ au (fun bu => up (bu ▸ hb))
+  have keep : Ranked (Bip.rev F) P s P.card :=
+    ⟨re.lt, re.onto, fun a ha b hb eq => (fixed _ _ hb).mp (re.next a ha b hb eq),
+      fun a b hb ab => re.step a b hb ((fixed _ _ hb).mpr ab)⟩
+  have zu : z ≠ u := fun h => ctx.out (h.symm ▸ hu)
+  have next : C (Bip.rev F) :=
+    ⟨orient,keep,_,Bip.general_rev rest,
+      mem_erase.mpr ⟨zu,all (mem_insert_self ..)⟩, by
+        have := card_erase_add_one us
+        omega⟩
+  exact mono _ _ (best u hu (Bip.rev F) next same
+    (fun a au => ((orient _ _).2.2 au).resolve_right (src a)) v hv uv)
 
 /-- Reversing the path and then all arcs gives the inward cut with
 any prescribed increasing order on the clique. -/

@@ -88,20 +88,44 @@ theorem apex_leaf_contradiction (ctx : LeafCtx U t z X P r e x p)
     obtain ⟨ne,hyX⟩ := mem_erase.mp hy
     exact ⟨x,mem_insert_self ..,v,mem_insert_of_mem hv,fun eq => xp (eq.symm ▸ hv),
       ctx.cl x ctx.hx y hyX ne.symm,vy⟩
+  -- A leaf would have to be first or last in a spanning order.
+  -- Dropping it would put a contact first in an order of the remainder.
   have no : ¬ HasPath U univ := by
-    intro h
-    have n := ctx.high.trans (capacity_le_card _ _)
-    rw [card_univ] at n
-    have := ctx.low
-    obtain ⟨D,o,eq⟩ := (traceable_spectrum U ctx.sym ctx.loopless h (by omega) t).mpr
-      ⟨by omega,ctx.high⟩
-    exact ctx.miss _ o eq
+    rintro ⟨s,path⟩
+    have n := ctx.high
+    have low := ctx.low
+    have endp (f) (ord : PathOrder U univ f) (first : f z = 0) : False := by
+      obtain ⟨v,hv,fv⟩ := ord.onto 1 (by rw [card_univ]; omega)
+      have vz : v ≠ z := by rintro rfl; omega
+      have rest := drop_start ord (mem_univ z) first
+      rw [← sdiff_singleton_eq_erase] at rest
+      apply (ctx.miss.ends _ rest).2 v
+      · exact mem_filter.mpr ⟨by simp [vz],by change f v - 1 < t - 2; omega⟩
+      exact ord.next z (mem_univ _) v hv (by omega)
+    have pos : 0 < s z := Nat.pos_of_ne_zero (endp _ path)
+    have rev := turn_segment ctx.sym path
+    have mid : s z + 1 < (univ : Finset V).card := by
+      have back : (univ : Finset V).card - 1 - s z ≠ 0 := endp _ rev
+      have := path.lt z (mem_univ _)
+      omega
+    obtain ⟨a,ha,sa⟩ := path.onto (s z - 1) (by omega)
+    obtain ⟨b,hb,sb⟩ := path.onto (s z + 1) mid
+    have az := leaf a ((ctx.sym _ _).mp (path.next _ ha _ (mem_univ z) (by omega)))
+    have bz := leaf b (path.next _ (mem_univ z) _ hb (by omega))
+    rw [az] at sa
+    rw [bz] at sb
+    omega
   have cfg := apex_cycle ctx.sym ctx.loopless ctx.ext close size cover dis cl
     (mem_insert_of_mem hu) zu two no (by
       intro s ord
       rw [show Y.card + 1 = t - 2 by omega]
-      exact apex_end ctx.sym ctx.loopless rfl ord ctx.low ctx.high ctx.miss)
-  obtain ⟨D,o,eq⟩ := apex_geo ctx.sym ctx.loopless leaf cl cfg
-  exact ctx.miss D o (eq.trans ys)
+      exact ctx.miss.ends s ord)
+  obtain ⟨D,S,o,src,g,sel,sz,eq⟩ := apex_geo_selected ctx.sym ctx.loopless leaf cl cfg
+  apply ctx.miss.avoid (Bip.rev D) (Bip.orients_rev ctx.sym o) src S
+    (Bip.general_rev g) sel (sz.trans ys)
+  obtain ⟨T,genT,num⟩ := score_max (Bip.rev D)
+  have bound := score_bound D T (Bip.general_rev genT)
+  have lower := score_bound (Bip.rev D) S (Bip.general_rev g)
+  omega
 
 end GPInterval.Rank.Pair.Top
