@@ -440,6 +440,8 @@ The [main proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/r
 
 For [Bukh’s second-term question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-graph-multiplicity/DEFICIT.md), the [independent reading](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-graph-multiplicity/DEFICIT-REVIEW.md) covers the counting argument, integer interlacers, the trace bound and the construction in degree two. The [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-graph-multiplicity/DEFICIT-SOURCES.md) explains why the older bound on a single eigenspace does not suffice.
 
+The Lean module [`BukhGraphMultiplicity.lean`](../lean/Conjectures/BukhGraphMultiplicity.lean) proves the limiting multiplicity, the statement on integer matrices, the error estimate and the results on the second term. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/bukh-graph-multiplicity/FORMALIZATION.md).
+
 ## Quadratic growth for matrices with prescribed entries
 
 The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-primitive-relations/PROOF.md) constructs the required matrices over every field. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-primitive-relations/REVIEW.md) checks the root counts, diagonal and rank, both axes of the eight-by-eight table, and the first case of the induction. See the [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-primitive-relations/PRIOR-ART.md) for the earlier exponents and special cases. No computation is needed.

@@ -21,7 +21,7 @@ An independent Claude reader checked the [quantitative proof](https://github.com
 | Estimate, first reading | `46cbdbcb861a485e56e61c818bacb6253d1005723426bc83bdf09f321dd5f96f` |
 | Estimate, revised and confirmed | `abb910bc420ca9f2d185ffe00cbae000d9b7112289268de305510889f19108af` |
 
-The digests above identify the [research texts](https://github.com/1337isnot1337/solved-conjectures/commit/645ded3b04f97e40016e0ed6d1199f6d3c9689e5). In the published proof the row break in the two-case formula starts the next line so that GitHub renders it correctly. The published estimate pins the link to the main proof to the research commit. These are internal written readings. No Lean proof, external referee report or computational assumption is involved.
+The digests above identify the [research texts](https://github.com/1337isnot1337/solved-conjectures/commit/645ded3b04f97e40016e0ed6d1199f6d3c9689e5). In the published proof the row break in the two-case formula starts the next line so that GitHub renders it correctly. The published estimate pins the link to the main proof to the research commit. These internal readings predate the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-graph-multiplicity/FORMALIZATION.md). They used no external referee report or computational assumption.
 
 ## Hand checks
 
