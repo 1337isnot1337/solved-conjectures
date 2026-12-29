@@ -18,6 +18,14 @@ meet in pairs at three different vertices. Half of each degree gives the
 capacity to test in the original clutter. The proof gives additional
 minimality and covering conditions.
 
+**Later work.** [Matteo Fischetti, version 3](https://zenodo.org/records/25509188/files/conforti_cornuejols_partial_progress.pdf#page=1) credits the
+three sufficient conditions above. [Theorem 4.10](https://zenodo.org/records/25509188/files/conforti_cornuejols_partial_progress.pdf#page=37) sharpens
+the bounds on a potential obstruction in the paper’s Setup B under
+tie-breaks (1)–(3). For rank three and $`d=2`$ it gives $`m\ge6`$,
+$`t\ge8`$ and $`N_w\ge24`$ in that notation. The author labels the
+manuscript an unverified AI-generated preprint. Its description of the
+project’s written proof predates the [partial Lean proof](FORMALIZATION.md).
+
 The unrestricted rank-three case and the general replication conjecture
 remain open. [Sources and audit](AUDIT.md) · [Research issue](https://github.com/1337isnot1337/solved-conjectures/issues/2448)
 · [ProofAtlas rank 282](https://www.proofatlas.ai/open-problems/#problem-conforti-cornuejols-packing-implies-mfmc)
