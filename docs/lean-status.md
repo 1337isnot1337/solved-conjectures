@@ -630,6 +630,8 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 | The Gnuschke–Pommerenke question on the lower radial growth of Hadamard gap series | Complete | [Scope](../results/hadamard-gap-lower-growth/FORMALIZATION.md) |
 | Fremlin’s question on liftings that respect coordinates | Complete | [Scope](../results/liftings-respect-coordinates/FORMALIZATION.md) |
 | Bugeaud’s unequal approximation exponents on the middle-third Cantor set | Complete | [Scope](../results/cantor-mahler-koksma/FORMALIZATION.md) |
+| Barnea, Ershov and Weigel on commensurators of just infinite groups | Complete | [Scope](../results/just-infinite-commensurator-types/FORMALIZATION.md) |
+| Welton–Khudairi–Tuite terminal-set conjecture | Complete | [Scope](../results/welton-khudairi-tuite-terminal-set/FORMALIZATION.md) |
 
 The full verification receipts are collected in [Lean verification checkpoints, part 1](lean-checkpoints-1.md), [Lean verification checkpoints, part 2](lean-checkpoints-2.md).
 

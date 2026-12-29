@@ -840,7 +840,9 @@ The Lean module [`FreeProPCommensuratorRank.lean`](../lean/Conjectures/FreeProPC
 
 ## Barnea, Ershov and Weigel on commensurators of just infinite groups
 
-Read the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/just-infinite-commensurator-types/PROOF.md). It uses no computation, so there is no program to run. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/just-infinite-commensurator-types/AUDIT.md) lists the results it takes from the literature and the independent readings.
+Read the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/just-infinite-commensurator-types/PROOF.md). The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/just-infinite-commensurator-types/AUDIT.md) lists the results it takes from the literature and the independent readings.
+
+The Lean module [`JustInfiniteCommensuratorTypes.lean`](../lean/Conjectures/JustInfiniteCommensuratorTypes.lean) proves both theorems and all four lemmas, and the results of Barnea, Ershov and Weigel on which the written proof relies. Lean does not define algebraic groups. For Question 5, Lean shows that the group has no injective continuous homomorphism to a general linear group over a nonarchimedean local field. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/just-infinite-commensurator-types/FORMALIZATION.md).
 
 ## Wesolek on amenable groups that are not elementary
 
@@ -6090,9 +6092,17 @@ The Lean module [`StretchedGridFlats.lean`](../lean/Conjectures/StretchedGridFla
 
 The Lean module [`Erdos450DivisorWindows.lean`](../lean/Conjectures/Erdos450DivisorWindows.lean) derives the order of the density in translated windows and the order of the logarithmic threshold from two published estimates of Ford. The two estimates are explicit hypotheses. The sieve, the local bound, the decomposition and the inversion are proved. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-450-divisor-windows/FORMALIZATION.md).
 
+## Erdős and Balog on distinct circumradii
+
+The Lean module [`ErdosBalogDistinctCircumradii.lean`](../lean/Conjectures/ErdosBalogDistinctCircumradii.lean) derives the inverse theorem, the stability theorem, the minimum and all minimizers for sufficiently large $`n`$ from the bound $`U(n)=o(n^2)`$ for unit circles in Erdős Problem 104, which is an explicit hypothesis. The exact counts for sets of a center and circle points, the table of the minimum and the needed bound for rich lines are proved without it. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-balog-distinct-circumradii/FORMALIZATION.md).
+
+## Welton–Khudairi–Tuite terminal-set conjecture
+
+The Lean module [`WeltonKhudairiTuiteTerminalSet.lean`](../lean/Conjectures/WeltonKhudairiTuiteTerminalSet.lean) proves the finite metric without a terminal set, the graph of diameter four, the positive fraction of unwitnessed vertices and the consequence for Cartesian squares. Diameter four is minimal for a finite connected graph without a terminal set. Explicit finite structures replace the extension theorem of Siniora and Solecki used in the text. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/welton-khudairi-tuite-terminal-set/FORMALIZATION.md).
+
 ## Okunev–Tkachenko on suitable sets in free groups of compact spaces
 
-The Lean module [`FreeGroupsSuitableSets.lean`](../lean/Conjectures/FreeGroupsSuitableSets.lean) proves the answers for scattered, Eberlein, Corson and linearly ordered compact spaces without assumptions. For compact spaces of cardinality less than $`\mathfrak c`$ it proves the positive answer under the continuum hypothesis, and the negative answer from the principle (P) and $`\aleph_1\lt\mathfrak c`$. The forcing argument for the consistency of (P) is not formalized. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/free-groups-suitable-sets/FORMALIZATION.md).
+The Lean module [`FreeGroupsSuitableSets.lean`](../lean/Conjectures/FreeGroupsSuitableSets.lean) constructs scattered and linearly ordered counterexamples and proves existence for Corson and Eberlein compact spaces. For compact spaces of cardinality less than $`\mathfrak c`$ it proves the positive answer under the continuum hypothesis, and the negative answer from the principle (P) and $`\aleph_1\lt\mathfrak c`$. The forcing argument for the consistency of (P) is not formalized. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/free-groups-suitable-sets/FORMALIZATION.md).
 
 ## The separable derangement limit
 

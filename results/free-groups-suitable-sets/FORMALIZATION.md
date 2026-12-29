@@ -1,6 +1,8 @@
 # Lean formalization of suitable sets in free topological groups
 
-The Lean development proves Theorems 1, 3 and 4 of the [written proof](proof.md) without any unproved hypothesis. It proves Theorem 2 except for one step: the consistency of the combinatorial principle (P) with $`\aleph_1\lt\mathfrak c`$. That step is a forcing argument, and it is not formalized. The main file is [FreeGroupsSuitableSets.lean](../../lean/Conjectures/FreeGroupsSuitableSets.lean). The proofs use only the axioms `propext`, `Classical.choice` and `Quot.sound`.
+[Farzan Ahmed Hossain](https://github.com/1337isnot1337/solved-conjectures/pull/3860) contributed the Lean formalization with Claude Opus 5.6. The written proof is by Claude and Cinna Davis.
+
+The Lean development proves Theorems 1, 3 and 4 of the [written proof](proof.md) without any unproved hypothesis. For Theorem 2, Lean proves two conditional statements. Independence also requires the relative consistency of the combinatorial principle (P) with $`\aleph_1\lt\mathfrak c`$. The forcing argument establishing this consistency remains in the written proof. The main file is [FreeGroupsSuitableSets.lean](../../lean/Conjectures/FreeGroupsSuitableSets.lean). The proofs use only the axioms `propext`, `Classical.choice` and `Quot.sound`.
 
 ## Definitions
 
