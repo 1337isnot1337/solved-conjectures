@@ -34,7 +34,7 @@ So $`\mathrm{Comm}(\mathbf F)`$ is not simple if $`p\ge5`$, or if $`p=3`$ and $`
 
 ## Verification
 
-**Lean status:** full. Both theorems, the three lemmas and the corollary are [formalized in Lean](FORMALIZATION.md) without assumptions. There is no external refereeing. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/free-pro-p-perfect-automorphisms/AUDIT.md) records two independent internal readings and the search for earlier work.
+**Lean status:** full. The [Lean proof](FORMALIZATION.md) covers Theorems A and B, the three lemmas and Corollary C. It proves nonsimplicity when the prime is at least five or when it is three and the rank is odd. The simplicity of the monolith is outside its scope. There is no external refereeing. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/free-pro-p-perfect-automorphisms/AUDIT.md) records two independent internal readings and the search for earlier work.
 
 A [short program](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/free-pro-p-perfect-automorphisms/check_determinants.py) computes the determinants exactly in small cases. It needs Python 3.10 or later and no other packages.
 

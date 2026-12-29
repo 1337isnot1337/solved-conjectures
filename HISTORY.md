@@ -4,6 +4,14 @@
 
 New Lean modules prove that [the automorphisms of determinant 1 of a free pro-p group do not form a perfect group](results/free-pro-p-perfect-automorphisms/FORMALIZATION.md), and determine the quotient of the commensurator by the subgroup that they generate. Free pro-p groups of finite rank are constructed as well.
 
+## 29 December 2026 — Lean proof on blowups of graphs of pathwidth four
+
+New Lean modules prove that [every proper minor-closed class lies in blowups of graphs of pathwidth four](results/pathwidth-four-blowups/FORMALIZATION.md) with parts of the order of the square root of the number of vertices. Spreading weights, padded partitions and a weighted separator theorem for graphs without a fixed minor are proved as well.
+
+## 29 December 2026 — Lean proof on orders of random conjugacy classes
+
+New Lean modules prove [the limit law asked for by Erdős and Turán](results/erdos-turan-conjugacy-class-orders/FORMALIZATION.md) for the first prime power that does not divide the order of a random conjugacy class, with both total variation theorems. The prime number theorem with a remainder term is proved as well.
+
 ## 29 December 2026 — Lean proof on metric completions and dimension
 
 New Lean modules answer [Kulesza’s question on completions](results/metric-completions-ind/FORMALIZATION.md): some metric spaces with small inductive dimension zero have only completions of infinite dimension. The theorems of Lavrentieff, Poincaré–Miranda and Menger–Nöbeling are proved as well.

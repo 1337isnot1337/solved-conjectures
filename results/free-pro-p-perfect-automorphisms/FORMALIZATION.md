@@ -1,5 +1,7 @@
 # Lean formalization of the determinants on commensurators
 
+[Farzan Ahmed Hossain](https://github.com/1337isnot1337/solved-conjectures/pull/3822) contributed the Lean formalization with Claude Opus 5.6. The written proof is by Claude and Cinna Davis.
+
 The Lean development proves all results of the [written proof](PROOF.md): Theorem A with its explicit formula, Lemmas 1, 2 and 3, Theorem B and Corollary C. It holds for every prime $`p`$ and every finite rank $`d\ge2`$ in the ranges stated there. No published theorem is assumed. The facts that the written proof cites from Propositions 7.10 and 7.14 of the source paper are proved.
 
 The [main file](../../lean/Conjectures/FreeProPPerfectAutomorphisms.lean) imports the [supporting modules](../../lean/Conjectures/FreeProPPerfectAutomorphisms). All names below are in the namespace `FreeProPPerfectAutomorphisms`.
