@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Lean proof of Żak’s graph packing conjecture for large orders
+
+New Lean modules prove [the large-order form of Żak’s graph packing conjecture](results/zak-graph-packing/FORMALIZATION.md), with the unique failure at the next integer. They also prove the sharp size theorem, the square theorem and the large-order self-packing theorem.
+
 ## 29 December 2026 — Partial Lean proof on self-normal numbers from the Cantor set
 
 New Lean modules derive [the answer to Bugeaud’s Problem 10.60](results/bugeaud-cantor-self-normal/FORMALIZATION.md) and both general theorems from Shmerkin’s convolution theorem. That published theorem is an explicit hypothesis, and every other step is proved.

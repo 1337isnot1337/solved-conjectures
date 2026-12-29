@@ -935,7 +935,9 @@ The [Lean module](https://github.com/1337isnot1337/solved-conjectures/blob/main/
 
 ## Extremal pairs in graph packing
 
-The [Żak theorems](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-graph-packing/README.md) use no computation. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-graph-packing/REVIEW.md) records checks of the two degree regimes, the exceptional families and the independent-set argument for square deficits.
+The [Żak theorems](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-graph-packing/README.md) have a written proof that uses no numerical computation. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-graph-packing/REVIEW.md) records checks of the two degree regimes, the exceptional families and the independent-set argument for square deficits.
+
+The Lean module [`ZakGraphPacking.lean`](../lean/Conjectures/ZakGraphPacking.lean) proves the mixed theorem, the size theorem, the square theorem and the self-packing theorem for all sufficiently large orders, with the corresponding exceptional cases. The threshold in the square theorem can depend on the fixed positive gap in the edge bound. No published theorem is assumed, and no numerical threshold is given. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/zak-graph-packing/FORMALIZATION.md).
 
 The [two counterexamples and classification for clique unions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-self-embedding/README.md) use no computation. The [subcubic and small-order classification](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-self-embedding/SUBCUBIC.md) uses [a C++20 checker](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-self-embedding/check.cpp). From the repository root, run
 
