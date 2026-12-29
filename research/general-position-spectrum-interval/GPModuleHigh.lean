@@ -19,7 +19,7 @@ variable {V : Type*} {U : Arcs V} {A B : Finset V} {z : V}
 
 /-- Removing the distinguished point from the subtype restores exactly
 the orders on A. Only ranks on the path itself matter. -/
-private theorem outer_order {H : Finset V} {Q : Finset ↥H}
+theorem outer_order {H : Finset V} {Q : Finset ↥H}
     (mem : ∀ x : ↥H, x ∈ Q ↔ (x : V) ∈ A) (sub : A ⊆ H) (count : Q.card = A.card)
     {r : ↥H → ℕ} {s : V → ℕ} (eq : ∀ x : ↥H, s x = r x) :
     PathOrder (fun x y : ↥H => U x y) Q r ↔ PathOrder U A s := by
@@ -55,7 +55,7 @@ variable [Fintype V] [DecidableEq V]
 
 /-- End cliques avoiding the contact set produce an orientation of A
 with exactly s−1 selections compatible with the projected sink. -/
-private theorem outer_sink (sym : ∀ x y, U x y ↔ U y x) (loopless : ∀ x, ¬ U x x)
+theorem outer_sink (sym : ∀ x y, U x y ↔ U y x) (loopless : ∀ x, ¬ U x x)
     (hz : z ∉ A) (touch : ∃ a ∈ A, U a z) (path : HasPath U A) (s : ℕ)
     (lo : 3 ≤ s) (hi : s ≤ A.card + 1)
     (ends : ∀ r, PathOrder U A r →

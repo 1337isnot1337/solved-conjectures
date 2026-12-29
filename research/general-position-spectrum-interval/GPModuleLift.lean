@@ -144,7 +144,7 @@ theorem module_capacity (sym : ∀ x y, U x y ↔ U y x) (loopless : ∀ x, ¬ U
 
 /-- Extend the orientation to the ambient graph, keeping the sink condition
 on the chosen subtype. The remaining arcs can be oriented arbitrarily. -/
-private theorem extend_sink (sym : ∀ x y, U x y ↔ U y x) (loopless : ∀ x, ¬ U x x)
+theorem extend_sink (sym : ∀ x y, U x y ↔ U y x) (loopless : ∀ x, ¬ U x x)
     {A : Finset V} {z : V} {E : Arcs ↥(insert z A)}
     (o : Orients (fun x y : ↥(insert z A) => U x y) E)
     (sink : ∀ x, ¬ E ⟨z,mem_insert_self ..⟩ x) :

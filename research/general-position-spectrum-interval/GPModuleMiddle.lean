@@ -39,7 +39,7 @@ private theorem capacity_bound {D : Arcs V} {S T : Finset V} (o : Orients U D)
   exact Finset.le_sup (mem_filter.mpr ⟨mem_powerset.mpr sub,_,o,tr⟩)
 
 /-- Restrict a maximum transitively orientable subset to the subtype. -/
-private theorem induced_capacity {D : Arcs V} (o : Orients U D) (A : Finset V) :
+theorem induced_capacity {D : Arcs V} (o : Orients U D) (A : Finset V) :
     cap U A ≤ cap (fun x y : ↥A => U x y) univ := by
   classical
   obtain ⟨T,E,sub,e,tr,size⟩ := cap_attained U D o A
@@ -134,7 +134,7 @@ theorem sinkScore_le (U D : Arcs V) (out : z ∉ A) : sinkScore U D A z ≤ scor
   exact fun a ha b hb c hc =>
     g a (mem_insert_of_mem ha) b (mem_insert_of_mem hb) c (mem_insert_of_mem hc)
 
-private theorem subtype_orients (sym : ∀ x y, U x y ↔ U y x)
+theorem subtype_orients (sym : ∀ x y, U x y ↔ U y x)
     (loopless : ∀ x, ¬ U x x) (o : Orients U D) (out : z ∉ A) :
     Orients (fun x y : ↥(insert z A) => U x y)
       (fun x y : ↥(insert z A) => sideWithSink U D A z x y) := by

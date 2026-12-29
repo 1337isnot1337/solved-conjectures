@@ -17,13 +17,13 @@ open Finset
 
 variable {V : Type*} [DecidableEq V] {U : Arcs V} {A B H : Finset V} {x : V}
 
-private theorem connected_order (path : HasPath U H) : ¬ DisconnectedOn U H := by
+theorem connected_order (path : HasPath U H) : ¬ DisconnectedOn U H := by
   intro cut
   have empty : HasPath U ∅ := ⟨fun _ => 0, by constructor <;> simp⟩
   obtain ⟨_, ⟨y, hy⟩, _⟩ := split_paths path empty (by simpa using cut)
   exact notMem_empty y hy
 
-private theorem complete_order (cl : Clique U H) : HasPath U H := by
+theorem complete_order (cl : Clique U H) : HasPath U H := by
   let f := H.equivFin
   let r (v : V) := if h : v ∈ H then (f ⟨v,h⟩).val else 0
   have val (v : V) (hv : v ∈ H) : r v = (f ⟨v,hv⟩).val := dite_eq_left hv
@@ -38,7 +38,7 @@ private theorem complete_order (cl : Clique U H) : HasPath U H := by
   exact cl u hu v hv (by rintro rfl; omega)
 
 /-- With a universal vertex, any missing edge gives an induced three-vertex path. -/
-private theorem complete_at_contact (sym : ∀ u v, U u v ↔ U v u)
+theorem complete_at_contact (sym : ∀ u v, U u v ↔ U v u)
     (hx : x ∈ H) (adj : ∀ y ∈ H, x ≠ y → U x y)
     (no : ¬ DisconnectedOn U H → ¬ ContainsP3 U H) : Clique U H := by
   have conn : ¬ DisconnectedOn U H := by
