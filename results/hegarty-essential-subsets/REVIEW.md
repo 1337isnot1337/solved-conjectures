@@ -76,4 +76,4 @@ Run `python3 -I -B check_diameters.py` for the [diameter tests](check_diameters.
 
 The same script checks the interval constructions by breadth-first search. It tested 369 diagrams of negative discriminant and 81 of positive discriminant, followed by 257 radix and prime combinations with three nonzero steps and 791 with four. The tests address exact orders after reduction. The equidistribution results and limits rely on the arguments in the proof.
 
-All finite checks passed. They check the finite models. The lifting, asymptotics, analytic inputs and infinite assertions are justified by the written argument. There is no independent review or Lean verification.
+All finite checks passed. They check the finite models. The lifting, asymptotics, analytic inputs and infinite assertions are justified by the written argument. There is no independent review. A partial [Lean formalization](FORMALIZATION.md) was added later.

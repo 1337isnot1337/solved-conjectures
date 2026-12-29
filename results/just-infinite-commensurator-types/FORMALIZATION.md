@@ -1,5 +1,7 @@
 # Lean formalization of the commensurator types
 
+[Farzan Ahmed Hossain](https://github.com/1337isnot1337/solved-conjectures/pull/3857) contributed the Lean formalization with Claude Opus 5.6. The written proof is by Claude and Cinna Davis.
+
 The Lean module `JustInfiniteCommensuratorTypes` proves Theorems 1 and 2 and Lemmas 1 to 4 of the [written proof](PROOF.md). They answer Questions 4, 5 and 6 of Barnea, Ershov and Weigel (BEW), [*Abstract commensurators of profinite groups*](https://arxiv.org/pdf/0810.2060#page=22). The three results of that paper on which the written proof relies are proved too, so no published theorem is assumed.
 
 ## Definitions
@@ -35,7 +37,7 @@ The Lean module `JustInfiniteCommensuratorTypes` proves Theorems 1 and 2 and Lem
 * In Theorem 1 only the tower of $`M'`$ is constructed. The group $`M`$ is the open subgroup of $`M'`$ that is given by the simple groups $`P_j\lt P'_j`$, and `Tower.topologicallySimple_sub` is the version of Lemma 2 for it.
 * The subgroups $`A_y`$ in Section 4 are cyclic groups of different odd orders.
 * Lemma 3 is proved with homomorphisms from powers of $`S_l`$ to $`P_j`$, which are trivial because of the orders, in place of composition factors.
-* Algebraic groups are not defined. A group of Lie type is a compact subgroup of a linear group over a local field, so `question_five_no` excludes more than Question 5 asks.
+* The Lean statement `question_five_no` rules out every faithful continuous finite-dimensional linear representation over a nonarchimedean local field. A compact open subgroup of an isotropic simple algebraic group over such a field would have such a representation. The written proof instead uses the existence of an open pro-$`p`$ subgroup, ruled out by `theorem_one`. The Lean formalization does not define algebraic groups.
 
 The variants of Questions 5 and 6 for pro-$`p`$ groups or for compactly generated envelopes are not covered; they stay open in the written proof too.
 

@@ -2887,4 +2887,6 @@ import Conjectures.StretchedGridFlats
 import Conjectures.HadamardGapLowerGrowth
 import Conjectures.LiftingsRespectCoordinates
 import Conjectures.CantorMahlerKoksma
+import Conjectures.HegartyEssentialSubsets
+import Conjectures.Erdos450DivisorWindows
 import Conjectures.JustInfiniteCommensuratorTypes
