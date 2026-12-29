@@ -180,3 +180,4 @@ These results have a Lean proof of part of the stated claim, or a proof that ass
 | Quantitative bounds for Erdős 450 | Partial | [Scope](../results/erdos-450-divisor-windows/FORMALIZATION.md) |
 | Erdős and Balog on distinct circumradii | Partial | [Scope](../results/erdos-balog-distinct-circumradii/FORMALIZATION.md) |
 | Okunev–Tkachenko on suitable sets in free groups of compact spaces | Partial | [Scope](../results/free-groups-suitable-sets/FORMALIZATION.md) |
+| Queffélec’s question on normal continued fractions and low digit complexity | Partial | [Scope](../results/queffelec-continued-fraction-normal/FORMALIZATION.md) |

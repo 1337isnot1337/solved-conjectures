@@ -4,6 +4,10 @@
 
 New Lean modules prove that [the polynomial removal thresholds of 3-chromatic graphs are dense in the interval from 0 to 1/3](results/polynomial-removal-thresholds-dense/FORMALIZATION.md), and the lower bound by the circular chromatic number. This answers questions of Gishboliner, Jin and Sudakov.
 
+## 29 December 2026 — Partial Lean proof on normal continued fractions with sparse digits
+
+New Lean modules prove that [continued fraction normal numbers can have only the digits 0 and 1, very few ones and linear block complexity](results/queffelec-continued-fraction-normal/FORMALIZATION.md) in any integer base. This answers a question of Queffélec. Only the computability of one such number is left without a Lean proof.
+
 ## 29 December 2026 — Eleven mission proofs
 
 [Jayden](https://github.com/Jaaaayden) contributed [eleven Lean proofs](https://github.com/1337isnot1337/solved-conjectures/pull/3845) written by Claude Opus 5.6. Three complete ranked results together with earlier proofs. These cover the factorial sequence counterexample, the two boundary conventions for cylindric order polynomials and the growth of block counts in signed sumsets. The fan-gain obstruction now has a partial verification and remains unranked. The other seven proofs extend existing checks.

@@ -20519,7 +20519,21 @@ run_cmd do
     `PolynomialRemovalThresholdsDense.polyRemovalThreshold_cycleGraph_ge,
     `PolynomialRemovalThresholdsDense.polyRemovalThreshold_completeGraph_ge,
     `PolynomialRemovalThresholdsDense.polyRemovalThreshold_graphH8_ge,
-    `PolynomialRemovalThresholdsDense.nonempty_cycleGraph_iso_circularClique]
+    `PolynomialRemovalThresholdsDense.nonempty_cycleGraph_iso_circularClique,
+    `QueffelecContinuedFractionNormal.continuum_many,
+    `QueffelecContinuedFractionNormal.mk_solutions_with_stages,
+    `QueffelecContinuedFractionNormal.exists_liminf_limsup,
+    `QueffelecContinuedFractionNormal.two_le_limsup_of_gap_drops,
+    `QueffelecContinuedFractionNormal.succ_le_complexity,
+    `QueffelecContinuedFractionNormal.limsup_eq_top_of_highPowers,
+    `QueffelecContinuedFractionNormal.limsup_eq_top_of_density,
+    `QueffelecContinuedFractionNormal.Word.structure,
+    `QueffelecContinuedFractionNormal.limitSet_minimal,
+    `QueffelecContinuedFractionNormal.NormalCF.tendsto_mu,
+    `QueffelecContinuedFractionNormal.NormalCF.irrational,
+    `QueffelecContinuedFractionNormal.exists_decimal,
+    `QueffelecContinuedFractionNormal.mu_cyl,
+    `QueffelecContinuedFractionNormal.exists_not_allowed]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
