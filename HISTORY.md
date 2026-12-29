@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Lean proof on the values of polynomial removal thresholds
+
+New Lean modules prove that [the polynomial removal thresholds of 3-chromatic graphs are dense in the interval from 0 to 1/3](results/polynomial-removal-thresholds-dense/FORMALIZATION.md), and the lower bound by the circular chromatic number. This answers questions of Gishboliner, Jin and Sudakov.
+
 ## 29 December 2026 — Partial Lean proof on normal continued fractions with sparse digits
 
 New Lean modules prove that [continued fraction normal numbers can have only the digits 0 and 1, very few ones and linear block complexity](results/queffelec-continued-fraction-normal/FORMALIZATION.md) in any integer base. This answers a question of Queffélec. Only the computability of one such number is left without a Lean proof.

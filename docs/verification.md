@@ -6119,6 +6119,10 @@ The Lean module [`WeltonKhudairiTuiteTerminalSet.lean`](../lean/Conjectures/Welt
 
 The Lean module [`FreeGroupsSuitableSets.lean`](../lean/Conjectures/FreeGroupsSuitableSets.lean) constructs scattered and linearly ordered counterexamples and proves existence for Corson and Eberlein compact spaces. For compact spaces of cardinality less than $`\mathfrak c`$ it proves the positive answer under the continuum hypothesis, and the negative answer from the principle (P) and $`\aleph_1\lt\mathfrak c`$. The forcing argument for the consistency of (P) is not formalized. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/free-groups-suitable-sets/FORMALIZATION.md).
 
+## Gishboliner–Jin–Sudakov on the values of polynomial removal thresholds
+
+The Lean module [`PolynomialRemovalThresholdsDense.lean`](../lean/Conjectures/PolynomialRemovalThresholdsDense.lean) proves every numbered statement: the lower bound by the circular chromatic number, the structure theorem for graphs of large minimum degree, and the density of the values. The theorem of Gishboliner, Jin and Sudakov on homomorphism thresholds and the theorem of Tardif on products are proved too. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/polynomial-removal-thresholds-dense/FORMALIZATION.md).
+
 ## Queffélec’s question on normal continued fractions and low digit complexity
 
 The Lean module [`QueffelecContinuedFractionNormal.lean`](../lean/Conjectures/QueffelecContinuedFractionNormal.lean) proves the construction with continuum many examples, the full interval of complexity limits, the sharp bound under gap drops, and the lower-bound theorem with its word lemma and corollary. No published theorem is assumed. The computability of one example for computable $`\theta`$ and $`A`$ is not formalized. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/queffelec-continued-fraction-normal/FORMALIZATION.md).
