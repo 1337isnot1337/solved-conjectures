@@ -10,6 +10,8 @@ The bounded 2026-11-25 UTC screen used the union, weighted-ball and configuratio
 
 **Cardinality bounds since the November search.** For $`d\ge3`$, [Wu and Peng, 29 November](https://arxiv.org/pdf/2612.00056v1#page=1) treat at most $`d+4`$ balls. [Arman, Bondarenko, Prymak and Radchenko, Theorem 1.1, 30 November](https://arxiv.org/pdf/2611.41086#page=2) reach $`d+5`$. Both allow different radii and give both volume inequalities. In this range the union comparison needs no additional condition on individual walls. The local tests below bound an affine dimension for each moving pair, so they can also apply with more balls.
 
+Wu and Peng’s [first archive](https://doi.org/10.5281/zenodo.24623358) dates from 28 November, one day before their [arXiv submission](https://arxiv.org/abs/2612.00056v1). Their [earlier manuscript](https://hexagonmath.org/pdf/2611.01327v1#page=1) reports a Lean formalization of the $`d+4`$ theorem. We did not replay it.
+
 ## Sufficient conditions at individual walls
 
 Let $`p=(p_1,\ldots,p_N)`$ and $`q=(q_1,\ldots,q_N)`$ be in $`\mathbb R^d`$, with all pairwise distances weakly larger at $`q`$. Fix positive radii $`r_i`$. Define the potentially relevant labels for a pair $`i,j`$ to be $`i,j`$ themselves and those indices $`a`$ for which the three closed balls of labels $`i,j,a`$ intersect at $`p`$. Let $`\rho_{ij}`$ be the affine dimension of the paired vectors $`(p_a,q_a)\in \mathbb R^{2d}`$ on this index set.

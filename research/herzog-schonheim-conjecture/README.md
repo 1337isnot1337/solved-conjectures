@@ -2,6 +2,8 @@
 
 **Source update, 29 December 2026.** [Petkov, Theorem 1.2](https://hexagonmath.org/pdf/2612.01969v1#page=2) reports the conjecture for all finite almost simple groups, which includes the almost simple groups with socle $`\mathrm{PSL}_2(q)`$ treated in Theorem 2 below. His verification table separates the Lean component from the computation and group-theoretic inputs.
 
+[C. Braxton Owens and Gus L. W. Hart, Theorem 1.1](https://arxiv.org/pdf/2612.23369v1#page=3) also report the finite almost simple case. They use computations in GAP and identify where they need Menon’s unrefereed result on solvable groups. They need it only for certain almost simple groups with socle $`\mathrm{P}\Omega_8^+(p^f)`$ for odd $`p`$ and $`f\ge60`$. They report compiling Menon’s Lean proof. We did not repeat their checks.
+
 [Heugh’s 16 December announcement](https://doi.org/10.5281/zenodo.25273388) concerns arbitrary groups. The [28 December version 3 manuscript](https://zenodo.org/records/25619696/files/01-Heugh-274-v3-main.pdf#page=1) proposes a computer-assisted proof for every partition into finitely many left cosets, with at least two parts. Heugh describes it as unrefereed. We checked the statements, without verifying either proof or rerunning the computations. [Erdős #274](https://www.erdosproblems.com/274) concerns these coset partitions.
 
 **Partial result on quotient lifting.** Research checkpoint, 2026-11-24, issue #324. Written proof with exact finite arithmetic checked locally. No Lean formalization or independent referee verification. AI-assisted derivation; priority is not established.
