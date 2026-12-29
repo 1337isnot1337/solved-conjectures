@@ -7,7 +7,7 @@ How many ways are there to cover all integers by residue classes with distinct m
 \log F(x)\sim(1-\log 2)x\log x,\qquad k(x)\sim(1-\log 2)x.
 ```
 
-Martins proved the order of growth in the [Erdős 1188 catalogue formulation](https://www.erdosproblems.com/1188) and both upper constants. A prime greater than $\sqrt x$ cannot occur in any modulus. The new construction reaches both bounds by using almost every integer left by this restriction.
+[Star Fleet Math](https://www.starfleetmath.com/solutions/3ba934e6-6256-435e-bbd1-2a2ddc1ac5a7) gave the estimate $`\log\log F(x)\sim\log x`$ for [Erdős 1188](https://www.erdosproblems.com/1188). [Pedro Martins](https://doi.org/10.5281/zenodo.23427851) obtained the order $`x\log x`$ for $`\log F(x)`$ and the upper constant $`1-\log 2`$ for both limits. A prime greater than $\sqrt x$ cannot occur in any modulus. The new construction reaches both bounds by using almost every integer left by this restriction.
 
 The proof first uses small congruences to make the remaining integers carry labels. A binary linear code lets almost every eligible large modulus distinguish all the words in its group. Each bijection between words and moduli gives classes with private integers. The last section shows how to prescribe subsets of a large set of moduli and how rarely a system omits a positive fraction of eligible moduli.
 
