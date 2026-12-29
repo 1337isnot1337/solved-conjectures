@@ -28,6 +28,15 @@ fixed exponent as a resolution.
 
 ## Sources and prior status
 
+**Later comparison.** [Lluis Eriksson’s 9 December working paper](https://airr.science/papers/ARR-2026-13A2CEA6DA8C7R6J/)
+states two results in [Theorem 1.4](https://airr.science/papers/ARR-2026-13A2CEA6DA8C7R6J/ARR-2026-13A2CEA6DA8C7R6J-v1.pdf#page=7). Part (i) tests two equal
+Hermite inputs, with strict inequality for $`1\lt p\lt2`$, equality at
+$`p=2`$ and failure for $`p>2`$. Part (ii) uses the inverse square of the
+score norm. The expression in this note is the score norm to the power
+$`-p/(p-1)`$. These exponents agree only at $`p=2`$. The obstruction in
+part (ii) therefore leaves the general question here unresolved. AIRR
+lists this version as unscreened.
+
 - [Original current primary v2](https://arxiv.org/html/2604.11922v2), equations
   (6) and (7), Conjectures 5.1 and 5.2.
 - [Garza-Vargas, Srivastava and Stier](https://arxiv.org/html/2602.15822v2),

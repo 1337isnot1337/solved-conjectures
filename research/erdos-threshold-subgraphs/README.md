@@ -22,6 +22,8 @@ The sharp answer is **$`c=1/3`$**. For either the introduction’s cutoff or $`m
 
 Theorem 4.3 on p. 249 instead prints $`m\ge n^2/4`$, <https://users.renyi.hu/~p_erdos/1989-38.pdf#page=5>. At equality the balanced complete bipartite graph has largest threshold subgraph size $`n/2`$. For the weak inequality printed there, the best uniform $`c`$ is zero.
 
+**Interval subgraphs.** [Guoqing Wang and Jun Yue, Theorem 1.1](https://hexagonmath.org/pdf/2612.09881v1#page=1) address the companion question from the same 1989 paper. For sufficiently large $`n`$ the sharp guarantee for an interval subgraph is $`\lfloor3n/2\rfloor-1`$ edges above $`n^2/4`$. Their supremum is $`1/2`$. The threshold subgraph problem here has supremum $`1/3`$.
+
 ## Proof and review
 
 * The proof gives the stronger finite inequality, examples at every order and equality cases for the inequality. <https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-threshold-subgraphs/PROOF.md>

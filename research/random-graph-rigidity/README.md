@@ -10,6 +10,8 @@ Krivelevich, Lew and Michaeli conjectured that nothing else matters once the ave
 
 For $`p=\frac12`$ the largest dimension is about $`0.2929n`$. The known lower bound was $`0.21875n`$, and Peled and Peleg [asked for the correct constant](https://arxiv.org/pdf/2412.13127v2#page=14). They had proved the conjecture for $`p=o(n^{-1/2})`$.
 
+**Earlier bound.** [Krivelevich, Lew and Michaeli, Theorem 1.1](https://arxiv.org/pdf/2602.23713v1#page=2) show that for each fixed $`\varepsilon>0`$, if $`p\ge(1+\varepsilon)\log n/n`$ then the graph is $`\lfloor c(\varepsilon)np\rfloor`$-rigid with high probability, for some $`c(\varepsilon)>0`$. This gives the order of growth. The question here asks for the asymptotically sharp coefficient when the average degree grows faster than $`\log n`$.
+
 ## Idea of the proof
 
 1. A random graph with slightly fewer edges already has almost the full rank in the rigidity matroid.
