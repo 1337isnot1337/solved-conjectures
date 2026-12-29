@@ -1,5 +1,7 @@
 # Can crossing wires determine the matrix multiplication exponent?
 
+**What the number measures.** The $`9/4`$ here is the optimum of a scalar relaxation. OpenAI’s [2 October preprint, Theorem 1.1](https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/Matrix-Multiplication-Nine-Fourths-October-2-2026/paper.pdf) gives an upper bound of $`9/4`$ for the complex exponent. Its [24 November preprint, Theorem 1.1](https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf) claims equality over every field. The calculation below asks which inequalities can force that value. It supplies no algorithm or matching lower bound for arithmetic circuits.
+
 **Research status.** We prove that the scalar inequalities below have sharp square bound $9/4$, even with arbitrarily many auxiliary parties. More generally, adding these inequalities preserves the conic optimum for every rectangular shape. The value of the complex matrix multiplication exponent remains undetermined by this argument. [Tracking issue #250](https://github.com/1337isnot1337/solved-conjectures/issues/250)
 
 ## The tensor question

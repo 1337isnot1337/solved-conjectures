@@ -1,5 +1,7 @@
 # Forcing preservation for the countable chromatic incompactness witness
 
+**Different cardinalities.** For [Erdős 918(ii)](https://www.erdosproblems.com/918), [DotCSV’s December manuscript](https://github.com/dotcsv/ErdosProblems/blob/efbf9a1aee8aa74fde1d88ffca8554f38b807448/problems/918/paper.pdf) and [Lean theorem `Erdos918.result`](https://github.com/dotcsv/ErdosProblems/blob/efbf9a1aee8aa74fde1d88ffca8554f38b807448/problems/918/lean/Solution.lean#L28-L36) give a ZFC construction on $`\aleph_{\omega+1}`$ vertices with chromatic number $`\aleph_1`$ and countably colourable smaller subgraphs. The preservation question here starts with a witness on $`\omega_2`$. The larger graph cannot supply it by taking a smaller subgraph.
+
 This is a conditional preservation theorem for the open
 $`\aleph_1`$ follow-up of Erdős–Hajnal’s ordinal-square problem.
 It does not prove that every universe has the required graph.

@@ -1,5 +1,7 @@
 # Root review of the spectral-derivative condition
 
+[wylie-qian’s four-dimensional project](https://github.com/wylie-qian/marcus-de-oliveira-4d/blob/ee24f040189a568bdace4b5bacfee8ff7cd69526/README.md#L1-L16) reports a local Lean check of the complex order-four case. The [parent log](https://github.com/wylie-qian/marcus-de-oliveira-4d/blob/ee24f040189a568bdace4b5bacfee8ff7cd69526/verification/registered-principal-methods/FourDimensional.log) records the target and axioms. The [upstream proposal](https://github.com/lefttosolve2/open-math-agents/pull/186783) covers a reduction. Neither record establishes the unrestricted conjecture.
+
 Date: 21 November 2026. This review concerns the necessary condition and counterexample-transfer lemma in [SPECTRAL_JET.md](SPECTRAL_JET.md). It does not establish Marcus–de Oliveira's conjecture, refute it, or establish priority for this auxiliary formulation.
 
 The argument is valid for every fixed unitary matrix and every real spectral base, including repeated eigenvalues and singular matrix sums. For real spectra the sum is Hermitian, so its determinant polynomial is real-valued on the whole real parameter space. Its coefficients are therefore real. This justifies the even/odd expansion along an imaginary spectral direction without requiring the unitary entries themselves to be real.

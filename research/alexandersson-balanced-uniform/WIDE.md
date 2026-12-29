@@ -2,6 +2,8 @@
 
 **Source update, 29 December 2026.** [Alexandersson’s list](https://github.com/PerAlexandersson/symmetricfunctions.com/blob/c99f6aa4da5e9d584c62203228f734d67c5acb33/tex-source/realRootedOpenProblems.tex#L318-L339) now gives negative real roots and interlacing for every row count and every $`1\le r\le d`$. See the [proof by marking a one](https://github.com/PerAlexandersson/symmetricfunctions.com/blob/c99f6aa4da5e9d584c62203228f734d67c5acb33/tex-source/balancedArraysProof.tex) and [Lean theorems](https://github.com/PerAlexandersson/RealRooted/blob/e8153a3f0708b8ca2b369ea99b3e7bc0a76bb4a4/RealRooted/BalancedArrays/UniformCaps.lean). The list also credits ProgramComputer and [Scott Schubr](https://zenodo.org/records/25323115) for $`r=2,\ d=4`$. [Schubr’s fifth edition](https://zenodo.org/records/25639193/files/balanced_arrays_row_sums_two_four_columns_real_zeros_ed5.pdf#page=2) credits ProgramComputer’s 26 November proof of this case and presents another proof. The argument here assumes a width bound.
 
+[Logan Eberwein’s 25 December preprint, Theorem 4.1](https://github.com/loganeberwein/open-problems/blob/31efdf8af39018e98768f5d80033c26f87396b81/partial/three-threads/paper/three-threads.pdf) treats real-rootedness when each row is constrained by a direct sum of parallel extensions of uniform matroids. This includes uniform row caps. The conclusion below includes simplicity for wide arrays.
+
 ## Result
 
 Let $1\le r\le d$. For $0\le k\le n$, let $a_k$ count the binary $n\times d$ arrays with every column of sum $k$ and every row of sum at most $r$. Put $P_{n,r,d}(q)=\sum_k a_k q^k$.

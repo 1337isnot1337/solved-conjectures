@@ -2,6 +2,8 @@
 
 **Source update, 29 December 2026.** [Valery Asiryan’s Theorem for order four](https://arxiv.org/abs/2612.28466v2) addresses real normal matrices. The composition condition below concerns complex normal matrices of arbitrary order with a restriction on their eigenbases.
 
+[wylie-qian’s four-dimensional project](https://github.com/wylie-qian/marcus-de-oliveira-4d/blob/ee24f040189a568bdace4b5bacfee8ff7cd69526/README.md#L1-L16) reports a local Lean check of the complex order-four case. The [parent log](https://github.com/wylie-qian/marcus-de-oliveira-4d/blob/ee24f040189a568bdace4b5bacfee8ff7cd69526/verification/registered-principal-methods/FourDimensional.log) records the target and axioms. The [upstream proposal](https://github.com/lefttosolve2/open-math-agents/pull/186783) covers a reduction. Neither record establishes the unrestricted conjecture.
+
 2026-11-24. Partial theorem for arbitrary order, not a resolution of the unrestricted named conjecture. No novelty or priority claim. This is a distinct continuation of the composition obstacle in issue #57, released by its previous workers.
 
 ## Target and source screen

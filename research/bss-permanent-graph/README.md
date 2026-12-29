@@ -1,5 +1,7 @@
 # Quantitative decision lower bound for the permanent graph
 
+**Related separation.** [Samuel Everett and Claude Fable 5.2](https://github.com/samueleverett01/NP_R-neq-PAR_R/blob/0dbcbbdf59adf6654c0d6611792e5c18ed4878a0/README.md#L5-L22) use the Anthropic border lower bound to rule out short real certificates for the permanent graph, including existential and universal certificates. Their Lean development assumes explicit hypotheses. This note treats the size of deterministic complex computation trees.
+
 Status: complete written derivation from two imported results, with three completed internal adversarial reviews. Anthropic's VP ≠ VNP theorem and its pinned border lower bound are treated as valid under the repository's [standing research assumption](../../AGENTS.md#standing-research-assumption-anthropics-vp-versus-vnp-proof); Bürgisser's factor theorem is the other imported input. This is a consequence of the imported theorems, not a newly solved named conjecture. No Lean formalization of this deduction or independent formal verification of the imported theorem is claimed.
 
 There are constants $`b>0`$ and $`m_1`$ such that, for every $`m\ge m_1`$, any deterministic complex algebraic computation tree deciding

@@ -1,5 +1,7 @@
 # Alexandersson's natural-descent conjecture
 
+**Further cases.** [Logan Eberwein’s 25 December preprint, Theorems 3.5–3.8](https://github.com/loganeberwein/open-problems/blob/31efdf8af39018e98768f5d80033c26f87396b81/partial/three-threads/paper/three-threads.pdf) gives real-rootedness for shapes with at most three rows or columns and several four-row families, including $`(a,b,c,1)`$ and $`(a,b,c,2)`$. The [verification record](https://github.com/loganeberwein/open-problems/blob/31efdf8af39018e98768f5d80033c26f87396b81/partial/three-threads/README.md) distinguishes Lean algebra checks from finite Sturm counts and the written argument. The general question remains outside those cases.
+
 Status: unresolved research. No proof or counterexample is claimed. This note records a reproducible exact calculation, the attempted structural route, and the current literature screen. It does not count a finite search or a different polynomial as a solution.
 
 Coordination: [issue 116](https://github.com/1337isnot1337/solved-conjectures/issues/116). Research started 20 November 2026. No Lean work is included.

@@ -2,6 +2,8 @@
 
 **Resolved externally.** [ProgramComputer and Bowen Zuo](https://github.com/ProgramComputer/open-math-research/blob/1eb3ace0bcf767f7fedca893ace017b1ce2963d6/topics/long-cycle-excedances/all-cutoffs/README.md) proved consecutive interlacing for every minimum cycle length of at least three and every admissible size. After removing the common factor t, the roots are simple, strictly negative and strictly interlacing. [Bowen Zuo](https://github.com/AlexZander-666/cycle-minimum-descent-real-roots/blob/e632c19bc246b819cd6b882cbf22c2fa9bc453de/paper/main.tex#L18-L35) proved real-rootedness for ordinary descents over the same range. The descent question asks only for real roots. See the [statement comparison](https://github.com/1337isnot1337/solved-conjectures/issues/81#issuecomment-8107012872) for both results.
 
+**Different cutoffs.** [Logan Eberwein’s 25 December preprint, Theorem 2.1](https://github.com/loganeberwein/open-problems/blob/31efdf8af39018e98768f5d80033c26f87396b81/partial/three-threads/paper/three-threads.pdf) allows the cutoffs in the two consecutive rows to vary independently. It gives a written argument for $`n\ge128`$ and computations for $`6\le n\le127`$. The [Lean certificates](https://github.com/loganeberwein/open-problems/blob/31efdf8af39018e98768f5d80033c26f87396b81/partial/three-threads/README.md) cover signs of listed polynomials. Identifying those polynomials and deriving interlacing from the signs are separate steps.
+
 Issue: [#81](https://github.com/1337isnot1337/solved-conjectures/issues/81).
 Research date: 2026-11-20.
 

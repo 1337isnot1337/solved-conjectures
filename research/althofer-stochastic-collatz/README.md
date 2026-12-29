@@ -1,5 +1,7 @@
 # Althöfer’s stochastic Collatz conjecture
 
+**Related partial results.** [Logan Eberwein’s trap analysis, items 3–5](https://github.com/loganeberwein/open-problems/blob/31efdf8af39018e98768f5d80033c26f87396b81/partial/althofer-stochastic-collatz/README.md) describes the local positive drift near deep traps and reduces almost-sure absorption to a uniform negative drift estimate over logarithmic blocks. It reports numerical evidence for odd starts below $`2^{20}`$. The uniform estimate remains a hypothesis.
+
 Start from any positive odd integer. At each step independently choose the odd part of either $3n-1$ or $3n+1$ with equal probability. Althöfer offers €300 for the first proof that the chain reaches 1 almost surely from every start, with payment to the winner. The earlier paper *A Randomized Version of the Collatz 3x+1 Problem* explicitly leaves this sign law open in Remark 1. [Sponsor, Prize 0](https://althofer.de/collatz-prizes.html) · [Remark 1](https://arxiv.org/abs/1503.03658) · [Issue 220](https://github.com/1337isnot1337/solved-conjectures/issues/220)
 
 ## Almost-sure return to the two residue classes with an extra halving
