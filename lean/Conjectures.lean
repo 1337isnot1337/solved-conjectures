@@ -2882,3 +2882,4 @@ import Conjectures.ZakGraphPacking
 import Conjectures.QuadraticApnMaskBound
 import Conjectures.CameronBiplaneExtremal
 import Conjectures.ChowYuIndependentBases
+import Conjectures.BugeaudCantorSelfNormal
