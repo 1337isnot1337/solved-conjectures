@@ -2,6 +2,8 @@
 
 **Proved, including the square case.** For every exponent at least two, changing a vanishing proportion of shifted-power values cannot turn the set into a nontrivial product set. The argument allows any fixed nonzero shift and remains valid after any finite modification.
 
+**Subsequent generalization.** [Boyang Hu and Chi Hoi Yip, Theorem 1.3](https://arxiv.org/html/2612.34858v1#S1.Thmtheorem3), include exponent two and allow both finitely many nonzero shifts of the same power and a finite union of nontrivial product sets. A single shift and one product set give the assertion here. Finite changes preserve the error bound. [Yip’s earlier single-shift theorem](https://doi.org/10.1007/s00493-025-00193-9) started at exponent three.
+
 **Lean verification is complete for the original conjecture and the general nonzero-shift symmetric-difference theorem.** The eleven-module proof includes all exponents at least two, actual real-threshold counts, arbitrary nontrivial positive-integer factor sets, every finite modification, and the original zero-root convention. The written proof’s stronger added-error/retained-limsup supplement remains unformalized.
 
 A determinant forbids four-cycles in thin multiplicative intervals. Summing the resulting edge bounds over all intervals avoids losing a logarithmic factor.

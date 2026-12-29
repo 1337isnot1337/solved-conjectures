@@ -1,5 +1,7 @@
 # Lean formalization: planar graphs need fan blowups of order larger than √n
 
+[Farzan Ahmed Hossain](https://github.com/1337isnot1337/solved-conjectures/pull/3799) contributed the Lean formalization with Claude Opus 5.6. The written proof is by Claude and Cinna Davis.
+
 The [written theorem](PROOF.md) is proved in Lean in all three of its forms, without hypotheses from the literature.
 
 ## Main theorems

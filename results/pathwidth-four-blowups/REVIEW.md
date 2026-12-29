@@ -27,7 +27,7 @@ These are internal mathematical reviews by AI systems. The proof has not been re
 ## Earlier work
 
 - [Distel, Dujmović, Eppstein, Hickingbotham, Joret, Micek, Morin, Seweryn and Wood](https://arxiv.org/abs/2212.08739) proved the statement with treewidth at most four in place of bounded pathwidth, and with treewidth two for some classes.
-- [Distel, Dujmović, Joret, Micek, Morin and Wood](https://arxiv.org/abs/2407.05936) proved it with a fan and parts of order $`O(\sqrt n\log^2n)`$. The last step of the proof applies their theorem.
+- [Distel, Dujmović, Joret, Micek, Morin and Wood, version 3](https://arxiv.org/abs/2407.05936v3) give a fan with parts of order $`O(\sqrt n\log^2 n)`$. [Distel’s separate preprint](https://arxiv.org/abs/2409.13248) answers the question about extending the planar bound to excluded minors. The last step of the proof applies their theorem.
 - [Distel](https://arxiv.org/abs/2510.09063) lowered the treewidth to three for all proper minor-closed classes. A [December 2026 preprint](https://arxiv.org/abs/2612.21399) reaches treewidth two for graphs without a $`K_5`$ minor. Graphs of bounded treewidth can have unbounded pathwidth, so neither result answers the question.
 - The tools are circle packings, the spreading weights of Kelner, Lee, Price and Teng, and the padded partitions of Klein, Plotkin and Rao.
 

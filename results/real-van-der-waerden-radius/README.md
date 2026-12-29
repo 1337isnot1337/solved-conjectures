@@ -2,6 +2,8 @@
 
 **Lean status:** none
 
+**Later comparison.** [Lluis Eriksson’s 19 December manuscript](https://airr.science/papers/ARR-2026-4DTK2N1YEA86B810/ARR-2026-4DTK2N1YEA86B810-v1.pdf#page=1) reports $`b(n)>21/50`$ in every dimension and a limiting radius of at least $`109/200`$ without an entry bound. The theorem below reaches radius one subject to an entry bound. The unrestricted limit of one would require more.
+
 **Partial theorem for Sinkhorn's problem.** Let $`J`$ have all entries $`1/n`$. For real $`n`$ by $`n`$ matrices $`A=J+X`$ with every row and column sum one, put $`r=\|X\|_F`$. The entries of $`A`$ may have either sign.
 
 There is a constant $`a\gt0`$, independent of the order, such that if $`r\le1`$ and every entry of $`X`$ has absolute value at most $`a`$, then

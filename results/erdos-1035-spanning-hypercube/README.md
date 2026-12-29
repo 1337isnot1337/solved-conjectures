@@ -1,6 +1,6 @@
 # Erdős’s spanning hypercube problem
 
-**Related work.** [Kang, Kim and Zhang](https://arxiv.org/pdf/2612.33206#page=2) give a packing theorem for graphs of bounded fractional chromatic number. Applied to the $`d`$-cube and the complement of the host, its degree-product condition allows a missing fraction on the scale of $`(\log d)/d`$. Erdős 1035 asks for a **fixed** positive fraction independent of $`d`$.
+**Related work.** [Theorem 1.3 of Kang, Kim and Zhang](https://arxiv.org/pdf/2612.33206v1#page=2) assumes a uniform bound on the fractional chromatic numbers of the open neighborhoods in one graph. The neighborhoods of a cube are independent sets. Applied to the $`d`$-cube and the complement of the host, its degree-product condition allows a missing fraction on the scale of $`(\log d)/d`$. Erdős 1035 asks for a **fixed** positive fraction independent of $`d`$.
 
 **Positive answer to [Erdős 1035](https://www.erdosproblems.com/1035).** There is a constant $`c>0`$, independent of $`d`$, such that every graph on exactly $`2^d`$ vertices with minimum degree greater than $`(1-c)2^d`$ contains a spanning $`d`$-dimensional cube.
 
