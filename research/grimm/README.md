@@ -66,6 +66,8 @@ Consequently every edge subset is a pseudoforest, with at least as many incident
 
 The proposition is stronger than the pairwise factor support condition, and gives the correct square-root *order* for the preceding examples of any fixed cardinality. It does not cover higher prime powers, integers with three or more prime factors counted with multiplicity, or every possible span of a bona fide Grimm kernel.
 
+**Subsequent classification for a restricted family.** The proposition above dates from 24 November 2026. In two 1 December deposits, Yi Yu considers sets $`A\subseteq [x,x+h]\cap\mathbb Z`$ whose members are products of two primes, possibly equal, or have a prime divisor greater than $`h`$. For integers $`x\ge216`$ and $`h\ge0`$ with $`h^2<25x`$, [Theorem 1](https://zenodo.org/records/24701558/files/ext_erdosproblems_375_erdos_375_sc_ext1.pdf#page=1) gives distinct prime representatives exactly when $`A`$ contains no triple $`\{p^2,p(p+2),(p+2)^2\}`$ with $`p,p+2`$ prime. The [companion proof](https://zenodo.org/records/24701513/files/ext_erdosproblems_375_erdos_375_sc_ext2.pdf#page=1) assumes $`h^2<24x`$ or both $`x\ge10^9`$ and $`h^2<25x`$. These conditions on the factors leave the general conjecture open.
+
 ### 4. Consequence for actual composite runs
 
 For sufficiently large $`N`$, if a true composite run contains a Hall-deficient set consisting entirely of semiprimes and having minimum $`N`$, its intrinsic span must be at least $`4\sqrt N+4`$ by the proposition. With $`m=\lceil\sqrt N\rceil`$, one has

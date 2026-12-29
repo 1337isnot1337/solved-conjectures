@@ -1,5 +1,7 @@
 # Notes on Erdős #461 (released due to peer-megaswarm collision)
 
+**Source comparison, 29 December 2026.** For fixed large $`t`$, [Yi Yu’s first estimate](https://zenodo.org/records/24705985/files/ext_erdosproblems_461_erdos_461_sc.pdf#page=1) gives concentration of $`f(n,t)/t`$ around $`1-e^{-\gamma}`$ in natural density, including arithmetic progressions whose modulus has only sufficiently small prime factors. A [second-order estimate](https://zenodo.org/records/24721862/files/ext_erdosproblems_461_erdos_461_sc_ext1.pdf#page=1) identifies a correction of $`e^{-\gamma}\log\log t/\log t`$. A [finite-interval version](https://zenodo.org/records/24721864/files/ext_erdosproblems_461_erdos_461_sc_ext2.pdf#page=1) bounds the exceptional fraction in suitable progression segments. These results allow exceptional starts $`n`$. The minimum over all starts in this note requires a uniform bound.
+
 - Exact equivalence: $\liminf_{t\to\infty}\min_n f(n,t)/t = 0 \iff \forall M\ge 1,\varepsilon>0$ there are arbitrarily large $t$ and $n$ with $`\#\{i\in[1,t]: s_t(n+i) > t/M\} \le \varepsilon t`$ (since each $u > t/M$ has spacing $\ge 2u$ for $t>2$, hence multiplicity $\le M/2+1$).
 - Projection monotonicity: $f(n,t) \ge f_y(n,t)$ for every $y\le t$.
 - Fundamental Lemma of the sieve gives $`\#\{i\in[1,t]: s_{t^\alpha}(n+i) > t^{1/2-\varepsilon}\} \gg_{\alpha,\varepsilon} t`$ uniformly in $n$, while pushing past $\sqrt{t}$ to $t/M$ hits the linear-sieve parity overshoot ($F(s)>1$).
