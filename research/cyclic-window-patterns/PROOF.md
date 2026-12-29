@@ -39,7 +39,7 @@ For $`k=4`$ there are exactly two others. The pair $`(2,3)`$ gives the complemen
 
 Corollary 3 uses only the avoidability of $`S_k\setminus[\pi]`$, which is Proposition 7.2 of Li's paper. The main content here is part 2 of Theorem 1.
 
-Question 7.3 itself was answered before this proof. Zixuan He announced in December 2026 that other maximum avoidable sets exist for every $`k\ge4`$. See the [overview](README.md) for the record. The announcement does not mention a complete list.
+Zixuan He’s [Theorem 1](https://worldresearchstate.com/research/papers/WRS-P000361/v/1/paper.pdf#page=2) answers Question 7.3 by proving that other maximum avoidable sets exist precisely for $`k\ge4`$. The [overview](README.md) gives the dates. We give the complete list.
 
 ## 2. The sets $`V_k(a,b)`$
 

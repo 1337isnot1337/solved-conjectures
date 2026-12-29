@@ -11,7 +11,7 @@ Write a permutation around a circle and read every block of $`k`$ consecutive en
 
 ## What is known now
 
-- **First answer to Question 7.3.** Zixuan He, *Maximum cyclic avoidance beyond rotation classes*, Zenodo, December 2026, [doi:10.5281/zenodo.24668307](https://doi.org/10.5281/zenodo.24668307). According to its abstract there are no others for $`k\le3`$ and there are others for every $`k\ge4`$. Zenodo removed the record on 18 December 2026. We have seen only a search excerpt of the abstract and not the proof.
+- **Earlier answer to Question 7.3.** Zixuan He, *Maximum cyclic avoidance beyond rotation classes*, [Theorem 1](https://worldresearchstate.com/research/papers/WRS-P000361/v/1/paper.pdf#page=2). The only maximum avoidable sets for $`k\le3`$ are complements of position-rotation classes. For every $`k\ge4`$ He constructs another one. The [public GitHub copy](https://github.com/eli3360593302-hue/published-preprints/blob/8b0ec052eb00fdab3c2ae03b62bbc852f3606e13/papers/c2-1331/v1.0/Maximum%20cyclic%20avoidance%20beyond%20rotation%20classes.pdf) is present in the push of 1 December 2026 at 15:19:10 UTC (GitHub event 28890435445). The [Zenodo deposit](https://zenodo.org/records/24668307) was later removed. [Section 6](https://worldresearchstate.com/research/papers/WRS-P000361/v/1/paper.pdf#page=5) distinguishes existence from a classification.
 - **This supplement** gives the complete list. If a cyclic permutation shows exactly $`k`$ patterns of length $`k`$, these patterns are the rotations of one word, or they are the $`k`$ orders that arise by cutting the cyclic order of $`0,\alpha,2\alpha,\dots,(k-1)\alpha`$ modulo $`1`$ for some $`\alpha`$. So the number of maximum avoidable sets is
 
 ```math

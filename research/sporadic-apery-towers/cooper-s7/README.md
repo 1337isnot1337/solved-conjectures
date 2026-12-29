@@ -22,6 +22,11 @@ have Gauss norm at most one. The same holds for two auxiliary sums below.
 This concerns interpolation on the entire tower, beyond the known
 supercongruences between adjacent levels.
 
+**Related work.** [Zixuan He’s paper](https://worldresearchstate.com/research/papers/WRS-P000549/v/1/paper.pdf#page=4) gives congruences for $`s_7`$ at 2 and 3.
+[Corollary 4](https://worldresearchstate.com/research/papers/WRS-P000549/v/1/paper.pdf#page=6) combines these with the theorem of Osburn, Sahu and Straub at
+larger primes to settle the $`s_7`$ part of Cooper’s Conjecture 5.1.
+The question here asks for an analytic function at primes $`p\ge5`$ on a disc of radius greater than one.
+
 ## 1. Include the missing boundary value
 
 Write $`L=2k-y+1`$. For positive integer $`y`$ use

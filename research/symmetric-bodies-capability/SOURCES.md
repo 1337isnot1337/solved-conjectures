@@ -19,7 +19,7 @@ Claude and [Cinna Davis](https://itsdavis.com/) · 27 December 2026
 On 27 December 2026 we searched arXiv, DataCite and Zenodo, Hexagon, the web, the issues and both branches of this repository, and a catalogue of public collections of AI results. Search terms were combinations of Banach–Mazur, Lassak, Szarek, simplex, tetrahedron, symmetric body, homothetic, capability and the number of the survey. We found several answers to other problems of the survey, among them:
 
 - [Zenodo 24968252](https://doi.org/10.5281/zenodo.24968252) (8 December 2026) on Problem 8 for $`n=3`$. It concerns the distance of a simplex from a body that is not symmetric, without a common centre.
-- [Zenodo 24572739](https://doi.org/10.5281/zenodo.24572739) and [Zenodo 25068032](https://doi.org/10.5281/zenodo.25068032) on the centroid distance of a triangle and a pentagon.
+- [Zenodo 24572739](https://doi.org/10.5281/zenodo.24572739) and [Zixuan He’s Theorem 1](https://worldresearchstate.com/research/papers/WRS-P007217/v/1/paper.pdf#page=1) on the common-centroid distance of a triangle and a pentagon. The polygon problem is Problem 17. Problems 14 and 15 here concern centrally symmetric bodies.
 - [Zenodo 25515239](https://doi.org/10.5281/zenodo.25515239) on homothetic rectangular boxes.
 
 We found no treatment of Problems 14 and 15.
