@@ -14,6 +14,8 @@ The [rooted start bound](rooted-starts.md) guarantees at least thirty choices of
 
 ### Order 15 at a prescribed root
 
+[Five commuting colours](many_commuting.md) in the completed one-factorization give at least **43 winning partitions** and **10,449 distinct choices of ten wild edges** for every prescribed deletion. This includes arbitrary proper redraws of any ten colours of the binary factorization. The proof uses [integer certificates](many_commuting.txt) and a [standalone checker](many_commuting.py).
+
 A start is a six-set which, together with the root, has no tripled colour and admits a legal split into two triples. The score in each row is an upper bound. The counts include all starts at lower scores.
 
 | Score at most | Distinct six-sets guaranteed at every prescribed root | Additional information |
