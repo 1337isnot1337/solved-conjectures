@@ -1,6 +1,6 @@
 # Edge sums of graphs that become bounded-genus after one vertex deletion
 
-**Outside results.** [Andrew Kim](https://hexagonmath.org/pdf/2612.09501v2#page=2) reports a proof of the full GNRS conjecture. Kim credits GPT-6.3 Astra and cites the prescribed-height formulation, edge-sum result and constructions in this project. His [Lean proof record](https://github.com/akim330/gnrs/blob/2bb463a7ee2e48b2731ad334bca5ea28e739f700/README.md#L3-L7) is external. The result here treats a restricted graph class.
+**Outside results.** [Andrew Kim](https://hexagonmath.org/pdf/2612.09501v4#page=1) reports a proof of the full GNRS conjecture. Kim credits GPT-6.3 Astra and cites the prescribed-height formulation, edge-sum result and constructions in this project. His [Lean proof record](https://github.com/akim330/gnrs/blob/2bb463a7ee2e48b2731ad334bca5ea28e739f700/README.md#L3-L7) is external. The result here treats a restricted graph class.
 
 [GNRS campaign, issue 2449](https://github.com/1337isnot1337/solved-conjectures/issues/2449) · [ProofAtlas 299](https://www.proofatlas.ai/open-problems/#problem-gnrs-conjecture) · 14 December 2026
 

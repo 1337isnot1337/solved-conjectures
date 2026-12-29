@@ -1,6 +1,6 @@
 # 1/3–2/3 conjecture
 
-**Outside results.** [Steven Heilman’s submission](https://hexagonmath.org/2612.02085v2) reports a computer-assisted proof for all finite posets in the conjecture. It credits GPT Astra 6.3 and a strategy suggested by Swee Hong Chan. The bounded-incomparability results here are separate. We have not reproduced the outside computation.
+**External proofs.** [Steven Heilman’s submission](https://hexagonmath.org/2612.02085v2) credits GPT Astra 6.3 and a strategy suggested by Swee Hong Chan. [Aires, Bai, Chan and Heilman](https://hexagonmath.org/pdf/2612.03278v1#page=1) report a Lean formalization. In their [published archive](https://github.com/sheilman77/one_third_two_thirds_formal/blob/2653622556af6971f11ee0e3304bd5c648eef38e/NOTT-native-decide.zip), `native/NativeTheorem.lean` takes Kahn–Saks log-concavity as an explicit hypothesis and the finite check uses [`native_decide`](https://github.com/sheilman77/one_third_two_thirds_formal/blob/2653622556af6971f11ee0e3304bd5c648eef38e/README.md#L7-L15). [Andres Aguilera](https://arxiv.org/pdf/2612.27594v1#page=1) separately reports a Lean proof including Kahn–Saks. We compared the statements and did not rebuild either development.
 
 **Status:** Earlier partial result. The papers below place the local comparison and rank-one arguments in context.
 
@@ -9,6 +9,8 @@
 **Earlier comparison theorem.** [Kevin Fathi’s September paper, Theorem 38.9](https://zenodo.org/records/23002022/files/Balanced_Pairs_in_Eight_Thin_Posets%20%281%29.pdf#page=168), [deposited 27 September 2026](https://zenodo.org/records/23002022), already bounds the change in a pair’s comparison probability after deleting distant elements from either or both ends. Its error decays exponentially with the buffer size at fixed incomparability degree. Our reset argument controls total variation for the whole segment of the extension between two ranks. We claim no priority for exponential locality of comparisons.
 
 Fathi also gave an earlier [rank-one constraint](https://zenodo.org/records/23002022/files/Balanced_Pairs_in_Eight_Thin_Posets%20%281%29.pdf#page=109) on exterior weights. See the [comparison of the two factorizations](RANK-ONE-BOUNDARY.md).
+
+[Tyler B. Hughes’s work on poset balance](https://zenodo.org/records/25404041/files/poset-balance-one-third-v5.pdf#page=1) reports other bounded-degree results. The cited manuscript is version 5.
 
 When each element is incomparable to at most a fixed number of elements, deleting remote ends of a reference linear extension changes a local comparison probability by an exponentially small amount. The proof gives a sharp local reset probability, an exact finite test that does not require slack above one-third, and a conditional finite-state criterion for a cutoff among posets avoiding a specified list of such local tests. It gives neither a new universal balance constant nor a new result at a particular thinness.
 
