@@ -1722,7 +1722,7 @@ For the separate open question on maximum independent sets see the [fixed-ratio 
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Non-bent components of quadratic APN maps](results/quadratic-apn-mask-bound/) | For every quadratic binary APN map on $`2m`$ bits, the number of nonzero non-bent components is at least $`c\,m2^m`$ for an absolute $`c>0`$. An unranked strengthening of earlier component bounds. | Not formalized | [Proof](results/quadratic-apn-mask-bound/PROOF.md) · [Matrix lemma](results/quadratic-apn-mask-bound/MATRICES.md) · [Audit](results/quadratic-apn-mask-bound/REVIEW.md) |
+| [Non-bent components of quadratic APN maps](results/quadratic-apn-mask-bound/) | For every quadratic binary APN map on $`2m`$ bits, the number of nonzero non-bent components is at least $`c\,m2^m`$ for an absolute $`c>0`$. An unranked strengthening of earlier component bounds. | 🟡 Partial | [Proof](results/quadratic-apn-mask-bound/PROOF.md) · [Matrix lemma](results/quadratic-apn-mask-bound/MATRICES.md) · [Audit](results/quadratic-apn-mask-bound/REVIEW.md) · [Lean scope](results/quadratic-apn-mask-bound/FORMALIZATION.md) |
 
 ## Growth between two iterated sumsets
 

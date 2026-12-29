@@ -20195,7 +20195,22 @@ run_cmd do
     `ZakGraphPacking.bollobas_eldridge_large,
     `ZakGraphPacking.turan,
     `ZakGraphPacking.not_packs_order_twelve,
-    `ZakGraphPacking.order_twelve_counterexample]
+    `ZakGraphPacking.order_twelve_counterexample,
+    `QuadraticApnMaskBound.walsh_sq,
+    `QuadraticApnMaskBound.isBent_iff,
+    `QuadraticApnMaskBound.nonBent_eq,
+    `QuadraticApnMaskBound.existsUnique_rad,
+    `QuadraticApnMaskBound.rad_disjoint,
+    `QuadraticApnMaskBound.sum_rad_card,
+    `QuadraticApnMaskBound.det_eq_sum_fpfInv,
+    `QuadraticApnMaskBound.degLE_maskSet_indicator,
+    `QuadraticApnMaskBound.min_weight,
+    `QuadraticApnMaskBound.card_maskSet_ge,
+    `QuadraticApnMaskBound.rad_card_add_two_le,
+    `QuadraticApnMaskBound.card_S_bound,
+    `QuadraticApnMaskBound.card_nonBent_ge,
+    `QuadraticApnMaskBound.finrank_ker_add_le,
+    `QuadraticApnMaskBound.card_rad_add_mul_le]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
