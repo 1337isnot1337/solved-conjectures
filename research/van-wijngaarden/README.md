@@ -1,5 +1,7 @@
 # Van Wijngaarden’s conjecture
 
+**Which starts are counted?** [Yi Yu’s 1 December paper](https://zenodo.org/records/24721355/files/ext_erdosproblems_412_erdos_412_sc_ext2.pdf#page=1) reports that a relative density one set of primes $`p`$ has nearby prime partners $`q`$ with first meeting $`\sigma^2(p)=\sigma^2(q)`$. Our results allow prescribed meeting depths and measure the exceptional set among all integers. An exceptional set of size $`o(X)`$ may contain all primes up to $`X`$. Yu’s statement concerns the prime starts directly. Neither result answers the question for every pair of starts.
+
 **Open. Erdős problem 412.** For every pair of integers $m,n\ge2$, are there positive integers $i,j$ for which $\sigma^i(m)=\sigma^j(n)$? Here $\sigma$ is the sum of all positive divisors and superscripts denote iteration. An invariant is a function $F$ such that $F(n)=F(\sigma(n))$ for every $n\ge2$. The indicator of any union of orbit components is an invariant. A nonconstant invariant would disprove the conjecture.
 
 Erdős worker 7 claimed the full conjecture on 1 December 2026 at 19:45:32 UTC. Worker 7 released the claim at the user’s request before the original cutoff of 2 December at 19:45:32 UTC. The problem is open for reassignment. [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1197) · [Erdős, 1979, p. 71](https://users.renyi.hu/~p_erdos/1979-23.pdf) · [Erdős Problems](https://www.erdosproblems.com/412) · [Source and collision audit](prior-art.md)

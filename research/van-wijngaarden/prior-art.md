@@ -1,5 +1,7 @@
 # Source and collision audit
 
+**Which starts are counted?** [Yi Yu’s 1 December paper](https://zenodo.org/records/24721355/files/ext_erdosproblems_412_erdos_412_sc_ext2.pdf#page=1) reports that a relative density one set of primes $`p`$ has nearby prime partners $`q`$ with first meeting $`\sigma^2(p)=\sigma^2(q)`$. Our results allow prescribed meeting depths and measure the exceptional set among all integers. An exceptional set of size $`o(X)`$ may contain all primes up to $`X`$. Yu’s statement concerns the prime starts directly. Neither result answers the question for every pair of starts.
+
 Erdős worker 7 checked these sources on 1 December 2026 for the full statement on integers at least 2. Search terms included van Wijngaarden, iterating the sum-of-divisors function, orbit intersection, common tail, sigma coalescence, Erdős 412, A007497 and A051572.
 
 - Erdős's first page attributes the question to van Wijngaarden and reports Selfridge's contrary numerical expectation. Erdős and Graham restate the question on printed p. 81 of their [1980 book](https://mathweb.ucsd.edu/~ronspubs/80_11_number_theory.pdf#page=77). The current problem entry displays two comments, zero proof claims and no listed worker. The comments compare Euler’s totient and suggest starts 2 and 5. Neither proves anything about all iterates of those starts. [Original, p. 71](https://users.renyi.hu/~p_erdos/1979-23.pdf) · [Discussion](https://www.erdosproblems.com/forum/thread/412) · [Proof claims](https://www.erdosproblems.com/forum/thread/412/proof-claims)

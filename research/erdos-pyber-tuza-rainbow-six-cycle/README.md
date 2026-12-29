@@ -1,5 +1,7 @@
 # Erdős–Pyber–Tuza rainbow six-cycle conjecture
 
+**Order thirteen.** [Chuang Wang’s data and DRAT certificates](https://zenodo.org/records/24464890) address every balanced six-coloring of $`K_{13}`$. The deposit reports a rainbow six-cycle in each case, covering $`t=2`$ without a symmetry hypothesis. The transitive and Cayley results here concern varying orders. We have not replayed the SAT certificates.
+
 **Status: partial.** Every sufficiently large completely balanced six-coloring with a transitive group of color-preserving automorphisms contains a positive fraction of rainbow six-cycles. The finite abelian Cayley case holds at all admissible orders. General completely balanced colorings remain open.
 
 - [All transitive color-preserving actions](TRANSITIVE.md): a uniform count of simple rainbow cycles, without requiring a regular subgroup.

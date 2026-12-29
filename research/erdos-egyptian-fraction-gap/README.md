@@ -1,5 +1,7 @@
 # Erdős’s Egyptian fraction gap conjecture
 
+**Comparison with the December paper.** [Wankang Chen, Theorem 1.1](https://zenodo.org/records/25003492/files/erdos287_double_exp_density1.pdf#page=2) studies the same set of excluded largest denominators for [Erdős 287](https://www.erdosproblems.com/287). The paper reports explicit estimates for exceptional dyadic blocks and logarithmic density one, with double-exponential thresholds. Neither the density conclusion nor the corresponding interval result rules out every possible maximum. I have not checked the numerical certificates.
+
 Erdős and Graham ask whether every representation of one by distinct unit fractions with denominators greater than one has two successive denominators differing by at least three. Call an integer $`M`$ excluded if no counterexample can have largest denominator $`M`$. [Original problem and references](https://www.erdosproblems.com/287) · [Solver bounty](https://conjectures.io/problems/erdos287-erdos-287)
 
 The [logarithmic density theorem](log-density.md) proves that the excluded maxima have logarithmic density one. The [quantitative bound](quantitative.md) gives a rate for the exceptional harmonic sum. The argument below supplies the arithmetic obstruction and the prime pairs used in both proofs.

@@ -1,5 +1,7 @@
 # Erdős's triangle threshold at six colors
 
+**Later comparison.** [Koch’s 27 December revision, Theorem 1](https://zenodo.org/records/25685165/files/Koch-1011.pdf#page=1) reports the same six-color cutoff of 170 as his 12 December paper. For seven colors it reduces his cutoff from 8,887 to 2,987, retaining $`-191\le C_7\le241`$. This gives a range for the constant and a sufficient order for the formula. The exact constant and least such order are separate questions. We have not checked the revised computation.
+
 **Partial result for [Erdős #1011](https://www.erdosproblems.com/1011).** For all $`n\ge372`$, the least number of edges forcing a triangle in an $`n`$-vertex graph of chromatic number at least six is
 
 ```math

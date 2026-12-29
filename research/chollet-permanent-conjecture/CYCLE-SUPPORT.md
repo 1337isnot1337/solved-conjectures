@@ -2,6 +2,8 @@
 
 **Source update, 29 December 2026.** [Zhouding Liu’s 11 November paper](https://zenodo.org/records/24132163/files/C___Template__8_%20%2833%29.pdf#page=1) states the full inequality in every order, before this investigation. [Teng Zhang’s 4 December preprint](https://arxiv.org/pdf/2612.07595v1#page=2) cites Liu and gives a second argument. See the [closure of issue 49](https://github.com/1337isnot1337/solved-conjectures/issues/49#issuecomment-7633119198) and [Lavi’s record](https://yair-lavi.com/mincs-list/conjecture-30/index.html). This comparison does not independently verify either proof. Liu’s [21 November companion archive](https://doi.org/10.5281/zenodo.24421755) supplies verification code. We read its instructions without executing the package.
 
+**Earlier sparse case.** [Zongmin Liu’s October deposit](https://zenodo.org/records/23129541/files/Chollet_Structured_Inequalities_CLEAN.pdf#page=3) treats the self-conjugate inequality for every 2-degenerate support graph. Each nonempty induced subgraph must have a vertex of degree at most two. This includes forests and cycles. The [registration date](https://zenodo.org/api/records/23129541) precedes our November notes. This paper and Zhouding Liu’s general claim are separate records.
+
 **Partial research.** A weighted path estimate gives Hadamard compression by an arbitrary correlation matrix when one factor has a cycle support of length at least eight. The one-factor inequality extends through cut vertices and allows the other factor to be dense. This argument alone requires the support hypothesis. [Tracking issue #49](https://github.com/1337isnot1337/solved-conjectures/issues/49) · [Simultaneous elimination result](ELIMINATION.md)
 
 ## Statement
