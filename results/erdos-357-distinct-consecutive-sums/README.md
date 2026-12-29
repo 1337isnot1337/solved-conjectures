@@ -32,6 +32,8 @@ The construction can append this many new terms to any fixed valid prefix once $
 
 **Earlier gap bounds.** [Yi Yu’s 1 December manuscript](https://zenodo.org/records/24703419/files/ext_erdosproblems_357_i_sc.pdf#page=1) bounds the length in terms of the number of runs of each small gap in the increasing list. If $`b_d`$ counts maximal runs of the gap $d$, the bound is $`k-1\ll N/D+D^2\max_{1\le d\le D}b_d`$ for any integer $`D\ge1`$. [The bounded-multiplicity version](https://zenodo.org/records/24705677/files/ext_erdosproblems_357_i_sc_ext1.pdf#page=1) allows up to $g$ representations of each sum. The gaps here are differences of successive entries, distinct from the gaps between their partial sums.
 
+**Arithmetic progressions.** [Yi Yu, Theorem 1](https://zenodo.org/records/24765736/files/ext_erdosproblems_357_bigo_version_sc_ext2.pdf#page=2) gives maximum length $`(2+o(1))\sqrt N`$ when the list is an arithmetic progression of arbitrary positive step. The upper bound is uniform in the step. See also the [step-one bounds](https://zenodo.org/records/24721120/files/ext_erdosproblems_357_bigo_version_sc.pdf#page=1). The $`N^{2/3}`$ construction above uses variable gaps.
+
 ## How local information can help
 
 The [prime-length argument](prime-windows.md) bounds the total length of disjoint runs on which the marks are within bounded error of quadratics with a common real second derivative. It also proves that a run of marks within bounded error of one polynomial of bounded degree has length $`o(N)`$, uniformly in the coefficients.

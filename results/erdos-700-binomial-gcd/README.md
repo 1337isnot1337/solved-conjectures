@@ -8,6 +8,8 @@
 
 [Henriksson’s 8 December draft](https://zenodo.org/records/24973574/files/Erdos-700-prime-power-partitions.pdf#page=1) addresses equality $`f(n)=n/P(n)`$ in part (i). [Agustin](https://zenodo.org/records/25118987/files/Agustin_2026_Erdos_700.pdf#page=1) treats particular products and progressions. [Henriksson’s 17 December draft](https://zenodo.org/records/25311641/files/Erdos-700-i-asymptotic.pdf#page=1) reports an asymptotic count of these equality cases. [Yu’s saving for exceptional exponents](https://doi.org/10.5281/zenodo.24766503) uses the largest prime **power** divisor instead. Our exceptional set consists of composite integers failing a logarithmic inequality.
 
+[Yi Yu, Theorem 1](https://zenodo.org/records/24733426/files/ext_erdosproblems_700_i_sc.pdf#page=1) gives the part (i) equality $`f(mp)=m`$ for a relative-density-one set of primes $`p`$, simultaneously for all integers $`m`$ from two to an explicit bound tending to infinity with $`p`$. The pointwise problem in part (iii) has different quantifiers.
+
 [Erdős and Szekeres](https://static.renyi.hu/~p_erdos/1978-46.pdf#page=3) ask whether for each $`A>0`$ and every sufficiently large composite $`n`$ one can find $`1\lt k\le n/2`$ with
 
 ```math
