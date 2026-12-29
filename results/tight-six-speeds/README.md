@@ -4,6 +4,8 @@
 
 **External formalization.** [Vico Bonfioli’s Lean source](https://github.com/ElVec1o/lonely-runner-near-tight-lean/blob/57de6d5a7d999ddb7e19bf270b09af28ffcb184d/lean/LRSpectrumFull/Sext6/K313/Final.lean#L12-L17) assembles the exhaustive six-speed result as `TheoremA_unconditional`. The [statement guide](https://github.com/ElVec1o/lonely-runner-near-tight-lean/blob/57de6d5a7d999ddb7e19bf270b09af28ffcb184d/README.md#L57) identifies the consecutive speeds up to permutation and scaling. The project’s own Lean files check a smaller part.
 
+**Seven coordinates.** [Vico Bonfioli’s Corollary 5](https://github.com/ElVec1o/lonely-runner-root-torus/blob/6213bf2d8dc4b67215519cfd431d3b1ef9ab7fec/README.md#L9-L14) excludes equality at $`1/7`$ when each of the seven forms has coprime coefficients. Theorem 2 here also treats lists with nonprimitive forms, including the displayed example with multiples of one coordinate.
+
 [Collection](../../README.md) · [Catalogue](../../CONTENTS.md) · [Verification](../../docs/verification.md) · [Lean status](../../docs/lean-status.md)
 
 ## Result
