@@ -20303,7 +20303,16 @@ run_cmd do
     `BugeaudCantorSelfNormal.Setup.ae_bounded_cnt,
     `BugeaudCantorSelfNormal.Setup.ae_forall_tendsto_obs,
     `BugeaudCantorSelfNormal.Setup.cavg_le_branch,
-    `BugeaudCantorSelfNormal.equidistributes_of_domination]
+    `BugeaudCantorSelfNormal.equidistributes_of_domination,
+    `StretchedGridFlats.depth_stretchedGrid_le,
+    `StretchedGridFlats.card_stretchedGrid,
+    `StretchedGridFlats.exists_points,
+    `StretchedGridFlats.centerflat_constant_le,
+    `StretchedGridFlats.gluing_lemma,
+    `StretchedGridFlats.exists_family,
+    `StretchedGridFlats.dep_siz_eq,
+    `StretchedGridFlats.dep_siz_boundary,
+    `StretchedGridFlats.exists_halfspace_eq_depth]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
