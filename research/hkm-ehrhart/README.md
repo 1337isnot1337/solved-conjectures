@@ -1,6 +1,8 @@
 # Higashitani–Kummer–Michałek conjecture
 
-**Status: both clauses refuted by an exact counterexample; awaiting external review and priority verification.** Issue #316. Discovery and computation: ChatGPT research session, 2026-11-24, at the repository owner's request. No claim of exclusive authorship or first discovery.
+**Source update, 29 December 2026.** [Aran S. Ziegler](https://doi.org/10.5281/zenodo.23236860) registered the same six-part graph on 8 October 2026, before this project’s 24 November derivation. Please cite that paper for the disproof. The local record also includes a subsequent pair showing noninterlacing on the canonical line. [Catalogue entry and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hkm-ehrhart/README.md).
+
+**November derivation of the counterexample.** Issue #316. Discovery and computation: ChatGPT research session, 2026-11-24, at the repository owner's request. No claim of exclusive authorship or first discovery.
 
 ## Statement and sources
 

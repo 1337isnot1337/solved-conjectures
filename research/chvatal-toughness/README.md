@@ -1,6 +1,8 @@
 # Chvátal’s toughness conjecture
 
-**Partial research.** Graphs with a partition into $q\ge2$ twin classes are Hamiltonian at toughness at least $q-1$, and at toughness $q-2$ for $q\ge5$. There is also an absolute bound for sufficiently large blow-ups of arbitrary quotients. The proof reserves a tree of class transitions and uses Hall’s theorem to fill the remaining visits. The unrestricted absolute-threshold conjecture remains open. [Issue #390](https://github.com/1337isnot1337/solved-conjectures/issues/390)
+**Source update, 29 December 2026.** [Chen, Folz and Shan](https://arxiv.org/abs/2612.22466v3) report that sufficiently high toughness forces Hamiltonicity for arbitrary graphs. The arguments here apply to special graph classes and give explicit thresholds in those classes. [Catalogue entry and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/chvatal-toughness/README.md).
+
+**Partial research.** Graphs with a partition into $q\ge2$ twin classes are Hamiltonian at toughness at least $q-1$, and at toughness $q-2$ for $q\ge5$. There is also an absolute bound for sufficiently large blow-ups of arbitrary quotients. The proof reserves a tree of class transitions and uses Hall’s theorem to fill the remaining visits. These arguments do not give an unrestricted absolute threshold. [Issue #390](https://github.com/1337isnot1337/solved-conjectures/issues/390)
 
 ## Target and sources
 

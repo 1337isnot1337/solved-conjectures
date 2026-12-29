@@ -1,5 +1,7 @@
 # A collapse condition for two sign arcs in the periodic De Gregorio equation
 
+**Source update, 29 December 2026.** [Zhenyu Sun’s preprint](https://hexagonmath.org/pdf/2612.05437v1#page=1) of 21 December claims global regularity for arbitrary smooth real initial vorticity, including nonzero mean and nonisolated zeros. That is a broader claim than the earlier weak-sign-arc result cited below. The project has not independently checked it. [Catalogue entry and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/de-gregorio-circle/README.md).
+
 [Campaign #2464](https://github.com/1337isnot1337/solved-conjectures/issues/2464) · [ProofAtlas importance rank 475](https://www.proofatlas.ai/open-problems/#problem-global-regularity-of-the-de-gregorio-model-on-the-circle), v36 correction 5 · 14 December 2026
 
 See also the [single-zero concentration test](pressure.md), which applies to arbitrary smooth data.

@@ -1,5 +1,7 @@
 # Random subset sums in 2-groups with bounded nonelementary part
 
+**Source update, 29 December 2026.** [Akihiro Koide’s paper](https://doi.org/10.6084/m9.figshare.34528845.v1) of 15 October 2026 determines the threshold to constant accuracy at each order, answering Ma and Tang’s Problem 4.1. The bounded nonelementary part considered here imposes a separate hypothesis. [Catalogue entry and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ma-tang-random-subset-sums/README.md).
+
 In the [Ma–Tang mixed-group example](ma-tang-subset-sum-threshold.md), a fixed odd factor next to a large elementary abelian 2-group forces an additional $`\log_2\log N`$ samples for coverage and equidistribution. A fixed abelian 2-group factor behaves differently.
 
 **Theorem.** Fix a finite abelian 2-group $`H`$ and $`G_d=\mathbb F_2^d\times H`$ of order $`N`$. For any fixed $`0<\epsilon<1`$, a uniformly chosen $`k`$-element subset of $`G_d`$ has, simultaneously for all $`g\in G_d`$, a number of subset sums representing $`g`$ within relative error $`\epsilon`$ of $`2^k/N`$, with probability tending to one, if

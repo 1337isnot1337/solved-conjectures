@@ -1,5 +1,7 @@
 # Erdős 1045 for even orders
 
+**Source update, 29 December 2026.** [Hu](https://github.com/Rogerhu12/Erdos1045/blob/278303faeaad3d74b9e6eac8a82e2fe51e390a28/paper/Erdos1045.pdf) gives the classification at sufficiently large even orders. [Brian Yu’s 28 December preprint](https://hexagonmath.org/pdf/2612.09875v2#page=1) reports it for every even $`n\ge6`$, including the cycle of length $n-3$ and three leaves. Yu credits this project for a structural step. We have not independently checked the all-orders argument. [Catalogue entry and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-1045-even/README.md).
+
 [Issue 1379](https://github.com/1337isnot1337/solved-conjectures/issues/1379) tracks this research. **Partial results only.** The arguments below have no independent review or Lean verification.
 
 Let $`n\ge6`$ be even. Among $`n`$ planar points of diameter at most two, maximize

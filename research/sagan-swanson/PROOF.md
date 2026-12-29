@@ -1,6 +1,8 @@
 # Sagan–Swanson conjecture
 
-Status: complete candidate proof; independent analytic and source/model audits passed. Repository integration and final novelty review are pending. This document concerns Conjecture 7.8, not the separate log-concavity and bottom-heaviness conjectures.
+**Source update, 29 December 2026.** [The Lean formalization](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/sagan-swanson-normality/README.md#files-and-verification) covers asymptotic normality for all four families in Conjecture 7.8. The separate log-concavity conjectures have different statements. [Catalogue entry and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/sagan-swanson-normality/README.md).
+
+The analytic and source audits below concern the original written candidate. This document concerns Conjecture 7.8, not the separate log-concavity and bottom-heaviness conjectures.
 
 ## 1. Statement and exact probability models
 

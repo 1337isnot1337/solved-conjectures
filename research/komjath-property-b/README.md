@@ -1,6 +1,8 @@
 # Komjáth's property B problem
 
-Komjáth asked whether every almost-disjoint family of countably infinite sets with no singleton intersections admits a two-coloring in which every edge contains both colors. Erdős recorded the question in 1987. The ordinary question remains open here. The result below gives a ZFC obstruction to requiring even two occurrences of each color. [Problem 602 and original reference](https://www.erdosproblems.com/602) · [Tracker discussion](https://www.erdosproblems.com/forum/thread/602) · [Research issue #846](https://github.com/1337isnot1337/solved-conjectures/issues/846).
+**Source update, 29 December 2026.** [The external Lean proof](https://github.com/lefttosolve2/open-math-agents/pull/43816) of the ordinary assertion merged on 28 November. [Jared León, Theorem 1.1](https://arxiv.org/pdf/2612.39222v1#page=1) explains the affirmative answer in writing. The obstruction here concerns the stronger requirement of two occurrences of each color on every edge. [Catalogue entry and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/komjath-property-b/README.md).
+
+Komjáth asked whether every almost-disjoint family of countably infinite sets with no singleton intersections admits a two-coloring in which every edge contains both colors. Erdős recorded the question in 1987. The following reduction predates the general solution. The result below gives a ZFC obstruction to requiring even two occurrences of each color. [Problem 602 and original reference](https://www.erdosproblems.com/602) · [Tracker discussion](https://www.erdosproblems.com/forum/thread/602) · [Research issue #846](https://github.com/1337isnot1337/solved-conjectures/issues/846).
 
 ## Sharp obstruction to two points of each color
 

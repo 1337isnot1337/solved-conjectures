@@ -1,8 +1,10 @@
 # Erdős–Hajnal local triangle conjecture
 
+**Source update, 29 December 2026.** The [reported rebuild of Abhigita Kalaiyarasan’s Lean construction](https://erdosproblemaday.com/day/813-seven-vertices-triangle-clique-number-polynomial-saving-lean-rebuilt) gives $`h(n)\le n^{1/2-10^{-14}}`$ for sufficiently large $n$. The earlier bound here is a lower bound of order $`n^{8/19}`$. The optimal exponent remains undetermined. [Catalogue entry and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-813-local-triangle/README.md).
+
 [Tracking issue #925](https://github.com/1337isnot1337/solved-conjectures/issues/925) · [Erdős #813](https://www.erdosproblems.com/813)
 
-**Open.** In the complementary formulation every seven vertices must contain an independent triple. [Bucić and Sudakov](https://doi.org/10.1007/s00493-023-00023-w) proved the first requested power improvement. The remaining question asks whether graphs satisfying this condition can have independence number $`O(n^{1/2-\varepsilon})`$ for a fixed $`\varepsilon>0`$ and every sufficiently large order. It suffices to construct graphs containing neither a four-clique nor a Moser spindle with this bound.
+**Earlier reduction.** In the complementary formulation every seven vertices must contain an independent triple. [Bucić and Sudakov](https://doi.org/10.1007/s00493-023-00023-w) proved the first requested power improvement. The remaining question asks whether graphs satisfying this condition can have independence number $`O(n^{1/2-\varepsilon})`$ for a fixed $`\varepsilon>0`$ and every sufficiently large order. It suffices to construct graphs containing neither a four-clique nor a Moser spindle with this bound.
 
 ## What is proved here
 

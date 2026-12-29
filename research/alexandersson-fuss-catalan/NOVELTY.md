@@ -1,5 +1,7 @@
 # Prior-work audit
 
+**Source update, 29 December 2026.** [Ryan Halper’s proof](https://github.com/PerAlexandersson/symmetricfunctions.com/commit/3d056f2a6f5e68d69ca614a7a310e4dbc1d6d96f) was on Alexandersson’s site on 19 November 2026, one day before the proof here. It already gives the formula for all parameters, the scalar reduction and real-rootedness. Please credit Halper for the earlier proof. [Catalogue entry and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alexandersson-fuss-catalan/README.md).
+
 Audit date: 20 November 2026. Status: no explicit earlier resolution of the stated Fuss–Catalan conjecture found in the inspected sources; priority is not established exhaustively. One relevant recent full text could not be retrieved. The proof is a short deduction from classical enumeration and a known binomial real-rooted family, not a new general method.
 
 ## Exact target

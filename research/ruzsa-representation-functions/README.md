@@ -1,6 +1,8 @@
 # How closely can large representation counts cluster?
 
-**Partial result on [Ruzsa's Problem 2.8](https://github.com/1337isnot1337/solved-conjectures/issues/1533).** Written argument with [checks and scope](AUDIT.md), December 2026. The pointwise question remains open.
+**Source update, 29 December 2026.** [The subsequent written proof on main](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ruzsa-slow-bases/endpoint/solution.md) gives two-sided comparability to $`\log n/(\log\log n)^\alpha`$ for every sufficiently large integer, with one set for each fixed $`0\lt\alpha\le1`$. The case $`\alpha=1`$ is the proposed scale in Problem 2.8. This conclusion does not assert convergence to a constant after normalization. See the published page for verification scope. [Catalogue entry and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ruzsa-slow-bases/README.md).
+
+**Partial result on [Ruzsa's Problem 2.8](https://github.com/1337isnot1337/solved-conjectures/issues/1533).** Written argument with [checks and scope](AUDIT.md), December 2026. This preliminary argument alone left the pointwise question open.
 
 For a set of positive integers let $`r_A(n)`$ count ordered pairs in $`A^2`$ of sum $`n`$, with a diagonal pair counted once. Write $`g(x)=\log x/\log\log x`$ for large $`x`$. All logarithms are natural.
 

@@ -1,6 +1,8 @@
 # Equilateral sets in Manhattan space
 
-[Research issue #1401](https://github.com/1337isnot1337/solved-conjectures/issues/1401), opened 11 December 2026. Work in progress. The full question is open in the sources checked below.
+**Source update, 29 December 2026.** [Chalmers and Ziegler](https://arxiv.org/abs/2612.20038) report equilateral sets in Manhattan space whose size divided by the dimension can be arbitrarily large. This contradicts the proposed bound $2d$. The restricted families below have additional hypotheses. [Catalogue entry and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kusner-l1/README.md).
+
+[Research issue #1401](https://github.com/1337isnot1337/solved-conjectures/issues/1401), opened 11 December 2026. The original search below predates the general counterexamples.
 
 ## Target and status
 

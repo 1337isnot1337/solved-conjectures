@@ -1,5 +1,7 @@
 # Residues and geometric floors below the plastic constant
 
+**Source update, 29 December 2026.** [Adam Henriksson’s 20 December draft](https://zenodo.org/records/25435786/files/Erdos-349.pdf#page=9) credits this project’s earlier finite-modulus argument. [His Theorem 8](https://zenodo.org/records/25435786/files/Erdos-349.pdf#page=12) treats $`1\lt\alpha\lt\sqrt 2`$ when $`\alpha^2`$ is algebraic and non-Pisot. The hypotheses overlap with the range here. The almost-everywhere conclusion of [Kiwi R228](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/catalogue-review-20261228.md#kiwi-sources) fixes one parameter at a time. [Catalogue entry and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-349-geometric-completeness/README.md).
+
 This is a partial result for [Erdős–Graham 349](https://www.erdosproblems.com/349), tracked in [#1134](https://github.com/1337isnot1337/solved-conjectures/issues/1134). The [original question, printed p. 57](https://mathweb.ucsd.edu/~ronspubs/80_11_number_theory.pdf#page=53), asks which pairs give a complete sequence. Write
 
 ```math

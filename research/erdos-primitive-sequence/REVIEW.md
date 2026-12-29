@@ -1,5 +1,7 @@
 # Source, scope and checks for primitive density peaks
 
+**Source update, 29 December 2026.** [CGandGameEngineLearner](https://github.com/CGandGameEngineLearner/goldbach-proofs/issues/7834) proposed a finite-prefix criterion. [Adam Henriksson’s 8 December draft](https://zenodo.org/records/24973807/files/Erdos-892-primitive-scales.pdf#page=1) already gives an equivalent test and passes from fractional weights to a single primitive set. This project’s series threshold and interval estimates are separate results. [Catalogue entry and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-primitive-sequence/README.md).
+
 ## The exact target
 
 Erdős, [*A survey of problems in combinatorial number theory*, 1980, p. 101](https://users.renyi.hu/~p_erdos/1980-03.pdf#page=13), asks two questions in succession. First comes domination of an arbitrary increasing sequence $`b_i`$ by a primitive sequence up to a constant factor. Next comes positive density at all the powers $`2^{n_i}`$ for given increasing exponents. The [database entry and forum](https://www.erdosproblems.com/forum/thread/892) also discuss an additional gcd hypothesis. Here the exponents are positive integers and the density constant is independent of the index. A requested cutoff below 2 would be impossible for an infinite primitive set of positive integers.

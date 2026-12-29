@@ -1,5 +1,7 @@
 # Erdős–Herzog–Piranian disk-covering conjecture
 
+**Source update, 29 December 2026.** [Sepehr Karimi’s Lean proof](https://github.com/lefttosolve2/open-math-agents/pull/298833) of the general total-radius bound was public on 15 December 2026. [Zhu Jiaqi’s registration](https://data.palomar-registry.org/entries/PALOMAR-2026-12-19-000277-v1.json) also bounds the number of disks by the degree. The estimates below treat special families. [Catalogue entry and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-509-disk-covering/README.md).
+
 [Erdős Problem #509](https://www.erdosproblems.com/509) asks whether the closed unit lemniscate of every monic polynomial has a finite disk cover whose radii sum to at most 2. For collinear zeros, the minimum sum is exactly **half the length of the real sublevel set**, after rotating the line to the real axis. The sharp worst-case sum in degree $n$ for this class is $2^{1-1/n}$. The result covers disconnected lemniscates in every degree. An explicit strip of nonzero width around this class also satisfies the original bound.
 
 The [sharp inverse power-map inequality](POWER-MAPS.md) gives the conjectured bound for arbitrary root multisets with rotational symmetry of order at least three. It also gives the exact degree-dependent worst case for compositions of monic quadratics. [Proof audit and sources](POWER-AUDIT.md) · [Finite checks](check_power_maps.py)

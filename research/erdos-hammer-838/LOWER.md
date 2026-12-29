@@ -1,5 +1,7 @@
 # Counting chains improves the lower bound in the Erdős–Hammer problem
 
+**Source update, 29 December 2026.** [Savova](https://github.com/NikolSavova/erdos-838-convex-subsets) had already given the upper coefficient one half. This file concerns the lower bound. A [26 December research draft](https://github.com/1337isnot1337/solved-conjectures/blob/3aefdf4a449bcfc4e3413ad013384acaa1ed2841/research/erdos-guy-polygon-density/README.md) relates the minimum limiting density at fixed subset size to the total-count constant of Howe, Huffman, Kohlmeyer and Kruer. [Catalogue entry and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hammer-838/README.md).
+
 Let $`F(P)`$ be the number of nonempty subsets in convex position of a
 finite planar set $`P`$ in general position. Assume distinct abscissas,
 as one may after rotation. Write $`C(P)`$ and $`U(P)`$ for the numbers of

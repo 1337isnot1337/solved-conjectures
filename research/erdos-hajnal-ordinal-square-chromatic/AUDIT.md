@@ -1,5 +1,7 @@
 # Statement and evidence audit
 
+**Source update, 29 December 2026.** The order-type transfer and the independence statement already appear with a Lean proof in [mnn31’s repository](https://github.com/mnn31/erdos-lean/commit/e7de340be9c1828da18538feb254ee9dfcf3af42) and [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures/pull/7250). The proof below was recorded later. [Catalogue entry and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-ordinal-square-chromatic/README.md).
+
 ## Exact question
 
 The primary question is the first question in the paragraph beginning

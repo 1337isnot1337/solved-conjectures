@@ -1,8 +1,10 @@
 # Unit circles through three points
 
+**Source update, 29 December 2026.** [Epoch AI’s 10 December Lean result](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/priority-20261228.md#unit-circles) gives $`U(P)=o(n^2)`$ for arbitrary point sets. The estimates below give explicit power savings under curve hypotheses. See also [ThVerg’s proof](https://github.com/ThVerg/erdos-101-102-104-588-655-lean/blob/124784027553f41569eba2469c57f79dae1ee258/Proofs/Erdos104.lean#L6272). [Catalogue entry and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-104-unit-circles/README.md).
+
 [Erdős problem 104](https://www.erdosproblems.com/104) · [issue 1355](https://github.com/1337isnot1337/solved-conjectures/issues/1355) · [source and comparison](SOURCES.md)
 
-Let $`U(P)`$ count the **distinct** unit circles that contain at least three members of a finite planar point set $`P`$. Erdős asked whether $`U(P)=o(n^2)`$ uniformly over all $`n`$-point sets. There is no restriction on collinear or concyclic points. The question remains open in this work.
+Let $`U(P)`$ count the **distinct** unit circles that contain at least three members of a finite planar point set $`P`$. Erdős asked whether $`U(P)=o(n^2)`$ uniformly over all $`n`$-point sets. There is no restriction on collinear or concyclic points. This draft addresses restricted configurations.
 
 ## A power saving for algebraic supports
 

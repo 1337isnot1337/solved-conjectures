@@ -1,5 +1,7 @@
 # Erdős 1045 and the odd regular polygon
 
+**Source update, 29 December 2026.** [Brian Yu’s preprint](https://hexagonmath.org/pdf/2612.09875v2#page=1) of 28 December reports a classification at every order, including the odd regular polygon problem considered here. This is an external proof claim. The project has not independently checked it. [Catalogue entry and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-1045-even/README.md).
+
 **Partial result, 12 December 2026.** [Issue 1363](https://github.com/1337isnot1337/solved-conjectures/issues/1363)
 tracks [Cambie, Decadt, Dong, Hu and Tang, Conjecture 4(i)](https://arxiv.org/pdf/2603.07088).
 For every odd $`n\ge3`$, is the regular polygon the unique maximizer up to

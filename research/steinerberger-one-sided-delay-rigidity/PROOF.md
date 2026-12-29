@@ -1,5 +1,7 @@
 # Steinerberger’s one-sided delay rigidity conjecture
 
+**Source update, 29 December 2026.** [Garzón and Madrid, Theorem 1.6(2)](https://arxiv.org/abs/2610.24953) gave the needed non-sinusoidal periodic function on 18 October 2026. Their frequency function and Steinerberger’s own reduction already yield a counterexample. This project also classifies the possible least periods. [Catalogue entry and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/steinerberger-one-sided-delay-rigidity/README.md).
+
 The conjecture in [Stefan Steinerberger, *A rigidity phenomenon for the Hardy–Littlewood maximal function*, §3.1, p. 275](https://www.impan.pl/shop/en/publication/transaction/download/product/91307#page=13), repeated in [*Some Open Problems*, §37](https://faculty.washington.edu/steinerb/openproblems.pdf#page=38), is false. It asks whether a real C¹ function satisfying
 
 ```math

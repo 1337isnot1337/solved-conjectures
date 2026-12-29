@@ -1,5 +1,7 @@
 # Ma–Tang’s random subset-sum threshold conjecture
 
+**Source update, 29 December 2026.** [Akihiro Koide’s paper](https://doi.org/10.6084/m9.figshare.34528845.v1) of 15 October 2026 determines the threshold to constant accuracy at each order, answering Ma and Tang’s Problem 4.1. This folder contains part of the project’s formal development. [Catalogue entry and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ma-tang-random-subset-sums/README.md).
+
 **Incomplete formalization.** Checked deterministic and finite counting components only. This is a work-in-progress checkpoint on research; no full result is registered or counted.
 
 The existing [main result](https://github.com/1337isnot1337/solved-conjectures/tree/main/results/ma-tang-random-subset-sums), [recorded proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ma-tang-random-subset-sums/PROOF.md), and [discovery issue #490](https://github.com/1337isnot1337/solved-conjectures/issues/490) resolve Ma and Tang's Problem 4.1 of [arXiv:2602.05768v2](https://arxiv.org/html/2602.05768v2#S4). This formalization follows equations (4)–(5) of that proof, credits Jie Ma and Quanyu Tang as proposers and the written proof's existing authors, and claims no new conjecture resolution or exclusive priority.
