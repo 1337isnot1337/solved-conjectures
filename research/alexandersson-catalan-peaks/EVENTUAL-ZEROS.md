@@ -1,5 +1,7 @@
 # Eventual real-rootedness and interlacing for Alexandersson's Catalan-word peak polynomials
 
+**Source update, 29 December 2026.** ProgramComputer’s [26 November deposit](https://doi.org/10.5281/zenodo.24552076) and [Lean theorem](https://github.com/ProgramComputer/open-math-research/blob/312293aa850010e9d9509d6850a482b9c7b7966f/topics/catalan-word-peaks/lean/CatalanStrictPeaksAllInterlacing.lean#L30-L42) cover every length. This draft concerns eventual interlacing and the asymptotic zero distribution.
+
 Let $`C_n(t)=\sum_wt^{\mathrm{pk}(w)}`$ over Catalan words of length $`n`$, with a peak meaning $`w_{i-1}<w_i>w_{i+1}`$. [Alexandersson's 2026 conjecture](https://www.symmetricfunctions.com/realRootedOpenProblems.htm#conjCatalanWordPeaks) asks for real-rootedness and consecutive interlacing. This note proves that every sufficiently large row has simple negative zeros and that consecutive rows strictly interlace for all sufficiently large sizes. It also gives the limiting zero distribution after the change of variable $`u=1/(1-t)`$, with fixed-root asymptotics at both ends. The finitely many remaining rows are not certified here: the proofs do not supply an effective cutoff.
 
 Precisely, let $`d_n=\lfloor(n-1)/2\rfloor=\deg C_n`$, and let $`\mu_n`$ put mass $`1/d_n`$ at each transformed zero $`u=1/(1-t)`$, counting multiplicities. Then weakly on $`\mathbb C`$,

@@ -1,6 +1,8 @@
 # Erdős–Szemerédi LCM-window conjecture
 
-**Status: open.** The full window conjecture is equivalent to Ruzsa's near-square divisor conjecture, even if the latter is restricted to square integers. This is a reduction, not a resolution of either problem.
+**December results.** The reduction below relates the full window conjecture to Ruzsa’s near-square divisor problem, even restricted to squares. [Peilin Liu with OpenAI Codex](https://github.com/peilinliu66-dev/jsp-000737-lean/blob/b737e3820186c7736f4c946ef852803f8b8f3557/JSP724.lean#L105-L107) gives a Lean proof of a uniform version of #873. Each positive $`\epsilon`$ admits a single window length for all the sequences and all positive thresholds in the question. See also [kahlio’s submission](https://conjectures.io/results/2113e213-16bd-484c-a35f-96dac78ef414).
+
+For #886, [Max Guillabert’s Lean proof](https://github.com/max-otc/crx-erdos-886/blob/31d5dd97c997752523aa71c154dc4436db5a9fa8/Solution.lean) and [Liu’s Lean proof](https://github.com/peilinliu66-dev/jsp-000737-lean/blob/b737e3820186c7736f4c946ef852803f8b8f3557/JSP737.lean#L37-L47) give the eventual uniform bound for each positive exponent gap. [Artyom Radomskii, Theorem 1.2 and Corollary 1.3](https://arxiv.org/pdf/2612.26799#page=4) treats a variable starting point and specializes it to $`\sqrt n`$. This source comparison did not rebuild the formalizations.
 
 ## Statements and sources
 
