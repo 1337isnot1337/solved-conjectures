@@ -12,6 +12,8 @@ For length four, [@tunaovul’s certificate](https://github.com/tunaovul/erdos11
 
 For comparison, Sonny’s [first archive](https://doi.org/10.5281/zenodo.24632701) and [packing argument](https://doi.org/10.5281/zenodo.25430834) report lower bounds of $`1230461/9531180832`$ and more than $`1/933`$, respectively, counting increasing progressions and dividing by $`n^2`$.
 
+**Colorings with few runs.** [Yi Yu, Theorem 1](https://zenodo.org/records/24704370/files/ext_erdosproblems_1186_erdos_1186_sc_ext1.pdf#page=1) restricts the minimization to colorings with at most $`B`$ maximal monochromatic intervals. For $`k\ge2`$ and $`1\le B\le2k-2`$ the limiting density in this class is $`1/(2(k-1)B)`$. The unrestricted minimum may choose colorings whose number of runs grows with $`n`$.
+
 The profile theorem below gives existence of the limit for each fixed length. The circle coloring gives an upper bound as the length grows. Neither step requires a proposed value at a specific length.
 
 ## 1. Fixed length
