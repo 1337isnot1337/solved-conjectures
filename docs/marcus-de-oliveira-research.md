@@ -12,6 +12,8 @@ The target is the unrestricted named conjecture, not a fixed matrix size.
 
 **Update, 29 December 2026.** [Huajun Huang’s 18 December preprint](https://arxiv.org/abs/2612.30246v1) treats normal matrices of every order when the spectrum of one summand lies on a circle or a line. The second spectrum can be arbitrary. The question in this log allows two unrestricted spectra.
 
+[Zheng’s manuscript posted on 24 October](https://doi.org/10.13140/RG.2.2.36790.25923) claims the Marcus–de Oliveira conjecture for arbitrary normal matrices of order four. This is a fixed-order proof claim. The spectral-derivative argument concerns a necessary condition in general order.
+
 [wylie-qian’s four-dimensional project](https://github.com/wylie-qian/marcus-de-oliveira-4d/blob/ee24f040189a568bdace4b5bacfee8ff7cd69526/README.md#L1-L16) reports a local Lean check of the complex order-four case. The [parent log](https://github.com/wylie-qian/marcus-de-oliveira-4d/blob/ee24f040189a568bdace4b5bacfee8ff7cd69526/verification/registered-principal-methods/FourDimensional.log) records the target and axioms. The [upstream proposal](https://github.com/lefttosolve2/open-math-agents/pull/186783) covers a reduction. Neither record establishes the unrestricted conjecture.
 
 ## Status and scope audit

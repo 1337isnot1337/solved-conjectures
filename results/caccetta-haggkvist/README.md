@@ -8,6 +8,8 @@ Every r-outregular oriented graph on 3r vertices with indegree at least r−1 co
 
 **General degree bound.** [Anders Houlberg’s 23 December preprint](https://zenodo.org/records/25554266/files/caccetta_haggkvist_96a_palomar_v1.pdf#page=1) reports a Lean proof that minimum outdegree at least $`16933n/50000`$ forces a directed triangle. The threshold is still above $`n/3`$, where the structural assumptions here matter.
 
+**Other cycle lengths.** For arbitrary simple digraphs on $`n`$ vertices, Drew Garman reports a cycle of length at most [four at minimum out-degree at least $`1047n/4000`$](https://airr.science/papers/ARR-2026-6EQTKGS1ME8XZSNP/ARR-2026-6EQTKGS1ME8XZSNP-v1.pdf#page=1) and at most [five at minimum out-degree at least $`22107n/100000`$](https://airr.science/papers/ARR-2026-1YQD3P9EQS87DSXH/ARR-2026-1YQD3P9EQS87DSXH-v1.pdf#page=1). [Lluis Eriksson](https://airr.science/papers/ARR-2026-62777BHZEP86BVY9/ARR-2026-62777BHZEP86BVY9-v1.pdf#page=1) obtains $`M^*(g)/g\to4/\pi^2`$ for the Schur-harmonic relaxation. These estimates do not give the unrestricted directed triangle conclusion at $`n/3`$.
+
 [Proof and direct audit](PROOF.md) · [Research record](https://github.com/1337isnot1337/solved-conjectures/issues/302)
 
 [Deficient cycle cores and local attachments](CYCLE-CORES.md). The cycle-core supplement permits induced directed cycle components with bounded attachments and gives a separate local induced-cycle criterion.

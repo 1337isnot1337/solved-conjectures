@@ -16,6 +16,8 @@ T\ \ge\ \alpha\left[1-(1-3/\alpha)^{1/3}\right].
 ```
 If $`M/\sqrt v\to3`$, then $`\mu_v`$ converges to three times length on $`[0,1]`$. Consequently $`b/v\to3`$, the total incidence count divided by $`v^{3/2}`$ tends to $`3/2`$, and the point degrees divided by $`\sqrt v`$ converge in empirical mean square to $`3/2`$. These are necessary conditions on a putative construction.
 
+**Subsequent work.** [Bennet Luis Koch, 12 December 2026, Theorem 1](https://zenodo.org/records/25134586/files/Erdos_734.pdf#page=1) cites this limiting argument and gives an explicit correction of order $`v^{1/4}`$ to the lower bound $`3\sqrt v-o(\sqrt v)`$. See also [references 5 and 6](https://zenodo.org/records/25134586/files/Erdos_734.pdf#page=6) on the profile and restriction arguments.
+
 ## Large blocks and total incidences
 
 Choose $`C`$ with $`M\le C\sqrt v`$. The at most $`\lceil\sqrt v\rceil`$ small sizes supply $`O_C(v)`$ blocks. Each block larger than $`\lceil\sqrt v\rceil`$ accounts for at least $`v`$ ordered pairs, out of $`v(v-1)`$. Thus $`b=O_C(v)`$. For the total incidence count $`I=\sum_B |B|`$, pair counting and Cauchy–Schwarz give
