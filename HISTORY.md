@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Scope of unranked Lean proofs
+
+The [formalization guide](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/formalization.md) now counts both sides of the delay-period classification, fixed-index oscillation for the Xi coefficients and the lower general position product gap. It also records partial proofs for convex subsets, ordinal graphs and disjoint-type guessing. All six entries keep their earlier-work credits and remain unranked.
+
 ## 29 December 2026 — Six mission proofs by Jayden
 
 [Jayden](https://github.com/Jaaaayden) used Claude Opus 5.6 to prove [six statements](https://github.com/1337isnot1337/solved-conjectures/pull/3800). They settle the ranked claims about the largest visit class, ties among the longest head runs and three-colour clique covers. Two further proofs give an eventual polylogarithmic bound for distinct favourite sites and uniform bounds for edge deletion. The cubic order of the favourite-site count remains open in Lean.

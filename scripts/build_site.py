@@ -402,6 +402,7 @@ LEAN_STATUS_HOMES = {
     "none": (LEAN_STATUS_WRITTEN,),
 }
 STATUS_LABEL_SLUGS = {
+    "Erdős–Hammer convex-subset problem": "erdos-hammer-838",
     "Wood on the width of tree-partitions for given pathwidth": "tree-partitions-pathwidth",
     "Fremlin’s question on the range of a positive operator": "positive-operator-range-not-order-closed",
     "Fremlin’s question on Rothberger’s property and the Sorgenfrey line": "rothberger-property-sorgenfrey",

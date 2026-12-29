@@ -10,7 +10,7 @@ The order-type transfer preserves chromatic number at any regular uncountable ca
 
 A later theorem characterizes every possible vertex order for the two chromatic numbers at successive cardinals, conditional on the corresponding graph of that cardinality existing. The general classification retains that existence hypothesis. The review distinguishes the classical ordinal decomposition from the new mixed-order construction. [Classification](MIXED-ORDER-SPECTRUM.md) · [Independent review](MIXED-ORDER-REVIEW.md)
 
-**Lean status:** none in the shared package.
+**Lean status:** partial. Jaaaayden’s [regular-cardinal transfer](https://github.com/1337isnot1337/solved-conjectures/blob/660f80b8aa75a573f1bc283cbe1c57db55e24dbc/integrations/mission-proofs/pure_powers.lean) gives the ordinal-square reduction. The consistency results for $`\aleph_2`$ are external inputs. Prove2Me verified @vincentmele’s port of the [mixed-power classification](https://github.com/1337isnot1337/solved-conjectures/blob/660f80b8aa75a573f1bc283cbe1c57db55e24dbc/integrations/mission-proofs/GOALS-20261226.md#L503) for the smaller chromatic number.
 
 [Proof](PROOF.md) · [Source audit](AUDIT.md) · [Review and extension](REVIEW.md) · [Erdős’s original problem](https://www.renyi.hu/~p_erdos/1969-13.pdf#page=3) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/971)
 

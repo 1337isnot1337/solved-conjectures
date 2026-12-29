@@ -1,5 +1,7 @@
 # Full formalization campaign
 
+On 29 December we compared the archived proofs with six unranked claims. They cover [the delay periods](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/steinerberger-one-sided-delay-rigidity/README.md), [Xi differences](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/wang-yang/README.md) and [the product gap](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/welton-khudairi-tuite-lower-gp-product/README.md) in full. The [convex-subset estimates](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hammer-838/README.md), [ordinal transfer](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-ordinal-square-chromatic/README.md) and [guessing theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/lambie-hanson-uhrik-disjoint-type-guessing/README.md) cover parts of the corresponding entries.
+
 [Jayden’s six mission proofs](https://github.com/1337isnot1337/solved-conjectures/pull/3800) cover the visit-class limit, the fair-coin tie test and three-colour covers, with partial results on favourite sites and edge deletion.
 
 Lean covers the [random series and part of the lemniscate bound](verification.md#random-series-and-weighted-lemniscates).
