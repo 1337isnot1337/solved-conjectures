@@ -38,7 +38,7 @@ For Problem 45 we show only that the maximum exists and is at least $`n`$, and t
 
 ## Files
 
-- [PROOF.md](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/projective-banach-mazur-distance/PROOF.md): the complete proof.
-- [SOURCES.md](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/projective-banach-mazur-distance/SOURCES.md): the sources and the search for earlier work.
+- [PROOF.md](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/projective-banach-mazur-distance/PROOF.md): the complete proof.
+- [SOURCES.md](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/projective-banach-mazur-distance/SOURCES.md): the sources and the search for earlier work.
 
 There is no Lean formalization.

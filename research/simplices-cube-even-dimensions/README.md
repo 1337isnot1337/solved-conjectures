@@ -47,8 +47,8 @@ A recent survey of Lassak and Szarek on the Banach–Mazur distance asks whether
 
 ## Files
 
-- [PROOF.md](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simplices-cube-even-dimensions/PROOF.md): the complete proof.
-- [SOURCES.md](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simplices-cube-even-dimensions/SOURCES.md): the sources and the search for earlier work.
-- [check.py](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simplices-cube-even-dimensions/check.py): checks the seven points for odd $`N`$ from 9 to 201 and builds and checks the full simplices in small dimensions, in exact rational arithmetic. The proof does not depend on it.
+- [PROOF.md](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/simplices-cube-even-dimensions/PROOF.md): the complete proof.
+- [SOURCES.md](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/simplices-cube-even-dimensions/SOURCES.md): the sources and the search for earlier work.
+- [check.py](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/simplices-cube-even-dimensions/check.py): checks the seven points for odd $`N`$ from 9 to 201 and builds and checks the full simplices in small dimensions, in exact rational arithmetic. The proof does not depend on it.
 
 There is no Lean formalization.

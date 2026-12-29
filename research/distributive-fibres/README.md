@@ -23,9 +23,8 @@ This works if $`N`$ is much larger than $`4^d`$, where $`d`$ is the largest size
 
 ## Proof and checks
 
-- [Full proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/distributive-fibres/PROOF.md).
-- [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/distributive-fibres/REVIEW.md).
+- [Full proof](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/distributive-fibres/PROOF.md).
 
 **Scope.** The exponents are not best possible. It stays open whether $`f(D)\ge c\sqrt{|D|}`$ always holds. Conjectures 2 and 3 of the same paper, on monotonicity and on Boolean lattices as the extreme case, are also still open.
 
-**Lean status.** Not formalized. The proof uses no computation. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3558).
+**Lean status.** Not formalized. The proof uses no computation. See the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3558) for review status.

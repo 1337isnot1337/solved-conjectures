@@ -43,9 +43,9 @@ So the maximum $`\kappa_n`$ of $`d^{\mathrm{ctr}}`$ lies strictly between $`n`$ 
 
 ## Files
 
-- [PROOF.md](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/symmetric-bodies-capability/PROOF.md): the complete proof.
-- [SOURCES.md](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/symmetric-bodies-capability/SOURCES.md): the sources and the search for earlier work.
-- [REVIEW.md](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/symmetric-bodies-capability/REVIEW.md): the review record.
-- [check.py](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/symmetric-bodies-capability/check.py): exact checks of three linear algebra steps. The proof does not depend on it.
+- [PROOF.md](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/symmetric-bodies-capability/PROOF.md): the complete proof.
+- [SOURCES.md](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/symmetric-bodies-capability/SOURCES.md): the sources and the search for earlier work.
+- [REVIEW.md](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/symmetric-bodies-capability/REVIEW.md): the review record.
+- [check.py](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/symmetric-bodies-capability/check.py): exact checks of three linear algebra steps. The proof does not depend on it.
 
 There is no Lean formalization.

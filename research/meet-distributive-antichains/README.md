@@ -23,9 +23,8 @@ For $`r=2`$ this is a lattice with 16 elements and an antichain of 5.
 
 ## Proof and checks
 
-- [Full proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/meet-distributive-antichains/PROOF.md).
-- [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/meet-distributive-antichains/REVIEW.md).
+- [Full proof](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/meet-distributive-antichains/PROOF.md).
 
 **Scope.** The same lattices turned upside down refute the statement for join-distributive lattices, that is, for antimatroids. We do not know the largest fraction that an antichain can have in large meet-distributive lattices. The lattices themselves are of a kind that Albano and Chornomaz studied in 2015 for a different reason. New is the remark about their antichains.
 
-**Lean status.** Not formalized. The proof uses no computation. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3535).
+**Lean status.** Not formalized. The proof uses no computation. See the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3535) for review status.

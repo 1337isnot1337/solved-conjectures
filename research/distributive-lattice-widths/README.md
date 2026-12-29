@@ -27,9 +27,8 @@ The lattices of all subsets show that the order of magnitude is best possible. I
 
 ## Proof and checks
 
-- [Full proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/distributive-lattice-widths/PROOF.md).
-- [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/distributive-lattice-widths/REVIEW.md).
+- [Full proof](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/distributive-lattice-widths/PROOF.md).
 
 **Scope.** The conjecture is about the order of magnitude, and this is settled. The best constant is not known. It lies between $`\sqrt{2/\pi}\approx0.80`$ and $`1.55`$ for large lattices. The same paper also conjectures that $`w(L)/|L|`$ tends to 0 for all meet-distributive lattices. That is [false](https://github.com/1337isnot1337/solved-conjectures/issues/3535).
 
-**Lean status.** Not formalized. The proof uses no computation. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3534).
+**Lean status.** Not formalized. The proof uses no computation. See the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3534) for review status.
