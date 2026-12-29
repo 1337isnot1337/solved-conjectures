@@ -6165,6 +6165,10 @@ The Lean module [`ErdosContinuumLemniscateArea.lean`](../lean/Conjectures/ErdosC
 
 The [Lean check](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52618138636/job/162825841176) for [#3878](https://github.com/1337isnot1337/solved-conjectures/pull/3878) covered 35 modules and 11 declarations in `ProofAudit.lean`.
 
+## Bugeaud’s irrationality exponent problem for lacunary binary sums
+
+The Lean module [`BugeaudLacunaryIrrationality.lean`](../lean/Conjectures/BugeaudLacunaryIrrationality.lean) proves without assumptions that both expressions in the formula are lower bounds for the irrationality exponent, that the sum is irrational, the lower bound in the ratio test and the irrationality part of the recurrence theorem. The upper bounds, which use the Subspace Theorem, the bounded-shift theorem and the algebraicity results are not formalized. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/bugeaud-lacunary-irrationality/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

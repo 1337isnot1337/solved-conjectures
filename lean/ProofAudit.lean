@@ -20656,7 +20656,24 @@ run_cmd do
     `GorensteinFourSI.example_isSISequence_iff,
     `GorensteinFourSI.exists_gorenstein_example,
     `GorensteinFourSI.gorenstein_example_iff,
-    `GorensteinFourSI.example_forty_six]
+    `GorensteinFourSI.example_forty_six,
+    `BugeaudLacunaryIrrationality.main_lower_bound,
+    `BugeaudLacunaryIrrationality.main_lower_bound_scales,
+    `BugeaudLacunaryIrrationality.fixed_window_reverse,
+    `BugeaudLacunaryIrrationality.le_irrationalityExponent_of_frequently_beats,
+    `BugeaudLacunaryIrrationality.approx_of_choice_eight,
+    `BugeaudLacunaryIrrationality.binarySum_irrational,
+    `BugeaudLacunaryIrrationality.two_le_irrationalityExponent,
+    `BugeaudLacunaryIrrationality.max_two_limsup_le_irrationalityExponent,
+    `BugeaudLacunaryIrrationality.isLacunary_iff_liminf,
+    `BugeaudLacunaryIrrationality.irrationalityExponent_add_rat,
+    `BugeaudLacunaryIrrationality.theoremC_lower,
+    `BugeaudLacunaryIrrationality.theoremD_irrational,
+    `BugeaudLacunaryIrrationality.hankel_order_le,
+    `BugeaudLacunaryIrrationality.reflectList_gap,
+    `BugeaudLacunaryIrrationality.leading_partial_sum_ge,
+    `BugeaudLacunaryIrrationality.ht_add_le,
+    `BugeaudLacunaryIrrationality.normalizedScore_mem]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
