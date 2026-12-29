@@ -27,7 +27,11 @@ Suppose the three positions starting at $`x\lt y`$ match. Every prime dividing $
 
 the radical is at most $`y-x\lt y`$. The square exceeds the radical to the power $`3/2`$. By abc with $`\epsilon=1/2`$ only finitely many such triples exist. This bounds $`y`$, hence there are only finitely many pairs of starts. For each pair choose a prime $`p\gt y-x`$ and an offset $`0\le i\lt p`$ for which $`p\mid y+i`$. Then $`p\nmid x+i`$. A common length of at least three extending past all these offsets rules out every pair.
 
-For the stronger question, [justin, Theorem 1 and Corollary 2](https://hexagonmath.org/pdf/2612.05329v1#page=1) report an explicit height cutoff using the fixed-parameter comparison in Section 5. We have not verified that input. A cutoff by itself leaves the triples below it to check.
+## Five, four and three terms
+
+[Mingze Gao’s Lean theorem](https://github.com/JonahGao786/erdos-woods-lean/blob/52ae783c03156ce69982fb866ed52228b8ebf476/ErdosWoods/ErdosWoods.lean#L27-L29) gives injectivity for **five** consecutive terms. For **four**, [justin, version 2, Theorem 1](https://hexagonmath.org/pdf/2612.04228v2#page=1) reports a stronger one-sided statement. For $`1\le x\lt y`$, at some offset from zero through three a prime dividing $`y+i`$ fails to divide $`x+i`$.
+
+For **three**, [Gao’s range results](https://github.com/JonahGao786/erdos-woods-lean/blob/52ae783c03156ce69982fb866ed52228b8ebf476/Sol850/RESULTS.md) exclude a match if $`x\le 100\,000`$ or $`y\le 10^{15}`$, with $`x\lt y`$. Separately, [justin, Corollary 2](https://hexagonmath.org/pdf/2612.05329v1#page=1) reports that a match requires $`\log(y+1)\lt 2^{31\,403\,743}`$, using the fixed-parameter comparison in Section 5. Here $`y+1`$ is the middle of the larger triple. These ranges leave a gap. We read the statements without rebuilding the Lean project or checking the two preprints in full.
 
 ## Literature checked in November 2026
 
