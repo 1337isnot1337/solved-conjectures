@@ -19,6 +19,17 @@
 | [Planar fan blowups](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/planar-fan-blowups/FORMALIZATION.md) | The lower bound for the order of fan blowups of planar graphs. | [#3799](https://github.com/1337isnot1337/solved-conjectures/pull/3799) | [Run 52418902244](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52418902244/job/162149687360) |
 | [Constant-weight strong WOM codes](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/constant-weight-strong-wom/FORMALIZATION.md) | The construction, capacity, polynomial running time and application to cooling codes. | [#3801](https://github.com/1337isnot1337/solved-conjectures/pull/3801) | [Run 52419460528](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52419460528/job/162151602379) |
 
+## PS ears, expanded trees and two Hilbert space questions
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed these Lean proofs with Claude Opus 5.6. The scope notes distinguish the original written proofs from the formalizations.
+
+| Result and proof scope | What Lean proves | Contribution | Lean check |
+| --- | --- | --- | --- |
+| [PS ear decompositions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ps-ear-purity/FORMALIZATION.md) | The conjecture fails in every dimension from five on. With exactly two added balls, a counterexample needs at least ten vertices and dimension at least five. One example attains both bounds. | [#3803](https://github.com/1337isnot1337/solved-conjectures/pull/3803) | [Run 52430094468](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52430094468/job/162187290217) |
+| [Expanded trees with shared neighbors](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hou-wang-shared-neighbors/FORMALIZATION.md) | The exact Turán number and all extremizers for sufficiently large orders. When the pair counts tie, Family 1 wins. | [#3804](https://github.com/1337isnot1337/solved-conjectures/pull/3804) | [Run 52431655207](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52431655207/job/162192555082) |
+| [Disjoint convex tilings](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/disjoint-convex-tilings/FORMALIZATION.md) | The regularity theorem rules out disjoint tilings in weakly compactly generated Banach spaces, including Hilbert spaces. | [#3805](https://github.com/1337isnot1337/solved-conjectures/pull/3805) | [Run 52432621531](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52432621531/job/162195888571) |
+| [Packing and covering constants](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hilbert-renorming-packing-constant/FORMALIZATION.md) | Partial. Lean proves the product theorem. The norm using 400 coordinates and the answer to Problem 7.4 assume Levenshtein’s packing bound. | [#3806](https://github.com/1337isnot1337/solved-conjectures/pull/3806) | [Run 52433590502](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52433590502/job/162199153510) |
+
 ## Random series and weighted lemniscates
 
 The [focused check](../integrations/mission-proofs/README.md#random-series-and-weighted-lemniscates) compares both random-series declarations with the original goals, checks the axioms and replays the kernel. Independent Codex reviews compared the [series theorem](../results/erdos-random-series-convergence/README.md#lean-verification) with the quantifiers in the paper and the [lemniscate estimates](../results/erdos-lemniscate-integral-maximum/README.md#lean-verification) with the original connected sublevel set and area measure. The estimates settle only part of the latter claim.
@@ -429,6 +440,8 @@ The [main proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/r
 
 For [Bukh’s second-term question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-graph-multiplicity/DEFICIT.md), the [independent reading](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-graph-multiplicity/DEFICIT-REVIEW.md) covers the counting argument, integer interlacers, the trace bound and the construction in degree two. The [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-graph-multiplicity/DEFICIT-SOURCES.md) explains why the older bound on a single eigenspace does not suffice.
 
+The Lean module [`BukhGraphMultiplicity.lean`](../lean/Conjectures/BukhGraphMultiplicity.lean) proves the limiting multiplicity, the statement on integer matrices, the error estimate and the results on the second term. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/bukh-graph-multiplicity/FORMALIZATION.md).
+
 ## Quadratic growth for matrices with prescribed entries
 
 The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-primitive-relations/PROOF.md) constructs the required matrices over every field. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-primitive-relations/REVIEW.md) checks the root counts, diagonal and rank, both axes of the eight-by-eight table, and the first case of the induction. See the [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-primitive-relations/PRIOR-ART.md) for the earlier exponents and special cases. No computation is needed.
@@ -824,6 +837,8 @@ The [transfer proof](https://github.com/1337isnot1337/solved-conjectures/blob/ma
 ## Klee–Nugent’s conjecture on PS ear decompositions
 
 Run `python3 -I -B -O results/ps-ear-purity/check_ps_five.py` and `python3 -I -B -O results/ps-ear-purity/check_ps_thresholds.py` from the repository root. The [direct check](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ps-ear-purity/check_ps_five.py) reconstructs the faces and excludes all 95,284 triples of sextics in four variables. The [threshold verifier](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ps-ear-purity/check_ps_thresholds.py) matches 225 profiles with the divisor sets of [explicit triples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ps-ear-purity/ps-two-ball-witnesses.txt). The [general disproof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ps-ear-purity/PROOF.md) and the [lower bound on the number of balls](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ps-ear-purity/SPHERE.md) use no computation.
+
+The Lean module [`PsEarPurity.lean`](../lean/Conjectures/PsEarPurity.lean) disproves the conjecture in every dimension from five on and proves the positive cases. With exactly two added balls, a counterexample needs dimension at least five and at least ten vertices. One example attains both bounds. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/ps-ear-purity/FORMALIZATION.md).
 
 ## Hà–Stokes–Zanello’s shifted-sum conjecture
 
@@ -5934,14 +5949,6 @@ The Lean module [`AbelianMinimumCovers.lean`](../lean/Conjectures/AbelianMinimum
 ## Yu’s question on generic initial ideals of submaximal minors
 
 The Lean module [`SubmaximalMinorsGin.lean`](../lean/Conjectures/SubmaximalMinorsGin.lean) proves the answer to Question 2, the explicit generic initial ideal and the strong Lefschetz property for submaximal minors. The list for all other sizes assumes Yu’s published results. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/submaximal-minors-gin/FORMALIZATION.md).
-
-## Klee–Nugent’s conjecture on PS ear decompositions
-
-The Lean module [`PsEarPurity.lean`](../lean/Conjectures/PsEarPurity.lean) disproves the conjecture in every dimension from five on and proves the positive results and the thresholds for two added balls. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/ps-ear-purity/FORMALIZATION.md).
-
-## Bukh’s conjecture on graph eigenvalue multiplicity
-
-The Lean module [`BukhGraphMultiplicity.lean`](../lean/Conjectures/BukhGraphMultiplicity.lean) proves the limiting multiplicity, the statement on integer matrices, the error estimate and the results on the second term. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/bukh-graph-multiplicity/FORMALIZATION.md).
 
 ## The separable derangement limit
 

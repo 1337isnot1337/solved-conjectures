@@ -771,7 +771,7 @@ theorem exists_correction [Finite n] {A : Matrix n n ℚ} (T : Finset Nat.Primes
       · obtain ⟨c, z, hcz⟩ := hT p hp
         let φ : ℚ_[p] × (n → ℚ_[p]) → Matrix n n ℚ_[p] := fun x =>
           A.map (Rat.castHom ℚ_[p]) - x.1 • vecMulVec x.2 x.2
-        have hφ : Continuous φ := Continuous.sub continuous_const 
+        have hφ : Continuous φ := Continuous.sub continuous_const
           (g := fun x : ℚ_[p] × (n → ℚ_[p]) => x.1 • vecMulVec x.2 x.2)
           (continuous_fst.smul (continuous_snd.matrix_vecMulVec continuous_snd))
         have hcast : ∀ (c : ℚ) (z : n → ℚ) (i j : n),

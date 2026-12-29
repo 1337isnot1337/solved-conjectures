@@ -30,4 +30,4 @@ In degree two, the deficit stays bounded when the conjugates sum to $`-2,-1`$ or
 
 [Earlier work](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-graph-multiplicity/PRIOR-ART.md) · [Independent readings and hand checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-graph-multiplicity/REVIEW.md)
 
-**Lean status:** full. The limit, the error estimate and the results on the second term are [formalized in Lean](FORMALIZATION.md) without assumptions.
+**Lean status:** full. [Farzan Ahmed Hossain](https://github.com/1337isnot1337/solved-conjectures/pull/3808) and Claude Opus 5.6 [formalized the limit, error estimate and second-term results](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-graph-multiplicity/FORMALIZATION.md).
