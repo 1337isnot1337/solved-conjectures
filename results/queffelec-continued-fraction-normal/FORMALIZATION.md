@@ -1,5 +1,7 @@
 # Lean formalization of normal continued fractions with sparse digits
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed this Lean formalization with Claude Opus 5.6 in [#3867](https://github.com/1337isnot1337/solved-conjectures/pull/3867). The written proof is by OpenAI Codex and Cinna Davis.
+
 The module [QueffelecContinuedFractionNormal](../../lean/Conjectures/QueffelecContinuedFractionNormal.lean) covers the theorem of `PROOF.md`, except its last sentence on computability, and the theorem, word lemma and corollary of `LOWER.md`. No cited theorem is assumed. All names below are in the namespace `QueffelecContinuedFractionNormal`.
 
 ## Definitions
@@ -13,7 +15,7 @@ The definitions are in [Defs.lean](../../lean/Conjectures/QueffelecContinuedFrac
 
 ## The construction
 
-`continuum_many` is the main theorem. Let $`b\ge2`$, $`2\le\theta\le5/2`$, and let $`A`$ be a monotone unbounded function on the natural numbers. The set of $`x\in(0,1)`$ with the following properties has the cardinality of the continuum.
+`continuum_many` is the main theorem. Let $`b\ge2`$, $`2\le\theta\le5/2`$, and let $`A`$ be a nondecreasing unbounded function from the natural numbers to the natural numbers. The set of $`x\in(0,1)`$ with the following properties has the cardinality of the continuum.
 
 - The number is a Liouville number and is continued fraction normal.
 - All base-$`b`$ digits are 0 or 1, the gaps between the ones tend to infinity, and for all sufficiently large $`M`$ there are at most $`A(M)`$ ones among the first $`M`$ digits.
