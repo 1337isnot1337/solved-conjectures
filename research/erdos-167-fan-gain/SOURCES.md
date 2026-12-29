@@ -22,6 +22,10 @@ This argument chooses the packed edges as it goes. It does not supply the gain i
 
 ## Versions and nearby results
 
+Chen’s [29 December version](https://hexagonmath.org/pdf/2612.10999v1#page=1) obtains the numerical bound for at most five transversal vertices and gives a local criterion with an extra condition on edges between borderline vertices. The estimate $`(5-2\sqrt2)\nu`$ there concerns the fan-closure argument for arbitrary lists. The induction from Puleo above already gives $`2\nu`$ throughout the independent-transversal class without a gain requirement.
+
+**Choice of packing.** [Qiushi Chen, Theorem 6.1](https://hexagonmath.org/pdf/2612.10999v1#page=8) gives two maximum packings on the same 40-vertex base graph. Both maximize $`|D|`$ at 35. The first attains gain at most 34. With a second tie-break the other attains 70. This illustrates the importance of allowing recoloring. Our negative examples fail for every maximum packing. Our positive result for lists of size at most six allows recoloring on the prescribed base edges.
+
 DataCite records the first deposit at https://doi.org/10.5281/zenodo.25158026 on 13 December 2026 at 15:17:13 UTC and the second at https://doi.org/10.5281/zenodo.25337911 on 17 December at 17:25:30 UTC. The second deposit adds Lean files for Theorem 1.1 and Corollary 1.2, as the author explains at https://github.com/jvvk/mathematics/tree/tuza-independent-transversal-v2/tuza-independent-transversal . The wording of the paper is unchanged. The paper also appears at https://aixiv.online/abs/2612.06868 . The Lean work is the author's and does not verify our counterexample.
 
 * https://github.com/google-deepmind/formal-conjectures/pull/10466 records the small-independent-set consequence. The full-class fan question is different.

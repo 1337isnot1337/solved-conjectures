@@ -2,6 +2,8 @@
 
 **Partial result related to Erdős #982, not a resolution.** For every degree d≥2, any n-point subset of a degree-d real polynomially parametrized curve in any Euclidean dimension whose image is not contained in a line has a pin determining n−1−O_d(n^(5/7)) distances. This includes every graph of a real polynomial of degree at least two. The same holds on every real noncircular, nonsingular conic, with absolute implied constant. In each case, for every fixed ε∈(0,2/7), all but O_d(n^(1−ε)) pins miss only O_d(n^(5/7+ε)) of the possible n−1 distinct distances. None of these statements requires the selected points to be in convex position.
 
+**Later oval theorem.** [Peiwei Wu and Qian Peng, Theorem 1](https://hexagonmath.org/pdf/2612.00258v1#page=2) give at least $`n-1-O_\Gamma(n^{5/6})`$ distinct distances from a pin on every fixed noncircular real-analytic oval. For an oval contained in the zero set of a nonzero polynomial of degree at most $d$, their error is $`O_d(n^{5/7})`$. This improves the ellipse estimate. The oval hypothesis excludes full hyperbolas, parabolas and polynomial graphs.
+
 The proof uses the real-grid [Elekes–Szabó theorem of Solymosi and Zahl](https://arxiv.org/abs/2211.13294), Theorem 1.4, building on [Raz, Sharir and de Zeeuw](https://arxiv.org/abs/1504.05012), but no computer algebra is needed. No priority over an unpublished or unindexed result is asserted. The previous reproducible direct checks of conic nondegeneracy in [CONICS.md](CONICS.md) are optional, not dependencies.
 
 ## 1. The local arclength obstruction

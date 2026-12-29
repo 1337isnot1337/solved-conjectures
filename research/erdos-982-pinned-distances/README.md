@@ -2,6 +2,8 @@
 
 **Source update, 29 December 2026.** [Peiwei Wu and Qian Peng](https://zenodo.org/records/24991624/files/pinned-distances-constant-width-bodies-obstructions-erdos-982.pdf#page=1) give Fishburn’s summed lower bound $`\binom n2`$ for points on a boundary of constant width, allowing corners. Averaging and rounding then give a pin with at least $`\lfloor n/2\rfloor`$ distinct positive distances. The same manuscript discusses polygons approaching ellipses. These conditions differ from the two-cap hypothesis below. The general polygon problem is outside the scope of both results.
 
+**Later oval theorem.** [Peiwei Wu and Qian Peng, Theorem 1](https://hexagonmath.org/pdf/2612.00258v1#page=2) give at least $`n-1-O_\Gamma(n^{5/6})`$ distinct distances from a pin on every fixed noncircular real-analytic oval. For an oval contained in the zero set of a nonzero polynomial of degree at most $d$, their error is $`O_d(n^{5/7})`$. This improves the ellipse estimate. The oval hypothesis excludes full hyperbolas, parabolas and polynomial graphs.
+
 Tracking issue: [#318](https://github.com/1337isnot1337/solved-conjectures/issues/318). See also [near-injective pinned distances via curvature](CURVATURE.md).
 
 **Status: partial result, not a resolution.** Started 2026-11-24 at 07:20:09 UTC. We prove the full floor(n/2) target at every order for convex polygons admitting a two-cap partition. This covers arbitrary finite strictly convex samples on the boundary of a centrally symmetric body, even when the selected points themselves have no symmetry. The classical cap lemma is not ours. We have not established priority for the application of that lemma below.

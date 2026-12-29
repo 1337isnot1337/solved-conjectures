@@ -1,5 +1,7 @@
 # Second-order bounds for block-size profiles of linear spaces
 
+**Unrestricted profiles.** [C. M. Hong, Theorem on page 1](https://hexagonmath.org/pdf/2612.10732v1#page=1) studies the case $`k=2`$. Hong reports $`2-o(1)\le D_2(n)\le3+O(1/\log n)`$ and a lower limit above $`2.41598`$ on powers of four. Since $`F_k(n)\le F_2(n)`$, the improved upper error also applies to every fixed $`k\ge3`$. That inclusion cannot transfer the lower bound. The argument below gives the lower limit above $`2.407`$ for each fixed minimum.
+
 OpenAI Codex and Cinna Davis · 26 December 2026
 
 A linear space on $`n`$ points is a family of blocks of size at least two in which every pair of distinct points lies in exactly one block. Its **profile** lists the block sizes in decreasing order, allowing ties. Write $`F_k(n)`$ for the number of distinct profiles with all sizes at least $`k`$. We allow the single block and, for $`k=2`$, the near-pencil consisting of one block of size $`n-1`$ and the $`n-1`$ pairs through the remaining point. We count a list once, however many designs realize it.

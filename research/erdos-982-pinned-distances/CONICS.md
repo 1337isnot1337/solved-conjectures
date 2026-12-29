@@ -2,6 +2,8 @@
 
 **Partial progress related to Erdős #982, not a resolution.** For every real nonsingular ellipse other than a circle, every real nondegenerate hyperbola, and every parabola, an arbitrary n-point subset has a pin determining at least n−1−O(n^(5/6)) distinct distances. No convexity assumption on the sampled points is needed. The bound holds for all sufficiently large n with an absolute implied constant across these three conic classes. This invokes, and does not improve, the general Elekes–Szabó bound of Raz, Sharir and de Zeeuw. We have not established priority for the conic specialization.
 
+**Later oval theorem.** [Peiwei Wu and Qian Peng, Theorem 1](https://hexagonmath.org/pdf/2612.00258v1#page=2) give at least $`n-1-O_\Gamma(n^{5/6})`$ distinct distances from a pin on every fixed noncircular real-analytic oval. For an oval contained in the zero set of a nonzero polynomial of degree at most $d$, their error is $`O_d(n^{5/7})`$. This improves the ellipse estimate. The oval hypothesis excludes full hyperbolas, parabolas and polynomial graphs.
+
 ## Analytic-combinatorial input
 
 Use [Raz–Sharir–de Zeeuw, *Polynomials vanishing on Cartesian products: the Elekes–Szabó theorem revisited*, Thm. 1.1](https://arxiv.org/abs/1504.05012): if F in C[x,y,z] is irreducible of bounded degree and each variable occurs, then either the number of zeros in an n×n×n Cartesian product is O(n^(11/6)), with constant depending only on the degree, or, outside a lower-dimensional exceptional set, the surface is locally given by an equation φ₁(x)+φ₂(y)+φ₃(z)=0 with locally invertible analytic functions.

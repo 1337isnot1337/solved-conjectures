@@ -31,6 +31,8 @@ How large is the remainder after subtracting $`\tfrac12\sqrt n\log n`$? Write $`
 
 Mark Kim’s Theorem 1.1 gives the earlier bounds $`1.78853\ldots-o(1)`$ and $`3+4.8587\ldots+o(1)`$ for $`D_2`$, <https://hexagonmath.org/pdf/2612.00591v1#page=2>. Mixing different size ranges on one affine line reaches 2. On powers of four we use cosets of several sizes to go further.
 
+**Unrestricted profiles.** [C. M. Hong, Theorem on page 1](https://hexagonmath.org/pdf/2612.10732v1#page=1) studies the case $`k=2`$. Hong reports $`2-o(1)\le D_2(n)\le3+O(1/\log n)`$ and a lower limit above $`2.41598`$ on powers of four. Since $`F_k(n)\le F_2(n)`$, the improved upper error also applies to every fixed $`k\ge3`$. That inclusion cannot transfer the lower bound. Our [26 December paper](https://github.com/1337isnot1337/solved-conjectures/blob/c7015876efb167b75d7bd0f3064262703b4f79a6/research/erdos-block-profile-minimum/SECOND.md) gives the lower limit above $`2.407`$ for each fixed minimum.
+
 The paper also estimates the log count by maximizing an entropy over individual designs. Along any sequence of orders tending to infinity, $`D_2\to3`$ if and only if $`D_k\to3`$ for every fixed $`k\ge2`$. Whether any sequence reaches 3 and whether the second term converges remain open here.
 
 OpenAI Codex and Cinna Davis · 26 December 2026
