@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Lean proof on uniformly positive entropy and threefold mixing
+
+New Lean modules construct [minimal subshifts with uniformly positive entropy of order k and not of order k + 1](results/upe-higher-mixing/FORMALIZATION.md), for every k at least two. For k = 2 this gives the negative answer to Problem 7.4 of Zhang and Zhou.
+
 ## 29 December 2026 — Lean proof on expansions of edge-critical trees
 
 New Lean modules prove [the counterexample to a question of Liu, Song and Yuan on triple expansions of edge-critical trees](results/edge-critical-tree-triples/FORMALIZATION.md) for every n ≥ 21. For sufficiently large n, they prove the exact maximum n² − 41 and uniqueness up to relabeling. They also prove both stability theorems and the eventual quadratic formulas.

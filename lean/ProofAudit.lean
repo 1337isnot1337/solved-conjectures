@@ -20104,7 +20104,28 @@ run_cmd do
     `EdgeCriticalTreeTriples.isContained_triangleExpansion_iff,
     `EdgeCriticalTreeTriples.linear_excess_doubleBroom,
     `EdgeCriticalTreeTriples.linear_order_doubleBroom,
-    `EdgeCriticalTreeTriples.exTriples_doubleBroom_excess]
+    `EdgeCriticalTreeTriples.exTriples_doubleBroom_excess,
+    `UpeHigherMixing.exists_minimal_subshift,
+    `UpeHigherMixing.problem_7_4_false,
+    `UpeHigherMixing.exists_minimal_hasUPE_not_succ,
+    `UpeHigherMixing.exists_minimal_hasUPE_iff_le,
+    `UpeHigherMixing.not_isIETuple_of_mem_cylinder,
+    `UpeHigherMixing.hasUPE_iff_isEntropyTuple,
+    `UpeHigherMixing.hasUPE_of_isIETuple,
+    `UpeHigherMixing.HasUPE.mono,
+    `UpeHigherMixing.tendsto_coverEntropy,
+    `UpeHigherMixing.coverEntropy_id,
+    `UpeHigherMixing.exists_independenceSet_of_intervals,
+    `UpeHigherMixing.BlockSystem.exists_window_eq,
+    `UpeHigherMixing.BlockSystem.isMinimal,
+    `UpeHigherMixing.BlockSystem.dense_forward_orbit,
+    `UpeHigherMixing.exists_next,
+    `UpeHigherMixing.exists_tower,
+    `UpeHigherMixing.Tower.not_pattern,
+    `UpeHigherMixing.Tower.exists_free_places,
+    `UpeHigherMixing.Tower.isIETuple,
+    `UpeHigherMixing.Tower.coverCount_le_types,
+    `UpeHigherMixing.Tower.coverEntropy_cylinder]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
