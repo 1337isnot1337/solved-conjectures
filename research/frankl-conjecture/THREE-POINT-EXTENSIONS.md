@@ -47,7 +47,7 @@ Thus either **four distinct points occur at least $`t-3`$ times each**, or the f
 ```
 These weights are nondecreasing under inclusion in $`Q`$. Erasure gives $`D'\in F`$ for $`D'\in Q`$, so $`D\subseteq D'`$ gives $`I_D\subseteq I_{D'}`$. Each point of $`V`$ has weighted frequency strictly below half the total weight, exactly its former frequency. The ground cannot have size three or less since the full ground set alone with the empty set is balanced, and a singleton or a two-set gives an abundant point by the elementary union map (for a pair, map sets avoiding both into sets containing both). Here the ground is the union of $`F`$.
 
-The reduction preserves a monotone **weighted** counterexample on three fewer points. One cannot infer a smaller ordinary counterexample by throwing away the weights. Compare [Ivers, Section 2](https://github.com/lukeivers/frankl-union-closed-4002-lean4/blob/main/PREPRINT.md) for the monotone distribution setting.
+The reduction preserves a monotone **weighted** counterexample on three fewer points. The [weighted trace lemma](trace/README.md) gives a nonempty block meeting each member of $`Q`$ in zero or at least three points. One cannot infer a smaller ordinary counterexample by throwing away the weights. Compare [Ivers, Section 2](https://github.com/lukeivers/frankl-union-closed-4002-lean4/blob/main/PREPRINT.md) for the monotone distribution setting.
 
 ## Why the erasure case matters
 
