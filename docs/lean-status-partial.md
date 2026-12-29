@@ -186,3 +186,4 @@ These results have a Lean proof of part of the stated claim, or a proof that ass
 | Mauldin’s matrix-ring dimension problem | Partial | [Scope](../results/mauldin-matrix-subrings/FORMALIZATION.md) |
 | The Stanley–Iarrobino property in codimension four | Partial | [Scope](../results/gorenstein-four-si/FORMALIZATION.md) |
 | Recurrent continued fraction patterns in integer multiples | Partial | [Scope](../results/continued-fraction-patterns-multiples/FORMALIZATION.md) |
+| Bugeaud’s irrationality exponent problem for lacunary binary sums | Partial | [Scope](../results/bugeaud-lacunary-irrationality/FORMALIZATION.md) |

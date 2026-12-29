@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Partial Lean proof on the irrationality exponent of lacunary binary sums
+
+New Lean modules prove [the lower bound in the formula for the irrationality exponent of a lacunary binary sum](results/bugeaud-lacunary-irrationality/FORMALIZATION.md), together with irrationality and several lemmas. The upper bound, which rests on the Subspace Theorem, is not formalized.
+
 ## 29 December 2026 — Partial Lean proof on continued fraction patterns in integer multiples
 
 New Lean modules prove that [every finite pattern recurs in the continued fraction of some multiple of a badly approximable number](results/continued-fraction-patterns-multiples/FORMALIZATION.md), assuming a theorem of Einsiedler, Fishman and Shapira. The uniform version is proved assuming a theorem of Einsiedler and Lindenstrauss.

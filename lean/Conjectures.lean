@@ -2905,3 +2905,4 @@ import Conjectures.ErdosContinuumLemniscateArea
 import Conjectures.GorensteinFourSI
 import Conjectures.NormalityBeyondPisot
 import Conjectures.ContinuedFractionPatternsMultiples
+import Conjectures.BugeaudLacunaryIrrationality

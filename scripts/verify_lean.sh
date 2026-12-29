@@ -12345,6 +12345,19 @@ modules=(
   Conjectures.ContinuedFractionPatternsMultiples.UPairs
   Conjectures.ContinuedFractionPatternsMultiples.Uniform
   Conjectures.ContinuedFractionPatternsMultiples
+  Conjectures.BugeaudLacunaryIrrationality.Approx
+  Conjectures.BugeaudLacunaryIrrationality.Basic
+  Conjectures.BugeaudLacunaryIrrationality.Formula
+  Conjectures.BugeaudLacunaryIrrationality.Gap
+  Conjectures.BugeaudLacunaryIrrationality.Groups
+  Conjectures.BugeaudLacunaryIrrationality.Hankel
+  Conjectures.BugeaudLacunaryIrrationality.Lemmas
+  Conjectures.BugeaudLacunaryIrrationality.Reflection
+  Conjectures.BugeaudLacunaryIrrationality.Score
+  Conjectures.BugeaudLacunaryIrrationality.Shift
+  Conjectures.BugeaudLacunaryIrrationality.TheoremDIrrational
+  Conjectures.BugeaudLacunaryIrrationality.VaryingH
+  Conjectures.BugeaudLacunaryIrrationality
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
