@@ -15,6 +15,8 @@ Computing longer powers supplies lower bounds. How far can one get by keeping ex
 
 **Universal inequalities.** The [16 December paper on zero-error codes and field bounds](https://hexagonmath.org/pdf/2612.03090v1#page=1) gives a finite linear program for universal affine inequalities among logarithms of independence numbers, capacities and fractional Haemers bounds of products. Testing an inequality for all inputs is a different task from approximating the capacity of one given graph.
 
+**Lexicographic products.** [Obinna Okechukwu](https://hexagonmath.org/pdf/2612.03806v1#page=1) characterizes when every spectral point multiplies on $`G\circ H`$ for every inner graph $`H`$. This holds precisely when $`\Theta(G)`$ equals the fractional packing number. Multiplicativity for strong products is already part of the spectral-point definition.
+
 ## What the proofs establish
 
 1. [A gap problem with unique optimal short codes](INITIAL-POWERS.md). Even on diameter-two graphs with a given independent set of size $`R`$, it is as hard as the original computability question to distinguish capacity $`R`$ from capacity at least $`R F(N)`$ under the stated promise. Here $`N`$ is the order and $`F(N)`$ eventually exceeds every fixed power of $`\log N`$. The given set supplies the unique optimal codes through about $`\log N/(\log\log N)^2`$ powers. The promise also controls all auxiliary graphs of order at most $`\sqrt R`$.
