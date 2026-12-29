@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Lean proof of a universal graph for each Euler genus
+
+New Lean modules prove [that one countable graph contains all graphs of Euler genus at most g and has a small acyclic chromatic number](results/acyclic-genus-universal/FORMALIZATION.md). The upper bound of Alon, Mohar and Sanders is proved as well, with an explicit constant.
+
 ## 29 December 2026 — Lean proof of Bukh's conjecture on graph eigenvalue multiplicity
 
 New Lean modules prove [the limiting multiplicity of every totally real algebraic integer](results/bukh-graph-multiplicity/FORMALIZATION.md), the error estimate and the results on the size of the second term. No published theorem is assumed.

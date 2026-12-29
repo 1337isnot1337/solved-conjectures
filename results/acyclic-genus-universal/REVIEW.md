@@ -23,7 +23,7 @@ A separate Claude session that took no part in the work read all of the [researc
 
 The reviewer suggested two clarifications. The text now says that every node of the tree has finitely many ancestors, and that finite subgraphs of a graph of Euler genus at most $`g`$ also have Euler genus at most $`g`$. The same session compared the [revised version](https://github.com/1337isnot1337/solved-conjectures/blob/605f770aad81d43f4786d6921e9cfe4dfcdff74e/research/acyclic-genus-universal/PROOF.md) (Git blob `6ce69cb3a9fb0d643662336dce4bcf9bd0729d43`) with the first one and confirmed that only these two places changed. This is the published text.
 
-These are internal mathematical reviews by AI systems. The proof has not been refereed or formalized.
+These are internal mathematical reviews by AI systems. The proof has not been refereed. A [Lean formalization](FORMALIZATION.md) was added after these readings.
 
 ## Earlier work
 
