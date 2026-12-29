@@ -178,3 +178,4 @@ These results have a Lean proof of part of the stated claim, or a proof that ass
 | Non-bent components of quadratic APN maps | Partial | [Scope](../results/quadratic-apn-mask-bound/FORMALIZATION.md) |
 | Chow and Yu on missing-digit measures in independent bases | Partial | [Scope](../results/chow-yu-independent-bases/FORMALIZATION.md) |
 | Bugeaud’s self-normality question for Cantor parameters | Partial | [Scope](../results/bugeaud-cantor-self-normal/FORMALIZATION.md) |
+| Hegarty’s conjecture on essential subsets in integer bases | Partial | [Scope](../results/hegarty-essential-subsets/FORMALIZATION.md) |
