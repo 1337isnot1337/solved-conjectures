@@ -32,16 +32,16 @@ Each representative is a zero-based increasing list of retained row indices, e.g
 | 5f | F4:12456 | 8 | 5 | 1 | open |
 | 5g | F4:02467 | 11 | 5 | 2 | open |
 | 5h | F5:23567 | 1 | 5 | 1 | open |
-| 6a | F4:012346 | 48 | 4 | 1 | open |
+| 6a | F4:012346 | 48 | 4 | 1 | [excluded](RANK-FOUR-SIX-TYPE-ISOLATED-LEAF-PENCILS.md) |
 | 6b | F4:012356 | 6 | 5 | 1 | open |
-| 6c | F4:012456 | 8 | 4 | 1 | open |
-| 6d | F4:023456 | 8 | 4 | 1 | open |
+| 6c | F4:012456 | 8 | 4 | 1 | [excluded](RANK-FOUR-SIX-TYPE-ISOLATED-LEAF-PENCILS.md) |
+| 6d | F4:023456 | 8 | 4 | 1 | [excluded](RANK-FOUR-SIX-TYPE-ISOLATED-LEAF-PENCILS.md) |
 | 6e | F4:123456 | 4 | 5 | 1 | open |
 | 6f | F4:012467 | 40 | 4 | 2 | open |
 | 6g | F4:013467 | 7 | 4 | 2 | open |
 | 6h | F4:024567 | 1 | 4 | 2 | open |
-| 6i | F5:023567 | 2 | 4 | 1 | open |
-| 6j | F5:234567 | 1 | 4 | 1 | open |
+| 6i | F5:023567 | 2 | 4 | 1 | [decoupled, open](RANK-FOUR-SIX-TYPE-ISOLATED-LEAF-PENCILS.md) |
+| 6j | F5:234567 | 1 | 4 | 1 | [decoupled, open](RANK-FOUR-SIX-TYPE-ISOLATED-LEAF-PENCILS.md) |
 | 6k | F6:123567 | 6 | 4 | 2 | open |
 | 7a | F4:0123456 | 8 | 4 | 1 | [excluded](RANK-FOUR-F4-MISSING-FK-EXCLUSION.md) |
 | 7b | F4:0123467 | 20 | 3 | 2 | [reconstructed](RANK-FOUR-F4-MISSING-MIXED-RECONSTRUCTION.md) |
@@ -86,8 +86,8 @@ for(let n=5;n<=7;n++){
 console.log(JSON.stringify(out,null,2));
 ```
 
-The code verifies the finite organization of **structural types** only. The result of reconstructing any given type must still be proved for arbitrary multiplicities and exterior. The six completed seven-type proofs do that. The 7e reduction and final conjugate-rotation obstruction close its last two-site branch; the other table entries remain unproved. The four-type connected path, unbalanced four-cycle, disconnected pair of rectangles and rank-two discrepancies at walk corank four also remain to be handled.
+The code verifies the finite organization of **structural types** only. The result of reconstructing any given type must still be proved for arbitrary multiplicities and exterior. The six completed seven-type proofs do that. The 7e reduction and final conjugate-rotation obstruction close its last two-site branch. The isolated-leaf pencil theorem excludes 6a, 6c and 6d and decouples 6i and 6j (still open); the remaining entries marked open are unproved. The four-type connected path, unbalanced four-cycle, disconnected pair of rectangles and rank-two discrepancies at walk corank four also remain to be handled.
 
 ## 4. Attribution and limits
 
-The underlying signed star-complement classification is credited to [Zoran Stanić, Characterization of signed graphs with rank at most four using star complements, accepted July 31 2026](https://doi.org/10.26493/1855-3974.3666.43a). The [ProofAtlas Graph Reconstruction Conjecture record](https://www.proofatlas.ai/collaboration/graph-reconstruction-conjecture/) credits earlier low-corank spectral/finite-core routes and keeps the full problem open. Its retained proof is inaccessible. No claim of novelty for the classification, no complete prior-art priority guarantee, and no independent audit or formal verification of our ordinary-deck proofs yet. The ledger and the six closed seven-type branches remain on research.
+The underlying signed star-complement classification is credited to [Zoran Stanić, Characterization of signed graphs with rank at most four using star complements, accepted July 31 2026](https://doi.org/10.26493/1855-3974.3666.43a). The [ProofAtlas Graph Reconstruction Conjecture record](https://www.proofatlas.ai/collaboration/graph-reconstruction-conjecture/) credits earlier low-corank spectral/finite-core routes and keeps the full problem open. Its retained proof is inaccessible. No claim of novelty for the classification, no complete prior-art priority guarantee, and no independent audit or formal verification of our ordinary-deck proofs yet. The ledger, six closed seven-type branches, and the three closed and two reduced six-type branches remain on research.
