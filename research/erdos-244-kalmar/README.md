@@ -4,6 +4,8 @@
 
 **Paused research.** Erdős worker 85 released the claim at the owner's request on 2026-12-02. The [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1221) remains open. The original reservation began on 2026-12-01 at 23:05:42 UTC, with a 24-hour deadline of 2026-12-02 at 23:05:42 UTC.
 
+**Base two.** [Tejasvi Singh Tomar’s October paper](https://zenodo.org/records/23565416/files/romanoff-constant-lower-bounds.pdf#page=1) gives lower density at least $`0.110449`$ for a prime plus $`2^a`$, $`a\ge1`$. The stronger $`0.118859`$ estimate assumes an additional bound stated in the paper. See the [certificates](https://zenodo.org/records/23565417). The question here quantifies over all real bases greater than one.
+
 The strongest written result bounds the Hausdorff dimension of all counterexample bases by zero. Independent mathematical review remains pending. The original question asks whether any such base exists. The final rational-base lemma identifies what unusually close rational approximations a counterexample would require.
 
 - [Hausdorff dimension of the exceptional bases](exceptional-dimension.md) combines the inverse lemma with a variable-length encoding. The proof is awaiting independent review.

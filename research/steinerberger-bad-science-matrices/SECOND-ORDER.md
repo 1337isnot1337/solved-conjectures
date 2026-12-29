@@ -12,6 +12,8 @@ almost-Hadamard constructions, and for the optimal problem under light
 entry and covariance assumptions. His §2.5(2) asks to remove those
 assumptions.
 
+**Fixed dimension.** [Albors and coauthors](https://arxiv.org/pdf/2408.00933v2#page=1) study constructions for the same optimization problem. [A 4 November proof credited to GPT-6 Astra](https://github.com/TommyMaHaoKun/Quod-Erat-Demonstrandum-ex-Machina/blob/227500cc880f244f079a71db9616585221dfbed9/exact-six-dimensional-bad-science-matrix-optimum/README.md#L1-L7) reports $`B_6=1+\sqrt3/2`$. The second term below concerns the optimum as the dimension grows.
+
 Here the unconditional answer is
 ```math
  B_n=\sqrt{2\log(2n)}
