@@ -1,5 +1,7 @@
 # Erdős’s separated-distance diameter conjecture
 
+**Source update, 29 December 2026.** [Conjectures.io](https://conjectures.io/problems/erdos100-erdos-100) approved [JenW1N’s submission](https://conjectures.io/results/17d91a27-7493-4ca3-841b-c1763651f34a) on 15 December. The [archived statement](https://github.com/plasma-ai/erdos/blob/14395a4a7365b2a9884b34bd8436f879cf6b9974/library/distance_problems/jenw1n_2026_lean_proof_erdos_problem_100/target.md) covers every sufficiently large planar set under the two separation conditions. It compares different distance values including zero, allowing the same positive distance to occur many times. It gives a positive linear constant and leaves the proposed $`n-1`$ estimate separate. We compared the reported target with this note. The full Lean file was unavailable for an independent check.
+
 [Erdős Problem 100](https://www.erdosproblems.com/100) asks whether the diameter of every $`n`$-point planar set is $`\Omega(n)`$ if all positive distances are at least one and any two distinct distances differ by at least one. The stronger original conjecture is the eventual sharp bound $`n-1`$. This note gives a growing-width partial result, not a proof of the unrestricted conjecture.
 
 ## A uniform strip theorem
@@ -39,11 +41,11 @@ The repeated radii therefore lie in an interval of length at most $`8W+1`$. Sinc
 
 To make the theorem applicable within a larger point set, simply restrict to any desired rectangle: the separation hypothesis is hereditary. In particular, any fixed number of independently oriented strips of widths $`O(\sqrt D)`$ containing $`A`$ also implies the linear bound. Conversely, every fixed positive-fraction piece of a putative $`D=o(n)`$ counterexample has width $`\Omega(\sqrt n)`$.
 
-## Provenance and remaining question
+## Provenance of the strip estimate
 
 - The original stronger conjecture appears in [Erdős’s chapter on geometry](https://assets.cambridge.org/97805216/07667/excerpt/9780521607667_excerpt.pdf) and [Brass–Moser–Pach, §5.10, Conjecture 3](https://doi.org/10.1007/0-387-23815-8). The numbered question asks for only a positive linear constant.
 - [Peter Brass, 1996](https://doi.org/10.1016/0012-365X(95)00208-E) gives an asymptotic result for a parallel half-strip, as stated in the published abstract. This note uses an explicit dependence on the width and so allows width growing with $`n`$. We do not claim priority for the fixed-strip case. The publisher abstract does not specify the quantitative dependence in the earlier proof; access to the full text remains a priority-check step.
 - [Guth–Katz](https://arxiv.org/abs/1011.4105) and distance separation give the unconditional lower bound $`\Omega(n/\log n)`$. The [separate recent high-dimensional paper](https://arxiv.org/abs/2604.15305) assumes that all unordered edges have distinct lengths and treats a quadratic-diameter statement; it does not answer this problem.
-- A follow-on target is to replace a thin strip by a more general condition forced by the separation itself. In the proof above the key rigidity is that two far-apart duplicate radial fibers would create four identical cross distances. The unrestricted geometry, particularly point sets with many directions of spread, is not yet covered.
+- The original follow-up proposed replacing a thin strip with a more general condition forced by the separation itself. In the proof above the key rigidity is that two far-apart duplicate radial fibers would create four identical cross distances. The unrestricted geometry, particularly point sets with many directions of spread, is outside the strip argument.
 
 Coordination: [issue #885](https://github.com/1337isnot1337/solved-conjectures/issues/885).
