@@ -4,17 +4,17 @@
 
 [Random series and part of the lemniscate bound](verification.md#random-series-and-weighted-lemniscates).
 
-Farzan Ahmed Hossain and Claude Opus 5.6 added [six results, three partial](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification.md#rates-and-packing) after [three proofs](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification.md#trees-matrices-and-entropy). See [two group results](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification.md#group-results), one partial, [five more](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification.md#three-lean-proofs-and-two-partial-results) and [twelve more](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification.md#twelve-lean-formalizations).
+Farzan Ahmed Hossain and Claude Opus 5.6 added [ten results, four partial](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification.md#flats-and-liftings) after [six, three partial](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification.md#rates-and-packing) and [three proofs](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification.md#trees-matrices-and-entropy). See [two group results](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification.md#group-results), one partial, [five more](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification.md#three-lean-proofs-and-two-partial-results) and [twelve more](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification.md#twelve-lean-formalizations).
 
-[Eleven proofs on 28 Dec](https://github.com/1337isnot1337/solved-conjectures/pull/3756) cover two ovals in odd degrees, crossings and fixed-time cube centres. Record times remain open in Lean.
+[Eleven proofs](https://github.com/1337isnot1337/solved-conjectures/pull/3756) cover odd-degree ovals, crossings and cube centres at fixed times. Record times remain open in Lean.
 
-[Nine checks on 28 Dec](../integrations/mission-proofs/README.md#reproduce-the-checks) cover analysis, graphs, sets and geometry. [Gaps](lean-status-partial.md).
+[Nine checks](../integrations/mission-proofs/README.md#reproduce-the-checks) cover analysis, graphs, sets and geometry. [Gaps](lean-status-partial.md).
 
 [Missions](verification/mission-statements-20261226.md) and [ranks and gaps](verification/prove2me-20261226.md).
 
-[Recent proofs](../HISTORY.md). [Half-rank test](https://github.com/1337isnot1337/solved-conjectures/pull/3109) for ideal clutters. Prove2Me accepted the [upper-tail bound for restricted two-stamp bases](https://prove2.me/submissions/b85119d8-92c9-40f3-9301-b7fb91e1d0be) and three lemmas.
+[History](../HISTORY.md). [Half-rank test](https://github.com/1337isnot1337/solved-conjectures/pull/3109) for ideal clutters. Prove2Me accepted the [upper-tail bound for restricted two-stamp bases](https://prove2.me/submissions/b85119d8-92c9-40f3-9301-b7fb91e1d0be) and three lemmas.
 
-The [review](verification/lean-scope-20261228.md) covers eight partial proofs.
+[Eight partial proofs](verification/lean-scope-20261228.md).
 
 ## Balachandran–Mathew–Mishra’s linear rank question
 
@@ -24,11 +24,11 @@ Complete for the ranked question. Lean proves the [negative answer](https://gith
 
 The [Lean proofs](../results/quadratic-triplicate-functions/FORMALIZATION.md) cover the two-bit projection theorem, its dimension-four counterexample and the compatible-neighbour criterion. The radical test is partial. The step from a good input to an order-three symmetry remains open in Lean.
 
-The [external proof register](verification/prior-art-audit-20261214/lean-credit.md) tracks formalizations of the same statements and of narrower results. Mission checks run separately from the shared package.
+The [external proof register](verification/prior-art-audit-20261214/lean-credit.md) covers matching and narrower claims. Mission checks run separately.
 
 ## Matijasevick’s odd-target conjecture
 
-[The Lean proof](../results/erdos-361/FORMALIZATION.md) now uses Kneser’s theorem to prove the sparse sumset bound. This completes Conjecture 9.4. The uniform theorem for other least nondivisors remains a written result.
+[Lean](../results/erdos-361/FORMALIZATION.md) proves Conjecture 9.4 using Kneser’s theorem for the sparse sumset bound. The uniform case for other least nondivisors remains written.
 
 ## Ruzsa’s question on progressions in uniform sets
 
