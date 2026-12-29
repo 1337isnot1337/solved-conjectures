@@ -1,5 +1,7 @@
 # Pareto-preserving EFX completion for additive goods
 
+**Preserving utility and Pareto optimality.** [Mahabadi, Ramakrishnan and Tarnawski, Theorem 1](https://arxiv.org/pdf/2610.29201v3#page=2) give four agents and eight goods with strictly positive valuations for which every complete EFX allocation admits a Pareto improvement. A completion theorem can preserve the starting utilities without selecting a Pareto optimum.
+
 Written partial theorem, not formalized. The proof has had a self-audit only.
 
 The [ordered-preference extension](ORDER.md) covers some full-rank matrices. [Successive groups of goods](LAYERS.md) give further existence results, including two ranges for three types of goods. The [source and scope audit](SOURCES.md) records the literature screen and checks.

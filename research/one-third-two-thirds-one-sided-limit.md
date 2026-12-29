@@ -1,5 +1,7 @@
 # Poset balance: the one-sided compactness obstruction
 
+**Extremal examples.** [Dolores-Cuenca and Mendoza-Cortés, Theorem 2.1](https://arxiv.org/pdf/2612.29035v2#page=2) give a width-two poset on 23 points with smaller balance constant than every ladder with broken rungs on 23 points. This refutes Peczarski’s proposed extremal family. Their limiting examples approach about $`0.34884346`$, above one third. Peczarski’s two-comparison question is separate.
+
 [Fathi’s Theorem 38.9](https://zenodo.org/records/23002022/files/Balanced_Pairs_in_Eight_Thin_Posets%20%281%29.pdf#page=168) gives a uniform estimate when one exterior is deleted, including common reweightings of the other side. We use a reset coupling and pass to an infinite limit.
 
 **Scope.** A reduction of arbitrarily large bounded-incomparability-degree counterexamples to a one-sided infinite limit. This does not settle the 1/3–2/3 conjecture in any new thinness class. Written self-audit only; no independent review, formal verification, or priority claim.

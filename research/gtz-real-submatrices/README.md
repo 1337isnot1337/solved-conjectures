@@ -4,6 +4,8 @@
 
 **Unequal norms.** [Nazeeh Abdul-Hadi, 16 December, Theorem 1.1](https://zenodo.org/records/25299746/files/real-gtz-6-3.pdf#page=1) reports the sharp squared bound $`1/6`$ and classifies equality in the unrestricted real six-by-three case. The equal-norm condition gives a strictly larger sharp bound in the next section. The general real conjecture spans other sizes.
 
+[Acevedo, Blekherman, Debus, Lee and Riener, 16 December, Tables 1 and 2](https://arxiv.org/pdf/2612.26932v1#page=2) also report the unrestricted GTZ bound for six rows and three columns. Their computation covers seven rows as well, settling the conjectured bound for $`n\le7`$. The unrestricted $`1/6`$ bound alone does not imply the larger sharp constant for six equal-norm rows.
+
 ## Sharp result for equal row norms
 
 For a six-by-three matrix with orthonormal columns and equal row norms, the [exact worst-case squared least singular value](sharp.md) of the best row triple is $`(1-\sin(\pi/5))/2`$. This sharpens the earlier bound in this subclass. The proof uses a [three-pair decomposition](blocks.md) and includes an attaining example.
