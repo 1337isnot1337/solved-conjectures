@@ -12,6 +12,8 @@ For $`n=2m+1`$ this proves that the largest possible representation number is $`
 
 ## Lean verification
 
+[Formal Conjectures, `representation_number_gt_half`](https://github.com/google-deepmind/formal-conjectures/blob/056f89f594851aeec2851ae99654f0fc7237f683/FormalConjectures/Wikipedia/WordRepresentableGraph.lean#L103-L113), asks whether a graph on at least four vertices can require more copies. The answer here is **no**. That snapshot contains an unproved question. The proof below uses this project’s definitions and constructs a word with exactly $`\lfloor n/2\rfloor`$ copies of each letter.
+
 [`KitaevTours.Represents.half_order`](../../lean/Conjectures/KitaevSharp.lean) takes any [representing word](../../lean/Conjectures/KitaevOrientation.lean) of a finite simple graph on at least four vertices. Each letter must occur, and two distinct letters must alternate exactly when their vertices are adjacent. They may occur different numbers of times. Lean proves the existence of a representing word with exactly ⌊n/2⌋ copies of every letter.
 
 The [verification run](https://github.com/1337isnot1337/solved-conjectures/issues/1451#issuecomment-7877875353) rebuilt 77 modules, audited their declarations and replayed them with the pinned Lean kernel. The [author audit](AUDIT.md) records separate finite checks of the written proof. The odd-order maximum also uses the published lower bound for the crown graph with a universal vertex, cited in the [written proof](sharp.md). The Lean theorem covers the upper bound.
