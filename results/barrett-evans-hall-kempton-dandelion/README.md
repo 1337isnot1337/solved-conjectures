@@ -12,6 +12,8 @@ The same minimum and equality classification hold for every graph whose compleme
 
 The sharp absolute lower bound on the larger algebraic connectivity of a graph and its complement is $`2-\sqrt2`$. Equality holds exactly for the four-vertex path. This answers the closing question of Afshari, Akbari, Moghaddamzadeh and Mohar as a consequence of the diameter-three theorem. [Deduction, source comparison and independent review](SHARP-MAXIMUM.md)
 
+**Sum and maximum.** The [27 November project record](https://github.com/1337isnot1337/solved-conjectures/blob/bc3c30827b94beb182c3287658ab85534a2562d8/results/barrett-evans-hall-kempton-dandelion/CONNECTED-EXTENSION.md) gives the minimum sum for connected complementary pairs. [Qi Chen, Ji-Ming Guo and Zhiwen Wang](https://arxiv.org/abs/2611.40927) submitted the same minimum and equality cases on 30 November ([Theorem 1.1](https://arxiv.org/pdf/2611.40927v1#page=2)). [María I. Bueno and Javier Pérez](https://arxiv.org/abs/2612.17055) submitted an exact fixed-order bound for the larger of the two connectivities on 10 December. Their [Theorem 1.1](https://arxiv.org/pdf/2612.17055v1#page=3) includes the absolute minimum above at order four.
+
 ## Reproduction
 
 From this directory, run the following under standard Python with assertions enabled and a C++17 compiler with signed 128-bit integer support. The small-order executable needs no external libraries.
