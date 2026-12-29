@@ -1,6 +1,8 @@
 # Lean formalization: polynomial removal thresholds
 
-All theorems, lemmas and the corollary of the [written proof](PROOF.md) are proved in Lean 4 with Mathlib. The two published theorems that the written proof cites are proved as well, so the Lean results have no extra hypotheses. The namespace is `PolynomialRemovalThresholdsDense`, and the main file is [PolynomialRemovalThresholdsDense.lean](../../lean/Conjectures/PolynomialRemovalThresholdsDense.lean).
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) formalized the result with Claude Opus 5.6 in [#3863](https://github.com/1337isnot1337/solved-conjectures/pull/3863). The written proof is by Claude and Cinna Davis.
+
+Lean 4 and Mathlib verify the numbered results in the [written proof](PROOF.md), including both parts of Corollary 4. The Lean files prove the two published results used in the argument. The final section lists the comparisons and the remark that remain outside this formalization. The namespace is `PolynomialRemovalThresholdsDense`, and the main file is [PolynomialRemovalThresholdsDense.lean](../../lean/Conjectures/PolynomialRemovalThresholdsDense.lean).
 
 ## Definitions
 
@@ -47,7 +49,7 @@ Here `thresholdValues` is the set of all $`\delta_{\mathrm{poly}}(H)`$ with $`H`
 
 ## Remarks
 
-* Remark 1: `circularChromaticNumber_cycleGraph` and `circularChromaticNumber_completeGraph` give $`\chi_c(C_{2k+1})=(2k+1)/k`$ and $`\chi_c(K_n)=n`$. The bounds of Theorem 1 for these graphs are `polyRemovalThreshold_cycleGraph_ge` and `polyRemovalThreshold_completeGraph_ge`, that is, $`1/(2k+1)`$ for $`k\ge1`$ and $`1-2/n`$ for $`n\ge3`$.
+* Remark 1: `circularChromaticNumber_cycleGraph` and `circularChromaticNumber_completeGraph` give $`\chi_c(C_{2k+1})=(2k+1)/k`$ for $`k\ge1`$ and $`\chi_c(K_n)=n`$ for $`n\ge2`$. The bounds of Theorem 1 for these graphs are `polyRemovalThreshold_cycleGraph_ge` and `polyRemovalThreshold_completeGraph_ge`, that is, $`1/(2k+1)`$ for $`k\ge1`$ and $`1-2/n`$ for $`n\ge3`$.
 * Remark 2: for the 8-cycle with the chords 04 and 26, `graphH8_not_hom` shows that there is no homomorphism to $`C_5`$. `circularChromaticNumber_graphH8` gives $`\chi_c(H_8)=8/3`$, and `polyRemovalThreshold_graphH8_ge` gives $`\delta_{\mathrm{poly}}(H_8)\ge\frac14`$.
 
 ## Differences from the written proof
