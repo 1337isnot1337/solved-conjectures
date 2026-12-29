@@ -8,7 +8,7 @@ D(\mathop{\mathrm{Cay}}(G,S))\ge |G|/d(G),
 ```
 where $`d(G)`$ is the minimum size of a generating set of $`G`$, then $`G`$ is elementary abelian of order $`2^k`$ and $`|S|=k`$, for $`k=2,3,4`$. In the “Density and Diameter” definition in §4.2, $`D`$ is undirected diameter. The paper initially defines its Cayley graphs as directed, but the counterexample below has inverse-closed $`S`$, so it also refutes the implication if read using directed diameter.
 
-**Related work.** [Zixuan He’s 10 December 2026 abstract](https://api.datacite.org/dois/10.5281/zenodo.25067422) also uses two generating reflections in a dihedral group to attain the diameter threshold in Conjecture 4.2. It discusses the distance sum in Conjecture 4.3 separately. The [deposit](https://zenodo.org/records/25067423) was removed on 18 December. This comparison uses only the surviving abstract.
+**Related work.** [Zixuan He’s Theorem 1](https://worldresearchstate.com/research/papers/WRS-P007148/v/1/paper.pdf#page=2) classifies the undirected threshold when $`d(G)=2`$ and the generating set excludes the identity. The two generating involutions give the dihedral examples below. [Theorems 2–4](https://worldresearchstate.com/research/papers/WRS-P007148/v/1/paper.pdf#page=4) concern distance sums. This note also treats larger generating ranks and directed diameter. See the [10 December announcement](https://api.datacite.org/dois/10.5281/zenodo.25067422).
 
 ## Counterexamples at every dihedral order
 

@@ -1,6 +1,6 @@
 # Steinerberger’s radial shell deformation question
 
-**Related work.** [Zixuan He’s 10 December 2026 abstract](https://api.datacite.org/dois/10.5281/zenodo.25038679) also identifies the two shell moments at deep holes and the two Leech types $`A_1^{24}`$ and $`A_2^{12}`$. For necessity with the center fixed, the abstract quantifies over lattice translates of the hole. The lattice-point question is separate. The [deposit](https://zenodo.org/records/25038680) was removed on 18 December. This comparison uses only the surviving abstract.
+**Related work.** [Zixuan He](https://worldresearchstate.com/research/papers/WRS-P006447/v/1/paper.pdf#page=2) also treats the two moment conditions at a deep hole and the converse for a fixed translation class. [Theorems 3 and 4](https://worldresearchstate.com/research/papers/WRS-P006447/v/1/paper.pdf#page=4) match the all-radius designs for $`A_1^{24}`$ and $`A_2^{12}`$ and the nearest-shell descent for every representative of the other 21 Leech types. Section 5 includes the body-centred cubic failure. Section 2 here reviews the origin-shell criterion and Section 4 treats the parity distinction for $`D_d^*`$ in general dimension. See the [10 December registration](https://api.datacite.org/dois/10.5281/zenodo.25038679).
 
 ## Statements and conventions
 
