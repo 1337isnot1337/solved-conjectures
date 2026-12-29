@@ -37,4 +37,4 @@ Let $`\phi`$ be the sum of the point evaluations in degree $`e`$. Quotient by th
 
 The [source and review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gorenstein-four-si/AUDIT.md) describes the exact proof versions and dependencies. The result concerns Hilbert functions in characteristic zero. It makes no assertion that every algebra realizing one of them has the weak Lefschetz property.
 
-**Lean status:** partial. The [Lean formalization](FORMALIZATION.md) proves without assumptions that every sequence passing the test occurs. It proves that every Gorenstein Hilbert function passes the test from one external theorem, the two-section theorem of Torregrosa Jiménez, which is an explicit hypothesis.
+**Lean status:** partial. The [Lean formalization](FORMALIZATION.md) constructs a Gorenstein algebra for each SI-sequence beginning with 1, 4 in characteristic zero. The converse assumes the two-section theorem of Torregrosa Jiménez.

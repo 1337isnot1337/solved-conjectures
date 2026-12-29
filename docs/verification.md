@@ -947,7 +947,9 @@ The [minimum proof](https://github.com/1337isnot1337/solved-conjectures/blob/mai
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gorenstein-four-si/PROOF.md) uses the two-section theorem for Gorenstein algebras in at most four variables. It bounds both kernels of a pencil of linear forms and descends a binary factor to a fixed surface. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gorenstein-four-si/AUDIT.md) gives the exact source, the corrected Macaulay threshold and the independent readings. The argument uses no computational search.
 
-The Lean module [`GorensteinFourSI.lean`](../lean/Conjectures/GorensteinFourSI.lean) proves without assumptions that every SI-sequence beginning with 1, 4 is the Hilbert function of a Gorenstein algebra in four variables over any field of characteristic zero. The converse is proved from one hypothesis, `TwoSection`, which states the two-section theorem of a preprint of Torregrosa Jiménez. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/gorenstein-four-si/FORMALIZATION.md).
+The Lean module [`GorensteinFourSI.lean`](../lean/Conjectures/GorensteinFourSI.lean) proves that every SI-sequence beginning with 1, 4 is the Hilbert function of a Gorenstein algebra in four variables over any field of characteristic zero. Only the converse needs the external hypothesis `TwoSection` from Torregrosa Jiménez. It says that after quotienting by two general linear forms, the graded pieces above half the socle degree vanish. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/gorenstein-four-si/FORMALIZATION.md).
+
+The [Lean check](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52622105346/job/162839187781) for [#3880](https://github.com/1337isnot1337/solved-conjectures/pull/3880) covered 27 modules and 12 declarations in `ProofAudit.lean`.
 
 ## Types forcing unimodality for pure O-sequences and level algebras
 
@@ -6159,7 +6161,9 @@ Farzan Ahmed Hossain and Claude Opus 5.6 contributed [#3863](https://github.com/
 
 ## Erdős on lemniscate area and transfinite diameter
 
-The Lean module [`ErdosContinuumLemniscateArea.lean`](../lean/Conjectures/ErdosContinuumLemniscateArea.lean) proves the lower bound for every connected set, the upper bound with the constant $`16\pi`$ for a segment, the weak fourth-power bound for derivatives of inverse conformal maps with the sharpness of its exponent, and the estimates for zeros in a disk or on a circle. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-continuum-lemniscate-area/FORMALIZATION.md).
+The Lean module [`ErdosContinuumLemniscateArea.lean`](../lean/Conjectures/ErdosContinuumLemniscateArea.lean) proves the lower bound for every connected set, the upper bound with the constant $`16\pi`$ for a segment, the weak fourth-power bound for derivatives of inverse conformal maps with the sharpness of its exponent, and the estimates for zeros in a disk or on a circle. For $`0\lt c\lt 1`$, the infimum over all positive degrees satisfies $`C_1c^2\le a(c)\le s(c)\le16\pi c^2`$. Here $`a(c)`$ allows any continuum of capacity $`1-c`$, and $`s(c)`$ restricts the zeros to a segment of that capacity. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-continuum-lemniscate-area/FORMALIZATION.md).
+
+The [Lean check](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52618138636/job/162825841176) for [#3878](https://github.com/1337isnot1337/solved-conjectures/pull/3878) covered 35 modules and 11 declarations in `ProofAudit.lean`.
 
 ## The separable derangement limit
 

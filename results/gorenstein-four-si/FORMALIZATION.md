@@ -1,5 +1,7 @@
 # Lean formalization of the Stanley–Iarrobino property in codimension four
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed [the Lean proofs](https://github.com/1337isnot1337/solved-conjectures/pull/3880) with Claude Opus 5.6. OpenAI Codex and Cinna Davis wrote the [mathematical proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gorenstein-four-si/PROOF.md).
+
 The formalization is conditional in one direction. Over every field $`K`$ of characteristic zero, Lean verifies without further assumptions that every SI-sequence beginning with $`1,4`$ is the Hilbert function of a Gorenstein algebra in four variables. It verifies the converse, that every such Hilbert function is an SI-sequence, from one external theorem that appears as an explicit hypothesis, the two-section theorem in a [December 2026 preprint of Torregrosa Jiménez](https://doi.org/10.5281/zenodo.25493846). That theorem is not proved here.
 
 ## Definitions
