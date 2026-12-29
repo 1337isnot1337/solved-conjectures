@@ -1,6 +1,8 @@
 # Lean formalization of the even linear star theorem
 
-The Lean module proves the full written theorem: for each even $`k\ge4`$, each fixed $`r\ge4`$ and all sufficiently large $`n`$, the exact maximum and every extremal family in the two star problems and in the problem for expanded trees. No published theorem is assumed. The written proof is by OpenAI Codex and Cinna Davis.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed [the Lean proofs](https://github.com/1337isnot1337/solved-conjectures/pull/3877) with Claude Opus 5.6. The written proof is by OpenAI Codex and Cinna Davis.
+
+For each even $`k\ge4`$, each fixed $`r\ge4`$ and all sufficiently large $`n`$, the Lean module proves the exact maximum and classifies all extremal families in the two star problems and in the problem for expanded trees. The proofs include the combinatorial bounds needed for the classification.
 
 [Lean source](../../lean/Conjectures/HouWangEvenLinearStars.lean) · [Definitions](../../lean/Conjectures/HouWangEvenLinearStars/Defs.lean) · [Written proof](PROOF.md)
 
