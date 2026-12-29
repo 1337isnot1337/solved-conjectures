@@ -1,3 +1,10 @@
+-- Archive notice added by solved-conjectures. Prove2Me accepted the following adaptation on 28 December 2026.
+-- https://prove2.me/submissions/001f107f-8ff3-4f75-929a-2e4a3c2b99ed
+-- @garyholm extended Jaaaayden’s exact frequency formula with dyadic sum
+-- estimates to prove the sharp limsup for every greedy sequence.
+-- https://github.com/1337isnot1337/solved-conjectures/blob/660f80b8aa75a573f1bc283cbe1c57db55e24dbc/integrations/mission-proofs/exact_frequency.lean
+-- The inherited header refers to the original contribution.
+-- End of archive notice.
 -- SPDX-License-Identifier: Apache-2.0
 -- Contributed directly in this pull request; there is no other public copy.
 -- Helper declarations are in the namespace Prove2MeGreedyFourier.Proof_exact_frequency.

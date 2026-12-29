@@ -1,3 +1,14 @@
+-- Archive notice added by solved-conjectures. Prove2Me accepted the following adaptation on 28 December 2026.
+-- https://prove2.me/submissions/fd37b079-2cdc-4715-a528-e847a670248d
+-- @garyholm changed the proof of the 1234-avoidance count to use the two
+-- second-largest theorems. The archive restores the original credit below.
+-- SPDX-License-Identifier: Apache-2.0
+-- Copyright 2026 Jaaaayden.
+-- Released under the Apache License, Version 2.0; see LICENSE.
+-- Proof written by Claude Opus 5.6 and Claude Opus 5.5 in an automated proving harness; see README.md.
+-- Uses the mission definitions from solved-conjectures (MIT).
+-- https://github.com/1337isnot1337/solved-conjectures/blob/660f80b8aa75a573f1bc283cbe1c57db55e24dbc/integrations/mission-proofs/Prove2MeSecondSmallestTerminalAvoidance_explicit_leading_term.lean
+-- End of archive notice.
 
 import Mathlib
 import Definitions.Def_Prove2MeSecondSmallestTerminalAvoidance

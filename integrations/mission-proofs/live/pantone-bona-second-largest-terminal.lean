@@ -1,3 +1,14 @@
+-- Archive notice added by solved-conjectures. Prove2Me accepted the following adaptation on 28 December 2026.
+-- https://prove2.me/submissions/dacaa50c-477b-4d9d-a3f7-145761c50ee3
+-- @garyholm combined the third-largest estimate with the second-largest corollary,
+-- renamed the conclusion and imported the all-length comparison.
+-- Corollary by OpenAI Codex for Cinna Davis, 27 December 2026.
+-- Both inputs come from Jaaaayden's proofs in PR 3077.
+-- https://github.com/1337isnot1337/solved-conjectures/pull/3077
+-- https://github.com/1337isnot1337/solved-conjectures/blob/660f80b8aa75a573f1bc283cbe1c57db55e24dbc/integrations/mission-proofs/Prove2MeThirdLargestTerminalAvoidance_explicit_leading_term.lean
+-- https://github.com/1337isnot1337/solved-conjectures/blob/660f80b8aa75a573f1bc283cbe1c57db55e24dbc/integrations/mission-proofs/Prove2MeSecondLargestTerminalAvoidance_explicit_leading_term.lean
+-- The inherited header refers to the original contribution.
+-- End of archive notice.
 -- SPDX-License-Identifier: Apache-2.0
 -- Contributed directly in this pull request; there is no other public copy.
 -- Helper declarations are in the namespace Prove2MeThirdLargestTerminalAvoidance.Proof_explicit_leading_term.

@@ -1,3 +1,10 @@
+-- Archive notice added by solved-conjectures. Prove2Me accepted the following adaptation on 28 December 2026.
+-- https://prove2.me/submissions/d591bf0a-5ed6-45ec-9db7-0d8b43a472ad
+-- @garyholm adapted Jaaaayden’s K-sequence proof to extract the C-sequence
+-- conclusion and changed the final statement.
+-- https://github.com/1337isnot1337/solved-conjectures/blob/660f80b8aa75a573f1bc283cbe1c57db55e24dbc/integrations/mission-proofs/k_positive_increasing.lean
+-- The inherited header refers to the original contribution.
+-- End of archive notice.
 -- SPDX-License-Identifier: Apache-2.0
 -- Contributed directly in this pull request; there is no other public copy.
 -- Helper declarations are in the namespace Prove2MeBesselWeightLimits.Proof_k_positive_increasing.
