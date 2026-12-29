@@ -8,6 +8,8 @@ For all $`n\ge0`$ and $`m\ge1`$, the big-descent fundamental quasisymmetric func
 
 Compressing colored decreasing runs turns the length of the longest increasing subsequence into the first row length in the Robinson–Schensted–Knuth correspondence. An alternating binomial transform of standard-tableau dimensions then gives nonnegative Schur coefficients.
 
+**Later work.** [Zixuan He’s 30 November 2026 abstract](https://api.datacite.org/dois/10.5281/zenodo.24668281) also reports Schur positivity on each layer with a specified longest increasing subsequence length. Summing the layers of length less than $`m`$ gives Conjecture 4.9. The [deposit](https://zenodo.org/records/24668282) was removed on 18 December. This comparison uses only the surviving abstract.
+
 [Proof](PROOF.md) · [Independent review and sources](AUDIT.md) · [Exact regression verifier](verify.py) · [Two-color and higher-Durfee checks](check_review.py) · [Research issue #330](https://github.com/1337isnot1337/solved-conjectures/issues/330)
 
 If you use this result, please credit the conjecture authors and Cinna Davis’s proof, and cite [the project](https://itsdavis.com/) and [the specific proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erz-big-descent-schur/PROOF.md).

@@ -8,6 +8,8 @@
 
 **Quantitative supplement:** [Matching-scale occupation estimates and two-sided inverse-polylogarithmic probability bounds](LOGARITHMIC-BOUNDS.md).
 
+**Application to enumeration.** [Zixuan He’s 30 November 2026 abstract](https://api.datacite.org/dois/10.5281/zenodo.24665800) uses both estimates on the proportion of separable derangements, namely convergence to zero and decay slower than every fixed inverse power, to argue that the counting series is not D-finite. The generating-function question is separate from the two limits. The [deposit](https://zenodo.org/records/24665801) was removed on 18 December. This comparison uses only the surviving abstract.
+
 **Later estimates.** [Hrishikesh Huilgolkar’s 3 December draft](https://github.com/hrishikeshio/math-proof-collection/blob/af3cc586a35b40b81eae784be554934db08aaa43/derangement-proportions/separable-derangement-constant.md#L3-L14) reports that the proportion is asymptotic to $`C/(\log n)^2`$ for a positive constant $`C`$. It credits the project’s tree and random walk representations and two-sided bounds. [F1Justin’s equation (2)](https://github.com/F1Justin/MathLab/blob/53ef110c72325f7b9aad09b8b042034da73202ca/research/phase-twelve/separable-asymptotics/README.md#L28-L44), [reported on 26 December](https://github.com/1337isnot1337/solved-conjectures/issues/442#issuecomment-8092431325), adds a relative correction of order $`\log\log n/\log n`$. Both manuscripts credit the earlier work. The project’s Lean statements do not include either refinement.
 
 ## External Lean proof of a mission statement
