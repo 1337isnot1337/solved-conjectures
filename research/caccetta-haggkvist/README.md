@@ -4,6 +4,8 @@
 
 Status: unresolved. Research checkpoint, 2026-11-23 CST. No solved-conjecture entry and no Lean verification claimed. Issue [#302](https://github.com/1337isnot1337/solved-conjectures/issues/302).
 
+**General degree bound.** [Anders Houlberg’s 23 December preprint](https://zenodo.org/records/25554266/files/caccetta_haggkvist_96a_palomar_v1.pdf#page=1) reports a Lean proof that minimum outdegree at least $`16933n/50000`$ forces a directed triangle. This improves on the older $`0.3465n`$ bound discussed in the November literature. The threshold is still above $`n/3`$, where the structural assumptions below matter.
+
 ## Target and literature
 
 For every finite loopless simple directed graph of order $n$ with minimum outdegree $r>0$, the directed girth is at most $\lceil n/r\rceil$. Original source: L. Caccetta and R. Häggkvist, *On minimal digraphs with given girth*, Congressus Numerantium 21 (1978), 181–187. The triangle case $r\ge n/3$ is a central unresolved threshold in extremal directed graph theory.

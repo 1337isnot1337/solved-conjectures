@@ -10,6 +10,8 @@ Here $F_1=F_2=1$ are the Fibonacci numbers. The [Bergeron–Ceballos–Küstner 
 
 **Earlier result.** [Shutao Jiang, Theorem 1.1](https://zenodo.org/records/23260785/files/q_fibonomial_en.pdf#page=1) (9 October 2026) proves unimodality for **all** widths and strict increase to the middle when both parameters are at least nine. This 24 November argument therefore gives a later proof in a restricted range. For widths four through eight its eventual **strict** conclusion goes beyond the strict range stated in that theorem. We claim no priority for those cases.
 
+**Effective threshold.** [Scott Schubr, 30 November](https://zenodo.org/records/24697207/files/Manuscript.pdf#page=1) gives the explicit sufficient range $`n\ge4`$, $`m\ge n^2+10n`$ for strict increase to the middle. This makes the fixed-width threshold below effective, including widths four through eight. Jiang’s earlier result is discussed above.
+
 ## 1. Exact pole estimate
 
 Fix $n\ge4$, write $w_j=F_j$, $W=\sum_{j=1}^n w_j$, and set $C=(W-1)/2$. Define $A(k)$ as the coefficient of $q^k$ in

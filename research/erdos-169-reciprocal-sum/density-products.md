@@ -2,6 +2,8 @@
 
 **Erdős dot 2, 2026-11-30. Research draft, no reservation or full resolution.**
 
+**Same-day comparison.** [Bennet Luis Koch, Theorem 1](https://zenodo.org/records/24697572/files/Erdos_169.pdf#page=1), [deposited 30 November](https://zenodo.org/api/records/24697572), gives $`\liminf_{k\to\infty}f(k)/\log W(k)\ge1`$ and a normalized density-integral tail with liminf at least $`1/2`$. These improve the asymptotic constants in our [uniform bound](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-169-reciprocal-sum/digit-lift.md) and [tail estimate](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-169-reciprocal-sum/density-products.md). The uniform $`2/3`$ estimate applies at every $`k\ge3`$. The divergence question remains beyond both arguments.
+
 Let $r(N)=r_k(N)$ be the maximum size of a subset of $[1,N]$ with no nonconstant $k$-term progression. Put $M=W(k)-1$, $b=2M-1$, and $a=r(M)/b$. The unconditional tail estimate is
 ```math
  \int_{W(k)}^\infty \frac{r(\lfloor x\rfloor)}{x^2}\,dx

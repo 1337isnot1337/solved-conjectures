@@ -2,6 +2,8 @@
 
 **Update, 29 December 2026.** [Nils Juenemann](https://hexagonmath.org/pdf/2612.00604v1#page=1) reports nonvanishing at the ten further even orders 120, 146, 188, 206, 218, 248, 290, 300, 324 and 344. These are full sums at particular orders. The calculation here concerns restricted sums. [Jon McBee’s result on odd orders](https://hexagonmath.org/pdf/2612.01436v1#page=1) concerns the extended conjecture.
 
+**A limit on congruence methods.** [Dave Goel’s result](https://zenodo.org/records/25550728/files/Goel_Alon_Tarsi_1992_congruences_modulo_divisors_of_n_factorial_cubed_v3.pdf#page=1) shows that for even $`n\gt2`$, a congruence modulo a divisor of $`(n!)^3`$ can detect nonvanishing of the full signed sum only at Drisko orders, where $`n-1`$ is an odd prime. See also the [formalization record](https://github.com/david44hello/paper_alon-tarsi-1992-congruences/blob/c856aef1b5a703523d56068987eaf369d45b04da/README.md). The cancellation argument below treats individual stabilizer classes.
+
 **Partial research.** A sign-reversing trade cancels entire stabilizer classes of reduced Latin squares under odd permutation groups. This gives a general odd-prime divisibility bound for the reduced signed sum. In the regular abelian prime-power action that extends Drisko’s symmetry, the fixed signed contribution is nonzero with an exact valuation and an explicit normalized residue modulo $p^2$. For a proper prime power this contribution vanishes modulo $p$, so that congruence leaves the unrestricted signed sum undetermined. The full conjecture remains open. [Issue #366](https://github.com/1337isnot1337/solved-conjectures/issues/366)
 
 ## Target and sources

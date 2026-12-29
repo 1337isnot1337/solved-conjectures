@@ -4,6 +4,8 @@
 
 [Eriksson’s audit](https://doi.org/10.5281/zenodo.24731752) reports Lean certificates for calculations in the Fan–Chen proof. That record alone does not establish an end-to-end formalization. We compared the statements without refereeing these preprints or rerunning the checks. The argument below assumes a special form of the list. Its $`n\ge3k`$ bound for those lists includes parameters outside the general ranges above.
 
+[Ali Uyar’s formalization report](https://zenodo.org/records/24765076/files/manickam-miklos-singhi.pdf#page=1) treats general weights for $`k=8,\ n\ge32`$, for $`n\ge46982k`$, and for $`n\ge3k^2`$. These are separate from the structured core and opposite pairs used here.
+
 Tracking issue: [#322](https://github.com/1337isnot1337/solved-conjectures/issues/322).
 
 **Status (2026-11-24):** Proven structural special case; no general solution, priority claim, or outside verification. This is not a fixed-$`k`$ computation.

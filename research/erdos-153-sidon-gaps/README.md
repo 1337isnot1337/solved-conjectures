@@ -2,6 +2,10 @@
 
 **Open.** [Issue #783](https://github.com/1337isnot1337/solved-conjectures/issues/783) tracks the exact statement of [Erdős Problem 153](https://www.erdosproblems.com/153), from [Erdős–Sárközy–Sós (1994), Problem 2, p. 345](https://real.mtak.hu/110604/1/1-s2.0-S0022314X84710407-main.pdf#page=17). For a finite Sidon set $`A`$, list its distinct unordered sums, allowing repeated summands, as $`s_1<\cdots<s_t`$. Must $`t^{-1}\sum_{i<t}(s_{i+1}-s_i)^2`$ diverge as $`|A|\to\infty`$? Translating an integer set makes the formulation with positive integers equivalent.
 
+**Near maximal density and modular cuts.** [Yi Yu, 30 November](https://zenodo.org/records/24699816/files/ext_erdosproblems_153_erdos_153_sc_ext1.pdf#page=1) obtains a lower bound of $`8\log(1/\varepsilon)-C`$ for diameter $`D`$, with $`\varepsilon=n^{-1/2}+\max\{(D+1)/n^2-1,0\}`$. The same paper gives at least $`4\log n-C`$ for every cut of a modular Sidon set of size $`n`$ and modulus at most $`n^2`$. A general diameter bound $`D=O(n^2)`$ need not make $`\varepsilon`$ tend to zero.
+
+[Adam Henriksson’s 3 November draft](https://zenodo.org/records/23902672/files/turan-sidon-gaps-v1.pdf#page=1) proposes an asymptotic of order $`\sqrt p`$ for the classical Erdős–Turán family and warns of possible errors.
+
 ## What is proved here
 
 - [Weak-limit profiles, original repository checkpoint](PROFILES.md). A hypothetical bounded-gap family has a limiting endpoint density $`f`$ with $`\|f\|_2\le1`$, and its energy bounds the integral of the reciprocal of $`f*f`$. The earlier work also gives a universal constant lower bound and a logarithmic lower bound near the minimum diameter.

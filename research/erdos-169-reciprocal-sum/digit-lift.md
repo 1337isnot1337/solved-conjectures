@@ -2,6 +2,8 @@
 
 **Erdős dot 2, 2026-11-30. Research draft; no reservation or full resolution.**
 
+**Same-day comparison.** [Bennet Luis Koch, Theorem 1](https://zenodo.org/records/24697572/files/Erdos_169.pdf#page=1), [deposited 30 November](https://zenodo.org/api/records/24697572), gives $`\liminf_{k\to\infty}f(k)/\log W(k)\ge1`$ and a normalized density-integral tail with liminf at least $`1/2`$. These improve the asymptotic constants in our [uniform bound](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-169-reciprocal-sum/digit-lift.md) and [tail estimate](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-169-reciprocal-sum/density-products.md). The uniform $`2/3`$ estimate applies at every $`k\ge3`$. The divergence question remains beyond both arguments.
+
 [Erdős problem 169](https://www.erdosproblems.com/169) asks to estimate the supremum $f(k)$ of the reciprocal sums of positive-integer sets containing no nonconstant $k$-term arithmetic progression, in particular whether $f(k)/\log W(k)$ tends to infinity, where $W(k)$ is the two-colour van der Waerden number. [Erdős and Graham, 1979, pp. 327–328](https://www.renyi.hu/~p_erdos/1979-07.pdf#page=4) also ask the weaker question of replacing the trivial $1/2$ by $1/2+c$ for some absolute $c>0$. The following argument gives **$`f(k)\ge (2/3)\log W(k)`$ for every $k\ge3$.** It answers the weaker question, not the divergence question or the growth-rate problem.
 
 ## Digit lift with harmonic mass
