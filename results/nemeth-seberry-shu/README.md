@@ -4,6 +4,10 @@ The 1979 conjecture predicted only $O(p)$ distinct permanent values among all bi
 
 [Yair Lavi’s entry for Minc Conjecture 27](https://yair-lavi.com/mincs-list/conjecture-27/index.html) credits Cinna Davis and GPT-6.2 Astra for the 20 November disproof and its quadratic refinement. The entry reports an independent check and distinguishes the question with a fixed number of ones per row. It describes the November arguments, which are separate from the current Lean proof.
 
+**Related permanent estimates.** [Peter McCullagh](https://arxiv.org/pdf/1205.5723#page=4) stated the determinant approximation with an $`O(1/n)`$ logarithmic error for moderate-deviation sequences. [Andrea Ottolini and Shannon Starr, p. 3](https://arxiv.org/pdf/2605.25274v3#page=3) explain why the passage from individual coefficients to the determinant requires control of the remainder.
+
+After the [20 November counting argument](https://github.com/1337isnot1337/solved-conjectures/commit/1c3524d2454e376b466b7ee5f270d1a3def6729c), Dilan Steven Mejia gave a first correction with uniform $`O(n^{-2})`$ remainder for doubly stochastic matrices with entries $`O(1/n)`$ and a fixed singular gap. See [the queens paper, pp. 56–58](https://doi.org/10.5281/zenodo.24476033) and [the Latin rectangle paper, Lemma A.7](https://doi.org/10.5281/zenodo.24596541). [Brice Pouly, Theorem 1.1](https://hexagonmath.org/pdf/2612.02156v1#page=2) gives a relative $`O(1/n)`$ error with an averaged third-moment bound and a fixed singular gap. These estimates cover the dense analytic step. Counting distinct values also requires constructing and separating the binary circulants.
+
 - [Proof, checked in Lean](PROOF.md)
 - [Original written disproof](../../docs/nss/original-disproof.md)
 - [Lean bound on weighted counts of numbered cores](../../lean/Conjectures/NemethSeberryShuCoreCountBounds.lean) for the middle-density refinement by OpenAI Codex and Cinna Davis. It converts a count of numbered encodings into the weighted majorant.
