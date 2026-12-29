@@ -6020,6 +6020,10 @@ The Lean module [`SubmaximalMinorsGin.lean`](../lean/Conjectures/SubmaximalMinor
 
 The Lean module [`ErdosTuranConjugacyClassOrders.lean`](../lean/Conjectures/ErdosTuranConjugacyClassOrders.lean) proves the limit law, Theorems A and B with their rates and the prime number theorem with the remainder that they use. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-turan-conjugacy-class-orders/FORMALIZATION.md).
 
+## Barnea and coauthors on commensurators of free pro-p groups of different ranks
+
+The Lean module [`FreeProPCommensuratorRank.lean`](../lean/Conjectures/FreeProPCommensuratorRank.lean) proves the theorem, both corollaries, the five lemmas and the standard facts they use, for all primes and all finite ranks at least two. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/free-pro-p-commensurator-rank/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

@@ -2872,3 +2872,4 @@ import Conjectures.PathwidthFourBlowups
 import Conjectures.FreeProPPerfectAutomorphisms
 import Conjectures.BbkNonnegativeNumerators
 import Conjectures.WiredMinimalSpanningForestEnds
+import Conjectures.FreeProPCommensuratorRank

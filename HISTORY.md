@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Lean proof on commensurators of free pro-p groups
+
+New Lean modules prove [when the commensurators of two free pro-p groups of finite rank are isomorphic](results/free-pro-p-commensurator-rank/FORMALIZATION.md). Every abstract isomorphism is induced by an isomorphism of open subgroups, and every abstract automorphism is inner.
+
 ## 29 December 2026 — Partial Lean proof on wired minimal spanning forests
 
 New Lean modules prove [a condition under which every tree of the wired minimal spanning forest has one end](results/wired-minimal-spanning-forest-ends/FORMALIZATION.md), without any symmetry of the graph. The answer for nonunimodular transitive graphs is derived from two published percolation theorems, which are not proved in Lean.

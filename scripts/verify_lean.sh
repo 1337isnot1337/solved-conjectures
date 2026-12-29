@@ -11711,6 +11711,13 @@ modules=(
   Conjectures.WiredMinimalSpanningForestEnds.Lines
   Conjectures.WiredMinimalSpanningForestEnds.OneEnd
   Conjectures.WiredMinimalSpanningForestEnds
+  Conjectures.FreeProPCommensuratorRank.Commensurated
+  Conjectures.FreeProPCommensuratorRank.Facts
+  Conjectures.FreeProPCommensuratorRank.FreeFactor
+  Conjectures.FreeProPCommensuratorRank.Graph
+  Conjectures.FreeProPCommensuratorRank.Topology
+  Conjectures.FreeProPCommensuratorRank.Transport
+  Conjectures.FreeProPCommensuratorRank
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

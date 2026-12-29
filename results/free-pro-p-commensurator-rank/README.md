@@ -24,4 +24,4 @@ In the second case let $`m`$ be the rank of $`N_E`$. Since the graph is dense in
 
 ## Verification
 
-This is a written proof, with no Lean formalization or external refereeing. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/free-pro-p-commensurator-rank/AUDIT.md) records two independent internal readings and the search for earlier work.
+**Lean status:** full. The theorem, its corollaries and all lemmas are [formalized in Lean](FORMALIZATION.md) without assumptions. There is no external refereeing. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/free-pro-p-commensurator-rank/AUDIT.md) records two independent internal readings and the search for earlier work.
