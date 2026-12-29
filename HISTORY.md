@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Lean proof of Żak’s graph packing conjecture for large orders
+
+New Lean modules prove [the large-order form of Żak’s graph packing conjecture](results/zak-graph-packing/FORMALIZATION.md), with the unique failure at the next integer. They also prove the sharp size theorem, the square theorem and the large-order self-packing theorem.
+
 ## 29 December 2026 — Lean proof on the rate of equidistribution for self-similar measures
 
 New Lean modules prove [a discrepancy rate for self-similar measures without atoms](results/effective-self-similar-normality/FORMALIZATION.md) in every integer base for which some contraction ratio has irrational logarithm. This answers Problem 4.1 of Algom. The joint and power-saving versions are included.
