@@ -36,6 +36,20 @@ Fix the deletion v pure k. The card isomorphism U acts as C on f and an involuti
 
 Globally the two balanced sign lines perpendicular to f_0 are fixed irrespective of v. Every pure k omission chooses one of those two lines for r_0 and one for t_0. The r_0 line must have exactly four matched survivors (two of each sign); its un-deleted count is four if v is not on that line, five if it is. The t_0 line counts balance after omitting v. These are necessary attachment-count equations, not sufficiency for decks. In particular exterior vertices cannot be ignored: they may supply the required r_0 columns.
 
+## 3a. Pure k cannot supply the checkerboard partners
+
+The degree condition actually strengthens to equality of the full degrees on f, and every pure k vertex is either joined to all of f or to none.
+
+Let d be the four-vector of full f degrees and let a_v be the f adjacency column of a pure k vertex v. Section 2 proves d-a_v is constant on the four sites for every such v. Hence all pure k columns have the same projection perpendicular to the constant vector. If d is nonconstant, its projected value is nonzero. Two binary columns differing by a constant and nonconstant must be identical: the only distinct binary columns differing by a constant are the two constant columns. Therefore all pure k columns must equal one fixed nonconstant binary column a.
+
+The mixed pair has equal k signs, say alpha in {1,-1}, and opposite l signs. The two columns from these sites to f are complementary, since on the f-l block the discrepancy changes every binary edge with opposite signed l entries. Their sum is the all-ones column on f. Balance of k implies its signed sum on pure k sites is -2 alpha. But A k has no f component (the midpoint preserves shores and the only cross term involving k maps into g because k is perpendicular to l). This gives, on f,
+
+    0 = (A k)|f = alpha 1 - 2 alpha a,
+
+impossible for a binary vector. Thus d is constant, and each a_v is constant as well. In particular pure k vertices cannot be the r_0 or t_0 attachment partners of section 3. The global r_0 line for any admissible C has exactly two columns of each sign, and the perpendicular t_0 line has equal sign counts already before deletion. No five-column r_0 alternative remains in this subbranch.
+
+The same identity A k|f=0 shows that the signed sum of k on pure k vertices joined to all f is -alpha, and the signed sum on pure k vertices joined to none is -alpha as well. Both classes are nonempty and each has odd cardinality. These are additional necessary conditions, still allowing arbitrary neutral exterior.
+
 ## 4. Scope and audit
 
 The four-site support deduction only invokes matched omissions at pure k sites, which are fixed by the tiny g transposition. The tridiagonal path proves all invisible roots simple and visible at those omissions, so the residual skew rank is zero. The first nonzero changed row term after realignment is quadratic in A, even though its adjacency row itself is unchanged at v. Equality of aligned resolvent diagonals is proved after the realignment, not assumed from the scalar case. The cycle is actual, not merely a compressed matching, because four changed unique sites already exhaust the maximum union at skew rank two. The exterior pattern equations use the actual simple-card isomorphism and all surviving columns, with no exterior symmetry assumption. The scalar 5f/6e branches are fully closed in earlier files; this nonscalar repeated-pair subbranch remains open. Other leaf sizes and core types remain open.
