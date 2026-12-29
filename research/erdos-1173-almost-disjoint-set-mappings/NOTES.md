@@ -1,5 +1,7 @@
 # Erdős Problem #1173 — running notes
 
+**Correction to the 28 November search.** [Will Howe, Grant Huffman, Jensen Kohlmeyer and Liam Kruer](https://hexagonmath.org/pdf/2611.00784v1#page=1) had already given a counterexample at the successor of an uncountable cardinal $`\mu`$ of countable cofinality under $`2^\mu=\mu^+`$. Take $`\mu=\aleph_\omega`$ under GCH. [Alex Gomez and Divij Motwani](https://github.com/divij-mot/erdos1173/blob/e473185945ca3fc44a9d1c6a1ac49e0924cec2fd/paper.pdf#page=1) give a diamond construction for the stated case. See their [Palomar registration](https://data.palomar-registry.org/entries/PALOMAR-2026-12-05-000026-v1.json) and the [project discussion](https://github.com/1337isnot1337/solved-conjectures/issues/1145#issuecomment-7654634154). The table below records what the original search found.
+
 Problem (Erdős–Hajnal; [Va99, 7.88]; Komjáth, *The Erdős–Hajnal problem list*, Bull. Symb. Log. 31 (2025) 418–461,
 Problem 35 [Ko25b]). Assume GCH. Let $`f:\omega_{\omega+1}\to[\omega_{\omega+1}]^{\le\aleph_\omega}`$ be a set mapping
 ($`\alpha\notin f(\alpha)`$) with $`|f(\alpha)\cap f(\beta)|<\aleph_\omega`$ for $`\alpha\ne\beta`$. Must there be a free set

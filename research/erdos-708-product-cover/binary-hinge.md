@@ -1,5 +1,7 @@
 # An additive-error threshold-two inequality for every set of primes
 
+**Scope.** [Ali Romman’s Lean theorem](https://github.com/aliromman/math/blob/96b1fe6931e208eac114c9d70b424017af5d360d/conjectures/ErdosSuranyi708/Proof.lean#L24-L30) already gives the factor-two bound for every positive input size. See [the chronology](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-708-product-cover/almost-all-shifts.md) for its 28 November release and later refinements. The binary-weight estimate below concerns a particular method and leaves the full fractional dual untreated.
+
 Let $I$ be any interval of $M\ge3$ positive integers. For any set of primes $P$ define $X(b)=\sum_{p\in P}v_p(b)$ and $H_s(x)=\max(0,x-s)$. Then, with an absolute constant,
 
 ```math
