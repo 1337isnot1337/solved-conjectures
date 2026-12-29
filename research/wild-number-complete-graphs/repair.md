@@ -204,7 +204,7 @@ Here $`B,C,\sigma`$ depend on the test and $`k`$. The checker rounds $`B,A(z,g),
 | Protect, $`\eta=6`$ | 41902 | 8664 | 6581 | 4222 | 61369 |
 | Protect, $`\eta=51`$ | 27830 | 6003 | 4617 | 3010 | 41460 |
 
-By the [starting count](avoidance.md), twice the winning probability plus the eligible probability is at least 66,520 per million, rising to at least 101,610 when there are at most 311 distinct rooted triples. Use the latter for All. Subtract the exceptional total and divide by two for the stated guarantees. The All bound exceeds the general starting count, so the cost-one conclusion retains its extra hypothesis.
+By the [starting count](avoidance.md), twice the winning probability plus the eligible probability is at least 66,520 per million, rising to at least 101,610 when there are at most 311 distinct rooted triples. Use the latter for All. Subtract the exceptional total and divide by two for the stated guarantees. The All bound here exceeds the general starting count. The [refinement using repeated triples and marked blocks](cost-one.md) removes the extra hypothesis for cost one.
 
 ## Steiner colourings
 
