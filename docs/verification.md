@@ -6049,6 +6049,10 @@ The Lean module [`SubmaximalMinorsGin.lean`](../lean/Conjectures/SubmaximalMinor
 
 The Lean module [`ErdosTuranConjugacyClassOrders.lean`](../lean/Conjectures/ErdosTuranConjugacyClassOrders.lean) proves the limit law, Theorems A and B with their rates and the prime number theorem with the remainder that they use. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-turan-conjugacy-class-orders/FORMALIZATION.md).
 
+## Non-bent components of quadratic APN maps
+
+The Lean module [`QuadraticApnMaskBound.lean`](../lean/Conjectures/QuadraticApnMaskBound.lean) proves the preliminary facts of Section 1 of the written proof, equation (1) of the matrix argument and the bound $`\lvert N_F\rvert\ge2^m-1`$. The main theorem is stated as a proposition and is not proved. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/quadratic-apn-mask-bound/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

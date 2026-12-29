@@ -20149,7 +20149,22 @@ run_cmd do
     `HindmanStraussLargeness.exists_failure,
     `HindmanStraussLargeness.IsStronglyCentral.dilate,
     `HindmanStraussLargeness.isStronglyCentral_solPNat,
-    `HindmanStraussLargeness.odd_example]
+    `HindmanStraussLargeness.odd_example,
+    `QuadraticApnMaskBound.walsh_sq,
+    `QuadraticApnMaskBound.isBent_iff,
+    `QuadraticApnMaskBound.nonBent_eq,
+    `QuadraticApnMaskBound.existsUnique_rad,
+    `QuadraticApnMaskBound.rad_disjoint,
+    `QuadraticApnMaskBound.sum_rad_card,
+    `QuadraticApnMaskBound.det_eq_sum_fpfInv,
+    `QuadraticApnMaskBound.degLE_maskSet_indicator,
+    `QuadraticApnMaskBound.min_weight,
+    `QuadraticApnMaskBound.card_maskSet_ge,
+    `QuadraticApnMaskBound.rad_card_add_two_le,
+    `QuadraticApnMaskBound.card_S_bound,
+    `QuadraticApnMaskBound.card_nonBent_ge,
+    `QuadraticApnMaskBound.finrank_ker_add_le,
+    `QuadraticApnMaskBound.card_rad_add_mul_le]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

@@ -11801,6 +11801,11 @@ modules=(
   Conjectures.HindmanStraussLargeness.Rotation
   Conjectures.HindmanStraussLargeness.Sufficiency
   Conjectures.HindmanStraussLargeness
+  Conjectures.QuadraticApnMaskBound.Degree
+  Conjectures.QuadraticApnMaskBound.Kernel
+  Conjectures.QuadraticApnMaskBound.Masks
+  Conjectures.QuadraticApnMaskBound.Pfaffian
+  Conjectures.QuadraticApnMaskBound
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

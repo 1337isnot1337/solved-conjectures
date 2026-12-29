@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Partial Lean proof on non-bent components of quadratic APN maps
+
+New Lean modules prove [the preliminary part of the argument on non-bent components](results/quadratic-apn-mask-bound/FORMALIZATION.md): the Walsh square formula, the partition by radicals, the degree bound for the set of masks and the count of at least $`2^m-1`$ non-bent components. The main theorem, with the extra factor $`m`$, has no Lean proof.
+
 ## 29 December 2026 — Lean proof on matrix preimages of large sets
 
 New Lean modules prove [which rational matrices preserve D-sets, quasi-central sets and strongly central sets](results/hindman-strauss-largeness/FORMALIZATION.md). This gives the affirmative answer to Question 4.11 of Hindman and Strauss.
