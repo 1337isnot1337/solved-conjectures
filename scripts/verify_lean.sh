@@ -11497,6 +11497,24 @@ modules=(
   Conjectures.RamaniCrownBlocks.Range
   Conjectures.RamaniCrownBlocks.Turan
   Conjectures.RamaniCrownBlocks
+  Conjectures.BukhZeroSumSphere.Asymptotic
+  Conjectures.BukhZeroSumSphere.Defs
+  Conjectures.BukhZeroSumSphere.Eigen
+  Conjectures.BukhZeroSumSphere.Fixed
+  Conjectures.BukhZeroSumSphere.Formulas
+  Conjectures.BukhZeroSumSphere.Frames
+  Conjectures.BukhZeroSumSphere.Gauss
+  Conjectures.BukhZeroSumSphere.Haar
+  Conjectures.BukhZeroSumSphere.Kernel
+  Conjectures.BukhZeroSumSphere.Moments
+  Conjectures.BukhZeroSumSphere.Normal
+  Conjectures.BukhZeroSumSphere.Operator
+  Conjectures.BukhZeroSumSphere.Quad
+  Conjectures.BukhZeroSumSphere.Scalars
+  Conjectures.BukhZeroSumSphere.Score
+  Conjectures.BukhZeroSumSphere.Spectral
+  Conjectures.BukhZeroSumSphere.Tail
+  Conjectures.BukhZeroSumSphere
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

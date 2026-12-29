@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Lean proof of the bounds for zero-sum triples on the sphere
+
+New Lean modules prove [the asymptotic bound and the nine fixed bounds](results/bukh-zero-sum-sphere/FORMALIZATION.md) for the area of a set on the sphere without three points of sum zero. Bukh's question about one half stays open.
+
 ## 29 December 2026 — Lean proof on blocks for generalized crowns
 
 New Lean modules prove [the lower bound and the exact ratio for Ramani's crown blocks](results/ramani-crown-blocks/FORMALIZATION.md), with the classification of optimal pairs and the exception of order eight. Ramani's transfer to the linear Turán number is proved as well.

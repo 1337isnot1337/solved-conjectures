@@ -16,4 +16,4 @@ The proof counts an antipodal pair as $`+1`$ if both points are present, as $`-1
 
 [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-zero-sum-sphere/PROOF.md) · [Checks and independent review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-zero-sum-sphere/REVIEW.md) · [Sources and scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-zero-sum-sphere/PRIOR-ART.md)
 
-**Lean status.** Not formalized. An independent internal reader checked the written argument and the rational bounds.
+**Lean status:** full. The asymptotic bound and all nine fixed bounds are [formalized in Lean](FORMALIZATION.md) without assumptions. Bukh's question itself stays open. An independent internal reader checked the written argument and the rational bounds.

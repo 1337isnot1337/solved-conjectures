@@ -5962,6 +5962,10 @@ The Lean module [`SubmaximalMinorsGin.lean`](../lean/Conjectures/SubmaximalMinor
 
 The Lean module [`RamaniCrownBlocks.lean`](../lean/Conjectures/RamaniCrownBlocks.lean) proves the lower bound, the exact ratio in the stated range, the classification of the optimal pairs, the exception of order eight and the bound for the linear Turán number. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/ramani-crown-blocks/FORMALIZATION.md).
 
+## Zero-sum triples on the sphere
+
+The Lean module [`BukhZeroSumSphere.lean`](../lean/Conjectures/BukhZeroSumSphere.lean) proves the asymptotic bound with an absolute constant and the nine fixed bounds. The question whether the density is one half stays open. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/bukh-zero-sum-sphere/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite
