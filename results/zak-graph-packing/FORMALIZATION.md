@@ -1,5 +1,7 @@
 # Lean formalization of the graph packing theorems
 
+[Farzan Ahmed Hossain](https://github.com/1337isnot1337/solved-conjectures/pull/3839) contributed the Lean formalization with Claude Opus 5.6. The written proof is by OpenAI Codex and Cinna Davis.
+
 The module covers every theorem of the [mixed theorem paper](PROOF.md) and of the [square theorem paper](SQUARE.md). No cited theorem is assumed. All names below are in the namespace `ZakGraphPacking`.
 
 [Lean source](../../lean/Conjectures/ZakGraphPacking.lean)
