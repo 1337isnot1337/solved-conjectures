@@ -31,4 +31,4 @@ The proof gives more. For every metrizable space $`X`$ there is such a subspace 
 
 The proof works in ZFC and uses no computation. The harder question of Gutev and Nogura on selections for all closed sets stays open here.
 
-**Lean status.** Not formalized. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3285).
+**Lean status:** full. Both theorems, the answers to Questions 14, 15 and 16 and Remarks 1 and 2 are [formalized in Lean](FORMALIZATION.md). See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3285).

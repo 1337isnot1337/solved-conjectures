@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Lean proof on weak selections for metrizable spaces
+
+New Lean modules answer [Questions 14, 15 and 16 of Gutev’s survey](results/weak-selections-metrizable/FORMALIZATION.md) in the negative with one zero-dimensional metrizable space that is not strongly zero-dimensional.
+
 ## 28 December 2026 — Lean proof on Pach’s selection constant
 
 New Lean modules prove [the order of growth of Pach’s selection constant](results/pach-selection-constant/FORMALIZATION.md), with a proof of the known upper bound.

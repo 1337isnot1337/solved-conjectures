@@ -19582,7 +19582,20 @@ run_cmd do
     `PachSelectionConstant.exists_selection_of_measures,
     `PachSelectionConstant.exists_diagonal_scaling,
     `PachSelectionConstant.exists_diagonal_scaling_norm,
-    `PachSelectionConstant.isPachConstant_iff]
+    `PachSelectionConstant.isPachConstant_iff,
+    `WeakSelectionsMetrizable.theorem_1,
+    `WeakSelectionsMetrizable.theorem_2,
+    `WeakSelectionsMetrizable.question_14,
+    `WeakSelectionsMetrizable.question_14_general,
+    `WeakSelectionsMetrizable.question_15,
+    `WeakSelectionsMetrizable.question_16,
+    `WeakSelectionsMetrizable.question_16_example,
+    `WeakSelectionsMetrizable.single_example,
+    `WeakSelectionsMetrizable.remark_1,
+    `WeakSelectionsMetrizable.remark_2,
+    `WeakSelectionsMetrizable.covDim_eq_zero_of_partitions,
+    `WeakSelectionsMetrizable.exists_zeroDim_not_separated,
+    `WeakSelectionsMetrizable.Suborderable.covDim_eq_zero]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

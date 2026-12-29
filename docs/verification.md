@@ -5886,6 +5886,10 @@ The Lean module [`DurenTauberianCoefficients.lean`](../lean/Conjectures/DurenTau
 
 The Lean module [`NonPeakPointsFinitePaths.lean`](../lean/Conjectures/NonPeakPointsFinitePaths.lean) proves both theorems for every compact plane set, with the cited facts on peak points and Gleason parts. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/non-peak-points-finite-paths/FORMALIZATION.md).
 
+## Gutev’s question on weak selections
+
+The Lean module [`WeakSelectionsMetrizable.lean`](../lean/Conjectures/WeakSelectionsMetrizable.lean) constructs one space that answers Questions 14, 15 and 16 of Gutev’s survey in the negative, and proves the general theorem on dimension. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/weak-selections-metrizable/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite
