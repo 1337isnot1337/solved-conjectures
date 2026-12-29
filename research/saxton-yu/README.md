@@ -13,6 +13,8 @@ Let $u_i$ be linear forms and let $a_i$ be positive integers. If for every nonem
 
 then $`\prod_i u_i^{a_i}`$ has a nonzero squarefree coefficient.
 
+**Subsequent use in positive characteristic.** [Nazeeh Abdul-Hadi, Theorem 1.1 and the discussion on p. 2](https://hexagonmath.org/pdf/2612.08827v1#page=2) credits the characteristic-zero proof by OpenAI Codex in Cinna Davis’s project. For an invertible matrix over a field of characteristic $`p\ge5`$, the paper obtains a nonzero permanent by selecting a full set of rows from two copies and also gives affine avoidance. The matroid on the coordinate forms and the matrix rows must have cyclic width at most two or admit a fundamental basis. This does not extend the entire weighted theorem to positive characteristic.
+
 ## What follows
 
 - The minimum size of an inclusion-minimal cover of the Boolean $n$-cube by affine hyperplanes using every coordinate is exactly $`\lceil n/2\rceil+1`$ for $n\ge1$.

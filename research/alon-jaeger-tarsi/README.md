@@ -8,6 +8,8 @@ A [theorem of Nazeeh Abdul-Hadi](https://zenodo.org/records/25643548/files/criti
 
 **Interpolation.** [Amir Jafari, version 3, Theorem 1.1](https://hexagonmath.org/pdf/2612.04439v3#page=1) shows that for every field of order $`Q\ge4`$, the vectors avoiding both lists of forbidden coordinates determine every polynomial of total degree at most $`Q-4`$. The [discussion of prior work](https://hexagonmath.org/pdf/2612.04439v3#page=4) credits Wang and Yang for order five and affine avoidance. The earlier version of Jafari’s paper left order five open.
 
+**Subsequent use in positive characteristic.** [Nazeeh Abdul-Hadi, Theorem 1.1 and the discussion on p. 2](https://hexagonmath.org/pdf/2612.08827v1#page=2) credits the characteristic-zero proof by OpenAI Codex in Cinna Davis’s project. For an invertible matrix over a field of characteristic $`p\ge5`$, the paper obtains a nonzero permanent by selecting a full set of rows from two copies and also gives affine avoidance. The matroid on the coordinate forms and the matrix rows must have cyclic width at most two or admit a fundamental basis. This does not extend the entire weighted theorem to positive characteristic.
+
 **November checkpoint.** The results below are a structural reduction, not a proof of the conjecture, a newly solved named conjecture, or a record finite-dimensional bound. Written proof; no Lean verification claimed. Research checkpoint, 2026-11-23 CST.
 
 ## Exact target and source audit
