@@ -158,7 +158,7 @@ The [three written proofs](https://github.com/1337isnot1337/solved-conjectures/b
 
 The [shifted-sum counterexamples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hsz-shifted-sums/README.md) have a written proof and an exhaustive check in degree five for the displayed six-variable example. The counterexamples were later [formalized in Lean](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hsz-shifted-sums/FORMALIZATION.md); the exhaustive check is not ported.
 
-Results without Lean formalization are listed in [Written results without Lean formalization](lean-status-written.md). These include the graph packing results for [Żak](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-graph-packing/README.md). The [self-embedding counterexamples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-self-embedding/README.md) have a written proof and a [separate computational classification](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-self-embedding/SUBCUBIC.md).
+Results without Lean formalization are listed in [Written results without Lean formalization](lean-status-written.md). The [self-embedding counterexamples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-self-embedding/README.md) have a written proof and a [separate computational classification](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zak-self-embedding/SUBCUBIC.md).
 
 The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pythagorean-averages/REVIEW.md) have independently checked written proofs without Lean formalization.
 
@@ -627,6 +627,8 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 | Liu–Song–Yuan on triple expansions of edge-critical trees | Complete | [Scope](../results/edge-critical-tree-triples/FORMALIZATION.md) |
 | Zhang–Zhou on uniformly positive entropy and threefold mixing | Complete | [Scope](../results/upe-higher-mixing/FORMALIZATION.md) |
 | Hindman–Strauss on matrix preimages of large sets | Complete | [Scope](../results/hindman-strauss-largeness/FORMALIZATION.md) |
+| Algom’s problem on the rate of equidistribution for self-similar measures | Complete | [Scope](../results/effective-self-similar-normality/FORMALIZATION.md) |
+| Żak’s graph packing conjecture for large orders | Complete | [Scope](../results/zak-graph-packing/FORMALIZATION.md) |
 
 The full verification receipts are collected in [Lean verification checkpoints, part 1](lean-checkpoints-1.md), [Lean verification checkpoints, part 2](lean-checkpoints-2.md).
 
