@@ -25,7 +25,8 @@ The paper leaves rounding and the range of orders unspecified. Our theorem gives
 * The proof gives the order-15 example in §1, finds the five large green cliques in §§2–3 and proves the exact bound and equality conditions in §§4–6. <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-three-colour-clique-covers/PROOF.md>
 * The review compares the printed question with the theorem, checks the argument and describes the scope of the literature search. <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-three-colour-clique-covers/REVIEW.md>
 
-OpenAI Codex developed the proof and checked the argument in separate review passes. This is a written proof without Lean verification or external refereeing.
+OpenAI Codex developed the proof and checked the argument in separate review passes. The written proof has not been externally refereed.
+
 **Lean status:** full. Lean proves the eventual maximum and characterizes all extremizers. The proof gives no explicit threshold or value at 15 vertices. [Maximum](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-three-colour-clique-covers/README.md#external-lean-proof-of-the-mission-goal) · [Equality cases](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-three-colour-clique-covers/README.md#external-lean-proof-of-a-mission-statement)
 
 <details>

@@ -24,7 +24,7 @@ We assign an ordinal to each finite monochromatic clique of at least three point
 
 The endpoint is Erdős and Rado, Corollary 1 to Theorem 34, <https://users.renyi.hu/~p_erdos/1956-02.pdf#page=33>. The positive consistency input is S. Todorčević, Theorems 1 and 5, <https://doi.org/10.1090/S0002-9947-1983-0716846-0>. For the earlier use of a finite bound at the final pair see P. Komjáth, <https://matwbn.icm.edu.pl/ksiazki/fm/fm155/fm15517.pdf#page=2>.
 
-OpenAI Codex developed the direct CH construction and wrote the proof. Separate OpenAI Codex reviews checked the underlying argument and source statements. This is a written result without Lean verification or external refereeing.
+OpenAI Codex developed the direct CH construction and wrote the proof. Separate OpenAI Codex reviews checked the underlying argument and source statements. The written proof has not been externally refereed.
 
 - Proof · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-countable-cliques/PROOF.md>
 - Source comparison and mathematical checks · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-countable-cliques/REVIEW.md>

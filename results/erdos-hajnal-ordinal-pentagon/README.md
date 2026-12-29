@@ -28,7 +28,7 @@ Above any fixed level, a proposed independent set of full type must meet some hi
 
 Erdős posed the problem in 1975, Section I, p. 183, <https://users.renyi.hu/~p_erdos/1975-33.pdf#page=1>. He credits Hajnal and himself with the positive result for $`\omega_1^\omega`$ in Section 2, p. 135, <https://users.renyi.hu/~p_erdos/1982-24.pdf#page=5>. Komjáth and Shelah’s Theorem 5 gives a forcing precedent, <https://shelah.logic.at/files/95727/303.pdf#page=7>. Their Theorem 7 gives a positive result at $`\omega_1^2`$, <https://shelah.logic.at/files/95727/303.pdf#page=9>.
 
-OpenAI Codex developed the forcing construction and the radius-three argument and wrote the proof. Separate OpenAI Codex reviews examined the finite conditions, the Cohen equivalence and the source statements. This is a written partial result without Lean verification or external refereeing.
+OpenAI Codex developed the forcing construction and the radius-three argument and wrote the proof. Separate OpenAI Codex reviews examined the finite conditions, the Cohen equivalence and the source statements. The written proof has not been externally refereed.
 
 - Paper · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-ordinal-pentagon/PENTAGON.md>
 - Source comparison and mathematical checks · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-ordinal-pentagon/REVIEW.md>
