@@ -1801,7 +1801,9 @@ Read the [proof](../results/bks-skew-normality/PROOF.md) with the [mixture calcu
 python3 results/bks-skew-normality/check_skew.py
 ```
 
-The script compares the insertion-shape major-index counts and determinant identities on all diagrams through seven cells after deleting empty lines. The convergence claims use the written proof.
+The script compares the insertion-shape major-index counts and determinant identities on all diagrams through seven cells after deleting empty lines. The finite checks do not test convergence.
+
+The Lean module [`BksSkewNormality.lean`](../lean/Conjectures/BksSkewNormality.lean) proves the Gaussian criterion for sequences with eventually positive standard deviation. If the size tends to infinity and the number of cells outside a longest row or column is eventually a fixed positive integer, Lean proves the corresponding limit law. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/bks-skew-normality/FORMALIZATION.md).
 
 ## Billey–Konvalinka–Swanson’s tableau log-concavity conjecture
 

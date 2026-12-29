@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Lean proof of the skew-tableau normality conjecture
+
+New Lean modules prove [the Gaussian criterion for the major index on skew tableaux](results/bks-skew-normality/FORMALIZATION.md), which is Conjecture 8.6 of Billey, Konvalinka and Swanson, and the limit laws at the boundary. The hook formula for straight shapes is adapted from the mission proof by Jaaaayden.
+
 ## 29 December 2026 — Lean proof of the diameter bound for neighbor counts
 
 New Lean modules prove [the linear and logarithmic diameter bounds](results/chen-diameter-conjecture/FORMALIZATION.md) for graphs with two local intersection numbers, with explicit constants.
