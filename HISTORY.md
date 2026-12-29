@@ -8,6 +8,10 @@ Prove2Me verified [eleven more goals](https://github.com/1337isnot1337/solved-co
 
 The [formalization guide](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/formalization.md) now counts both sides of the delay-period classification, fixed-index oscillation for the Xi coefficients and the lower general position product gap. It also records partial proofs for convex subsets, ordinal graphs and disjoint-type guessing. All six entries keep their earlier-work credits and remain unranked.
 
+## 29 December 2026 — Lean proof on matrix preimages of large sets
+
+New Lean modules prove [which rational matrices preserve D-sets, quasi-central sets and strongly central sets](results/hindman-strauss-largeness/FORMALIZATION.md). This gives the affirmative answer to Question 4.11 of Hindman and Strauss.
+
 ## 29 December 2026 — Lean proof on uniformly positive entropy and threefold mixing
 
 New Lean modules construct [minimal subshifts with uniformly positive entropy of order k and not of order k + 1](results/upe-higher-mixing/FORMALIZATION.md), for every k at least two. For k = 2 this gives the negative answer to Problem 7.4 of Zhang and Zhou.

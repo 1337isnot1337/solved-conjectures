@@ -20125,7 +20125,31 @@ run_cmd do
     `UpeHigherMixing.Tower.exists_free_places,
     `UpeHigherMixing.Tower.isIETuple,
     `UpeHigherMixing.Tower.coverCount_le_types,
-    `UpeHigherMixing.Tower.coverEntropy_cylinder]
+    `UpeHigherMixing.Tower.coverEntropy_cylinder,
+    `HindmanStraussLargeness.largeness_tfae,
+    `HindmanStraussLargeness.strongly_central_iff,
+    `HindmanStraussLargeness.pairs_dSet,
+    `HindmanStraussLargeness.pairs_quasiCentral,
+    `HindmanStraussLargeness.pairs_not_stronglyCentral,
+    `HindmanStraussLargeness.firstEntries_density,
+    `HindmanStraussLargeness.firstEntries_quasi,
+    `HindmanStraussLargeness.smallestIdeal_subsemigroup,
+    `HindmanStraussLargeness.map_form_mem,
+    `HindmanStraussLargeness.common_return,
+    `HindmanStraussLargeness.mem_closure_smallestIdeal,
+    `HindmanStraussLargeness.closure_smallestIdeal_add,
+    `HindmanStraussLargeness.density_of_piecewiseSyndetic,
+    `HindmanStraussLargeness.isPiecewiseSyndetic_iff_boxes,
+    `HindmanStraussLargeness.isQuasiCentral_iff,
+    `HindmanStraussLargeness.isStronglyCentral_iff,
+    `HindmanStraussLargeness.exists_side_idempotent,
+    `HindmanStraussLargeness.mem_iff_of_sparse,
+    `HindmanStraussLargeness.sparseChanges_of_distances,
+    `HindmanStraussLargeness.isStronglyCentral_signed,
+    `HindmanStraussLargeness.exists_failure,
+    `HindmanStraussLargeness.IsStronglyCentral.dilate,
+    `HindmanStraussLargeness.isStronglyCentral_solPNat,
+    `HindmanStraussLargeness.odd_example]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

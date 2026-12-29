@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 621 ranked results:** ✅ 409 verified · 🟡🟢 91 partial · ⬜ 121 none
+**Lean proofs of the 621 ranked results:** ✅ 410 verified · 🟡🟢 91 partial · ⬜ 120 none
 ## Results
 
 The table counts results. A single entry can address several questions or strengthen an earlier answer. The symbols describe Lean coverage of the listed result. See [proof credits](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/prior-art-audit-20261214/lean-credit.md), [third catalogue review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/third-catalogue-review-20261228.md) and [priority corrections](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/priority-20261228.md).
@@ -57,7 +57,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **61.** [Erdős’s nine-color critical graph conjecture](results/erdos-917-critical-graphs/) | ✅ | **347.** [Rivero's tail-equivalence conjecture](results/rivero-tail-equivalence/) | ✅ |
 | **62.** [Erdős’s edge-deletion question at fixed dichromatic number](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-vertex-critical-orientations/README.md) | 🟡 | **348.** [McNamara–Steingrímsson’s interval rank-unimodality conjecture](results/mcnamara-steingrimsson-rank-unimodality/) | ✅ |
 | **63.** [Erdős’s additive irreducibility conjecture for perturbed squares](results/erdos-perturbed-squares/) | ✅ | **349.** [Yu’s question on generic initial ideals of submaximal minors](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/submaximal-minors-gin/README.md) | 🟡 |
-| **64.** [Hindman–Strauss on matrix preimages of large sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-largeness/README.md) | ⬜ | **350.** [Pereira–Plosker's trumping conjecture at a boundary zero](results/pereira-plosker-trumping/) | 🟡 |
+| **64.** [Hindman–Strauss on matrix preimages of large sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-largeness/README.md) | ✅ | **350.** [Pereira–Plosker's trumping conjecture at a boundary zero](results/pereira-plosker-trumping/) | 🟡 |
 | **65.** [Davies–Kang occupancy conjecture](results/davies-kang-occupancy/) | ✅ | **351.** [Johnson's conjecture](results/johnson-pfaffian/) | ✅ |
 | **66.** [Benjamini–Schramm on minimal spanning forests and uniqueness](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/benjamini-schramm-minimal-spanning-forests/README.md) | ⬜ | **352.** [Roos–Seiringer's conjecture](results/roos-seiringer-kernel/) | 🟢 |
 | **67.** [Lyons–Peres on the uniqueness threshold and invariant spanning trees](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/uniqueness-threshold-invariant-spanning-trees/README.md) | ⬜ | **353.** [Jeffries’s hypertournament conjecture](results/jeffries-hypertournaments/) | ✅ |

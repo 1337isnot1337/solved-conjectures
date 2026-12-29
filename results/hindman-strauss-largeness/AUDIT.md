@@ -30,7 +30,7 @@ Three independent internal readers, two Codex and one Claude, checked the comple
 
 One of the two Codex readers also checked the full strong centrality argument, SHA-256 `b2f1aba227d784e64c0d748085b7ddaf5b659d7f935b51bb60f5f00c38c9f658`, against Theorem 4.3 and the rank paragraph. The reading included both signs, separation across scales, the integer contradiction, clearing denominators and the lift in the prescribed left ideal.
 
-These written readings on 27 December 2026 found no gap. The arguments use no computational certificate. They have no external referee report or Lean verification.
+These written readings on 27 December 2026 found no gap. The arguments use no computational certificate. They have no external referee report. A [Lean formalization](FORMALIZATION.md) was added later.
 
 ## Search for earlier answers
 

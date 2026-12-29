@@ -4,21 +4,21 @@ The [28 December Prove2Me submissions](https://github.com/1337isnot1337/solved-c
 
 On 29 December we compared the archived proofs with six unranked claims. They cover [the delay periods](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/steinerberger-one-sided-delay-rigidity/README.md), [Xi differences](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/wang-yang/README.md) and [the product gap](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/welton-khudairi-tuite-lower-gp-product/README.md) in full. The [convex-subset estimates](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hammer-838/README.md), [ordinal transfer](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-ordinal-square-chromatic/README.md) and [guessing theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/lambie-hanson-uhrik-disjoint-type-guessing/README.md) cover parts of the corresponding entries.
 
-[Jayden’s six mission proofs](https://github.com/1337isnot1337/solved-conjectures/pull/3800) prove the visit-class limit, fair-coin tie test and three-colour covers. Favourite sites and edge deletion are partial.
+[Jayden’s six missions](https://github.com/1337isnot1337/solved-conjectures/pull/3800) prove the visit-class limit, fair-coin tie test and three-colour covers. Favourite sites and edge deletion remain partial.
 
-Lean covers the [random series and part of the lemniscate bound](verification.md#random-series-and-weighted-lemniscates).
+Lean covers [random series and part of the lemniscate bound](verification.md#random-series-and-weighted-lemniscates).
 
-Farzan Ahmed Hossain and Claude Opus 5.6 added [two group results](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification.md#group-results), one partial. See their [previous five](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification.md#three-lean-proofs-and-two-partial-results) and [earlier work](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification.md#twelve-lean-formalizations).
+Farzan Ahmed Hossain and Claude Opus 5.6 added [three proofs](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification.md#trees-matrices-and-entropy). See [two group results](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification.md#group-results), one partial, [five more](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification.md#three-lean-proofs-and-two-partial-results) and [twelve earlier proofs](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification.md#twelve-lean-formalizations).
 
-[Eleven proofs on 28 December](https://github.com/1337isnot1337/solved-conjectures/pull/3756) completed five ranked claims on two ovals in odd degrees, two line-crossing bounds and the fixed-time law for cube centres. Record times are separate.
+[Eleven proofs on 28 Dec](https://github.com/1337isnot1337/solved-conjectures/pull/3756) settled five ranked claims on two ovals in odd degrees, two crossing bounds and cube centres at fixed times. Record times are separate.
 
-[Nine proofs checked on 28 December](../integrations/mission-proofs/README.md#reproduce-the-checks) cover analysis, graph theory, set theory and geometry. See the [remaining gaps](lean-status-partial.md).
+[Nine checks on 28 Dec](../integrations/mission-proofs/README.md#reproduce-the-checks) cover analysis, graphs, sets and geometry. See [open gaps](lean-status-partial.md).
 
-Compare [mission statements](verification/mission-statements-20261226.md) with [ranked claims and gaps](verification/prove2me-20261226.md).
+Compare [missions](verification/mission-statements-20261226.md) with [ranked claims and gaps](verification/prove2me-20261226.md).
 
-[Recent Lean proofs](../HISTORY.md). The [half-rank test](https://github.com/1337isnot1337/solved-conjectures/pull/3109) for ideal clutters now has a Lean proof. Prove2Me accepted the [upper-tail bound for restricted two-stamp bases](https://prove2.me/submissions/b85119d8-92c9-40f3-9301-b7fb91e1d0be) and its three supporting lemmas.
+[Recent proofs](../HISTORY.md). The [half-rank test](https://github.com/1337isnot1337/solved-conjectures/pull/3109) for ideal clutters is formalized. Prove2Me accepted the [upper-tail bound for restricted two-stamp bases](https://prove2.me/submissions/b85119d8-92c9-40f3-9301-b7fb91e1d0be) and three lemmas.
 
-The [28 December review](verification/lean-scope-20261228.md) lists hypotheses and gaps in eight partial Lean proofs.
+The [28 December review](verification/lean-scope-20261228.md) lists gaps and assumptions in eight partial proofs.
 
 ## Balachandran–Mathew–Mishra’s linear rank question
 

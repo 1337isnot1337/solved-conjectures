@@ -30,6 +30,16 @@
 | [Disjoint convex tilings](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/disjoint-convex-tilings/FORMALIZATION.md) | The regularity theorem rules out disjoint tilings in weakly compactly generated Banach spaces, including Hilbert spaces. | [#3805](https://github.com/1337isnot1337/solved-conjectures/pull/3805) | [Run 52432621531](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52432621531/job/162195888571) |
 | [Packing and covering constants](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hilbert-renorming-packing-constant/FORMALIZATION.md) | Partial. Lean proves the product theorem. The norm using 400 coordinates and the answer to Problem 7.4 assume Levenshtein’s packing bound. | [#3806](https://github.com/1337isnot1337/solved-conjectures/pull/3806) | [Run 52433590502](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52433590502/job/162199153510) |
 
+## Trees, matrices and entropy
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed these three Lean formalizations with Claude Opus 5.6.
+
+| Result | What Lean proves | Contribution | Lean check |
+| --- | --- | --- | --- |
+| [Triples from edge-critical trees](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/edge-critical-tree-triples/FORMALIZATION.md) | The counterexample works for every n ≥ 21. The exact maximum n² − 41 and uniqueness up to relabeling hold for sufficiently large n. The proof gives no numerical threshold for the maximum. | [#3829](https://github.com/1337isnot1337/solved-conjectures/pull/3829) | [Run 52489952520](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52489952520/job/162385705989) |
+| [Matrix preimages of large sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-largeness/FORMALIZATION.md) | Image partition regularity characterizes preservation of D-sets and of quasi-central sets. Preservation of strongly central sets requires nonnegative entries and linear independence of the distinct rows. These conditions suffice. | [#3832](https://github.com/1337isnot1337/solved-conjectures/pull/3832) | [Run 52495665548](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52495665548/job/162404756705) |
+| [Uniformly positive entropy](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/upe-higher-mixing/FORMALIZATION.md) | For each k ≥ 2 a minimal subshift has uniformly positive entropy of order k but fails it at order k + 1. At k = 2 this subshift fails threefold mixing. | [#3833](https://github.com/1337isnot1337/solved-conjectures/pull/3833) | [Run 52494632450](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52494632450/job/162401355650) |
+
 ## Group results
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed both Lean formalizations with Claude Opus 5.6.
@@ -368,6 +378,8 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 ## Zhang–Zhou on uniformly positive entropy and threefold mixing
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/upe-higher-mixing/PROOF.md) is written and uses no computation. It cites a theorem of Kerr and Li on entropy tuples. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/upe-higher-mixing/REVIEW.md) gives the reviewed version and the points checked, and the [sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/upe-higher-mixing/SOURCES.md) describe the search for earlier work.
+
+The Lean module [`UpeHigherMixing.lean`](../lean/Conjectures/UpeHigherMixing.lean) constructs the minimal subshift for every $`k\ge2`$, proves its uniformly positive entropy of order $`k`$ and the failure of order $`k+1`$, and answers Problem 7.4 negatively at $`k=2`$. The proof derives the direction of the Kerr–Li result that it needs. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/upe-higher-mixing/FORMALIZATION.md).
 
 ## García-Ramos–Li on minimal actions with uniformly positive mean dimension
 
@@ -1758,7 +1770,9 @@ Check in the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/ma
 
 ## Matrix preimages of large sets
 
-The [first proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-largeness/PROOF.md) uses a uniform density bound in (6) and a fixed compact minimal left ideal in (8). Check how the diagonal rows and the extra grid transfer both conclusions to the input variables. In the [strong centrality proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-largeness/STRONG.md), the interval selector is constant on each minimal left ideal, and the obstruction uses every nonzero relation among distinct rows. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-largeness/AUDIT.md) distinguishes the rank question from Question 4.11. Both proofs are written, with no computational certificate or Lean verification.
+The [first proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-largeness/PROOF.md) uses a uniform density bound in (6) and a fixed compact minimal left ideal in (8). Check how the diagonal rows and the extra grid transfer both conclusions to the input variables. In the [strong centrality proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-largeness/STRONG.md), the interval selector is constant on each minimal left ideal, and the obstruction uses every nonzero relation among distinct rows. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-largeness/AUDIT.md) distinguishes the rank question from Question 4.11.
+
+The Lean module [`HindmanStraussLargeness.lean`](../lean/Conjectures/HindmanStraussLargeness.lean) proves both matrix classifications and the consequences for Schur pairs. Image partition regularity characterizes preservation of D-sets and of quasi-central sets. For strongly central sets the entries must be nonnegative and the distinct rows must be linearly independent. These conditions also suffice. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/hindman-strauss-largeness/FORMALIZATION.md).
 
 ## Four strictly different conclusions of the central sets theorem
 
@@ -6034,10 +6048,6 @@ The Lean module [`SubmaximalMinorsGin.lean`](../lean/Conjectures/SubmaximalMinor
 ## Erdős–Turán on orders of conjugacy classes
 
 The Lean module [`ErdosTuranConjugacyClassOrders.lean`](../lean/Conjectures/ErdosTuranConjugacyClassOrders.lean) proves the limit law, Theorems A and B with their rates and the prime number theorem with the remainder that they use. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-turan-conjugacy-class-orders/FORMALIZATION.md).
-
-## Zhang–Zhou on uniformly positive entropy and threefold mixing
-
-The Lean module [`UpeHigherMixing.lean`](../lean/Conjectures/UpeHigherMixing.lean) constructs the minimal subshift for every $`k\ge2`$, proves its uniformly positive entropy of order $`k`$ and the failure of order $`k+1`$, and negates the statement of Problem 7.4. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/upe-higher-mixing/FORMALIZATION.md).
 
 ## The separable derangement limit
 

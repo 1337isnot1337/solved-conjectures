@@ -1,5 +1,7 @@
 # Lean formalization
 
+[Farzan Ahmed Hossain](https://github.com/1337isnot1337/solved-conjectures/pull/3833) contributed the Lean formalization with Claude Opus 5.6. The written proof is by Claude and Cinna Davis.
+
 The theorem of the [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/upe-higher-mixing/PROOF.md) is proved in Lean 4 with Mathlib, for every $`k\ge2`$ and without unproved hypotheses. The sources are
 
 - [the main module](../../lean/Conjectures/UpeHigherMixing.lean) with Sections 4 to 6 for the subshift and the final theorems,
