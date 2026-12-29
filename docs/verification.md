@@ -6165,6 +6165,10 @@ The Lean module [`ErdosContinuumLemniscateArea.lean`](../lean/Conjectures/ErdosC
 
 The [Lean check](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52618138636/job/162825841176) for [#3878](https://github.com/1337isnot1337/solved-conjectures/pull/3878) covered 35 modules and 11 declarations in `ProofAudit.lean`.
 
+## Pointwise normality in arbitrary real bases
+
+The Lean module [`NormalityBeyondPisot.lean`](../lean/Conjectures/NormalityBeyondPisot.lean) proves the theorem for measures of positive entropy in an independent base, the scenery theorem with its spectral form, the theorem for self-similar measures with overlaps, and the three common steps. No published theorem is assumed. The self-similar case uses a disintegration by independent coin flips instead of the cited one. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/normality-beyond-pisot/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite
