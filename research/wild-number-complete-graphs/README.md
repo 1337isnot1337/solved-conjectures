@@ -103,9 +103,11 @@ I cross-checked these five totals for each input by enumerating the 15,400 parti
 
 Partition the 33 ordinary points into triples, keeping a prescribed singleton at order 34. Call a partition eligible when just one colour fails and its two components each meet at least two triples. The [starting count](avoidance.md) raises Krystian Boruszewski’s [guarantee](https://github.com/NOELOO6/wild-number/tree/94729409d8ef452d4998e4e6e83ae3c95839bf37/cases/two-triple-cuts/one-failure) for winning or eligible partitions from 25,898 to **33,260 per million**.
 
-The [repair theorem](repair.md) guarantees a win or an eligible partition with at least **36 exchanges** that fix the failed colour and break at most two others. At least eight preserve any two successful colours named after seeing the partition. The [exchange bound and examples](switch33.md) show why choosing the start matters. For a [Steiner colouring](repair.md#steiner-colourings), any counterexample would have a nonempty family of eligible partitions, each with at least nine reversible exchanges to others in the family.
+The [repair theorem](repair.md) guarantees a win or an eligible partition with at least **36 exchanges** that fix the failed colour and break at most two others. At least eight preserve any two successful colours named after seeing the partition. The [exchange bound and examples](switch33.md) show why choosing the start matters. The [cost-one theorem](cost-one.md) removes the earlier restriction to 311 distinct forbidden triples for a repair that breaks at most one other colour.
 
-These are written partial results with [reproducible finite checks](repair.md#replaying-the-checks). The unrestricted cases at orders 33 and 34 remain open.
+At least **38,085 layouts per million** win or are eligible, and at least **5,393 per million** win or are eligible with a repair of cost at most one. If there is no win, at least 413 layouts per million have **nine distinct repairs of cost one** each. There are also [cycles of reversible repairs](cost-one.md#cycles-of-repairs-when-there-is-no-win) allowing a single isolated triple. For [Steiner colourings](cost-one.md#steiner-colourings), a counterexample would contain a nonempty family of eligible layouts each with at least 20 such neighbours in the family.
+
+These are written partial results with finite checks for the [crossing bound](repair.md#replaying-the-checks) and the [cost-one refinement](cost-one.md#replay). The unrestricted cases at orders 33 and 34 remain open.
 
 ## Further work
 
