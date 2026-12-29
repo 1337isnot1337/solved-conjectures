@@ -22,7 +22,7 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 
 The [source and review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ps-ear-purity/AUDIT.md) covers the 2014 formulation, the 2020 conjecture, search limits, independent internal reviews, and the distinction from Chari’s and Stanley’s matroid questions. There has been no external refereeing.
 
-**Lean status:** full. The counterexamples, the positive results and the thresholds are [formalized in Lean](FORMALIZATION.md) without assumptions.
+**Lean status:** full. The [Lean proof](FORMALIZATION.md) covers the counterexamples, the positive cases and the sharp bounds for decompositions with exactly two added balls.
 
 Run the [direct check](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ps-ear-purity/check_ps_five.py) and [certificate verifier](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ps-ear-purity/check_ps_thresholds.py) from the repository root with Python 3.10 or later.
 

@@ -4,7 +4,7 @@
 
 Lean covers the [random series and part of the lemniscate bound](verification.md#random-series-and-weighted-lemniscates).
 
-Farzan Ahmed Hossain and Claude Opus 5.6 formalized Zanello’s threshold, rigid functions, homomorphism thresholds, independence degeneracy and Erdős’s Gaussian limit. See [twelve more formalizations](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification.md#twelve-lean-formalizations).
+Farzan Ahmed Hossain and Claude Opus 5.6 formalized Zanello’s threshold, rigid functions, homomorphism thresholds, independence degeneracy and Erdős’s Gaussian limit. See [the verification tables](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification.md#twelve-lean-formalizations).
 
 On 28 December [eleven proofs](https://github.com/1337isnot1337/solved-conjectures/pull/3756) completed five ranked claims. They cover two ovals in odd degrees, two line-crossing bounds and the fixed-time law for cube centres. The record-time law is separate.
 
