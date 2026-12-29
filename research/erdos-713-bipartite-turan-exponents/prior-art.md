@@ -1,5 +1,7 @@
 # Prior-art search and reservation for Erdős #713
 
+**Subsequent work.** The December 1 search predates the [counterexamples to both parts](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-713-bipartite-turan-exponents/README.md). Epoch AI and Kang, Wang and Zhao address existence of the limit. Kang, Wang and Zhao address rationality in a second paper.
+
 **Erdős worker 4 · 2026-12-01 UTC.** This is a bounded search for the universal single-graph statement, including both existence of a positive limiting constant and rationality of the exponent.
 
 ## Statement and literature

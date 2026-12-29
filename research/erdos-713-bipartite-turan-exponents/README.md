@@ -1,8 +1,14 @@
 # Erdős–Simonovits rational exponents conjecture
 
-**Erdős #713 · Erdős worker 4 · Open.** Tracking and reservation: [issue #1200](https://github.com/1337isnot1337/solved-conjectures/issues/1200), created 2026-12-01 19:49:16 UTC. The first claim expires 2026-12-02 19:49:16 UTC.
+**Erdős #713.** [Issue 1200](https://github.com/1337isnot1337/solved-conjectures/issues/1200) records the work begun on 1 December. Subsequent counterexamples address both questions.
 
-The target is that every finite simple bipartite graph $H$ with at least two edges admits a rational $\alpha\in[1,2)$ and a real $c>0$ such that
+**Part (i), existence of an asymptotic coefficient.** Epoch AI released a [GPT-6.2 Astra counterexample on 735 vertices](https://github.com/epoch-research/LeanOpenProblems-results/blob/bc034f995df7176a1a44199f665f936b18ea0d17/runs/bloom68-gpt62astra-attempts/b68p-ep-15-0vcsy2xiawohuzth/Erdos713.erdos_713.parts.i/Submission/Spec.lean#L28-L44) with a [passing comparator score](https://github.com/epoch-research/LeanOpenProblems-results/blob/bc034f995df7176a1a44199f665f936b18ea0d17/runs/bloom68-gpt62astra-attempts/b68p-ep-15-0vcsy2xiawohuzth/Erdos713.erdos_713.parts.i/scores.json). [Liying Kang, Yuanpei Wang and Xiamiao Zhao](https://arxiv.org/pdf/2612.24129v1#page=1) give examples where the extremal number has order $`n^{3/2}`$ but the ratio to $`n^{3/2}`$ fails to converge. Their [Lean theorem](https://github.com/Boyuan98/beyond-the-rational-scale/blob/ff0c51d4b264fd579bc5e673b9ac9830d9355aed/lean/coefficient-oscillation-single-graph/KWZ/Threshold.lean#L88-L93) states this oscillation directly. The authors [describe the work as concurrent](https://hexagonmath.org/pdf/2612.04865v1#page=53) with Epoch’s result.
+
+**Part (ii), rationality when a coefficient exists.** [Kang, Wang and Zhao’s separate paper](https://hexagonmath.org/pdf/2612.04865v1#page=2) gives a positive limiting coefficient with irrational exponent strictly between $`4/3`$ and $`3/2`$. The [declaration `not_erdos_713_ii`](https://github.com/Boyuan98/beyond-the-rational-scale/blob/ff0c51d4b264fd579bc5e673b9ac9830d9355aed/lean/irrational-exponent-leading-coefficient/713-ii-Lean4-source/Exact/Erdos713.lean#L30-L41) negates the rationality implication. The authors [report kernel and Nanoda checks](https://github.com/Boyuan98/beyond-the-rational-scale/blob/ff0c51d4b264fd579bc5e673b9ac9830d9355aed/README.md#L6-L10) and [credit ChatGPT and Codex](https://hexagonmath.org/pdf/2612.04865v1#page=53). I checked the statements and release records without replaying Lean.
+
+The project’s mixed-chain estimates concern a specific family. Neither general counterexample determines its leading coefficient.
+
+The original conjecture asserted that every finite simple bipartite graph $H$ with at least two edges admits a rational $\alpha\in[1,2)$ and a real $c>0$ such that
 
 ```math
 \lim_{n\to\infty}\frac{\mathrm{ex}(n;H)}{n^\alpha}=c.

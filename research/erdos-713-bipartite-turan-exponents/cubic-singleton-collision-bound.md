@@ -45,4 +45,4 @@ At a fixed center and selected point, the number $k$ of its singleton neighbors 
  \le 3ud+\mathrm{Var}(U)+\frac94d(\eta-d).
 ```
 
-The upper root gives the displayed mean cap. The argument gives a necessary condition in this cubic model. The sharp coefficient for the cubic model and the unrestricted conjecture remain open.
+The upper root gives the displayed mean cap. The argument gives a necessary condition in this cubic model. The bound leaves the sharp coefficient in the cubic model undetermined. See the [later counterexamples to the general conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-713-bipartite-turan-exponents/README.md).

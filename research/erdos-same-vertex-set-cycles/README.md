@@ -1,6 +1,8 @@
 # Erdős's same-vertex-set cycles problem
 
-Working on the unrestricted asymptotic order of [Erdős #585](https://www.erdosproblems.com/585) under [issue #1110](https://github.com/1337isnot1337/solved-conjectures/issues/1110). Let ex_same(n) be the maximum edge count of a simple n-vertex graph containing no two edge-disjoint cycles on the same vertex set. This note does not resolve its asymptotic order.
+**Later claim for the full order.** [Xiaolin Wang and Guangmiao Yu, Theorem 1.1](https://hexagonmath.org/pdf/2612.05410v1#page=1), give order $`k^2 n\log\log n`$ for each fixed $`k\ge2`$ and sufficiently large $`n`$ depending on $`k`$. The case $`k=2`$ answers this question if correct. The [acknowledgments](https://hexagonmath.org/pdf/2612.05410v1#page=17) credit GPT-6.3 with obtaining the proof and say that detailed verification was underway. The work below is an earlier partial approach. This update records the preprint’s claim without independent verification.
+
+This archive concerns the unrestricted asymptotic order in [Erdős #585](https://www.erdosproblems.com/585) under [issue #1110](https://github.com/1337isnot1337/solved-conjectures/issues/1110). Let ex_same(n) be the maximum edge count of a simple n-vertex graph containing no two edge-disjoint cycles on the same vertex set. This note does not resolve its asymptotic order.
 
 ## Status and exact target
 

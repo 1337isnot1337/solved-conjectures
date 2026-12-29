@@ -7,7 +7,7 @@
  \qquad \lambda_*=\sqrt{10}-3.
 ```
 
-The model allows arbitrary graphs within the paired and singleton parts, and any subgraph of the available affine cross edges, including split cross edges. It requires the paired-vertex condition and a positive density of vertices in the affine plane. The proof below closes the finite-dimensional upper optimization, using an interval certificate on a compact region where the bound is strictly below $L$. The [partial duplication construction](affine-bilinear-templates.md#attainment-and-remaining-gap) attains $L$. The unrestricted chain and the full conjecture remain open.
+The model allows arbitrary graphs within the paired and singleton parts, and any subgraph of the available affine cross edges, including split cross edges. It requires the paired-vertex condition and a positive density of vertices in the affine plane. The proof below closes the finite-dimensional upper optimization, using an interval certificate on a compact region where the bound is strictly below $L$. The [partial duplication construction](affine-bilinear-templates.md#attainment-and-remaining-gap) attains $L$. This does not settle the unrestricted chain. See the [later counterexamples to the general conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-713-bipartite-turan-exponents/README.md).
 
 ## Bounds used in the certificate
 

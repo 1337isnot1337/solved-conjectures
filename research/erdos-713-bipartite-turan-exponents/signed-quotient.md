@@ -1,6 +1,6 @@
 # Signed quotients and shared neighborhoods
 
-**Partial result toward Erdős #713.** This records an exact construction criterion for a subclass of the [paired graphs](paired-vertices.md), a quantitative penalty for using split cross edges, and an obstruction to simply collapsing orbits in the existing extremal signed quadrilateral construction. The mixed-chain leading limit and the full conjecture remain open.
+**Partial result toward Erdős #713.** This records an exact construction criterion for a subclass of the [paired graphs](paired-vertices.md), a quantitative penalty for using split cross edges, and an obstruction to simply collapsing orbits in the existing extremal signed quadrilateral construction. The calculation leaves the mixed-chain leading limit undetermined. See the [later counterexamples to the general conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/research/research/erdos-713-bipartite-turan-exponents/README.md).
 
 ## Quotient criterion for full matchings and shared cross edges
 
