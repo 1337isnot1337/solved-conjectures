@@ -4,6 +4,8 @@
 
 ## Source correction, 29 December 2026
 
+**Earlier border induction.** [Li, Zhao and Luo, 31 August 2026, Propositions 3.2 and 4.1](https://www.preprints.org/manuscript/202608.2196/v1) give a border argument through order six. They use nonnegative coefficients in two auxiliary polynomials and compare their values at a chosen weight. In particular, for $`t=\sqrt 2`$, the inequality $`t^k\le k+1`$ holds through $`k=5`$ and fails at $`k=6`$. The negative coefficient in our [order-four example](chollet-border-obstruction.md) belongs to the difference of the two sides of the final inequality as the border varies. Their argument does not require nonnegative coefficients of that difference.
+
 **Earlier sparse case.** [Zongmin Liu’s October deposit](https://zenodo.org/records/23129541/files/Chollet_Structured_Inequalities_CLEAN.pdf#page=3) treats the self-conjugate inequality for every 2-degenerate support graph. Each nonempty induced subgraph must have a vertex of degree at most two. This includes forests and cycles. The [registration date](https://zenodo.org/api/records/23129541) precedes our November notes. This paper and Zhouding Liu’s general claim are separate records.
 
 [Zhouding Liu’s first Zenodo record](https://zenodo.org/records/24132163) dates from 11 November, before this log. The [deposited paper](https://zenodo.org/records/24132163/files/C___Template__8_%20%2833%29.pdf#page=1) already states the inequality for every order and for complex Hermitian positive semidefinite matrices. The 20 November search missed it. The [21 November version](https://zenodo.org/records/24423034/files/Chollet_Submission.pdf#page=1) has the same scope.
