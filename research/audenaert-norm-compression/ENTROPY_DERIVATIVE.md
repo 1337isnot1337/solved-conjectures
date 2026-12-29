@@ -1,6 +1,8 @@
 # Entropy derivative at the Hilbert–Schmidt exponent
 
-Research toward [Audenaert’s conjecture, issue 213](https://github.com/1337isnot1337/solved-conjectures/issues/213). This is a necessary condition and a possible counterexample mechanism. The entropy inequality below has not been proved or refuted here.
+Research toward [Audenaert’s conjecture, issue 213](https://github.com/1337isnot1337/solved-conjectures/issues/213). This note derives a necessary entropy inequality and explains how a violation would refute the conjecture.
+
+**Later comparison.** [Trung Dung Vuong, Theorem 1.1](https://zenodo.org/records/25179211/files/Schatten%20norm%20compression.pdf#page=1), reports both comparisons for every compatible two-row block matrix. With the notation below, this gives $`F(p)\ge 0`$ for $`1\le p\le 2`$ and $`F(p)\le 0`$ for $`p\ge 2`$. Since $`F(2)=0`$, both one-sided difference quotients are nonpositive. Formula (1) therefore gives (2). This implication uses the stated theorem. We have not independently checked its proof.
 
 ## 1. Exact statement
 
@@ -168,4 +170,4 @@ When `B` has rank one, its entropy term vanishes, so (8) proves the derivative c
 
 Tang–Zhu–Bai–Wang, [arXiv:2609.28592v1](https://arxiv.org/html/2609.28592v1), Theorem 4.2 and Appendix A, prove the triangular block entropy inequality. The OpenAI manuscript [*Classical capacity and entropy inequalities for generalized amplitude damping*](https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/preprints/Classical-capacity-and-entropy-inequalities-for-generalized-amplitude-damping-September-24-2026/build/sections/block.tex) gives a direct proof of its one-zero-block case and explicitly distinguishes it from the general norm-compression conjecture. This is a prior positive case of the entropy condition, not evidence that (2) holds for all blocks.
 
-Peixue Wu’s [*Additivity of classical communication* repository](https://github.com/pxwu24/additivity-of-classical-communication) states a Schur-weighted block entropy theorem for a positive block operator with a scalar positive Schur factor and block-diagonal noise. Its relation to unrestricted sums of coherent block-column Grams requires an additional argument. No implication to (2) or to Audenaert’s full inequality is claimed here.
+Peixue Wu’s [*Additivity of classical communication* repository](https://github.com/pxwu24/additivity-of-classical-communication) states a Schur-weighted block entropy theorem for a positive block operator with a scalar positive Schur factor and block-diagonal noise. Its relation to unrestricted sums of coherent block-column Grams requires an additional argument. The Schur-weighted theorem alone is not used here to infer (2) or the full norm comparison.
