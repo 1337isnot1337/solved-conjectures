@@ -1,5 +1,11 @@
 # History
 
+## 29 December 2026 — Earlier answers on limit shapes, mixing shifts and dangerous digraphs
+
+[Wentao Li and ChatGPT](https://github.com/VictorLiwentao/fpp-limit-shapes/blob/912139b0eec60475cbcad86ec3563b0e3517da30/fpp-shapes.pdf) gave an earlier criterion for planar limit shapes. Zixuan He answered [Li and Liao’s Question 5.9](https://worldresearchstate.com/research/papers/WRS-P001793/v/1/paper.pdf#page=2) and disproved [Beringer’s Conjecture B](https://worldresearchstate.com/research/papers/WRS-P007867/v/1/paper.pdf#page=3). We moved former ranks 51, 400 and 414 to the unranked supplements, retaining the extensions and Lean proofs. The other 621 results keep their relative order.
+
+The [comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/third-catalogue-review-20261228.md#later-follow-up-on-29-december) explains the differences and the [register](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/third-catalogue-screen-20261228.tsv) links all 887 entries to their verification records. We added 38 missing rows for written proofs. The [Erdős comparisons](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/third-catalogue-review-20261228.md#which-proof-is-formalized) separate earlier solutions, new bounds, arguments under additional hypotheses and formalizations of other authors’ work.
+
 ## 29 December 2026 — The third Bessel sequence and ten other mission goals
 
 Prove2Me verified [eleven more goals](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/GOALS-20261229.md) on 28 December. @garyholm extracted the assertion for C from Jaaaayden’s Lean proof for K. Together with the proof for E this completes [the three Bessel-weight conjectures](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/lopez-pouso-segura-bessel/README.md) for the stated zero sequence. @vincentmele and @Nickrobbins95 contributed proofs on trees, generators, Pfaffians, permutations, arithmetic fluctuations and random runners. The archive records which proofs extend or port earlier work.
@@ -226,7 +232,7 @@ New Lean modules answer [Questions 14, 15 and 16 of Gutev’s survey](results/we
 
 ## 29 December 2026 — Earlier answers to Rubel and the circuit-system questions
 
-[Toppila’s Theorem 2](https://www.acadsci.fi/mathematica/Vol08/vol08pp369-370.pdf#page=1) answered Rubel in 1983. The project’s sector example remains available as a formalized supplement. An [earlier manuscript](https://github.com/kolinhuang0427/open-math-results/blob/5697c5af6a422ea6ded896ee2808414308178443/targets/dochtermann-2609.13361-conj7.5/PROOF.md#L7-L19) states both circuit-system conclusions, so that proof is unranked pending review. Removing the former ranks 227 and 248 leaves 624 results in the same relative order. We retained the [rectangular sumset result](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rectangular-kneser/README.md) for its stronger conclusion allowing density-zero errors. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/third-catalogue-review-20261228.md#further-comparisons-on-29-december) gives the comparison and the [register](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/third-catalogue-screen-20261228.tsv) records the changes by entry.
+[Toppila’s Theorem 2](https://www.acadsci.fi/mathematica/Vol08/vol08pp369-370.pdf#page=1) answered Rubel in 1983. The project’s sector example remains available as a formalized supplement. An [earlier manuscript](https://github.com/kolinhuang0427/open-math-results/blob/5697c5af6a422ea6ded896ee2808414308178443/targets/dochtermann-2609.13361-conj7.5/PROOF.md#L7-L19) states both circuit-system conclusions, so that proof is unranked pending review. Removing the former ranks 227 and 248 leaves 624 results in the same relative order. We retained the [rectangular sumset result](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rectangular-kneser/README.md) for its stronger conclusion allowing density-zero errors. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/02c739a0a8eddf4d352fd8a4f4f481ccb19c992d/docs/verification/third-catalogue-review-20261228.md#further-comparisons-on-29-december) gives the comparison and the [register](https://github.com/1337isnot1337/solved-conjectures/blob/02c739a0a8eddf4d352fd8a4f4f481ccb19c992d/docs/third-catalogue-screen-20261228.tsv) records the changes by entry.
 
 ## 28 December 2026 — Lean proof on discriminants and capacity
 
@@ -2699,7 +2705,7 @@ New Lean modules prove the [negative answer to Cohen’s logarithmic question](r
 
 ## 22 December 2026 — Lean proof of the edge-polytope Ehrhart counterexamples
 
-New Lean modules prove the [disproof of Ferroni–Higashitani’s Conjecture 4.9(i)](results/ferroni-higashitani-edge-polytope-ehrhart/FORMALIZATION.md), including for connected graphs. The connected family has a negative linear Ehrhart coefficient for every $`a\ge15`$ and $`4K_a`$ for every $`a\ge14`$. The lattice counts are proved for every dilate of the real convex hull. The entry’s Lean status is now full. Conjecture 4.9(ii) remains open. The modules use only the standard axioms.
+New Lean modules prove the [disproof of Ferroni–Higashitani’s Conjecture 4.9(i)](results/ferroni-higashitani-edge-polytope-ehrhart/FORMALIZATION.md), including for connected graphs. The connected family has a negative linear Ehrhart coefficient for every $`a\ge15`$ and $`4K_a`$ for every $`a\ge14`$. The lattice counts are proved for every dilate of the real convex hull. The entry’s Lean status is now full. For the different polytopes in part (ii), [Jaime Nistal reported a counterexample](https://aixiv.online/pdf/2612.04104v2#page=1) on 12 December. The modules use only the standard axioms.
 
 ## 22 December 2026 — Lean proof of the weighted fourth moment for trifferent codes
 
@@ -2809,7 +2815,7 @@ All nine results at ranks 1 and 5 now have Lean proofs of their stated theorems.
 
 - For [Erdős 176](results/erdos-176-proportional/), one signing works for every sufficiently large length up to the stated exponential bound on the step.
 - The [fast Johnson–Lindenstrauss proof](results/fast-johnson-lindenstrauss/) covers all dimensions and sparsities, with the arithmetic cost.
-- The [Costello–Elvin proof](results/costello-elvin-interval-limit/) gives the two-color limit for every homogeneous integer equation.
+- The [Costello–Elvin proof](results/costello-elvin-interval-limit/) gives the two-color limit for every homogeneous linear equation with integer coefficients.
 - The [odd-length theorem](results/odd-linear-equations/) gives one balanced coloring for a finite list of equations.
 - The [Saxton–Yu proof](results/saxton-yu/) gives the weighted theorem, the minimum essential cover of the cube and the sharp term-rank bound.
 - The [Faust–Tait proof](results/faust-tait-postage-limit/) gives convergence at each fixed order for integer and nonnegative denominations.
