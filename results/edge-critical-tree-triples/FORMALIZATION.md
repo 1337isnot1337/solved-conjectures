@@ -1,5 +1,7 @@
 # Lean formalization of the results on edge-critical tree triples
 
+[Farzan Ahmed Hossain](https://github.com/1337isnot1337/solved-conjectures/pull/3829) contributed the Lean formalization with Claude Opus 5.6. The written proof is by OpenAI Codex and Cinna Davis.
+
 The Lean development covers the theorems of all three written files, [PROOF.md](PROOF.md), [EXACT.md](EXACT.md) and [STABILITY.md](STABILITY.md). It has no unproved hypotheses and assumes no published theorem. The thresholds hidden in "for all large $`n`$" are existential and not computed.
 
 - [Main module](../../lean/Conjectures/EdgeCriticalTreeTriples.lean)

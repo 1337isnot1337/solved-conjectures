@@ -1,16 +1,16 @@
 # History
 
+## 29 December 2026 — Lean proof on expansions of edge-critical trees
+
+New Lean modules prove [the counterexample to a question of Liu, Song and Yuan on triple expansions of edge-critical trees](results/edge-critical-tree-triples/FORMALIZATION.md) for every n ≥ 21. For sufficiently large n, they prove the exact maximum n² − 41 and uniqueness up to relabeling. They also prove both stability theorems and the eventual quadratic formulas.
+
 ## 29 December 2026 — Lean proof on commensurators of free pro-p groups
 
 New Lean modules prove [when the commensurators of two free pro-p groups of finite rank at least two are isomorphic](results/free-pro-p-commensurator-rank/FORMALIZATION.md). Every abstract isomorphism is induced by an isomorphism of open subgroups, and every abstract automorphism is inner.
 
 ## 29 December 2026 — Partial Lean proof on noncommuting sets in unitriangular groups
 
-New Lean modules answer [both questions of Anil Kumar and Prajapati on noncommuting sets in unitriangular groups](results/unitriangular-cliques/FORMALIZATION.md): the leading term in every fixed dimension, and the failure of a single polynomial. The sharper inequality on odd orders is derived from a written theorem on partial ovoids that has no Lean proof.
-
-## 29 December 2026 — Lean proof on expansions of edge-critical trees
-
-New Lean modules prove [the counterexample to a question of Liu, Song and Yuan on triple expansions of edge-critical trees](results/edge-critical-tree-triples/FORMALIZATION.md), its exact maximum n² − 41 with the unique extremal system, both stability theorems and the eventual quadratic formulas.
+New Lean modules answer [both questions of Anil Kumar and Prajapati on noncommuting sets in unitriangular groups](results/unitriangular-cliques/FORMALIZATION.md): the leading term in each fixed dimension at least five and the failure of a single polynomial for all sufficiently large prime powers. The sharper inequality on odd orders is derived from a written theorem on partial ovoids that has no Lean proof.
 
 ## 29 December 2026 — Partial Lean proof on wired minimal spanning forests
 

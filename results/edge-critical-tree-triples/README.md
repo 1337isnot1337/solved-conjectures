@@ -28,4 +28,4 @@ The coefficients depend on the tree. The proof reduces each problem to a finite 
 
 [Sources and internal reviews](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/edge-critical-tree-triples/AUDIT.md) · [Research issue](https://github.com/1337isnot1337/solved-conjectures/issues/3181)
 
-**Lean status:** full. The theorems of all three written proofs are [formalized in Lean](FORMALIZATION.md) without assumptions.
+**Lean status:** full. The [Lean formalization](FORMALIZATION.md) proves the counterexample for every $`n\ge21`$, the exact maximum and uniqueness for sufficiently large $`n`$, both stability theorems and the eventual formulas. It does not give numerical thresholds for the eventual results.
