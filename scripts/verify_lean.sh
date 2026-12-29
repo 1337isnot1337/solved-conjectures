@@ -11386,6 +11386,13 @@ modules=(
   Conjectures.Erdos954RosenSequence.Weighted
   Conjectures.Erdos954RosenSequence.Windows
   Conjectures.Erdos954RosenSequence
+  Conjectures.PlanarFanBlowups.Cantor
+  Conjectures.PlanarFanBlowups.Cover
+  Conjectures.PlanarFanBlowups.Good
+  Conjectures.PlanarFanBlowups.Minors
+  Conjectures.PlanarFanBlowups.Planar
+  Conjectures.PlanarFanBlowups.Tree
+  Conjectures.PlanarFanBlowups
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

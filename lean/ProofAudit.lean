@@ -19657,7 +19657,16 @@ run_cmd do
     `Erdos954RosenSequence.window_bound,
     `Erdos954RosenSequence.A_bound,
     `Erdos954RosenSequence.T_eq_table,
-    `Erdos954RosenSequence.J_lower_explicit]
+    `Erdos954RosenSequence.J_lower_explicit,
+    `PlanarFanBlowups.planar_fan_blowups,
+    `PlanarFanBlowups.planar_bandwidth,
+    `PlanarFanBlowups.tendsto_fanNumber,
+    `PlanarFanBlowups.fanNumber_spec,
+    `PlanarFanBlowups.planar_boundedly_many_centres,
+    `PlanarFanBlowups.k5_minor_free_fans,
+    `PlanarFanBlowups.exists_small_image,
+    `PlanarFanBlowups.isContained_of_bandwidth,
+    `PlanarFanBlowups.exists_bandwidth_le]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

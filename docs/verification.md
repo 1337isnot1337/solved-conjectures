@@ -364,6 +364,8 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/planar-fan-blowups/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/planar-fan-blowups/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
 
+The Lean module [`PlanarFanBlowups.lean`](../lean/Conjectures/PlanarFanBlowups.lean) proves that the order of fan blowups for planar graphs eventually exceeds every fixed multiple of √n, in the forms for blowups and for bandwidth. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/planar-fan-blowups/FORMALIZATION.md).
+
 ## Balogh–Linz–Patkós on intersecting families with bounded chains
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/deep-intersecting-shadows/PROOF.md) reduces the odd-order maximum to a comparison of two levels. It uses a boundary estimate and strict shadow expansion to prove eventual equality, then a matching argument to compare successive finite levels. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/deep-intersecting-shadows/REVIEW.md) identifies the checked versions, prior counterexamples, and the remaining finite problem of Li and Wu. No computation is required.

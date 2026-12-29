@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Lean proof on fan blowups of planar graphs
+
+New Lean modules prove [that planar graphs need fan blowups of order larger than √n](results/planar-fan-blowups/FORMALIZATION.md). A finite construction replaces the published theorem on Lipschitz images that the written proof uses.
+
 ## 29 December 2026 — Lean proof of the bounds for Rosen’s greedy pair count
 
 New Lean modules prove [the bound with the factor 5/4](results/erdos-954-rosen-sequence/FORMALIZATION.md) for the pair count of Rosen’s sequence (Erdős problem 954) and the upper bound $`\limsup_{n\to\infty}R(n)/n\le 1.247`$. The question of Erdős stays open.
