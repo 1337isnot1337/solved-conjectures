@@ -4,6 +4,8 @@
 
 The proof constructs a uniform sign grid for the corresponding shifted Eulerian polynomial. An alternating exponential expansion controls the endpoints, and conjugate poles control the bulk. Exact integer signs cover the finite initial range.
 
+**Another proof of the same statement.** This project recorded its [written proof](https://github.com/1337isnot1337/solved-conjectures/commit/8008d3f3c796f4463c790e6533fc59ab8dd05583) on 24 November 2026 and the [complete Lean proof](https://github.com/1337isnot1337/solved-conjectures/commit/95b8f952d5f95ac1c87031d4a109bdc810e79165) on 25 November. [Salem Levinstein’s 26 November paper](https://doi.org/10.5281/zenodo.24569714) also gives the three root counts. Its [definition](https://github.com/s66lem/conjectures/blob/2940a638f52617e27ed7041e6aac6a54f02f5414/lean/Conjectures/RossiPermutohedronRealRoots.lean#L147-L154) expands the same Eulerian formula, and its [Lean statement](https://github.com/s66lem/conjectures/blob/2940a638f52617e27ed7041e6aac6a54f02f5414/lean/Conjectures/RossiPermutohedronRealRoots.lean#L3179-L3185) covers every $`n\ge3`$. We compared the statements without rebuilding the external proof.
+
 - [Complete proof](PROOF.md)
 - [Independent audit](AUDIT.md)
 - [Complete Lean formalization](FORMALIZATION.md)
