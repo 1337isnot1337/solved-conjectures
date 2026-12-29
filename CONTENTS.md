@@ -796,7 +796,7 @@ These entries have later solutions, pending claims or earlier work that affects 
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Aharoni–Korman’s fish bone conjecture for bounded width](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/aharoni-korman-fish-bone/README.md) | Every poset of finite width, of any cardinality, has a chain $`C`$ and a partition into antichains that all meet $`C`$. The case of countable posets is due to [Shan Chenxi](https://doi.org/10.5281/zenodo.25251684). New is the case of uncountable posets of width at least 3. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/aharoni-korman-fish-bone/PROOF.md) · [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/aharoni-korman-fish-bone/REVIEW.md) |
+| [Aharoni–Korman’s fish bone conjecture for bounded width](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/aharoni-korman-fish-bone/README.md) | Every poset of finite width, of any cardinality, has a chain $`C`$ and a partition into antichains that all meet $`C`$. The case of countable posets is due to [Shan Chenxi](https://doi.org/10.5281/zenodo.25251684). New is the case of uncountable posets of width at least 3. | ✅ Complete | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/aharoni-korman-fish-bone/PROOF.md) · [Review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/aharoni-korman-fish-bone/REVIEW.md) · [Lean scope](results/aharoni-korman-fish-bone/FORMALIZATION.md) |
 
 ## Can the graphs with a fixed minor fail the κ-Erdős–Pósa property?
 

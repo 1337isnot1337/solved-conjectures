@@ -14,7 +14,7 @@ The fish bone conjecture of Aharoni and Korman says that every poset of finite w
 
 [Proof](PROOF.md) · [Review](REVIEW.md) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3265)
 
-**Lean status.** Not formalized.
+**Lean status:** full. The [Lean formalization](FORMALIZATION.md) proves the theorem for posets of every cardinality without assumptions, together with every numbered statement of the proof.
 
 ## How the proof works
 

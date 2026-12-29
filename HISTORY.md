@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Lean proof of the fish bone conjecture for bounded width
+
+New Lean modules prove that [every partially ordered set of finite width has a spine](results/aharoni-korman-fish-bone/FORMALIZATION.md), whatever its cardinality. Dilworth's theorem for infinite posets and Zaguia's theorem are proved on the way.
+
 ## 29 December 2026 — Partial Lean proof of the Stanley–Iarrobino property in codimension four
 
 New Lean modules prove that [every SI-sequence beginning with 1, 4 is a Gorenstein Hilbert function in characteristic zero](results/gorenstein-four-si/FORMALIZATION.md). They prove the converse assuming the two-section theorem of Torregrosa Jiménez.

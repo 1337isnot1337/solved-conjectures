@@ -20675,7 +20675,26 @@ run_cmd do
     `NormalityBeyondPisot.resampling_criterion_cond,
     `NormalityBeyondPisot.eq_parry_of_entropy,
     `NormalityBeyondPisot.joint_law_tendsto,
-    `NormalityBeyondPisot.card_cylinders_le]
+    `NormalityBeyondPisot.card_cylinders_le,
+    `AharoniKormanFishBone.finite_width_has_spine,
+    `AharoniKormanFishBone.exists_spine_of_mk_le,
+    `AharoniKormanFishBone.finite_width_has_stable,
+    `AharoniKormanFishBone.exists_isSpine_iff,
+    `AharoniKormanFishBone.hasSpine,
+    `AharoniKormanFishBone.spineUpTo_and_towerSplit,
+    `AharoniKormanFishBone.dilworth,
+    `AharoniKormanFishBone.hasSpine_of_finite_I,
+    `AharoniKormanFishBone.theorem_2,
+    `AharoniKormanFishBone.lemma_16,
+    `AharoniKormanFishBone.proposition_17,
+    `AharoniKormanFishBone.lemma_19,
+    `AharoniKormanFishBone.light_of_connected,
+    `AharoniKormanFishBone.proposition_23_1,
+    `AharoniKormanFishBone.proposition_23_2,
+    `AharoniKormanFishBone.lemma_24,
+    `AharoniKormanFishBone.corollary_25,
+    `AharoniKormanFishBone.proposition_26,
+    `AharoniKormanFishBone.proposition_27]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

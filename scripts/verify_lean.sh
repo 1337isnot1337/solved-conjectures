@@ -12328,6 +12328,19 @@ modules=(
   Conjectures.NormalityBeyondPisot.Twist
   Conjectures.NormalityBeyondPisot.TwistedScenery
   Conjectures.NormalityBeyondPisot
+  Conjectures.AharoniKormanFishBone.Bands
+  Conjectures.AharoniKormanFishBone.Basic
+  Conjectures.AharoniKormanFishBone.Cofinality
+  Conjectures.AharoniKormanFishBone.Counterexample
+  Conjectures.AharoniKormanFishBone.Cutting
+  Conjectures.AharoniKormanFishBone.Gluing
+  Conjectures.AharoniKormanFishBone.Good
+  Conjectures.AharoniKormanFishBone.Partitions
+  Conjectures.AharoniKormanFishBone.Room
+  Conjectures.AharoniKormanFishBone.Singular
+  Conjectures.AharoniKormanFishBone.StableSets
+  Conjectures.AharoniKormanFishBone.Towers
+  Conjectures.AharoniKormanFishBone
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

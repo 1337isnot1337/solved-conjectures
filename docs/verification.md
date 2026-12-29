@@ -3278,7 +3278,7 @@ Run `python3 results/off-diagonal-ramsey-order/check_smoothing.py`, `python3 res
 
 ## Aharoni–Korman’s fish bone conjecture for bounded width
 
-Compare [Conjecture 2.2](https://arxiv.org/pdf/2206.02576#page=2) and [Question 3.1](https://arxiv.org/pdf/2411.16844v5#page=8) with the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/aharoni-korman-fish-bone/PROOF.md). In Part I, check Lemma 13, where finitely many ends cover a whole band. In Part II, check that Lemma 16 never runs out of classes, also at singular cardinals, and that the gluing in Lemma 24 keeps earlier classes unchanged. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/aharoni-korman-fish-bone/REVIEW.md) gives the digests that were read. The proof uses no computation or Lean formalization.
+Compare [Conjecture 2.2](https://arxiv.org/pdf/2206.02576#page=2) and [Question 3.1](https://arxiv.org/pdf/2411.16844v5#page=8) with the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/aharoni-korman-fish-bone/PROOF.md). In Part I, check Lemma 13, where finitely many ends cover a whole band. In Part II, check that Lemma 16 never runs out of classes, also at singular cardinals, and that the gluing in Lemma 24 keeps earlier classes unchanged. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/aharoni-korman-fish-bone/REVIEW.md) gives the digests that were read. The proof uses no computation.
 
 ## Fox–Wigderson on the order and the values of removal thresholds
 
@@ -6166,6 +6166,10 @@ Farzan Ahmed Hossain and Claude Opus 5.6 contributed [#3863](https://github.com/
 The Lean module [`ErdosContinuumLemniscateArea.lean`](../lean/Conjectures/ErdosContinuumLemniscateArea.lean) proves the lower bound for every connected set, the upper bound with the constant $`16\pi`$ for a segment, the weak fourth-power bound for derivatives of inverse conformal maps with the sharpness of its exponent, and the estimates for zeros in a disk or on a circle. For $`0\lt c\lt 1`$, the infimum over all positive degrees satisfies $`C_1c^2\le a(c)\le s(c)\le16\pi c^2`$. Here $`a(c)`$ allows any continuum of capacity $`1-c`$, and $`s(c)`$ restricts the zeros to a segment of that capacity. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-continuum-lemniscate-area/FORMALIZATION.md).
 
 The [Lean check](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52618138636/job/162825841176) for [#3878](https://github.com/1337isnot1337/solved-conjectures/pull/3878) covered 35 modules and 11 declarations in `ProofAudit.lean`.
+
+## Aharoni–Korman’s fish bone conjecture for bounded width
+
+The Lean module [`AharoniKormanFishBone.lean`](../lean/Conjectures/AharoniKormanFishBone.lean) proves that every poset of finite width, in any universe and of any cardinality, has a chain and a partition into antichains that all meet it. It also proves the existence of stable sets for every infinite cardinal and all numbered statements of the note. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/aharoni-korman-fish-bone/FORMALIZATION.md).
 
 ## The separable derangement limit
 
