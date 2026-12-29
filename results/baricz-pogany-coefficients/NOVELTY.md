@@ -70,10 +70,11 @@ The current [Baricz publication list](https://sites.google.com/site/bariczocsi/p
 and [Pogány institutional publication record](https://portal.uniri.hr/portfelj/1281)
 were inspected.
 
-Baricz's page lists *Properties of the four-parameter generalized
+On 20 November, Baricz's page listed *Properties of the four-parameter generalized
 Kaiser-Bessel distribution*, with D. Jankov Maširević, T. K. Pogány,
 L. Teofanov, and N. Ujić, as submitted to *Constructive Mathematical
-Analysis*. The entry has no manuscript link. Exact-title searches,
+Analysis*. On 29 December, the page still listed the paper as submitted,
+without naming a journal or linking to the manuscript. Exact-title searches,
 coauthor searches, and journal-domain searches with both web engines
 located the listing but no public abstract or full manuscript.
 
