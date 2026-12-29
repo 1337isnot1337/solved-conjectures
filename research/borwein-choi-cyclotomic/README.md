@@ -1,6 +1,10 @@
 # Borwein–Choi on cyclotomic Littlewood polynomials
 
-[Issue 58](https://github.com/1337isnot1337/solved-conjectures/issues/58) · 12 December 2026 · **Open, with partial progress**
+**Source update, 29 December 2026.** [Tyler Mills’s 27 December preprint](https://doi.org/10.5281/zenodo.25680441) gives the classification at every positive length. In [`BC.conjecture_4_1`](https://github.com/shredtime/borwein-choi/blob/49e0262bbf868aa5d177c8df02336b45e256037e/Lean/BC/Statement.lean#L22-L32) the coefficients are signs throughout, the roots have modulus one, the primes may repeat, and the overall sign is explicit. In particular every root of unity has modulus one, so the forward implication covers the question below. The identity `prime_geom` just above converts the prime factors to geometric sums.
+
+[The author’s replay log](https://github.com/shredtime/borwein-choi/blob/49e0262bbf868aa5d177c8df02336b45e256037e/Evidence/replay.txt#L67-L111) reports the three standard axioms for this declaration and successful export and checker runs. We compared the statement and the recorded checks. We did not rebuild the external project or independently referee the proof. The partial theorems below belong to the earlier search.
+
+[Issue 58](https://github.com/1337isnot1337/solved-conjectures/issues/58) · 12 December 2026 · **Partial progress at that date**
 
 [Ratios of active indices](RATIOS.md) gives simultaneous necessary conditions on a graph for each eligible maximal ratio, with no bound on the number of prime factors. In particular each odd active index greater than one which is maximal by divisibility must meet every other active index greater than one in a common prime. The [checker](check_ratios.py) tests the projection identities, exceptions and small lengths.
 

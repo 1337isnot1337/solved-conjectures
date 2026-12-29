@@ -1,5 +1,7 @@
 # Compactness at the regular Morley shape
 
+**Source update, 29 December 2026.** [Tran, page 14](https://arxiv.org/pdf/2609.06553v3#page=14) identifies the matrix statement in Conjecture 8.5 with the four-equal-cross-edge assertion in Conjecture 8.1. [James Basdekis](https://doi.org/10.6084/m9.figshare.35258791.v1) posted a computer-assisted proof on 9 December. His description separates a Lean reduction from the finite interval certificates. [Jon McBee, Theorem 1.1](https://hexagonmath.org/pdf/2612.01468v1#page=2), also reports a proof, with a classification of the solutions. We have compared the statements without reproducing the certificate checks. The earlier compactness argument below excludes degenerations.
+
 No degenerating sequence of outer tetrahedra can have dihedral-trisector Morley shapes tending to the regular tetrahedron. In particular the family of outer tetrahedra with a regular Morley tetrahedron is compact up to similarity. This excludes the degeneration obstacle in §18.4 of [Quang Hung Tran, arXiv:2609.06553v3](https://arxiv.org/html/2609.06553v3); it does not classify interior solutions or resolve Conjecture 8.1. The opposite-edge arbitrary-p-section variant is a different statement, addressed by [Bhattacharjee](https://hexagonmath.org/2610.00499).
 
 ## 1. Gram formulation and limits

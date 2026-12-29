@@ -1,5 +1,9 @@
 # Real-rootedness of skew Schur Ehrhart numerators
 
+**Source update, 29 December 2026.** The [29 November MathProofs commit](https://github.com/farilyaz/MathProofs/blob/0bac98251ac380ab70b196618f781d381ebb7bd3/conjectures/skew-schur-ehrhart/README.md#L107-L120) by Farzeen Ilyas Zargar already contains the three-letter theorem for arbitrary skew shapes reproduced here. Elias Badalov’s [manuscript](https://doi.org/10.6084/m9.figshare.35185498.v1) is dated 29 November and was deposited on 2 December. His Theorem 1 gives the three-letter result and [Theorem 11](https://ndownloader.figshare.com/files/72130873#page=11) covers every admissible four-letter shape, with no limit on the number of rows. [Scott Schubr’s three-letter proof](https://research.luminaryoddities.org/LO-2026-0463/v/4) was first posted on 5 December. Edition 4 credits Badalov. These dates do not determine the order of discovery.
+
+The [nine-letter counterexample](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/research-results/skew-schur-width-interlacing/README.md) concerns interlacing as the width changes. Both individual numerators there have only real roots.
+
 For partitions $`\mu\subseteq\lambda`$ and an alphabet $`[k]`$, write $`E(n)=s_{n\lambda/n\mu}(1^k)`$. For a nonempty tableau polytope of dimension $`d`$, define $`H(t)`$ by
 
 ```math
@@ -137,6 +141,8 @@ Now $`Dg=x((1+x)g)'`$. Its negative roots are the $`m`$ critical points $`x_1,\l
 Thus $`f+aDf`$ has alternating signs at the $`x_i`$, with negative sign at $`x_m`$, and equals $`1`$ at zero. This locates $`m`$ roots between successive roots of $`Dg`$. At $`x=-1`$ it equals $`(1-a)f(-1)`$, while $`f(-1)`$ and $`g(x_1)`$ have the same sign $`(-1)^m`$. For $`a>1`$ there is one additional root in $`(-1,x_1)`$. For $`a=1`$ that root is $`-1`$. The output polynomials have positive leading coefficients and degree $`m+1`$ by the leading term of $`D`$. This proves the stated interlacing.
 
 ### Theorem for arbitrary skew shapes with three letters
+
+This proof is already in [Zargar’s MathProofs source](https://github.com/farilyaz/MathProofs/blob/0bac98251ac380ab70b196618f781d381ebb7bd3/conjectures/skew-schur-ehrhart/README.md#L107-L120). See the source update above for the overlapping results of Badalov and Schubr.
 
 For a block with left endpoint extra $`\ell\ge1`$, the initial pair is $`(1+\ell t,t)`$ and satisfies the lemma. When $`\ell=0`$, the first overlap $`a\in\mathbb Z_{>0}`$ gives
 
