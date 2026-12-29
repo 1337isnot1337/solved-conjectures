@@ -1,6 +1,6 @@
 # Three pair components with transversal ports
 
-Scope: complete clique-boundary assignment only, with balanced demand and full proper-set reserve. Written self-audit, no independent review or priority claim. Chvátal's toughness conjecture remains open.
+Scope: complete clique-boundary assignment only, with balanced demand and full proper-set reserve. Written self-audit, no independent review or priority claim. [Chen, Folz and Shan](https://arxiv.org/abs/2612.22466v3) report a proof of Chvátal’s toughness conjecture for general graphs.
 
 There are $q$ positive-demand labels with demands $p_i$, physical slots of nonempty signatures, and total supply $p([q])$. Suppose every nonempty proper family $I$ sees at least $p(I)+t$ slots, where $t$ is a positive integer, and $q\le2t+1$. Let the pair graph join two labels precisely when an exact two-label slot of their pair exists. If the pair graph has three components and there are two distinct physical slots each seeing exactly one label in each component, then a connected Euler assignment exists. More precisely, two such physical slots suffice if their three bipartition bits agree in at least two coordinates, using any chosen pair spanning tree in each component. Repeated signatures may be distinct physical slots.
 

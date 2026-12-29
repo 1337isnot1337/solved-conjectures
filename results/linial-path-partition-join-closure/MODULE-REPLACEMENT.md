@@ -1,6 +1,6 @@
 # Linial’s path-partition conjecture: replacement by modules with the same packing profile
 
-**Partial theorem.** Substitution into any acyclic quotient preserves the weak Linial inequality if each factor satisfies that inequality and has a concave packing profile. The generated class may contain directed cycles; only the quotient in that step must be acyclic. The general conjecture remains open. Direct written audit only; no independent review, formal verification, or priority claim.
+**Partial theorem.** Substitution into any acyclic quotient preserves the weak Linial inequality if each factor satisfies that inequality and has a concave packing profile. The generated class may contain directed cycles; only the quotient in that step must be acyclic. [Lei, Shi and Yang](https://arxiv.org/abs/2612.28170) report proofs of both Linial inequalities for all digraphs. Direct written audit only; no independent review, formal verification, or priority claim.
 
 For a quotient digraph $`R`$, the substitution $`R[D_i]`$ replaces vertex $`i`$ by $`D_i`$ and places all arcs from $`D_i`$ to $`D_j`$ if and only if $`i\to j`$ is a quotient arc. All modules are finite nonempty. Use $`\lambda_t,\pi_k,\alpha_k`$ as in the [profile note](PACKING-PROFILES.md) and [join note](PROOF.md).
 

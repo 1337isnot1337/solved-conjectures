@@ -22,7 +22,7 @@ If a tight family J loses two at Y, it contains d and sees no ABC label of Y. To
 
 Prepare the isolate choices to protect that complement too. Since every ABC-only slot sees at most one part in I, any chosen ABC-only slot sees at least two parts in its complement. Give one of the two retained ABC-only slots an isolation role it sees there, distinct from K; this is possible because two parts are visible irrespective of the single forbidden role K. That retained slot has zero loss on the complement, and X also has zero loss there because it is entirely invisible to I (both of its profiles are therefore visible in the complement). These two savings reduce the total from q+1 to q−1=2t. Thus this last possible violating cut is safe as well.
 
-This proves the claimed four-part extension with at most two singleton parts. The case of three singleton parts and only one nonsingleton remains open for this strategy if the least critical family omits d and both other singleton parts. In particular this proof does not throw away a needed reserve unit merely because earlier split-seat searches found no example.
+This proves the claimed four-part extension with at most two singleton parts. The [later four-part proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/chvatal-toughness/SEPARATOR-FOUR-SINGLETON-CLOSURE.md) also covers three singleton parts by a different argument. The case of three singleton parts and only one nonsingleton remains open for this strategy if the least critical family omits d and both other singleton parts. In particular this proof does not throw away a needed reserve unit merely because earlier split-seat searches found no example.
 
 ## Additional certificates when three terminal parts are singletons
 
