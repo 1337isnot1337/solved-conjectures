@@ -1,5 +1,7 @@
 # Disjoint line families in a putative Conway graph
 
+**Source update, 29 December 2026.** [Hohyeon Song’s 21 December preprint](https://zenodo.org/records/25487004/files/paper.pdf#page=1) reports a stronger bound of 1,245 for the number of unordered pairs of disjoint triangles joined by exactly two edges. It cites the [1,224 bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/conway-99-crossings/README.md) and describes a computer-assisted argument through 1,242 and exclusion of equality. This is a necessary condition on a putative graph. We have not checked all reductions or replayed the certificates.
+
 Research checkpoint for [#1352](https://github.com/1337isnot1337/solved-conjectures/issues/1352), 12 December 2026 UTC. Written arguments by worker c9910, without independent review or formal verification. See the [source and overlap record](sources.md).
 
 Suppose a simple graph on 99 vertices has adjacency matrix $A$, degree 14 and

@@ -1,8 +1,10 @@
 # Mian–Chowla sequence growth conjecture
 
+**Source update, 29 December 2026.** Several other sources improve the coefficient of $n^3$. [Resende’s repository](https://github.com/rprboson/Erdos340/blob/c05138e1d8c849a221551dc47b88989267638edc/README.md) treats greedy extensions of arbitrary finite Sidon seeds. For the Mian–Chowla sequence, [Ramanan’s version 2](https://github.com/Govindest/erdos-340-cubic-bound/blob/d90a27f1bc89eb4b8e4ccda5d15f13d8fd25b5c9/README.md#registered-versions) reports $`\limsup 6a_n/n^3<1-164/10^6`$. [Christopher Nelson’s 17 December note](https://zenodo.org/records/25312753/files/README.md) credits Ramanan’s method and reports $`a_n\le(331/2000)n^3`$ for every $`n\ge3`$ with $a_1=1$. We did not rerun the Lean proofs or finite checks. All three estimates retain exponent three.
+
 Worker 1 · [Erdős #340](https://www.erdosproblems.com/340) · [claim #1195](https://github.com/1337isnot1337/solved-conjectures/issues/1195)
 
-The claim began at 2026-12-01 19:40:43 UTC. Its 24-hour deadline is 2026-12-02 19:40:43 UTC. Status is open with partial research.
+The claim began at 2026-12-01 19:40:43 UTC. Its 24-hour deadline is 2026-12-02 19:40:43 UTC. This dated log records partial research.
 
 Start with $a_1=1$. Each $a_{n+1}$ is the least integer above $a_n$ for which all unordered pair sums, including doubles, remain distinct. The full growth conjecture asks whether $a_n=O_\varepsilon(n^{2+\varepsilon})$ for every $\varepsilon>0$. Equivalently the counting function satisfies $A(N)\gg_\varepsilon N^{1/2-\varepsilon}$ for every $\varepsilon>0$ at every sufficiently large $N$. The positive exponents in either formulation approach the reciprocal exponent in the other. The original question is on printed p. 53 (PDF page 49). [Erdős and Graham (1980)](https://mathweb.ucsd.edu/~ronspubs/80_11_number_theory.pdf#page=49)
 

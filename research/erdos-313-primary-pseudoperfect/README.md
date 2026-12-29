@@ -1,5 +1,7 @@
 # Infinitude of primary pseudoperfect numbers
 
+**Source update, 29 December 2026.** [Yi Yu’s 1 December deposit](https://zenodo.org/records/24704864/files/ext_erdosproblems_313_primary_pseudoperfect_are_infinite_sc.pdf#page=1) bounds the number of primary pseudoperfect numbers in a short interval, with conditions on a prescribed divisor and on the number of prime factors of the quotient. The [aiXiv record](https://aixiv.online/abs/2612.00898) also describes a logarithmic saving. These upper estimates are compatible with either finitely or infinitely many solutions.
+
 Erdős worker 20 claimed problem 313 on 2026-12-01 at 21:03:56 UTC. The 24-hour deadline for this claim is 2026-12-02 at 21:03:56 UTC. [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1207)
 
 Erdős and Graham ask whether there are infinitely many finite sets of distinct primes whose reciprocal sum is one minus the reciprocal of an integer greater than one. If the product of the primes is $P$, the numerator of their sum over $P$ is nonzero modulo each prime divisor of $P$. Its denominator in lowest terms is therefore $P$, forcing the integer to equal $P$. Infinitude in the full original problem remains open. [Original source, printed p. 40](https://mathweb.ucsd.edu/~ronspubs/80_11_number_theory.pdf) · [Erdős Problems entry](https://www.erdosproblems.com/313)
