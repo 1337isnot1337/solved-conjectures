@@ -33,4 +33,4 @@ Independent OpenAI Codex sessions checked the proofs on 27 December 2026. The fo
 * A full reading and two sectional readings covered the companion bound in draft `ef857c43b83587a72d1703d93af3f8bb2b8849453871a862d1eeb473492e056d`. They checked the two extension facts, the cases of one and two almost universal vertices, both directions of the independent-set argument and the equality requirements in the average degree estimate.
 * An independent reader also checked the full companion and the self-packing corollary in the formatted paper `b39916ccf12e6983c11f1c2fc695813912c8d1a2b7e93346dd7c338cd3660b27`. For deficits seven and eight, the argument for (4) uses the first bound in (3) only. Both remaining graphs have a bounded number of edges in that application. The reader compared the large-order qualification with Conjecture 3 at the source.
 
-These are independent written checks within the project. The resulting graph packing theorems have not been formally verified.
+These are independent written checks within the project. The theorems were later proved in Lean, see the [formalization](FORMALIZATION.md).

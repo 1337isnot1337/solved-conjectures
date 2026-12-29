@@ -6049,6 +6049,10 @@ The Lean module [`SubmaximalMinorsGin.lean`](../lean/Conjectures/SubmaximalMinor
 
 The Lean module [`ErdosTuranConjugacyClassOrders.lean`](../lean/Conjectures/ErdosTuranConjugacyClassOrders.lean) proves the limit law, Theorems A and B with their rates and the prime number theorem with the remainder that they use. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-turan-conjugacy-class-orders/FORMALIZATION.md).
 
+## Żak’s graph packing conjecture for large orders
+
+The Lean module [`ZakGraphPacking.lean`](../lean/Conjectures/ZakGraphPacking.lean) proves the mixed theorem, the size theorem, the square theorem and the self-packing theorem for all sufficiently large orders, each with its exceptional pairs. No published theorem is assumed, and no numerical threshold is given. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/zak-graph-packing/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

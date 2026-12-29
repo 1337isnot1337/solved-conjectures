@@ -20149,7 +20149,28 @@ run_cmd do
     `HindmanStraussLargeness.exists_failure,
     `HindmanStraussLargeness.IsStronglyCentral.dilate,
     `HindmanStraussLargeness.isStronglyCentral_solPNat,
-    `HindmanStraussLargeness.odd_example]
+    `HindmanStraussLargeness.odd_example,
+    `ZakGraphPacking.mixed_theorem,
+    `ZakGraphPacking.zak_large_order,
+    `ZakGraphPacking.mixed_sharp,
+    `ZakGraphPacking.mixed_exception_card,
+    `ZakGraphPacking.extend_bounded,
+    `ZakGraphPacking.extend,
+    `ZakGraphPacking.size_theorem,
+    `ZakGraphPacking.size_theorem_suffices,
+    `ZakGraphPacking.size_theorem_sharp,
+    `ZakGraphPacking.square_theorem,
+    `ZakGraphPacking.square_equality_iff,
+    `ZakGraphPacking.not_packs_starCliques,
+    `ZakGraphPacking.exists_starCliques,
+    `ZakGraphPacking.first_extension,
+    `ZakGraphPacking.second_extension,
+    `ZakGraphPacking.self_packing,
+    `ZakGraphPacking.self_packing_suffices,
+    `ZakGraphPacking.bollobas_eldridge_large,
+    `ZakGraphPacking.turan,
+    `ZakGraphPacking.not_packs_order_twelve,
+    `ZakGraphPacking.order_twelve_counterexample]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

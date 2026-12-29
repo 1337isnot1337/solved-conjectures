@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Lean proof of Żak’s graph packing conjecture for large orders
+
+New Lean modules prove [the large-order form of Żak’s graph packing conjecture](results/zak-graph-packing/FORMALIZATION.md), with the unique failure at the next integer. They also prove the sharp size theorem, the square theorem and the large-order self-packing theorem.
+
 ## 29 December 2026 — Lean proof on matrix preimages of large sets
 
 New Lean modules prove [which rational matrices preserve D-sets, quasi-central sets and strongly central sets](results/hindman-strauss-largeness/FORMALIZATION.md). This gives the affirmative answer to Question 4.11 of Hindman and Strauss.
