@@ -20656,7 +20656,19 @@ run_cmd do
     `GorensteinFourSI.example_isSISequence_iff,
     `GorensteinFourSI.exists_gorenstein_example,
     `GorensteinFourSI.gorenstein_example_iff,
-    `GorensteinFourSI.example_forty_six]
+    `GorensteinFourSI.example_forty_six,
+    `ContinuedFractionPatternsMultiples.recurrent_patterns_of_EFS,
+    `ContinuedFractionPatternsMultiples.arbitrarily_large_multipliers_of_EFS,
+    `ContinuedFractionPatternsMultiples.uniform_of_EL,
+    `ContinuedFractionPatternsMultiples.upper_frequency_of_uniform,
+    `ContinuedFractionPatternsMultiples.upper_frequency_of_EL,
+    `ContinuedFractionPatternsMultiples.limsup_frequency_of_EL,
+    `ContinuedFractionPatternsMultiples.bad_sqrt_two,
+    `ContinuedFractionPatternsMultiples.rigid,
+    `ContinuedFractionPatternsMultiples.no_identity_limit,
+    `ContinuedFractionPatternsMultiples.flat_contradiction,
+    `ContinuedFractionPatternsMultiples.circle_division,
+    `ContinuedFractionPatternsMultiples.occurs_of_mem_V0]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

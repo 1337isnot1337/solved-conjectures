@@ -12261,6 +12261,23 @@ modules=(
   Conjectures.GorensteinFourSI.Swap
   Conjectures.GorensteinFourSI.TwoSection
   Conjectures.GorensteinFourSI
+  Conjectures.ContinuedFractionPatternsMultiples.Avoid
+  Conjectures.ContinuedFractionPatternsMultiples.Basic
+  Conjectures.ContinuedFractionPatternsMultiples.CFTail
+  Conjectures.ContinuedFractionPatternsMultiples.Circle
+  Conjectures.ContinuedFractionPatternsMultiples.Convergent
+  Conjectures.ContinuedFractionPatternsMultiples.Horizontal
+  Conjectures.ContinuedFractionPatternsMultiples.Magnify
+  Conjectures.ContinuedFractionPatternsMultiples.Main
+  Conjectures.ContinuedFractionPatternsMultiples.Pairs
+  Conjectures.ContinuedFractionPatternsMultiples.Rigid
+  Conjectures.ContinuedFractionPatternsMultiples.RigidCore
+  Conjectures.ContinuedFractionPatternsMultiples.RigidRows
+  Conjectures.ContinuedFractionPatternsMultiples.System
+  Conjectures.ContinuedFractionPatternsMultiples.UHorizontal
+  Conjectures.ContinuedFractionPatternsMultiples.UPairs
+  Conjectures.ContinuedFractionPatternsMultiples.Uniform
+  Conjectures.ContinuedFractionPatternsMultiples
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

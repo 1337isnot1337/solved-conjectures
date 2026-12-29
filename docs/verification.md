@@ -6165,6 +6165,10 @@ The Lean module [`ErdosContinuumLemniscateArea.lean`](../lean/Conjectures/ErdosC
 
 The [Lean check](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52618138636/job/162825841176) for [#3878](https://github.com/1337isnot1337/solved-conjectures/pull/3878) covered 35 modules and 11 declarations in `ProofAudit.lean`.
 
+## Recurrent continued fraction patterns in integer multiples
+
+The Lean module [`ContinuedFractionPatternsMultiples.lean`](../lean/Conjectures/ContinuedFractionPatternsMultiples.lean) proves the recurrence theorem from `EFSTheorem111`, a theorem of Einsiedler, Fishman and Shapira, and the uniform theorem with its frequency corollary from `ELTheorem18`, a theorem of Einsiedler and Lindenstrauss. Both are explicit hypotheses. The theorems on perfect powers and on lower frequency are not formalized. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/continued-fraction-patterns-multiples/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite
