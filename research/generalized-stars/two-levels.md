@@ -39,7 +39,7 @@ The [conditional support reduction](reduction.md) and the set selection argument
 For $`N`$ indexed subsets of an $`h`$-element set, let the shift of a nonempty set of indices be its size minus the size of the intersection of its rows. Rows may repeat. Suppose $`q\ge1`$ and $`N\ge h+d+q`$.
 
 * For $`d\ge q+1`$ there are [strictly nested selections](nested-pair.md) of shifts $`d`$ and $`d+q`$.
-* For $`d\ge\min(2q+1,\lceil35q/19\rceil+3)`$ there is a selection of shift $`d`$ with [$`q`$ further rows](analytic.md) containing its intersection.
+* For $`d\ge\min(2q+1,\lceil35q/19\rceil+3)`$ there is a selection of shift $`d`$ with $`q`$ [further rows](analytic.md) containing its intersection.
 
 In each statement, failure at one fewer row forces every row to be full. The row count is therefore sharp for these ranges of shifts.
 
@@ -129,7 +129,7 @@ Choose $`C`$ maximal by inclusion. By [Gilbert's covering argument](https://www.
  B^p\le |C|\binom{p}{k}B^t,\qquad B^k\le \binom{p}{t}|C|.
 ```
 
-This proves the claimed comparison, including $`k=0`$. For $`k=0`$ use one word, for $`k=1`$ all constant words, and for $`g=1`$ all words summing to zero modulo $`B`$. Each choice gives exactly $`B^k`$ words. If a field of order $`B\ge p`$ is available, the [polynomials of degree below $`k`$](small.md#proof-of-every-lower-bound) evaluated at $`p`$ distinct elements also attain $`B^k`$ words.
+This proves the claimed comparison, including $`k=0`$. For $`k=0`$ use one word, for $`k=1`$ all constant words, and for $`g=1`$ all words summing to zero modulo $`B`$. Each choice gives exactly $`B^k`$ words. If a field of order $`B\ge p`$ is available, the [polynomials](small.md#proof-of-every-lower-bound) of degree below $`k`$ evaluated at $`p`$ distinct elements also attain $`B^k`$ words.
 
 Finally the [finite reduction](direct.md#two-sided-reduction) gives, with its explicit factors $`u_r,v_r`$ and $`n\ge r`$,
 
