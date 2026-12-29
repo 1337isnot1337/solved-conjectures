@@ -11746,6 +11746,49 @@ modules=(
   Conjectures.FreeProPCommensuratorRank.Topology
   Conjectures.FreeProPCommensuratorRank.Transport
   Conjectures.FreeProPCommensuratorRank
+  Conjectures.EdgeCriticalTreeTriples.Allowance
+  Conjectures.EdgeCriticalTreeTriples.Bounded
+  Conjectures.EdgeCriticalTreeTriples.Broom
+  Conjectures.EdgeCriticalTreeTriples.Classes
+  Conjectures.EdgeCriticalTreeTriples.Clone
+  Conjectures.EdgeCriticalTreeTriples.Coarse
+  Conjectures.EdgeCriticalTreeTriples.Core
+  Conjectures.EdgeCriticalTreeTriples.Count
+  Conjectures.EdgeCriticalTreeTriples.Covers
+  Conjectures.EdgeCriticalTreeTriples.Critical
+  Conjectures.EdgeCriticalTreeTriples.Crosscut
+  Conjectures.EdgeCriticalTreeTriples.Defs
+  Conjectures.EdgeCriticalTreeTriples.EdgeBound
+  Conjectures.EdgeCriticalTreeTriples.Embed
+  Conjectures.EdgeCriticalTreeTriples.Exact
+  Conjectures.EdgeCriticalTreeTriples.ExactLower
+  Conjectures.EdgeCriticalTreeTriples.ExactUpper
+  Conjectures.EdgeCriticalTreeTriples.Example
+  Conjectures.EdgeCriticalTreeTriples.Failures
+  Conjectures.EdgeCriticalTreeTriples.FiniteCase
+  Conjectures.EdgeCriticalTreeTriples.Forest
+  Conjectures.EdgeCriticalTreeTriples.ForestLemma
+  Conjectures.EdgeCriticalTreeTriples.Formula
+  Conjectures.EdgeCriticalTreeTriples.GraphClone
+  Conjectures.EdgeCriticalTreeTriples.GraphCore
+  Conjectures.EdgeCriticalTreeTriples.GraphExample
+  Conjectures.EdgeCriticalTreeTriples.GraphFormula
+  Conjectures.EdgeCriticalTreeTriples.GraphStability
+  Conjectures.EdgeCriticalTreeTriples.GraphTemplate
+  Conjectures.EdgeCriticalTreeTriples.Heavy
+  Conjectures.EdgeCriticalTreeTriples.MantelStability
+  Conjectures.EdgeCriticalTreeTriples.MatchingBound
+  Conjectures.EdgeCriticalTreeTriples.NinePoints
+  Conjectures.EdgeCriticalTreeTriples.OffCover
+  Conjectures.EdgeCriticalTreeTriples.PairGraph
+  Conjectures.EdgeCriticalTreeTriples.Place
+  Conjectures.EdgeCriticalTreeTriples.Select
+  Conjectures.EdgeCriticalTreeTriples.Shadow
+  Conjectures.EdgeCriticalTreeTriples.Stability
+  Conjectures.EdgeCriticalTreeTriples.Template
+  Conjectures.EdgeCriticalTreeTriples.TriangleStability
+  Conjectures.EdgeCriticalTreeTriples.TripleCount
+  Conjectures.EdgeCriticalTreeTriples
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

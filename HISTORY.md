@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Lean proof on expansions of edge-critical trees
+
+New Lean modules prove [the counterexample to a question of Liu, Song and Yuan on triple expansions of edge-critical trees](results/edge-critical-tree-triples/FORMALIZATION.md) for every n ≥ 21. For sufficiently large n, they prove the exact maximum n² − 41 and uniqueness up to relabeling. They also prove both stability theorems and the eventual quadratic formulas.
+
 ## 29 December 2026 — Lean proof on commensurators of free pro-p groups
 
 New Lean modules prove [when the commensurators of two free pro-p groups of finite rank at least two are isomorphic](results/free-pro-p-commensurator-rank/FORMALIZATION.md). Every abstract isomorphism is induced by an isomorphism of open subgroups, and every abstract automorphism is inner.
