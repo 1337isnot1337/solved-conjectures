@@ -22,15 +22,20 @@ The inequality in Lemma 1 is the classical Minkowski–Radon inequality. The exa
 
 ## Earlier announcements
 
-**29 December 2026.** Three public abstracts by Zixuan He match statements in the [27 December draft](https://github.com/1337isnot1337/solved-conjectures/blob/f126e22d0296700c80272d2427def2766f3652b4/research/centroid-alignment-of-convex-bodies/PROOF.md). The dates below are the creation times in DataCite. Each linked Zenodo version records removal on 18 December. This comparison uses the statements and proof outlines that survive in the metadata.
+**29 December 2026.** Zixuan He’s three papers below match statements in the [27 December draft](https://github.com/1337isnot1337/solved-conjectures/blob/f126e22d0296700c80272d2427def2766f3652b4/research/centroid-alignment-of-convex-bodies/PROOF.md). The dates come from the public DataCite registrations. Zenodo removed the deposits on 18 December. We compared the statements in the full papers on World Research State. We cannot check byte identity with the removed files.
 
 | Draft | Earlier statement | Scope |
 | --- | --- | --- |
-| Theorem A, Question 19 | [5 December, 09:52 UTC](https://api.datacite.org/dois/10.5281/zenodo.24858623) · [removed version](https://zenodo.org/records/24858624) | The infimum for $`m`$ bodies in dimension $`n`$ equals $`(2/(n+1))^n`$ exactly when $`m\ge n`$. This includes the negative answer for two bodies in dimension at least three. The abstract leaves the exact values for $`2\le m\lt n`$ open. |
-| Theorem E, Remark 17 | [5 December, 09:52 UTC](https://api.datacite.org/dois/10.5281/zenodo.24858630) · [removed version](https://zenodo.org/records/24858631) | For a body $`A`$ centred at its centroid the core is $`\mathrm{conv}(nA\cup(A-A))/(n+1)`$. This equals $`nA/(n+1)`$ exactly when $`-A\subseteq(n-1)A`$. |
-| Theorem D, Question 22 | [10 December, 02:11 UTC](https://api.datacite.org/dois/10.5281/zenodo.25029550) · [removed version](https://zenodo.org/records/25029551) | The sharp guarantee for the integral of a product of $`m`$ nonnegative log-concave functions on $`\mathbb R^n`$, each with positive finite integral, is $`e^{-n(m-1)}`$. |
+| Theorem A, Question 19 | [5 December, 09:52 UTC](https://api.datacite.org/dois/10.5281/zenodo.24858623) · [Theorem 1](https://worldresearchstate.com/research/papers/WRS-P003498/v/1/paper.pdf#page=2) · [removed version](https://zenodo.org/records/24858624) | The infimum for $`m`$ bodies in dimension $`n`$ equals $`(2/(n+1))^n`$ exactly when $`m\ge n`$. This includes the negative answer for two bodies in dimension at least three. The paper leaves the exact values for $`2\le m\lt n`$ open. |
+| Theorem E, Remark 17 | [5 December, 09:52 UTC](https://api.datacite.org/dois/10.5281/zenodo.24858630) · [Theorems 1 and 2](https://worldresearchstate.com/research/papers/WRS-P003500/v/1/paper.pdf#page=2) · [removed version](https://zenodo.org/records/24858631) | For a body $`A`$ centred at its centroid the core is $`\mathrm{conv}(nA\cup(A-A))/(n+1)`$. This equals $`nA/(n+1)`$ exactly when $`-A\subseteq(n-1)A`$. |
+| Theorem D, Question 22 | [10 December, 02:11 UTC](https://api.datacite.org/dois/10.5281/zenodo.25029550) · [Theorem 1](https://worldresearchstate.com/research/papers/WRS-P005084/v/1/paper.pdf#page=2) · [removed version](https://zenodo.org/records/25029551) | The sharp guarantee for the integral of a product of $`m`$ nonnegative log-concave functions on $`\mathbb R^n`$, each with positive finite integral, is $`e^{-n(m-1)}`$. |
 
-The statements on arbitrary selectors (Question 20) and quantitative stability (Question 21) require separate review. The three abstracts above do not settle those questions. We checked the abstract text as well as the titles, including variants of the term *offcenter core*. This search supplies no general assurance of priority.
+The comparison leaves several distinctions.
+
+- Question 19. He’s [page 5](https://worldresearchstate.com/research/papers/WRS-P003498/v/1/paper.pdf#page=5) leaves the infima for $`2\le m\lt n`$ unevaluated. Theorem A of this draft also gives explicit upper and lower bounds.
+- Remark 17. He’s [Theorem 2](https://worldresearchstate.com/research/papers/WRS-P003500/v/1/paper.pdf#page=3) gives the equality condition. Theorem E here also addresses sharpness of the volume guarantee in Feldman’s Theorem 15.
+- Question 22. He proves that the maximum over translations in the denominator exists. Theorem D here also asserts that the sharp *infimum of the ratio* is never attained for $`m\ge2`$. These are separate extremal statements.
+- The three papers do not settle Question 20 on arbitrary selectors or Question 21 on quantitative stability. These comparisons by themselves establish neither priority nor correctness for the additional assertions.
 
 ## Earlier search, 27 December 2026
 
