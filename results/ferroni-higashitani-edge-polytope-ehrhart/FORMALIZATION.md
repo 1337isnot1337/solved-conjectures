@@ -51,7 +51,7 @@ For $`a \lt 320`$ a natural-number checker reads the coefficients of the numerat
 
 ## Scope
 
-The formalization covers the full disproof of part (i), both infinite families and the asymptotic statement. It does not state the dimension of the polytopes, the closed binomial formulas for the individual $`h^*`$ coefficients, or the decimal approximations. It also omits the index computation showing that $`4K_a`$ is not spanning, the remark about joins of hypersimplices, and the computer check that all graphs on at most nine vertices are Ehrhart positive. Conjecture 4.9(ii), on symmetric edge polytopes, is a separate open question and is not addressed.
+The formalization covers the full disproof of part (i), both infinite families and the asymptotic statement. It does not state the dimension of the polytopes, the closed binomial formulas for the individual $`h^*`$ coefficients, or the decimal approximations. It also omits the index computation showing that $`4K_a`$ is not spanning, the remark about joins of hypersimplices, and the computer check that all graphs on at most nine vertices are Ehrhart positive. Part (ii), on symmetric edge polytopes, falls outside the formalization. [Jaime Nistal](https://aixiv.online/abs/2612.04104) reports a separate disproof of part (ii).
 
 The theorems depend only on the axioms `propext`, `Classical.choice` and `Quot.sound`.
 

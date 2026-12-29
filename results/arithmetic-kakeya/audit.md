@@ -20,6 +20,8 @@ The size and height of that set are unspecified. In particular the proof does no
 
 For [Watson’s 24 December result](https://zenodo.org/records/25591969/files/KAKEYA.pdf#page=1), take $`(x,y)=(a+d,a)`$ for the line $`a+td`$. The difference is $`d`$ and projection $`(j,1-j)`$ is evaluation at $`j`$. Clearing denominators handles rational coefficients. For vectors, a rational linear functional separating the finitely many distinct directions preserves their number and can only reduce the number of observed positions. This gives the same comparison in every finite dimension.
 
+Watson’s [Lean solution](https://github.com/mkwatson/arithmetic-kakeya/blob/2776372d7df9da132b609dc7be97b215c93fa34c/Solution.lean#L11-L16) states the finite-set inequality as $`D^{2849}\le M^{4772}`$. The [verification instructions](https://github.com/mkwatson/arithmetic-kakeya/blob/2776372d7df9da132b609dc7be97b215c93fa34c/README.md#verification) distinguish the five proved declarations from the challenge placeholders. We checked the declaration against the paper without running that build. The verification status at the top of this note concerns the project’s own argument.
+
 [Masumoto’s 28 December preprint](https://hexagonmath.org/pdf/2612.09846v1#page=2) passes from an entropy inequality to a finite-set bound by taking a uniform law. An affine change of the time variable takes the finite rational observation set to nonnegative integers. The [record](https://hexagonmath.org/abs/2612.09846) limits its Lean check to selected calculations. This review compares statements and attribution. The written proof in this directory and the verification status recorded above are unchanged.
 
 ## Mathematical audit

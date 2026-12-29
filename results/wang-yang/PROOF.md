@@ -264,9 +264,9 @@ The audit, completed on 2026-11-20, used both web search engines and exact-title
 
 An additional audit checked the [trureturing source repository][T] underlying its mdBook site. Exact author/name, title, and DOI searches found no matching resolution. The complete inspected Problems tree (2175 entries, tree 339793f74acb8de74032f980ccc4da306e9d3077) and recursive Library tree (3290 entries, tree 1975b8ec489297e43338ba98bbdc7e26660af2c7) had no matching Wang–Yang coefficient-monotonicity dossier or source entry. This is a source and claim audit only; no Lean verification was performed.
 
-The root agent conducted a separate current-status search and found no exact prior refutation of Conjecture 1.10. The accessible primary records above were read to distinguish nearby assertions. No earlier exact resolution or correction of (WY) was located.
+The original search looked for a direct refutation of Conjecture 1.10 or a correction of (WY). It missed the implication of Salazar’s earlier theorem described above.
 
-This is a bounded literature audit, not a proof of priority or exhaustive access to all publications. The final AMS wording remains an explicit access limitation. If an earlier exact disproof or correction is found, the mathematical argument remains valid but the campaign's new-target classification must be revised.
+This is a bounded literature audit, not a proof of priority or exhaustive access to all publications. The final AMS wording remains an explicit access limitation. The entry has been removed from the ranking because Salazar’s result already implies the disproof.
 
 ## 7. Review record
 

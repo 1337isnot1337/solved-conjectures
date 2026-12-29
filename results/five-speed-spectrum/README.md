@@ -6,7 +6,9 @@
 
 The values below 1/5 are exactly s/(5s+1) for positive integers s. Cordella’s twelve sporadic primitive quintuples exhaust the exceptions to the two known families.
 
-**External Lean proof.** [Vico Bonfioli’s Lean theorem](https://github.com/ElVec1o/lonely-runner-five-speed/blob/b76ff7d307bf8adfa987ec153e7026871fe56845/lean/LRSpectrumFull/L5S5/FiveSpeedFinal4.lean#L14) proves the attainable values below one fifth. The classification of all realizing tuples is additional here. [Yi, Gill, Kim and Bu, version 3](https://arxiv.org/abs/2610.40694v3), also recover the five-speed spectrum. [Source comparison](../../docs/verification/prior-art-audit-20261214/lean-credit.md).
+**Earlier exclusion.** [Adam Oliner, 14 November 2026](https://zenodo.org/records/24232945/files/three-share-quintuples-fan-sun-towers-v1.pdf#page=1) proves loneliness at least $`1/5`$ if, for some $`g\ge3`$, three of the five speeds are divisible by $`g`$ and the other two are coprime to it. This rules out those quintuples before the full classification.
+
+**External Lean proof.** [Vico Bonfioli’s Lean theorem](https://github.com/ElVec1o/lonely-runner-five-speed/blob/b76ff7d307bf8adfa987ec153e7026871fe56845/lean/LRSpectrumFull/L5S5/FiveSpeedFinal4.lean#L14) proves the attainable values below one fifth. His [paper, Section 6](https://github.com/ElVec1o/lonely-runner-five-speed/blob/b76ff7d307bf8adfa987ec153e7026871fe56845/paper/main.tex#L303-L304) lists the two families and the same twelve sporadic tuples and distinguishes the computation from the formal statement. [Yi, Gill, Kim and Bu, Theorem 14.10](https://arxiv.org/pdf/2610.40694v3#page=71) credit Bonfioli and give a separate search. The [project’s classification](https://github.com/1337isnot1337/solved-conjectures/blob/50c04a17940c2b323505f94fdb97b183cebd0d18/five-speed-spectrum/PROOF.md) was recorded on 18 November UTC. [Bonfioli’s first release](https://github.com/ElVec1o/lonely-runner-five-speed/releases/tag/v1.0.0) followed on 19 November. These dates alone do not give the order of discovery. [Source comparison](../../docs/verification/prior-art-audit-20261214/lean-credit.md).
 
 ## Proof and sources
 

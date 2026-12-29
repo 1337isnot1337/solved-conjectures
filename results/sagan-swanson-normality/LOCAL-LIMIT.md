@@ -4,7 +4,7 @@ The interior-proportion central limit theorem was already proved in issue #92. T
 
 **Result.** Suppose $k/n\to\alpha\in(0,1)$. All four families $c[n,k],c_B[n,k],S[n,k],S_B[n,k]$ of $q$-Stirling polynomials are asymptotically normal: their normalized coefficients define random exponents that converge to the standard normal after centering at their own mean and dividing by their own standard deviation. This proves [Sagan–Swanson, *q-Stirling numbers in type B*, Conjecture 7.8](https://users.math.msu.edu/users/bsagan/Papers/Old/qStB-pub.pdf#page=32), *European J. Combin.* 118 (2024), 103899, also [arXiv:2205.14078](https://arxiv.org/abs/2205.14078).
 
-The source's Theorem 7.7 concerns fixed $k$ for the second kind, not this regime. The distinct bottom-heaviness Conjecture 7.6 is proved in [ChinaXiv:202609.00184](https://chinarxiv.org/items/chinaxiv-202609.00184). Searches by exact conjecture label and by the variable-rank regime did not find a prior proof of Conjecture 7.8. We make no unconditional priority claim.
+The source's Theorem 7.7 concerns fixed $k$ for the second kind, not this regime. The distinct bottom-heaviness Conjecture 7.6 is proved in [ChinaXiv:202609.00184](https://chinarxiv.org/items/chinaxiv-202609.00184). The proof of Conjecture 7.8 in issue #92 precedes this supplement. The additional conclusion here is the uniform lattice local limit.
 
 ## 1. A common conditional probability model
 

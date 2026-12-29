@@ -73,7 +73,7 @@ Now let $`A`$ realize (3) over the given characteristic-zero field. Its first tw
  h_1=M+k,\qquad h_2=C_{D-1}+C_2,\qquad h_1-h_2=q-b_2.
  \tag{4}
 ```
-By the [initial drop lemma](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-gorenstein-interval/RIGIDITY.md), specialized from the [equality theorem for adjacent Hilbert drops](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/445650e66fc7b0d0820f1601bf4938e8b31c83d9/results/algebra-and-coding/r401-gorenstein-hilbert-projections/supporting/stanley-r401-all-adjacent-hilbert-drop-square-zero-ideal.md), there is a subspace $`W\subset A_1`$ of dimension $`M`$ such that
+By the [initial drop lemma](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-gorenstein-interval/RIGIDITY.md), specialized from the [equality theorem for adjacent Hilbert drops](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/kiwi-sources.md#r401), there is a subspace $`W\subset A_1`$ of dimension $`M`$ such that
 ```math
  W^2=0,\qquad
  \dim(A/\mathop{\mathrm{Ann}}_A W)_l=C_l\quad (0\le l\le D).

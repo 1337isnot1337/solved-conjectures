@@ -10,7 +10,7 @@ If all pairs meet, there is no triple intersection: at least one pair accounts f
 
 Otherwise the only possible distribution across face pairs is 2+2+0, with F sharing BC with G and DE with H, and G disjoint from H. (One pair accounts for at most two roots.) The three closed faces glue to a disk. Around its boundary, relabel the ends of the second seam if needed so the order is B, the open G arc, C, then D, the open H arc, and E. The outside edge from C must end on the open H arc and the edge from D must end on the open G arc. These endpoints alternate along the disk boundary, which is impossible. This excludes three long faces.
 
-With four long faces all sixteen units of excess are used by their four length-ten lifts. Each long face therefore has compressed length four, six, eight or ten, with respectively three, two, one or zero total additions of two from root-switches and the mark. The four-long-face topology remains open, as do the branches outside the simple planar disjoint-star setting.
+With four long faces all sixteen units of excess are used by their four length-ten lifts. Each long face therefore has compressed length four, six, eight or ten, with respectively three, two, one or zero total additions of two from root-switches and the mark. This is the last topology to consider for a simple planar brace with disjoint stars. Its exclusion below also assumes there is no physical 16-cycle.
 
 **Complete scope of this note.** For the specified six-defect conformal block, if the single marked three-path and four disjoint short stars yield a simple planar brace before parallel deletion, there is a physical 4-, 8- or 16-cycle. The intermediate open cases stated in the companion notes are discharged below. This does not cover other retracts or the full conjecture. The proof uses the earlier signed face calculation and usual planar-brace setup; see also [Funk–Jackson–Labbate–Sheehan](https://webspace.maths.qmul.ac.uk/b.jackson/detext.pdf). We found no earlier statement of this precise restricted configuration; no priority claim is made. The general structural and bounded-order results of [Ducoffe–Dumitru](https://arxiv.org/abs/2609.28594) and the Cayley graph result of [Burkhart](https://arxiv.org/abs/2611.05060) do not settle the full conjecture.
 
@@ -20,7 +20,7 @@ Suppose that a root A lies on all four long faces. Consecutive faces share their
 
 Each of the remaining three interleavers needs at least two long faces, so it is one of the endpoints of a spoke (opposite faces have no other common vertex). It is on exactly the two long faces using that spoke, since belonging to a third would put it in a pair of opposite faces. Relabel cyclically so the three interleavers are at 0, 1, 2. Their outside edges lie in the complementary disk. The edge from 0 can only land on arc 1 or 2, that from 1 on arc 2 or 3, and that from 2 on arc 3 or 0. A target cannot be another interleaver: a neighbor that is a root would force at least one long sector on the outside edge, by the incidence lemma. The only spoke endpoint not known to be a root is 3. It belongs to the two faces bounding arcs 2 and 3, so it can be considered in the middle edge's permitted arc 2-or-3 interval (for 0 or 2, it belongs to a face already incident to that root and is disallowed). If the edge from 1 ends on arc 2, it crosses the edge from 2, regardless of the latter's target. If the edge from 1 ends at 3 or on arc 3, it crosses the edge from 0, regardless of the latter's target. This is impossible.
 
-Thus every interleaver has two or three long sectors. The remaining four-decagon topology has not been excluded.
+Thus every interleaver has two or three long sectors. To exclude the four-decagon topology we now use the 16-cycle prohibition.
 
 ## Cubic-vertex patch restrictions if 16-cycles are also absent
 
@@ -65,7 +65,7 @@ For mark cg, consider possible identifications between M and N. Among M's ordina
 
 With both equalities, the shared edge is ab, and the exposed boundaries are Q,U,R,a,g,h and P,V,S,b,c,d, respectively, again bounding different complementary disks. The mark cannot join c to g. If the hexagons are disjoint, the four faces glue to a disk along PQ, PR and QS, with no other contacts except P or Q already in these edges. Both b and f are then exclusive to their respective hexagon, and their third edges must go to S and R by the unmarked-exclusive-vertex rule above. Around the disk boundary occur S,f,g,R,b,c in that cyclic order (ignoring other vertices). The edge Rf and the mark cg alternate and would cross in the complementary disk. This is the final contradiction.
 
-So every remaining simple marked planar brace in this branch has at most one interleaver with three long sectors. The cases zero and one remain open.
+So every remaining simple marked planar brace in this branch has at most one interleaver with three long sectors. We next exclude one such interleaver and then treat the two incidence types with none.
 
 ## No root can have three long sectors; the two remaining incidence types
 

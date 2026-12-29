@@ -1,6 +1,6 @@
 # Komjáth's property B problem
 
-Komjáth asked whether every almost-disjoint family of countably infinite sets with no singleton intersections admits a two-coloring in which every edge contains both colors. Erdős recorded the question in 1987. The ordinary question remains open here. The result below gives a ZFC obstruction to requiring even two occurrences of each color. [Problem 602 and original reference](https://www.erdosproblems.com/602) · [Tracker discussion](https://www.erdosproblems.com/forum/thread/602) · [Research issue #846](https://github.com/1337isnot1337/solved-conjectures/issues/846).
+Komjáth asked whether every almost-disjoint family of countably infinite sets with no singleton intersections admits a two-coloring in which every edge contains both colors. Erdős recorded the question in 1987. The ordinary requirement of one point of each color has since been [settled affirmatively](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/komjath-property-b/README.md). The result below gives a ZFC obstruction to requiring even two occurrences of each color. [Problem 602 and original reference](https://www.erdosproblems.com/602) · [Tracker discussion](https://www.erdosproblems.com/forum/thread/602) · [Research issue #846](https://github.com/1337isnot1337/solved-conjectures/issues/846).
 
 ## Sharp obstruction to two points of each color
 

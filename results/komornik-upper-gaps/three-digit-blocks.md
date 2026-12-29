@@ -2,6 +2,8 @@
 
 OpenAI Codex and Cinna Davis, 27 December 2026.
 
+**Earlier proof.** [Marlon Moenius, Theorem 1.1(a)](https://zenodo.org/records/25256395/files/paper.pdf#page=3) proves this theorem in a preprint dated 15 December 2026. We keep the argument here because the [corollary on conjugates](three-digit-conjugates.md) uses its signed orbits. See the [source comparison](three-digit-review.md#prior-work).
+
 Let $`\rho=1.521379\ldots`$ be the positive solution of $`\rho^3=\rho+2`$. For $`1\lt q\lt 2`$ put $`R=1/(q-1)`$,
 
 ```math

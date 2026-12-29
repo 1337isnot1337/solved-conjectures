@@ -4,6 +4,8 @@
 
 The unrestricted half-density problem remains open. [Claim and sources](https://github.com/1337isnot1337/solved-conjectures/issues/1203#issuecomment-7655019242) · [Earlier search](https://github.com/1337isnot1337/solved-conjectures/blob/7bca01e1d8d4a0c8bcc3d082db29054c2ffe91db/research/erdos-86-hypercube-turan/prior-art.md) · [Integer verifier](check.py) · [Path certificates](paths.json) · [Four-face certificates](certificate.json)
 
+**Another restriction on the edge rule.** [Liuning Peng](https://hexagonmath.org/pdf/2612.01960v1#page=1) obtains density at most $`1/2+1/(2\sqrt n)`$ if the indicator in each direction is a Boolean polynomial of degree at most two over $`\mathbb F_2`$. Our ternary endpoint labels need not come from low-degree polynomials. The two estimates concern different descriptions of the retained edges.
+
 ## Statement
 
 Split the axes of the binary cube $Q_n$ into $r$ nonempty blocks. In each subcube obtained by varying one block and fixing the other bits, give each vertex a label in $`\{0,1,2\}`$. Use a Boolean table with rows indexed by the label of the even-weight endpoint and columns by that of the odd-weight endpoint. Both the labels and the table can be chosen afresh in each subcube. This defines an edge set $M$ since every edge belongs to exactly one such subcube. Let $H$ be any square-free edge set of density $p$ in the cube. Write

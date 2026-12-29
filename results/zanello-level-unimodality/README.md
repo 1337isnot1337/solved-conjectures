@@ -17,9 +17,9 @@ The table holds over every infinite field, and its positive statements over ever
 
 ## What is new
 
-[Weiss’s 2007 table](https://arxiv.org/pdf/0708.3354#page=12) of all codimensions and types has question marks at $`(3,2),(3,3),(3,4),(4,1),(4,2)`$. This note settles $`(3,3)`$ and $`(3,4)`$, which are unimodal, and $`(4,2)`$, which is not. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-unimodality/PROOF.md) also covers $`(3,2)`$, which was [already known](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/445650e66fc7b0d0820f1601bf4938e8b31c83d9/results/algebra-and-coding/s0144-zanello-ternary-level-log-concavity/PROOF.md), and extends the known non-unimodal cases to all infinite fields.
+[Weiss’s 2007 table](https://arxiv.org/pdf/0708.3354#page=12) of all codimensions and types has question marks at $`(3,2),(3,3),(3,4),(4,1),(4,2)`$. This note settles $`(3,3)`$ and $`(3,4)`$, which are unimodal, and $`(4,2)`$, which is not. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-unimodality/PROOF.md) also covers $`(3,2)`$, which was [already known from Kiwi S0144](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/kiwi-sources.md#s0144), and extends the known non-unimodal cases to all infinite fields.
 
-The first example of codimension four and type two has socle degree $`39`$ and Hilbert function
+Taking $`c=19`$ and $`t=2`$ gives an example of codimension four and type two with socle degree $`39`$ and Hilbert function
 ```math
 (1,4,9,\ldots,361,400,438,437,437,438,392,345,\ldots,15,7,2).
 ```

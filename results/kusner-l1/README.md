@@ -2,6 +2,10 @@
 
 **Outside results.** [Chalmers and Ziegler](https://arxiv.org/abs/2612.20038) report equilateral sets of size arbitrarily large relative to the dimension. This contradicts the proposed $`2d`$ bound in general. The upper estimate and the results under symmetry hypotheses here remain separate.
 
+**Dimension seven.** [Dave Goel’s 17 December revision](https://github.com/david44hello/paper_kusner-7d-manhattan-14/blob/b92f7759269f5de118e5299e0b891b743efa4f95/paper/goel_kusner_7d_v2.pdf#page=1) reports a computer-assisted proof that $`e(\ell_1^7)=14`$. The [Lean statement](https://github.com/david44hello/paper_kusner-7d-manhattan-14/blob/b92f7759269f5de118e5299e0b891b743efa4f95/lean/Kusner7D/Paper/Statements.lean#L552-L560) takes `ExhaustiveRegimeClosure` as a hypothesis for the upper bound. The [lower bound](https://github.com/david44hello/paper_kusner-7d-manhattan-14/blob/b92f7759269f5de118e5299e0b891b743efa4f95/lean/README.md#L12) is unconditional. We have not repeated the computation. The results here concern variable dimension and symmetry assumptions.
+
+[Xiao Li, 12 December, Theorem 1.1](https://zenodo.org/records/25131401/files/manuscript.pdf#page=1) also reports a computer-assisted proof for seven dimensions. The upper bound of fourteen matches the signed coordinate vectors.
+
 **Earlier partial results.** For arbitrary equilateral sets in $`\ell_1^d`$ we prove the upper bound $`(d/\pi)\log d+O(d\sqrt{\log d})`$. Under either of two symmetry hypotheses we obtain the sharp bound of $2d$ points and determine every case of equality. [Research issue #1401](https://github.com/1337isnot1337/solved-conjectures/issues/1401)
 
 An equilateral set has the same positive distance between every pair of distinct points. In Manhattan space the distance is the sum of the absolute coordinate differences. Here we scale the common distance to one.

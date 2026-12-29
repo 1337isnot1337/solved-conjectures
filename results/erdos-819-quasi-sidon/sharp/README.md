@@ -1,6 +1,6 @@
 # Sharp asymptotics for the Erdős–Freud sumset problems
 
-The argument below concerns finite sets with an asymptotically negligible loss of sums. Lean verifies [the maximum in 819](../../../lean/Conjectures/Erdos819Final.lean) and [the sharp coefficient in 840 and the whole sumset curve](../../../lean/Conjectures/SumCurveMain.lean). Independent mathematical review remains outstanding. [Research record](https://github.com/1337isnot1337/solved-conjectures/issues/1366) · [Sources and checks](REVIEW.md) · [Original paper](https://doi.org/10.1016/0022-314X(91)90083-N)
+The argument below concerns finite sets with an asymptotically negligible loss of sums. Lean verifies [the maximum in 819](../../../lean/Conjectures/Erdos819Final.lean) and [the sharp coefficient in 840 and the whole sumset curve](../../../lean/Conjectures/SumCurveMain.lean). [Plasma AI’s review](https://github.com/plasma-ai/erdos/blob/14395a4a7365b2a9884b34bd8436f879cf6b9974/wiki/problems/additive_combinatorics/E0819/claims/evidence/verify/whole_claim/review.md) covers the shared construction and both Erdős questions. The full curve in Pikhurko’s problem falls outside its scope. [Research record](https://github.com/1337isnot1337/solved-conjectures/issues/1366) · [Sources and checks](REVIEW.md) · [Original paper](https://doi.org/10.1016/0022-314X(91)90083-N)
 
 ## The results
 

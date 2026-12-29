@@ -14,6 +14,12 @@ The [5 December status submission](https://github.com/google-deepmind/formal-con
 
 Our argument uses their inductive construction by matching disjoint bipartite pieces to subsets of a common set, their distance coloring and their preservation of local sparsity. The change is to separate sizes using the local sparsity radius of the **whole graph assembled so far**. Select the critical piece using the total number of vertices under consideration. The preceding graph then contributes very few excess edges in aggregate. This avoids paying separately for internal edges and attachment edges of each earlier piece. We bound unions of paths with arbitrary endpoints. The resulting coefficient of the order can be taken arbitrarily close to one.
 
+## Results posted in December
+
+The [11 December research post](https://github.com/1337isnot1337/solved-conjectures/issues/1434#issuecomment-7634903588) links the full construction with a prescribed girth bound. [Jamar Johnson, first page](https://zenodo.org/records/25123338/files/chord-ratios.pdf#page=1), posted on 12 December, obtains a bipartite graph on every sufficiently large number $`n`$ of vertices with at least $`Dn`$ edges and at most $`\delta\ell`$ chords on any cycle of length $`\ell`$, for any fixed positive $`D`$ and $`\delta`$. Pruning vertices of small degree gives a minimum degree version. Both arguments build on Phal and Gemini.
+
+[Xiaolin Wang, Theorem 1.1](https://arxiv.org/pdf/2612.28629v1#page=2), submitted on 17 December, gives the order $`\Theta(n\mathcal A(n)/\log \mathcal A(n))`$ for the largest number of edges when every cycle has fewer chords than vertices. Here $`\mathcal A`$ is the inverse Ackermann function in that paper. This fixes the coefficient at one. The theorem proved here allows any positive coefficient and imposes a girth bound.
+
 ## Searches on 11 December 2026
 
 * I checked both permanent branches, all-state issue and PR searches including comments, current discussions and reservations. The previous work concerns the coefficient one, or [two cycles on the same vertices](https://github.com/1337isnot1337/solved-conjectures/issues/1110). The prior reference audit is [here](https://github.com/1337isnot1337/solved-conjectures/blob/c193d1d281b5485d030bb0112117b05efbd462aa/research/hamburger-szegedy-chord-density/WORKER22-SOURCE-CHECK.md). The earlier positive bound for regular hosts is compatible with the highly irregular examples here.

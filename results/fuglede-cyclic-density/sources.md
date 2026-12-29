@@ -19,6 +19,8 @@ The part proposed here is the way to find a position that can be erased at small
 
 ## Other restrictions in the literature
 
+[The 7 December manuscript, version 2](https://hexagonmath.org/pdf/2612.00680v2#page=1) and the [9 December Palomar entry](https://data.palomar-registry.org/entries/PALOMAR-2026-12-09-000006-v1.json) report a Lean proof of both directions for order $`P^2Q^2R`$ with three distinct primes. The result here fixes a spectrum and obtains one simultaneous complement for all sets with that spectrum under a density or index hypothesis.
+
 The papers on [square-free orders](https://arxiv.org/abs/2610.02218), [two prime powers](https://arxiv.org/abs/2611.38476), [three prime squares](https://doi.org/10.5281/zenodo.25664173) and [orders of the form](https://doi.org/10.5281/zenodo.25594049) $`\ell p^a q^b`$ impose conditions on the ambient group. Other work treats [sizes with at most two distinct prime factors](https://doi.org/10.5281/zenodo.25177122), [sizes equal to a product of three distinct primes](https://doi.org/10.5281/zenodo.25141656) and [spectra representing every residue modulo a product of four primes](https://doi.org/10.5281/zenodo.25200650). The hypotheses can overlap the density range. They do not include all its parameters. For example $`m=2^3 3^2 5^2 7^2`$ and $`N=24m`$ have four distinct primes, each repeated in both order and size. The theorem applies to every spectrum of that size.
 
 ## Search record

@@ -28,6 +28,14 @@ Conversely, the finite transport program has rational coefficients, a nonempty b
 
 The [project transport argument](https://github.com/1337isnot1337/solved-conjectures/issues/821#issuecomment-7647345154) was posted on 12 December. Neither this reformulation nor recovery of a single set should be credited as a first here. The [series test](counting-test.md) evaluates admissibility under a spacing condition and the [interval theorem](intervals.md) bounds the number of peaks without one.
 
+## Other criteria and rounding theorems
+
+The [23 December submission](https://github.com/TheJustinSunPrize/awards/pull/5917) points to an earlier [13 December source snapshot](https://github.com/z0lw/erdos-892-chain-rounding/commit/e63d0fcfa3e1e7fbc77960083a988769b2163ffa). The following comparisons concern statements. We did not rebuild either external Lean project.
+
+* [z0lw’s Codex project](https://github.com/z0lw/erdos-892-chain-rounding/blob/e63d0fcfa3e1e7fbc77960083a988769b2163ffa/README.md) gives a [finite optimization criterion](https://github.com/z0lw/erdos-892-chain-rounding/blob/e63d0fcfa3e1e7fbc77960083a988769b2163ffa/lean/Erdos892/Statements.lean#L40-L69) and [series tests](https://github.com/z0lw/erdos-892-chain-rounding/blob/e63d0fcfa3e1e7fbc77960083a988769b2163ffa/lean/Erdos892/GridCombined.lean#L20-L31). The latter quantify over tables of transition probabilities. The [counting test here](counting-test.md) uses counts of exponents and a spacing condition for its equivalence.
+* [Tianyue Dai’s 21 December paper and Lean project](https://github.com/Timony2008/primitive-sequences-erdos-892/blob/6853b7329502b73918c201ef6066f2b3675dcc31/README.md) give [linear programming and chain criteria](https://github.com/Timony2008/primitive-sequences-erdos-892/blob/6853b7329502b73918c201ef6066f2b3675dcc31/lean/Dai892.lean#L23-L41). Both projects separately credit Shubham Phal for the gcd result.
+* [Juan Sebastian Prieto, Theorem 2, 22 December](https://github.com/jsprieto10/erdos-892/blob/5f72cf2f6b69fddef179627fe742830e6435248a/PROOF.md#L19-L23), proposes one primitive set whose count through $Cx$ dominates the total fractional weight through $x$ for all $x$, with a universal $C$. [His discussion of fixed-density cutoffs](https://github.com/jsprieto10/erdos-892/blob/5f72cf2f6b69fddef179627fe742830e6435248a/PROOF.md#L129-L133) cites our transport argument. Henriksson’s 8 December matching criterion above predates it.
+
 ## Proof audit
 
 This is an author self-audit. No independent mathematical review, external refereeing or Lean verification is claimed.

@@ -68,7 +68,7 @@ All denominators are positive for sufficiently large $`a+b`$. There are only nin
 - [Van der Hout and Roos (2026)](https://doi.org/10.23952/jano.8.2026.1.02) review the history of the formulation and record the conjecture as unsolved.
 - [Gilmer, A constant lower bound for the union-closed sets conjecture](https://arxiv.org/abs/2211.09055) gives the modern entropy breakthrough. Recent claimed unconditional frequency bounds in [Correia](https://www.tomdco.com/research/union-closed-labelled-040111) and [the 13 December coupled-resampling preprint](https://hexagonmath.org/pdf/2612.01607v1) remain below the $`1/2`$ conjecture. Their certificates were not independently rechecked here.
 
-See [the explicit five-row counterexample](HEAVY-COLUMN-COUNTEREXAMPLE.md) to the auxiliary Heavy Column Theorem used in Abdurakhmanov's claimed proof. The witness is not union-closed and does not refute Frankl's conjecture.
+See [Nelson Daniel Spence’s five-row counterexample](https://doi.org/10.5281/zenodo.20800102) and the [trace of Algorithm A2](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/frankl-conditional-path-occupancy/HEAVY-COLUMN-COUNTEREXAMPLE.md) for the objection to the auxiliary Heavy Column Theorem used in Abdurakhmanov's claimed proof. The witness is not union-closed and does not refute Frankl's conjecture.
 
 Earlier unrestricted claims include [Scandone (withdrawn by its author)](https://arxiv.org/abs/2302.03484), [Demontis](https://arxiv.org/abs/2405.03731), and [Abdurakhmanov](https://doi.org/10.5281/zenodo.18407784); those claims are not relied on or certified in this note.
 

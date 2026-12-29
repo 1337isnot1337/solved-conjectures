@@ -12,6 +12,8 @@ The graph $B$, the sets $D,U_x,R_x$ and the degree $d_x$ are exactly those of Se
 
 The independent set problem here differs from the original conjecture at https://www.erdosproblems.com/167 and https://www.proofatlas.ai/open-problems/#problem-tuza-conjecture-on-triangle-covering-and-packing . In fact the examples have a cover of size $\nu$. The counterexample concerns the proof method. The conjecture for arbitrary graphs remains outside this result.
 
+**Split graphs.** [Yilong Meng and Kailin Liu](https://hexagonmath.org/pdf/2612.03486v1#page=1) bound the cost of covering triangles in terms of the clique size and the maximum number of edge-disjoint triangles meeting the independent part. In a split graph the clique itself can contain triangles. Jandhyala assumes an independent set meeting every triangle and asks for a gain certificate on a maximum packing.
+
 ## The numerical inequality follows from earlier work
 
 **Correction, 26 December 2026.** Our initial search missed a direct consequence of Gregory J. Puleo’s [Lemma 2.2](https://arxiv.org/pdf/1308.2211v3#page=4) and [Lemma 4.4](https://arxiv.org/pdf/1308.2211v3#page=10) in *Tuza’s Conjecture for Graphs with Maximum Average Degree less than 7*. These lemmas apply without the degree bound in the title. For **every** graph with an independent set $`S`$ meeting every triangle, they imply $`\tau\le 2\nu`$ without any list or degree restriction.
@@ -21,6 +23,10 @@ Here is the induction. If there is a triangle, choose one of its vertices $`x`$ 
 This argument chooses the packed edges as it goes. It does not supply the gain in Jandhyala’s equation (2) on a prescribed set of base edges. The positive and negative results here concern that additional constraint.
 
 ## Versions and nearby results
+
+Chen’s [29 December version](https://hexagonmath.org/pdf/2612.10999v1#page=1) obtains the numerical bound for at most five transversal vertices and gives a local criterion with an extra condition on edges between borderline vertices. The estimate $`(5-2\sqrt2)\nu`$ there concerns the fan-closure argument for arbitrary lists. The induction from Puleo above already gives $`2\nu`$ throughout the independent-transversal class without a gain requirement.
+
+**Choice of packing.** [Qiushi Chen, Theorem 6.1](https://hexagonmath.org/pdf/2612.10999v1#page=8) gives two maximum packings on the same 40-vertex base graph. Both maximize $`|D|`$ at 35. The first attains gain at most 34. With a second tie-break the other attains 70. This illustrates the importance of allowing recoloring. Our negative examples fail for every maximum packing. Our positive result for lists of size at most six allows recoloring on the prescribed base edges.
 
 DataCite records the first deposit at https://doi.org/10.5281/zenodo.25158026 on 13 December 2026 at 15:17:13 UTC and the second at https://doi.org/10.5281/zenodo.25337911 on 17 December at 17:25:30 UTC. The second deposit adds Lean files for Theorem 1.1 and Corollary 1.2, as the author explains at https://github.com/jvvk/mathematics/tree/tuza-independent-transversal-v2/tuza-independent-transversal . The wording of the paper is unchanged. The paper also appears at https://aixiv.online/abs/2612.06868 . The Lean work is the author's and does not verify our counterexample.
 

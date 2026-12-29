@@ -1,6 +1,6 @@
 # Independent review
 
-This internal review was done by a separate Claude agent on 28 November 2026. There is no Lean formalization and no external referee.
+This internal review was done by a separate Claude agent on 28 November 2026. There was no formalization or external referee report at the time. [Prove2Me has since verified both directions of the least-period classification](README.md).
 
 **Source.** Checked against [Studia Math. 229 (2015), §3.1, p. 275](https://www.impan.pl/shop/en/publication/transaction/download/product/91307#page=13) and arXiv:1410.0588v3 §3.1. Read literally, with no periodicity, the conjecture fails for any nonnegative non-sinusoid. The counterexample meets all of the hypotheses in its context: it is periodic, C^∞, of mean zero and sign-changing. The open-problem URL returned 404 on 28 November 2026. An archived copy from May 2025 prints the conjecture in §40.
 

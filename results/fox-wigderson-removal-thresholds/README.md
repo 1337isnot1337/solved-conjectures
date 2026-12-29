@@ -14,7 +14,7 @@ The graph removal lemma says that a graph with few copies of $`H`$ can be made $
 
 **Answer for the linear removal threshold.** No for every $`r\ge4`$. Infinitely many values occur, and they accumulate at $`\frac{2r-5}{2r-3}`$. For $`r=3`$ there are three values, by [Gishboliner, Jin and Sudakov](https://arxiv.org/abs/2301.13789). They also [asked](https://arxiv.org/pdf/2301.13789#page=12) whether the threshold can increase when passing to a subgraph. For every $`r\ge4`$ it can. [Proof](SPECTRUM.md)
 
-**What is not claimed.** The first sentence of Conjecture 4.9 asks for one graph with four different thresholds. [Wang, Wang and Xu](https://arxiv.org/abs/2609.20237) proved it. Question 4.10 also asks about other thresholds, which are not treated here. The exact value of $`\delta_{\text{lin-rem}}(H)`$ for $`\chi(H)\ge4`$ stays open.
+**What is not claimed.** The first sentence of Conjecture 4.9 asks for one graph with four different thresholds. [Wang, Wang and Xu](https://arxiv.org/abs/2609.20237) proved it. Question 4.10 also asks about other thresholds, which are not treated here. For $`\chi(H)=r\ge4`$, the exact value of $`\delta_{\text{lin-rem}}(H)`$ remains open in general. [Gishboliner, Jin and Sudakov, Lemma 3.2](https://arxiv.org/pdf/2301.13789#page=4) give the value $`(r-2)/(r-1)`$ when $`H`$ has no critical edge.
 
 [Review](REVIEW.md) · Tracking issues: [order](https://github.com/1337isnot1337/solved-conjectures/issues/3330), [values](https://github.com/1337isnot1337/solved-conjectures/issues/3345)
 

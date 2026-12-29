@@ -10,6 +10,8 @@
 
 In particular the largest set that cannot be expressed as $A+A$ in an abelian group of odd order has size $n-n^{1/2+o(1)}$. This uses the lower bound of Chae and Lee for the number of omissions. The overhead above is larger than the conjectured power of a logarithm. The argument builds on Wang's interval construction for Erdős 788. It uses invariant factors and successive quotient groups to handle unbounded rank and arbitrary generator counts.
 
+**Random sums over a prime field.** [Rajko Nenadov, Theorem 1.1](https://arxiv.org/pdf/2503.02100v1#page=1) obtains independence number $`(2+o(1))\log_{1/(1-p)}n`$ with high probability for a random Cayley sum graph of prime order in his range $`p>(\log n)^{-1/3+o(1)}`$. [Campos, Dahia and Marciano, Theorem 1.1](https://arxiv.org/pdf/2406.09361v3#page=2) earlier proved this asymptotic for prime order in the range $`p\ge(\log n)^{-1/80}`$, including probabilities tending to zero. Edges there are decided by sums of distinct vertices. Here the forbidden-sum construction chooses the generators, and the random-generator estimate applies to ordinary Cayley graphs on arbitrary finite groups.
+
 **Random generators.** [The proof](PROOF.md) gives a two-sided estimate on every rectangle of a properly edge-coloured bipartite graph when colours are sampled independently. This implies that, with high probability, a random Cayley graph on **any** group of order $n$ has independence number at most
 
 ```math

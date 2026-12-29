@@ -31,7 +31,7 @@ Compare $`P`$ with the pyramid over the vertex figure at $`V`$. The difference i
 
 ## Earlier work
 
-A [record by Zixuan He](https://doi.org/10.5281/zenodo.25146847) of 13 December 2026 announced the conjecture for the coefficients $`\gamma_q`$ with $`q\le3`$ in every dimension, and for all $`q`$ up to dimension 10. Zenodo has since removed the record, and we could read only its [description](https://api.datacite.org/dois/10.5281/zenodo.25146847). The proof here is different and does not use that work.
+[Zixuan He, Theorem 1](https://worldresearchstate.com/research/papers/WRS-P008914/v/1/paper.pdf#page=2) gives the comparison for $`\gamma_q`$ with $`q\le3`$ in every dimension. [Theorem 2](https://worldresearchstate.com/research/papers/WRS-P008914/v/1/paper.pdf#page=4) covers all admissible indices up to dimension ten. The [13 December registration](https://api.datacite.org/dois/10.5281/zenodo.25146847) survives [removal of the deposit](https://zenodo.org/records/25146848). The all-dimensional proof here does not use this paper.
 
 ## Verification
 

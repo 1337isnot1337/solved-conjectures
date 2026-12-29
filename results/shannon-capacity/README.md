@@ -11,6 +11,12 @@ Write $`\alpha(G)`$ for the independence number and use strong products. Two dis
 
 Computing longer powers supplies lower bounds. How far can one get by keeping exact counts, including counts after multiplication by a test graph $`B`$? The answer depends on which counts the procedure compares.
 
+**Initial powers.** [David Ganz, Theorem 1.1](https://hexagonmath.org/pdf/2612.02558v1#page=5) constructs diameter-two graphs on the same number of vertices with a common independent set of size $`R`$ and distinct capacities $`R+\Delta_j`$. Even the large codes agree for a long initial range of products. This controls the arithmetic of delayed gains. The first result below instead asks what a procedure for distinguishing a promised gap would let us compute.
+
+**Universal inequalities.** The [16 December paper on zero-error codes and field bounds](https://hexagonmath.org/pdf/2612.03090v1#page=1) gives a finite linear program for universal affine inequalities among logarithms of independence numbers, capacities and fractional Haemers bounds of products. Testing an inequality for all inputs is a different task from approximating the capacity of one given graph.
+
+**Lexicographic products.** [Obinna Okechukwu](https://hexagonmath.org/pdf/2612.03806v1#page=1) characterizes when every spectral point multiplies on $`G\circ H`$ for every inner graph $`H`$. This holds precisely when $`\Theta(G)`$ equals the fractional packing number. Multiplicativity for strong products is already part of the spectral-point definition.
+
 ## What the proofs establish
 
 1. [A gap problem with unique optimal short codes](INITIAL-POWERS.md). Even on diameter-two graphs with a given independent set of size $`R`$, it is as hard as the original computability question to distinguish capacity $`R`$ from capacity at least $`R F(N)`$ under the stated promise. Here $`N`$ is the order and $`F(N)`$ eventually exceeds every fixed power of $`\log N`$. The given set supplies the unique optimal codes through about $`\log N/(\log\log N)^2`$ powers. The promise also controls all auxiliary graphs of order at most $`\sqrt R`$.

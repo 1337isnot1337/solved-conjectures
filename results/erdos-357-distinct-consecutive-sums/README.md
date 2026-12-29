@@ -30,6 +30,12 @@ The construction can append this many new terms to any fixed valid prefix once $
 
 [Proof](lower.md) · [Prior work and proof audit](lower-review.md) · [Finite check](check_lower.py)
 
+**Earlier gap bounds.** Let $`b_d`$ count maximal runs of the gap $`d`$ between successive entries of a list of length $`k`$. [Yi Yu, Theorem 1 and Corollary 2](https://zenodo.org/records/24703419/files/ext_erdosproblems_357_i_sc.pdf#page=2) gives $`k-1\ll N/D+D^2\max_{1\le d\le D}b_d`$ for every integer $`D\ge1`$. If the gap sequence has at most $`m-1`$ strict descents or at most $`m-1`$ strict ascents, with $`1\le m\le N`$, then $`k-1\ll N^{2/3}m^{1/3}`$. In particular monotone gaps give $`k\ll N^{2/3}`$.
+
+Allowing each sum up to $`g`$ representations changes the bound. For fixed $`g\ge1`$, [Yu’s extension, Theorem 1](https://zenodo.org/records/24705677/files/ext_erdosproblems_357_i_sc_ext1.pdf#page=1) gives $`k-1\ll_g N/D+D^{g+1}\max_{1\le d\le D}b_d`$. Both manuscripts are dated 30 November and were deposited on 1 December 2026.
+
+**Arithmetic progressions.** [Yi Yu, Theorem 1](https://zenodo.org/records/24765736/files/ext_erdosproblems_357_bigo_version_sc_ext2.pdf#page=2) gives maximum length $`(2+o(1))\sqrt N`$ after maximizing over arithmetic progressions with positive integer step. The upper bound is uniform in the step. For step one, [the earlier upper bound](https://zenodo.org/records/24721120/files/ext_erdosproblems_357_bigo_version_sc.pdf#page=1) is $`2\sqrt N+2N^{1/4}+3`$. The [3 December deposit](https://zenodo.org/records/24765734/files/ext_erdosproblems_357_bigo_version_sc_ext1.pdf#page=2) gives a lower bound $`2\sqrt N+(3/2)^{2/3}N^{1/6}-O(1)`$. If one deletion from an interval is allowed, the same paper gives leading constant $`5/2`$ in place of $`2`$. [A lower bound for varying step](https://zenodo.org/records/24765765/files/ext_erdosproblems_357_littleo_version_sc_ext2.pdf#page=2) gives a length of at least $`\lfloor 2\sqrt N+cN^{1/6}(h/\varphi(h))^{2/3}\rfloor`$ for any fixed $`0<c<(3/2)^{2/3}`$, all sufficiently large $`N`$ and steps $`h\le N^{1/7}`$ with $`h\not\equiv2\pmod4`$. The $`N^{2/3}`$ construction above uses variable gaps.
+
 ## How local information can help
 
 The [prime-length argument](prime-windows.md) bounds the total length of disjoint runs on which the marks are within bounded error of quadratics with a common real second derivative. It also proves that a run of marks within bounded error of one polynomial of bounded degree has length $`o(N)`$, uniformly in the coefficients.

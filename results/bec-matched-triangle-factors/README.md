@@ -2,6 +2,12 @@
 
 **Update on 28 December.** [Peiwei Wu and Qian Peng](https://hexagonmath.org/pdf/2612.08993v1#page=1) report a proof for all sufficiently large orders with no restriction on the ratio of the degrees. Their paper credits the stability and grid arguments here. The claim has not been independently checked in this review. It leaves possible small exceptions separate. The status remarks below describe the scope at the time of each partial result.
 
+**Versions of the packing claim.** The first two Zenodo versions appeared on 26 December. [Wu and Peng’s first version](https://zenodo.org/records/25660217/files/main.pdf#page=1) assumes that both maximum degree bounds are sufficiently large. The [second version](https://zenodo.org/records/25661699/files/main.pdf#page=1) assumes that the order is sufficiently large and includes fixed values of the smaller degree bound. Both impose $`(a+1)(b+1)\le n+1`$. The all-large-orders claim therefore predates the 27 December listing.
+
+**Two large-order proofs.** [Dong Yeap Kang and Jaehoon Kim, Theorem 1.1](https://hexagonmath.org/pdf/2612.10988v1#page=1), released [29 December](https://hexagonmath.org/2612.10988v1), also report the full degree-product bound for all sufficiently large orders. [Section 1.5](https://hexagonmath.org/pdf/2612.10988v1#page=3) describes independent work and compares the two approaches. In particular, the proofs handle bounded smaller degree differently. Both theorems allow a finite range of possible exceptions.
+
+**External Lean scope.** [Wu and Peng’s version 2.3.1](https://zenodo.org/records/25700119/files/README.md) makes their Lean deduction of Theorem 1.2 conditional on the large-degree theorem and remaining fixed-degree cases. Their [written paper](https://zenodo.org/records/25700119/files/main.pdf#page=4) credits Davis’s triangle stability and grid results. Kang and Kim report a formalization of all 23 numbered results. In their [statement](https://github.com/dykang-math/BEC-lean/blob/dad6e58be786a6c9758a7e1131cab6e5b8774abd/Papers/Paper01/Statements.lean#L12-L21) the order threshold is existential. The [final declaration](https://github.com/dykang-math/BEC-lean/blob/dad6e58be786a6c9758a7e1131cab6e5b8774abd/Papers/Paper01/FinalResults.lean#L15-L22) supplies the Kim–Liu theorem as an argument. We read the declarations and did not rebuild the project.
+
 **Lean status:** none.
 
 ## Stability at the degree-product threshold

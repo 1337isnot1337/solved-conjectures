@@ -4,7 +4,9 @@
 
 [E. Ackelsberg and F. K. Richter, *An inverse theorem for sumsets of sets of positive density in the integers*, arXiv:2604.12864v1, Question 16.4, pp. 112–113](https://arxiv.org/pdf/2604.12864v1#page=112) use lower densities over $`[n]\times[m]`$ as the smaller side tends to infinity. They ask whether strict deficiency forces periodic structure up to finitely many exceptions and the corresponding density identity. The displayed identity repeats the first summand. Here the two summands coincide, so the distinction makes no difference.
 
-The [proof](PROOF.md) rules out both conclusions. The upper and lower densities disagree even on squares. The missing points have both coordinates at least one quarter of the side length. Even a modification on finitely many rows or columns could not eliminate this discrepancy.
+The question allows finitely many exceptions. Allowing a set of upper rectangular density zero is a further test. In the [Open Math example](https://github.com/kolinhuang0427/open-math-results/blob/5697c5af6a422ea6ded896ee2808414308178443/lean/OpenMath/Ackelsberg260412864Ques164.lean#L84-L95), let $`H`$ consist of the even columns of the positive quadrant. Both $`A+A`$ and $`A+H`$ lie in $`H`$ and contain every point of $`H`$ with both coordinates at least four. All three sets have density $`1/2`$. Thus the density identity holds for this choice of $`H`$, even though agreement up to finitely many exceptions fails.
+
+The [December proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rectangular-kneser/PROOF.md) rules out both conclusions. The upper and lower densities disagree even on squares. The missing points have both coordinates at least one quarter of the side length. Even a modification on finitely many rows or columns could not eliminate this discrepancy.
 
 Three related results have different scope.
 

@@ -58,7 +58,7 @@ Let $`X,Y`$ be independent copies of $`S`$. Write
  q_k(t)=\Pr\{Y[0,t]\subseteq X[0,k]\},\qquad q(t)=q_\infty(t).
 ```
 
-At a deterministic time $`j`$ reversal of the past gives $`\Pr(W_j>t)=q_j(t)`$. This representation and the limiting law with tail $`q`$ appear in Adrián Vázquez Velasco’s *kiwi-math-slopdrop*, S0194, §4, <https://github.com/aadrianvv/kiwi-math-slopdrop/blob/69279361e565ff31d9214a0658c08e4cbc53d80b/results/analysis-probability-and-optimization/s0194-erdos-revesz-planar-fresh-range-joint-beta-law/erdos-revesz-next-new-site-rayleigh-log-law.md#L72-L75>. To study long waits, we need the following estimates as $`R\to\infty`$. Set
+At a deterministic time $`j`$ reversal of the past gives $`\Pr(W_j>t)=q_j(t)`$. This representation and the limiting law with tail $`q`$ appear in Adrián Vázquez Velasco’s *kiwi-math-slopdrop*, S0194, §4, [Kiwi S0194 citation](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/kiwi-sources.md#s0194). To study long waits, we need the following estimates as $`R\to\infty`$. Set
 
 ```math
  T_R=R^d\log R,\quad H_R=R^{d-2}\log R,\quad

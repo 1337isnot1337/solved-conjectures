@@ -10,7 +10,7 @@ f_k(n)\ \ge\ \frac{t-1}{2t}n^2-O_t(n^{3/2}).
 
 Moreover there are arbitrarily large $`k`$-chromatic graphs in which **every proper subgraph** is $`(k-1)`$-colorable and the ratio of edges to the square of the order tends to $`(t-1)/(2t)`$.
 
-In particular, $`f_9(n)\ge (2/5)n^2-O(n^{3/2})`$. This contradicts the prediction $`f_9(n)\sim n^2/3`$ on page 28 of Erdős's 1969 paper. The argument leaves $`f_6`$ and the optimal coefficient at nine open.
+In particular, $`f_9(n)\ge (2/5)n^2-O(n^{3/2})`$. This contradicts the prediction $`f_9(n)\sim n^2/3`$ on page 28 of Erdős's 1969 paper. This argument gives a lower bound only. See the [later upper bound at nine colors](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-917-critical-graphs/REVIEW.md#comparison-with-later-work) and the separate question about $`f_6`$.
 
 ## The idea
 

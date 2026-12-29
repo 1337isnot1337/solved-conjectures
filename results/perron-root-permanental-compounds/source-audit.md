@@ -12,9 +12,11 @@ This supports treating the full-domain theorem as a candidate new approximation 
 
 ## Exact problem and nearest reported progress
 
-[Lavi's current Problem 18 page](https://yair-lavi.com/mincs-list/problem-18/index.html) was opened directly on the audit date. It defines `P_k(A)` as the matrix of all `k` by `k` subpermanents, of order `binomial(n,k)`. It describes approximation as a natural goal because the degree-`n` case is the ordinary permanent.
+**Follow-up, 29 December 2026.** [Lavi’s updated list](https://yair-lavi.com/mincs-list/problem-18/index.html) credits the 20 November general approximation result and reports an independent check. The same page dates the restricted approximation schemes, support criterion and log-concavity result to September. Its discussion concerns the written algorithm, independently of the later Lean work.
 
-Its reported approximation schemes assume either a positive diagonal or symmetry/diagonal symmetrizability. Other stated results are a polynomial-time zero-root criterion through directed cycle packings, reductions for bounded rank and block-constant matrices, an exact approximation procedure in degree two, and log-concavity of the compound Perron roots. These latter ingredients are prior work and must not be counted as new results of this investigation.
+[Lavi's Problem 18 page](https://yair-lavi.com/mincs-list/problem-18/index.html) was opened directly on the audit date. It defines `P_k(A)` as the matrix of all `k` by `k` subpermanents, of order `binomial(n,k)`. It describes approximation as a natural goal because the degree-`n` case is the ordinary permanent.
+
+The approximation schemes reported in September assume either a positive diagonal or symmetry/diagonal symmetrizability. Other stated results are a polynomial-time zero-root criterion through directed cycle packings, reductions for bounded rank and block-constant matrices, an exact approximation procedure in degree two, and log-concavity of the compound Perron roots. These latter ingredients are prior work and must not be counted as new results of this investigation.
 
 [Cheon and Wanless's 2005 survey](https://users.monash.edu.au/~iwanless/papers/permsurveyLAA.pdf), pp. 337–338, records no progress on Problems 17 and 18. This is a historical checkpoint, not sufficient evidence about current status by itself. The survey's DOI is [10.1016/j.laa.2005.02.030](https://doi.org/10.1016/j.laa.2005.02.030).
 

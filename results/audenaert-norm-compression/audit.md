@@ -8,10 +8,10 @@ The target is [K. M. R. Audenaert, Conjecture 1, equations (1)–(2)](https://ar
 published in [Linear Algebra and its Applications 428 (2008)](https://doi.org/10.1016/j.laa.2007.08.007).
 The [research screen of 12 December 2026](https://github.com/1337isnot1337/solved-conjectures/issues/213#issuecomment-7651959635)
 updates the [source audit](https://github.com/1337isnot1337/solved-conjectures/blob/7c46a2995b5ab892ef613a99086b7c7a3b314db7/research/audenaert-norm-compression/SOURCE_AUDIT.md).
-The open problem asks for **every** table and **every** exponent
+Audenaert’s conjecture asks for **every** table and **every** exponent
 in the stated ranges. The present result supplies a right neighborhood
-of one for each fixed table. A sequence of violating matrices varying
-with the exponent is still possible on the evidence here.
+of one for each fixed table. This local result alone cannot exclude a sequence
+of violations in which both the exponent and the matrix vary.
 
 The known trace comparison is used as input. The
 [November trace-norm note, equation (2)](https://github.com/mxym/math/blob/4a51ff772a566451627b9ff41f6248518561d9d4/research/two-row-trace-norm-compression/README.md)
@@ -28,7 +28,11 @@ a uniform comparison for $`398/299\le p\le3/2`$ and its dual.
 perturbing a tensor at fixed interior exponent. We instead hold the
 matrix fixed and perturb the exponent at the trace endpoint. The
 [earlier entropy question](https://github.com/1337isnot1337/solved-conjectures/blob/7c46a2995b5ab892ef613a99086b7c7a3b314db7/research/audenaert-norm-compression/ENTROPY_DERIVATIVE.md)
-is at two and is still open. No earlier proof of the precise endpoint
+is at two. In that note’s notation, [Vuong’s Theorem 1.1](https://zenodo.org/records/25179211/files/Schatten%20norm%20compression.pdf#page=1)
+gives $`F(p)\ge0`$ to the left of two and $`F(p)\le0`$ to the right.
+Since $`F(2)=0`$, either side implies $`F'(2)\le0`$, precisely the
+non-strict entropy inequality (2). This deduction from the reported
+theorem gives no strictness or equality criterion at the trace endpoint. No earlier proof of the precise endpoint
 variation was located in the bounded screen, including a refresh for
 trace equality, entropy, exponent derivatives and near-one estimates.
 

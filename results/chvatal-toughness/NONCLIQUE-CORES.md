@@ -1,6 +1,6 @@
 # Nonclique cores and prescribed ends in the rotation method
 
-14 December 2026. A continuation of [rotation–matching closure](ROTATION-MATCHING-CLOSURE.md) for [Chvátal’s toughness conjecture #390](https://github.com/1337isnot1337/solved-conjectures/issues/390). Completed scoped sufficient conditions; the unrestricted conjecture remains open. Direct written self-audit and finite state checks, no independent review or priority claim.
+14 December 2026. A continuation of [rotation–matching closure](ROTATION-MATCHING-CLOSURE.md) for [Chvátal’s toughness conjecture #390](https://github.com/1337isnot1337/solved-conjectures/issues/390). This note gives sufficient conditions in a restricted setting. [Chen, Folz and Shan](https://arxiv.org/abs/2612.22466v3) report a proof of Chvátal’s toughness conjecture for general graphs. Direct written self-audit and finite state checks, no independent review or priority claim.
 
 ## A connectivity certificate for virtual edges
 

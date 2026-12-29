@@ -173,7 +173,14 @@ the author, identifier, gradient and two-row variants. The
 branch files, open and closed GitHub matches, indexed sources,
 arXiv, Crossref, Semantic Scholar, DataCite, Palomar, Hexagon
 and the earlier archive checks above yielded the same nearby
-results. The three-column support reduction is due to Ma.
+results. The [lower-branch support reduction](opposite.md#7-number-of-columns)
+used here follows Ma. For the other direction, [TrueTuring’s 6 October
+submission](https://github.com/the-omega-institute/trureturing/pull/13854)
+contains a [Lean reduction](https://github.com/the-omega-institute/trureturing/blob/722087101d03665719e8d46bb9f2b705aa44e87b/D5/S3/Quantum/NormCompression/UpperBranchReduction.lean#L894-L922)
+for $`p\ge2`$. The theorem `upper_three_columns` preserves the compression
+Gram matrix and does not decrease the assembled Schatten norm after
+rescaling at most three columns. The theorem `r1_upper` assumes the
+comparison for up to three columns.
 I found no prior proof of the new all-exponent comparison.
 The access limits above apply. The unrestricted positive
 gradient and the case with two strictly positive columns and

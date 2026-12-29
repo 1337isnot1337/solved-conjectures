@@ -76,6 +76,8 @@ The search on 26 December 2026 covered the source title, citation records, varia
 The following distinctions affect the interpretation of the result.
 
 * A. Dembo, Y. Peres and J. Rosen, *How large a disc is covered by a random walk in n steps?*, Theorem 1.1, <https://arxiv.org/pdf/math/0503139#page=2>, treat the planar size exponent. The problem at <https://www.erdosproblems.com/1164> concerns a fixed planar disc about zero. The numbering 17(b) belongs to the 1987 paper.
+
+* In a separate [Lean development for Erdős 1164](https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos1164.lean#L5-L42), the logarithm of the radius of the covered disc about zero has order $`\sqrt{\log n}`$ in probability. The theorem concerns a planar disc with a fixed centre. Our question asks where the centres of the largest covered cubes lie in dimensions three and higher.
 * E. Csáki, A. Földes and P. Révész, *On the behavior of random walk around heavy points*, Corollary 1.2, <https://www.math.csi.cuny.edu/~foldes/pdf/AroundHeavyPoints.pdf#page=6>, use the infinite range around sites selected by local time. A heavy site need not centre the largest completely covered cube by time $`n`$.
 * A. Jego's Theorem 1.2.1, (5), <https://arxiv.org/pdf/1809.04369#page=5>, gives a limit involving Brownian occupation for extreme local times up to box exit. The statistic here requires a visit to every point of a growing cube and a rule for sampling among ties at a deterministic horizon.
 

@@ -52,6 +52,8 @@ than $`\rho b/3`$ vertices.
 
 ## Source and priority checks
 
+[Ishay Haviv, p. 4](https://arxiv.org/pdf/2607.01059v1#page=4) defines strong chromatic numbers of type $r$. The number of colors there also bounds the part size, and at most $r$ parts may be smaller. Here the part size bound is fixed before the palette is chosen, with no limit on the number of smaller parts. In particular, a few extra colors at fixed width need not give a bound at the same enlarged width.
+
 * The weighted independent transversal theorem of Aharoni, Berger and
   Ziv supplies a fractional coloring. The new argument needs both
   near-uniform probabilities and locality in the random inputs. The

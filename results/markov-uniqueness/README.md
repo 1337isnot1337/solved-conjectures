@@ -19,10 +19,9 @@ $`M`$. Uniqueness holds if any of the following conditions is met.
   $`10^{12}((3M-2)/P)^{11}\lt M`$.
 - The same condition holds with $`3M+2`$ in place of $`3M-2`$.
 
-In particular the first test raises the exponent for both factors
-in a hypothetical collision from one quarter to $`12/41`$.
-The other two tests allow the cofactor of the prime power to grow
-with the maximum. The full conjecture remains open.
+**Earlier exponent.** [Hu Tan and Ying Zhang](https://doi.org/10.5281/zenodo.23376954) had already obtained the exponent $`12/41`$ on 14 October 2026. The first test here increases the constant. The other two tests concern the companion numbers $`3M\pm2`$. See the [comparison of constants](power-audit.md#earlier-exponent-and-comparison-of-constants). The full conjecture remains open.
+
+**Bounds on the size of an exception.** Write $`T_0(x)=x`$ and $`T_{j+1}(x)=2^{T_j(x)}`$. [Fang, Li, Liao, Lu and Tang, version 5](https://hexagonmath.org/pdf/2612.05259v5#page=1) claim uniqueness whenever $`M\le T_3(8.741850290809137075237011365)`$ or $`M\ge T_2(8987)`$. [Webster Heffern](https://hexagonmath.org/pdf/2612.09821v1#page=1) separately reports a computational proof through $`\mathop{\mathrm{arcosh}}(3M/2)\le 2^{447}`$. These size tests leave an interval where the factorization tests here can still apply.
 
 The proof uses elementary integer arithmetic. The
 [interpolation checks](check_power.py) test identities and constants.

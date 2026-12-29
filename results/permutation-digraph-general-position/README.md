@@ -8,6 +8,8 @@ This refutes the sharpness conjecture after [Theorem 3.6 of Chandran et al.](htt
 
 [Proof](PROOF.md) · [Source and verification audit](AUDIT.md) · [Directed BFS checker](verify.py)
 
+**Later work.** [Zixuan He](https://worldresearchstate.com/research/papers/WRS-P011236/v/1/paper.pdf#page=1) cites this marker construction. [Theorem 4](https://worldresearchstate.com/research/papers/WRS-P011236/v/1/paper.pdf#page=6) gives a finite counting formula and shows that the optimal density has a limit as the alphabet grows at fixed word length. [Theorem 5](https://worldresearchstate.com/research/papers/WRS-P011236/v/1/paper.pdf#page=7) reduces the maximum to finitely many independence problems. These computations can take exponential time. The paper also treats the separate Kautz digraph question.
+
 ## Prove2Me submissions
 
 - [The marker lower bound strictly beats the conjectured value](../../integrations/prove2me/missions/permutation-digraph-general-position/goal.lean) · [Lean proof](../../integrations/mission-proofs/formalpedia/Solutions/hex_07/hex_15/Sol_Prove2MePermutationDigraphGP_strict_improvement.lean) · [@ichxorya](https://prove2.me/submissions/21807974-a0c0-4a69-9319-4e0d149bf069) · 2026-12-16

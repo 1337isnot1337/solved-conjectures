@@ -4,6 +4,12 @@
 
 **Related earlier work (note added 29 November 2026).** Walters and collaborators' Erdős 85 Lean development, [release `erdos85-paper-v1`](https://github.com/rjwalters/lean-genius/blob/erdos85-paper-v1/proofs/Proofs/Erdos85BinarySquareRegularParity.lean) of 12 October 2026, already proves without `sorry` that in a regular candidate every component of the leave, their second-order defect graph, has order divisible by $`q`$ and contains exactly $`|C|/q`$ neighbors of every vertex. Cite that work for these component-balance identities. The affine-polarity deletion bound is not in it.
 
+**Threshold at smaller orders.** Let $`f(n)`$ be the least minimum degree forcing a four-cycle in every simple graph of order $`n`$. [Yi Yu, Theorem 1](https://zenodo.org/records/24702057/files/ext_erdosproblems_85_erdos_85_sc_ext1.pdf#page=1) gives $`f(n)=q`$ from $`q^2-q`$ through $`q^2-q+2`$ for $`q=2^k`$ with $`k\ge2`$. For even $`k`$ the interval extends down to $`q^2-q-\sqrt q`$. The classification here starts at $`q^2-1`$ and imposes a bound on the changes to the given construction.
+
+[Yu’s two-subplane construction, Theorem 1](https://zenodo.org/records/24738808/files/ext_erdosproblems_85_erdos_85_sc_ext2.pdf#page=1) gives two more orders. Put $`s=2^j`$ with $`j\ge1`$, $`q=s^2`$ and $`b=q^2-q`$. Then $`f(b-2s+2)=q`$, and for $`s\ge4`$ also $`f(b-2s)=q`$.
+
+One vertex further, [Yu’s Theorem 1 for Erdős 552](https://zenodo.org/records/24764746/files/ext_erdosproblems_552_i_sc_ext2.pdf#page=2) gives $`f(d^2-d+3)\le d`$ for every integer $`d\ge14`$. Indeed, with $`n=(d-1)^2+2`$ and $`N=n+d`$, Yu proves $`R(C_4,K_{1,n})\le N`$. Color the edges of the given graph red and its nonedges blue. Minimum red degree at least $`d`$ leaves blue degree at most $`n-1`$, so the four-cycle must be red.
+
 ## New partial results on changes of order
 
 For a power of two $`q\ge16`$, start with the nonzero vectors in the plane over the field of order $q$, joining pairs of determinant one. Let $`c=1/8000000`$. Consider any simple four-cycle-free graph of minimum degree at least $q$ on $`q^2-1+t`$ vertices with $`0\le t\le cq`$. Suppose it omits at most $`cq^2/2`$ old edges under some embedding of the old vertex set.

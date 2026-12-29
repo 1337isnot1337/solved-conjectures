@@ -2,6 +2,8 @@
 
 **Proved.** The consecutive nth roots of the plane-partition polynomials strictly decrease for every $n\ge1$ when $x>5$, and for every $n\ge6$ when $x\ge1$. These are both clauses of [Conjecture 1 of *Polynomization of Sun’s conjecture*](https://doi.org/10.1007/s11139-026-01435-0).
 
+**Pure power weights.** [Zixuan He, Theorem 1](https://worldresearchstate.com/research/papers/WRS-P004819/v/1/paper.pdf#page=2) considers the same comparison of consecutive powers with weights $`j^\ell`$, for integral $`\ell\ge2`$. The largest real zero of the difference equals $`2^\ell`$ at index one and lies strictly between zero and $`2^\ell`$ at every higher index. The ordinary and plane-partition results use the divisor sums $`\sigma_1(j)`$ and $`\sigma_2(j)`$, respectively.
+
 - [Lean theorems and verification receipt](FORMALIZATION.md)
 - [Complete proof of the two parameter ranges](PROOF.md)
 - [Primary source and review](AUDIT.md)

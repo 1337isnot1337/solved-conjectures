@@ -25,7 +25,7 @@ The third assertion is the case $`k=2`$ of [Erdős #727](https://www.erdosproble
 
 ## How to read the proof
 
-The [carry transfer](dilation-transfer.md) gives the elementary steps and explains the role of fourth moments. Its general hypothesis is unproved. Here we establish all the inputs actually needed for two sites. The [prime-slope theorem](stable-slopes.md), using the [roots lemma](prime-roots.md), controls mixed moments for a large set of prime multipliers. An upper bound for additive quadruples of primes allows these qualitative limits to be used in a Fourier maximum. The final step avoids making any joint distribution assumption about digits at two different sites.
+The [carry transfer](dilation-transfer.md) gives the elementary steps and explains the role of fourth moments. Pouly’s later product law and Dickman’s estimate supply its joint smoothness hypothesis. Here we establish all the inputs actually needed for two sites. The [prime-slope theorem](stable-slopes.md), using the [roots lemma](prime-roots.md), controls mixed moments for a large set of prime multipliers. An upper bound for additive quadruples of primes allows these qualitative limits to be used in a Fourier maximum. The final step avoids making any joint distribution assumption about digits at two different sites.
 
 ## Smooth pairs
 

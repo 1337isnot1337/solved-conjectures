@@ -13,6 +13,8 @@ A Fourier sign comparison proves the large-index range uniformly. Exact rational
 
 The written proof uses exact arithmetic. Lean verifies the inequality throughout the stated real-parameter and index ranges. External refereeing remains open.
 
+**Related work.** [Zixuan He](https://worldresearchstate.com/research/papers/WRS-P003995/v/1/paper.pdf#page=2) credits the tilting argument and finite checks here. His [Theorem 1](https://worldresearchstate.com/research/papers/WRS-P003995/v/1/paper.pdf#page=1) gives consecutive root inequalities for subgroup polynomials of ranks three and four. Those polynomials have different weights from the plane-partition polynomials.
+
 ## Prove2Me submissions
 
 - [The strict inequality at every real parameter x≥1 and n≥12](../../integrations/prove2me/missions/heim-neuhauser-troeger-plane-partition-turan/goal.lean) · [Lean port](../../integrations/mission-proofs/live/heim-neuhauser-troeger-plane-partition-turan.lean) · [@vincentmele](https://prove2.me/submissions/b268bf82-1d95-43c4-95b3-1503f4209547) · 2026-12-21. @vincentmele ported the repository’s Lean proof and added digit-comparison certificate lemmas and the PlanePartitionBridge translation. [Lean source](https://github.com/1337isnot1337/solved-conjectures/blob/63769c6281f5d47c3a71d7af4c062648b277f25b/lean/Conjectures/HeimNeuhauserPlanePartitionTheorems.lean)

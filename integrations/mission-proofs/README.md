@@ -12,6 +12,10 @@ The [Solved by Cinna collection](https://prove2.me/collections/solved-by-cinna?s
 
 Follow the statement link to see exactly what a proof covers. A mission can ask for a lemma, a special case or an earlier bound. The account on the submission identifies the contributor to Prove2Me. Some contributors ported proofs that other people had already written. The result pages, source headers and index give those credits separately.
 
+## Proofs accepted on 28 December
+
+[Eleven more goals](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/GOALS-20261229.md) include the missing sequence in the López Pouso–Segura entry. The [dependency table](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/GOALS-20261229.md#imported-statements) pairs thirteen interfaces with the eleven new helper files, one existing proof and one of the new goal proofs. The [comparison with the previous archive](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/GOALS-20261229.md#check-against-the-previous-archive) distinguishes exact source copies, Formalpedia exports and ports. The counts above describe the 27 December snapshot. For the four 28 December submissions by @garyholm, the archive adds a comment before each unchanged proof body. The [digest instructions](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/GOALS-20261229.md) explain how to remove that notice for comparison.
+
 ## Sources and verification
 
 Prove2Me verified the submissions with Lean 4.33.1 and [Mathlib 0df444a](https://github.com/leanprover-community/mathlib4/tree/0df444a360eaa60ab8c11dca51a86af692955474). We checked final submission IDs and the status `ACCEPTED` against the platform records. We rely on Prove2Me’s check for these unchanged proofs. After a [scope review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/prove2me-20261226.md), a matching accepted proof counts toward the catalogue badge.
