@@ -10,6 +10,8 @@
 
 A separate [bound by twinheterodox](https://hexagonmath.org/pdf/2612.00708v1#page=1) says that any counterexample needs at least eight labels, counted across both dice, whose probability is below the maximum on their own die. That count concerns the probabilities on the dice. Our condition counts representations of each sum.
 
+**Three probability values.** [A later paper by twinheterodox, posted 18 December](https://hexagonmath.org/pdf/2612.03877v1#page=1) allows up to four representations of any sum when each die uses at most three distinct positive probabilities. Our two-representation theorem allows arbitrarily many distinct values.
+
 **Verification.** Written proof with self-review and [auxiliary checks](audit.md). No independent review or external refereeing. [Research version](https://github.com/1337isnot1337/solved-conjectures/tree/285dd50f49ebb8b8bc5408d39df762c0f384abae/research/letac-unfair-dice)
 
 **Lean status:** full. The [Lean module](../../lean/Conjectures/LetacUnfairDice.lean) proves the theorem for arbitrary finite integer supports and real probabilities. [Formalization scope](FORMALIZATION.md).

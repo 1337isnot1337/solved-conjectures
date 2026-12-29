@@ -8,6 +8,8 @@ Research coordinated in issue #50.
 
 **Later estimate.** [Xiaoyi Wang and Bin Chen, Theorem 1.3](https://arxiv.org/abs/2612.16059v1) (10 December 2026) give a quasi-kernel of size at most $`n-c_2n^{4/5}`$ in every source-free digraph, for an absolute $`c_2>0`$. Their bound $`c_1n^{3/4}`$ for arbitrary digraphs concerns the size of the closed out-neighborhood. Neither estimate gives the conjectured half bound.
 
+[Daniel Rutschmann](https://arxiv.org/pdf/2610.29659v2#page=1) obtains savings of order $`(n/\log n)^{2/3}`$ in the small problem and a closed out-neighborhood of at least that order in the large problem. The October submission predates the November sources below. Its December revision directs readers to the [journal version](https://doi.org/10.1002/jgt.70160) for a correction to Proposition 1(6) affecting the constants.
+
 ## November sources
 
 - Spiro, Equivalence of Small and Large Quasi-kernels, arXiv:2611.22881v1 (17 November 2026), https://arxiv.org/html/2611.22881v1 . Still states the full problem as a conjecture; proves general bounds n-Omega(n^(3/4)) for small quasi-kernels and Omega(n^(2/3)) for closed out-neighborhoods.

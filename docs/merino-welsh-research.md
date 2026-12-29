@@ -30,6 +30,10 @@ and totally cyclic orientations.
   determine the sharp axis threshold for matroids, which is greater than 2.
   [Chen's permutation-Tutte counterexamples](https://hexagonmath.org/2610.00433v1)
   concern the auxiliary inequality of Csikvári, §7.3.
+- [Knauer, Martínez-Sandoval and Merino, Theorems 2 and 3](https://arxiv.org/pdf/2609.38047#page=4)
+  prove the product inequality for matroids of cyclic width at most seven or
+  cyclic height at most six. A graphic matroid still needs to satisfy one of
+  these restrictions to invoke those theorems.
 - [Váli](https://arxiv.org/abs/2611.15008) proves the product inequality for
   sufficiently sparse or dense graphs. [Xu, Dong, and Xu](https://arxiv.org/abs/2610.25817)
   cover bridgeless chordal graphs. [Chen and Xie](https://arxiv.org/abs/2609.33680)
