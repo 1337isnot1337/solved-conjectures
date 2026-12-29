@@ -1,5 +1,8 @@
 # Lean formalization of the mean minimum of shifted divisor functions
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed [the Lean proof](https://github.com/1337isnot1337/solved-conjectures/pull/3872) with Claude Opus 5.6.
+OpenAI Codex developed the [written proof](REVIEW.md) in Cinna Davis’s research project.
+
 The module `Conjectures.HallTenenbaumMinimum` formalizes the [proof](PROOF.md) and the
 [comparison theorem](SIEVE.md) without unproved hypotheses. Every statement below is proved,
 and its axioms are only `propext`, `Classical.choice` and `Quot.sound`. The classical inputs
@@ -39,7 +42,14 @@ target, with a copy `blockMin` of its definition:
       Real.log (Real.log x) ^ (((k : ℝ) - 1) / 2)
 ```
 
+The constants in `hall_tenenbaum_conjecture` can depend on the fixed positive block length $k$.
+A leading constant and estimates uniform in growing $k$ remain outside the theorem.
+
 ## The general theorem of the proof
+
+For $x>1$ and positive $`\delta`$, the interval condition $`x^\delta\le y\le x`$ has solutions
+exactly when $`0\lt\delta\le1`$.
+For $`\delta>1`$ the lower endpoint exceeds $x$. This also applies to `comparison_theorem`.
 
 `MultData f b B` says that each `f i : ArithmeticFunction ℝ` is multiplicative, $`b_i>1`$,
 $`f_i(p)=b_i`$ and $`1\le f_i(p^\nu)\le B(\nu+1)^B`$ for all primes $p$ and $`\nu\ge1`$. The
@@ -71,8 +81,11 @@ estimates are `pmass_le` and `pmass_ge`.
 ## The comparison theorem
 
 `TestFunction F D` says that $F$ is nonnegative and nondecreasing in each coordinate and
-satisfies $`F(2v)\le DF(v)`$, all on vectors with coordinates at least $1$; this models
-$`F:[1,\infty)^k\to[0,\infty)`$. `poissonMean (fun _ => L) G` is
+satisfies $`F(2v)\le DF(v)`$, on vectors with coordinates at least $1$.
+Thus $`F:[1,\infty)^k\to[0,\infty)`$. If $`D\lt1`$, the inequalities
+$`0\le F(v)\le F(2v)\le D F(v)`$ force $F$ to vanish on this domain.
+
+`poissonMean (fun _ => L) G` is
 $`\sum_m\prod_i e^{-L}L^{m_i}/m_i!\,G(m)`$, the expectation $`\mathbb E\,G(Z)`$ for independent Poisson
 variables of mean $L$, and `powFn F b m` is $`F(b^m)`$. The series converges for every test
 function and $`L\ge0`$ (`summable_powFn`).
