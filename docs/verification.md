@@ -5929,6 +5929,10 @@ The Lean module [`AbelianMinimumCovers.lean`](../lean/Conjectures/AbelianMinimum
 
 The Lean module [`SubmaximalMinorsGin.lean`](../lean/Conjectures/SubmaximalMinorsGin.lean) proves the answer to Question 2, the explicit generic initial ideal and the strong Lefschetz property for submaximal minors. The list for all other sizes assumes Yu’s published results. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/submaximal-minors-gin/FORMALIZATION.md).
 
+## Klee’s question on disjoint convex tilings of normed spaces
+
+The Lean module [`DisjointConvexTilings.lean`](../lean/Conjectures/DisjointConvexTilings.lean) proves every numbered statement, with a direct argument in place of the two published theorems used by the written proof. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/disjoint-convex-tilings/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

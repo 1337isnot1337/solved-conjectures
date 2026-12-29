@@ -19681,7 +19681,24 @@ run_cmd do
     `ConstantWeightStrongWom.coolingWeight_min,
     `ConstantWeightStrongWom.card_cooling_message_le,
     `ConstantWeightStrongWom.cooling_rate_tendsto,
-    `ConstantWeightStrongWom.cooling_rate_optimal]
+    `ConstantWeightStrongWom.cooling_rate_optimal,
+    `DisjointConvexTilings.regularPoints_dense,
+    `DisjointConvexTilings.flatPoints_dense,
+    `DisjointConvexTilings.no_disjointTiling,
+    `DisjointConvexTilings.exists_common_point,
+    `DisjointConvexTilings.no_rotundTiling,
+    `DisjointConvexTilings.hilbert_no_disjointTiling,
+    `DisjointConvexTilings.hilbert_no_simple_covering,
+    `DisjointConvexTilings.l2_no_disjointTiling,
+    `DisjointConvexTilings.l2_continuum_no_disjointTiling,
+    `DisjointConvexTilings.l2_card_le_of_dense,
+    `DisjointConvexTilings.chebyshev_isolated,
+    `DisjointConvexTilings.exists_smooth_point,
+    `DisjointConvexTilings.exists_representative,
+    `DisjointConvexTilings.no_disjoint_seminorm_balls,
+    `DisjointConvexTilings.ell1_disjointTiling_balls,
+    `DisjointConvexTilings.ell1_disjointTiling_rotund,
+    `DisjointConvexTilings.ell1_conclusions_fail]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

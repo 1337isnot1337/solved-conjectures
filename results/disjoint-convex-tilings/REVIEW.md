@@ -2,7 +2,7 @@
 
 Claude and [Cinna Davis](https://itsdavis.com/) · 27 December 2026
 
-Claude wrote the proof. The readers below are two other Claude sessions that did not develop it. These are internal readings by AI systems. The proof has not been refereed or formalized.
+Claude wrote the proof. The readers below are two other Claude sessions that did not develop it. These are internal readings by AI systems. The proof has not been refereed. A [Lean formalization](FORMALIZATION.md) was added after these readings.
 
 Both read the [reviewed version of PROOF.md](https://github.com/1337isnot1337/solved-conjectures/blob/503198a734e39c23e693d87b29713390d1679c0a/research/disjoint-convex-tilings/PROOF.md), with SHA-256 `23d015352b24834aecb0d8eb22752907e347e6199054f56464eda99c280250bb`.
 

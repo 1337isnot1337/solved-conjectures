@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Lean proof that Hilbert spaces have no disjoint convex tilings
+
+New Lean modules prove [that no weakly compactly generated Banach space has a disjoint tiling by convex bodies](results/disjoint-convex-tilings/FORMALIZATION.md). This includes all Hilbert spaces. The two published theorems used in the written proof are not needed.
+
 ## 29 December 2026 — Six mission proofs by Jayden
 
 [Jayden](https://github.com/Jaaaayden) used Claude Opus 5.6 to prove [six statements](https://github.com/1337isnot1337/solved-conjectures/pull/3800). They settle the ranked claims about the largest visit class, ties among the longest head runs and three-colour clique covers. Two further proofs give an eventual polylogarithmic bound for distinct favourite sites and uniform bounds for edge deletion. The cubic order of the favourite-site count remains open in Lean.

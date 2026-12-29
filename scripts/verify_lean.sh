@@ -11399,6 +11399,16 @@ modules=(
   Conjectures.ConstantWeightStrongWom.PolyTime
   Conjectures.ConstantWeightStrongWom.Rate
   Conjectures.ConstantWeightStrongWom
+  Conjectures.DisjointConvexTilings.Basic
+  Conjectures.DisjointConvexTilings.Corollaries
+  Conjectures.DisjointConvexTilings.Directions
+  Conjectures.DisjointConvexTilings.EllOne
+  Conjectures.DisjointConvexTilings.EllOneRotund
+  Conjectures.DisjointConvexTilings.Examples
+  Conjectures.DisjointConvexTilings.Main
+  Conjectures.DisjointConvexTilings.Smooth
+  Conjectures.DisjointConvexTilings.TheoremOne
+  Conjectures.DisjointConvexTilings
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
