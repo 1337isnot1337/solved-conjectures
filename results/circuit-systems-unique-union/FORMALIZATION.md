@@ -2,6 +2,8 @@
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3718) with Claude Opus 5.6.
 
+The Lean development verifies the project’s December argument. The [November manuscript](https://github.com/kolinhuang0427/open-math-results/blob/5697c5af6a422ea6ded896ee2808414308178443/targets/dochtermann-2609.13361-conj7.5/PROOF.md#L7-L19) is a separate written proof claim.
+
 The module [CircuitSystemsUniqueUnion](../../lean/Conjectures/CircuitSystemsUniqueUnion.lean) proves Theorems 1, 2 and 3 of the [written proof](PROOF.md) and the example in its remark. It assumes no published result on cycle systems. All names below are in the namespace `CircuitSystemsUniqueUnion`.
 
 ## Definitions

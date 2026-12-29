@@ -1,5 +1,7 @@
 # Lean formalization of the answer to Rubel’s question
 
+This formalizes the sector and shrinking discs used in the [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rubel-bounded-entire/PROOF.md). [Sakari Toppila, Theorem 2 (1983)](https://www.acadsci.fi/mathematica/Vol08/vol08pp369-370.pdf#page=1) solved the original question using the positive real axis and unit discs.
+
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3745) with Claude Opus 5.6.
 
 The [written theorem](PROOF.md) is proved in Lean 4 with Mathlib without extra hypotheses. The main statement is `RubelBoundedEntire.rubel_counterexample`. The negative answer to the question itself is `RubelBoundedEntire.rubel_question_false`.

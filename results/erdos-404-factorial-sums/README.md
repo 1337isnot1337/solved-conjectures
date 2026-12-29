@@ -11,7 +11,7 @@ Erdős and Graham ask how divisible a sum of distinct factorials can be when the
 
 All sums are finite, with positive signs. Taking just $`a!`$ is allowed.
 
-**Lean status:** partial. [`Erdos404FactorialSums.lean`](../../lean/Conjectures/Erdos404FactorialSums.lean) and its submodules prove the first lower bound below and the short-product theorem behind it, with only the standard axioms and no assumed theorem. The density theorem is not formalized. See the [formalization scope](FORMALIZATION.md).
+**Lean status:** partial. [`Erdos404FactorialSums.lean`](../../lean/Conjectures/Erdos404FactorialSums.lean) and its submodules prove the first lower bound below and the short-product theorem behind it, with only the standard axioms and no assumed theorem. The exact density limit remains a written result here. See the [formalization scope](FORMALIZATION.md).
 
 ## Two lower bounds
 
@@ -35,6 +35,8 @@ For each sufficiently large prime, let $`b_p`$ be the Haar probability that a p-
 ```
 
 The [density theorem](integer-levels.md) gives the same limit with $`a`$ in place of $`Y`$ in the logarithm. This is the largest possible limiting proportion for any threshold tending to infinity.
+
+**External Lean statements.** [Ethan Cheung Wang](https://github.com/Ethan-prog-netizen/erdos-404-progress/blob/d7a454f99d621b4e0b67c8fcab959fbd5665b24b/README.md#L230-L235) credits Durfee, Branch and Davis–Codex for the density strategy. For every $`\varepsilon>0`$ and every sufficiently large prime, [Wang’s integer-density theorem](https://github.com/Ethan-prog-netizen/erdos-404-progress/blob/d7a454f99d621b4e0b67c8fcab959fbd5665b24b/Erdos404/OddPrimePositiveMeasure.lean#L2334-L2342) gives a proportion at least $`1-p^{-1+\varepsilon}`$ for sufficiently large $`Y`$ at threshold $`A_p\lfloor\log_p Y\rfloor`$, with a superpolynomial multiplier. The exact limiting value $`b_p`$ and the placement of the floor distinguish the result above. A [separate fixed-start statement](https://github.com/Ethan-prog-netizen/erdos-404-progress/blob/d7a454f99d621b4e0b67c8fcab959fbd5665b24b/Erdos404/SharpSuperpolyRegime.lean#L411-L419) gives an explicit constant under a slightly different range for $`a`$.
 
 ## How the estimates work
 

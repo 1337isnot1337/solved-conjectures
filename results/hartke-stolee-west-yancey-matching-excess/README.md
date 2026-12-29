@@ -2,6 +2,8 @@
 
 **Proved.** The edge surplus for graphs with exactly $p$ perfect matchings tends to infinity as $p$ grows. The proof gives a uniform lower bound of order $\sqrt{\log p}$ for both $c_p$ and the minimum over its tail. This answers Conjecture 9.15 in the [public author manuscript](https://dwest.web.illinois.edu/pubs/perfmat.pdf#page=21).
 
+**Later improvement.** [Lu and Yang, Theorem 1.11](https://arxiv.org/html/2612.03436v1) give $`m_p\ge(\log_3 p)/3`$ for every $`p\ge2`$, where $`m_p`$ is the tail minimum. This improves the square-root logarithmic growth rate proved here.
+
 A single deleted edge in a directed path-count gadget turns powers of two into multiples of a Mersenne integer. Binary long division forces many selected return edges even when $p-1$ itself has few binary ones. The separate stronger conjectured rate and the proposed upper bound are not claimed.
 
 - [Complete proof](PROOF.md)

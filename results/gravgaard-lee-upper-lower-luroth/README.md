@@ -4,6 +4,8 @@ Lean formalization is complete for every threshold `k ≥ 2`. The [final theorem
 
 **Proved.** Determines the exact sum interval for all matching upper and lower Lüroth digit thresholds, including genuine expansions at the required endpoints.
 
+**Subsequent work.** [Ying Wai Lee](https://arxiv.org/pdf/2612.35048v1#page=2) credits Davis with the solution and [Theorem 2 of the 21 December preprint](https://arxiv.org/pdf/2612.35048v1#page=3) characterizes all positive weights for which the scaled upper-digit set plus the lower-digit set is an interval. The result here uses weight one.
+
 - [Complete proof](PROOF.md)
 - [Independent constructive proof](DIRECT-REFINEMENT.md)
 - [Independent audit and prior work](AUDIT.md)

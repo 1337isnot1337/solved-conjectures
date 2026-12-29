@@ -9,7 +9,7 @@ A graph is $`K_t`$-minor-free if one cannot obtain the complete graph on $`t`$ v
 **The answer is no.**
 
 - **Short proof.** For every $`t\ge4`$ the order is at least $`(t-2)^{n/2}`$, up to a factor that depends only on $`t`$.
-- **Stronger bound.** The smallest order lies between $`2^{c\,t\,n}`$ and $`2^{C\,t(\log t)^{3/2}\,n}`$ for constants $`c,C\gt0`$, every $`t\ge4`$ and all large $`n`$. So the exponent grows linearly in $`t`$, up to a power of $`\log t`$.
+- **Stronger bound.** The smallest order lies between $`2^{c\,t\,n}`$ and $`2^{C\,t(\log t)^{3/2}\,n}`$ for constants $`c,C\gt0`$, every $`t\ge4`$ and all $`n\ge n_0(t)`$. So the exponent grows linearly in $`t`$, up to a power of $`\log t`$.
 
 ## Idea
 

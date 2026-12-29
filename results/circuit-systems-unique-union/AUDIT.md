@@ -52,10 +52,14 @@ python3 -I -B check.py --control
 
 ## Search for an earlier answer
 
+**Correction, 28 December.** The search below missed the [27 November manuscript in kolinhuang0427/open-math-results](https://github.com/kolinhuang0427/open-math-results/blob/5697c5af6a422ea6ded896ee2808414308178443/targets/dochtermann-2609.13361-conj7.5/PROOF.md#L7-L19). With the same hypothesis on the total unique union, its main theorem concludes that no element belongs to three circuits, just as Theorem 1 here does. [Corollary 1](https://github.com/kolinhuang0427/open-math-results/blob/5697c5af6a422ea6ded896ee2808414308178443/targets/dochtermann-2609.13361-conj7.5/PROOF.md#L141-L151) states uniqueness for each circuit. Corollary 2 gives a graph description and a converse for connected matroids of positive corank. Our Theorem 3 states the graph conclusion for the given system without coloops.
+
+The [other project’s audit](https://github.com/kolinhuang0427/open-math-results/blob/5697c5af6a422ea6ded896ee2808414308178443/targets/dochtermann-2609.13361-conj7.5/AUDIT.md) reports that a revised proof passed its internal review. We compared the statements and dates. The review receipts in this directory concern the December argument.
+
 The search ran on 27 December 2026. It covered both branches, the issues and pull requests of this repository, an index of public proof collections that includes Kiwi, Principia, Omega, Mathlib and wispiANt, GitHub code and repositories, and general web search. The terms were cycle system, circuit system, unique union, coparking, the authors’ names and both arXiv numbers.
 
 * A [Lean4Human repository](https://github.com/lean4human/L4H-20261210-042742-F524-CorryCycleSystemMatroidsAreBinary) treats the theorem that matroids with cycle systems are binary.
 * [Omega](https://github.com/the-omega-institute/trureturing/blob/8ad6bb3e94bb5eb7db407d39bcaff411e14bf398/Problems/corry-et-al-2025-book-cycle-system-maximality.md) settled Conjecture 6.5 of the paper by Corry et al. on numbers of cycle systems.
 * The article [*Relaxed coparking functions and Stanley’s conjecture for matroid h-vectors*](https://arxiv.org/abs/2609.17446) treats a generalization of cycle systems.
 
-None of them treats Conjecture 7.4 or 7.5. The search can miss new or unindexed work.
+These three comparisons concern other statements.

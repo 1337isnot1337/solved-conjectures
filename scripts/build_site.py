@@ -155,6 +155,7 @@ UNRANKED_SUPPLEMENTS = {
     "ma-tang-random-subset-sums",
     "nuttall-cumulants",
     "ransford-singular-set",
+    "rubel-bounded-entire",
     "sokal-apery-moment-threshold",
     "steinerberger-one-sided-delay-rigidity",
     "tight-seven-speeds",
@@ -182,6 +183,7 @@ def catalogue_scope(slug: str, *, partial_category: str | None = None) -> str:
     if partial_category is not None:
         return "earlier" if partial_category == "Earlier partial results" else "partial"
     if slug in {
+        "circuit-systems-unique-union",
         "erdos-197-two-set-permutations",
         "erdos-611-clique-transversals",
         "grekos-order-growth",
@@ -742,7 +744,7 @@ STATUS_LABEL_SLUGS = {
     "Overlap-one permutation packings": "blitvic-kammoun-steingrimsson-overlap-one",
     "Erdős–Sárközy squarefree sumsets": "erdos-1109-squarefree-sumsets",
     "Volkmann’s small Davenport conjecture": "extraspecial-davenport",
-    "Kneser’s theorem for rectangular lower density": "rectangular-kneser",
+    "Rectangular sumsets beyond density-zero errors": "rectangular-kneser",
     "Erdős–Hajnal–Tuza local transversal problem": "erdos-616-local-transversals",
     "Square-free cubes with three endpoint labels": "erdos-86-ternary",
     "Exclude multiplicities of plateaued APN maps": "plateaued-apn-exclude-multiplicities",
