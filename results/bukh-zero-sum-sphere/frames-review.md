@@ -1,6 +1,6 @@
 # Checks for the asymptotic bound on the sphere
 
-An independent OpenAI Codex reader checked the entire [proof with orthonormal frames](https://github.com/1337isnot1337/solved-conjectures/blob/b7a6cd32d394ae32471a0af57ebee3e465154e29/research/bukh-zero-sum-sphere/frames.md) on 27 December 2026 and found no gap. The SHA-256 digest of the text is `897871f3334b9a27fa2946456843ac0e3f64bcaa6341a02d5785197f1ccf1f35`. The review was an internal mathematical reading. There has been no external refereeing or Lean verification.
+An independent OpenAI Codex reader checked the entire [proof with orthonormal frames](https://github.com/1337isnot1337/solved-conjectures/blob/b7a6cd32d394ae32471a0af57ebee3e465154e29/research/bukh-zero-sum-sphere/frames.md) on 27 December 2026 and found no gap. The SHA-256 digest of the text is `897871f3334b9a27fa2946456843ac0e3f64bcaa6341a02d5785197f1ccf1f35`. The review was an internal mathematical reading. There has been no external refereeing. A [Lean formalization](FORMALIZATION.md) was added later.
 
 ## What the reader checked
 

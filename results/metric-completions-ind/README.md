@@ -26,6 +26,6 @@ The construction is a variant of one by Lucas Wiman and Codex in the [Topology b
 - [Full proof](PROOF.md).
 - [Review and sources](REVIEW.md).
 
-The proof works in ZFC and uses no computation.
+The written proof works in ZFC and uses no numerical computation.
 
-**Lean status:** full. The theorem, its corollary and the answer to the question are [formalized in Lean](FORMALIZATION.md) without assumptions. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3302).
+**Lean status:** full. The [Lean proof](FORMALIZATION.md) covers every cube dimension, including zero. Its corollary gives one space whose completions all have infinite small inductive dimension. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3302).

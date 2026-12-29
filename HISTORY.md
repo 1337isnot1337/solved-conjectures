@@ -4,6 +4,18 @@
 
 New Lean modules answer [Kulesza’s question on completions](results/metric-completions-ind/FORMALIZATION.md): some metric spaces with small inductive dimension zero have only completions of infinite dimension. The theorems of Lavrentieff, Poincaré–Miranda and Menger–Nöbeling are proved as well.
 
+## 29 December 2026 — Lean proof of the diameter bound for neighbor counts
+
+New Lean modules prove [the linear and logarithmic diameter bounds](results/chen-diameter-conjecture/FORMALIZATION.md) for graphs with two local intersection numbers, with explicit constants.
+
+## 29 December 2026 — Lean proof on Rajchman measures in Pisot bases
+
+New Lean modules prove [joint normality in finitely many Pisot bases](results/pisot-rajchman-normality/FORMALIZATION.md) for self-similar Rajchman measures without atoms, which answers Algom's Problem 4.3. The Pisot numbers are the only bases with this property.
+
+## 29 December 2026 — Lean proof of the bounds for zero-sum triples on the sphere
+
+New Lean modules prove [the asymptotic bound and the nine fixed bounds](results/bukh-zero-sum-sphere/FORMALIZATION.md) for the area of a set on the sphere without three points of sum zero. Bukh's question about one half stays open.
+
 ## 29 December 2026 — Lean proof of the skew-tableau normality conjecture
 
 New Lean modules prove [the Gaussian criterion for the major index on skew tableaux](results/bks-skew-normality/FORMALIZATION.md), which is Conjecture 8.6 of Billey, Konvalinka and Swanson, and the limit laws at the boundary. The hook formula for straight shapes is adapted from the mission proof by Jaaaayden.

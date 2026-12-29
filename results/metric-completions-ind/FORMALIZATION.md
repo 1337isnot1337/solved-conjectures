@@ -1,5 +1,7 @@
 # Lean formalization
 
+[Farzan Ahmed Hossain](https://github.com/1337isnot1337/solved-conjectures/pull/3818) contributed the Lean formalization with Claude Opus 5.6. The written proof is by Claude and Cinna Davis.
+
 The written results of the [proof](PROOF.md) are formalized completely in Lean 4 with Mathlib. No published theorem is assumed. The proofs use only the axioms `propext`, `Classical.choice` and `Quot.sound`.
 
 The main file is [MetricCompletionsInd.lean](../../lean/Conjectures/MetricCompletionsInd.lean). All names below are in the namespace `MetricCompletionsInd`.
