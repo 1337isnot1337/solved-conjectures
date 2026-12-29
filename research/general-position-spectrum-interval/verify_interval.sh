@@ -51,7 +51,10 @@ modules=(GPProfiles GPPaths GPClones GPJoins GPGeodesics GPShortJoins GPLongJoin
          GPApexGeoExample GPApexGeoPath GPApexGeoSpectrum
          GPAlmostDefs GPAlmostCore GPAlmostStep GPAlmostProject GPAlmostEntry
          GPAlmostFailure GPAlmostOut GPAlmostIn GPAlmostAlgebra
-         GPAlmostRotate GPAlmostFinish GPAlmostIsolated GPAlmost)
+         GPAlmostRotate GPAlmostFinish GPAlmostIsolated GPAlmost
+         GPCycleBase GPCyclePaths GPCycleBands GPCycleInterval GPCycleCover
+         GPCycleTransit GPCycleSelection GPCycleSplits GPCycleWeights GPCycleGates
+         GPCycleExterior GPCycleThird GPCycleLong GPCycleShort GPCycleMinimum)
 cat > Audit.lean <<'LEAN'
 import GPGeodesics
 import GPValueTwo
@@ -85,6 +88,8 @@ import GPTouchTriple
 import GPApexThree
 import GPApexGeoSpectrum
 import GPAlmost
+import GPCycleCover
+import GPCycleMinimum
 
 open GPInterval Finset
 variable {V : Type*} [Fintype V]
@@ -855,6 +860,50 @@ omit adj in
 example (z : V) (path : HasPath U (univ \ {z})) : ∀ D E, Orients U D → Orients U E → ∀ t, score D ≤ t → t ≤ score E →
     ∃ F, Orients U F ∧ score F = t :=
   omitted_vertex_interval U sym loopless z path
+
+omit sym loopless adj [DecidableEq V] in
+example {m : ℕ} (hm : 4 ≤ m) (p : V → Fin m) (onto : Function.Surjective p)
+    (edges : ∀ a b, U a b ↔ Copies.Next m (p a) (p b) ∨ Copies.Next m (p b) (p a))
+    (sparse : ∀ a b c d, a ≠ b → p a = p b → c ≠ d → p c = p d → ¬ U a c) :
+    ∃ a, 2 ≤ a ∧ a ≤ Fintype.card V - m%2 ∧ ∀ k,
+      (∃ D, Orients U D ∧ score D = k) ↔ a ≤ k ∧ k ≤ Fintype.card V - m%2 :=
+  Copies.cycle_spectrum_of_surjective hm p onto edges sparse
+
+omit sym loopless adj [DecidableEq V] in
+example {m : ℕ} (C : Copies.Cycle V m) (h : ∀ i < m, (C.fiber i).card ≤ 2) (k : ℕ) :
+    C.HasScore k ↔ 2 ≤ k ∧ k ≤ Fintype.card V - m%2 := C.doubled_spectrum h k
+
+omit sym loopless adj [DecidableEq V] in
+example (h : ℕ) (hh : 3 ≤ h) :
+    (∀ k, (Copies.alternating h hh).HasScore k ↔ 2 ≤ k ∧ k ≤ 3*h) ∧
+    (∀ P, Copies.PathCover (Copies.alternating h hh).graph P → h ≤ P.card) ∧
+    ∃ P, Copies.PathCover (Copies.alternating h hh).graph P ∧ P.card = h :=
+  Copies.alternating_spectrum h hh
+
+omit sym loopless adj [DecidableEq V] in
+example {m : ℕ} (C : Copies.Cycle V m) : ∃ i j k, C.Top i j k := C.exists_top
+
+omit sym loopless adj [DecidableEq V] in
+example {m i j k : ℕ} (C : Copies.Cycle V m) (hm : 5 ≤ m) (top : C.Top i j k)
+    (big : 2 ≤ C.size i) (t : ℕ) :
+    (∃ D, Orients C.graph D ∧ score D = t) ↔
+      (if C.size j < C.size i ∧ C.size i % 2 = 0 ∧ C.size j % 2 = 0 ∧
+        2 * C.size k ≤ C.size j ∧ (m = 5 ∨ 3 ≤ min (Copies.cw m i j) (Copies.cw m j i))
+      then (C.size i + C.size j)/2
+      else min (C.size i) ((C.size i + C.size j + 2)/2)) ≤ t ∧ t ≤ Fintype.card V - m%2 := by
+  have h := C.exact_spectrum hm top t
+  rw [C.formula hm top big] at h
+  exact h
+
+omit sym loopless adj [DecidableEq V] in
+example {m i j k : ℕ} (C : Copies.Cycle V m) (hm : 5 ≤ m) (top : C.Top i j k) :
+    (∃ D, Orients C.graph D ∧ score D = 2) ↔ C.size i ≤ 2 := C.score_two_iff hm top
+
+omit sym loopless adj [DecidableEq V] in
+example {m i j k : ℕ} (C : Copies.Cycle V m) (hm : 5 ≤ m) (top : C.Top i j k)
+    (big : 2 ≤ C.size i) (one : C.size j = 1) (t : ℕ) :
+    (∃ D, Orients C.graph D ∧ score D = t) ↔ (C.size i + 1)/2 + 1 ≤ t ∧ t ≤ Fintype.card V - m%2 :=
+  C.one_enlarged hm top big one t
 LEAN
 lean --version | grep -F 'version 4.35.0,'
 for module in "${modules[@]}"; do
@@ -866,16 +915,18 @@ for module in "${modules[@]}"; do
     esac
     awk -v ns="$prefix" '
         /^namespace GPInterval\./ {ns=$2}
+        /^namespace Cycle$/ {ns="GPInterval.Copies.Cycle"}
+        /^end Cycle$/ {ns="GPInterval.Copies"}
         {sub(/^@\[simp\][[:space:]]+/, "")}
         /^theorem / {print "#print axioms " ns "." $2}
     ' "$module.lean" >> Audit.lean
 done
-test "${#modules[@]}" -eq 221
+test "${#modules[@]}" -eq 236
 grep -Fxq '#print axioms GPInterval.Rank.Pair.Top.mem_remaining' Audit.lean
-test "$(grep -c '^example ' Audit.lean)" -eq 105
-test "$(grep -c '^#print axioms ' Audit.lean)" -eq 668
+test "$(grep -c '^example ' Audit.lean)" -eq 112
+test "$(grep -c '^#print axioms ' Audit.lean)" -eq 794
 lean -j1 -M2200 -DwarningAsError=true Audit.lean | tee audit.txt
-allowed='does not depend on any axioms$|depends on axioms: \[propext(, (Classical\.choice, )?Quot\.sound)?\]$'
-test "$(grep -Ec "$allowed" audit.txt)" -eq 668
-echo 'Checked 105 conclusions and 668 axiom reports.'
+allowed='does not depend on any axioms$|depends on axioms: \[propext(, Classical\.choice)?(, Quot\.sound)?\]$'
+test "$(grep -Ec "$allowed" audit.txt)" -eq 794
+echo 'Checked 112 conclusions and 794 axiom reports.'
 leanchecker -v "${modules[@]}"
