@@ -7,6 +7,8 @@ counterexample route precise and records why the first proposed family does
 not supply one. The bridge-elongation idea is already present in the source;
 no novelty claim is made for the reduction.
 
+**Related argument, checked 29 December.** The [Graph-Theory-LLM-Proofs note](https://github.com/graph-theory-AI/Graph-Theory-LLM-Proofs/blob/346c3b2a7166fac13e12bda4bea4f7588f4ec9f7/attacks/1606.06011__00/output.md#L26-L38) also gives the bridge-subdivision argument. It reports the inequality for connected cacti other than $`C_4`$ and lists five complete multipartite exceptions without pendant edges. Its [verdict](https://github.com/graph-theory-AI/Graph-Theory-LLM-Proofs/blob/346c3b2a7166fac13e12bda4bea4f7588f4ec9f7/attacks/1606.06011__00/verdict.json) leaves the general case open. I compared the statements only.
+
 ## Exact target
 
 For a connected finite simple graph, let $\ell(G)$ be its number of distinct

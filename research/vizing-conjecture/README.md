@@ -1,6 +1,6 @@
 # Vizing’s conjecture
 
-**Status.** Partial result. Connected graphs realize the symmetric extremal segment of the current aggregate bound. The conjecture for unrestricted pairs remains open. [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/594)
+**Status.** Partial result. Connected graphs realize the symmetric extremal segment of Aliabadi and Krop’s aggregate bound. This construction leaves the general conjecture unresolved. [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/594)
 
 [Equality in one-sided saturation](SATURATION.md) proves a strict inequality for suitable fiber expansions and compares it with the fractional packing bound.
 
@@ -11,6 +11,10 @@ For all finite nonempty simple graphs $`G,H`$, Vizing conjectured that $`\gamma(
 A bounded primary-source screen on 2026-11-24 found Steiner’s universal bound $`(5+\sqrt{73})/24`$ and Aliabadi and Krop’s subsequent $`2/3`$ bound in version 3. Krop withdrew his 2011 full-proof preprint because of an issue with label exchange. Searches by the conjecture name, Cartesian domination, source identifiers, extremal packing parameters, and formal statement located no earlier resolution of the unrestricted conjecture or this exact construction. Searches of the current repository branches and tracked issues and PRs located no duplicate. Priority for the partial result is provisional. [Steiner](https://arxiv.org/abs/2606.14414) · [Aliabadi and Krop, v3](https://arxiv.org/abs/2607.01109v3) · [Krop withdrawal](https://arxiv.org/abs/1109.0707v2) · [MathBench formal target](https://mathbench.ai/en/items/MBC1-T4S-P056)
 
 Aliabadi and Krop’s Proposition 6.1 identifies a symmetric segment where their aggregate lower bounds certify exactly $`2/3`$. Their Remark 6.3 leaves open whether these parameter values occur in actual graph pairs. The construction below realizes every rational point on that segment and has fractional and independence-domination numbers equal to half the domination number. A direct count proves Vizing’s bound whenever one factor belongs to the constructed family.
+
+**Further comparisons, 29 December 2026.** [Chengyi Fang’s 29 November note](https://github.com/F1Justin/MathLab/blob/5bd50398a4d0ca6a79a05ec85216b35c79f55931/research/phase-three/vizing.md#L3-L24) realizes the same segment by joining the points of several incidence systems into one clique. It also treats [minimum fractional domination](https://github.com/F1Justin/MathLab/blob/5bd50398a4d0ca6a79a05ec85216b35c79f55931/research/phase-three/vizing.md#L37-L47). The extremal segment concerns the inputs to the aggregate bound. It does not impose an upper limit on stronger methods.
+
+[Abdul Rahim Iqbal](https://zenodo.org/records/25573774/files/vizing_bound.pdf#page=1) reports a universal factor $`(39-\sqrt{21})/50`$ using randomized two-packing. This would improve the universal $`2/3`$ bound. I compared the statements without checking the proofs or replaying the accompanying Lean files.
 
 ## Theorem
 
