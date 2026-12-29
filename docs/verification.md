@@ -840,7 +840,9 @@ The Lean module [`FreeProPCommensuratorRank.lean`](../lean/Conjectures/FreeProPC
 
 ## Barnea, Ershov and Weigel on commensurators of just infinite groups
 
-Read the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/just-infinite-commensurator-types/PROOF.md). It uses no computation, so there is no program to run. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/just-infinite-commensurator-types/AUDIT.md) lists the results it takes from the literature and the independent readings.
+Read the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/just-infinite-commensurator-types/PROOF.md). The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/just-infinite-commensurator-types/AUDIT.md) lists the results it takes from the literature and the independent readings.
+
+The Lean module [`JustInfiniteCommensuratorTypes.lean`](../lean/Conjectures/JustInfiniteCommensuratorTypes.lean) proves both theorems and all four lemmas, and the results of Barnea, Ershov and Weigel on which the written proof relies. Lean does not define algebraic groups. For Question 5, Lean shows that the group has no injective continuous homomorphism to a general linear group over a nonarchimedean local field. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/just-infinite-commensurator-types/FORMALIZATION.md).
 
 ## Wesolek on amenable groups that are not elementary
 

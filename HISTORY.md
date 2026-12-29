@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Lean proof on commensurators of just infinite groups
+
+New Lean modules prove [the answers to Questions 4, 5 and 6 of Barnea, Ershov and Weigel](results/just-infinite-commensurator-types/FORMALIZATION.md). A hereditarily just infinite profinite group can have mysterious type. One of simple type need not be of Lie type and can have two topologically simple envelopes.
+
 ## 29 December 2026 — Partial Lean proof of the quantitative bounds for Erdős 450
 
 New Lean modules derive [both quantitative bounds for Erdős 450](results/erdos-450-divisor-windows/FORMALIZATION.md) from two published theorems of Ford on integers with a divisor in a short interval. These two theorems are explicit hypotheses, and every other step is proved.

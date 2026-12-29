@@ -20405,7 +20405,25 @@ run_cmd do
     `Erdos450DivisorWindows.sum_logpow_loglog_le,
     `Erdos450DivisorWindows.marked_count_upper,
     `Erdos450DivisorWindows.lower_bound,
-    `Erdos450DivisorWindows.threshold_order]
+    `Erdos450DivisorWindows.threshold_order,
+    `JustInfiniteCommensuratorTypes.theorem_one,
+    `JustInfiniteCommensuratorTypes.not_compactlyGenerated,
+    `JustInfiniteCommensuratorTypes.question_five_no,
+    `JustInfiniteCommensuratorTypes.question_six_no,
+    `JustInfiniteCommensuratorTypes.theorem_two,
+    `JustInfiniteCommensuratorTypes.question_four_envelope,
+    `JustInfiniteCommensuratorTypes.Tower.exists_B_le_of_normalized,
+    `JustInfiniteCommensuratorTypes.Tower.hereditarilyJustInfinite,
+    `JustInfiniteCommensuratorTypes.Tower.eq_one_of_commute_B,
+    `JustInfiniteCommensuratorTypes.Tower.topologicallySimple,
+    `JustInfiniteCommensuratorTypes.Tower.rel_mem_iff,
+    `JustInfiniteCommensuratorTypes.exists_acts,
+    `JustInfiniteCommensuratorTypes.exists_acts_of,
+    `JustInfiniteCommensuratorTypes.exists_acts_of_le,
+    `JustInfiniteCommensuratorTypes.virtuallyProcyclic_iff,
+    `JustInfiniteCommensuratorTypes.trichotomy,
+    `JustInfiniteCommensuratorTypes.types_disjoint,
+    `JustInfiniteCommensuratorTypes.simpleType_of_envelope]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
