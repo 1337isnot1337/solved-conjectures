@@ -596,6 +596,7 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 | Krivelevich–Lew–Michaeli on codegree and rigidity | Complete | [Scope](../results/codegree-rigidity/FORMALIZATION.md) |
 | The order of growth of Pach’s selection constant | Complete | [Scope](../results/pach-selection-constant/FORMALIZATION.md) |
 | Pommerenke’s questions on the discriminants of compact plane sets | Complete | [Scope](../results/discriminants-and-capacity/FORMALIZATION.md) |
+| Hindman–Strauss on images in dense sets and J-sets | Complete | [Scope](../results/hindman-strauss-density-j/FORMALIZATION.md) |
 
 The full verification receipts are collected in [Lean verification checkpoints, part 1](lean-checkpoints-1.md), [Lean verification checkpoints, part 2](lean-checkpoints-2.md).
 

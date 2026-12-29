@@ -19597,7 +19597,25 @@ run_cmd do
     `DiscriminantsAndCapacity.printed_upper,
     `DiscriminantsAndCapacity.capacity_le_approximant,
     `DiscriminantsAndCapacity.approximant_le,
-    `DiscriminantsAndCapacity.approximant_sub_capacity_le]
+    `DiscriminantsAndCapacity.approximant_sub_capacity_le,
+    `HindmanStraussDensityJ.density_tfae,
+    `HindmanStraussDensityJ.question_5_7,
+    `HindmanStraussDensityJ.lemma_one,
+    `HindmanStraussDensityJ.lemma_two,
+    `HindmanStraussDensityJ.lemma_three,
+    `HindmanStraussDensityJ.lemma_four,
+    `HindmanStraussDensityJ.density_hales_jewett,
+    `HindmanStraussDensityJ.jSet_counterexample,
+    `HindmanStraussDensityJ.piecewiseSyndetic_tfae,
+    `HindmanStraussDensityJ.intShift_iff_posShift,
+    `HindmanStraussDensityJ.posShift_isJSet_tfae,
+    `HindmanStraussDensityJ.posShift_density_tfae,
+    `HindmanStraussDensityJ.negShift_counterexample,
+    `HindmanStraussDensityJ.negShift_isJSet_iff,
+    `HindmanStraussDensityJ.negShift_density_iff,
+    `HindmanStraussDensityJ.isDSet_solPNat,
+    `HindmanStraussDensityJ.upperBanachDensity_eq_cubes,
+    `HindmanStraussDensityJ.lowerDensity_U_pos]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

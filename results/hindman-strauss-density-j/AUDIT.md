@@ -34,7 +34,7 @@ Two further Codex readers independently checked the J-set counterexample, SHA-25
 
 Two other Codex readers independently checked the sign note including the comparison with the posted text, the density and idempotent arguments and the criterion for nonnegative matrices, conditional on the cited preimage theorems. One reader requested and verified the correction of two display delimiters. The final SHA-256 is `000a7a5ca6ee2b43df7f98cd0475b6b7dc65ed083a537f727b9f29aabdca132a`.
 
-These readings on 27 December 2026 found no mathematical gap. The work is written mathematics. No computational certificate, external referee report or Lean verification is claimed.
+These readings on 27 December 2026 found no mathematical gap. The work is written mathematics. No computational certificate or external referee report is claimed. The readings did not include Lean verification. A [Lean formalization](FORMALIZATION.md) was added later.
 
 ## Search for previous answers
 

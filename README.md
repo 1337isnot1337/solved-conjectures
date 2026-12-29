@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 624 ranked results:** ✅ 388 verified · 🟡🟢 85 partial · ⬜ 151 none
+**Lean proofs of the 624 ranked results:** ✅ 389 verified · 🟡🟢 85 partial · ⬜ 150 none
 ## Results
 
 The table counts results. A single entry can address several questions or strengthen an earlier answer. The symbols describe Lean coverage of the listed result. See [proof credits](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/prior-art-audit-20261214/lean-credit.md), [third catalogue review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/third-catalogue-review-20261228.md) and [priority corrections](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/priority-20261228.md).
@@ -33,7 +33,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **18.** [Erdős’s spanning hypercube problem](results/erdos-1035-spanning-hypercube/) | ✅ | **43.** [Grinshpan’s coefficient conjecture (Lyzzaik–Styer inequalities)](results/goodman-multivalent/) | ✅ |
 | **19.** [Rohrbach’s two-stamp problem (Erdős 791)](results/rohrbach-finite-bases/) | ✅ | **44.** [Allen–Böttcher–Skokan–Sudakov’s triangle-free packing question (all orders)](results/abss-triangle-free-packing/) | ✅ |
 | **20.** [Prescribed one-sided logarithmic limits (Erdős 66)](results/erdos-66-logarithmic-bases/) | ✅ | **45.** [The order of growth of Pach’s selection constant](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pach-selection-constant/README.md) | ✅ |
-| **21.** [Biggs and Ito’s even-girth question and fixed-radius Moore bounds](results/moore-fixed-radius/) | ✅ | **46.** [Hindman–Strauss on images in dense sets and J-sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-density-j/README.md) | ⬜ |
+| **21.** [Biggs and Ito’s even-girth question and fixed-radius Moore bounds](results/moore-fixed-radius/) | ✅ | **46.** [Hindman–Strauss on images in dense sets and J-sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-density-j/README.md) | ✅ |
 | **22.** [Regular-simplex sphere covering conjecture](results/simplex-sphere-cover/) | 🟡 | **47.** [Erdős on lemniscate area and transfinite diameter](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-continuum-lemniscate-area/README.md) | ⬜ |
 | **23.** [Steinke–Zakynthinou agnostic threshold problem](results/steinke-zakynthinou-thresholds/) | ✅ | **48.** [Erdős’s weighted lemniscate maximum](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-lemniscate-integral-maximum/README.md) | ⬜ |
 | **24.** [Erdős–Révész on the longest wait for a new site](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-waiting-times/README.md) | ⬜ | **49.** [Chow and Yu on missing-digit measures in independent bases](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/chow-yu-independent-bases/README.md) | ⬜ |
