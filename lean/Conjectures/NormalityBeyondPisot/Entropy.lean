@@ -136,7 +136,7 @@ lemma cp_sum (hm : m ≤ mΩ) (hW : Measurable W) : ∀ᵐ ω ∂P, ∑ i, cp P 
 lemma cp_prob (hm : m ≤ mΩ) (hW : Measurable W) :
     ∀ᵐ ω ∂P, (∀ i, 0 ≤ cp P m (W ⁻¹' {i}) ω) ∧ (∀ i, cp P m (W ⁻¹' {i}) ω ≤ 1) ∧
       ∑ i, cp P m (W ⁻¹' {i}) ω = 1 := by
-  filter_upwards [ae_all_iff.2 fun i => cp_nonneg (P := P) (m := m) (E := W ⁻¹' {i}), 
+  filter_upwards [ae_all_iff.2 fun i => cp_nonneg (P := P) (m := m) (E := W ⁻¹' {i}),
     ae_all_iff.2 fun i => cp_le_one (P := P) hm (hW (measurableSet_singleton i)),
     cp_sum hm hW] with ω h1 h2 h3 using ⟨h1, h2, h3⟩
 

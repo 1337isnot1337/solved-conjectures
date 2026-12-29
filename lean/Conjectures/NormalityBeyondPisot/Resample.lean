@@ -293,7 +293,7 @@ lemma tower_log (hmm : m ≤ m') (hm' : m' ≤ mΩ) {E : Set Ω} (hE : Measurabl
     Integrable (fun ω => cp P m' E ω * log (q ω)) P ∧
       ∫ ω, cp P m' E ω * log (q ω) ∂P = ∫ ω, cp P m E ω * log (q ω) ∂P := by
   have hm := hmm.trans hm'
-  have hφ : Measurable[m] fun ω => |log (q ω)| := 
+  have hφ : Measurable[m] fun ω => |log (q ω)| :=
     continuous_abs.measurable.comp (Real.measurable_log.comp hq)
   have hi : Integrable (fun ω => |log (q ω)| * cp P m E ω) P := by
     refine Integrable.of_bound ((hφ.mono hm le_rfl).mul (measurable_cp hm)).aestronglyMeasurable 1 ?_
