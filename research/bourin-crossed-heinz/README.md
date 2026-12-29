@@ -2,6 +2,8 @@
 
 **Update, 29 December 2026.** [Yulong Tian and Jinli Xu, Theorem 1.1](https://arxiv.org/pdf/2611.35532v1#page=1) give the full crossed-Heinz inequality for every matrix size, every unitarily invariant norm and every parameter strictly between zero and one. This checkpoint concerns supplementary estimates. No result is added to the collection's resolution count, and no priority claim is made for the endpoint lemmas or route obstructions below. Coordination: [issue 214](https://github.com/1337isnot1337/solved-conjectures/issues/214).
 
+**Related work.** [Zixuan He’s 3 December 2026 abstract](https://api.datacite.org/dois/10.5281/zenodo.24767529) addresses Sababheh and Bourin’s Question 2.5 on products of leading singular values. It reports the threshold $`n=2`$ or $`t=1/2`$. Comparing all these products is a stronger requirement than the unitarily invariant norm inequality above. The [deposit](https://zenodo.org/records/24767530) was removed on 18 December. This comparison uses only the surviving abstract.
+
 A reviewed [common-shift theorem](COMMON-SHIFT.md) gives the uniform leading deficit at every rank. A [dimension-free spectral interval](UNIFORM-BAND.md) gives an explicit sufficient bound independent of the pair. [Review and sources](SHIFT-REVIEW.md) · [Exact checks](verify_common_shift.py)
 
 The [bounded-input-rank theorem](FIXED-INPUT-RANK.md) gives an exact finite witness bound at every exponent, independent of the violation margin. It decides each fixed rational exponent across all finite dimensions and Ky Fan ranks for a prescribed input rank bound. [Independent review and checks](INPUT-RANK-REVIEW.md)

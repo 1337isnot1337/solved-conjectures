@@ -133,6 +133,8 @@ the asserted phase in both parity cases. There is precisely one
 start of a positive block modulo $2M$, so no smaller eventual
 period is possible.
 
+**Related work.** [Zixuan He’s 1 December 2026 abstract](https://api.datacite.org/dois/10.5281/zenodo.24701861) gives the same least eventual sign period $2(m+1)$, threshold $k=m-1$ and phase up to a change of notation. It also separates signs from the raw moments. The [deposit](https://zenodo.org/records/24701862) was removed on 18 December. This comparison uses only the surviving abstract.
+
 ## Sources and priority
 
 - [Filip Gawron and Maciej Ulas, Ramanujan J. 66 (2025), article 32](https://doi.org/10.1007/s11139-024-01006-1),

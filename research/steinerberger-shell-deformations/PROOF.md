@@ -1,5 +1,7 @@
 # Steinerberger’s radial shell deformation question
 
+**Related work.** [Zixuan He’s 10 December 2026 abstract](https://api.datacite.org/dois/10.5281/zenodo.25038679) also identifies the two shell moments at deep holes and the two Leech types $`A_1^{24}`$ and $`A_2^{12}`$. For necessity with the center fixed, the abstract quantifies over lattice translates of the hole. The lattice-point question is separate. The [deposit](https://zenodo.org/records/25038680) was removed on 18 December. This comparison uses only the surviving abstract.
+
 ## Statements and conventions
 
 [Steinerberger, *Some Open Problems*, §22 (March 31, 2026)](https://faculty.washington.edu/steinerb/openproblems.pdf)

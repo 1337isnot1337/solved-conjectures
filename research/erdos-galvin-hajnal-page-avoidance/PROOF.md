@@ -2,6 +2,8 @@
 
 **Status:** A short four-tuple realization of an existence result already implied by Komjáth (2020). This is not counted as a newly resolved problem.
 
+**Related work.** [Zixuan He’s 3 December 2026 abstract](https://api.datacite.org/dois/10.5281/zenodo.24793738) discusses which finite patterns must occur in every uncountably chromatic host of arbitrary size. It credits [Li’s three-uniform classification](https://arxiv.org/abs/2606.24882). The construction here fixes the size and chromatic number simultaneously. The [deposit](https://zenodo.org/records/24793739) was removed on 18 December. This comparison uses only the surviving abstract.
+
 **Theorem (ZFC).** For every infinite cardinal $`\kappa`$ there is a triple system on exactly $`\kappa`$ vertices with chromatic number exactly $`\kappa`$ such that, for any pair $`u,v`$, no two distinct completions of $`u,v`$ belong together to any triple. It therefore simultaneously avoids $`T_9`$ and $`T_3`$.
 
 Here a completion of $`u,v`$ is a vertex $`w`$ with $`\{u,v,w\}`$ a triple. The pattern $`T_9`$ is $`\{abx,aby,xyz\}`$ on five distinct points, and $`T_3`$ is three triples on four points. The theorem gives a ZFC positive answer to the individual $`T_9`$ clause of [Erdős–Galvin–Hajnal (1975), Problem 9/A, p. 481](https://www.renyi.hu/~p_erdos/1975-24.pdf#page=57). It does not address $`T_1+T_9`$ in 9/B or resolve the full obligatory-class problem.

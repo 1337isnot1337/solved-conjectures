@@ -8,6 +8,8 @@ The original statement is Conjecture 3.14 of Per Alexandersson and Leonardo Saud
 
 We independently obtained a complete disproof: both polynomial families fail even Poisson ultra log-concavity for every sufficiently large size. Two independent reviewers checked the source correspondence, variance obstruction, elementary height bounds, and exact certificates. However, the final global GitHub issue search found [the-omega-institute/trureturing issue 25927](https://github.com/the-omega-institute/trureturing/issues/25927), created and last updated on **2026-11-03 at 01:35:27 UTC**. That earlier issue supplies a valid full asymptotic disproof by the same variance obstruction, using standard conditioned-tree moment limits. The issue's remaining obligations concern Lean formalization; these do not leave the mathematical conjecture open.
 
+**Related work.** [Zixuan He’s 4 December 2026 abstract](https://api.datacite.org/dois/10.5281/zenodo.24807247) reports explicit failures at 130 for the full family and 139 for the connected family. These finite examples came after the November asymptotic disproof credited above. The [deposit](https://zenodo.org/records/24807248) was removed on 18 December. This comparison uses only the surviving abstract.
+
 ## Contents
 
 - `PROOF.md`: independent elementary proof using path-graph eigenvalues, ballot numbers, Stirling estimates, and reflection, with no Brownian limit theorem.
