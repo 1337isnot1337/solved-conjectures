@@ -78,7 +78,7 @@ theorem compete {b : ℝ} (hb : 1 < b) (m g : ℕ) {E p Q R V κ : ℝ} (hp : 0 
     linarith
   have hKV : K * H ^ (-V) ≤ |aeval ξ G| := by
     have h7 : K * H ^ (-(V - g)) ≤ b ^ (-E * x - κ) / 2 := by
-      calc _ ≤ b ^ κ1 * (b ^ (p * x)) ^ (-(V - g)) := 
+      calc _ ≤ b ^ κ1 * (b ^ (p * x)) ^ (-(V - g)) :=
             mul_le_mul hκ1 (Real.rpow_le_rpow_of_nonpos (by positivity) hH1
               (by linarith : -(V - (g : ℝ)) ≤ 0)) (by positivity) (by positivity)
         _ = b ^ (κ1 + p * x * (-(V - g))) := by rw [← Real.rpow_mul hb0.le, ← Real.rpow_add hb0]

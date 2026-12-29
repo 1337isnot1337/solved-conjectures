@@ -627,6 +627,8 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 | Żak’s graph packing conjecture for large orders | Complete | [Scope](../results/zak-graph-packing/FORMALIZATION.md) |
 | Cameron’s extremal problem related to biplanes | Complete | [Scope](../results/cameron-biplane-extremal/FORMALIZATION.md) |
 | Bukh–Nivasch on the depth of flats in the stretched grid | Complete | [Scope](../results/stretched-grid-flats/FORMALIZATION.md) |
+| The Gnuschke–Pommerenke question on the lower radial growth of Hadamard gap series | Complete | [Scope](../results/hadamard-gap-lower-growth/FORMALIZATION.md) |
+| Fremlin’s question on liftings that respect coordinates | Complete | [Scope](../results/liftings-respect-coordinates/FORMALIZATION.md) |
 | Bugeaud’s unequal approximation exponents on the middle-third Cantor set | Complete | [Scope](../results/cantor-mahler-koksma/FORMALIZATION.md) |
 
 The full verification receipts are collected in [Lean verification checkpoints, part 1](lean-checkpoints-1.md), [Lean verification checkpoints, part 2](lean-checkpoints-2.md).

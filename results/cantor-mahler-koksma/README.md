@@ -40,4 +40,4 @@ The upper bounds matter just as much. An unplanned sequence of better algebraic 
 
 The [source comparison](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cantor-mahler-koksma/SOURCES.md) discusses Baker, Bugeaud, Huang, Anand and Long. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cantor-mahler-koksma/REVIEW.md) gives the versions read, checks and limits. The results answer the fixed-set existence question and leave the unrestricted two-sequence problem open. See [issue 3312](https://github.com/1337isnot1337/solved-conjectures/issues/3312).
 
-**Lean status:** full. Both theorems and their examples are [formalized in Lean](FORMALIZATION.md) without assumptions.
+**Lean status:** full. The [Lean formalization](FORMALIZATION.md) proves both theorems and their examples. The finite-degree construction gives positive Hausdorff dimension. The example covering every degree has full packing dimension in the Cantor set and Hausdorff dimension zero.

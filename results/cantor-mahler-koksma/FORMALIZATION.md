@@ -1,5 +1,7 @@
 # Lean formalization of the prescribed Mahler and Koksma exponents
 
+[Farzan Ahmed Hossain](https://github.com/1337isnot1337/solved-conjectures/pull/3854) contributed the Lean formalization with Claude Opus 5.6. The written proofs are by OpenAI Codex and Cinna Davis.
+
 The [Lean source](../../lean/Conjectures/CantorMahlerKoksma.lean) proves the theorem and example of the [finite-degree text](PROOF.md) and the theorem and example of the [all-degree text](ALLDEGREES.md). No hypothesis stands in for a published result. All names below are in the namespace `CantorMahlerKoksma`.
 
 ## Definitions
@@ -14,7 +16,7 @@ The [definitions module](../../lean/Conjectures/CantorMahlerKoksma/Defs.lean) co
 
 ## Finitely many degrees
 
-`prescribed_exponents` is the theorem with the explicit condition (4). Let $`D\ge2`$, $`\Delta_1=0`$ and $`0\le\Delta_k\lt 2(k-1)/k`$ for $`2\le k\le D`$. With the parameters $`u_k,A_k,p_k,R_k`$ of the text (`uPar`, `aPar`, `pPar`, `rPar`), suppose that every $`V_i`$ with $`i\le D`$ exceeds
+`prescribed_exponents` is the theorem with the explicit condition (4). Let $`D\ge2`$, $`\Delta_1=0`$ and $`0\le\Delta_k\lt 2(k-1)/k`$ for $`2\le k\le D`$. With the parameters $`u_k,A_k,p_k,R_k`$ of the text (`uPar`, `aPar`, `pPar`, `rPar`), suppose that every $`V_i`$ with $`1\le i\le D`$ exceeds
 
 ```math
 \max\left\{2D,\ \max_{1\le k\le D}\left(k-1+\frac{D A_k}{p_k}\right)\right\}.
@@ -31,7 +33,7 @@ and every $`\xi\in E`$ has, for all $`1\le k\le D`$,
 ```math
 \begin{aligned}
 e_k^*(\xi)&=V_k, & e_k(\xi)&=V_k+\Delta_k,
-\\ w_k^*(\xi)&=\max_{i\le k}V_i, & w_k(\xi)&=\max_{i\le k}(V_i+\Delta_i).
+\\ w_k^*(\xi)&=\max_{1\le i\le k}V_i, & w_k(\xi)&=\max_{1\le i\le k}(V_i+\Delta_i).
 \end{aligned}
 ```
 

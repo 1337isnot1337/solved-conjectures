@@ -11914,6 +11914,25 @@ modules=(
   Conjectures.StretchedGridFlats.Step
   Conjectures.StretchedGridFlats.Transfer
   Conjectures.StretchedGridFlats
+  Conjectures.HadamardGapLowerGrowth.Density
+  Conjectures.HadamardGapLowerGrowth.Final
+  Conjectures.HadamardGapLowerGrowth.Finite
+  Conjectures.HadamardGapLowerGrowth.Levels
+  Conjectures.HadamardGapLowerGrowth.Limit
+  Conjectures.HadamardGapLowerGrowth.LogStep
+  Conjectures.HadamardGapLowerGrowth.Moments
+  Conjectures.HadamardGapLowerGrowth.Rescale
+  Conjectures.HadamardGapLowerGrowth.Variance
+  Conjectures.HadamardGapLowerGrowth
+  Conjectures.LiftingsRespectCoordinates.Basic
+  Conjectures.LiftingsRespectCoordinates.Coins
+  Conjectures.LiftingsRespectCoordinates.Compat
+  Conjectures.LiftingsRespectCoordinates.Coupling
+  Conjectures.LiftingsRespectCoordinates.Density
+  Conjectures.LiftingsRespectCoordinates.Example
+  Conjectures.LiftingsRespectCoordinates.Reduction
+  Conjectures.LiftingsRespectCoordinates.Remarks
+  Conjectures.LiftingsRespectCoordinates
   Conjectures.CantorMahlerKoksma.Compete
   Conjectures.CantorMahlerKoksma.Criterion
   Conjectures.CantorMahlerKoksma.Defs
