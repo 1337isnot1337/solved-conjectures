@@ -8,6 +8,14 @@ Prove2Me verified [eleven more goals](https://github.com/1337isnot1337/solved-co
 
 The [formalization guide](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/formalization.md) now counts both sides of the delay-period classification, fixed-index oscillation for the Xi coefficients and the lower general position product gap. It also records partial proofs for convex subsets, ordinal graphs and disjoint-type guessing. All six entries keep their earlier-work credits and remain unranked.
 
+## 29 December 2026 — Partial Lean proof on missing-digit measures in independent bases
+
+New Lean modules prove [several components of the argument on independent bases](results/chow-yu-independent-bases/FORMALIZATION.md), among them the product bound for the Fourier transform and the second moment of orbit sums. The three main results have no Lean proof.
+
+## 29 December 2026 — Lean proof on Cameron’s extremal problem related to biplanes
+
+New Lean modules prove that [the least number of blocks is asymptotic to the number of points](results/cameron-biplane-extremal/FORMALIZATION.md) for every fixed $`\lambda\ge2`$. For $`\lambda=2`$ this is Problem BCC17.4 of Gutin and Cameron.
+
 ## 29 December 2026 — Partial Lean proof on non-bent components of quadratic APN maps
 
 New Lean modules prove [the preliminary part of the argument on non-bent components](results/quadratic-apn-mask-bound/FORMALIZATION.md): the Walsh square formula, the partition by radicals, the degree bound for the set of masks and the count of at least $`2^m-1`$ non-bent components. The main theorem, with the extra factor $`m`$, has no Lean proof.
