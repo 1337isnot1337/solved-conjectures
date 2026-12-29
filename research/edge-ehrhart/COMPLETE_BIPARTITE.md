@@ -1,5 +1,7 @@
 # Linear and quadratic Ehrhart positivity for all complete bipartite symmetric edge polytopes
 
+**Source update, 29 December 2026.** [Jaime Nistal, Theorem 1](https://aixiv.online/pdf/2612.04104v2#page=1) reports a graph on 211 vertices with negative linear Ehrhart coefficient for its symmetric edge polytope. His [12 December paper](https://aixiv.online/abs/2612.04104) addresses Ferroni–Higashitani, Conjecture 4.9(ii). The positivity calculation below is specific to complete bipartite graphs.
+
 This is a family-level partial result for [Ferroni–Higashitani, Conjecture 4.9(ii)](https://arxiv.org/html/2307.10852). It proves that the **linear coefficient and, when the dimension is at least two, the quadratic coefficient** of the Ehrhart polynomial are positive for the symmetric edge polytope of every complete bipartite graph. In particular it does not settle all coefficients, and does not settle the separate canonical-line conjecture of Higashitani–Kummer–Michałek.
 
 Let $`G=K_{a+1,b+1}`$, $`a,b\ge0`$, and $`d=a+b+1`$. The known $`h^*`$-formula of [*Arithmetic aspects of symmetric edge polytopes*, Theorem 4.1](https://arxiv.org/abs/1807.07678) (also [Kölbl, Proposition 1.5](https://arxiv.org/pdf/2404.02136#page=5)) is

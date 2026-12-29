@@ -1,5 +1,7 @@
 # The linear Ehrhart coefficient for symmetric edge polytopes of multi-theta graphs
 
+**Source update, 29 December 2026.** [Jaime Nistal, Theorem 1](https://aixiv.online/pdf/2612.04104v2#page=1) reports a graph on 211 vertices with negative linear Ehrhart coefficient for its symmetric edge polytope. His [12 December paper](https://aixiv.online/abs/2612.04104) addresses Ferroni–Higashitani, Conjecture 4.9(ii). The positive result below concerns multi-theta graphs and the stated vertex wedges.
+
 For integers $`k_1,\ldots,k_m\ge1`$, let $`G`$ be the graph made from $`m`$ internally vertex-disjoint $`s`$-$`t`$ paths of those lengths. If the graph is required simple, at most one $`k_j`$ is allowed to equal 1. Let $`P_G`$ be its symmetric edge polytope of dimension $`d=\sum_j k_j-m+1`$, and put
 ```math
  F_G(x)=(1-x)^d h^*_{P_G}(-x/(1-x)).

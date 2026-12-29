@@ -1,5 +1,7 @@
 # A bounded-polynomial criterion for the linear Ehrhart coefficient of symmetric edge polytopes
 
+**Source update, 29 December 2026.** [Jaime Nistal, Theorem 1](https://aixiv.online/pdf/2612.04104v2#page=1) reports a graph on 211 vertices with negative linear Ehrhart coefficient for its symmetric edge polytope. His [12 December paper](https://aixiv.online/abs/2612.04104) addresses Ferroni–Higashitani, Conjecture 4.9(ii). The sufficient condition below applies only when its bound holds.
+
 This is partial progress on the symmetric-edge half of [Ferroni–Higashitani, *Examples and counterexamples in Ehrhart theory*, Conjecture 4.9](https://arxiv.org/html/2307.10852). They ask for positivity of **all** Ehrhart coefficients of both ordinary and symmetric edge polytopes. The criterion here concerns only the linear Ehrhart coefficient in the symmetric case. It is distinct from the disproof of $`h^*`$-$`\gamma`$-positivity by [Ferroni, arXiv:2607.02424](https://arxiv.org/abs/2607.02424).
 
 For a connected graph $`G`$ with at least one edge, let $`P_G`$ be its symmetric edge polytope, $`d=\dim P_G`$, and $`H_G(z)=h_{P_G}^*(z)`$. Define a polynomial
