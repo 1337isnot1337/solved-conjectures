@@ -177,3 +177,4 @@ These results have a Lean proof of part of the stated claim, or a proof that ass
 | Anil Kumar–Prajapati on noncommuting sets in unitriangular groups | Partial | [Scope](../results/unitriangular-cliques/FORMALIZATION.md) |
 | Non-bent components of quadratic APN maps | Partial | [Scope](../results/quadratic-apn-mask-bound/FORMALIZATION.md) |
 | Chow and Yu on missing-digit measures in independent bases | Partial | [Scope](../results/chow-yu-independent-bases/FORMALIZATION.md) |
+| Bugeaud’s self-normality question for Cantor parameters | Partial | [Scope](../results/bugeaud-cantor-self-normal/FORMALIZATION.md) |
