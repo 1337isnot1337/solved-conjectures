@@ -8,6 +8,10 @@ New Lean modules prove that [every elementary group is a quotient of a closed su
 
 New Lean modules prove the [complete answer to Question 8.2 of Frederickson and Yepremyan](results/frederickson-yepremyan-odd-affine/FORMALIZATION.md): for a finite field with at least three elements the answer is yes exactly when its order is odd.
 
+## 30 December 2026 — Lean proof on intersecting families with bounded chains
+
+New Lean modules prove the [exact large-order maximum of a $`t`$-intersecting family without a chain of $`k+1`$ members when $`n+t`$ is odd](results/deep-intersecting-shadows/FORMALIZATION.md), for every fixed $`t`$ and $`k`$.
+
 ## 30 December 2026 — Lean proof on amenable groups that are not elementary
 
 New Lean modules prove that [for every prime $`p`$ there is a compactly generated amenable totally disconnected locally compact second countable group that is not elementary and has a compact open pro-$`p`$ subgroup](results/amenable-non-elementary-group/FORMALIZATION.md). This answers Problem 9.6 of Caprace and Monod and Problem 19.107 of the Kourovka Notebook.

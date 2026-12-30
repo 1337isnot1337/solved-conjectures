@@ -12561,6 +12561,30 @@ modules=(
   Conjectures.SimpleElementaryGroupsRank.Wreath
   Conjectures.SimpleElementaryGroupsRank.WreathTopology
   Conjectures.SimpleElementaryGroupsRank
+  Conjectures.DeepIntersectingShadows.Asym
+  Conjectures.DeepIntersectingShadows.Band
+  Conjectures.DeepIntersectingShadows.Binom
+  Conjectures.DeepIntersectingShadows.Bridge
+  Conjectures.DeepIntersectingShadows.Chains
+  Conjectures.DeepIntersectingShadows.Close
+  Conjectures.DeepIntersectingShadows.Compress
+  Conjectures.DeepIntersectingShadows.Cross
+  Conjectures.DeepIntersectingShadows.Descent
+  Conjectures.DeepIntersectingShadows.Exact
+  Conjectures.DeepIntersectingShadows.FullDown
+  Conjectures.DeepIntersectingShadows.FullStar
+  Conjectures.DeepIntersectingShadows.Large
+  Conjectures.DeepIntersectingShadows.LiWu
+  Conjectures.DeepIntersectingShadows.Part
+  Conjectures.DeepIntersectingShadows.Reverse
+  Conjectures.DeepIntersectingShadows.Shift
+  Conjectures.DeepIntersectingShadows.Stage
+  Conjectures.DeepIntersectingShadows.Star
+  Conjectures.DeepIntersectingShadows.Step
+  Conjectures.DeepIntersectingShadows.Transfer
+  Conjectures.DeepIntersectingShadows.TwoStep
+  Conjectures.DeepIntersectingShadows.Upper
+  Conjectures.DeepIntersectingShadows
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
