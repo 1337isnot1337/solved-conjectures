@@ -1,5 +1,9 @@
 # History
 
+## 30 December 2026 — Lean proof on symmetric projections
+
+New Lean modules prove that [a convex body is a ball if all its projections of a fixed dimension at least three have a complete symmetry](results/symmetric-projections/FORMALIZATION.md).
+
 ## 30 December 2026 — Lean proof on Taylor series and the choice of the centre
 
 New Lean modules prove that [both parts of Problem 5.21 of Hayman and Lingham have the answer no](results/taylor-series-centre/FORMALIZATION.md).
