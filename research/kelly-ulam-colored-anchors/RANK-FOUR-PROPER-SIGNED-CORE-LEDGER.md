@@ -42,7 +42,7 @@ Each representative is a zero-based increasing list of retained row indices, e.g
 | 6h | F4:024567 | 1 | 4 | 2 | [nonzero-diagonal pencil excluded](RANK-FOUR-SIX-TYPE-F4-6H-PENCIL-RESIDUE-DICHOTOMY.md); [decoupled support reduction](RANK-FOUR-SIX-TYPE-F4-6H-DECOUPLED-SUPPORT.md); [scalar and ten-site excluded, two canonical nonscalar cores](RANK-FOUR-SIX-TYPE-F4-6H-MIXED-CARD-PROFILE-REDUCTION.md); [entire 6h reconstructed by exterior automorphism extension](RANK-FOUR-SIX-TYPE-F4-6H-EXTERIOR-AUTOMORPHISM-CLOSURE.md) |
 | 6i | F5:023567 | 2 | 4 | 1 | [reconstructed](RANK-FOUR-SIX-TYPE-F5-ARMS.md) |
 | 6j | F5:234567 | 1 | 4 | 1 | [reconstructed](RANK-FOUR-SIX-TYPE-F5-CLOSURE.md) |
-| 6k | F6:123567 | 6 | 4 | 2 | open |
+| 6k | F6:123567 | 6 | 4 | 2 | [scalar and three-root branches closed](RANK-FOUR-SIX-TYPE-F6-6K-PRISM-PENCIL.md); [entire 6k excluded](RANK-FOUR-SIX-TYPE-F6-6K-FOUR-SIMPLE-CLOSURE.md) |
 | 7a | F4:0123456 | 8 | 4 | 1 | [excluded](RANK-FOUR-F4-MISSING-FK-EXCLUSION.md) |
 | 7b | F4:0123467 | 20 | 3 | 2 | [reconstructed](RANK-FOUR-F4-MISSING-MIXED-RECONSTRUCTION.md) |
 | 7c | F4:0124567 | 2 | 3 | 2 | [reconstructed](RANK-FOUR-F4-MISSING-H-RECONSTRUCTION.md) |
@@ -90,4 +90,4 @@ The code verifies the finite organization of **structural types** only. The resu
 
 ## 4. Attribution and limits
 
-The underlying signed star-complement classification is credited to [Zoran Stanić, Characterization of signed graphs with rank at most four using star complements, accepted July 31 2026](https://doi.org/10.26493/1855-3974.3666.43a). The [ProofAtlas Graph Reconstruction Conjecture record](https://www.proofatlas.ai/collaboration/graph-reconstruction-conjecture/) credits earlier low-corank spectral/finite-core routes and keeps the full problem open. Its retained proof is inaccessible. No claim of novelty for the classification, no complete prior-art priority guarantee, and no independent audit or formal verification of our ordinary-deck proofs yet. The ledger, six closed seven-type branches, and the ten closed six-type branches and four closed five-type branches remain on research.
+The underlying signed star-complement classification is credited to [Zoran Stanić, Characterization of signed graphs with rank at most four using star complements, accepted July 31 2026](https://doi.org/10.26493/1855-3974.3666.43a). The [ProofAtlas Graph Reconstruction Conjecture record](https://www.proofatlas.ai/collaboration/graph-reconstruction-conjecture/) credits earlier low-corank spectral/finite-core routes and keeps the full problem open. Its retained proof is inaccessible. No claim of novelty for the classification, no complete prior-art priority guarantee, and no independent audit or formal verification of our ordinary-deck proofs yet. The ledger, six closed seven-type branches, and the eleven closed six-type branches and four closed five-type branches remain on research.
