@@ -14,13 +14,13 @@ A compact operator is called a Volterra operator if its spectrum is $`\{0\}`$. L
 
 ## The idea
 
-Take a function $`F(z,u)`$ with $`F(z,0)=1`$ that is entire in $`u`$. A compact weighted shift plus an operator of rank one has the spectrum $`\{0\}\cup\{1/u:F(z,u)=0\}`$. So it is enough to find $`F`$ such that $`F(z,\cdot)`$ has no zeros exactly for $`z\in P`$. This is done step by step. At each step the zeros over a larger compact part of $`P`$ are pushed further out, while the function changes little on a large compact set.
+Let $`D`$ be the parameter domain and let $`F`$ be holomorphic on $`D\times\mathbb C`$ with $`F(z,0)=1`$. We construct a fixed compact weighted shift and a holomorphic perturbation of rank at most one whose sum has spectrum $`\{0\}\cup\{1/u:F(z,u)=0\}`$. So it is enough to find $`F`$ such that $`F(z,\cdot)`$ has no zeros exactly for $`z\in P`$. This is done step by step. At each step the zeros over a larger compact part of $`P`$ are pushed further out, while the function changes little on a large compact set.
 
 For the disc, Eremenko’s theorem already provides such functions, and with them the operator construction answers White’s question. His paper does not mention operators.
 
 ## Proofs and checks
 
-- [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/volterra-values/PROOF.md). Section 6 has a short elementary construction for one sequence.
+- [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/volterra-values/PROOF.md). Section 6 has a short elementary construction for one sequence. See the [correction to Remark 4](FORMALIZATION.md) for the case when every nearby fibre is zero-free.
 - [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/volterra-values/REVIEW.md).
 
-**Lean status:** partial. The [Lean formalization](FORMALIZATION.md) proves the answers and the full characterization for one parameter without assumptions. For several parameters one implication is proved from three theorems in Hörmander’s book, which are explicit hypotheses. No computation is used. Problems C, D and E of Baribeau and Ransford are not settled here. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3276).
+**Lean status:** partial. The [Lean formalization](FORMALIZATION.md) proves the answers and the full characterization for one parameter without using the three results from Hörmander’s book. For several parameters Lean proves (a) implies (b) on open sets and (b) implies (c) when `P` differs from `D`. On pseudoconvex open sets, the step from (c) to (a) and the first part of Corollary 3 use three explicit hypotheses from Hörmander’s book, `HullTheorem`, `OkaWeil` and `CousinOne`. No computation is used. Problems C, D and E of Baribeau and Ransford are not settled here. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3276).

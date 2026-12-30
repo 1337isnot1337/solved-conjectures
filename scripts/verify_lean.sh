@@ -12328,6 +12328,36 @@ modules=(
   Conjectures.NormalityBeyondPisot.Twist
   Conjectures.NormalityBeyondPisot.TwistedScenery
   Conjectures.NormalityBeyondPisot
+  Conjectures.ContinuedFractionPatternsMultiples.Avoid
+  Conjectures.ContinuedFractionPatternsMultiples.Basic
+  Conjectures.ContinuedFractionPatternsMultiples.CFTail
+  Conjectures.ContinuedFractionPatternsMultiples.Circle
+  Conjectures.ContinuedFractionPatternsMultiples.Convergent
+  Conjectures.ContinuedFractionPatternsMultiples.Horizontal
+  Conjectures.ContinuedFractionPatternsMultiples.Magnify
+  Conjectures.ContinuedFractionPatternsMultiples.Main
+  Conjectures.ContinuedFractionPatternsMultiples.Pairs
+  Conjectures.ContinuedFractionPatternsMultiples.Rigid
+  Conjectures.ContinuedFractionPatternsMultiples.RigidCore
+  Conjectures.ContinuedFractionPatternsMultiples.RigidRows
+  Conjectures.ContinuedFractionPatternsMultiples.System
+  Conjectures.ContinuedFractionPatternsMultiples.UHorizontal
+  Conjectures.ContinuedFractionPatternsMultiples.UPairs
+  Conjectures.ContinuedFractionPatternsMultiples.Uniform
+  Conjectures.ContinuedFractionPatternsMultiples
+  Conjectures.BugeaudLacunaryIrrationality.Approx
+  Conjectures.BugeaudLacunaryIrrationality.Basic
+  Conjectures.BugeaudLacunaryIrrationality.Formula
+  Conjectures.BugeaudLacunaryIrrationality.Gap
+  Conjectures.BugeaudLacunaryIrrationality.Groups
+  Conjectures.BugeaudLacunaryIrrationality.Hankel
+  Conjectures.BugeaudLacunaryIrrationality.Lemmas
+  Conjectures.BugeaudLacunaryIrrationality.Reflection
+  Conjectures.BugeaudLacunaryIrrationality.Score
+  Conjectures.BugeaudLacunaryIrrationality.Shift
+  Conjectures.BugeaudLacunaryIrrationality.TheoremDIrrational
+  Conjectures.BugeaudLacunaryIrrationality.VaryingH
+  Conjectures.BugeaudLacunaryIrrationality
   Conjectures.VolterraValues.Defs
   Conjectures.VolterraValues.Elementary
   Conjectures.VolterraValues.Entire

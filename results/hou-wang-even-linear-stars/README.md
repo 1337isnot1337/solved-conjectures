@@ -19,4 +19,4 @@ The proof counts extensions of pairs through vertex links. It then uses the [thr
 
 **Verification.** Independently reviewed written proof within the project. The small cases are supplementary.
 
-**Lean status:** full. The maximum and all extremal families in both star problems and in the tree problem are [formalized in Lean](FORMALIZATION.md). The Lean proofs include the bounds attributed to Chung–Frankl and Füredi–Jiang.
+**Lean status:** full. The maximum and all extremal families in both star problems and in the tree problem are [formalized in Lean](FORMALIZATION.md). The Lean proofs count triples directly on the support of the pair graph and use a separate stability argument for expanded trees.
