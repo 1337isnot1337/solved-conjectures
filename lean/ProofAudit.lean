@@ -21096,7 +21096,20 @@ run_cmd do
     `TaylorSeriesCentre.kernel_compare,
     `TaylorSeriesCentre.kernel_norm_le,
     `TaylorSeriesCentre.hasSum_model,
-    `TaylorSeriesCentre.pois_eq_inv]
+    `TaylorSeriesCentre.pois_eq_inv,
+    `ZanelloGorensteinInterval.exists_gap,
+    `ZanelloGorensteinInterval.not_gorensteinIntervalProperty,
+    `ZanelloGorensteinInterval.gorenstein_interval_conjecture_false,
+    `ZanelloGorensteinInterval.gorenstein_interval_conjecture_vector_false,
+    `ZanelloGorensteinInterval.counterexample_fifteen,
+    `ZanelloGorensteinInterval.counterexample_fourteen,
+    `ZanelloGorensteinInterval.transfer_theorem,
+    `ZanelloGorensteinInterval.transfer_theorem_overlap,
+    `ZanelloGorensteinInterval.coefficient_ring,
+    `ZanelloGorensteinInterval.initial_drop_lemma,
+    `ZanelloGorensteinInterval.contraction_observation,
+    `ZanelloGorensteinInterval.isGorensteinHilbert_iff,
+    `ZanelloGorensteinInterval.IsGorensteinHilbert.basic]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

@@ -1,5 +1,9 @@
 # History
 
+## 30 December 2026 — Lean proof on Gorenstein interval
+
+New Lean modules prove that [Zanello's Gorenstein Interval Conjecture is false](results/zanello-gorenstein-interval/FORMALIZATION.md) in every socle degree from 14 on.
+
 ## 30 December 2026 — Lean proof on Taylor series and the choice of the centre
 
 New Lean modules prove that [both parts of Problem 5.21 of Hayman and Lingham have the answer no](results/taylor-series-centre/FORMALIZATION.md).
