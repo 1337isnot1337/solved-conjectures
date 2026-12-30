@@ -2308,7 +2308,9 @@ Run `python3 -I -O -B results/simplex-sphere-cover/verify.py` to check the stati
 
 ## Minimal bases of orders four and five
 
-Run `python3 -I -B results/erdos-nathanson-simultaneous-orders/check.py`. It checks the order-four congruences at moduli 7 through 32 and a finite set of symbolic comparisons involving whole groups, including singletons. See the [proof](../results/erdos-nathanson-simultaneous-orders/construction.md) for arbitrary parameters and the [source and review record](../results/erdos-nathanson-simultaneous-orders/REVIEW.md) for the use of Pilatte’s theorem and the limits of the checks. The proof has no computer-assisted step. It has had self-review only and has no Lean formalization.
+Run `python3 -I -B results/erdos-nathanson-simultaneous-orders/check.py`. It checks the order-four congruences at moduli 7 through 32 and a finite set of symbolic comparisons involving whole groups, including singletons. See the [proof](../results/erdos-nathanson-simultaneous-orders/construction.md) for arbitrary parameters and the [source and review record](../results/erdos-nathanson-simultaneous-orders/REVIEW.md) for the use of Pilatte’s theorem and the limits of the checks. The proof has no computer-assisted step. The written proof has had self-review only.
+
+The Lean module [`ErdosNathansonSimultaneousOrders.lean`](../lean/Conjectures/ErdosNathansonSimultaneousOrders.lean) proves the theorem for every h ≥ 5 with no assumption. The case h = 4 assumes Lemma 5.2 of Pilatte as an explicit hypothesis. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-nathanson-simultaneous-orders/FORMALIZATION.md).
 
 ## Ruzsa’s exponent gap for higher sumsets
 

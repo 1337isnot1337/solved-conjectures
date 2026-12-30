@@ -21226,7 +21226,15 @@ run_cmd do
     `GtzExpansionMatching.clique_removal,
     `GtzExpansionMatching.stability,
     `GtzExpansionMatching.fisher_ryan,
-    `GtzExpansionMatching.maclaurin]
+    `GtzExpansionMatching.maclaurin,
+    `ErdosNathansonSimultaneousOrders.exists_basis_of_five_le,
+    `ErdosNathansonSimultaneousOrders.exists_deletion_order_of_five_le,
+    `ErdosNathansonSimultaneousOrders.exists_basis_of_pilatte,
+    `ErdosNathansonSimultaneousOrders.exists_basis_four_of_pilatte,
+    `ErdosNathansonSimultaneousOrders.exists_deletion_order_four_of_pilatte,
+    `ErdosNathansonSimultaneousOrders.thinning,
+    `ErdosNathansonSimultaneousOrders.reservoir_lemma,
+    `ErdosNathansonSimultaneousOrders.stage]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
