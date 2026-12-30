@@ -1,5 +1,9 @@
 # History
 
+## 30 December 2026 — Lean proof on expansions with bounded matching number
+
+New Lean modules prove [Conjecture 4.4 of Gerbner, Tompkins and Zhou](results/gtz-expansion-matching/FORMALIZATION.md) for every uniformity at least 3.
+
 ## 30 December 2026 — Lean proof on pure O-sequences (partial)
 
 New Lean modules prove that [the smallest codimension of a nonunimodal pure O-sequence of socle degree four is 13](results/pure-o-unimodality/FORMALIZATION.md), with the entries of Problem 3 for r at most 2 and r at least 6.
