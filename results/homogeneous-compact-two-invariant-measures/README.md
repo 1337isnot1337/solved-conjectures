@@ -33,4 +33,4 @@ The space $`X`$ is not metrizable. For metrizable spaces the question for the gr
 
 The proof uses no computation.
 
-**Lean status:** full. The [Lean formalization](FORMALIZATION.md) proves both theorems and the answers to Problem 442Z and Problem FK without assumptions. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3432).
+**Lean status:** full. The [Lean formalization](FORMALIZATION.md) proves both theorems and Remark 1. The example for Problem 442Z is nonmetrizable. The Cantor set suffices for Problem FK. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3432).

@@ -159,7 +159,9 @@ The Lean module [`LiftingsRespectCoordinates.lean`](../lean/Conjectures/Liftings
 
 ## Fremlin’s question on invariant measures of homogeneous compact spaces
 
-The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/homogeneous-compact-two-invariant-measures/PROOF.md) is written and uses no computation, so there is no checker. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/homogeneous-compact-two-invariant-measures/REVIEW.md) gives the reviewed version, the points checked, the theorems used without checking and the search for earlier work.
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/homogeneous-compact-two-invariant-measures/PROOF.md) uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/homogeneous-compact-two-invariant-measures/REVIEW.md) gives the reviewed version, the points checked, the theorems used without checking and the search for earlier work.
+
+The Lean module [`HomogeneousCompactTwoInvariantMeasures.lean`](../lean/Conjectures/HomogeneousCompactTwoInvariantMeasures.lean) proves both theorems and Remark 1. The answer to Problem 442Z is **no**. On the constructed compact space, the Radon probability measures invariant under every homeomorphism form a segment with two distinct endpoints. The answer to Problem FK is **yes**, even on the Cantor set. A transitive subgroup of its homeomorphism group preserves two distinct atomless probability measures. The package runs these proofs through `scripts/verify_lean.sh`. See the [formalization scope](../results/homogeneous-compact-two-invariant-measures/FORMALIZATION.md).
 
 ## Fremlin’s question on permutation-invariant lower densities
 
@@ -6174,10 +6176,6 @@ Farzan Ahmed Hossain and Claude Opus 5.6 contributed [#3863](https://github.com/
 The Lean module [`ErdosContinuumLemniscateArea.lean`](../lean/Conjectures/ErdosContinuumLemniscateArea.lean) proves the lower bound for every connected set, the upper bound with the constant $`16\pi`$ for a segment, the weak fourth-power bound for derivatives of inverse conformal maps with the sharpness of its exponent, and the estimates for zeros in a disk or on a circle. For $`0\lt c\lt 1`$, the infimum over all positive degrees satisfies $`C_1c^2\le a(c)\le s(c)\le16\pi c^2`$. Here $`a(c)`$ allows any continuum of capacity $`1-c`$, and $`s(c)`$ restricts the zeros to a segment of that capacity. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-continuum-lemniscate-area/FORMALIZATION.md).
 
 The [Lean check](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52618138636/job/162825841176) for [#3878](https://github.com/1337isnot1337/solved-conjectures/pull/3878) covered 35 modules and 11 declarations in `ProofAudit.lean`.
-
-## Fremlin’s question on invariant measures of homogeneous compact spaces
-
-The Lean module [`HomogeneousCompactTwoInvariantMeasures.lean`](../lean/Conjectures/HomogeneousCompactTwoInvariantMeasures.lean) proves both theorems of the note, the negative answers to Problem 442Z and Problem FK, and Remark 1. The space is constructed by transfinite recursion in ZFC and its invariant Radon probability measures are identified as a segment. Brouwer’s characterization of the Cantor set is proved. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/homogeneous-compact-two-invariant-measures/FORMALIZATION.md).
 
 ## The separable derangement limit
 

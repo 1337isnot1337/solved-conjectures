@@ -1,5 +1,7 @@
 # Lean formalization of the two invariant measures on a homogeneous compact space
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3893) with Claude Opus 5.6. Claude and Cinna Davis wrote the proof.
+
 The Lean development proves Theorem 1 and Theorem 2 of the [written proof](PROOF.md), the answers to Problem 442Z and Problem FK, and Remark 1. It assumes no cited theorem as a hypothesis. All names below are in the namespace `HomogeneousCompactTwoInvariantMeasures`.
 
 ## Main theorems
