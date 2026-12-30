@@ -118,7 +118,7 @@ theorem exists_weights {W : Type v} [Fintype W] {Q : SimpleGraph W} (ht : Q.Cliq
     (∀ c ∈ S, ((H c).induce B).Colorable 2) ∧ chif Q / l ^ #S ≤ chif (Q.induce B)
   have hP0 : P S₀ := by
     refine ⟨subset_rfl, Set.univ, fun c hc => ?_, ?_⟩
-    · refine ((h₀ c hc).comap Subtype.val).colorable 
+    · refine ((h₀ c hc).comap Subtype.val).colorable
         (triangleFree_of_hom (H := Q) ⟨Subtype.val, fun {x y} h => (hH _ _).2 ⟨c, h⟩⟩ ht)
     · refine (div_le_self hQ.le (one_le_pow₀ hl)).trans ?_
       exact chif_le_of_hom ⟨fun x => ⟨x, trivial⟩, fun h => h⟩

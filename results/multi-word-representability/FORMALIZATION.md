@@ -1,5 +1,7 @@
 # Lean formalization of the results on multi-word-representability
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3912) with Claude Opus 5.6. Claude and Cinna Davis wrote the proof.
+
 The module [MultiWordRepresentability.lean](../../lean/Conjectures/MultiWordRepresentability.lean) and its submodules prove Theorem 1, Theorem 2 and every part of Corollary 3 of the [written proof](PROOF.md). No published theorem is assumed. The axioms are `propext`, `Classical.choice` and `Quot.sound`. All names below are in the namespace `MultiWordRepresentability`.
 
 ## Definitions

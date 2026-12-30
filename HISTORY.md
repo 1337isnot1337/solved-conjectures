@@ -2,7 +2,7 @@
 
 ## 30 December 2026 — Lean proof on multi-word-representability
 
-New Lean modules prove [the answers to the four questions of Kenkireth, Sajith and Sasidharan](results/multi-word-representability/FORMALIZATION.md) on covering graphs by word-representable graphs.
+The [Lean proof](results/multi-word-representability/FORMALIZATION.md) answers the three existence questions in Question 1 of Kenkireth, Sajith and Sasidharan, along with Questions 2–4. It leaves the general value for lexicographic products open.
 
 ## 30 December 2026 — Lean proof on uniformly recurrent subgroups
 
