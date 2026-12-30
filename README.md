@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 621 ranked results:** ✅ 443 verified · 🟡🟢 102 partial · ⬜ 76 none
+**Lean proofs of the 621 ranked results:** ✅ 444 verified · 🟡🟢 102 partial · ⬜ 75 none
 ## Results
 
 The table counts results. A single entry can address several questions or strengthen an earlier answer. The symbols describe Lean coverage of the listed result. See [proof credits](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/prior-art-audit-20261214/lean-credit.md), [third catalogue review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/third-catalogue-review-20261228.md) and [priority corrections](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/priority-20261228.md).
@@ -293,7 +293,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **297.** [Frankl–Katona on sharp size thresholds for intersecting shadows](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/intersecting-shadow-threshold/README.md) | ✅ | **583.** [Meylender–Thalmaier’s truncated-square conjecture](results/meylender-thalmaier-truncated-square/) | 🟡 |
 | **298.** [Huang–Rao on the largest degrees in intersecting families](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/intersecting-family-degree/README.md) | ✅ | **584.** [Braun–Bruegge’s bicyclic facet conjectures](results/braun-bruegge-bicyclic-facets/) | ✅ |
 | **299.** [Chen–Liu–Qi–Yang on full stars with bounded matching number](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/full-star-matching/README.md) | 🟡 | **585.** [Cyrusian–Kaplan’s ordinarization quasipolynomial question](results/cyrusian-kaplan-ordinarization/) | ✅ |
-| **300.** [Haslegrave–Michaeli–Nixon on the rigidity of complements](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bounded-degree-complement-rigidity/README.md) | ⬜ | **586.** [Tom–Vailaya’s weighted trace conjecture](results/tom-vailaya-weighted-trace/) | 🟡 |
+| **300.** [Haslegrave–Michaeli–Nixon on the rigidity of complements](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bounded-degree-complement-rigidity/README.md) | ✅ | **586.** [Tom–Vailaya’s weighted trace conjecture](results/tom-vailaya-weighted-trace/) | 🟡 |
 | **301.** [Krivelevich–Lew–Michaeli on codegree and rigidity](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/codegree-rigidity/README.md) | ✅ | **587.** [Kotesovec’s line-size asymptotic (OEIS A401948)](results/erdos-607-line-sizes/) | ✅ |
 | **302.** [Balachandran and coauthors on intersecting families with distinct set sizes](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/distinct-size-fractional-families/README.md) | ✅ | **588.** [Pantone–Bóna’s asymptotic conjecture](results/pantone-bona-asymptotic/) | ✅ |
 | **303.** [Pikhurko–Yang–Zhu’s augmented pentagon problem](results/turan-augmented-pentagon/) | ✅ | **589.** [Pantone–Bóna’s second-largest-terminal asymptotic conjecture](results/pantone-bona-second-largest-terminal/) | ✅ |

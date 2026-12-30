@@ -21009,7 +21009,26 @@ run_cmd do
     `NonElementaryGroupWithoutUrs.PadicGroup.isPerfect_SL,
     `NonElementaryGroupWithoutUrs.PadicGroup.noFin_SL,
     `NonElementaryGroupWithoutUrs.PropF.smul_eq,
-    `NonElementaryGroupWithoutUrs.metrizableSpace_sub]
+    `NonElementaryGroupWithoutUrs.metrizableSpace_sub,
+    `BoundedDegreeComplementRigidity.complement_rigid,
+    `BoundedDegreeComplementRigidity.rig_compl_ge,
+    `BoundedDegreeComplementRigidity.rig_compl_asymptotic,
+    `BoundedDegreeComplementRigidity.isRigid_of_minDegree,
+    `BoundedDegreeComplementRigidity.remaining_case,
+    `BoundedDegreeComplementRigidity.smallest_remaining_case,
+    `BoundedDegreeComplementRigidity.dimVar_smallest_case,
+    `BoundedDegreeComplementRigidity.maxwellSharp_of_regular,
+    `BoundedDegreeComplementRigidity.maxwellSharp_of_regular_dense,
+    `BoundedDegreeComplementRigidity.rig_compl_regular,
+    `BoundedDegreeComplementRigidity.maxwellSharp_of_card_edges,
+    `BoundedDegreeComplementRigidity.rig_le_maxwell,
+    `BoundedDegreeComplementRigidity.isRigid_compl_iff,
+    `BoundedDegreeComplementRigidity.dimVar_isotropic_le,
+    `BoundedDegreeComplementRigidity.isRigid_compl_of_dim,
+    `BoundedDegreeComplementRigidity.dimVar_Xset_le_mul,
+    `BoundedDegreeComplementRigidity.dimVar_Xset_le,
+    `BoundedDegreeComplementRigidity.dimVar_blockSet,
+    `BoundedDegreeComplementRigidity.exists_balance]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

@@ -629,6 +629,8 @@ python3 -I -B results/bounded-degree-complement-rigidity/check_rigidity.py
 
 It compares the dimension counts for all parameters with $`k\le24`$ and proves independence for 300 sample graphs. It does not prove the theorem.
 
+The [Lean proof](../lean/Conjectures/BoundedDegreeComplementRigidity.lean) proves Theorem 1 and its corollaries. For Conjecture 1.7, a single error bound works for every graph with the prescribed degree bound. The [formalization notes](../results/bounded-degree-complement-rigidity/FORMALIZATION.md) give the cases covered for minimum degree and regular graphs and explain the definition of generic rigidity. The package check `scripts/verify_lean.sh` includes these modules.
+
 ## Kim–Lew on Leray numbers of complexes with tolerance one
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tolerance-one-leray/PROOF.md) and the [proof for collapsibility](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tolerance-one-leray/COLLAPSE.md) are written. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tolerance-one-leray/REVIEW.md) records who read them. The following checks use only the Python standard library.
