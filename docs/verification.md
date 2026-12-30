@@ -223,6 +223,8 @@ The [Lean proof](../lean/Conjectures/FaithfulUniversalGraphs.lean) establishes b
 
 The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/periodic-decomposition-abelian-groups/PROOF.md) uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/periodic-decomposition-abelian-groups/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
 
+The [Lean proof](../lean/Conjectures/PeriodicDecompositionAbelianGroups.lean) classifies the locally compact abelian groups for which the difference equation guarantees a decomposition into bounded continuous periodic functions. It treats two periods and then any finite number. In the plane, even allowing unbounded continuous summands does not suffice. The [formalization notes](../results/periodic-decomposition-abelian-groups/FORMALIZATION.md) explain how the proof handles the structure of the group and which part of Remark 3 lies outside the formalization. The package check `scripts/verify_lean.sh` includes these modules.
+
 ## Farkas–Révész on periodic decomposition for one-parameter semigroups
 
 The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/periodic-decomposition-semigroups/PROOF.md) uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/periodic-decomposition-semigroups/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
