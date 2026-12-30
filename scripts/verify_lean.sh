@@ -12549,6 +12549,18 @@ modules=(
   Conjectures.FredericksonYepremyanOddAffine.Robust
   Conjectures.FredericksonYepremyanOddAffine.ShortCase
   Conjectures.FredericksonYepremyanOddAffine
+  Conjectures.SimpleElementaryGroupsRank.Definition
+  Conjectures.SimpleElementaryGroupsRank.Extension
+  Conjectures.SimpleElementaryGroupsRank.Limit
+  Conjectures.SimpleElementaryGroupsRank.RankTwo
+  Conjectures.SimpleElementaryGroupsRank.Semidirect
+  Conjectures.SimpleElementaryGroupsRank.Start
+  Conjectures.SimpleElementaryGroupsRank.Theorem
+  Conjectures.SimpleElementaryGroupsRank.Thompson
+  Conjectures.SimpleElementaryGroupsRank.ThompsonPerfect
+  Conjectures.SimpleElementaryGroupsRank.Wreath
+  Conjectures.SimpleElementaryGroupsRank.WreathTopology
+  Conjectures.SimpleElementaryGroupsRank
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

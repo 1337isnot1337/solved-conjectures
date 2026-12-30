@@ -4,9 +4,9 @@ Claude and [Cinna Davis](https://itsdavis.com/), 27 December 2026 UTC.
 
 Wesolek’s *elementary* groups are the totally disconnected locally compact second countable groups that can be built from profinite and discrete groups by extensions and increasing unions. Their decomposition rank is a countable ordinal that measures how many steps are needed. Caprace and Monod ask in [Problem 9.3](https://arxiv.org/pdf/1801.05187#page=8) of their problem list for a characterisation of the topologically simple ones, and then whether they are all of rank 2.
 
-**Answer to the question.** No. Every elementary group is a quotient of a closed subgroup of a topologically simple elementary group. In particular there are topologically simple elementary groups of rank at least $`\omega+1`$.
+**Must all these groups have rank 2?** No. Every elementary group is a quotient of a closed subgroup of a topologically simple elementary group. In particular there are topologically simple elementary groups of rank at least $`\omega+1`$.
 
-The characterisation is not given here.
+The characterisation asked for in the first part of Problem 9.3 remains open.
 
 ## What follows
 
@@ -22,4 +22,4 @@ Reid and Wesolek used wreath powers with the integers as levels. The integers th
 
 ## Verification
 
-This is a written proof, with no Lean formalization or external refereeing. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simple-elementary-groups-rank/AUDIT.md) records the independent internal readings and the search for earlier work.
+**Lean status:** full. The [Lean formalization](FORMALIZATION.md) proves the quotient theorem and the existence of topologically simple elementary groups of arbitrarily large countable rank. The proof has no external refereeing. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simple-elementary-groups-rank/AUDIT.md) records the independent internal readings and the search for earlier work.

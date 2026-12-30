@@ -941,7 +941,9 @@ Read the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/r
 
 ## Caprace and Monod on topologically simple elementary groups
 
-Read the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simple-elementary-groups-rank/PROOF.md). It uses no computation, so there is no program to run. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simple-elementary-groups-rank/AUDIT.md) lists the results it takes from the literature and the independent readings.
+The written [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simple-elementary-groups-rank/PROOF.md) uses no computation. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simple-elementary-groups-rank/AUDIT.md) lists the results it takes from the literature and the independent readings.
+
+The [Lean proof](../lean/Conjectures/SimpleElementaryGroupsRank.lean) answers the rank question in [Problem 9.3](https://arxiv.org/pdf/1801.05187#page=8). It gives a topologically simple elementary group of decomposition rank at least $`\omega+1`$. More generally, for every countable ordinal $`\alpha`$ there is such a group of rank at least $`\alpha`$. The characterisation of these groups remains open. The [formalization notes](../results/simple-elementary-groups-rank/FORMALIZATION.md) list the statements checked by `scripts/verify_lean.sh`.
 
 ## Barnea and coauthors on perfect automorphism groups of free pro-p groups
 

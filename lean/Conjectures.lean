@@ -2916,3 +2916,4 @@ import Conjectures.PointFiniteHilbertBalls
 import Conjectures.AmenableNonElementaryGroup
 import Conjectures.OrderedStarCliques
 import Conjectures.FredericksonYepremyanOddAffine
+import Conjectures.SimpleElementaryGroupsRank
