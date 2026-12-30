@@ -37,7 +37,9 @@ Suppose $`h_2>h_3`$ and $`h_3\lt h_4`$ in twelve variables. A charging argument 
 
 ## Verification
 
-Problem 4 has a written proof. The answer to Problem 3 also uses the computer search for $`r=5`$ and, for $`r=3,4`$, the cited computations of others. Nothing here is formalized in Lean or externally refereed. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pure-o-unimodality/AUDIT.md) records the independent internal readings, the tests of the search program and the search for earlier work.
+Problem 4 has a written proof. The answer to Problem 3 also uses the computer search for $`r=5`$ and, for $`r=3,4`$, the cited computations of others.
+
+**Lean status:** partial. The [Lean formalization](FORMALIZATION.md) proves Problem 4, all the nonunimodal examples and the table entries for $`r\le2`$ and $`r\ge6`$. The full entries for $`r=3,4,5`$ still depend on explicit hypotheses. Nothing here is externally refereed. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pure-o-unimodality/AUDIT.md) records the independent internal readings, the tests of the search program and the search for earlier work.
 
 A [short program](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pure-o-unimodality/check_codim13.py) verifies the examples and recomputes the finite tables of the proof. It needs Python 3.10 or later and no other packages. The [search program](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pure-o-unimodality/five_variables.cpp) needs an x86 processor and a C++17 compiler.
 

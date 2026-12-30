@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 621 ranked results:** ✅ 452 verified · 🟡🟢 102 partial · ⬜ 67 none
+**Lean proofs of the 621 ranked results:** ✅ 452 verified · 🟡🟢 103 partial · ⬜ 66 none
 ## Results
 
 The table counts results. A single entry can address several questions or strengthen an earlier answer. The symbols describe Lean coverage of the listed result. See [proof credits](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/prior-art-audit-20261214/lean-credit.md), [third catalogue review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/third-catalogue-review-20261228.md) and [priority corrections](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/priority-20261228.md).
@@ -235,7 +235,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **239.** [Zanello’s question on unimodal level Hilbert functions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-unimodality/README.md) | ✅ | **525.** [Fernandes et al.’s two-token chromatic conjecture](results/fernandes-two-token-chromatic/) | ✅ |
 | **240.** [Zanello’s Interval Conjecture for level algebras](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-level-interval/README.md) | ✅ | **526.** [Bonfioli’s double-angle tiling conjecture](results/erdos-634-double-angle/) | ✅ |
 | **241.** [Zanello’s Gorenstein Interval Conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-gorenstein-interval/README.md) | ✅ | **527.** [Permutation digraph general position conjecture](results/permutation-digraph-general-position/) | ✅ |
-| **242.** [Migliore–Nagel–Zanello on unimodal pure O-sequences](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pure-o-unimodality/README.md) | ⬜ | **528.** [General position number of oriented trees](results/general-position-oriented-trees/) | ✅ |
+| **242.** [Migliore–Nagel–Zanello on unimodal pure O-sequences](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pure-o-unimodality/README.md) | 🟡 | **528.** [General position number of oriented trees](results/general-position-oriented-trees/) | ✅ |
 | **243.** [Conway–Croft–Erdős–Guy’s angle distribution problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/conway-croft-erdos-guy-angle-distribution/README.md) | ✅ | **529.** [Oriented general position spectrum nonconstancy conjecture](results/oriented-general-position-spectrum-nonconstancy/) | ✅ |
 | **244.** [Types forcing unimodality for pure O-sequences and level algebras](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pure-o-type-five/README.md) | ✅ | **530.** [Hartke–Stolee–West–Yancey matching-excess conjecture](results/hartke-stolee-west-yancey-matching-excess/) | ✅ |
 | **245.** [Nagel–Petrović on random monomial algebras](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/random-monomial-lefschetz/README.md) | ✅ | **531.** [Steinerberger’s greedy-energy Fourier conjecture](results/steinerberger-greedy-fourier/) | ✅ |

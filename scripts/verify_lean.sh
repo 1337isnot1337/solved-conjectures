@@ -12822,6 +12822,22 @@ modules=(
   Conjectures.ZanelloGorensteinInterval.Structure
   Conjectures.ZanelloGorensteinInterval.Transfer
   Conjectures.ZanelloGorensteinInterval
+  Conjectures.PureOUnimodality.Basic
+  Conjectures.PureOUnimodality.Charge
+  Conjectures.PureOUnimodality.Core
+  Conjectures.PureOUnimodality.Examples
+  Conjectures.PureOUnimodality.Family
+  Conjectures.PureOUnimodality.FiveVariables
+  Conjectures.PureOUnimodality.General
+  Conjectures.PureOUnimodality.Links
+  Conjectures.PureOUnimodality.Loads
+  Conjectures.PureOUnimodality.Local
+  Conjectures.PureOUnimodality.Positive
+  Conjectures.PureOUnimodality.Sequences
+  Conjectures.PureOUnimodality.Small
+  Conjectures.PureOUnimodality.Twelve
+  Conjectures.PureOUnimodality.Variables
+  Conjectures.PureOUnimodality
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

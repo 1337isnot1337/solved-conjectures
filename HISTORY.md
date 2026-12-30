@@ -1,5 +1,9 @@
 # History
 
+## 30 December 2026 — Lean proof on pure O-sequences (partial)
+
+New Lean modules prove that [the smallest codimension of a nonunimodal pure O-sequence of socle degree four is 13](results/pure-o-unimodality/FORMALIZATION.md), with the entries of Problem 3 for r at most 2 and r at least 6.
+
 ## 30 December 2026 — Lean proof on Gorenstein interval
 
 New Lean modules prove that [Zanello's Gorenstein Interval Conjecture is false](results/zanello-gorenstein-interval/FORMALIZATION.md) in every socle degree from 14 on.

@@ -21163,7 +21163,21 @@ run_cmd do
     `ZanelloGorensteinInterval.initial_drop_lemma,
     `ZanelloGorensteinInterval.contraction_observation,
     `ZanelloGorensteinInterval.isGorensteinHilbert_iff,
-    `ZanelloGorensteinInterval.IsGorensteinHilbert.basic]
+    `ZanelloGorensteinInterval.IsGorensteinHilbert.basic,
+    `PureOUnimodality.exists_nonunimodal_four_iff,
+    `PureOUnimodality.isLeast_nonunimodal_four,
+    `PureOUnimodality.example_thirteen,
+    `PureOUnimodality.forces_of_le_two,
+    `PureOUnimodality.forces_iff_of_thirteen_le,
+    `PureOUnimodality.forces_iff_of_six_le,
+    `PureOUnimodality.forces_five_iff,
+    `PureOUnimodality.forces_four_iff,
+    `PureOUnimodality.forces_three_iff,
+    `PureOUnimodality.forces_three_iff',
+    `PureOUnimodality.not_forces_three,
+    `PureOUnimodality.not_forces_four,
+    `PureOUnimodality.not_forces_five,
+    `PureOUnimodality.not_forces_six]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
