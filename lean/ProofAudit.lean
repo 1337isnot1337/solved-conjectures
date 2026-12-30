@@ -20849,7 +20849,28 @@ run_cmd do
     `AmenableNonElementaryGroup.elementary_iff_ranked,
     `AmenableNonElementaryGroup.xi_lt_omega_one,
     `AmenableNonElementaryGroup.Elementary.of_injective,
-    `AmenableNonElementaryGroup.Elementary.of_denseNormal]
+    `AmenableNonElementaryGroup.Elementary.of_denseNormal,
+    `FredericksonYepremyanOddAffine.question_8_2,
+    `FredericksonYepremyanOddAffine.question_8_2_primePower,
+    `FredericksonYepremyanOddAffine.question_8_2_literal,
+    `FredericksonYepremyanOddAffine.main_theorem_even,
+    `FredericksonYepremyanOddAffine.main_theorem_odd,
+    `FredericksonYepremyanOddAffine.exists_generic_of_large,
+    `FredericksonYepremyanOddAffine.saving_le_greedy,
+    `FredericksonYepremyanOddAffine.validSaving_deltaQ,
+    `FredericksonYepremyanOddAffine.deltaQ_tendsto,
+    `FredericksonYepremyanOddAffine.deltaQ_bounds,
+    `FredericksonYepremyanOddAffine.deltaQ_ratio_tendsto,
+    `FredericksonYepremyanOddAffine.proposition_1_1,
+    `FredericksonYepremyanOddAffine.proposition_1_3,
+    `FredericksonYepremyanOddAffine.theorem_2_1,
+    `FredericksonYepremyanOddAffine.lemma_3_1,
+    `FredericksonYepremyanOddAffine.corollary_3_2,
+    `FredericksonYepremyanOddAffine.remark_4_3,
+    `FredericksonYepremyanOddAffine.proposition_5_1,
+    `FredericksonYepremyanOddAffine.lemma_6_1,
+    `FredericksonYepremyanOddAffine.lemma_6_2,
+    `FredericksonYepremyanOddAffine.lemma_6_3]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

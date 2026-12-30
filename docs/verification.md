@@ -6189,6 +6189,10 @@ The [Lean check](https://github.com/1337isnot1337/solved-conjectures/actions/run
 
 The [Lean proof](../lean/Conjectures/ErdosRogersStarNumber.lean) gives counterexamples in every dimension from six on. It also proves the lower bound for tilings by translates of a zonotope in every dimension. For an arbitrary convex body, the proof in dimensions one through four assumes the Minkowski–Venkov–McMullen theorem. Dimension five also requires Garber’s theorem. The [formalization notes](../results/erdos-rogers-star-number/FORMALIZATION.md) state both hypotheses and describe the centrally symmetric examples and fine covers of the cube. `scripts/verify_lean.sh` checks and replays the Lean modules.
 
+## Frederickson–Yepremyan’s odd-length affine equation question
+
+The Lean module [`FredericksonYepremyanOddAffine.lean`](../lean/Conjectures/FredericksonYepremyanOddAffine.lean) proves the Main Theorem and every numbered statement of the note for all prime powers $`q\ge3`$. The answer to Question 8.2 is yes exactly when $`q`$ is odd. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/frederickson-yepremyan-odd-affine/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite
