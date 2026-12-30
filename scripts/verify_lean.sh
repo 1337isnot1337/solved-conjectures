@@ -12790,6 +12790,25 @@ modules=(
   Conjectures.RandomMonomialLefschetz.TheoremThree
   Conjectures.RandomMonomialLefschetz.Thresholds
   Conjectures.RandomMonomialLefschetz
+  Conjectures.ToleranceOneLeray.Blocks
+  Conjectures.ToleranceOneLeray.Bounds
+  Conjectures.ToleranceOneLeray.Chains
+  Conjectures.ToleranceOneLeray.Chordal
+  Conjectures.ToleranceOneLeray.ChordalGraph
+  Conjectures.ToleranceOneLeray.Collapse
+  Conjectures.ToleranceOneLeray.CollapseOne
+  Conjectures.ToleranceOneLeray.CollapseTwo
+  Conjectures.ToleranceOneLeray.Duality
+  Conjectures.ToleranceOneLeray.Intersect
+  Conjectures.ToleranceOneLeray.Leray
+  Conjectures.ToleranceOneLeray.Main
+  Conjectures.ToleranceOneLeray.Nerve
+  Conjectures.ToleranceOneLeray.Partition
+  Conjectures.ToleranceOneLeray.Product
+  Conjectures.ToleranceOneLeray.Regularity
+  Conjectures.ToleranceOneLeray.Sharp
+  Conjectures.ToleranceOneLeray.Tolerances
+  Conjectures.ToleranceOneLeray
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

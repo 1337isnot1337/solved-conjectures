@@ -668,6 +668,7 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 | Absolutely convergent Taylor series and the choice of the centre | Complete | [Scope](../results/taylor-series-centre/FORMALIZATION.md) |
 | Myroshnychenko–Ryabogin–Saroglou on symmetric projections | Complete | [Scope](../results/symmetric-projections/FORMALIZATION.md) |
 | Nagel–Petrović on random monomial algebras | Complete | [Scope](../results/random-monomial-lefschetz/FORMALIZATION.md) |
+| Kim–Lew on Leray numbers of complexes with tolerance one | Complete | [Scope](../results/tolerance-one-leray/FORMALIZATION.md) |
 
 The full verification receipts are collected in [Lean verification checkpoints, part 1](lean-checkpoints-1.md), [Lean verification checkpoints, part 2](lean-checkpoints-2.md).
 

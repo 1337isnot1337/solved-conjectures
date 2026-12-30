@@ -641,6 +641,8 @@ The [Lean proof](../lean/Conjectures/BoundedDegreeComplementRigidity.lean) prove
 
 ## Kim–Lew on Leray numbers of complexes with tolerance one
 
+The [Lean proof](../lean/Conjectures/ToleranceOneLeray.lean) gives the sharp bound $`\lfloor(d+3)^2/4\rfloor-1`$ for the Leray number of $`T_1(K)`$ when $`K`$ is $`d`$-Leray. It also proves the bounds in the collapsibility note and constructs examples attaining them. The [formalization notes](../results/tolerance-one-leray/FORMALIZATION.md) explain how an argument with chains replaces Lemmas 4 and 5. The package check `scripts/verify_lean.sh` includes all 19 modules.
+
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tolerance-one-leray/PROOF.md) and the [proof for collapsibility](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tolerance-one-leray/COLLAPSE.md) are written. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tolerance-one-leray/REVIEW.md) records who read them. The following checks use only the Python standard library.
 
 ```sh
