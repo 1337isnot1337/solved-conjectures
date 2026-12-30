@@ -159,7 +159,9 @@ The Lean module [`LiftingsRespectCoordinates.lean`](../lean/Conjectures/Liftings
 
 ## Fremlin’s question on invariant measures of homogeneous compact spaces
 
-The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/homogeneous-compact-two-invariant-measures/PROOF.md) is written and uses no computation, so there is no checker. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/homogeneous-compact-two-invariant-measures/REVIEW.md) gives the reviewed version, the points checked, the theorems used without checking and the search for earlier work.
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/homogeneous-compact-two-invariant-measures/PROOF.md) uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/homogeneous-compact-two-invariant-measures/REVIEW.md) gives the reviewed version, the points checked, the theorems used without checking and the search for earlier work.
+
+The Lean module [`HomogeneousCompactTwoInvariantMeasures.lean`](../lean/Conjectures/HomogeneousCompactTwoInvariantMeasures.lean) proves both theorems and Remark 1. The answer to Problem 442Z is **no**. On the constructed compact space, the Radon probability measures invariant under every homeomorphism form a segment with two distinct endpoints. The answer to Problem FK is **yes**, even on the Cantor set. A transitive subgroup of its homeomorphism group preserves two distinct atomless probability measures. The package runs these proofs through `scripts/verify_lean.sh`. See the [formalization scope](../results/homogeneous-compact-two-invariant-measures/FORMALIZATION.md).
 
 ## Fremlin’s question on permutation-invariant lower densities
 

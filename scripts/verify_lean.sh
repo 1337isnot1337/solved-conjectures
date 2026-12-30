@@ -12389,6 +12389,17 @@ modules=(
   Conjectures.AharoniKormanFishBone.StableSets
   Conjectures.AharoniKormanFishBone.Towers
   Conjectures.AharoniKormanFishBone
+  Conjectures.HomogeneousCompactTwoInvariantMeasures.Cantor
+  Conjectures.HomogeneousCompactTwoInvariantMeasures.Cells
+  Conjectures.HomogeneousCompactTwoInvariantMeasures.Clopen
+  Conjectures.HomogeneousCompactTwoInvariantMeasures.Group
+  Conjectures.HomogeneousCompactTwoInvariantMeasures.Halves
+  Conjectures.HomogeneousCompactTwoInvariantMeasures.Homogeneous
+  Conjectures.HomogeneousCompactTwoInvariantMeasures.Invariant
+  Conjectures.HomogeneousCompactTwoInvariantMeasures.Recursion
+  Conjectures.HomogeneousCompactTwoInvariantMeasures.Space
+  Conjectures.HomogeneousCompactTwoInvariantMeasures.Values
+  Conjectures.HomogeneousCompactTwoInvariantMeasures
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
