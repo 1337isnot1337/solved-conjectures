@@ -33,4 +33,4 @@ Steps 2 and 4 use a lemma on slices of a sphere that refines arguments of Linden
 
 The proof uses that two spheres in a Hilbert space meet inside a hyperplane. It says nothing about closed balls in $`\ell_p(\Gamma)`$ with $`p\ne2`$, so that part of Klee's question stays open for $`\Gamma`$ of size at least $`\mathfrak c`$. It also does not treat coverings that mix open and closed balls, or coverings by balls of an equivalent norm.
 
-**Lean status.** Not formalized. The proof is written, uses no computation, and relies on standard facts: Baire's theorem, uniform boundedness and weak compactness. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3401).
+**Lean status:** full. The [Lean formalization](FORMALIZATION.md) proves the theorem without assumptions, for real and complex Hilbert spaces of every density. The written proof uses no computation and relies on standard facts: Baire's theorem, uniform boundedness and weak compactness. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3401).

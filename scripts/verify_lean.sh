@@ -12400,6 +12400,11 @@ modules=(
   Conjectures.HomogeneousCompactTwoInvariantMeasures.Space
   Conjectures.HomogeneousCompactTwoInvariantMeasures.Values
   Conjectures.HomogeneousCompactTwoInvariantMeasures
+  Conjectures.PointFiniteHilbertBalls.GoodPairs
+  Conjectures.PointFiniteHilbertBalls.Slices
+  Conjectures.PointFiniteHilbertBalls.Spheres
+  Conjectures.PointFiniteHilbertBalls.Touching
+  Conjectures.PointFiniteHilbertBalls
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

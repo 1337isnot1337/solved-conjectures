@@ -6177,6 +6177,10 @@ The Lean module [`ErdosContinuumLemniscateArea.lean`](../lean/Conjectures/ErdosC
 
 The [Lean check](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52618138636/job/162825841176) for [#3878](https://github.com/1337isnot1337/solved-conjectures/pull/3878) covered 35 modules and 11 declarations in `ProofAudit.lean`.
 
+## De Bernardi–Russo–Somaglia on point-finite ball coverings of Hilbert spaces
+
+The Lean module [`PointFiniteHilbertBalls.lean`](../lean/Conjectures/PointFiniteHilbertBalls.lean) proves that no infinite-dimensional real or complex Hilbert space, of any density, has a point-finite covering by closed balls of positive radius. The case $`\ell_2(\mathfrak c)`$ of Problem 6.3 is stated separately. Lean also shows that such a covering exists in every finite dimension. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/point-finite-hilbert-balls/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

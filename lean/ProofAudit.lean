@@ -20760,7 +20760,20 @@ run_cmd do
     `HomogeneousCompactTwoInvariantMeasures.Spl.exists_exchange,
     `HomogeneousCompactTwoInvariantMeasures.Spl.map_homeo,
     `HomogeneousCompactTwoInvariantMeasures.Spl.existsUnique_lift,
-    `HomogeneousCompactTwoInvariantMeasures.Spl.encard_limit_fiber_le_two]
+    `HomogeneousCompactTwoInvariantMeasures.Spl.encard_limit_fiber_le_two,
+    `PointFiniteHilbertBalls.no_pointFinite_closedBall_covering,
+    `PointFiniteHilbertBalls.no_pointFinite_closedBall_family,
+    `PointFiniteHilbertBalls.no_pointFinite_closedBall_covering_l2,
+    `PointFiniteHilbertBalls.no_pointFinite_closedBall_covering_l2_continuum,
+    `PointFiniteHilbertBalls.singletons_pointFinite,
+    `PointFiniteHilbertBalls.exists_pointFinite_closedBall_covering_iff,
+    `PointFiniteHilbertBalls.exists_pointFinite_closedBall_covering_of_finiteDimensional,
+    `PointFiniteHilbertBalls.slices_miss_sphere,
+    `PointFiniteHilbertBalls.balls_miss_sphere,
+    `PointFiniteHilbertBalls.exists_final_good,
+    `PointFiniteHilbertBalls.touch_only,
+    `PointFiniteHilbertBalls.finite_large_balls,
+    `PointFiniteHilbertBalls.exists_small_ball_region]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

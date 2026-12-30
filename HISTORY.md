@@ -1,5 +1,9 @@
 # History
 
+## 30 December 2026 — Lean proof on point-finite ball coverings of Hilbert spaces
+
+New Lean modules prove that [no infinite-dimensional Hilbert space has a point-finite covering by closed balls of positive radius](results/point-finite-hilbert-balls/FORMALIZATION.md), which answers Problem 6.3 of De Bernardi, Russo and Somaglia.
+
 ## 30 December 2026 — Lean proof on invariant measures of homogeneous compact spaces
 
 New Lean modules prove that [some homogeneous compact Hausdorff space has two different invariant Radon probability measures](results/homogeneous-compact-two-invariant-measures/FORMALIZATION.md), which answers Fremlin’s Problem 442Z, and give a transitive group of homeomorphisms of the Cantor set with two invariant measures.
