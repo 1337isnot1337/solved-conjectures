@@ -12733,6 +12733,24 @@ modules=(
   Conjectures.MinimalUpmd.OrnsteinWeiss
   Conjectures.MinimalUpmd.Sparse
   Conjectures.MinimalUpmd
+  Conjectures.RandomMonomialLefschetz.Algebra
+  Conjectures.RandomMonomialLefschetz.CompleteIntersection
+  Conjectures.RandomMonomialLefschetz.ConstantP
+  Conjectures.RandomMonomialLefschetz.CorollaryTwo
+  Conjectures.RandomMonomialLefschetz.Counting
+  Conjectures.RandomMonomialLefschetz.Defs
+  Conjectures.RandomMonomialLefschetz.FirstModel
+  Conjectures.RandomMonomialLefschetz.LemmaEight
+  Conjectures.RandomMonomialLefschetz.LemmaSeven
+  Conjectures.RandomMonomialLefschetz.LevelConstant
+  Conjectures.RandomMonomialLefschetz.LevelCount
+  Conjectures.RandomMonomialLefschetz.LevelCritical
+  Conjectures.RandomMonomialLefschetz.LevelSmall
+  Conjectures.RandomMonomialLefschetz.Loss
+  Conjectures.RandomMonomialLefschetz.Prob
+  Conjectures.RandomMonomialLefschetz.TheoremThree
+  Conjectures.RandomMonomialLefschetz.Thresholds
+  Conjectures.RandomMonomialLefschetz
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
