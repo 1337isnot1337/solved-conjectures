@@ -25,7 +25,7 @@ Each representative is a zero-based increasing list of retained row indices, e.g
 | ID | Representative | Count | qdim | minSupport | Status |
 |---|---|---:|---:|---:|---|
 | 5a | F4:01236 | 56 | 5 | 1 | [excluded](RANK-FOUR-F4-LEAF-CUBIC-MOMENT.md) |
-| 5b | F4:01246 | 48 | 5 | 1 | open |
+| 5b | F4:01246 | 48 | 5 | 1 | [scalar excluded, two nonscalar cut templates](RANK-FOUR-F4-5B-SPECTRAL-CUT-REDUCTION.md) |
 | 5c | F4:01346 | 50 | 5 | 1 | [scalar closed](RANK-FOUR-F4-5C-SCALAR-CLOSURE.md); [both leaves at most four](RANK-FOUR-F4-5C-LEAF-SUPPORT-BOUND.md); nonscalar open |
 | 5d | F4:01256 | 12 | 5 | 1 | [excluded](RANK-FOUR-F4-LEAF-CUBIC-MOMENT.md) |
 | 5e | F4:02456 | 8 | 5 | 1 | [excluded](RANK-FOUR-F4-LEAF-CUBIC-MOMENT.md) |
