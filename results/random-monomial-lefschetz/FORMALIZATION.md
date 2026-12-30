@@ -1,6 +1,8 @@
 # Lean formalization
 
-The Lean development proves every numbered statement of the [written proof](PROOF.md): Theorem 1, Corollary 2, Theorem 3, Theorem 4, Corollary 5 and Lemmas 6, 7 and 8. It also proves Conjecture 3.9 and the statements in Section 3.5. No published theorem is assumed. The theorem of Stanley and Watanabe is proved for the weak Lefschetz property, and so are Harris's inequality and the tail bounds that the proof uses.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3918) with Claude Sonnet 5.6. Claude found and wrote the proof for Cinna Davis’s project.
+
+The Lean development proves every numbered statement of the [written proof](PROOF.md): Theorem 1, Corollary 2, Theorem 3, Theorem 4, Corollary 5 and Lemmas 6, 7 and 8. It also proves Conjecture 3.9 and the statements in Section 3.5. The lemma [`hasWLP_of_box`](../../lean/Conjectures/RandomMonomialLefschetz/CompleteIntersection.lean) proves the weak Lefschetz case of the Stanley–Watanabe theorem for monomial complete intersections in characteristic zero. The development also proves Harris’s inequality and the tail bounds used here.
 
 The [main module](../../lean/Conjectures/RandomMonomialLefschetz.lean) imports the files in the [module folder](../../lean/Conjectures/RandomMonomialLefschetz). All names below are in the namespace `RandomMonomialLefschetz`.
 
@@ -67,7 +69,7 @@ In `theorem_4_part_1` and `theorem_4_part_2_uniform`, "all fields" means all fie
 ## Differences from the written proof
 
 * Section 4.2 uses open sets in a simplex and a Poisson limit. The Lean proof uses boxes of monomials with side length proportional to $`D`$ and explicit lower bounds. The central box contains exactly one chosen monomial, and each of the other boxes contains at least one.
-* For Corollary 5, part 2, the Lean proof shows that along $`D=2r^a`$ the probability is eventually at most 9/10. It does not state the exact limiting proportion $`n/2^{n-1}`$.
+* For Corollary 5, part 2, the Lean proof shows that along $`D=2r^a`$ the probability is eventually at most 9/10. This bound rules out convergence to 1, which suffices to exclude a positive lower threshold. The exact limiting proportion $`n/2^{n-1}`$ from the written argument remains outside the formalization.
 
 * For Lemma 7 the Lean proof gives the constant $`\frac12e^{-18468}`$ (`lossConst`), which is larger than the constant in the written proof.
 

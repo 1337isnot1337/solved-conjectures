@@ -12733,6 +12733,45 @@ modules=(
   Conjectures.MinimalUpmd.OrnsteinWeiss
   Conjectures.MinimalUpmd.Sparse
   Conjectures.MinimalUpmd
+  Conjectures.TaylorSeriesCentre.Basic
+  Conjectures.TaylorSeriesCentre.Compression
+  Conjectures.TaylorSeriesCentre.FiniteSets
+  Conjectures.TaylorSeriesCentre.Kernel
+  Conjectures.TaylorSeriesCentre.Lift
+  Conjectures.TaylorSeriesCentre.LogSums
+  Conjectures.TaylorSeriesCentre.Moments
+  Conjectures.TaylorSeriesCentre.Packet
+  Conjectures.TaylorSeriesCentre.Points
+  Conjectures.TaylorSeriesCentre.Product
+  Conjectures.TaylorSeriesCentre.Stage
+  Conjectures.TaylorSeriesCentre.StageChoice
+  Conjectures.TaylorSeriesCentre.Transfer
+  Conjectures.TaylorSeriesCentre.Univalent
+  Conjectures.TaylorSeriesCentre.Wavelet
+  Conjectures.TaylorSeriesCentre.WaveletLimit
+  Conjectures.TaylorSeriesCentre
+  Conjectures.SymmetricProjections.Basic
+  Conjectures.SymmetricProjections.Body
+  Conjectures.SymmetricProjections.Calculus
+  Conjectures.SymmetricProjections.Complete
+  Conjectures.SymmetricProjections.ConstMax
+  Conjectures.SymmetricProjections.Contradiction
+  Conjectures.SymmetricProjections.Core
+  Conjectures.SymmetricProjections.Eigen
+  Conjectures.SymmetricProjections.Flow
+  Conjectures.SymmetricProjections.Groups
+  Conjectures.SymmetricProjections.MaxPoints
+  Conjectures.SymmetricProjections.Planar
+  Conjectures.SymmetricProjections.Radon
+  Conjectures.SymmetricProjections.Scalar
+  Conjectures.SymmetricProjections.Simplex
+  Conjectures.SymmetricProjections.SimplexFalse
+  Conjectures.SymmetricProjections.Smooth
+  Conjectures.SymmetricProjections.Smoothing
+  Conjectures.SymmetricProjections.Support
+  Conjectures.SymmetricProjections.Tournament
+  Conjectures.SymmetricProjections.Variation
+  Conjectures.SymmetricProjections
   Conjectures.RandomMonomialLefschetz.Algebra
   Conjectures.RandomMonomialLefschetz.CompleteIntersection
   Conjectures.RandomMonomialLefschetz.ConstantP
