@@ -1,6 +1,8 @@
 # Lean formalization of the theorem on symmetric projections
 
-Theorem 1 of the [written proof](PROOF.md), the counterexample for planar projections and Remarks 2 and 3 at the end of the proof are formalized in Lean 4 with Mathlib. Of Remark 1 only the example for $`j=2`$ is covered. The proofs use no `sorry` and no unproved hypothesis. The results of the literature that the written proof cites are proved in Lean, taken from Mathlib or replaced by other arguments.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3917) with Claude Sonnet 5.6. Claude wrote the proof for Cinna Davis’s project.
+
+Theorem 1 of the [written proof](PROOF.md), the counterexample for planar projections and Remarks 2 and 3 at the end of the proof are formalized in Lean 4 with Mathlib. For Remark 1, Lean proves the planar counterexample. The proofs use no `sorry` and no unproved hypothesis. The results of the literature that the written proof cites are proved in Lean, taken from Mathlib or replaced by other arguments.
 
 The statements are in [SymmetricProjections.lean](../../lean/Conjectures/SymmetricProjections.lean). The proof is in the files of the folder `lean/Conjectures/SymmetricProjections/`. All names below are in the namespace `SymmetricProjections`.
 
@@ -22,8 +24,8 @@ The definitions are in [Complete.lean](../../lean/Conjectures/SymmetricProjectio
 - `theorem_1_iff` adds the converse: for $`3\le j\lt n`$ a convex body is a closed ball, of radius at least 0, exactly if all its $`j`$-dimensional projections have a complete symmetry.
 - `theorem_1_of_interior` adds that the radius is positive if $`K`$ has nonempty interior.
 - `planar_counterexample` is the example for $`j=2`$. For every $`n\ge3`$ and $`0\lt\varepsilon\le1/12`$ there is a convex body with nonempty interior whose support function on the unit sphere is $`1+\varepsilon x_1x_2x_3`$. It is not a ball, and each of its projections to planes is a translate of a completely symmetric set. The Lean statement numbers the coordinates from 0.
-- `question_1_1` is the answer to Question 1.1 of the source. Let $`2\le j\lt n`$. Every convex body in $`\mathbb R^n`$ with nonempty interior and with completely symmetric projections to all subspaces of dimension $`j`$ is a ball if and only if $`j\ge3`$.
-- `question_4_6` is Remark 2. Let $`n\ge3`$. Every convex body in $`\mathbb R^n`$ with nonempty interior, whose projections to all subspaces of dimension 2 to $`n-1`$ are translates of completely symmetric sets, is a ball if and only if $`n\ge4`$.
+- `question_1_1` answers Question 1.1. Fix $`2\le j\lt n`$. Suppose that a convex body in $`\mathbb R^n`$ has nonempty interior and that every $`j`$-dimensional projection has a complete symmetry. These hypotheses force the body to be a ball exactly when $`j\ge3`$. The translation may depend on the group element.
+- `question_4_6` proves Remark 2. Here $`n\ge3`$ and the convex body has nonempty interior. Each projection of dimension 2 through $`n-1`$ must be a translate of a completely symmetric set. This condition forces the body to be a ball exactly when $`n\ge4`$.
 - `odd_linear` is Remark 3, for a space $`E`$ of dimension at least 4. The odd function on the sphere is represented by its extension $`g`$ with $`g(tx)=t\,g(x)`$ for all real $`t`$. The condition of class $`C^{1,1}`$ is stated for the extension: $`g`$ is differentiable away from the origin, and its derivative is Lipschitz on the unit sphere. If for every unit vector $`u`$ the restriction of $`g`$ to $`u^\perp`$ is the sum of a linear function and a function that is invariant under an irreducible group, then $`g`$ is linear.
 - `complete_iff` says that a group of linear isometries of a nonzero space is complete if and only if it is irreducible over the reals.
 
@@ -55,7 +57,7 @@ So the lemmas of the written proof are not all present in their exact form. Ever
 
 - The sentences of the [landing page](README.md) about examples of completely symmetric sets, such as cubes, simplices and the rotations of a regular tetrahedron.
 - The results of the source papers that the note only quotes, such as the theorem on $`q`$-fold symmetry with $`q\ge4`$.
-- The remark that the symmetry type of the example for $`j=2`$ is a triangle with a nonzero gradient of $`E`$. The body itself is covered.
+- In Remark 1, the assertion that $`\nabla E`$ is nonzero at some point $`u`$ and that the associated simplex is an equilateral triangle. The [planar proof](../../lean/Conjectures/SymmetricProjections/Planar.lean) constructs the rotation through 120 degrees directly.
 - The numerical [checker](check.py), which is not part of the proof.
 
 ## Verification

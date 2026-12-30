@@ -247,6 +247,8 @@ The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/mai
 
 The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/taylor-series-centre/PROOF.md) covers both parts and uses no computation. Its second part uses the [univalent function whose boundary curve has positive area](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/univalent-positive-area-boundary/PROOF.md). The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/taylor-series-centre/REVIEW.md) gives the reviewed version, small numerical checks and the search for earlier work.
 
+The [Lean formalization](../lean/Conjectures/TaylorSeriesCentre.lean) proves both theorems and all four lemmas. For the second theorem it constructs a different bounded function and uses a bound on the real part of its derivative to prove injectivity. The [scope notes](../results/taylor-series-centre/FORMALIZATION.md) describe the construction. The package check `scripts/verify_lean.sh` includes all 17 modules.
+
 ## Jünger–Reinelt–Pulleyblank conjecture on connected edge partitions
 
 Run `python3 -I -B results/connected-edge-partitions/check.py` with Python 3 and its standard library. It takes a few seconds. The [program](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/connected-edge-partitions/check.py) checks that the Ellingham–Horton graph is cubic, bipartite, 3-edge-connected and not Hamiltonian, builds the graph $`B`$ of the proof and the skeleton of the counterexample, and checks the arithmetic for a range of part sizes. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/connected-edge-partitions/PROOF.md) uses only the first of these checks, which is also a published theorem. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/connected-edge-partitions/REVIEW.md) gives the reviewed version and the search for earlier work.
@@ -452,6 +454,8 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 ## Myroshnychenko–Ryabogin–Saroglou on symmetric projections
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/symmetric-projections/PROOF.md) is written and uses no computation. The [checker](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/symmetric-projections/check.py) tests the main formulas on the known planar example and the linear equations for the simplex with nine groups. Run it with `python3 results/symmetric-projections/check.py`. It needs numpy and takes about a second. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/symmetric-projections/REVIEW.md) gives the reviewed versions, the points checked and the search for earlier work.
+
+The [Lean proof](../lean/Conjectures/SymmetricProjections.lean) characterizes balls by complete symmetry of every projection of a fixed dimension $`j`$ with $`3\le j\lt n`$. For $`j=2`$ it constructs a counterexample in every ambient dimension $`n\ge3`$. The [scope notes](../results/symmetric-projections/FORMALIZATION.md) explain the role of translations and cover Remarks 2 and 3. The package check `scripts/verify_lean.sh` includes all 22 modules.
 
 ## Kenkireth–Sajith–Sasidharan’s questions on multi-word-representability
 
@@ -6216,10 +6220,6 @@ The [Lean check](https://github.com/1337isnot1337/solved-conjectures/actions/run
 ## Erdős–Rogers on the star number of coverings
 
 The [Lean proof](../lean/Conjectures/ErdosRogersStarNumber.lean) gives counterexamples in every dimension from six on. It also proves the lower bound for tilings by translates of a zonotope in every dimension. For an arbitrary convex body, the proof in dimensions one through four assumes the Minkowski–Venkov–McMullen theorem. Dimension five also requires Garber’s theorem. The [formalization notes](../results/erdos-rogers-star-number/FORMALIZATION.md) state both hypotheses and describe the centrally symmetric examples and fine covers of the cube. `scripts/verify_lean.sh` checks and replays the Lean modules.
-
-## Myroshnychenko–Ryabogin–Saroglou on symmetric projections
-
-The Lean module [`SymmetricProjections.lean`](../lean/Conjectures/SymmetricProjections.lean) proves Theorem 1 with its converse, the counterexample for planar projections, the answer to Question 1.1 and Remarks 2 and 3. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/symmetric-projections/FORMALIZATION.md).
 
 ## The separable derangement limit
 

@@ -214,7 +214,7 @@ lemma zero_of_moments {f : E → ℝ} (hf : Continuous f) (even : ∀ x, f (-x) 
       g x₀ ≤ 0 := by
     intro g hg heven hψ
     by_contra! hpos
-    obtain ⟨η, hη, hη2⟩ := Metric.eventually_nhds_iff.1 
+    obtain ⟨η, hη, hη2⟩ := Metric.eventually_nhds_iff.1
       ((continuousAt_const (y := (0 : ℝ))).eventually_lt (hg.continuousAt (x := x₀)) hpos)
     have hgp : ∀ x : E, ‖x‖ = 1 → 1 - ⟪x, x₀⟫ ^ 2 < η ^ 2 / 2 → 0 < g x := by
       have main : ∀ x : E, ‖x‖ = 1 → 0 ≤ ⟪x, x₀⟫ → 1 - ⟪x, x₀⟫ ^ 2 < η ^ 2 / 2 → 0 < g x := by
