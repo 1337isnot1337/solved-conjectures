@@ -12414,6 +12414,74 @@ modules=(
   Conjectures.LeastPlanarUniversal.UniversalU
   Conjectures.LeastPlanarUniversal.Words
   Conjectures.LeastPlanarUniversal
+  Conjectures.HausdorffMeasuresPlaneLine.Arcs
+  Conjectures.HausdorffMeasuresPlaneLine.Blocks
+  Conjectures.HausdorffMeasuresPlaneLine.BorelFn
+  Conjectures.HausdorffMeasuresPlaneLine.BorelG
+  Conjectures.HausdorffMeasuresPlaneLine.BorelIso
+  Conjectures.HausdorffMeasuresPlaneLine.Build
+  Conjectures.HausdorffMeasuresPlaneLine.Choice
+  Conjectures.HausdorffMeasuresPlaneLine.Concentration
+  Conjectures.HausdorffMeasuresPlaneLine.Continuum
+  Conjectures.HausdorffMeasuresPlaneLine.Contradiction
+  Conjectures.HausdorffMeasuresPlaneLine.Core
+  Conjectures.HausdorffMeasuresPlaneLine.Cover
+  Conjectures.HausdorffMeasuresPlaneLine.Curves
+  Conjectures.HausdorffMeasuresPlaneLine.Defs
+  Conjectures.HausdorffMeasuresPlaneLine.Density
+  Conjectures.HausdorffMeasuresPlaneLine.Deviation
+  Conjectures.HausdorffMeasuresPlaneLine.Discs
+  Conjectures.HausdorffMeasuresPlaneLine.Events
+  Conjectures.HausdorffMeasuresPlaneLine.Extract
+  Conjectures.HausdorffMeasuresPlaneLine.Family
+  Conjectures.HausdorffMeasuresPlaneLine.GoodDiscs
+  Conjectures.HausdorffMeasuresPlaneLine.Grid
+  Conjectures.HausdorffMeasuresPlaneLine.Hits
+  Conjectures.HausdorffMeasuresPlaneLine.Isodiametric
+  Conjectures.HausdorffMeasuresPlaneLine.Limit
+  Conjectures.HausdorffMeasuresPlaneLine.Packing
+  Conjectures.HausdorffMeasuresPlaneLine.Partition
+  Conjectures.HausdorffMeasuresPlaneLine.Product
+  Conjectures.HausdorffMeasuresPlaneLine.Rich
+  Conjectures.HausdorffMeasuresPlaneLine.Shift
+  Conjectures.HausdorffMeasuresPlaneLine.Small
+  Conjectures.HausdorffMeasuresPlaneLine.Step
+  Conjectures.HausdorffMeasuresPlaneLine.ThreeDiscs
+  Conjectures.HausdorffMeasuresPlaneLine.Transfer
+  Conjectures.HausdorffMeasuresPlaneLine.Tree
+  Conjectures.HausdorffMeasuresPlaneLine
+  Conjectures.ErdosRogersStarNumber.Align
+  Conjectures.ErdosRogersStarNumber.Basic
+  Conjectures.ErdosRogersStarNumber.Blocks
+  Conjectures.ErdosRogersStarNumber.Brick
+  Conjectures.ErdosRogersStarNumber.Cells
+  Conjectures.ErdosRogersStarNumber.Count
+  Conjectures.ErdosRogersStarNumber.Cover
+  Conjectures.ErdosRogersStarNumber.Crossing
+  Conjectures.ErdosRogersStarNumber.Dilation
+  Conjectures.ErdosRogersStarNumber.Dimension64
+  Conjectures.ErdosRogersStarNumber.Edge
+  Conjectures.ErdosRogersStarNumber.Eight
+  Conjectures.ErdosRogersStarNumber.EightCount
+  Conjectures.ErdosRogersStarNumber.Facet
+  Conjectures.ErdosRogersStarNumber.FiveDim
+  Conjectures.ErdosRogersStarNumber.FourDim
+  Conjectures.ErdosRogersStarNumber.Grid
+  Conjectures.ErdosRogersStarNumber.Lattice
+  Conjectures.ErdosRogersStarNumber.Neighbor
+  Conjectures.ErdosRogersStarNumber.Packing
+  Conjectures.ErdosRogersStarNumber.Polytope
+  Conjectures.ErdosRogersStarNumber.Prism
+  Conjectures.ErdosRogersStarNumber.Sites
+  Conjectures.ErdosRogersStarNumber.Six
+  Conjectures.ErdosRogersStarNumber.Survival
+  Conjectures.ErdosRogersStarNumber.ThreeFace
+  Conjectures.ErdosRogersStarNumber.Translates
+  Conjectures.ErdosRogersStarNumber.Translative
+  Conjectures.ErdosRogersStarNumber.Voronoi
+  Conjectures.ErdosRogersStarNumber.Weighted
+  Conjectures.ErdosRogersStarNumber.Zonotope
+  Conjectures.ErdosRogersStarNumber
   Conjectures.PointFiniteHilbertBalls.GoodPairs
   Conjectures.PointFiniteHilbertBalls.Slices
   Conjectures.PointFiniteHilbertBalls.Spheres

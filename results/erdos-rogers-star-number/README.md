@@ -37,9 +37,9 @@ Section 9 gives arbitrarily fine finite closed covers of the cube with fewer tha
 
 ## Proof status
 
-OpenAI Codex developed and wrote the argument. Separate OpenAI Codex readings checked the underlying proofs and sources. This is a written proof without external refereeing or Lean verification. The least dimension of failure for general covers remains open here. For translates of a single convex body the argument leaves open general overlapping coverings and arbitrary tilings in dimensions six and above. We make no claim of priority.
+OpenAI Codex developed and wrote the argument. Separate OpenAI Codex readings checked the underlying proofs and sources. The written proofs have no external refereeing. The Lean verification is partial, as described below. The least dimension of failure for general covers remains open here. For translates of a single convex body the argument leaves open general overlapping coverings and arbitrary tilings in dimensions six and above. We make no claim of priority.
 
-**Lean status:** none. The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-rogers-star-number) is a statement with a proof placeholder. The result has a written proof only. A [second goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-rogers-translative-star) states the pointwise bound through dimension five. Its proof is also open.
+**Lean status:** partial. The [Lean formalization](FORMALIZATION.md) proves the tilings below the conjectured bound and the theorems on zonotopes without assumptions. For tilings by translates of a general convex body it assumes the Minkowski–Venkov–McMullen theorem in dimensions one through five. In dimension five it also assumes Garber’s theorem. The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-rogers-star-number) is a separate statement with a proof placeholder. A [second goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-rogers-translative-star) states the pointwise bound through dimension five. Its file also has a placeholder.
 
 <details>
 <summary>Citation</summary>

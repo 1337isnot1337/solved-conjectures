@@ -1,4 +1,6 @@
-# Lean formalization: no point-finite covering of a Hilbert space by closed balls
+# No point-finite cover of an infinite-dimensional Hilbert space by closed balls of positive radius
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3897) with Claude Opus 5.6. Claude wrote the mathematical proof with Cinna Davis.
 
 The written theorem is completely proved in Lean 4 with Mathlib. The main file is [`PointFiniteHilbertBalls.lean`](../../lean/Conjectures/PointFiniteHilbertBalls.lean). The proof uses no hypothesis from the literature and depends only on the axioms `propext`, `Classical.choice` and `Quot.sound`.
 
@@ -58,4 +60,4 @@ Baire's theorem, the uniform boundedness principle and the Banach–Alaoglu theo
 
 ## Not covered
 
-The Lean files treat closed balls of the Hilbert norm only. Like the written proof, they say nothing about $`\ell_p(\Gamma)`$ with $`p\ne2`$ or about coverings that use both open and closed balls. The earlier theorems that the landing page and the source list cite are not formalized, and the proof does not use them. Klee's 1986 covering is not constructed in Lean either. That it is not point-finite for $`p=2`$ follows from the main theorem.
+The nonexistence theorem concerns closed balls of the Hilbert norm. The singleton example works in every metric space, and the positive-radius construction works in every finite-dimensional real or complex normed space. The proof does not address $`\ell_p(\Gamma)`$ with $`p\ne2`$ or about coverings that use both open and closed balls. The earlier theorems that the landing page and the source list cite are not formalized, and the proof does not use them. Klee's 1986 covering is not constructed in Lean either. That it is not point-finite for $`p=2`$ follows from the main theorem.

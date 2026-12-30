@@ -2,7 +2,7 @@ import Conjectures.PointFiniteHilbertBalls.Touching
 import Mathlib.Analysis.InnerProductSpace.l2Space
 
 /-!
-# Hilbert spaces have no point-finite covering by closed balls
+# No point-finite cover of an infinite-dimensional Hilbert space by closed balls of positive radius
 
 This file formalizes the written result of `results/point-finite-hilbert-balls/PROOF.md`. It answers
 Problem 6.3 of De Bernardi, Russo and Somaglia (arXiv:2505.04267v1).

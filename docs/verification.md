@@ -169,7 +169,9 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 
 ## Fremlin’s question on Hausdorff measures of the plane and the line
 
-The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hausdorff-measures-plane-line/PROOF.md) is written and uses no computation, so there is no checker. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hausdorff-measures-plane-line/REVIEW.md) gives the reviewed version, the points checked, the theorems used without checking and the search for earlier work.
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hausdorff-measures-plane-line/PROOF.md) uses no numerical computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hausdorff-measures-plane-line/REVIEW.md) gives the reviewed version, the points checked, the theorems used without checking and the search for earlier work.
+
+The Lean module [`HausdorffMeasuresPlaneLine.lean`](../lean/Conjectures/HausdorffMeasuresPlaneLine.lean) proves that the spaces are isomorphic under the continuum hypothesis and are not isomorphic if `nonN < covN`. Without either assumption it proves that neither an isomorphism nor its inverse can be Borel measurable. The [formalization notes](../results/hausdorff-measures-plane-line/FORMALIZATION.md) cover the extension to subspaces in Remark 2. The relative consistency arguments needed for independence from ZFC remain outside Lean. `scripts/verify_lean.sh` checks and replays the Lean modules.
 
 ## Banakh–Protasov on cellular coarse structures
 
@@ -736,6 +738,8 @@ The Lean module [`DisjointConvexTilings.lean`](../lean/Conjectures/DisjointConve
 ## De Bernardi–Russo–Somaglia on point-finite ball coverings of Hilbert spaces
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/point-finite-hilbert-balls/PROOF.md) is written and uses only standard facts: Baire’s theorem, uniform boundedness and weak compactness. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/point-finite-hilbert-balls/REVIEW.md) gives the reviewed version and the changes made afterwards. The [source page](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/point-finite-hilbert-balls/SOURCES.md) lists the known results, an erroneous published claim of the opposite, and the search for earlier work.
+
+The Lean module [`PointFiniteHilbertBalls.lean`](../lean/Conjectures/PointFiniteHilbertBalls.lean) proves that a real or complex Hilbert space admits a point-finite cover by closed balls of positive radius exactly when its dimension is finite. The theorem applies at every density. The case of $`\ell_2(\mathbb R)`$ answers Problem 6.3. The [formalization notes](../results/point-finite-hilbert-balls/FORMALIZATION.md) explain why the radius condition matters. `scripts/verify_lean.sh` checks and replays the Lean modules.
 
 ## De Bernardi–Russo–Somaglia on tiling by rotund and smooth balls
 
@@ -6179,9 +6183,9 @@ The Lean module [`ErdosContinuumLemniscateArea.lean`](../lean/Conjectures/ErdosC
 
 The [Lean check](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52618138636/job/162825841176) for [#3878](https://github.com/1337isnot1337/solved-conjectures/pull/3878) covered 35 modules and 11 declarations in `ProofAudit.lean`.
 
-## De Bernardi–Russo–Somaglia on point-finite ball coverings of Hilbert spaces
+## Erdős–Rogers on the star number of coverings
 
-The Lean module [`PointFiniteHilbertBalls.lean`](../lean/Conjectures/PointFiniteHilbertBalls.lean) proves that no infinite-dimensional real or complex Hilbert space, of any density, has a point-finite covering by closed balls of positive radius. The case $`\ell_2(\mathfrak c)`$ of Problem 6.3 is stated separately. Lean also shows that such a covering exists in every finite dimension. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/point-finite-hilbert-balls/FORMALIZATION.md).
+The [Lean proof](../lean/Conjectures/ErdosRogersStarNumber.lean) gives counterexamples in every dimension from six on. It also proves the lower bound for tilings by translates of a zonotope in every dimension. For an arbitrary convex body, the proof in dimensions one through four assumes the Minkowski–Venkov–McMullen theorem. Dimension five also requires Garber’s theorem. The [formalization notes](../results/erdos-rogers-star-number/FORMALIZATION.md) state both hypotheses and describe the centrally symmetric examples and fine covers of the cube. `scripts/verify_lean.sh` checks and replays the Lean modules.
 
 ## The separable derangement limit
 
