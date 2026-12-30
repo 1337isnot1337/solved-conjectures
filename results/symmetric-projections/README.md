@@ -25,4 +25,4 @@ For $`j=2`$ the body with support function $`1+\varepsilon x_1x_2x_3`$ is not a 
 - [Review and sources](REVIEW.md).
 - [Checker](check.py) for the formulas on the known planar example and for the linear equations with sample groups. The proof does not use it.
 
-**Lean status.** Not formalized. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3264).
+**Lean status:** full. The [Lean formalization](FORMALIZATION.md) proves Theorem 1 and the counterexample for planar projections without assumed results. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3264).

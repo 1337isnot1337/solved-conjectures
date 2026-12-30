@@ -665,6 +665,7 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 | Kenkireth–Sajith–Sasidharan’s questions on multi-word-representability | Complete | [Scope](../results/multi-word-representability/FORMALIZATION.md) |
 | De Bernardi and coauthors on Banach spaces with packing and covering constant 2 | Complete | [Scope](../results/separable-packing-constant/FORMALIZATION.md) |
 | García-Ramos–Li on minimal actions with uniformly positive mean dimension | Complete | [Scope](../results/minimal-upmd/FORMALIZATION.md) |
+| Myroshnychenko–Ryabogin–Saroglou on symmetric projections | Complete | [Scope](../results/symmetric-projections/FORMALIZATION.md) |
 
 The full verification receipts are collected in [Lean verification checkpoints, part 1](lean-checkpoints-1.md), [Lean verification checkpoints, part 2](lean-checkpoints-2.md).
 

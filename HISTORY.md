@@ -1,5 +1,9 @@
 # History
 
+## 30 December 2026 — Lean proof on symmetric projections
+
+New Lean modules prove that [a convex body is a ball if all its projections of a fixed dimension at least three have a complete symmetry](results/symmetric-projections/FORMALIZATION.md).
+
 ## 30 December 2026 — Lean proof on minimal actions and mean dimension
 
 New Lean modules prove that [every countably infinite amenable group has a non-trivial minimal action with uniformly positive mean dimension](results/minimal-upmd/FORMALIZATION.md).

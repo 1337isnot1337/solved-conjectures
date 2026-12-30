@@ -21080,7 +21080,23 @@ run_cmd do
     `MinimalUpmd.HasMeanDimension.unique,
     `MinimalUpmd.hasMeanDimension_of_tendsto,
     `MinimalUpmd.isAmenable_int,
-    `MinimalUpmd.not_uniformlyPositiveMeanDimension_of_finite]
+    `MinimalUpmd.not_uniformlyPositiveMeanDimension_of_finite,
+    `SymmetricProjections.theorem_1,
+    `SymmetricProjections.theorem_1_iff,
+    `SymmetricProjections.theorem_1_of_interior,
+    `SymmetricProjections.body_ball,
+    `SymmetricProjections.planar_counterexample,
+    `SymmetricProjections.question_1_1,
+    `SymmetricProjections.question_4_6,
+    `SymmetricProjections.odd_linear,
+    `SymmetricProjections.complete_iff,
+    `SymmetricProjections.complete_top,
+    `SymmetricProjections.not_complete_bot,
+    `SymmetricProjections.completeSymmetry_proj_closedBall,
+    `SymmetricProjections.radon_injective,
+    `SymmetricProjections.even_constant,
+    `SymmetricProjections.exists_simplex,
+    `SymmetricProjections.simplex_false]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
