@@ -9,7 +9,7 @@ Claude and Cinna Davis · 27 December 2026 · [Tracking issue](https://github.co
 - **Problem G.** The same paper asks how large the omitted set of a non-constant analytic multifunction on the plane can be, and says that no uncountable example is known. Corollary 4 gives every closed polar set.
 - **Several parameters.** A. Eremenko, [*Exceptional values in holomorphic families of entire functions*](https://arxiv.org/pdf/math/0503750), Michigan Mathematical Journal 54 (2006), 687–696. He says it is not clear whether his theorem extends to several parameters and arbitrary closed pluripolar sets. Theorem 1 describes the sets for functions with $`F(z,0)=1`$, and Corollary 3 shows that some closed pluripolar sets do not occur.
 
-Two limits. For Problem G the result covers all closed sets that the theorem of Aupetit and Zraïbi allows. Whether an omitted set must be closed is not discussed. For a family of entire functions without the normalization, suppose no fibre is identically zero. Then each parameter has a neighbourhood in which either all fibres are zero-free or the set of zero-free parameters satisfies (c) of Theorem 1.
+Two limits. For Problem G the result covers all closed sets that the theorem of Aupetit and Zraïbi allows. Whether an omitted set must be closed is not discussed. For a holomorphic family of entire functions without the normalization, suppose no fibre is identically zero. Then each parameter has a neighbourhood in which either all fibres are zero-free or the set of zero-free parameters satisfies (c) of Theorem 1.
 
 ## What was known
 
