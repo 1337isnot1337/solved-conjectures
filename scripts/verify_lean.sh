@@ -12723,6 +12723,16 @@ modules=(
   Conjectures.SeparablePackingConstant.Trees
   Conjectures.SeparablePackingConstant.UniformlyConvex
   Conjectures.SeparablePackingConstant
+  Conjectures.MinimalUpmd.Basic
+  Conjectures.MinimalUpmd.Construct
+  Conjectures.MinimalUpmd.CoverDimension
+  Conjectures.MinimalUpmd.Covering
+  Conjectures.MinimalUpmd.Cubes
+  Conjectures.MinimalUpmd.Marker
+  Conjectures.MinimalUpmd.MarkerLink
+  Conjectures.MinimalUpmd.OrnsteinWeiss
+  Conjectures.MinimalUpmd.Sparse
+  Conjectures.MinimalUpmd
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

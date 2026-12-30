@@ -443,6 +443,8 @@ The Lean module [`UpeHigherMixing.lean`](../lean/Conjectures/UpeHigherMixing.lea
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/minimal-upmd/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/minimal-upmd/REVIEW.md) gives the reviewed version and the points checked, and the [sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/minimal-upmd/SOURCES.md) describe the search for earlier work.
 
+The [Lean proof](../lean/Conjectures/MinimalUpmd.lean) answers [Question 4.48](https://arxiv.org/pdf/2401.10012#page=20) for every countably infinite amenable group. It constructs a nontrivial minimal action and proves that each open cover by two sets, neither dense, has positive mean dimension. For finite groups it proves that no such action exists on a Hausdorff space with more than one point. The [formalization notes](../results/minimal-upmd/FORMALIZATION.md) explain the covering theorem for cubes and the limit along Følner sequences. The package check `scripts/verify_lean.sh` includes all ten modules.
+
 ## García-Ramos–Li on independent pairs in minimal systems
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/independent-pairs-minimal/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/independent-pairs-minimal/REVIEW.md) gives the reviewed version and the points checked, and the [sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/independent-pairs-minimal/SOURCES.md) describe the search for earlier work.

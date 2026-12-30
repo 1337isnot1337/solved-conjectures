@@ -1,5 +1,9 @@
 # History
 
+## 30 December 2026 — Lean proof on minimal actions and mean dimension
+
+New Lean modules prove that [every countably infinite amenable group has a non-trivial minimal action with uniformly positive mean dimension](results/minimal-upmd/FORMALIZATION.md).
+
 ## 30 December 2026 — Lean proof on packing and covering constants
 
 New Lean modules prove that [separable normed spaces and super-reflexive Banach spaces have packing and covering constant below 2](results/separable-packing-constant/FORMALIZATION.md).
