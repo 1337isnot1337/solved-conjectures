@@ -12633,6 +12633,42 @@ modules=(
   Conjectures.FinelyOpenFinitePaths.Tail
   Conjectures.FinelyOpenFinitePaths.Transport
   Conjectures.FinelyOpenFinitePaths
+  Conjectures.PeriodicDecompositionAbelianGroups.Basic
+  Conjectures.PeriodicDecompositionAbelianGroups.Characters
+  Conjectures.PeriodicDecompositionAbelianGroups.CircleCase
+  Conjectures.PeriodicDecompositionAbelianGroups.CompactQuotients
+  Conjectures.PeriodicDecompositionAbelianGroups.Construction
+  Conjectures.PeriodicDecompositionAbelianGroups.Counterexamples
+  Conjectures.PeriodicDecompositionAbelianGroups.Discrete
+  Conjectures.PeriodicDecompositionAbelianGroups.Envelope
+  Conjectures.PeriodicDecompositionAbelianGroups.Examples
+  Conjectures.PeriodicDecompositionAbelianGroups.Extension
+  Conjectures.PeriodicDecompositionAbelianGroups.FullProperty
+  Conjectures.PeriodicDecompositionAbelianGroups.Glue
+  Conjectures.PeriodicDecompositionAbelianGroups.Hump
+  Conjectures.PeriodicDecompositionAbelianGroups.Lattice
+  Conjectures.PeriodicDecompositionAbelianGroups.Lemma6
+  Conjectures.PeriodicDecompositionAbelianGroups.Mean
+  Conjectures.PeriodicDecompositionAbelianGroups.Monothetic
+  Conjectures.PeriodicDecompositionAbelianGroups.Necessity
+  Conjectures.PeriodicDecompositionAbelianGroups.PadicCase
+  Conjectures.PeriodicDecompositionAbelianGroups.Plane
+  Conjectures.PeriodicDecompositionAbelianGroups.Structure
+  Conjectures.PeriodicDecompositionAbelianGroups.Sufficiency
+  Conjectures.PeriodicDecompositionAbelianGroups.ThreeSteps
+  Conjectures.PeriodicDecompositionAbelianGroups
+  Conjectures.NonElementaryGroupWithoutSimpleSections.CompactGroup
+  Conjectures.NonElementaryGroupWithoutSimpleSections.Descent
+  Conjectures.NonElementaryGroupWithoutSimpleSections.Elements
+  Conjectures.NonElementaryGroupWithoutSimpleSections.Forest
+  Conjectures.NonElementaryGroupWithoutSimpleSections.Length
+  Conjectures.NonElementaryGroupWithoutSimpleSections.LocalAction
+  Conjectures.NonElementaryGroupWithoutSimpleSections.LocalVertex
+  Conjectures.NonElementaryGroupWithoutSimpleSections.NonElementary
+  Conjectures.NonElementaryGroupWithoutSimpleSections.Sequences
+  Conjectures.NonElementaryGroupWithoutSimpleSections.SimpleQuotients
+  Conjectures.NonElementaryGroupWithoutSimpleSections.TheGroup
+  Conjectures.NonElementaryGroupWithoutSimpleSections
   Conjectures.NonElementaryGroupWithoutUrs.Chabauty
   Conjectures.NonElementaryGroupWithoutUrs.Conjugates
   Conjectures.NonElementaryGroupWithoutUrs.FiniteIndex

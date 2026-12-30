@@ -1,5 +1,7 @@
 # Lean formalization
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3910) with Claude Opus 5.6. Claude found and wrote the proof for Cinna Davis’s project.
+
 The module [`NonElementaryGroupWithoutUrs`](../../lean/Conjectures/NonElementaryGroupWithoutUrs.lean) proves the Theorem, Lemma 1, Lemma 2, statement (6), Proposition 3 and Remarks 2, 3 and 4 of the [written proof](PROOF.md). It has no hypotheses for published theorems and uses only the axioms `propext`, `Classical.choice` and `Quot.sound`. All names below are in the namespace `NonElementaryGroupWithoutUrs`, unless another one is given. The construction of the groups $`N`$ and $`H'`$ comes from [`SimpleElementaryGroupsRank`](../../lean/Conjectures/SimpleElementaryGroupsRank.lean), and the theory of elementary groups comes from [`AmenableNonElementaryGroup`](../../lean/Conjectures/AmenableNonElementaryGroup.lean).
 
 ## Definitions
@@ -29,7 +31,7 @@ theorem problem_9_5 : ¬ ∀ (G : Type) [Group G] [TopologicalSpace G] [TDLCSC G
     (∀ 𝒳 : Set (ClosedSubgroup G), IsURS 𝒳 → 𝒳 = {botC G} ∨ 𝒳 = {topC G}) → Elementary G
 ```
 
-`main_theorem` says that for every prime $`p\ge5`$ there is a topologically simple t.d.l.c.s.c. group $`S`$ that is not elementary and whose uniformly recurrent subgroups are exactly $`\{1\}`$ and $`\{S\}`$. The group $`S`$ has a closed subgroup with quotient $`\mathrm{SL}_2(\mathbb Q_p)`$, and it is not compactly generated. `problem_9_5` is the negative answer to the question in Problem 9.5 of Caprace and Monod.
+`main_theorem` says that for every prime $`p\ge5`$ there is a topologically simple t.d.l.c.s.c. group $`S`$ that is not elementary and whose uniformly recurrent subgroups are exactly $`\{1\}`$ and $`\{S\}`$. The group $`S`$ has a closed subgroup with quotient $`\mathrm{SL}_2(\mathbb Q_p)`$, and it is not compactly generated. `problem_9_5` answers the second sentence of Problem 9.5 of Caprace and Monod in the negative. It does not give the characterisation asked for in the first sentence.
 
 `remark_4` is the general form. The group $`\mathrm{SL}_2(\mathbb Q_p)`$ is replaced by any topologically perfect t.d.l.c.s.c. group $`P`$ that has no proper closed subgroup of finite index and has compact open subgroups $`U\le K`$ as in Lemma 2 (b). Then $`S`$ has the same properties, and it is not elementary if $`P`$ is not elementary.
 
@@ -57,7 +59,7 @@ theorem problem_9_5 : ¬ ∀ (G : Type) [Group G] [TopologicalSpace G] [TDLCSC G
 | The limit in Section 5 | `Tower.exists_isLimit`, `IsLimit.exists_full`, `IsLimit.topC_mem` | [Limit](../../lean/Conjectures/NonElementaryGroupWithoutUrs/Limit.lean) |
 | Remark 3 | `remark_3` | [RemarkThree](../../lean/Conjectures/NonElementaryGroupWithoutUrs/RemarkThree.lean) |
 
-`lemma_2` holds for every countable linearly ordered set $`\Lambda`$ without a least element and every discrete group $`Q`$ with an action that satisfies `GoodShift`. `proposition_3` also assumes that $`\Lambda`$ is densely ordered. It takes the structure (6) of $`A`$ as the hypothesis `Layer D M QA`, and `layer_next` proves this for the groups $`H_n`$ with $`n\ge2`$. `remark_3` gives the closed subgroup of all $`nq`$ with labels in the proper closed subgroup $`C`$ of $`H`$ (called $`D`$ in the written proof). It shows that this subgroup is cocompact and that its conjugates form a uniformly recurrent subgroup different from $`\{1\}`$ and $`\{H'\}`$.
+`lemma_2` holds for every countable linearly ordered set $`\Lambda`$ without a least element and every discrete group $`Q`$ with an action that satisfies `GoodShift`. `proposition_3` also assumes that $`\Lambda`$ is densely ordered. It takes the structure (6) of $`A`$ as the hypothesis `Layer D M QA`, and `layer_next` proves this for the groups $`H_n`$ with $`n\ge2`$. Under the hypothesis $`H=UC`$, `remark_3` gives the closed subgroup of all $`nq`$ with labels in the proper closed subgroup $`C`$ of $`H`$ (called $`D`$ in the written proof). It shows that this subgroup is cocompact and that its conjugates form a uniformly recurrent subgroup different from $`\{1\}`$ and $`\{H'\}`$.
 
 ## Differences from the written proof
 

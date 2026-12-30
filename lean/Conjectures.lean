@@ -2921,4 +2921,6 @@ import Conjectures.DeepIntersectingShadows
 import Conjectures.ElementarySelfChiefFactor
 import Conjectures.FaithfulUniversalGraphs
 import Conjectures.FinelyOpenFinitePaths
+import Conjectures.PeriodicDecompositionAbelianGroups
+import Conjectures.NonElementaryGroupWithoutSimpleSections
 import Conjectures.NonElementaryGroupWithoutUrs
