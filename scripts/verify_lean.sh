@@ -12772,6 +12772,24 @@ modules=(
   Conjectures.SymmetricProjections.Tournament
   Conjectures.SymmetricProjections.Variation
   Conjectures.SymmetricProjections
+  Conjectures.RandomMonomialLefschetz.Algebra
+  Conjectures.RandomMonomialLefschetz.CompleteIntersection
+  Conjectures.RandomMonomialLefschetz.ConstantP
+  Conjectures.RandomMonomialLefschetz.CorollaryTwo
+  Conjectures.RandomMonomialLefschetz.Counting
+  Conjectures.RandomMonomialLefschetz.Defs
+  Conjectures.RandomMonomialLefschetz.FirstModel
+  Conjectures.RandomMonomialLefschetz.LemmaEight
+  Conjectures.RandomMonomialLefschetz.LemmaSeven
+  Conjectures.RandomMonomialLefschetz.LevelConstant
+  Conjectures.RandomMonomialLefschetz.LevelCount
+  Conjectures.RandomMonomialLefschetz.LevelCritical
+  Conjectures.RandomMonomialLefschetz.LevelSmall
+  Conjectures.RandomMonomialLefschetz.Loss
+  Conjectures.RandomMonomialLefschetz.Prob
+  Conjectures.RandomMonomialLefschetz.TheoremThree
+  Conjectures.RandomMonomialLefschetz.Thresholds
+  Conjectures.RandomMonomialLefschetz
   Conjectures.PureOUnimodality.Basic
   Conjectures.PureOUnimodality.Charge
   Conjectures.PureOUnimodality.Core

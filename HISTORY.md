@@ -1,5 +1,9 @@
 # History
 
+## 30 December 2026 — Lean proof on random monomial algebras
+
+New Lean modules prove [Conjecture 3.9 of Nagel and Petrović](results/random-monomial-lefschetz/FORMALIZATION.md) on the weak Lefschetz property of random monomial algebras.
+
 ## 30 December 2026 — Lean proof on pure O-sequences (partial)
 
 New Lean modules prove that [the smallest codimension of a nonunimodal pure O-sequence of socle degree four is 13](results/pure-o-unimodality/FORMALIZATION.md), with the entries of Problem 3 for r at most 2 and r at least 6.
