@@ -12750,6 +12750,28 @@ modules=(
   Conjectures.TaylorSeriesCentre.Wavelet
   Conjectures.TaylorSeriesCentre.WaveletLimit
   Conjectures.TaylorSeriesCentre
+  Conjectures.SymmetricProjections.Basic
+  Conjectures.SymmetricProjections.Body
+  Conjectures.SymmetricProjections.Calculus
+  Conjectures.SymmetricProjections.Complete
+  Conjectures.SymmetricProjections.ConstMax
+  Conjectures.SymmetricProjections.Contradiction
+  Conjectures.SymmetricProjections.Core
+  Conjectures.SymmetricProjections.Eigen
+  Conjectures.SymmetricProjections.Flow
+  Conjectures.SymmetricProjections.Groups
+  Conjectures.SymmetricProjections.MaxPoints
+  Conjectures.SymmetricProjections.Planar
+  Conjectures.SymmetricProjections.Radon
+  Conjectures.SymmetricProjections.Scalar
+  Conjectures.SymmetricProjections.Simplex
+  Conjectures.SymmetricProjections.SimplexFalse
+  Conjectures.SymmetricProjections.Smooth
+  Conjectures.SymmetricProjections.Smoothing
+  Conjectures.SymmetricProjections.Support
+  Conjectures.SymmetricProjections.Tournament
+  Conjectures.SymmetricProjections.Variation
+  Conjectures.SymmetricProjections
   Conjectures.ZanelloGorensteinInterval.CoeffRing
   Conjectures.ZanelloGorensteinInterval.Construct
   Conjectures.ZanelloGorensteinInterval.Contraction
