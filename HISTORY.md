@@ -1,5 +1,9 @@
 # History
 
+## 30 December 2026 — Lean proof on pure O-sequences (partial)
+
+New Lean modules prove that [the smallest codimension of a nonunimodal pure O-sequence of socle degree four is 13](results/pure-o-unimodality/FORMALIZATION.md), with the entries of Problem 3 for r at most 2 and r at least 6.
+
 ## 30 December 2026 — Lean proof on symmetric projections
 
 New Lean modules prove that [a convex body is a ball if all its projections of a fixed dimension at least three have a complete symmetry](results/symmetric-projections/FORMALIZATION.md).

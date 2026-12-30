@@ -6221,6 +6221,10 @@ The [Lean check](https://github.com/1337isnot1337/solved-conjectures/actions/run
 
 The [Lean proof](../lean/Conjectures/ErdosRogersStarNumber.lean) gives counterexamples in every dimension from six on. It also proves the lower bound for tilings by translates of a zonotope in every dimension. For an arbitrary convex body, the proof in dimensions one through four assumes the Minkowski–Venkov–McMullen theorem. Dimension five also requires Garber’s theorem. The [formalization notes](../results/erdos-rogers-star-number/FORMALIZATION.md) state both hypotheses and describe the centrally symmetric examples and fine covers of the cube. `scripts/verify_lean.sh` checks and replays the Lean modules.
 
+## Migliore–Nagel–Zanello on unimodal pure O-sequences
+
+The Lean module [`PureOUnimodality.lean`](../lean/Conjectures/PureOUnimodality.lean) proves Problem 4 and the table entries for r at most 2 and r at least 6 with no assumption. The entries for r = 3, 4, 5 are conditional on explicit hypotheses for the computer searches and Boyle's theorem. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/pure-o-unimodality/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

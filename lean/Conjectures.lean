@@ -2930,3 +2930,4 @@ import Conjectures.SeparablePackingConstant
 import Conjectures.MinimalUpmd
 import Conjectures.TaylorSeriesCentre
 import Conjectures.SymmetricProjections
+import Conjectures.PureOUnimodality
