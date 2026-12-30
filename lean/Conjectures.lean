@@ -2907,3 +2907,4 @@ import Conjectures.NormalityBeyondPisot
 import Conjectures.ContinuedFractionPatternsMultiples
 import Conjectures.BugeaudLacunaryIrrationality
 import Conjectures.VolterraValues
+import Conjectures.AharoniKormanFishBone

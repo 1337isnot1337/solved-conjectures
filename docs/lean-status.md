@@ -647,6 +647,7 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 | Hou–Wang’s even linear stars and expanded trees | Complete | [Scope](../results/hou-wang-even-linear-stars/FORMALIZATION.md) |
 | Erdős on lemniscate area and transfinite diameter | Complete | [Scope](../results/erdos-continuum-lemniscate-area/FORMALIZATION.md) |
 | Pointwise normality in arbitrary real bases | Complete | [Scope](../results/normality-beyond-pisot/FORMALIZATION.md) |
+| Aharoni–Korman’s fish bone conjecture for bounded width | Complete | [Scope](../results/aharoni-korman-fish-bone/FORMALIZATION.md) |
 
 The full verification receipts are collected in [Lean verification checkpoints, part 1](lean-checkpoints-1.md), [Lean verification checkpoints, part 2](lean-checkpoints-2.md).
 

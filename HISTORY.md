@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Lean proof of the fish bone conjecture for bounded width
+
+New Lean modules prove that [every partially ordered set of finite width has a spine](results/aharoni-korman-fish-bone/FORMALIZATION.md), whatever its cardinality. Dilworth's theorem for infinite posets and Zaguia's theorem are proved on the way.
+
 ## 29 December 2026 — Partial Lean proof on Volterra values of holomorphic operator functions
 
 New Lean modules answer [White’s question on compact operator functions](results/volterra-values/FORMALIZATION.md) and Problems F and G of Baribeau and Ransford, and prove the characterization by closed polar sets for plane domains, all without assumptions. One implication for several parameters assumes three theorems from Hörmander’s book.
