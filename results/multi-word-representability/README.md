@@ -40,4 +40,4 @@ For Question 3 both factors have to be minimal non-word-representable. Such grap
 - [Full proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/multi-word-representability/PROOF.md).
 - [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/multi-word-representability/REVIEW.md).
 
-**Lean status.** Not formalized. The proof does not depend on any computation. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3291).
+**Lean status:** full. The [Lean formalization](FORMALIZATION.md) proves both theorems and the answers to all four questions without assumed results. The proof does not depend on any computation. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3291).

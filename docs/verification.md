@@ -6209,6 +6209,10 @@ The [Lean check](https://github.com/1337isnot1337/solved-conjectures/actions/run
 
 The [Lean proof](../lean/Conjectures/ErdosRogersStarNumber.lean) gives counterexamples in every dimension from six on. It also proves the lower bound for tilings by translates of a zonotope in every dimension. For an arbitrary convex body, the proof in dimensions one through four assumes the Minkowski–Venkov–McMullen theorem. Dimension five also requires Garber’s theorem. The [formalization notes](../results/erdos-rogers-star-number/FORMALIZATION.md) state both hypotheses and describe the centrally symmetric examples and fine covers of the cube. `scripts/verify_lean.sh` checks and replays the Lean modules.
 
+## Kenkireth–Sajith–Sasidharan’s questions on multi-word-representability
+
+The Lean module [`MultiWordRepresentability.lean`](../lean/Conjectures/MultiWordRepresentability.lean) proves both theorems of the note and the answers to all four questions, with the statement on corona products. No published theorem is assumed. A different random graph argument proves Theorem 1, so Lemmas 4 and 5 of the note are not stated in Lean. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/multi-word-representability/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

@@ -1,5 +1,9 @@
 # History
 
+## 30 December 2026 — Lean proof on multi-word-representability
+
+New Lean modules prove [the answers to the four questions of Kenkireth, Sajith and Sasidharan](results/multi-word-representability/FORMALIZATION.md) on covering graphs by word-representable graphs.
+
 ## 30 December 2026 — Lean proof on uniformly recurrent subgroups
 
 New Lean modules prove that [a group whose only uniformly recurrent subgroups are the trivial ones need not be elementary](results/non-elementary-group-without-urs/FORMALIZATION.md). This answers the question in the second sentence of Problem 9.5 of Caprace and Monod.
