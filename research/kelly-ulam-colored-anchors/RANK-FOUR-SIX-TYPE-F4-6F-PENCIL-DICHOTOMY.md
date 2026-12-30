@@ -177,6 +177,47 @@ There is also an explicit midpoint formula on K:
 
 It follows by writing the spectral decompositions of the two parents, averaging their two simple projections and using -2AB=1/(alpha-rho), -2CE=1/(lambda-rho); the doubled eigenspace is the remaining complement. This formula may constrain actual binary midpoint entries and card motions further, but those conditions have not yet been used to close the exceptional branch.
 
+## 6a. Binary midpoint bounds force all four leading multiplicity ratios
+
+The explicit midpoint formula further gives nontrivial unsigned size restrictions, without a bound on total order. At any row i and any x in K,
+because x is perpendicular to ones and F equals 1/2 at all changed entries,
+
+    (F x)_i = sum_(j:D_ij=0) (F_ij-1/2) x_j.
+
+Hence its absolute value is at most half the unsigned mass of x on the unchanged coordinates. We use rows oriented positively; a negative row simply negates the following evaluations.
+
+At a pure g site the formula in section 6 gives (F f)_i=j/(2r_1). The unchanged part of the support of f consists solely of the f+k type of size j, proving |r_1|>=1. At an h+g site it gives (F f)_i=e/(2r_2); the unchanged f support is the pure f type of size e, so |r_2|>=1. These use h·f=l·f=0, y·f=j, z·f=e.
+
+At a pure g site (F h)_i=r_2 m/2, since y·h=0 and l·h=m. The unchanged h support is exactly the h+g type of size n, hence m|r_2|<=n. At an h+g site (F l)_i=-r_1 m/2, by h·l=m and z·l=0. The unchanged l support is the pure g type of size a, hence m|r_1|<=a.
+
+Finally at an h-k site the midpoint formula gives
+
+    (F(h+k))_i=-r_1 n/2,
+
+because (h+k)_i=0, h_i=l_i=1, y_i=z_i=0, h·(h+k)=n and l·(h+k)=0. The only unchanged row types at this site are pure k and h-k itself. The vector h+k has values of absolute one on the former and zero on the latter. Thus n|r_1|<=b. But the product relation from section 6 is |r_1 r_2|=b/m, so this last bound gives n<=m|r_2|. Combined with the opposing bound, we have equality; the ratio r_1/r_2=a/n then gives equality for the other shore as well.
+
+In particular the exceptional nonscalar pencil necessarily satisfies, with sigma the common sign of r_1,r_2,
+
+    r_1=sigma a/m,      r_2=sigma n/m,
+    b=an/m,            a>=m, n>=m.
+
+Equivalently the four leading sizes obey b m=a n. Moreover the midpoint bounds at pure g versus h+g and at h-k versus pure k are saturated. Each term it sums has maximal allowed signed magnitude, so the originally unchanged binary blocks between pure g and h+g have entries
+
+    (1+sigma epsilon_i epsilon_j)/2,
+
+and between h-k and pure k have entries
+
+    (1-sigma epsilon_i epsilon_j)/2,
+
+where epsilon_i is its actual row sign within the indicated type. These statements follow termwise from equality, not from assuming these zero-discrepancy blocks were already uniform.
+
+Substituting the forced ratios into the two separation formulas gives
+
+    alpha-rho= -sigma (a+b+n+m+m j/a)/2,
+    lambda-rho= -sigma (a+b+n+m+m e/n)/2.
+
+In particular a e!=n j in the nonscalar exceptional case, by alpha!=lambda (contrasting with the exact equality forced in the scalar branch). Since the eigenvalues are integers, these two explicit expressions must be integers. The remaining two positive sizes e,j and the unchanged exterior are still unrestricted except for the stated conditions, and this does not yet close the exceptional branch.
+
 ## 7. Audit, scope and attribution
 
 The derivation uses positive unsigned multiplicities and the true Gram inner products of signed columns, not an assumed orthogonal coordinate basis. The polynomial inverse is a coordinate operator on K only, and all pole arguments follow from actual symmetric spectral decompositions. In particular the determinant counts multiplicity of roots, the c-nonzero cases explicitly handle a possible double root at its zero, and the scalar case does not infer a scalar D². The rank-one projection pairs in sections 2–6 are individually perpendicular even though the two pairs need not be mutually perpendicular. The fixed-plane contradictions use two independent old vectors of distinct roots, so they force inclusion of f in their actual span. The inner-product signs and Gram formulas were also checked by direct exact integer substitution on the six signed row types. No cardinality or exterior bound is imposed.
