@@ -169,7 +169,7 @@ function full(A,sh,side){
   return changed.every(Boolean)
  })
 }
-let spectral=0,raw=[0,0,0,0],survivors=[],n1Polys=new Map(),after={},pencilRows={};
+let spectral=0,raw=[0,0,0,0],survivors=[],n1Polys=new Map(),after={},pencilRows={},coupledSigns={};
 for(let L of shapes)for(let R of shapes){
  let C=mm(B,R.G).map(r=>r.map(v=>-v/2)),E=mm(BT,L.G).map(r=>r.map(v=>-v/2));
  for(let FL of L.Fs)for(let FR of R.Fs){
@@ -204,7 +204,21 @@ for(let L of shapes)for(let R of shapes){
     assert(disc>0&&!Array.from({length:disc+1},(_,i)=>i*i).includes(disc),"unseen reducible");
     assert(a!==-tau||b!==nu,"equal visible and unseen factor");
     let z=mv(side?FR:FL,w),split=w[0]*z[1]===w[1]*z[0],key=[split?"split":"coupled",a,b].join(",");
-    pencilRows[key]=(pencilRows[key]||0)+1
+    pencilRows[key]=(pencilRows[key]||0)+1;
+    if(!split){
+      assert(source.type==="6b"&&target.type[0]==="8"&&a===1&&b===-7,"unexpected coupled shape");
+      // Normalize u by the actual leading s row; w is the signed source line vanishing on idx.
+      const X=source.rows,Y=target.rows,sourceTypes=types(source),
+        Delta=X.map(x=>Y.map(y=>side?D(y,x):D(x,y))),
+        s=Delta[sourceTypes.indexOf(idx)],uf=mv(Delta,s).map(z=>z/2),
+        wf=X.map(x=>dot(x,[-T[idx][1],T[idx][0]])),
+        uu=[uf[0],uf[source.sizes[0]]],ww=[wf[0],wf[source.sizes[0]]],
+        fu=mv(side?FR:FL,uu),z=fu.map((v,i)=>2*v+uu[i]);
+      assert(dot(uf,uf)===12&&dot(wf,wf)===4&&dot(s,s)===4,"coupled line norms");
+      let ep=[1,-1].find(e=>z.every((v,i)=>v===3*e*ww[i]));
+      assert(ep!==undefined,"coupled visible tilt");
+      coupledSigns[ep]=(coupledSigns[ep]||0)+1
+    }
    }
   }
  }
@@ -216,4 +230,5 @@ assert([...n1Polys.keys()].sort().join("|")===["1,3,-7,-15,18","1,1,-10,-4,24","
 assert(Object.values(after).flat().reduce((s,v)=>s+v,0)===672,"remaining profiles");
 assert(Object.values(pencilRows).reduce((s,v)=>s+v,0)===396,"nonfull pencil count");
 assert(pencilRows['coupled,1,-7']===24&&Object.keys(pencilRows).filter(k=>k.startsWith('coupled')).length===1,"coupled unseen profile");
-console.log(JSON.stringify({shapes:shapes.map(s=>({type:s.type,actions:s.actions.length,F:s.Fs.length,alphabet:s.good.length})),countStats,spectral,raw,afterCount:survivors.length,n1Polys:[...n1Polys],after,pencilRows},null,2));
+assert(coupledSigns['1']===12&&coupledSigns['-1']===12,"coupled tilt counts");
+console.log(JSON.stringify({shapes:shapes.map(s=>({type:s.type,actions:s.actions.length,F:s.Fs.length,alphabet:s.good.length})),countStats,spectral,raw,afterCount:survivors.length,n1Polys:[...n1Polys],after,pencilRows,coupledSigns},null,2));
