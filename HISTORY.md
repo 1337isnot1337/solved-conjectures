@@ -1,5 +1,9 @@
 # History
 
+## 30 December 2026 — Lean proof of the star-colored clique conjecture
+
+New Lean modules prove [Conjecture 7.1 of Chen, Liu, Qi and Yang for every order](results/ordered-star-cliques/FORMALIZATION.md), with the case of equality, the structure near equality and the exact large-order maximum for the related triple systems.
+
 ## 30 December 2026 — Lean proof on point-finite ball coverings of Hilbert spaces
 
 New Lean modules prove that [no infinite-dimensional Hilbert space has a point-finite covering by closed balls of positive radius](results/point-finite-hilbert-balls/FORMALIZATION.md), which answers Problem 6.3 of De Bernardi, Russo and Somaglia.

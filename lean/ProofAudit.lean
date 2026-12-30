@@ -20829,7 +20829,17 @@ run_cmd do
     `PointFiniteHilbertBalls.exists_final_good,
     `PointFiniteHilbertBalls.touch_only,
     `PointFiniteHilbertBalls.finite_large_balls,
-    `PointFiniteHilbertBalls.exists_small_ball_region]
+    `PointFiniteHilbertBalls.exists_small_ball_region,
+    `OrderedStarCliques.ordered_star_bound,
+    `OrderedStarCliques.star_clique_max,
+    `OrderedStarCliques.star_clique_equality,
+    `OrderedStarCliques.star_colored_not_ordered,
+    `OrderedStarCliques.near_extremal,
+    `OrderedStarCliques.modelSys_free,
+    `OrderedStarCliques.modelSys_total,
+    `OrderedStarCliques.triple_theorem,
+    `OrderedStarCliques.cMax_eq_natDegree,
+    `OrderedStarCliques.cMax_eq_choose]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

@@ -2913,3 +2913,4 @@ import Conjectures.LeastPlanarUniversal
 import Conjectures.HausdorffMeasuresPlaneLine
 import Conjectures.ErdosRogersStarNumber
 import Conjectures.PointFiniteHilbertBalls
+import Conjectures.OrderedStarCliques

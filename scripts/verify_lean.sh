@@ -12487,6 +12487,29 @@ modules=(
   Conjectures.PointFiniteHilbertBalls.Spheres
   Conjectures.PointFiniteHilbertBalls.Touching
   Conjectures.PointFiniteHilbertBalls
+  Conjectures.OrderedStarCliques.Array
+  Conjectures.OrderedStarCliques.Basic
+  Conjectures.OrderedStarCliques.Classes
+  Conjectures.OrderedStarCliques.Constant
+  Conjectures.OrderedStarCliques.Construct
+  Conjectures.OrderedStarCliques.Deficit
+  Conjectures.OrderedStarCliques.Embed
+  Conjectures.OrderedStarCliques.Equal
+  Conjectures.OrderedStarCliques.Exact
+  Conjectures.OrderedStarCliques.Fewer
+  Conjectures.OrderedStarCliques.HighDegree
+  Conjectures.OrderedStarCliques.Limit
+  Conjectures.OrderedStarCliques.Model
+  Conjectures.OrderedStarCliques.More
+  Conjectures.OrderedStarCliques.NearExtremal
+  Conjectures.OrderedStarCliques.Prune
+  Conjectures.OrderedStarCliques.Sample
+  Conjectures.OrderedStarCliques.Stability
+  Conjectures.OrderedStarCliques.Structure
+  Conjectures.OrderedStarCliques.TripleMax
+  Conjectures.OrderedStarCliques.Triples
+  Conjectures.OrderedStarCliques.Typical
+  Conjectures.OrderedStarCliques
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

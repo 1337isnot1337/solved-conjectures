@@ -6187,6 +6187,10 @@ The [Lean check](https://github.com/1337isnot1337/solved-conjectures/actions/run
 
 The [Lean proof](../lean/Conjectures/ErdosRogersStarNumber.lean) gives counterexamples in every dimension from six on. It also proves the lower bound for tilings by translates of a zonotope in every dimension. For an arbitrary convex body, the proof in dimensions one through four assumes the Minkowski–Venkov–McMullen theorem. Dimension five also requires Garber’s theorem. The [formalization notes](../results/erdos-rogers-star-number/FORMALIZATION.md) state both hypotheses and describe the centrally symmetric examples and fine covers of the cube. `scripts/verify_lean.sh` checks and replays the Lean modules.
 
+## Chen–Liu–Qi–Yang’s star-colored clique conjecture
+
+The Lean module [`OrderedStarCliques.lean`](../lean/Conjectures/OrderedStarCliques.lean) proves all three theorems of the note: the bound $`s\,t(n,q)`$ for every $`n`$ with its case of equality, the structure of systems near the maximum, and the exact maximum with all extremal systems for triples at sufficiently large orders. No published theorem is assumed. As in the note, the large-order thresholds are not explicit. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/ordered-star-cliques/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite
