@@ -21207,7 +21207,13 @@ run_cmd do
     `JohansenHellesethKholosha.goldSum_eq_goldSum_gcd_of_n_mem,
     `JohansenHellesethKholosha.generatorIndependence_of_finrank_mem,
     `JohansenHellesethKholosha.companionSum_one,
-    `JohansenHellesethKholosha.companionSum_eq_kloosterman]
+    `JohansenHellesethKholosha.companionSum_eq_kloosterman,
+    `LyonGammaMedian.strictAntiOn_lyon,
+    `LyonGammaMedian.median_second_deriv_pos,
+    `LyonGammaMedian.median_strictConvexOn,
+    `LyonGammaMedian.stirling_remainder,
+    `LyonGammaMedian.stirling_remainder_pos,
+    `LyonGammaMedian.gammaMeasure_med]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

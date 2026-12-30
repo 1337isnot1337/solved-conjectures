@@ -1,5 +1,9 @@
 # History
 
+## 30 December 2026 — Lean proof of Lyon's conjecture
+
+New Lean modules prove [that the transformed gamma median decreases strictly](results/lyon-gamma-median/FORMALIZATION.md) for every positive shape.
+
 ## 30 December 2026 — Lean reductions for the Johansen–Helleseth–Kholosha sums (partial)
 
 A new Lean module checks [the reductions of both identities and some small cases](results/johansen-helleseth-kholosha/FORMALIZATION.md). The main steps are not formalized.

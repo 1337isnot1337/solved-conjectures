@@ -6237,6 +6237,10 @@ The [Lean proof](../lean/Conjectures/ErdosRogersStarNumber.lean) gives counterex
 
 The [Lean proof](../lean/Conjectures/ErdosPurdyStrausAreas.lean) constructs a set of $`n`$ points with area ratio $`\lfloor(n-1)/2\rfloor`$ for every $`n\ge3`$. For six points, Lean proves that the minimum is 2 and classifies the sets attaining it. For $`n\ge6`$, it proves the lower bound and classifies equality when at least $`\lfloor(n-1)/2\rfloor+1`$ points lie on one line. The general lower bound and equality classification still depend on [`OddGeneralPosition`](../results/erdos-purdy-straus-areas/FORMALIZATION.md), an unproved statement about sets of odd cardinality. Run `scripts/verify_lean.sh` to check and replay all 11 modules.
 
+## Lyon's conjecture
+
+The Lean module [`LyonGammaMedian.lean`](../lean/Conjectures/LyonGammaMedian.lean) proves the monotonicity for every positive shape, including the Berg–Pedersen facts that are used. The finite checks are kernel reductions. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/lyon-gamma-median/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite
