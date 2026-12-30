@@ -1,5 +1,9 @@
 # History
 
+## 30 December 2026 — Lean proof on Taylor series and the choice of the centre
+
+New Lean modules prove that [both parts of Problem 5.21 of Hayman and Lingham have the answer no](results/taylor-series-centre/FORMALIZATION.md).
+
 ## 30 December 2026 — Lean proof on minimal actions and mean dimension
 
 New Lean modules prove that [every countably infinite amenable group has a non-trivial minimal action with uniformly positive mean dimension](results/minimal-upmd/FORMALIZATION.md).
