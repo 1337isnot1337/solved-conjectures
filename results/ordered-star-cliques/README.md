@@ -21,6 +21,6 @@ In [Construction 2](https://arxiv.org/pdf/2511.17000v1#page=3), the same extra v
 
 The large-order threshold is unspecified. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ordered-star-cliques/REVIEW.md) gives sources and independent checks of all three theorems. The written proofs use no computation.
 
-**Lean status:** full. The [Lean formalization](FORMALIZATION.md) proves all three theorems without assumptions.
+**Lean status:** full. The [Lean formalization](FORMALIZATION.md) proves all three theorems, including the classification of equality and the near-extremal systems.
 
 [Research issue](https://github.com/1337isnot1337/solved-conjectures/issues/3313)

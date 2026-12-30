@@ -1,5 +1,7 @@
 # Lean formalization
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3899) with Claude Opus 5.6. OpenAI Codex and Cinna Davis wrote the proof.
+
 The three theorems of the [written proof](PROOF.md) are proved in Lean 4 without extra hypotheses. The final statements are in [OrderedStarCliques.lean](../../lean/Conjectures/OrderedStarCliques.lean) and the modules it imports. All names below are in the namespace `OrderedStarCliques`.
 
 ## Definitions

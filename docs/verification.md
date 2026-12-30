@@ -691,6 +691,8 @@ The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/mai
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ordered-star-cliques/PROOF.md) uses maximal lists and Hall’s theorem for equality. A countable random sample describes all near-extremal systems, including the extra possibilities when the numbers of colors and stars agree. With a fixed matching bound the application to triples gives an exact formula at sufficiently large orders. Its additive constant for more colors than stars is a finite inclusion-exclusion formula on the centers. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ordered-star-cliques/REVIEW.md) covers all three sections. No computational check is needed.
 
+The [Lean proof](../lean/Conjectures/OrderedStarCliques.lean) gives the exact bound and the equality case for $`1\le q\le s`$ at every order. The stability theorem assumes $`2\le q\le s`$. For triples, the proof gives the maximum and all systems attaining it for fixed $`q\ge2`$ and matching bound $`s\ge0`$ once the order is large enough. The [formalization notes](../results/ordered-star-cliques/FORMALIZATION.md) give the precise statements checked by `scripts/verify_lean.sh`.
+
 ## Gerbner–Tompkins–Zhou on expansions with bounded matching number
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gtz-expansion-matching/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gtz-expansion-matching/REVIEW.md) gives the reviewed versions, the points checked and the search for earlier work.
@@ -6188,10 +6190,6 @@ The [Lean check](https://github.com/1337isnot1337/solved-conjectures/actions/run
 ## Erdős–Rogers on the star number of coverings
 
 The [Lean proof](../lean/Conjectures/ErdosRogersStarNumber.lean) gives counterexamples in every dimension from six on. It also proves the lower bound for tilings by translates of a zonotope in every dimension. For an arbitrary convex body, the proof in dimensions one through four assumes the Minkowski–Venkov–McMullen theorem. Dimension five also requires Garber’s theorem. The [formalization notes](../results/erdos-rogers-star-number/FORMALIZATION.md) state both hypotheses and describe the centrally symmetric examples and fine covers of the cube. `scripts/verify_lean.sh` checks and replays the Lean modules.
-
-## Chen–Liu–Qi–Yang’s star-colored clique conjecture
-
-The Lean module [`OrderedStarCliques.lean`](../lean/Conjectures/OrderedStarCliques.lean) proves all three theorems of the note: the bound $`s\,t(n,q)`$ for every $`n`$ with its case of equality, the structure of systems near the maximum, and the exact maximum with all extremal systems for triples at sufficiently large orders. No published theorem is assumed. As in the note, the large-order thresholds are not explicit. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/ordered-star-cliques/FORMALIZATION.md).
 
 ## The separable derangement limit
 
