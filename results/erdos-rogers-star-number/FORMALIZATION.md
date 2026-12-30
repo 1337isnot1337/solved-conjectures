@@ -1,9 +1,11 @@
 # Lean formalization of the Erdős–Rogers star number results
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3896) with Claude Opus 5.6. OpenAI Codex wrote the mathematical arguments with Cinna Davis.
+
 The Lean development covers the three written proofs in this folder.
 
-- [PROOF.md](PROOF.md) and [SIX.md](SIX.md), the tilings below the conjectured bound, have no unproved hypothesis.
-- [TRANSLATES.md](TRANSLATES.md), tilings by translates of one convex body, is proved without unproved hypotheses for zonotopes. For general convex bodies in dimensions one through five it is proved from two published theorems, which are named hypotheses.
+- Lean proves the counterexamples in [PROOF.md](PROOF.md) and [SIX.md](SIX.md) without assuming either published theorem below.
+- For [tilings by translates](TRANSLATES.md), Lean proves the bound for zonotopes in all dimensions. For a general convex body it uses the Minkowski–Venkov–McMullen theorem through dimension four and both published theorems in dimension five.
 
 The entry point is [ErdosRogersStarNumber.lean](../../lean/Conjectures/ErdosRogersStarNumber.lean). All names below are in the namespace `ErdosRogersStarNumber`. The proofs use only the axioms `propext`, `Classical.choice` and `Quot.sound`.
 
@@ -43,7 +45,7 @@ Every periodic convex tiling has finitely many tiles up to translation, by `IsCo
 | `zonotope_multiplicity`, `zonotope_contacts` | The multiplicity theorem and the contact bounds for zonotopal tiles in every dimension. |
 | `brick_tiling`, `brick_star` | The brick tiling, in which every tile meets exactly $`2^{d+1}-1`$ tiles, itself included. |
 | `brickCenters_sub`, `brick_contactDim` | The brick centers are closed under subtraction, and every contact between different bricks has dimension $`d-1`$. |
-| `contacts_of_multiplicity` | Multiplicity $`2^d`$ of the doubled tiles implies the contact bounds. |
+| `contacts_of_multiplicity` | For a tiling by translates of a body symmetric about the origin, the contact bounds follow if the doubled tiles cover almost every point exactly $`2^d`$ times. |
 | `dichotomy` | The separation of opposite facets by packing, equation (6) of the written proof. |
 | `paired_smul` | The lemma for three-dimensional faces, equation (7). |
 | `nonsymmetric_smul` | The equation for faces without central symmetry, equation (10). |
@@ -51,7 +53,7 @@ Every periodic convex tiling has finitely many tiles up to translation, by `IsCo
 | `multiplicity_voronoi_five` | Multiplicity in dimension five for lattice Voronoi cells with these conditions, for every tiling by translates. |
 | `translates_multiplicity`, `translates_contacts` | The multiplicity theorem and the contact bounds for every convex body in dimensions $`1\le d\le5`$, from the two hypotheses below. |
 | `translates_multiplicity_four`, `translates_contacts_four` | The same for $`1\le d\le4`$, from the first hypothesis only. |
-| `translates_star_five` | In dimension five every tile meets at least 63 tiles, itself included. |
+| `translates_star_five` | Under both published hypotheses, every tile in a five-dimensional tiling by translates meets at least 63 tiles, including itself. |
 
 **Lean excerpt**
 
@@ -63,7 +65,7 @@ theorem translates_contacts (hM : MinkowskiVenkovMcMullen) (hG : GarberVoronoiFi
 
 ## The two published theorems
 
-These two statements are hypotheses of the general theorems in dimensions one through five. They are not proved in Lean.
+Lean takes both statements as hypotheses for the five-dimensional theorem. The separate proof through dimension four needs only the first.
 
 - `MinkowskiVenkovMcMullen`. If translates of a convex body tile $`\mathbb R^d`$ with $`d\ge1`$, not necessarily face to face, then the body is a centrally symmetric polytope with centrally symmetric facets, and it also has a face-to-face lattice tiling. The published theorem also describes the belts of the polytope and has a converse. Neither is used, so neither is part of the hypothesis.
 - `GarberVoronoiFive`. A convex body that tiles $`\mathbb R^5`$ face to face by translates is affinely equivalent to the Voronoi cell of a full lattice.

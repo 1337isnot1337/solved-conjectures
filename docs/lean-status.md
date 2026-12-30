@@ -649,6 +649,7 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 | Pointwise normality in arbitrary real bases | Complete | [Scope](../results/normality-beyond-pisot/FORMALIZATION.md) |
 | Aharoni–Korman’s fish bone conjecture for bounded width | Complete | [Scope](../results/aharoni-korman-fish-bone/FORMALIZATION.md) |
 | Fremlin’s question on invariant measures of homogeneous compact spaces | Complete | [Scope](../results/homogeneous-compact-two-invariant-measures/FORMALIZATION.md) |
+| Huynh and coauthors on a least graph containing every planar graph | Complete | [Scope](../results/least-planar-universal/FORMALIZATION.md) |
 
 The full verification receipts are collected in [Lean verification checkpoints, part 1](lean-checkpoints-1.md), [Lean verification checkpoints, part 2](lean-checkpoints-2.md).
 

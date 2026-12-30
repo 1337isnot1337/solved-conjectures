@@ -169,7 +169,9 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 
 ## Fremlin’s question on Hausdorff measures of the plane and the line
 
-The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hausdorff-measures-plane-line/PROOF.md) is written and uses no computation, so there is no checker. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hausdorff-measures-plane-line/REVIEW.md) gives the reviewed version, the points checked, the theorems used without checking and the search for earlier work.
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hausdorff-measures-plane-line/PROOF.md) uses no numerical computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hausdorff-measures-plane-line/REVIEW.md) gives the reviewed version, the points checked, the theorems used without checking and the search for earlier work.
+
+The Lean module [`HausdorffMeasuresPlaneLine.lean`](../lean/Conjectures/HausdorffMeasuresPlaneLine.lean) proves that the spaces are isomorphic under the continuum hypothesis and are not isomorphic if `nonN < covN`. Without either assumption it proves that neither an isomorphism nor its inverse can be Borel measurable. The [formalization notes](../results/hausdorff-measures-plane-line/FORMALIZATION.md) cover the extension to subspaces in Remark 2. The relative consistency arguments needed for independence from ZFC remain outside Lean. `scripts/verify_lean.sh` checks and replays the Lean modules.
 
 ## Banakh–Protasov on cellular coarse structures
 
@@ -310,6 +312,8 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 ## Huynh and coauthors on a least graph containing every planar graph
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/least-planar-universal/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/least-planar-universal/REVIEW.md) gives the reviewed versions, the points checked and the limits of the search for earlier work.
+
+The Lean module [`LeastPlanarUniversal.lean`](../lean/Conjectures/LeastPlanarUniversal.lean) constructs two countable graphs that each contain every finite or countably infinite planar graph. No graph containing all those planar graphs embeds in both. The copies need not be induced. Lean calls a graph planar when every finite induced subgraph has a crossing-free straight-line drawing. The [formalization notes](../results/least-planar-universal/FORMALIZATION.md) explain this definition and the separate result on faces of genus-zero rotation systems. `scripts/verify_lean.sh` checks and replays the Lean modules.
 
 ## Huynh and coauthors on universal graphs for list colouring
 
@@ -6179,7 +6183,7 @@ The [Lean check](https://github.com/1337isnot1337/solved-conjectures/actions/run
 
 ## Erdős–Rogers on the star number of coverings
 
-The Lean module [`ErdosRogersStarNumber.lean`](../lean/Conjectures/ErdosRogersStarNumber.lean) proves without assumptions the tilings below the conjectured bound for every $`n\ge6`$, the centrally symmetric tilings in high dimensions, the fine covers of the cube, and the lower bound for tilings by translates of a zonotope. For translates of a general convex body in dimensions one through five the bound is proved from the hypotheses `MinkowskiVenkovMcMullen` and, for dimension five, `GarberVoronoiFive`. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-rogers-star-number/FORMALIZATION.md).
+The [Lean proof](../lean/Conjectures/ErdosRogersStarNumber.lean) gives counterexamples in every dimension from six on. It also proves the lower bound for tilings by translates of a zonotope in every dimension. For an arbitrary convex body, the proof in dimensions one through four assumes the Minkowski–Venkov–McMullen theorem. Dimension five also requires Garber’s theorem. The [formalization notes](../results/erdos-rogers-star-number/FORMALIZATION.md) state both hypotheses and describe the centrally symmetric examples and fine covers of the cube. `scripts/verify_lean.sh` checks and replays the Lean modules.
 
 ## The separable derangement limit
 
