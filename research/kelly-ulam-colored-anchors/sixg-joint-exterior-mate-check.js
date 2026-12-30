@@ -238,5 +238,25 @@ assert(eq([stats.b[2].shared,stats.b[3].shared,stats.u[2].shared,stats.u[3].shar
 assert(eq([stats.b[2].degree,stats.b[3].degree,stats.u[2].degree,stats.u[3].degree],[96,84,30,0]),"degree check profile counts");
 assert(eq([stats.b[2].joint,stats.b[3].joint,stats.u[2].joint,stats.u[3].joint],[12,0,0,0]),"joint counts");
 assert(finalProfiles.length===12,"12 exact profile-cross realizations");
-console.log(JSON.stringify({stats,finalProfiles},null,2));
+
+// All surviving finite core pairs are equivalent under shore exchange, full
+// graph complementation, and within-shore pair-preserving relabeling.
+const rowTypes=T.flatMap(t=>[t,t.map(x=>-x)]),DD0=rowTypes.map(a=>rowTypes.map(b=>ds(a,b)));
+const pairMaps=perms([0,1,2]).flatMap(p=>Array.from({length:8},(_,m)=>p.flatMap((j,i)=>[2*j+(m>>i&1),2*j+1-(m>>i&1)])));
+const transpose=A=>A[0].map((_,i)=>A.map(r=>r[i]));
+const canonical=finalProfiles[0],equiv=[];
+for(let target of finalProfiles){
+ let witness=null;
+ for(let ex of [0,1])for(let comp of [0,1]){
+  let H=canonical.H.map(h=>h.map((r,i)=>r.map((x,j)=>comp?(i===j?0:1-x):x))),
+      C=canonical.c.map(r=>r.map(x=>comp?1-x:x)), DD=DD0.map(r=>r.map(x=>comp?-x:x));
+  if(ex){H=H.slice().reverse();C=transpose(C);DD=transpose(DD)}
+  let L=pairMaps.filter(q=>q.every((j,i)=>q.every((k,h)=>H[0][i][h]===target.H[0][j][k]))),
+      R=pairMaps.filter(q=>q.every((j,i)=>q.every((k,h)=>H[1][i][h]===target.H[1][j][k])));
+  for(let l of L)for(let r of R)if(l.every((j,i)=>r.every((k,h)=>C[i][h]===target.c[j][k]&&DD[i][h]===DD0[j][k])))witness={ex,comp,l,r}
+ }
+ assert(witness!==null,"single canonical signed core pair");
+ equiv.push(witness)
+}
+console.log(JSON.stringify({stats,finalProfiles,canonical,equiv},null,2));
 
