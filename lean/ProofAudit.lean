@@ -20994,7 +20994,22 @@ run_cmd do
     `NonElementaryGroupWithoutSimpleSections.lemma_6c,
     `NonElementaryGroupWithoutSimpleSections.lemma_7,
     `NonElementaryGroupWithoutSimpleSections.proposition_8,
-    `NonElementaryGroupWithoutSimpleSections.no_quotient]
+    `NonElementaryGroupWithoutSimpleSections.no_quotient,
+    `NonElementaryGroupWithoutUrs.main_theorem,
+    `NonElementaryGroupWithoutUrs.problem_9_5,
+    `NonElementaryGroupWithoutUrs.remark_4,
+    `NonElementaryGroupWithoutUrs.remark_3,
+    `NonElementaryGroupWithoutUrs.lemma_1,
+    `NonElementaryGroupWithoutUrs.lemma_2,
+    `NonElementaryGroupWithoutUrs.statement_6,
+    `NonElementaryGroupWithoutUrs.layer_next,
+    `NonElementaryGroupWithoutUrs.proposition_3,
+    `NonElementaryGroupWithoutUrs.serre,
+    `NonElementaryGroupWithoutUrs.PadicGroup.not_elementary,
+    `NonElementaryGroupWithoutUrs.PadicGroup.isPerfect_SL,
+    `NonElementaryGroupWithoutUrs.PadicGroup.noFin_SL,
+    `NonElementaryGroupWithoutUrs.PropF.smul_eq,
+    `NonElementaryGroupWithoutUrs.metrizableSpace_sub]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

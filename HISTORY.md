@@ -1,5 +1,9 @@
 # History
 
+## 30 December 2026 — Lean proof on uniformly recurrent subgroups
+
+New Lean modules prove that [a group whose only uniformly recurrent subgroups are the trivial ones need not be elementary](results/non-elementary-group-without-urs/FORMALIZATION.md). This answers the question in the second sentence of Problem 9.5 of Caprace and Monod.
+
 ## 30 December 2026 — Lean proof on simple sections of non-elementary groups
 
 New Lean modules prove that [a compactly generated non-elementary group need not have a section in the class of non-discrete, compactly generated, topologically simple groups](results/non-elementary-group-without-simple-sections/FORMALIZATION.md). This gives negative answers to Problem 9.2 of Caprace and Monod and Problem 19.70 of the Kourovka Notebook.

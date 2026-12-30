@@ -12669,6 +12669,23 @@ modules=(
   Conjectures.NonElementaryGroupWithoutSimpleSections.SimpleQuotients
   Conjectures.NonElementaryGroupWithoutSimpleSections.TheGroup
   Conjectures.NonElementaryGroupWithoutSimpleSections
+  Conjectures.NonElementaryGroupWithoutUrs.Chabauty
+  Conjectures.NonElementaryGroupWithoutUrs.Conjugates
+  Conjectures.NonElementaryGroupWithoutUrs.FiniteIndex
+  Conjectures.NonElementaryGroupWithoutUrs.Labels
+  Conjectures.NonElementaryGroupWithoutUrs.Layer
+  Conjectures.NonElementaryGroupWithoutUrs.LemmaTwo
+  Conjectures.NonElementaryGroupWithoutUrs.Limit
+  Conjectures.NonElementaryGroupWithoutUrs.PadicGroup
+  Conjectures.NonElementaryGroupWithoutUrs.PropThree
+  Conjectures.NonElementaryGroupWithoutUrs.PropertyF
+  Conjectures.NonElementaryGroupWithoutUrs.RemarkThree
+  Conjectures.NonElementaryGroupWithoutUrs.SLTwo
+  Conjectures.NonElementaryGroupWithoutUrs.Sequence
+  Conjectures.NonElementaryGroupWithoutUrs.Serre
+  Conjectures.NonElementaryGroupWithoutUrs.Shift
+  Conjectures.NonElementaryGroupWithoutUrs.Start
+  Conjectures.NonElementaryGroupWithoutUrs
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

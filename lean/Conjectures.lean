@@ -2923,3 +2923,4 @@ import Conjectures.FaithfulUniversalGraphs
 import Conjectures.FinelyOpenFinitePaths
 import Conjectures.PeriodicDecompositionAbelianGroups
 import Conjectures.NonElementaryGroupWithoutSimpleSections
+import Conjectures.NonElementaryGroupWithoutUrs

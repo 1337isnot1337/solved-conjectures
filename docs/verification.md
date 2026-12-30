@@ -949,7 +949,9 @@ The [Lean proof](../lean/Conjectures/ElementarySelfChiefFactor.lean) constructs 
 
 ## Caprace and Monod on uniformly recurrent subgroups
 
-Read the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-elementary-group-without-urs/PROOF.md). It uses no computation, so there is no program to run. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-elementary-group-without-urs/AUDIT.md) lists the results it takes from the literature and the independent readings.
+The written [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-elementary-group-without-urs/PROOF.md) uses no computation. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-elementary-group-without-urs/AUDIT.md) lists the results it takes from the literature and the independent readings.
+
+For each prime $`p\ge5`$, the [Lean proof](../lean/Conjectures/NonElementaryGroupWithoutUrs.lean) constructs a non-elementary, topologically simple, totally disconnected locally compact second countable group whose only uniformly recurrent subgroups are the two trivial ones. This answers the second question in [Problem 9.5](https://arxiv.org/pdf/1801.05187#page=8). The first asks for a characterisation, which remains open. The examples are not compactly generated. The [formalization notes](../results/non-elementary-group-without-urs/FORMALIZATION.md) give the Lean statements. The package check `scripts/verify_lean.sh` includes all seventeen modules.
 
 ## Caprace and Monod on topologically simple elementary groups
 
