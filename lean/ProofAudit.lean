@@ -21177,7 +21177,16 @@ run_cmd do
     `PureOUnimodality.not_forces_three,
     `PureOUnimodality.not_forces_four,
     `PureOUnimodality.not_forces_five,
-    `PureOUnimodality.not_forces_six]
+    `PureOUnimodality.not_forces_six,
+    `ErdosPurdyStrausAreas.sharp_ratio_six,
+    `ErdosPurdyStrausAreas.equality_cases_six,
+    `ErdosPurdyStrausAreas.exists_card_hasAreaRatio,
+    `ErdosPurdyStrausAreas.IsExtremalShape.hasAreaRatio,
+    `ErdosPurdyStrausAreas.classification_of_long_line,
+    `ErdosPurdyStrausAreas.sharp_ratio_of_oddGeneralPosition,
+    `ErdosPurdyStrausAreas.equality_cases_of_oddGeneralPosition,
+    `ErdosPurdyStrausAreas.rows_odd_equivalent_iff,
+    `ErdosPurdyStrausAreas.area_le_of_triangle_le]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

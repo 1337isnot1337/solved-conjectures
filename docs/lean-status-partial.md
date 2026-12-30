@@ -192,3 +192,4 @@ These results have a Lean proof of part of the stated claim, or a proof that ass
 | Erdős–Rogers on the star number of coverings | Partial | [Scope](../results/erdos-rogers-star-number/FORMALIZATION.md) |
 | Paths of finite length to the boundary of a finely open set | Partial | [Scope](../results/finely-open-finite-paths/FORMALIZATION.md) |
 | Migliore–Nagel–Zanello on unimodal pure O-sequences | Partial | [Scope](../results/pure-o-unimodality/FORMALIZATION.md) |
+| Erdős–Purdy–Straus triangle area ratio | Partial | [Scope](../results/erdos-purdy-straus-areas/FORMALIZATION.md) |

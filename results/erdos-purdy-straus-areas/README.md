@@ -30,8 +30,8 @@ A cube-root inequality in Dawid Trela’s proof of Proposition 4.1, <https://arx
 * Classification of all sets attaining the bound, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-straus-areas/EQUALITY.md>
 * Sources, checks on the argument and scope of the literature search, <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-straus-areas/REVIEW.md>
 
-OpenAI Codex developed the argument combining the boundary counts with the corner areas and wrote the proof. The proof is unrefereed. It uses no computer enumeration and has no Lean verification.
-**Lean status:** none. The written proofs have separate formalization goals. Each theorem is a statement with a proof placeholder.
+OpenAI Codex developed the argument combining the boundary counts with the corner areas and wrote the proof. The proof is unrefereed. It uses no computer enumeration. Lean verifies only part of it, as described below.
+**Lean status:** partial. The [Lean formalization](FORMALIZATION.md) proves both theorems for n = 6 and for sets with many points on a line, and the upper bound for every n ≥ 6. The general theorems are proved there from one unproved proposition about odd orders. The written proofs also have separate formalization goals, each a statement with a proof placeholder.
 
 [erdos-purdy-straus-triangle-area-ratio](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-purdy-straus-triangle-area-ratio) · [erdos-purdy-straus-equality](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-purdy-straus-equality)
 
