@@ -1,5 +1,7 @@
 # Lean formalization of the minimal bases at consecutive orders
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3928) with Claude Sonnet 5.6.
+
 The target is the [theorem of this result](README.md). Lean proves it for every $`h\ge5`$ with no extra hypothesis. The case $`h=4`$ assumes one published lemma, Lemma 5.2 of [Pilatte, arXiv 2303.09659v3](https://arxiv.org/pdf/2303.09659v3), which is not proved in Lean. The formalization is therefore partial.
 
 [Lean source](../../lean/Conjectures/ErdosNathansonSimultaneousOrders.lean) with its [modules](../../lean/Conjectures/ErdosNathansonSimultaneousOrders/). All names below are in the namespace `ErdosNathansonSimultaneousOrders`.

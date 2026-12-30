@@ -1,5 +1,7 @@
 # Lean formalization of Lyon's conjecture
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3929) with Claude Opus 5.6.
+
 The statement of [PROOF.md](PROOF.md) is formalized in full: the function $`A(a)=2^{1/a}m(a)-a`$ is strictly decreasing on $`(0,\infty)`$, where $`m(a)`$ is the median of the gamma distribution of shape $`a`$ and unit scale. No published theorem is left as a hypothesis. All finite checks are kernel reductions; `native_decide` is not used. The only axioms used are `propext`, `Classical.choice` and `Quot.sound`.
 
 [Lean source](../../lean/Conjectures/LyonGammaMedian.lean), with the parts in [lean/Conjectures/LyonGammaMedian](../../lean/Conjectures/LyonGammaMedian).
