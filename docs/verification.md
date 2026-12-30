@@ -535,6 +535,8 @@ The Lean module [`PlanarFanBlowups.lean`](../lean/Conjectures/PlanarFanBlowups.l
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/deep-intersecting-shadows/PROOF.md) reduces the odd-order maximum to a comparison of two levels. It uses a boundary estimate and strict shadow expansion to prove eventual equality, then a matching argument to compare successive finite levels. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/deep-intersecting-shadows/REVIEW.md) identifies the checked versions, prior counterexamples, and the remaining finite problem of Li and Wu. No computation is required.
 
+For fixed $`t,k\ge1`$, the [Lean proof](../lean/Conjectures/DeepIntersectingShadows.lean) gives the exact maximum and an attaining family for all sufficiently large $`n`$ with $`n+t`$ odd. The [formalization notes](../results/deep-intersecting-shadows/FORMALIZATION.md) list the finite ranges and explain which families are classified in the shadow problem. The command `scripts/verify_lean.sh` also checks the reduction of Li and Wu.
+
 ## Balachandran and coauthors on intersecting families with distinct set sizes
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/distinct-size-fractional-families/PROOF.md) is written. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/distinct-size-fractional-families/REVIEW.md) records who read it. The following check uses only the Python standard library.
@@ -933,7 +935,9 @@ Read the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/r
 
 ## Reid and Wesolek on sequences of chief factors
 
-Read the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/elementary-self-chief-factor/PROOF.md). It uses no computation, so there is no program to run. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/elementary-self-chief-factor/AUDIT.md) lists the results it takes from the literature and the independent readings.
+The written [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/elementary-self-chief-factor/PROOF.md) uses no computation. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/elementary-self-chief-factor/AUDIT.md) lists the results it takes from the literature and the independent readings.
+
+The [Lean proof](../lean/Conjectures/ElementarySelfChiefFactor.lean) constructs an elementary group of rank greater than $`\omega+1`$ with a robust non-abelian chief factor isomorphic to the group itself. One can repeat this step indefinitely, which answers both parts of [Question 8.25](https://arxiv.org/pdf/1601.07317#page=48). The [formalization notes](../results/elementary-self-chief-factor/FORMALIZATION.md) give the hypothesis used for Lemma 1 and list the results checked by `scripts/verify_lean.sh`.
 
 ## Caprace and Monod on uniformly recurrent subgroups
 
@@ -6194,10 +6198,6 @@ The [Lean check](https://github.com/1337isnot1337/solved-conjectures/actions/run
 ## Erdős–Rogers on the star number of coverings
 
 The [Lean proof](../lean/Conjectures/ErdosRogersStarNumber.lean) gives counterexamples in every dimension from six on. It also proves the lower bound for tilings by translates of a zonotope in every dimension. For an arbitrary convex body, the proof in dimensions one through four assumes the Minkowski–Venkov–McMullen theorem. Dimension five also requires Garber’s theorem. The [formalization notes](../results/erdos-rogers-star-number/FORMALIZATION.md) state both hypotheses and describe the centrally symmetric examples and fine covers of the cube. `scripts/verify_lean.sh` checks and replays the Lean modules.
-
-## Reid and Wesolek on sequences of chief factors
-
-The Lean module [`ElementarySelfChiefFactor.lean`](../lean/Conjectures/ElementarySelfChiefFactor.lean) proves that some elementary group of rank greater than $`\omega+1`$, not of semisimple type, has a robust non-abelian chief factor isomorphic to itself, and that such groups have arbitrarily large countable rank. This answers both parts of Question 8.25. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/elementary-self-chief-factor/FORMALIZATION.md).
 
 ## The separable derangement limit
 

@@ -16,4 +16,4 @@ Putting a copy of the levels inside each level, over and over, gives an order th
 
 ## Verification
 
-**Lean status:** full. The [Lean formalization](FORMALIZATION.md) proves the theorem, all numbered lemmas and the remarks without assumed results. The proof has no external refereeing. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/elementary-self-chief-factor/AUDIT.md) records the independent internal readings and the search for earlier work.
+**Lean status:** full. The [Lean formalization](FORMALIZATION.md) proves the main theorem and all three remarks. For the topology comparison in Lemma 1, it treats groups $`A`$ containing $`H_0`$, which covers every use in the construction. The proof has no external refereeing. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/elementary-self-chief-factor/AUDIT.md) records the independent internal readings and the search for earlier work.

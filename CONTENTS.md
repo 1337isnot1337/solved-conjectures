@@ -2231,7 +2231,7 @@ Earlier sources established the exceptional orders. These companion theorems are
 
 | Problem | Result | Formalization | Evidence |
 | --- | --- | --- | --- |
-| [Balogh–Linz–Patkós on intersecting families with bounded chains](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/deep-intersecting-shadows/README.md) | Exact large-order maximum for every fixed intersection and chain parameter in [the odd case of Section 3](https://escholarship.org/content/qt8236n14k/qt8236n14k.pdf?t=s0ycfj#page=14). The proof characterizes the shadow optimizers and gives separate finite ranges. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/deep-intersecting-shadows/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/deep-intersecting-shadows/REVIEW.md) |
+| [Balogh–Linz–Patkós on intersecting families with bounded chains](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/deep-intersecting-shadows/README.md) | Exact large-order maximum for every fixed intersection and chain parameter in [the odd case of Section 3](https://escholarship.org/content/qt8236n14k/qt8236n14k.pdf?t=s0ycfj#page=14). The proof characterizes the shadow optimizers and gives separate finite ranges. | ✅ Complete | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/deep-intersecting-shadows/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/deep-intersecting-shadows/REVIEW.md) · [Lean scope](results/deep-intersecting-shadows/FORMALIZATION.md) |
 
 ## Intersecting families with distinct set sizes
 

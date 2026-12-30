@@ -26,4 +26,6 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 
 [Sources and independent readings](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/deep-intersecting-shadows/REVIEW.md) · [Research record](https://github.com/1337isnot1337/solved-conjectures/issues/3383)
 
-The proof has internal mathematical review. There is no Lean formalization or external referee report.
+The proof has internal mathematical review. There is no external referee report.
+
+**Lean status:** full. The [Lean formalization](FORMALIZATION.md) proves all numbered theorems and the reduction of Li and Wu. Theorems 1 and 3 classify the optimal families for the shadow problem in their respective ranges. For the chain problem, the proof gives an optimal family.

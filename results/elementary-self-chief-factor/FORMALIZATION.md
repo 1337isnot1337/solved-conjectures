@@ -1,6 +1,8 @@
 # Lean formalization of the self-similar chief factor
 
-The Lean code proves the Theorem of the [written proof](PROOF.md), its Lemmas 1 to 4 and the three remarks in Section 4. No published theorem is a hypothesis. The construction uses the wreath powers of the [formalization on simple elementary groups](../simple-elementary-groups-rank/FORMALIZATION.md), and the facts on elementary groups and their rank come from the module on [amenable non-elementary groups](../../lean/Conjectures/AmenableNonElementaryGroup.lean).
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3903) with Claude Opus 5.6. Claude and Cinna Davis wrote the proof.
+
+The formalization proves the main theorem of the [written proof](PROOF.md), Lemmas 2 to 4 and all three remarks in Section 4. It proves Lemma 1 in the cases used here. No published theorem is a hypothesis. The construction uses the wreath powers of the [formalization on simple elementary groups](../simple-elementary-groups-rank/FORMALIZATION.md), and the facts on elementary groups and their rank come from the module on [amenable non-elementary groups](../../lean/Conjectures/AmenableNonElementaryGroup.lean).
 
 Main source: [ElementarySelfChiefFactor.lean](../../lean/Conjectures/ElementarySelfChiefFactor.lean). All names below are in the namespace `ElementarySelfChiefFactor`.
 
@@ -47,7 +49,7 @@ The definitions of chief factors and their properties are in [ChiefFactors.lean]
 | Section 1, statement (S5) | `exists_sg_mem` | [NormalSubgroups.lean](../../lean/Conjectures/ElementarySelfChiefFactor/NormalSubgroups.lean) |
 | Section 2, the order of the sequences | `consIso` | [Levels.lean](../../lean/Conjectures/ElementarySelfChiefFactor/Levels.lean) |
 | Formula (1) and Lemma 1, the groups | `omE`, `NA_W0`, `NA_H0` | [SelfSimilar.lean](../../lean/Conjectures/ElementarySelfChiefFactor/SelfSimilar.lean) |
-| Lemma 1, the topology | `isHomeomorph_sW` | [SelfSimilarTopology.lean](../../lean/Conjectures/ElementarySelfChiefFactor/SelfSimilarTopology.lean) |
+| Lemma 1, the topology for $`H_0\le A`$ | `isHomeomorph_sW` | [SelfSimilarTopology.lean](../../lean/Conjectures/ElementarySelfChiefFactor/SelfSimilarTopology.lean) |
 | Lemma 2 | `lemma_2` | [SelfSimilarTopology.lean](../../lean/Conjectures/ElementarySelfChiefFactor/SelfSimilarTopology.lean) |
 | Lemma 3 (1) | `center_eq_bot` | [NormalSubgroups.lean](../../lean/Conjectures/ElementarySelfChiefFactor/NormalSubgroups.lean) |
 | Lemma 3 (2) | `xi_le_xi_wreath` | [ElementarySelfChiefFactor.lean](../../lean/Conjectures/ElementarySelfChiefFactor.lean) |
@@ -56,13 +58,17 @@ The definitions of chief factors and their properties are in [ChiefFactors.lean]
 | Lemma 4 | `lemma_4` | [Factor.lean](../../lean/Conjectures/ElementarySelfChiefFactor/Factor.lean) |
 | Remark 1 | `stackingType` | [Stacking.lean](../../lean/Conjectures/ElementarySelfChiefFactor/Stacking.lean) |
 | Remark 2 | `remark_2` | [ElementarySelfChiefFactor.lean](../../lean/Conjectures/ElementarySelfChiefFactor.lean) |
-| Remark 3 | `exists_of_admissible`, `exists_self_chief_factor_omega_pow` | [ElementarySelfChiefFactor.lean](../../lean/Conjectures/ElementarySelfChiefFactor.lean) |
+| Remark 3 | `exists_of_admissible_any_rank`, `exists_of_admissible`, `exists_self_chief_factor_omega_pow` | [ElementarySelfChiefFactor.lean](../../lean/Conjectures/ElementarySelfChiefFactor.lean) |
+
+The written Lemma 1 compares the two topologies on $`W`$ for every $`A\in\mathcal A`$. The Lean proof of this comparison, `isHomeomorph_sW`, assumes in addition that $`H_0\le A`$. Every group used in the construction satisfies this hypothesis, as shown by `H0_le_Θ`, `H0_le_Hn` and `H0_le_Hω`.
+
+The proof of `exists_factor` uses `exists_labelMap` and `nonempty_quotientIso` to construct the isomorphism. The density argument for the coordinate subgroups is `eq_top_of_single_mem` in [RestrictedPower.lean](../../lean/Conjectures/ElementarySelfChiefFactor/RestrictedPower.lean).
 
 Lemma 3 (2) is stated as $`\xi(H)\le\xi(G)`$. The bound $`\xi(H)\ge\xi(B)`$ follows from the closed embedding of $`B`$ in $`H`$ in `lemma_2`.
 
 `remark_2` states that the rank of an elementary group is a countable ordinal, and that no infinite sequence of nontrivial elementary groups passes at each step to the discrete residual of a compactly generated open subgroup. `xi_eq_of_equiv` shows that isomorphic groups have the same rank, so the chief factor has the rank of $`P`$.
 
-`exists_of_admissible` starts with any admissible group $`B`$ of rank greater than $`\omega+1`$. It gives a group $`P`$ as in the Theorem that is also of stacking type and contains a closed subgroup isomorphic to $`B`$. `exists_of_admissible_any_rank` has no condition on the rank of $`B`$. It gives such a group with $`\xi(B)\le\xi(P)`$, and the chief factor is robust if $`\xi(P)\gt3`$. `exists_self_chief_factor_rank` gives such a group with $`\xi(P)\ge\alpha`$ for every countable ordinal $`\alpha`$, which is stronger than the bound $`\omega^n+2`$ in Remark 3.
+`exists_of_admissible` starts with any admissible group $`B`$ of rank greater than $`\omega+1`$. It gives a group $`P`$ as in the Theorem that is also of stacking type and contains a closed subgroup isomorphic to $`B`$. `exists_of_admissible_any_rank` has no condition on the rank of $`B`$. It gives a closed embedding of $`B`$ in a group $`P`$ of stacking type with $`\xi(B)\le\xi(P)`$, and the chief factor is robust if $`\xi(P)\gt3`$. `exists_self_chief_factor_rank` gives such a group with $`\xi(P)\ge\alpha`$ for every countable ordinal $`\alpha`$, which is stronger than the bound $`\omega^n+2`$ in Remark 3.
 
 ## Differences from the written proof
 
