@@ -12400,6 +12400,20 @@ modules=(
   Conjectures.HomogeneousCompactTwoInvariantMeasures.Space
   Conjectures.HomogeneousCompactTwoInvariantMeasures.Values
   Conjectures.HomogeneousCompactTwoInvariantMeasures
+  Conjectures.LeastPlanarUniversal.Continue
+  Conjectures.LeastPlanarUniversal.Drawing
+  Conjectures.LeastPlanarUniversal.Edges
+  Conjectures.LeastPlanarUniversal.Faces
+  Conjectures.LeastPlanarUniversal.GraphU
+  Conjectures.LeastPlanarUniversal.GraphV
+  Conjectures.LeastPlanarUniversal.Removal
+  Conjectures.LeastPlanarUniversal.Split
+  Conjectures.LeastPlanarUniversal.Structure
+  Conjectures.LeastPlanarUniversal.Tube
+  Conjectures.LeastPlanarUniversal.TubePlanar
+  Conjectures.LeastPlanarUniversal.UniversalU
+  Conjectures.LeastPlanarUniversal.Words
+  Conjectures.LeastPlanarUniversal
   Conjectures.PointFiniteHilbertBalls.GoodPairs
   Conjectures.PointFiniteHilbertBalls.Slices
   Conjectures.PointFiniteHilbertBalls.Spheres

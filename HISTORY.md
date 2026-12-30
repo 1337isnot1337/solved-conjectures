@@ -1,5 +1,9 @@
 # History
 
+## 30 December 2026 — Lean proof that no graph containing every planar graph is least
+
+New Lean modules prove that [two graphs containing every planar graph can have no common subgraph that contains every planar graph](results/least-planar-universal/FORMALIZATION.md).
+
 ## 30 December 2026 — Lean proof on point-finite ball coverings of Hilbert spaces
 
 New Lean modules prove that [no infinite-dimensional Hilbert space has a point-finite covering by closed balls of positive radius](results/point-finite-hilbert-balls/FORMALIZATION.md), which answers Problem 6.3 of De Bernardi, Russo and Somaglia.

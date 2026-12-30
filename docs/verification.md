@@ -311,6 +311,8 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/least-planar-universal/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/least-planar-universal/REVIEW.md) gives the reviewed versions, the points checked and the limits of the search for earlier work.
 
+The Lean module [`LeastPlanarUniversal.lean`](../lean/Conjectures/LeastPlanarUniversal.lean) constructs two countable graphs that each contain every finite or countably infinite planar graph. No graph containing all those planar graphs embeds in both. The copies need not be induced. Lean calls a graph planar when every finite induced subgraph has a crossing-free straight-line drawing. The [formalization notes](../results/least-planar-universal/FORMALIZATION.md) explain this definition and the separate result on faces of genus-zero rotation systems. `scripts/verify_lean.sh` checks and replays the Lean modules.
+
 ## Huynh and coauthors on universal graphs for list colouring
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/list-colour-universal/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/list-colour-universal/REVIEW.md) gives the reviewed versions, the points checked and the limits of the search for earlier work.
