@@ -12772,6 +12772,43 @@ modules=(
   Conjectures.SymmetricProjections.Tournament
   Conjectures.SymmetricProjections.Variation
   Conjectures.SymmetricProjections
+  Conjectures.RandomMonomialLefschetz.Algebra
+  Conjectures.RandomMonomialLefschetz.CompleteIntersection
+  Conjectures.RandomMonomialLefschetz.ConstantP
+  Conjectures.RandomMonomialLefschetz.CorollaryTwo
+  Conjectures.RandomMonomialLefschetz.Counting
+  Conjectures.RandomMonomialLefschetz.Defs
+  Conjectures.RandomMonomialLefschetz.FirstModel
+  Conjectures.RandomMonomialLefschetz.LemmaEight
+  Conjectures.RandomMonomialLefschetz.LemmaSeven
+  Conjectures.RandomMonomialLefschetz.LevelConstant
+  Conjectures.RandomMonomialLefschetz.LevelCount
+  Conjectures.RandomMonomialLefschetz.LevelCritical
+  Conjectures.RandomMonomialLefschetz.LevelSmall
+  Conjectures.RandomMonomialLefschetz.Loss
+  Conjectures.RandomMonomialLefschetz.Prob
+  Conjectures.RandomMonomialLefschetz.TheoremThree
+  Conjectures.RandomMonomialLefschetz.Thresholds
+  Conjectures.RandomMonomialLefschetz
+  Conjectures.ToleranceOneLeray.Blocks
+  Conjectures.ToleranceOneLeray.Bounds
+  Conjectures.ToleranceOneLeray.Chains
+  Conjectures.ToleranceOneLeray.Chordal
+  Conjectures.ToleranceOneLeray.ChordalGraph
+  Conjectures.ToleranceOneLeray.Collapse
+  Conjectures.ToleranceOneLeray.CollapseOne
+  Conjectures.ToleranceOneLeray.CollapseTwo
+  Conjectures.ToleranceOneLeray.Duality
+  Conjectures.ToleranceOneLeray.Intersect
+  Conjectures.ToleranceOneLeray.Leray
+  Conjectures.ToleranceOneLeray.Main
+  Conjectures.ToleranceOneLeray.Nerve
+  Conjectures.ToleranceOneLeray.Partition
+  Conjectures.ToleranceOneLeray.Product
+  Conjectures.ToleranceOneLeray.Regularity
+  Conjectures.ToleranceOneLeray.Sharp
+  Conjectures.ToleranceOneLeray.Tolerances
+  Conjectures.ToleranceOneLeray
   Conjectures.ZanelloGorensteinInterval.CoeffRing
   Conjectures.ZanelloGorensteinInterval.Construct
   Conjectures.ZanelloGorensteinInterval.Contraction

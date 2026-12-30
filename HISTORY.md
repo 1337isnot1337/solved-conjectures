@@ -1,12 +1,20 @@
 # History
 
-## 30 December 2026 — Lean proof on symmetric projections
-
-New Lean modules prove that [a convex body is a ball if all its projections of a fixed dimension at least three have a complete symmetry](results/symmetric-projections/FORMALIZATION.md).
-
 ## 30 December 2026 — Lean proof on Gorenstein interval
 
 New Lean modules prove that [Zanello's Gorenstein Interval Conjecture is false](results/zanello-gorenstein-interval/FORMALIZATION.md) in every socle degree from 14 on.
+
+## 30 December 2026 — Lean proof on Leray numbers with tolerance one
+
+New Lean modules prove that [if a complex is d-Leray, then its complex with tolerance one has Leray number at most ⌊(d+3)²/4⌋ − 1](results/tolerance-one-leray/FORMALIZATION.md), and that this is best possible.
+
+## 30 December 2026 — Lean proof on random monomial algebras
+
+New Lean modules prove [Conjecture 3.9 of Nagel and Petrović](results/random-monomial-lefschetz/FORMALIZATION.md) on the weak Lefschetz property of random monomial algebras.
+
+## 30 December 2026 — Lean proof on symmetric projections
+
+New Lean modules prove that [a convex body is a ball if all its projections of a fixed dimension at least three have a complete symmetry](results/symmetric-projections/FORMALIZATION.md).
 
 ## 30 December 2026 — Lean proof on Taylor series and the choice of the centre
 

@@ -641,6 +641,8 @@ The [Lean proof](../lean/Conjectures/BoundedDegreeComplementRigidity.lean) prove
 
 ## Kim–Lew on Leray numbers of complexes with tolerance one
 
+The [Lean proof](../lean/Conjectures/ToleranceOneLeray.lean) gives the sharp bound $`\lfloor(d+3)^2/4\rfloor-1`$ for the Leray number of $`T_1(K)`$ when $`K`$ is $`d`$-Leray. It also proves the bounds in the collapsibility note and constructs examples attaining them. The [formalization notes](../results/tolerance-one-leray/FORMALIZATION.md) explain how an argument with chains replaces Lemmas 4 and 5. The package check `scripts/verify_lean.sh` includes all 19 modules.
+
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tolerance-one-leray/PROOF.md) and the [proof for collapsibility](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tolerance-one-leray/COLLAPSE.md) are written. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tolerance-one-leray/REVIEW.md) records who read them. The following checks use only the Python standard library.
 
 ```sh
@@ -1009,6 +1011,8 @@ Run `python3 -I -B results/pure-o-type-five/check.py 30 1` from the repository r
 
 Run `python3 -I -B results/random-monomial-lefschetz/check.py 30 1` from the repository root. The [program](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/random-monomial-lefschetz/check.py) tests the lemmas of the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/random-monomial-lefschetz/PROOF.md) on random ideals of small degree and samples both random models. The arguments are the time in seconds and the seed. With `--control` it gets one wrong rank and must exit with status 1. The proof does not depend on it. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/random-monomial-lefschetz/AUDIT.md) lists the independent readings.
 
+The [Lean proof](../lean/Conjectures/RandomMonomialLefschetz.lean) verifies Conjecture 3.9 over every field. For Question 5.4(i), it gives a sequence of degrees along which the probability of the weak Lefschetz property has limit superior at most $`1-e^{-n}`$ for fixed $`0\lt p\lt1`$ and $`n\ge3`$. The [formalization notes](../results/random-monomial-lefschetz/FORMALIZATION.md) compare the bounds in Lean with those in the proof. The package check `scripts/verify_lean.sh` includes all 18 modules.
+
 ## Unique unions in circuit systems of matroids
 
 Run `python3 -I -B results/circuit-systems-unique-union/check.py 20 1` from the repository root. The [program](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/circuit-systems-unique-union/check.py) tests the theorems of the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/circuit-systems-unique-union/PROOF.md) for all circuit systems of corank at most four, up to coloops and elements in series, and for random ones of corank five and six. The arguments are the time in seconds and the seed. With `--control` it tests a false statement and must exit with status 1. The proof does not depend on it. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/circuit-systems-unique-union/AUDIT.md) lists the independent readings.
@@ -1036,6 +1040,8 @@ Run `python3 -I -B -O results/pure-o-unimodality/check_codim13.py` from the repo
 ## Zanello’s Gorenstein Interval Conjecture
 
 The [transfer proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-gorenstein-interval/PROOF.md) recovers a level Hilbert function from every Gorenstein realization using an [initial drop](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-gorenstein-interval/RIGIDITY.md). A [middle rank argument](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-gorenstein-interval/OVERLAP.md) handles degree 14. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-gorenstein-interval/AUDIT.md) identifies the quartic inputs, reviewed versions and scope of the independent checks. The proof uses no computational search.
+
+The [Lean proof](../lean/Conjectures/ZanelloGorensteinInterval.lean) constructs gaps of every positive length over every field in each socle degree $`d\ge14`$. In socle degree 14, the two examples agree outside degrees 5 and 9. The common value at these two positions can be 1,356,550,495 or 1,356,550,497. With the other entries fixed, 1,356,550,496 is impossible. The [formalization notes](../results/zanello-gorenstein-interval/FORMALIZATION.md) explain where characteristic zero enters the separate observation on contractions. The package check `scripts/verify_lean.sh` includes all 13 modules.
 
 ## Klee–Nugent’s conjecture on PS ear decompositions
 
@@ -6220,10 +6226,6 @@ The [Lean check](https://github.com/1337isnot1337/solved-conjectures/actions/run
 ## Erdős–Rogers on the star number of coverings
 
 The [Lean proof](../lean/Conjectures/ErdosRogersStarNumber.lean) gives counterexamples in every dimension from six on. It also proves the lower bound for tilings by translates of a zonotope in every dimension. For an arbitrary convex body, the proof in dimensions one through four assumes the Minkowski–Venkov–McMullen theorem. Dimension five also requires Garber’s theorem. The [formalization notes](../results/erdos-rogers-star-number/FORMALIZATION.md) state both hypotheses and describe the centrally symmetric examples and fine covers of the cube. `scripts/verify_lean.sh` checks and replays the Lean modules.
-
-## Zanello’s Gorenstein Interval Conjecture
-
-The Lean module [`ZanelloGorensteinInterval.lean`](../lean/Conjectures/ZanelloGorensteinInterval.lean) proves the transfer theorem, the degree 14 case, the initial drop lemma and the counterexamples over every field. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/zanello-gorenstein-interval/FORMALIZATION.md).
 
 ## The separable derangement limit
 

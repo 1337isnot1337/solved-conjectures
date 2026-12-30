@@ -1,5 +1,7 @@
 # Lean formalization of the Gorenstein Interval Conjecture
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3920) with Claude Opus 5.6. OpenAI Codex and Cinna Davis wrote the proof.
+
 The target is [Zanello’s Interval Conjecture 1.1(ii)](https://arxiv.org/pdf/0705.0806#page=3) for Hilbert functions of Gorenstein algebras. The Lean development disproves it in every socle degree from 14 on. It proves the [transfer theorem](PROOF.md) with its applications, the [case of socle degree 14](OVERLAP.md) and the [initial drop lemma](RIGIDITY.md). No published theorem is assumed.
 
 [Lean source of the main file](../../lean/Conjectures/ZanelloGorensteinInterval.lean)
@@ -52,7 +54,7 @@ The gap theorem for level vectors of socle degree four, `ZanelloLevelInterval.qu
 
 ## Scope
 
-All results except `contraction_observation` hold over every field, and `contraction_observation` needs characteristic zero. The written proofs assume characteristic zero throughout.
+Lean proves both formulations of the disproof over every field. Of the 13 declarations registered for the audit, only `contraction_observation` assumes characteristic zero. Its helper `con_mem_of_maximal` uses the same hypothesis. The written proofs assume characteristic zero throughout.
 
 The Lean proof of the initial drop lemma differs from the written one. It follows the argument for a drop in the formalization of the [minimal Gorenstein Hilbert functions](../../lean/Conjectures/GorensteinHilbertMinima/Necessity.lean) and takes a space $`W`$ of linear forms for which $`\dim W-\dim(A_1W)`$ is largest. It needs neither Green’s theorem nor general linear forms. The intermediate inequalities (1)–(3) of the written argument are therefore not separate Lean statements.
 

@@ -27,6 +27,6 @@ The [quartic gap theorem](https://github.com/1337isnot1337/solved-conjectures/bl
 2. The [transfer theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-gorenstein-interval/PROOF.md) shows that the ranks of this pairing encode a level Hilbert function. It also constructs the Gorenstein algebra for each attainable level vector. Applied to quartics, it gives the result for all $`d\ge15`$.
 3. In [degree 14](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-gorenstein-interval/OVERLAP.md) the two reflected copies of the level vector meet in the middle. A rank bound there and a growth bound on the number of variables exclude an extra contribution to the pairing.
 
-The [source and review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-gorenstein-interval/AUDIT.md) distinguishes the initial drop and quartic inputs from the transfer. 
+The [source and review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/zanello-gorenstein-interval/AUDIT.md) distinguishes the initial drop and quartic inputs from the transfer.
 
-**Lean status:** full. The [Lean formalization](FORMALIZATION.md) proves all the statements. The contraction observation alone needs characteristic zero.
+**Lean status:** full. The [Lean formalization](FORMALIZATION.md) disproves the conjecture over every field. The separate observation on contractions assumes characteristic zero.
