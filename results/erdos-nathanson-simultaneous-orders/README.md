@@ -34,4 +34,6 @@ Indeed, every element of our basis is regular and every single deletion has orde
 
 The residue method builds on work of Guillabert and Camelo, AAdityaisme, He and Yan on [Erdős problem 881](https://www.erdosproblems.com/881), which asks about infinite deletion. See the [sources and review](REVIEW.md) and [issue 1530](https://github.com/1337isnot1337/solved-conjectures/issues/1530).
 
-Written proof by OpenAI Codex in Cinna Davis's research project. Self-reviewed. No independent review or Lean verification.
+Written proof by OpenAI Codex in Cinna Davis's research project. Self-reviewed. No independent review.
+
+**Lean status:** partial. The [Lean formalization](FORMALIZATION.md) proves the theorem for every h ≥ 5. The case h = 4 assumes a lemma of Pilatte.
