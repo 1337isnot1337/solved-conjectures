@@ -12414,6 +12414,37 @@ modules=(
   Conjectures.LeastPlanarUniversal.UniversalU
   Conjectures.LeastPlanarUniversal.Words
   Conjectures.LeastPlanarUniversal
+  Conjectures.AmenableNonElementaryGroup.Amenable
+  Conjectures.AmenableNonElementaryGroup.AmenableExtension
+  Conjectures.AmenableNonElementaryGroup.BorelSets
+  Conjectures.AmenableNonElementaryGroup.Boundedness
+  Conjectures.AmenableNonElementaryGroup.ClassA
+  Conjectures.AmenableNonElementaryGroup.ClassAE
+  Conjectures.AmenableNonElementaryGroup.CompactGeneration
+  Conjectures.AmenableNonElementaryGroup.Completion
+  Conjectures.AmenableNonElementaryGroup.DenseNormal
+  Conjectures.AmenableNonElementaryGroup.DiscreteAmenable
+  Conjectures.AmenableNonElementaryGroup.Elementary
+  Conjectures.AmenableNonElementaryGroup.Glue
+  Conjectures.AmenableNonElementaryGroup.Groups
+  Conjectures.AmenableNonElementaryGroup.KunenMartin
+  Conjectures.AmenableNonElementaryGroup.LargeRank
+  Conjectures.AmenableNonElementaryGroup.LinearGroups
+  Conjectures.AmenableNonElementaryGroup.Means
+  Conjectures.AmenableNonElementaryGroup.Namioka
+  Conjectures.AmenableNonElementaryGroup.NatReiter
+  Conjectures.AmenableNonElementaryGroup.PermTopology
+  Conjectures.AmenableNonElementaryGroup.PeterWeyl
+  Conjectures.AmenableNonElementaryGroup.ProP
+  Conjectures.AmenableNonElementaryGroup.Quotients
+  Conjectures.AmenableNonElementaryGroup.Rank
+  Conjectures.AmenableNonElementaryGroup.Reiter
+  Conjectures.AmenableNonElementaryGroup.RestrictedPower
+  Conjectures.AmenableNonElementaryGroup.ShiftGroup
+  Conjectures.AmenableNonElementaryGroup.TreeGroup
+  Conjectures.AmenableNonElementaryGroup.TreeRank
+  Conjectures.AmenableNonElementaryGroup.TreeTopology
+  Conjectures.AmenableNonElementaryGroup
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

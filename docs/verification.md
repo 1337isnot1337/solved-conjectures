@@ -6179,6 +6179,10 @@ The Lean module [`ErdosContinuumLemniscateArea.lean`](../lean/Conjectures/ErdosC
 
 The [Lean check](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52618138636/job/162825841176) for [#3878](https://github.com/1337isnot1337/solved-conjectures/pull/3878) covered 35 modules and 11 declarations in `ProofAudit.lean`.
 
+## Wesolek on amenable groups that are not elementary
+
+The Lean module [`AmenableNonElementaryGroup.lean`](../lean/Conjectures/AmenableNonElementaryGroup.lean) proves that for every prime $`p`$ there is a compactly generated amenable totally disconnected locally compact second countable group with an open pro-$`p`$ subgroup that is not elementary. It also proves the negative answers to Problem 9.6 of Caprace and Monod and Problem 19.107 of the Kourovka Notebook, and Corollary 3. The facts on the decomposition rank, the Kunen–Martin theorem and the separation of points of a compact group by finite-dimensional representations are proved. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/amenable-non-elementary-group/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

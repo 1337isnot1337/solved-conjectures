@@ -20780,7 +20780,27 @@ run_cmd do
     `LeastPlanarUniversal.not_contained_in_both,
     `LeastPlanarUniversal.Universal.induce_compl,
     `LeastPlanarUniversal.Universal.deleteEdges,
-    `LeastPlanarUniversal.Planar.minorFree]
+    `LeastPlanarUniversal.Planar.minorFree,
+    `AmenableNonElementaryGroup.theorem_1,
+    `AmenableNonElementaryGroup.proposition_2,
+    `AmenableNonElementaryGroup.corollary_3,
+    `AmenableNonElementaryGroup.problem_9_6_negative,
+    `AmenableNonElementaryGroup.kourovka_19_107_negative,
+    `AmenableNonElementaryGroup.theorem_1_universe,
+    `AmenableNonElementaryGroup.problem_9_6_negative_universe,
+    `AmenableNonElementaryGroup.kourovka_19_107_negative_universe,
+    `AmenableNonElementaryGroup.proposition_8,
+    `AmenableNonElementaryGroup.lemma_5,
+    `AmenableNonElementaryGroup.lemma_6,
+    `AmenableNonElementaryGroup.lemma_7,
+    `AmenableNonElementaryGroup.lemma_9,
+    `AmenableNonElementaryGroup.lemma_10,
+    `AmenableNonElementaryGroup.kunen_martin,
+    `AmenableNonElementaryGroup.fact_4,
+    `AmenableNonElementaryGroup.elementary_iff_ranked,
+    `AmenableNonElementaryGroup.xi_lt_omega_one,
+    `AmenableNonElementaryGroup.Elementary.of_injective,
+    `AmenableNonElementaryGroup.Elementary.of_denseNormal]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

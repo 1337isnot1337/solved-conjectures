@@ -1,5 +1,9 @@
 # History
 
+## 30 December 2026 — Lean proof on amenable groups that are not elementary
+
+New Lean modules prove that [for every prime $`p`$ some compactly generated amenable totally disconnected locally compact group with an open pro-$`p`$ subgroup is not elementary](results/amenable-non-elementary-group/FORMALIZATION.md). This answers Problem 9.6 of Caprace and Monod and Problem 19.107 of the Kourovka Notebook.
+
 ## 30 December 2026 — Lean proof that no graph containing every planar graph is least
 
 New Lean modules prove that [two graphs containing every planar graph can have no common subgraph that contains every planar graph](results/least-planar-universal/FORMALIZATION.md).
