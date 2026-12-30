@@ -267,6 +267,8 @@ The Lean module [`DurenTauberianCoefficients.lean`](../lean/Conjectures/DurenTau
 
 The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/finely-open-finite-paths/PROOF.md) covers every finely open set with a complement that is not polar, in every dimension from 2 on. It uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/finely-open-finite-paths/REVIEW.md) gives the reviewed version and the search for earlier work.
 
+The [Lean proof](../lean/Conjectures/FinelyOpenFinitePaths.lean) takes a Brownian motion from $`x`$ as given and assumes four results from classical potential theory. It shows that the set of inaccessible points has outer measure zero for the distribution of exits at finite times. If the finely open set $`V`$ lies in a ball of radius $`R`$, the proof also constructs a probability measure on paths with mean length at most $`C_nR`$. The [formalization notes](../results/finely-open-finite-paths/FORMALIZATION.md) state the hypotheses and describe the argument checked by `scripts/verify_lean.sh`.
+
 ## Øksendal’s question on curves that end at a non-peak point
 
 The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-peak-points-finite-paths/PROOF.md) covers every compact plane set and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-peak-points-finite-paths/REVIEW.md) gives the reviewed version and the search for earlier work.

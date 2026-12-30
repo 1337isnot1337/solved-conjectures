@@ -20948,7 +20948,15 @@ run_cmd do
     `FaithfulUniversalGraphs.exists_params,
     `FaithfulUniversalGraphs.arcs_le_sqrt_log,
     `FaithfulUniversalGraphs.card_cliques_le_sqrt_log,
-    `FaithfulUniversalGraphs.exists_separation]
+    `FaithfulUniversalGraphs.exists_separation,
+    `FinelyOpenFinitePaths.exists_random_path,
+    `FinelyOpenFinitePaths.ae_accessible,
+    `FinelyOpenFinitePaths.aemeasurable_hittingPoint_compl,
+    `FinelyOpenFinitePaths.exists_random_path_closedBall,
+    `FinelyOpenFinitePaths.keldysh_eq_zero_of_isPolar,
+    `FinelyOpenFinitePaths.finelyOpen_of_isOpen,
+    `FinelyOpenFinitePaths.exists_path_measure,
+    `FinelyOpenFinitePaths.isGreenFunction_green]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

@@ -4,7 +4,7 @@ Claude and [Cinna Davis](https://itsdavis.com/), 27 December 2026 UTC.
 
 In 1951 Brelot and Choquet proved that the boundary points of an open set in $`\mathbb R^n`$ that can be reached from the inside by paths of finite length carry the whole harmonic measure. T. Lyons and B. Øksendal asked whether the same is true for finely open sets and the Keldysh measure. This is [Problem 7.50](https://arxiv.org/pdf/1809.07200v2#page=176) in *Research Problems in Function Theory* by Hayman and Lingham. The 2018 edition reports no progress.
 
-A set is finely open if it is open in the coarsest topology that makes all superharmonic functions continuous. Such a set need not contain any ball. A Brownian motion that starts in the set stays in it for some positive time, and the Keldysh measure is the law of the point at which it leaves.
+A set is finely open if it is open in the coarsest topology that makes all superharmonic functions continuous. Such a set need not contain any ball. Let $`T`$ be the first exit time of Brownian motion $`W`$ starting at $`x`$ in the set. The Keldysh measure of a Borel set $`A`$ is $`P(T\lt\infty,\ W_T\in A)`$. For an unbounded set the total mass can be less than one.
 
 **Theorem.** The answer is yes in every dimension $`n\ge2`$. Let $`V\subset\mathbb R^n`$ be finely open with a complement that is not polar, and let $`x\in V`$. For almost every point $`y`$ with respect to the Keldysh measure at $`x`$ there is a path of finite length from $`x`$ to $`y`$ that stays in $`V`$ until it reaches $`y`$.
 
@@ -21,4 +21,8 @@ For continuous paths without a bound on the length the result was known. Eremenk
 
 ## Verification
 
-The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/finely-open-finite-paths/PROOF.md) is complete and uses no computation. There is no Lean formalization. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/finely-open-finite-paths/REVIEW.md) describes the independent readings and the search for earlier answers. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3483).
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/finely-open-finite-paths/PROOF.md) is complete and uses no computation.
+
+**Lean status:** partial. The [Lean formalization](FORMALIZATION.md) proves both statements for a given Brownian motion under four explicit assumptions from classical potential theory.
+
+The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/finely-open-finite-paths/REVIEW.md) describes the independent readings and the search for earlier answers. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3483).

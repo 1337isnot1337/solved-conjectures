@@ -2920,3 +2920,4 @@ import Conjectures.SimpleElementaryGroupsRank
 import Conjectures.DeepIntersectingShadows
 import Conjectures.ElementarySelfChiefFactor
 import Conjectures.FaithfulUniversalGraphs
+import Conjectures.FinelyOpenFinitePaths
