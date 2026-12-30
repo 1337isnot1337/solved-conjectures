@@ -12733,6 +12733,23 @@ modules=(
   Conjectures.MinimalUpmd.OrnsteinWeiss
   Conjectures.MinimalUpmd.Sparse
   Conjectures.MinimalUpmd
+  Conjectures.TaylorSeriesCentre.Basic
+  Conjectures.TaylorSeriesCentre.Compression
+  Conjectures.TaylorSeriesCentre.FiniteSets
+  Conjectures.TaylorSeriesCentre.Kernel
+  Conjectures.TaylorSeriesCentre.Lift
+  Conjectures.TaylorSeriesCentre.LogSums
+  Conjectures.TaylorSeriesCentre.Moments
+  Conjectures.TaylorSeriesCentre.Packet
+  Conjectures.TaylorSeriesCentre.Points
+  Conjectures.TaylorSeriesCentre.Product
+  Conjectures.TaylorSeriesCentre.Stage
+  Conjectures.TaylorSeriesCentre.StageChoice
+  Conjectures.TaylorSeriesCentre.Transfer
+  Conjectures.TaylorSeriesCentre.Univalent
+  Conjectures.TaylorSeriesCentre.Wavelet
+  Conjectures.TaylorSeriesCentre.WaveletLimit
+  Conjectures.TaylorSeriesCentre
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

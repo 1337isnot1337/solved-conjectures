@@ -21080,7 +21080,23 @@ run_cmd do
     `MinimalUpmd.HasMeanDimension.unique,
     `MinimalUpmd.hasMeanDimension_of_tendsto,
     `MinimalUpmd.isAmenable_int,
-    `MinimalUpmd.not_uniformlyPositiveMeanDimension_of_finite]
+    `MinimalUpmd.not_uniformlyPositiveMeanDimension_of_finite,
+    `TaylorSeriesCentre.exists_centers_eq_compl_finite,
+    `TaylorSeriesCentre.exists_univalent_centers_null,
+    `TaylorSeriesCentre.exists_centers_large_ne_disc,
+    `TaylorSeriesCentre.exists_univalent_centers_ne,
+    `TaylorSeriesCentre.circleNorm_wave_tendsto,
+    `TaylorSeriesCentre.summable_circleCoeff_wave,
+    `TaylorSeriesCentre.exists_packet,
+    `TaylorSeriesCentre.exists_null_set,
+    `TaylorSeriesCentre.point_injective,
+    `TaylorSeriesCentre.liminf_stage_ge,
+    `TaylorSeriesCentre.centers_comp_mob,
+    `TaylorSeriesCentre.mem_centers_iff,
+    `TaylorSeriesCentre.kernel_compare,
+    `TaylorSeriesCentre.kernel_norm_le,
+    `TaylorSeriesCentre.hasSum_model,
+    `TaylorSeriesCentre.pois_eq_inv]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
