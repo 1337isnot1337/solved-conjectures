@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 621 ranked results:** ✅ 449 verified · 🟡🟢 102 partial · ⬜ 70 none
+**Lean proofs of the 621 ranked results:** ✅ 450 verified · 🟡🟢 102 partial · ⬜ 69 none
 ## Results
 
 The table counts results. A single entry can address several questions or strengthen an earlier answer. The symbols describe Lean coverage of the listed result. See [proof credits](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/prior-art-audit-20261214/lean-credit.md), [third catalogue review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/third-catalogue-review-20261228.md) and [priority corrections](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/priority-20261228.md).
@@ -238,7 +238,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **242.** [Migliore–Nagel–Zanello on unimodal pure O-sequences](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pure-o-unimodality/README.md) | ⬜ | **528.** [General position number of oriented trees](results/general-position-oriented-trees/) | ✅ |
 | **243.** [Conway–Croft–Erdős–Guy’s angle distribution problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/conway-croft-erdos-guy-angle-distribution/README.md) | ✅ | **529.** [Oriented general position spectrum nonconstancy conjecture](results/oriented-general-position-spectrum-nonconstancy/) | ✅ |
 | **244.** [Types forcing unimodality for pure O-sequences and level algebras](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pure-o-type-five/README.md) | ✅ | **530.** [Hartke–Stolee–West–Yancey matching-excess conjecture](results/hartke-stolee-west-yancey-matching-excess/) | ✅ |
-| **245.** [Nagel–Petrović on random monomial algebras](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/random-monomial-lefschetz/README.md) | ⬜ | **531.** [Steinerberger’s greedy-energy Fourier conjecture](results/steinerberger-greedy-fourier/) | ✅ |
+| **245.** [Nagel–Petrović on random monomial algebras](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/random-monomial-lefschetz/README.md) | ✅ | **531.** [Steinerberger’s greedy-energy Fourier conjecture](results/steinerberger-greedy-fourier/) | ✅ |
 | **246.** [Favacchio–Migliore on grids and the weak Lefschetz property](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/grid-weak-lefschetz/README.md) | ✅ | **532.** [Bevan’s two-coin asymptotic (OEIS A165885)](results/bevan-two-coin-asymptotic/) | ✅ |
 | **247.** [Holleben’s questions on skeleta of simplicial complexes](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/holleben-skeleton-questions/README.md) | ✅ | **533.** [Chappelon–Ramírez Alfonsín–Stamate’s leaf-type conjecture](results/chappelon-ramirez-stamate-leaf-type/) | ✅ |
 | **248.** [Holleben’s question on unexpected systems of parameters](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unexpected-parameters-acyclic/README.md) | ✅ | **534.** [Gyárfás’s planar degree-repetition problem](results/gyarfas-planar-degree-repetition/) | ✅ |

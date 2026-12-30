@@ -1,5 +1,9 @@
 # History
 
+## 30 December 2026 — Lean proof on random monomial algebras
+
+New Lean modules prove [Conjecture 3.9 of Nagel and Petrović](results/random-monomial-lefschetz/FORMALIZATION.md) on the weak Lefschetz property of random monomial algebras.
+
 ## 30 December 2026 — Lean proof on symmetric projections
 
 New Lean modules prove that [a convex body is a ball if all its projections of a fixed dimension at least three have a complete symmetry](results/symmetric-projections/FORMALIZATION.md).

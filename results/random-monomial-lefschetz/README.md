@@ -31,4 +31,4 @@ The complete argument is in the [proof](https://github.com/1337isnot1337/solved-
 
 ## Verification
 
-This is a written proof without Lean verification. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/random-monomial-lefschetz/AUDIT.md) records the sources, the search for earlier answers and the computer checks on samples.
+**Lean status:** full. The [Lean formalization](FORMALIZATION.md) proves every numbered statement of the written proof without assumed results. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/random-monomial-lefschetz/AUDIT.md) records the sources, the search for earlier answers and the computer checks on samples.

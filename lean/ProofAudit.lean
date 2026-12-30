@@ -21112,7 +21112,28 @@ run_cmd do
     `SymmetricProjections.radon_injective,
     `SymmetricProjections.even_constant,
     `SymmetricProjections.exists_simplex,
-    `SymmetricProjections.simplex_false]
+    `SymmetricProjections.simplex_false,
+    `RandomMonomialLefschetz.theorem_1,
+    `RandomMonomialLefschetz.theorem_1_purePowers,
+    `RandomMonomialLefschetz.conjecture_3_9,
+    `RandomMonomialLefschetz.corollary_2,
+    `RandomMonomialLefschetz.corollary_2_limit_one,
+    `RandomMonomialLefschetz.theorem_3,
+    `RandomMonomialLefschetz.theorem_4_part_1,
+    `RandomMonomialLefschetz.theorem_4_part_2,
+    `RandomMonomialLefschetz.theorem_4_part_3,
+    `RandomMonomialLefschetz.question_5_4_i,
+    `RandomMonomialLefschetz.corollary_5_part_1,
+    `RandomMonomialLefschetz.corollary_5_part_1_optimal,
+    `RandomMonomialLefschetz.corollary_5_part_2,
+    `RandomMonomialLefschetz.corollary_5_part_3,
+    `RandomMonomialLefschetz.lemma_7,
+    `RandomMonomialLefschetz.lemma_8,
+    `RandomMonomialLefschetz.constant_p_not_unimodal,
+    `RandomMonomialLefschetz.krullDim_zero_not_unimodal,
+    `RandomMonomialLefschetz.not_hasWLP,
+    `RandomMonomialLefschetz.hasWLP_of_box,
+    `RandomMonomialLefschetz.isUnimodal_iff]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
