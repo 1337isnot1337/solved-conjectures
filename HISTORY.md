@@ -1,5 +1,9 @@
 # History
 
+## 30 December 2026 — Lean proof on packing and covering constants
+
+New Lean modules prove that [separable normed spaces and super-reflexive Banach spaces have packing and covering constant below 2](results/separable-packing-constant/FORMALIZATION.md).
+
 ## 30 December 2026 — Lean proof on multi-word-representability
 
 The [Lean proof](results/multi-word-representability/FORMALIZATION.md) answers the three existence questions in Question 1 of Kenkireth, Sajith and Sasidharan, along with Questions 2–4. It leaves the general value for lexicographic products open.

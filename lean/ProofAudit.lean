@@ -21047,7 +21047,26 @@ run_cmd do
     `MultiWordRepresentability.prop_C,
     `MultiWordRepresentability.mu_lex_le_add,
     `MultiWordRepresentability.mu_corona_le,
-    `MultiWordRepresentability.mu_corona_eq_max]
+    `MultiWordRepresentability.mu_corona_eq_max,
+    `SeparablePackingConstant.theorem_1,
+    `SeparablePackingConstant.theorem_1_c0,
+    `SeparablePackingConstant.theorem_2,
+    `SeparablePackingConstant.theorem_2_modulus,
+    `SeparablePackingConstant.theorem_3_separable,
+    `SeparablePackingConstant.theorem_3_c0,
+    `SeparablePackingConstant.theorem_3_superReflexive,
+    `SeparablePackingConstant.theorem_3_modulus,
+    `SeparablePackingConstant.proposition_4_1,
+    `SeparablePackingConstant.proposition_4_2,
+    `SeparablePackingConstant.proposition_5_1,
+    `SeparablePackingConstant.proposition_6_1,
+    `SeparablePackingConstant.gamma_mem_Icc,
+    `SeparablePackingConstant.le_gamma_lp,
+    `SeparablePackingConstant.exists_separable_lt_gamma,
+    `SeparablePackingConstant.nash_williams,
+    `SeparablePackingConstant.containsC0_of_bounded_sums,
+    `SeparablePackingConstant.IsC0Seq.james,
+    `SeparablePackingConstant.lattice_lemma_3]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
