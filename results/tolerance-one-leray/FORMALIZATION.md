@@ -1,10 +1,12 @@
-# Lean formalization: Leray numbers of tolerance complexes
+# Lean formalization of Leray numbers of tolerance complexes
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3919) with Claude Opus 5.6. Claude and Cinna Davis wrote the proof.
 
 [Lean source](../../lean/Conjectures/ToleranceOneLeray.lean) · [Main proof](PROOF.md) · [Collapsibility](COLLAPSE.md)
 
 All theorems, propositions and stated consequences of the two written proofs are proved in Lean, in the namespace `ToleranceOneLeray`. Lemmas 4 and 5 of the main proof, which are auxiliary statements on modules, are replaced by other arguments and are not formalized in their generality. No published theorem is assumed. The theorem of Wegner on collapsible complexes, the case of the theorem of Kalai and Meshulam that is used, the nerve theorem for convex sets in the form that is needed, the theorem of Dirac on chordal graphs and the formula of Hochster for the regularity are proved in the modules.
 
-The main theorem has a different proof in Lean. It does not use modules on the lattice of subsets. See the section on the method below.
+The section on the method below explains how the Lean proof works directly with chains.
 
 ## What the definitions model
 

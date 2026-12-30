@@ -12750,6 +12750,46 @@ modules=(
   Conjectures.TaylorSeriesCentre.Wavelet
   Conjectures.TaylorSeriesCentre.WaveletLimit
   Conjectures.TaylorSeriesCentre
+  Conjectures.SymmetricProjections.Basic
+  Conjectures.SymmetricProjections.Body
+  Conjectures.SymmetricProjections.Calculus
+  Conjectures.SymmetricProjections.Complete
+  Conjectures.SymmetricProjections.ConstMax
+  Conjectures.SymmetricProjections.Contradiction
+  Conjectures.SymmetricProjections.Core
+  Conjectures.SymmetricProjections.Eigen
+  Conjectures.SymmetricProjections.Flow
+  Conjectures.SymmetricProjections.Groups
+  Conjectures.SymmetricProjections.MaxPoints
+  Conjectures.SymmetricProjections.Planar
+  Conjectures.SymmetricProjections.Radon
+  Conjectures.SymmetricProjections.Scalar
+  Conjectures.SymmetricProjections.Simplex
+  Conjectures.SymmetricProjections.SimplexFalse
+  Conjectures.SymmetricProjections.Smooth
+  Conjectures.SymmetricProjections.Smoothing
+  Conjectures.SymmetricProjections.Support
+  Conjectures.SymmetricProjections.Tournament
+  Conjectures.SymmetricProjections.Variation
+  Conjectures.SymmetricProjections
+  Conjectures.RandomMonomialLefschetz.Algebra
+  Conjectures.RandomMonomialLefschetz.CompleteIntersection
+  Conjectures.RandomMonomialLefschetz.ConstantP
+  Conjectures.RandomMonomialLefschetz.CorollaryTwo
+  Conjectures.RandomMonomialLefschetz.Counting
+  Conjectures.RandomMonomialLefschetz.Defs
+  Conjectures.RandomMonomialLefschetz.FirstModel
+  Conjectures.RandomMonomialLefschetz.LemmaEight
+  Conjectures.RandomMonomialLefschetz.LemmaSeven
+  Conjectures.RandomMonomialLefschetz.LevelConstant
+  Conjectures.RandomMonomialLefschetz.LevelCount
+  Conjectures.RandomMonomialLefschetz.LevelCritical
+  Conjectures.RandomMonomialLefschetz.LevelSmall
+  Conjectures.RandomMonomialLefschetz.Loss
+  Conjectures.RandomMonomialLefschetz.Prob
+  Conjectures.RandomMonomialLefschetz.TheoremThree
+  Conjectures.RandomMonomialLefschetz.Thresholds
+  Conjectures.RandomMonomialLefschetz
   Conjectures.ToleranceOneLeray.Blocks
   Conjectures.ToleranceOneLeray.Bounds
   Conjectures.ToleranceOneLeray.Chains

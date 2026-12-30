@@ -455,6 +455,8 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/symmetric-projections/PROOF.md) is written and uses no computation. The [checker](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/symmetric-projections/check.py) tests the main formulas on the known planar example and the linear equations for the simplex with nine groups. Run it with `python3 results/symmetric-projections/check.py`. It needs numpy and takes about a second. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/symmetric-projections/REVIEW.md) gives the reviewed versions, the points checked and the search for earlier work.
 
+The [Lean proof](../lean/Conjectures/SymmetricProjections.lean) characterizes balls by complete symmetry of every projection of a fixed dimension $`j`$ with $`3\le j\lt n`$. For $`j=2`$ it constructs a counterexample in every ambient dimension $`n\ge3`$. The [scope notes](../results/symmetric-projections/FORMALIZATION.md) explain the role of translations and cover Remarks 2 and 3. The package check `scripts/verify_lean.sh` includes all 22 modules.
+
 ## Kenkireth–Sajith–Sasidharan’s questions on multi-word-representability
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/multi-word-representability/PROOF.md) is a written argument and uses no computation. It cites published facts about word-representable graphs, the Hasse diagrams of Suk and Tomon, and the upper bounds in the source paper. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/multi-word-representability/REVIEW.md) lists the source, the versions that were read and the limits of the result.
@@ -638,6 +640,8 @@ It compares the dimension counts for all parameters with $`k\le24`$ and proves i
 The [Lean proof](../lean/Conjectures/BoundedDegreeComplementRigidity.lean) proves Theorem 1 and its corollaries. For Conjecture 1.7, a single error bound works for every graph with the prescribed degree bound. The [formalization notes](../results/bounded-degree-complement-rigidity/FORMALIZATION.md) give the cases covered for minimum degree and regular graphs and explain the definition of generic rigidity. The package check `scripts/verify_lean.sh` includes these modules.
 
 ## Kim–Lew on Leray numbers of complexes with tolerance one
+
+The [Lean proof](../lean/Conjectures/ToleranceOneLeray.lean) gives the sharp bound $`\lfloor(d+3)^2/4\rfloor-1`$ for the Leray number of $`T_1(K)`$ when $`K`$ is $`d`$-Leray. It also proves the bounds in the collapsibility note and constructs examples attaining them. The [formalization notes](../results/tolerance-one-leray/FORMALIZATION.md) explain how an argument with chains replaces Lemmas 4 and 5. The package check `scripts/verify_lean.sh` includes all 19 modules.
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tolerance-one-leray/PROOF.md) and the [proof for collapsibility](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tolerance-one-leray/COLLAPSE.md) are written. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tolerance-one-leray/REVIEW.md) records who read them. The following checks use only the Python standard library.
 
@@ -1006,6 +1010,8 @@ Run `python3 -I -B results/pure-o-type-five/check.py 30 1` from the repository r
 ## Nagel–Petrović on random monomial algebras
 
 Run `python3 -I -B results/random-monomial-lefschetz/check.py 30 1` from the repository root. The [program](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/random-monomial-lefschetz/check.py) tests the lemmas of the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/random-monomial-lefschetz/PROOF.md) on random ideals of small degree and samples both random models. The arguments are the time in seconds and the seed. With `--control` it gets one wrong rank and must exit with status 1. The proof does not depend on it. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/random-monomial-lefschetz/AUDIT.md) lists the independent readings.
+
+The [Lean proof](../lean/Conjectures/RandomMonomialLefschetz.lean) verifies Conjecture 3.9 over every field. For Question 5.4(i), it gives a sequence of degrees along which the probability of the weak Lefschetz property has limit superior at most $`1-e^{-n}`$ for fixed $`0\lt p\lt1`$ and $`n\ge3`$. The [formalization notes](../results/random-monomial-lefschetz/FORMALIZATION.md) compare the bounds in Lean with those in the proof. The package check `scripts/verify_lean.sh` includes all 18 modules.
 
 ## Unique unions in circuit systems of matroids
 
@@ -6218,10 +6224,6 @@ The [Lean check](https://github.com/1337isnot1337/solved-conjectures/actions/run
 ## Erdős–Rogers on the star number of coverings
 
 The [Lean proof](../lean/Conjectures/ErdosRogersStarNumber.lean) gives counterexamples in every dimension from six on. It also proves the lower bound for tilings by translates of a zonotope in every dimension. For an arbitrary convex body, the proof in dimensions one through four assumes the Minkowski–Venkov–McMullen theorem. Dimension five also requires Garber’s theorem. The [formalization notes](../results/erdos-rogers-star-number/FORMALIZATION.md) state both hypotheses and describe the centrally symmetric examples and fine covers of the cube. `scripts/verify_lean.sh` checks and replays the Lean modules.
-
-## Kim–Lew on Leray numbers of complexes with tolerance one
-
-The Lean module [`ToleranceOneLeray.lean`](../lean/Conjectures/ToleranceOneLeray.lean) proves all theorems and consequences of both notes, with sharpness. No published theorem is assumed. A direct chain argument replaces the two lemmas on modules over the subset lattice. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/tolerance-one-leray/FORMALIZATION.md).
 
 ## The separable derangement limit
 

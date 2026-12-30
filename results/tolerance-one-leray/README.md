@@ -28,11 +28,9 @@ The conjecture for Leray numbers is open for $`t\ge2`$. There the note proves a 
 
 ## Verification
 
-The proofs are written. 
+**Lean status:** full. The [Lean formalization](FORMALIZATION.md) proves the sharp bound for tolerance one and the results of the [collapsibility note](COLLAPSE.md). It uses a direct argument with chains in place of Lemmas 4 and 5 of the main proof.
 
-**Lean status:** full. The [Lean formalization](FORMALIZATION.md) proves all theorems, propositions and consequences of both notes without assumed results.
-
- The [main proof](PROOF.md) uses only standard facts on squarefree modules, with proofs or short reasons, and for the colourful theorem a published theorem of Kalai and Meshulam. Two finite checks accompany the proofs. [One](check_leray.py) computes Leray numbers of random complexes and of the extremal examples for $`d\le3`$. [The other](check_collapse.py) carries out the collapses of the second proof on random examples. They do not prove the theorems. From the repository root, with Python 3.10 or later, run
+The [main proof](PROOF.md) uses only standard facts on squarefree modules, with proofs or short reasons, and for the colourful theorem a published theorem of Kalai and Meshulam. Two finite checks accompany the proofs. [One](check_leray.py) computes Leray numbers of random complexes and of the extremal examples for $`d\le3`$. [The other](check_collapse.py) carries out the collapses of the second proof on random examples. They do not prove the theorems. From the repository root, with Python 3.10 or later, run
 
 ```sh
 python3 -I -B results/tolerance-one-leray/check_leray.py
