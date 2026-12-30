@@ -12585,6 +12585,32 @@ modules=(
   Conjectures.DeepIntersectingShadows.TwoStep
   Conjectures.DeepIntersectingShadows.Upper
   Conjectures.DeepIntersectingShadows
+  Conjectures.ElementarySelfChiefFactor.ChiefFactors
+  Conjectures.ElementarySelfChiefFactor.Factor
+  Conjectures.ElementarySelfChiefFactor.Levels
+  Conjectures.ElementarySelfChiefFactor.NormalSubgroups
+  Conjectures.ElementarySelfChiefFactor.QuasiDiscrete
+  Conjectures.ElementarySelfChiefFactor.RestrictedPower
+  Conjectures.ElementarySelfChiefFactor.SelfSimilar
+  Conjectures.ElementarySelfChiefFactor.SelfSimilarTopology
+  Conjectures.ElementarySelfChiefFactor.Stacking
+  Conjectures.ElementarySelfChiefFactor
+  Conjectures.FaithfulUniversalGraphs.Basic
+  Conjectures.FaithfulUniversalGraphs.Chains
+  Conjectures.FaithfulUniversalGraphs.Classes
+  Conjectures.FaithfulUniversalGraphs.CliqueSum
+  Conjectures.FaithfulUniversalGraphs.DenseMinor
+  Conjectures.FaithfulUniversalGraphs.KostochkaThomason
+  Conjectures.FaithfulUniversalGraphs.LowerBound
+  Conjectures.FaithfulUniversalGraphs.Matrices
+  Conjectures.FaithfulUniversalGraphs.Minors
+  Conjectures.FaithfulUniversalGraphs.Parameters
+  Conjectures.FaithfulUniversalGraphs.Separation
+  Conjectures.FaithfulUniversalGraphs.ShortProof
+  Conjectures.FaithfulUniversalGraphs.UpperBound
+  Conjectures.FaithfulUniversalGraphs.WordCount
+  Conjectures.FaithfulUniversalGraphs.Words
+  Conjectures.FaithfulUniversalGraphs
   Conjectures.FinelyOpenFinitePaths.Approx
   Conjectures.FinelyOpenFinitePaths.Calc
   Conjectures.FinelyOpenFinitePaths.Cluster

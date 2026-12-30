@@ -656,6 +656,8 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 | Frederickson–Yepremyan’s odd-length affine equation question | Complete | [Scope](../results/frederickson-yepremyan-odd-affine/FORMALIZATION.md) |
 | Caprace and Monod on topologically simple elementary groups | Complete | [Scope](../results/simple-elementary-groups-rank/FORMALIZATION.md) |
 | Balogh–Linz–Patkós on intersecting families with bounded chains | Complete | [Scope](../results/deep-intersecting-shadows/FORMALIZATION.md) |
+| Reid and Wesolek on sequences of chief factors | Complete | [Scope](../results/elementary-self-chief-factor/FORMALIZATION.md) |
+| Bastide and coauthors on faithful universal graphs without a complete minor | Complete | [Scope](../results/faithful-universal-graphs/FORMALIZATION.md) |
 
 The full verification receipts are collected in [Lean verification checkpoints, part 1](lean-checkpoints-1.md), [Lean verification checkpoints, part 2](lean-checkpoints-2.md).
 

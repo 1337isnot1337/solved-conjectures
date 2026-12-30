@@ -215,7 +215,9 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 
 ## Bastide and coauthors on faithful universal graphs without a complete minor
 
-The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/faithful-universal-graphs/PROOF.md) is written. It cites the extremal function for complete minors and a separator theorem. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/faithful-universal-graphs/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
+The written [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/faithful-universal-graphs/PROOF.md) cites the extremal function for complete minors and a separator theorem. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/faithful-universal-graphs/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
+
+The [Lean proof](../lean/Conjectures/FaithfulUniversalGraphs.lean) establishes both bounds and answers [Problem 6.3](https://arxiv.org/pdf/2504.19582#page=27) in the negative. It also proves the estimates on complete minors and separators used in the argument. The [formalization notes](../results/faithful-universal-graphs/FORMALIZATION.md) describe these estimates and the results checked by `scripts/verify_lean.sh`.
 
 ## Farkas–Révész on sums of periodic functions on abelian groups
 
@@ -264,6 +266,8 @@ The Lean module [`DurenTauberianCoefficients.lean`](../lean/Conjectures/DurenTau
 ## Paths of finite length to the boundary of a finely open set
 
 The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/finely-open-finite-paths/PROOF.md) covers every finely open set with a complement that is not polar, in every dimension from 2 on. It uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/finely-open-finite-paths/REVIEW.md) gives the reviewed version and the search for earlier work.
+
+The [Lean proof](../lean/Conjectures/FinelyOpenFinitePaths.lean) takes a Brownian motion from $`x`$ as given and assumes four results from classical potential theory. It shows that the set of inaccessible points has outer measure zero for the distribution of exits at finite times. If the finely open set $`V`$ lies in a ball of radius $`R`$, the proof also constructs a probability measure on paths with mean length at most $`C_nR`$. The [formalization notes](../results/finely-open-finite-paths/FORMALIZATION.md) state the hypotheses and describe the argument checked by `scripts/verify_lean.sh`.
 
 ## Øksendal’s question on curves that end at a non-peak point
 
@@ -935,7 +939,9 @@ Read the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/r
 
 ## Reid and Wesolek on sequences of chief factors
 
-Read the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/elementary-self-chief-factor/PROOF.md). It uses no computation, so there is no program to run. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/elementary-self-chief-factor/AUDIT.md) lists the results it takes from the literature and the independent readings.
+The written [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/elementary-self-chief-factor/PROOF.md) uses no computation. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/elementary-self-chief-factor/AUDIT.md) lists the results it takes from the literature and the independent readings.
+
+The [Lean proof](../lean/Conjectures/ElementarySelfChiefFactor.lean) constructs an elementary group of rank greater than $`\omega+1`$ with a robust non-abelian chief factor isomorphic to the group itself. One can repeat this step indefinitely, which answers both parts of [Question 8.25](https://arxiv.org/pdf/1601.07317#page=48). The [formalization notes](../results/elementary-self-chief-factor/FORMALIZATION.md) give the hypothesis used for Lemma 1 and list the results checked by `scripts/verify_lean.sh`.
 
 ## Caprace and Monod on uniformly recurrent subgroups
 
@@ -6196,10 +6202,6 @@ The [Lean check](https://github.com/1337isnot1337/solved-conjectures/actions/run
 ## Erdős–Rogers on the star number of coverings
 
 The [Lean proof](../lean/Conjectures/ErdosRogersStarNumber.lean) gives counterexamples in every dimension from six on. It also proves the lower bound for tilings by translates of a zonotope in every dimension. For an arbitrary convex body, the proof in dimensions one through four assumes the Minkowski–Venkov–McMullen theorem. Dimension five also requires Garber’s theorem. The [formalization notes](../results/erdos-rogers-star-number/FORMALIZATION.md) state both hypotheses and describe the centrally symmetric examples and fine covers of the cube. `scripts/verify_lean.sh` checks and replays the Lean modules.
-
-## Paths of finite length to the boundary of a finely open set
-
-The Lean module [`FinelyOpenFinitePaths.lean`](../lean/Conjectures/FinelyOpenFinitePaths.lean) proves both statements of the theorem in every dimension from 2 on. Four published theorems of classical potential theory are explicit hypotheses: the fundamental convergence theorem, the theorem on the base of a set, and two theorems on hitting times of Brownian motion. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/finely-open-finite-paths/FORMALIZATION.md).
 
 ## The separable derangement limit
 

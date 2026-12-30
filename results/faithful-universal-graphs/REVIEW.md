@@ -18,7 +18,7 @@ Claude wrote the proof. An OpenAI Codex session that did not develop it read all
 - The order of the cliques in Lemma 6, and the count of the words in Section 5.
 - The recursion and the constants in Lemma 7.
 
-The reader used the bound for the number of edges of $`K_t`$-minor-free graphs and the separator theorem as cited, without a new proof. The text here is the reviewed text. The [finite checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/faithful-universal-graphs/check.py) of the claim for $`t=4`$ and of the two minor constructions passed. The proof does not depend on them. This is an internal mathematical review by an AI system. The proof has not been refereed or formalized.
+The reader used the bound for the number of edges of $`K_t`$-minor-free graphs and the separator theorem as cited, without a new proof. The text here is the reviewed text. The [finite checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/faithful-universal-graphs/check.py) of the claim for $`t=4`$ and of the two minor constructions passed. The proof does not depend on them. This is an internal mathematical review by an AI system. The proof has not been refereed. It was [formalized in Lean](FORMALIZATION.md) afterwards.
 
 ## Earlier work
 
