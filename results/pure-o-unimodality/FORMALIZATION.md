@@ -1,5 +1,7 @@
 # Lean formalization
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3921) with Claude Opus 5.6. Claude found and wrote the proof for Cinna Davis’s project.
+
 The [theorem on socle degree four](PROOF.md) is proved in Lean 4 without assumed theorems. So are the entries of the [table for Problem 3](CODIMENSION.md) for every codimension $`r`$ except $`3,4,5`$, and all nonunimodal examples. The entries for $`r=3,4,5`$ are proved from explicit hypotheses, which are listed below. The main file is [PureOUnimodality.lean](../../lean/Conjectures/PureOUnimodality.lean), with supporting files in [PureOUnimodality](../../lean/Conjectures/PureOUnimodality).
 
 ## Definitions

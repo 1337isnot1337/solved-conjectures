@@ -12790,6 +12790,38 @@ modules=(
   Conjectures.RandomMonomialLefschetz.TheoremThree
   Conjectures.RandomMonomialLefschetz.Thresholds
   Conjectures.RandomMonomialLefschetz
+  Conjectures.ToleranceOneLeray.Blocks
+  Conjectures.ToleranceOneLeray.Bounds
+  Conjectures.ToleranceOneLeray.Chains
+  Conjectures.ToleranceOneLeray.Chordal
+  Conjectures.ToleranceOneLeray.ChordalGraph
+  Conjectures.ToleranceOneLeray.Collapse
+  Conjectures.ToleranceOneLeray.CollapseOne
+  Conjectures.ToleranceOneLeray.CollapseTwo
+  Conjectures.ToleranceOneLeray.Duality
+  Conjectures.ToleranceOneLeray.Intersect
+  Conjectures.ToleranceOneLeray.Leray
+  Conjectures.ToleranceOneLeray.Main
+  Conjectures.ToleranceOneLeray.Nerve
+  Conjectures.ToleranceOneLeray.Partition
+  Conjectures.ToleranceOneLeray.Product
+  Conjectures.ToleranceOneLeray.Regularity
+  Conjectures.ToleranceOneLeray.Sharp
+  Conjectures.ToleranceOneLeray.Tolerances
+  Conjectures.ToleranceOneLeray
+  Conjectures.ZanelloGorensteinInterval.CoeffRing
+  Conjectures.ZanelloGorensteinInterval.Construct
+  Conjectures.ZanelloGorensteinInterval.Contraction
+  Conjectures.ZanelloGorensteinInterval.Defs
+  Conjectures.ZanelloGorensteinInterval.Drop
+  Conjectures.ZanelloGorensteinInterval.Extension
+  Conjectures.ZanelloGorensteinInterval.Necessity
+  Conjectures.ZanelloGorensteinInterval.Numerics
+  Conjectures.ZanelloGorensteinInterval.Pairing
+  Conjectures.ZanelloGorensteinInterval.Quartics
+  Conjectures.ZanelloGorensteinInterval.Structure
+  Conjectures.ZanelloGorensteinInterval.Transfer
+  Conjectures.ZanelloGorensteinInterval
   Conjectures.PureOUnimodality.Basic
   Conjectures.PureOUnimodality.Charge
   Conjectures.PureOUnimodality.Core
