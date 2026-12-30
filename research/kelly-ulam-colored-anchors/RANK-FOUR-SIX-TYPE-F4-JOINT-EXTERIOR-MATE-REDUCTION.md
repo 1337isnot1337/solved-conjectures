@@ -1,6 +1,6 @@
 # Joint exterior-mate consistency leaves twelve balanced 6g profiles
 
-30 December 2026. Restricted ordinary-deck structural result for [Kelly–Ulam #1643](https://github.com/1337isnot1337/solved-conjectures/issues/1643). After the [shared induced-shore reduction](RANK-FOUR-SIX-TYPE-F4-SHARED-INDUCED-SHORE-REDUCTION.md), 210 nonscalar 6g midpoint profiles remained. The two shores' column multiplicities cannot be chosen independently when an active source vertex in one deleted card is paired by its outside involution to a uniquely determined exterior vertex. Tracking the two neutral columns of each such exterior mate across all full-support deletions, on both shores, excludes 198 of the 210 profiles. **Every unbalanced/unbalanced case and every three-full-type case is now excluded.** The 12 remaining balanced/balanced profiles have unique complementary-size internal graph pairs, two full types, and the same split irreducible quadratic pencil. The result is uniform over arbitrary exterior and graph order. General 6g and reconstruction remain open. Self-audited only; no independent review or priority claim.
+30 December 2026. Restricted ordinary-deck structural result for [Kelly–Ulam #1643](https://github.com/1337isnot1337/solved-conjectures/issues/1643). After the [shared induced-shore reduction](RANK-FOUR-SIX-TYPE-F4-SHARED-INDUCED-SHORE-REDUCTION.md), 210 nonscalar 6g midpoint profiles remained. The two shores' column multiplicities cannot be chosen independently when an active source vertex in one deleted card is paired by its outside involution to a uniquely determined exterior vertex. Tracking the two neutral columns of each such exterior mate across all full-support deletions, on both shores, excludes 198 of the 210 profiles. **Every unbalanced/unbalanced case and every three-full-type case is now excluded.** The 12 remaining balanced/balanced profiles have unique pairs of induced shore graphs, two full types, and the same split irreducible quadratic pencil. The result is uniform over arbitrary exterior and graph order. General 6g and reconstruction remain open. Self-audited only; no independent review or priority claim.
 
 ## 1. Unique exterior mates forced by a deleted-card action
 
@@ -73,6 +73,31 @@ The previous 210 candidates are thus reduced to 12. The surviving joint (ordered
   At the unique nonfull opposite type on each shore, the projected omitted direction generates a two-dimensional invariant plane. The two complementary planes split along the shores (one pure direction per shore); this is checked by proportionality of F_source applied to the projected omitted line. Exact two-coordinate solving and checking all four coordinates gives the visible quadratic as one of the factors above and the unseen quadratic as the other. The polynomials are coprime and irreducible over the rationals (discriminants 13 and 21). Thus both final pencil roots at each nonfull deletion have the irrational trace obstruction for rational residual skew of rank two.
 
 The first exact implementation obtained the same 12 versus 0 count pattern before adding the full final-profile assertions. The published program then regenerated all profiles and verified the additional spectral and unique H-pair assertions exactly. A further exploratory degree check on the ext-mate degree variables did not remove any of the twelve profiles; it is not used to claim additional progress.
+
+## 4a. The twelve profiles are one canonical signed core pair
+
+The final profile list admits a further exact normalization, which does not constrain any exterior. Relabel the six sites of each shore in the order (a+,a−,b+,b−,c+,c−), with sites now numbered 0 through 5. One representative has left internal edges
+
+    05, 14, 23
+
+and right internal edges
+
+    01, 02, 04, 13, 15, 24, 25, 34, 35.
+
+Its old cross matrix (left rows, right columns) is
+
+    0 1 1 0 0 0
+    1 0 0 1 0 0
+    0 0 0 1 1 0
+    0 0 1 0 0 1
+    1 0 0 0 0 1
+    0 1 0 0 1 0
+
+with the usual signed discrepancy X_L B X_R^T, B=[[1,-1],[0,1]]. The midpoint restrictions are F_L=[[1,1],[0,-1]], F_R=[[-2,0],[1,0]]. Full-support types are a,c on the left and b,c on the right; nonfull types are therefore left b and right a. In this representative the right internal graph has two sign triangles together with a perfect matching between them.
+
+The updated certificate compares each surviving pair (H_L,H_R,C,D_cross) to this representative, allowing exchange of the shores, simultaneous complementation of both full parent graphs, and relabeling within each shore by a permutation of its three matched pairs with independent within-pair exchanges (48 possibilities). Complementation replaces H by J-I-H, C by J-C, and D by −D; interchanging shores transposes C and D. The test verifies equality of all entries of both internal H matrices, the old cross matrix C and the signed cross discrepancy D after the two relabelings. It outputs an explicit witness for each of the twelve cases. Every case is equivalent to the displayed representative. The additional normalization was directly run against the regenerated twelve-profile list.
+
+Full graph complementation preserves equality of ordinary decks and isomorphism or nonisomorphism, and relabeling core vertices can be extended to any unknown exterior. Hence the remaining 6g question may be reduced to this **single canonical signed twelve-site core pair with arbitrary exterior**. This is not a claim that the full parents are already isomorphic, nor that the displayed twelve-site graphs themselves have equal decks.
 
 ## 5. Audit and outstanding scope
 
