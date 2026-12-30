@@ -1,5 +1,7 @@
 # Lean formalization: sums of periodic functions on abelian groups
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3908) with Claude Opus 5.6. Claude and Cinna Davis wrote the proof.
+
 All numbered statements of the [written proof](PROOF.md) are proved in Lean, with no hypotheses besides the topological assumptions on the group. The source is [PeriodicDecompositionAbelianGroups.lean](../../lean/Conjectures/PeriodicDecompositionAbelianGroups.lean) with the modules in [the folder of the same name](../../lean/Conjectures/PeriodicDecompositionAbelianGroups). All names below are in the namespace `PeriodicDecompositionAbelianGroups`.
 
 ## Definitions

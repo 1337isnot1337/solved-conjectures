@@ -223,6 +223,8 @@ The [Lean proof](../lean/Conjectures/FaithfulUniversalGraphs.lean) establishes b
 
 The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/periodic-decomposition-abelian-groups/PROOF.md) uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/periodic-decomposition-abelian-groups/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
 
+The [Lean proof](../lean/Conjectures/PeriodicDecompositionAbelianGroups.lean) classifies the locally compact abelian groups for which the difference equation guarantees a decomposition into bounded continuous periodic functions. It treats two periods and then any finite number. In the plane, even allowing unbounded continuous summands does not suffice. The [formalization notes](../results/periodic-decomposition-abelian-groups/FORMALIZATION.md) explain how the proof handles the structure of the group and which part of Remark 3 lies outside the formalization. The package check `scripts/verify_lean.sh` includes these modules.
+
 ## Farkas–Révész on periodic decomposition for one-parameter semigroups
 
 The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/periodic-decomposition-semigroups/PROOF.md) uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/periodic-decomposition-semigroups/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
@@ -6202,10 +6204,6 @@ The [Lean check](https://github.com/1337isnot1337/solved-conjectures/actions/run
 ## Erdős–Rogers on the star number of coverings
 
 The [Lean proof](../lean/Conjectures/ErdosRogersStarNumber.lean) gives counterexamples in every dimension from six on. It also proves the lower bound for tilings by translates of a zonotope in every dimension. For an arbitrary convex body, the proof in dimensions one through four assumes the Minkowski–Venkov–McMullen theorem. Dimension five also requires Garber’s theorem. The [formalization notes](../results/erdos-rogers-star-number/FORMALIZATION.md) state both hypotheses and describe the centrally symmetric examples and fine covers of the cube. `scripts/verify_lean.sh` checks and replays the Lean modules.
-
-## Farkas–Révész on sums of periodic functions on abelian groups
-
-The Lean module [`PeriodicDecompositionAbelianGroups.lean`](../lean/Conjectures/PeriodicDecompositionAbelianGroups.lean) proves every numbered statement of the note: the counterexample in the plane and in all higher dimensions, and the classification of the locally compact abelian groups with the property for two periods and for any number of periods. The parts of the structure theory that are needed are proved, and no published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/periodic-decomposition-abelian-groups/FORMALIZATION.md).
 
 ## The separable derangement limit
 

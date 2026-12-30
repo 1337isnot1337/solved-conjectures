@@ -2,9 +2,9 @@
 
 Claude and Cinna Davis · 27 December 2026
 
-If a function $`f`$ is a sum of a function with period $`a`$ and a function with period $`b`$, then taking the difference $`f(x+a)-f(x)`$ and after that the difference with step $`b`$ gives $`0`$. Is every bounded continuous $`f`$ with this property such a sum, with continuous summands? On the real line the answer is yes, by a theorem of Laczkovich and Révész, and the same holds for any number of periods. [B. Farkas and Sz. Révész](https://arxiv.org/abs/1312.3798) asked in 2013 whether it also holds on all locally compact abelian groups, and in particular on the plane (Problem 5.4).
+If a function $`f`$ is a sum of a function with period $`a`$ and a function with period $`b`$, then taking the difference $`f(x+a)-f(x)`$ and after that the difference with step $`b`$ gives $`0`$. Is every bounded continuous $`f`$ with this property such a sum, with bounded continuous summands? On the real line the answer is yes, by a theorem of Laczkovich and Révész, and the same holds for any number of periods. [B. Farkas and Sz. Révész](https://arxiv.org/abs/1312.3798) asked in 2013 whether it also holds on all locally compact abelian groups, and in particular on the plane (Problem 5.4).
 
-**The answer is no, already for two periods in the plane.** For the periods $`(1,0)`$ and $`(\sqrt2,0)`$ there is a bounded continuous function that satisfies the difference equation but is not such a sum.
+**The answer is no, already for two periods in the plane.** For the periods $`(1,0)`$ and $`(\sqrt2,0)`$ there is a bounded continuous function that satisfies the difference equation but has no such decomposition, even if we allow unbounded continuous summands.
 
 **All groups for two periods.** The property for two periods holds exactly for these locally compact abelian groups:
 
