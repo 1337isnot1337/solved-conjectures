@@ -188,3 +188,4 @@ These results have a Lean proof of part of the stated claim, or a proof that ass
 | Recurrent continued fraction patterns in integer multiples | Partial | [Scope](../results/continued-fraction-patterns-multiples/FORMALIZATION.md) |
 | Bugeaud’s irrationality exponent problem for lacunary binary sums | Partial | [Scope](../results/bugeaud-lacunary-irrationality/FORMALIZATION.md) |
 | White’s question on Volterra values of holomorphic operator functions | Partial | [Scope](../results/volterra-values/FORMALIZATION.md) |
+| Erdős–Rogers on the star number of coverings | Partial | [Scope](../results/erdos-rogers-star-number/FORMALIZATION.md) |

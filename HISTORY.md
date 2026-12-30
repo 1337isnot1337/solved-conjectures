@@ -1,5 +1,9 @@
 # History
 
+## 30 December 2026 — Partial Lean proof on the Erdős–Rogers star number
+
+New Lean modules prove that [the conjectured lower bound for the star number of coverings fails in every dimension from six on](results/erdos-rogers-star-number/FORMALIZATION.md), and that it holds for tilings by translates of a zonotope, without assumptions. For translates of a general convex body in dimensions one through five they assume two published theorems.
+
 ## 30 December 2026 — Lean proof on invariant measures of homogeneous compact spaces
 
 New Lean modules prove that [some homogeneous compact Hausdorff space has two different invariant Radon probability measures](results/homogeneous-compact-two-invariant-measures/FORMALIZATION.md), which answers Fremlin’s Problem 442Z, and give a transitive group of homeomorphisms of the Cantor set with two invariant measures.

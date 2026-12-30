@@ -6177,6 +6177,10 @@ The Lean module [`ErdosContinuumLemniscateArea.lean`](../lean/Conjectures/ErdosC
 
 The [Lean check](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52618138636/job/162825841176) for [#3878](https://github.com/1337isnot1337/solved-conjectures/pull/3878) covered 35 modules and 11 declarations in `ProofAudit.lean`.
 
+## Erdős–Rogers on the star number of coverings
+
+The Lean module [`ErdosRogersStarNumber.lean`](../lean/Conjectures/ErdosRogersStarNumber.lean) proves without assumptions the tilings below the conjectured bound for every $`n\ge6`$, the centrally symmetric tilings in high dimensions, the fine covers of the cube, and the lower bound for tilings by translates of a zonotope. For translates of a general convex body in dimensions one through five the bound is proved from the hypotheses `MinkowskiVenkovMcMullen` and, for dimension five, `GarberVoronoiFive`. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-rogers-star-number/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

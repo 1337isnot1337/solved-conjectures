@@ -20760,7 +20760,28 @@ run_cmd do
     `HomogeneousCompactTwoInvariantMeasures.Spl.exists_exchange,
     `HomogeneousCompactTwoInvariantMeasures.Spl.map_homeo,
     `HomogeneousCompactTwoInvariantMeasures.Spl.existsUnique_lift,
-    `HomogeneousCompactTwoInvariantMeasures.Spl.encard_limit_fiber_le_two]
+    `HomogeneousCompactTwoInvariantMeasures.Spl.encard_limit_fiber_le_two,
+    `ErdosRogersStarNumber.exists_tiling_six,
+    `ErdosRogersStarNumber.exists_tiling_of_six_le,
+    `ErdosRogersStarNumber.not_erdosRogersBound,
+    `ErdosRogersStarNumber.not_bound_all_closed_covers,
+    `ErdosRogersStarNumber.exists_symmetric_tiling,
+    `ErdosRogersStarNumber.exists_symmetric_tiling_exponential,
+    `ErdosRogersStarNumber.exists_symmetric_tiling_72,
+    `ErdosRogersStarNumber.exists_grid_tiling,
+    `ErdosRogersStarNumber.exists_grid_counterexample,
+    `ErdosRogersStarNumber.exists_fine_cover,
+    `ErdosRogersStarNumber.not_lichtenbaumLower,
+    `ErdosRogersStarNumber.zonotope_weighted,
+    `ErdosRogersStarNumber.zonotope_multiplicity,
+    `ErdosRogersStarNumber.zonotope_contacts,
+    `ErdosRogersStarNumber.zonotope_star_le,
+    `ErdosRogersStarNumber.brick_tiling,
+    `ErdosRogersStarNumber.brick_star,
+    `ErdosRogersStarNumber.multiplicity_voronoi_five,
+    `ErdosRogersStarNumber.translates_multiplicity,
+    `ErdosRogersStarNumber.translates_contacts,
+    `ErdosRogersStarNumber.translates_star_five]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

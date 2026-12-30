@@ -12400,6 +12400,38 @@ modules=(
   Conjectures.HomogeneousCompactTwoInvariantMeasures.Space
   Conjectures.HomogeneousCompactTwoInvariantMeasures.Values
   Conjectures.HomogeneousCompactTwoInvariantMeasures
+  Conjectures.ErdosRogersStarNumber.Align
+  Conjectures.ErdosRogersStarNumber.Basic
+  Conjectures.ErdosRogersStarNumber.Blocks
+  Conjectures.ErdosRogersStarNumber.Brick
+  Conjectures.ErdosRogersStarNumber.Cells
+  Conjectures.ErdosRogersStarNumber.Count
+  Conjectures.ErdosRogersStarNumber.Cover
+  Conjectures.ErdosRogersStarNumber.Crossing
+  Conjectures.ErdosRogersStarNumber.Dilation
+  Conjectures.ErdosRogersStarNumber.Dimension64
+  Conjectures.ErdosRogersStarNumber.Edge
+  Conjectures.ErdosRogersStarNumber.Eight
+  Conjectures.ErdosRogersStarNumber.EightCount
+  Conjectures.ErdosRogersStarNumber.Facet
+  Conjectures.ErdosRogersStarNumber.FiveDim
+  Conjectures.ErdosRogersStarNumber.FourDim
+  Conjectures.ErdosRogersStarNumber.Grid
+  Conjectures.ErdosRogersStarNumber.Lattice
+  Conjectures.ErdosRogersStarNumber.Neighbor
+  Conjectures.ErdosRogersStarNumber.Packing
+  Conjectures.ErdosRogersStarNumber.Polytope
+  Conjectures.ErdosRogersStarNumber.Prism
+  Conjectures.ErdosRogersStarNumber.Sites
+  Conjectures.ErdosRogersStarNumber.Six
+  Conjectures.ErdosRogersStarNumber.Survival
+  Conjectures.ErdosRogersStarNumber.ThreeFace
+  Conjectures.ErdosRogersStarNumber.Translates
+  Conjectures.ErdosRogersStarNumber.Translative
+  Conjectures.ErdosRogersStarNumber.Voronoi
+  Conjectures.ErdosRogersStarNumber.Weighted
+  Conjectures.ErdosRogersStarNumber.Zonotope
+  Conjectures.ErdosRogersStarNumber
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
