@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 621 ranked results:** ✅ 452 verified · 🟡🟢 103 partial · ⬜ 66 none
+**Lean proofs of the 621 ranked results:** ✅ 452 verified · 🟡🟢 104 partial · ⬜ 65 none
 ## Results
 
 The table counts results. A single entry can address several questions or strengthen an earlier answer. The symbols describe Lean coverage of the listed result. See [proof credits](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/prior-art-audit-20261214/lean-credit.md), [third catalogue review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/third-catalogue-review-20261228.md) and [priority corrections](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/priority-20261228.md).
@@ -124,7 +124,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **128.** [Caprace and Monod on uniformly recurrent subgroups](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-elementary-group-without-urs/README.md) | ✅ | **414.** [Carlet’s linear structure question for APN maps](results/carlet-apn-linear-structures/) | ✅ |
 | **129.** [Cames van Batenburg–Kang’s bounded-codegree graph packing problem](results/packing-bounded-codegree/) | ✅ | **415.** [Gyárfás–Riasanovsky–Sherman-Bennett’s one-intersection question](results/gyarfas-one-intersection/) | ✅ |
 | **130.** [Ackelsberg–Richter’s Freiman theorem for density](results/ackelsberg-richter-density-freiman/) | 🟡 | **416.** [Ramani’s truncated-plane question for generalized crowns](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ramani-crown-blocks/README.md) | ✅ |
-| **131.** [Yan–Peng’s sparse hypergraph conjecture](results/yan-peng-sparse-perfection/) | ✅ | **417.** [Best–Marbach–Stones–Wanless on submatrices containing every symbol](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/latin-square-symbol-coverage/README.md) | ⬜ |
+| **131.** [Yan–Peng’s sparse hypergraph conjecture](results/yan-peng-sparse-perfection/) | ✅ | **417.** [Best–Marbach–Stones–Wanless on submatrices containing every symbol](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/latin-square-symbol-coverage/README.md) | 🟡 |
 | **132.** [Distel and coauthors on the logarithmic factor for blowups of fans](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/planar-fan-blowups/README.md) | ✅ | **418.** [Dall’Ara–Dumitrescu’s higher-dimensional cube covering question](results/dallara-dumitrescu-cube-covering/) | ✅ |
 | **133.** [Gishboliner–Huang–Liu on positive homomorphism thresholds](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/homomorphism-threshold-positivity/README.md) | ✅ | **419.** [Gyárfás–Sárközy on equal matchings under condition A](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gyarfas-sarkozy-equal-matchings/README.md) | ✅ |
 | **134.** [Huang–Liu on an interval of blowup thresholds](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/blowup-threshold-interval/README.md) | ✅ | **420.** [Zhang’s uncountable triple rainbow problem](results/zhang-uncountable-triple-rainbow/) | ✅ |

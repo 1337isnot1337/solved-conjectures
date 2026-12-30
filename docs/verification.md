@@ -2786,6 +2786,8 @@ The [program](https://github.com/1337isnot1337/solved-conjectures/blob/main/resu
 
 ## Submatrices containing every symbol
 
+The [Lean proof](../lean/Conjectures/LatinSquareSymbolCoverage.lean) gives the asymptotic bounds for rectangles with prescribed dimensions or a prescribed number of rows. It also proves $`s(n)\sim\sqrt{n\log n/2}`$ for square submatrices and the upper bound on the cover deficit $`3n-\Gamma(n)`$. The [proof of the lower bound](../results/latin-square-symbol-coverage/FORMALIZATION.md) needs a single Latin square that works for all three choices of target class. It assumes the triangle decomposition theorem of Barber, Kühn, Lo, Osthus and Taylor. The package check `scripts/verify_lean.sh` includes all 17 modules.
+
 The [proofs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/latin-square-symbol-coverage/README.md) give asymptotic results. For the [finite examples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/latin-square-symbol-coverage/REVIEW.md), run the following at the repository root using Python 3.11 or later with assertions enabled.
 
 ```sh

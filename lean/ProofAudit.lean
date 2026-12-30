@@ -21177,7 +21177,22 @@ run_cmd do
     `PureOUnimodality.not_forces_three,
     `PureOUnimodality.not_forces_four,
     `PureOUnimodality.not_forces_five,
-    `PureOUnimodality.not_forces_six]
+    `PureOUnimodality.not_forces_six,
+    `LatinSquareSymbolCoverage.tendsto_M,
+    `LatinSquareSymbolCoverage.tendsto_G,
+    `LatinSquareSymbolCoverage.tendsto_colNumber,
+    `LatinSquareSymbolCoverage.tendsto_colNumber_rpow,
+    `LatinSquareSymbolCoverage.colNumber_bounds,
+    `LatinSquareSymbolCoverage.s_bounds,
+    `LatinSquareSymbolCoverage.tendsto_s,
+    `LatinSquareSymbolCoverage.every_square_small_cover,
+    `LatinSquareSymbolCoverage.exists_square_many_missed,
+    `LatinSquareSymbolCoverage.deficit_le,
+    `LatinSquareSymbolCoverage.random_square_lemma,
+    `LatinSquareSymbolCoverage.simultaneous,
+    `LatinSquareSymbolCoverage.le_deficit,
+    `LatinSquareSymbolCoverage.cover_size,
+    `LatinSquareSymbolCoverage.tendsto_deficit]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
