@@ -31,7 +31,7 @@ The published text differs from the second version in two points that the reader
 
 The proof cites these results without proof: the theorems of Oka, Cartan and Hörmander listed in Section 1, Evans’s theorem on potentials, the theorem of Lelong and Tsuji for the bidisc example, and the theorem of Aupetit and Zraïbi for the remark that polar sets are the largest possible.
 
-These are internal mathematical reviews by AI systems. The proof has not been refereed or formalized.
+These are internal mathematical reviews by AI systems. The proof has not been refereed. A partial [Lean formalization](FORMALIZATION.md) was added later.
 
 ## Earlier work
 

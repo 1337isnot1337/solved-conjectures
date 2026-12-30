@@ -1,6 +1,8 @@
 # Lean formalization of the fish bone theorem for finite width
 
-The Lean development proves [Theorem 1 and Theorem 2 of the written note](PROOF.md) for posets of every cardinality, without unproved hypotheses. The main file is [AharoniKormanFishBone.lean](../../lean/Conjectures/AharoniKormanFishBone.lean); the proof is in the files of the folder [AharoniKormanFishBone](../../lean/Conjectures/AharoniKormanFishBone/). All names below are in the namespace `AharoniKormanFishBone`.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed [the Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3890) with Claude Opus 5.6. Claude and Cinna Davis wrote the proof.
+
+The Lean development proves [Theorem 1 and Theorem 2 of the written note](PROOF.md) for posets of finite width and arbitrary cardinality. No external theorem is assumed. The main file is [AharoniKormanFishBone.lean](../../lean/Conjectures/AharoniKormanFishBone.lean); the proof is in the files of the folder [AharoniKormanFishBone](../../lean/Conjectures/AharoniKormanFishBone/). All names below are in the namespace `AharoniKormanFishBone`.
 
 ## Main statements
 
@@ -67,8 +69,8 @@ theorem finite_width_has_stable (w : ℕ)
 Some statements are arranged differently from the note.
 
 - Lemmas 7 to 14 are steps in a proof by contradiction. Their standing assumptions are the structures `Bad` (Section 4 of the note) and `Band` (the set $`B`$ and the up-end $`z`$ after Lemma 8). `Bad.false` and `Band.false` show that neither structure exists.
-- Lemma 12 is stated for a term that has the property in Lemma 11. Lemma 14 is stated for one step of the construction in Section 6, for terms with that property and for a finite set with the property in Lemma 13. The step itself, with (6.1) and (6.2), is `Band.exists_step`.
-- `lemma_19` uses, in place of connectedness of the incomparability graph, the weaker condition that the set is not a union of two nonempty parts with every element of the first smaller than every element of the second (`Light`). `light_of_connected` derives it from the hypotheses of the note.
+- Lemma 12 is stated for a term that has the property in Lemma 11. Lemma 14 is stated for one step of the construction in Section 6, for terms with that property and for any set with the covering property in Lemma 13. The step itself, with (6.1) and (6.2), is `Band.exists_step`.
+- `lemma_19` uses, in place of connectedness of the incomparability graph, the equivalent condition that the set is not a union of two nonempty parts with every element of the first smaller than every element of the second (`Light.conn`). `light_of_connected` derives it from the hypotheses of the note.
 - `lemma_16` does not need the sets $`R_i`$ to be pairwise disjoint.
 - The induction on the cardinality is `spineUpTo_and_towerSplit`.
 

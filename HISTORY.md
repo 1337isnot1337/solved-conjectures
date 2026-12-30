@@ -4,6 +4,18 @@
 
 New Lean modules prove that [every partially ordered set of finite width has a spine](results/aharoni-korman-fish-bone/FORMALIZATION.md), whatever its cardinality. Dilworth's theorem for infinite posets and Zaguia's theorem are proved on the way.
 
+## 29 December 2026 — Partial Lean proof on Volterra values of holomorphic operator functions
+
+New Lean modules answer [White’s question on compact operator functions](results/volterra-values/FORMALIZATION.md) and Problems F and G of Baribeau and Ransford, and prove the characterization by closed polar sets for plane domains, all without assumptions. One implication for several parameters assumes three theorems from Hörmander’s book.
+
+## 29 December 2026 — Partial Lean proof on the irrationality exponent of lacunary binary sums
+
+New Lean modules prove [the lower bound in the formula for the irrationality exponent of a lacunary binary sum](results/bugeaud-lacunary-irrationality/FORMALIZATION.md), together with irrationality and several lemmas. The upper bound, which rests on the Subspace Theorem, is not formalized.
+
+## 29 December 2026 — Partial Lean proof on continued fraction patterns in integer multiples
+
+New Lean modules prove that [every finite pattern recurs in the continued fraction of some multiple of a badly approximable number](results/continued-fraction-patterns-multiples/FORMALIZATION.md), assuming a theorem of Einsiedler, Fishman and Shapira. The uniform version is proved assuming a theorem of Einsiedler and Lindenstrauss.
+
 ## 29 December 2026 — Partial Lean proof of the Stanley–Iarrobino property in codimension four
 
 New Lean modules prove that [every SI-sequence beginning with 1, 4 is a Gorenstein Hilbert function in characteristic zero](results/gorenstein-four-si/FORMALIZATION.md). They prove the converse assuming the two-section theorem of Torregrosa Jiménez.

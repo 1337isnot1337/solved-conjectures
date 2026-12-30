@@ -14,7 +14,7 @@ The fish bone conjecture of Aharoni and Korman says that every poset of finite w
 
 [Proof](PROOF.md) · [Review](REVIEW.md) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3265)
 
-**Lean status:** full. The [Lean formalization](FORMALIZATION.md) proves the theorem for posets of every cardinality without assumptions, together with every numbered statement of the proof.
+**Lean status:** full. The [Lean formalization](FORMALIZATION.md) covers Theorems 1 and 2. The guide lists the Lean formulations of results 1–27. For every poset of finite width, of any cardinality, Lean proves the existence of a spine and of a stable set for each infinite cardinal in the universe of the poset. The proof uses the axiom of choice. The historical remarks in Section 14 are outside the formalization.
 
 ## How the proof works
 
