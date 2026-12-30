@@ -2786,6 +2786,8 @@ The [program](https://github.com/1337isnot1337/solved-conjectures/blob/main/resu
 
 ## Submatrices containing every symbol
 
+The [Lean proof](../lean/Conjectures/LatinSquareSymbolCoverage.lean) gives the asymptotic bounds for rectangles with prescribed dimensions or a prescribed number of rows. It also proves $`s(n)\sim\sqrt{n\log n/2}`$ for square submatrices and the upper bound on the cover deficit $`3n-\Gamma(n)`$. The [proof of the lower bound](../results/latin-square-symbol-coverage/FORMALIZATION.md) needs a single Latin square that works for all three choices of target class. It assumes the triangle decomposition theorem of Barber, Kühn, Lo, Osthus and Taylor. The package check `scripts/verify_lean.sh` includes all 17 modules.
+
 The [proofs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/latin-square-symbol-coverage/README.md) give asymptotic results. For the [finite examples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/latin-square-symbol-coverage/REVIEW.md), run the following at the repository root using Python 3.11 or later with assertions enabled.
 
 ```sh
@@ -6228,10 +6230,6 @@ The [Lean check](https://github.com/1337isnot1337/solved-conjectures/actions/run
 ## Erdős–Rogers on the star number of coverings
 
 The [Lean proof](../lean/Conjectures/ErdosRogersStarNumber.lean) gives counterexamples in every dimension from six on. It also proves the lower bound for tilings by translates of a zonotope in every dimension. For an arbitrary convex body, the proof in dimensions one through four assumes the Minkowski–Venkov–McMullen theorem. Dimension five also requires Garber’s theorem. The [formalization notes](../results/erdos-rogers-star-number/FORMALIZATION.md) state both hypotheses and describe the centrally symmetric examples and fine covers of the cube. `scripts/verify_lean.sh` checks and replays the Lean modules.
-
-## Best–Marbach–Stones–Wanless on submatrices containing every symbol
-
-The Lean module [`LatinSquareSymbolCoverage.lean`](../lean/Conjectures/LatinSquareSymbolCoverage.lean) proves the results on prescribed dimensions, rows and square submatrices and the upper bound on the cover deficit. The lower bound on the deficit assumes the decomposition theorem of Barber, Kühn, Lo, Osthus and Taylor as an explicit hypothesis. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/latin-square-symbol-coverage/FORMALIZATION.md).
 
 ## The separable derangement limit
 

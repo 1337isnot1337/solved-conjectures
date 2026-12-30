@@ -1,5 +1,7 @@
 # Lean formalization of symbol coverage in submatrices of Latin squares
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3923) with Claude Sonnet 5.6. OpenAI Codex and Cinna Davis wrote the proofs.
+
 [Lean source](../../lean/Conjectures/LatinSquareSymbolCoverage.lean) (root module; the proofs are in the [submodules](../../lean/Conjectures/LatinSquareSymbolCoverage/)). All names below are in the namespace `LatinSquareSymbolCoverage`.
 
 The formalization is **partial**. The results on prescribed dimensions, prescribed numbers of rows and square submatrices, and the upper bound on $`3n-\Gamma(n)`$, are proved outright. The random-square lemma, the simultaneous lower bounds and the lower bound on $`3n-\Gamma(n)`$ assume a published decomposition theorem which is not proved in Lean.
