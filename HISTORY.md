@@ -1,5 +1,9 @@
 # History
 
+## 30 December 2026 — Lean proof on Leray numbers with tolerance one
+
+New Lean modules prove that [if a complex is d-Leray, then its complex with tolerance one has Leray number at most ⌊(d+3)²/4⌋ − 1](results/tolerance-one-leray/FORMALIZATION.md), and that this is best possible.
+
 ## 30 December 2026 — Lean proof on minimal actions and mean dimension
 
 New Lean modules prove that [every countably infinite amenable group has a non-trivial minimal action with uniformly positive mean dimension](results/minimal-upmd/FORMALIZATION.md).

@@ -39,7 +39,7 @@ The Codex session also compared the two statements with their sources.
 
 **Collapsibility.** Two of the Claude sessions read the whole [second proof](COLLAPSE.md). The first one found a false sentence in Step 4 of the proof of Theorem A: it described more faces than the step needs, and the description was wrong for some of them. The reader proposed the corrected passage. The second one read the corrected text in full and found no gap. That reader proposed one more sentence in Step 4, which says that a remaining face was not removed earlier. The published file, SHA-256 `8886f10f8d1df7a7f985e9c12b3403fdefe8438773a7911a1f426424a392f508`, contains it.
 
-These are internal readings. There is no external referee report and no Lean proof. The theorem of Kalai and Meshulam is used as published, and only for the colourful Helly theorem in Section 7. Known facts on 1-collapsible complexes are used as published in COLLAPSE.md.
+These are internal readings. There is no external referee report. The results were [verified in Lean](FORMALIZATION.md) afterwards. The theorem of Kalai and Meshulam is used as published, and only for the colourful Helly theorem in Section 7. Known facts on 1-collapsible complexes are used as published in COLLAPSE.md.
 
 ## Finite checks
 
