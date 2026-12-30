@@ -717,6 +717,8 @@ The [Lean proof](../lean/Conjectures/OrderedStarCliques.lean) gives the exact bo
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gtz-expansion-matching/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gtz-expansion-matching/REVIEW.md) gives the reviewed versions, the points checked and the search for earlier work.
 
+The Lean module [`GtzExpansionMatching.lean`](../lean/Conjectures/GtzExpansionMatching.lean) proves Theorem 1, Conjecture 4.4, the lemmas and the cited extremal results. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/gtz-expansion-matching/FORMALIZATION.md).
+
 ## Frankl–Katona on sharp size thresholds for intersecting shadows
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/intersecting-shadow-threshold/PROOF.md) determines the least size coefficient for the strengthened shadow inequality of Frankl and Katona. The main step places the regular sections of a shifted family in a common intersecting family. Section 7 evaluates a nonintegral coefficient with no computer search. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/intersecting-shadow-threshold/REVIEW.md) gives the source notation, the versions checked and the comparison with related bounds.
@@ -6240,10 +6242,6 @@ The [Lean proof](../lean/Conjectures/ErdosRogersStarNumber.lean) gives counterex
 ## Erdős–Purdy–Straus triangle area ratio
 
 The [Lean proof](../lean/Conjectures/ErdosPurdyStrausAreas.lean) constructs a set of $`n`$ points with area ratio $`\lfloor(n-1)/2\rfloor`$ for every $`n\ge3`$. For six points, Lean proves that the minimum is 2 and classifies the sets attaining it. For $`n\ge6`$, it proves the lower bound and classifies equality when at least $`\lfloor(n-1)/2\rfloor+1`$ points lie on one line. The general lower bound and equality classification still depend on [`OddGeneralPosition`](../results/erdos-purdy-straus-areas/FORMALIZATION.md), an unproved statement about sets of odd cardinality. Run `scripts/verify_lean.sh` to check and replay all 11 modules.
-
-## Gerbner–Tompkins–Zhou on expansions with bounded matching number
-
-The Lean module [`GtzExpansionMatching.lean`](../lean/Conjectures/GtzExpansionMatching.lean) proves Theorem 1, Conjecture 4.4, the lemmas and the cited extremal results. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/gtz-expansion-matching/FORMALIZATION.md).
 
 ## The separable derangement limit
 

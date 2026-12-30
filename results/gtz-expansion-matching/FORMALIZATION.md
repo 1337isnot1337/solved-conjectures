@@ -1,5 +1,7 @@
 # Lean formalization
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3927) with Claude Opus 5.6.
+
 The Lean module is [`GtzExpansionMatching.lean`](../../lean/Conjectures/GtzExpansionMatching.lean), with its submodules in [`GtzExpansionMatching/`](../../lean/Conjectures/GtzExpansionMatching). All names below are in the namespace `GtzExpansionMatching`.
 
 Theorem 1, Corollary 2 (Gerbner, Tompkins and Zhou, Conjecture 4.4), Lemmas 2 to 7 and the examples of Section 8 are formalized. The extremal results that the written proof cites are proved in the module or taken from Mathlib, so no theorem has a published result as a hypothesis. The only axioms used are `propext`, `Classical.choice` and `Quot.sound`.
