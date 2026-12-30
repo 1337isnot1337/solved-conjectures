@@ -1,5 +1,7 @@
 # Lean formalization of the results on Taylor series and the choice of the centre
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3916) with Claude Opus 5.6. Claude found and wrote the proof for Cinna Davis’s project.
+
 The module [TaylorSeriesCentre.lean](../../lean/Conjectures/TaylorSeriesCentre.lean) and its submodules prove both theorems of the [written proof](PROOF.md), all four lemmas and formula (5). There are no hypotheses that stand for unproved results. The proof of Theorem 2 in Lean uses a different construction from the text; see [below](#what-differs-from-the-text). All names below are in the namespace `TaylorSeriesCentre`.
 
 ## Definitions

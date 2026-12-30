@@ -247,6 +247,8 @@ The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/mai
 
 The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/taylor-series-centre/PROOF.md) covers both parts and uses no computation. Its second part uses the [univalent function whose boundary curve has positive area](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/univalent-positive-area-boundary/PROOF.md). The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/taylor-series-centre/REVIEW.md) gives the reviewed version, small numerical checks and the search for earlier work.
 
+The [Lean formalization](../lean/Conjectures/TaylorSeriesCentre.lean) proves both theorems and all four lemmas. For the second theorem it constructs a different bounded function and uses a bound on the real part of its derivative to prove injectivity. The [scope notes](../results/taylor-series-centre/FORMALIZATION.md) describe the construction. The package check `scripts/verify_lean.sh` includes all 17 modules.
+
 ## Jünger–Reinelt–Pulleyblank conjecture on connected edge partitions
 
 Run `python3 -I -B results/connected-edge-partitions/check.py` with Python 3 and its standard library. It takes a few seconds. The [program](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/connected-edge-partitions/check.py) checks that the Ellingham–Horton graph is cubic, bipartite, 3-edge-connected and not Hamiltonian, builds the graph $`B`$ of the proof and the skeleton of the counterexample, and checks the arithmetic for a range of part sizes. The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/connected-edge-partitions/PROOF.md) uses only the first of these checks, which is also a published theorem. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/connected-edge-partitions/REVIEW.md) gives the reviewed version and the search for earlier work.
@@ -6216,10 +6218,6 @@ The [Lean check](https://github.com/1337isnot1337/solved-conjectures/actions/run
 ## Erdős–Rogers on the star number of coverings
 
 The [Lean proof](../lean/Conjectures/ErdosRogersStarNumber.lean) gives counterexamples in every dimension from six on. It also proves the lower bound for tilings by translates of a zonotope in every dimension. For an arbitrary convex body, the proof in dimensions one through four assumes the Minkowski–Venkov–McMullen theorem. Dimension five also requires Garber’s theorem. The [formalization notes](../results/erdos-rogers-star-number/FORMALIZATION.md) state both hypotheses and describe the centrally symmetric examples and fine covers of the cube. `scripts/verify_lean.sh` checks and replays the Lean modules.
-
-## Absolutely convergent Taylor series and the choice of the centre
-
-The Lean module [`TaylorSeriesCentre.lean`](../lean/Conjectures/TaylorSeriesCentre.lean) proves both theorems and all four lemmas of the note. No published theorem is assumed. The univalent example of Theorem 2 is a different function from the one in the written proof. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/taylor-series-centre/FORMALIZATION.md).
 
 ## The separable derangement limit
 
