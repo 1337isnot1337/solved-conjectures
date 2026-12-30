@@ -95,3 +95,30 @@ Hence every remaining C contains one or two sites of f, in addition to all four 
 The lifting argument uses full K-perpendicular invariance and the nonzero omitted evaluation g_v; it does not assume that a residual skew direction invisible in a card is automatically invisible in the full graph. The omitted adjacency pairing is supplied separately by the degree contrast in section 2 and the even-integer degree moment in section 3. The exact R six-cycle certificate checks only a doubled reflection matrix on six structural sites already forced by previous arguments; the exterior remains arbitrary. All spectrum statements refer to the two unseen original simple roots, not the full main spectrum. The result concerns g-leaf omissions under the specific mixed-sign convention, not f-leaf omissions.
 
 Credit [Stanić's signed rank-four classification](https://doi.org/10.26493/1855-3974.3666.43a), [ProofAtlas earlier low-corank reconstruction routes](https://www.proofatlas.ai/collaboration/graph-reconstruction-conjecture/) (retained proof inaccessible), [Wang–Wen–Guo rooted generalized cospectrality](https://arxiv.org/abs/2408.02488), and [Shabbir's GM-switching working note](https://amessbee.github.io/reconstruct/) (author summary accessible; linked source unavailable). [Rutz aiXiv:2612.12018](https://aixiv.online/abs/2612.12018) abstract accessible, full manuscript unavailable in previous direct reads; possible overlap in distinct-response instances, no validity or priority conclusion. No exact prior lifting argument located in bounded review. General reconstruction, unequal leaves, and the remaining long-cycle six-collar cases remain open. No independent review or formal verification; retain on research.
+
+## 6. Further exclusion: a five-cycle is impossible
+
+In fact the remaining long cycle must have length six. If it contains only one f site x, then its other non-k site h must be adjacent to x in that cycle.
+
+To see both conclusions, consider either a five-cycle (one f site x, no h), or a six-cycle with just one f site x and with its other extra site h not adjacent to x. From section 4, J_1 rotates on the two-dimensional card-invisible eigenspace of exactly one unseen root lambda of the f,l plane and vanishes on its other root. As f and l each have a nonzero projection onto either original unseen eigenvector, y=J_1 f is nonzero and J_1 l is a nonzero scalar multiple of y. Moreover A_v y=lambda y. By skew-symmetry y is perpendicular to f; proportionality gives l^T y=-f^T J_1 l=0.
+
+At x, q_1 acts as identity and f_x is the only nonzero f entry on the cycle. Thus
+
+    2(J_1 f)_x=(U f-U^T f)_x=0.
+    2(J_1 l)_x=(U l+U^T l)_x.
+
+The plus sign in the second equation uses q_1 l=-l. Proportionality forces the sum of the two neighboring l values to vanish. Under either assumed cycle geometry, both neighbors of x are k sites; they are distinct. The l values on k are either +1 (the mixed sites) or zero (pure k). Their sum can vanish only if both neighbors are exactly the two pure k sites. Their k signs oppose.
+
+As q_1 k=-k and q_1 f=f,
+
+    2 k^T y=-k^T(U+U^T)f.
+
+The latter sum comes only from the two neighbors of x: U preserves the cycle, and every other f site is off it. Since the k signs of those neighbors oppose, k^T y=0. Also
+
+    2y=(U-U^T)f+(q_1-I)U f.
+
+The first term is supported on the cycle and vanishes at any extra site h not adjacent to x, because f has no other site on the cycle. The second is supported on R. Both are perpendicular to g: g is disjoint from R and f, and the only possible g site on the cycle would be h, where the first term vanishes. Thus y is in full K-perpendicular after extending by zero at v.
+
+As A_v y=lambda y, the full vector A y-lambda y is supported at v. It is in full K-perpendicular and e_v is not, so it vanishes. The nonzero full eigenvector y is orthogonal to ones (card-invisible, extended by zero), hence belongs to K, contradiction.
+
+Consequently only a six-cycle survives. It contains all four k sites and either two f sites, or one f site and one additional vertex adjacent to that f site along the cycle. This also uses no bound on the exterior or graph order. The same self-audit and source limits apply.
