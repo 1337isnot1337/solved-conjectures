@@ -22,4 +22,4 @@ Reid and Wesolek used wreath powers with the integers as levels. The integers th
 
 ## Verification
 
-This is a written proof, with no Lean formalization or external refereeing. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simple-elementary-groups-rank/AUDIT.md) records the independent internal readings and the search for earlier work.
+**Lean status:** full. The [Lean formalization](FORMALIZATION.md) proves all numbered statements without assumed results. The proof has no external refereeing. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simple-elementary-groups-rank/AUDIT.md) records the independent internal readings and the search for earlier work.

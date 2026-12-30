@@ -20849,7 +20849,24 @@ run_cmd do
     `AmenableNonElementaryGroup.elementary_iff_ranked,
     `AmenableNonElementaryGroup.xi_lt_omega_one,
     `AmenableNonElementaryGroup.Elementary.of_injective,
-    `AmenableNonElementaryGroup.Elementary.of_denseNormal]
+    `AmenableNonElementaryGroup.Elementary.of_denseNormal,
+    `SimpleElementaryGroupsRank.theorem_1,
+    `SimpleElementaryGroupsRank.theorem_2,
+    `SimpleElementaryGroupsRank.problem_9_3_negative,
+    `SimpleElementaryGroupsRank.exists_simple_rank_ge,
+    `SimpleElementaryGroupsRank.exists_simple_rank_gt_omega_pow,
+    `SimpleElementaryGroupsRank.exists_simple_not_cg,
+    `SimpleElementaryGroupsRank.elementary_iff_wesolek,
+    `SimpleElementaryGroupsRank.discrete_of_cg,
+    `SimpleElementaryGroupsRank.not_cg_of_two_lt,
+    `SimpleElementaryGroupsRank.fact_E3,
+    `SimpleElementaryGroupsRank.fact_E4,
+    `SimpleElementaryGroupsRank.lemma_1,
+    `SimpleElementaryGroupsRank.proposition_5_1,
+    `SimpleElementaryGroupsRank.proposition_5_2,
+    `SimpleElementaryGroupsRank.proposition_5_3,
+    `SimpleElementaryGroupsRank.three_le_xi_lamp,
+    `SimpleElementaryGroupsRank.thompsonQ_le_thompsonC]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

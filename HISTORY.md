@@ -1,5 +1,9 @@
 # History
 
+## 30 December 2026 — Lean proof on topologically simple elementary groups
+
+New Lean modules prove that [every elementary group is a quotient of a closed subgroup of a topologically simple elementary group](results/simple-elementary-groups-rank/FORMALIZATION.md). So such groups need not have rank 2, which answers the question in Problem 9.3 of Caprace and Monod.
+
 ## 30 December 2026 — Lean proof on amenable groups that are not elementary
 
 New Lean modules prove that [for every prime $`p`$ there is a compactly generated amenable totally disconnected locally compact second countable group that is not elementary and has a compact open pro-$`p`$ subgroup](results/amenable-non-elementary-group/FORMALIZATION.md). This answers Problem 9.6 of Caprace and Monod and Problem 19.107 of the Kourovka Notebook.

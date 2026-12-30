@@ -6189,6 +6189,10 @@ The [Lean check](https://github.com/1337isnot1337/solved-conjectures/actions/run
 
 The [Lean proof](../lean/Conjectures/ErdosRogersStarNumber.lean) gives counterexamples in every dimension from six on. It also proves the lower bound for tilings by translates of a zonotope in every dimension. For an arbitrary convex body, the proof in dimensions one through four assumes the Minkowski–Venkov–McMullen theorem. Dimension five also requires Garber’s theorem. The [formalization notes](../results/erdos-rogers-star-number/FORMALIZATION.md) state both hypotheses and describe the centrally symmetric examples and fine covers of the cube. `scripts/verify_lean.sh` checks and replays the Lean modules.
 
+## Caprace and Monod on topologically simple elementary groups
+
+The Lean module [`SimpleElementaryGroupsRank.lean`](../lean/Conjectures/SimpleElementaryGroupsRank.lean) proves that every elementary group is a quotient of a closed subgroup of a topologically simple elementary group, that some topologically simple elementary group has rank at least $`\omega+1`$, and that such groups have arbitrarily large countable rank. No published theorem is assumed. The characterisation that Problem 9.3 also asks for is not part of the result. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/simple-elementary-groups-rank/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite
