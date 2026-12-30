@@ -12595,6 +12595,22 @@ modules=(
   Conjectures.ElementarySelfChiefFactor.SelfSimilarTopology
   Conjectures.ElementarySelfChiefFactor.Stacking
   Conjectures.ElementarySelfChiefFactor
+  Conjectures.FaithfulUniversalGraphs.Basic
+  Conjectures.FaithfulUniversalGraphs.Chains
+  Conjectures.FaithfulUniversalGraphs.Classes
+  Conjectures.FaithfulUniversalGraphs.CliqueSum
+  Conjectures.FaithfulUniversalGraphs.DenseMinor
+  Conjectures.FaithfulUniversalGraphs.KostochkaThomason
+  Conjectures.FaithfulUniversalGraphs.LowerBound
+  Conjectures.FaithfulUniversalGraphs.Matrices
+  Conjectures.FaithfulUniversalGraphs.Minors
+  Conjectures.FaithfulUniversalGraphs.Parameters
+  Conjectures.FaithfulUniversalGraphs.Separation
+  Conjectures.FaithfulUniversalGraphs.ShortProof
+  Conjectures.FaithfulUniversalGraphs.UpperBound
+  Conjectures.FaithfulUniversalGraphs.WordCount
+  Conjectures.FaithfulUniversalGraphs.Words
+  Conjectures.FaithfulUniversalGraphs
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

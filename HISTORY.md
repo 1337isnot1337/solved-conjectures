@@ -1,5 +1,9 @@
 # History
 
+## 30 December 2026 — Lean proof on faithful universal graphs
+
+For $`t\ge4`$ and $`n\ge n_0(t)`$, the Lean proof gives [exponential lower and upper bounds on the smallest order of a $`K_t`$-minor-free graph containing every such graph on $`n`$ vertices](results/faithful-universal-graphs/FORMALIZATION.md). This gives a negative answer to Problem 6.3 of Bastide and coauthors.
+
 ## 30 December 2026 — Lean proof on sequences of chief factors
 
 New Lean modules prove that [an elementary group can have a robust non-abelian chief factor isomorphic to itself](results/elementary-self-chief-factor/FORMALIZATION.md). This gives negative answers to both parts of Question 8.25 of Reid and Wesolek.

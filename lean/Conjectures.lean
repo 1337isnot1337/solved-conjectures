@@ -2919,3 +2919,4 @@ import Conjectures.FredericksonYepremyanOddAffine
 import Conjectures.SimpleElementaryGroupsRank
 import Conjectures.DeepIntersectingShadows
 import Conjectures.ElementarySelfChiefFactor
+import Conjectures.FaithfulUniversalGraphs

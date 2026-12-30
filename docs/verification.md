@@ -215,7 +215,9 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 
 ## Bastide and coauthors on faithful universal graphs without a complete minor
 
-The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/faithful-universal-graphs/PROOF.md) is written. It cites the extremal function for complete minors and a separator theorem. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/faithful-universal-graphs/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
+The written [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/faithful-universal-graphs/PROOF.md) cites the extremal function for complete minors and a separator theorem. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/faithful-universal-graphs/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
+
+The [Lean proof](../lean/Conjectures/FaithfulUniversalGraphs.lean) establishes both bounds and answers [Problem 6.3](https://arxiv.org/pdf/2504.19582#page=27) in the negative. It also proves the estimates on complete minors and separators used in the argument. The [formalization notes](../results/faithful-universal-graphs/FORMALIZATION.md) describe these estimates and the results checked by `scripts/verify_lean.sh`.
 
 ## Farkas–Révész on sums of periodic functions on abelian groups
 
