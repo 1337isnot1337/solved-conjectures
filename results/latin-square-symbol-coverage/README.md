@@ -46,4 +46,8 @@ The [cover argument](https://github.com/1337isnot1337/solved-conjectures/blob/ma
 
 [Sources and scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/latin-square-symbol-coverage/SOURCES.md) · [Review and finite checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/latin-square-symbol-coverage/REVIEW.md) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3119)
 
-Two independent Codex sessions checked the written proofs. There is no Lean verification. The results concern leading asymptotics. The exact finite values and the full transition between missing some symbols and covering them all remain open here.
+Two independent Codex sessions checked the written proofs. 
+
+**Lean status:** partial. The [Lean formalization](FORMALIZATION.md) proves the results on prescribed dimensions, prescribed numbers of rows and square submatrices, and the upper bound on the cover deficit. The simultaneous bounds and the lower bound on the deficit assume a published decomposition theorem.
+
+ The results concern leading asymptotics. The exact finite values and the full transition between missing some symbols and covering them all remain open here.

@@ -12838,6 +12838,23 @@ modules=(
   Conjectures.PureOUnimodality.Twelve
   Conjectures.PureOUnimodality.Variables
   Conjectures.PureOUnimodality
+  Conjectures.LatinSquareSymbolCoverage.Completion
+  Conjectures.LatinSquareSymbolCoverage.Core
+  Conjectures.LatinSquareSymbolCoverage.Cover
+  Conjectures.LatinSquareSymbolCoverage.Defs
+  Conjectures.LatinSquareSymbolCoverage.EdgeProb
+  Conjectures.LatinSquareSymbolCoverage.Matching
+  Conjectures.LatinSquareSymbolCoverage.Paths
+  Conjectures.LatinSquareSymbolCoverage.Process
+  Conjectures.LatinSquareSymbolCoverage.RandomLemma
+  Conjectures.LatinSquareSymbolCoverage.Rectangle
+  Conjectures.LatinSquareSymbolCoverage.Simultaneous
+  Conjectures.LatinSquareSymbolCoverage.Squares
+  Conjectures.LatinSquareSymbolCoverage.Steps
+  Conjectures.LatinSquareSymbolCoverage.Switching
+  Conjectures.LatinSquareSymbolCoverage.Tripartite
+  Conjectures.LatinSquareSymbolCoverage.Union
+  Conjectures.LatinSquareSymbolCoverage
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
