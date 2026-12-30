@@ -1,5 +1,7 @@
 # Lean formalization of the Erdős–Purdy–Straus area ratio
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3924) with Claude Sonnet 5.6. OpenAI Codex and Cinna Davis wrote the proofs.
+
 **Status: partial.** The theorems that for every $`n\ge6`$ the least area ratio is $`\lfloor(n-1)/2\rfloor`$, and that the listed sets are the only ones attaining it, are **not** proved in Lean for general $`n`$. Lean proves both for $`n=6`$, proves both for sets with at least $`\lfloor(n-1)/2\rfloor+1`$ points on a line, proves the upper bound and sufficiency for every $`n\ge6`$, and reduces the general theorems to one unproved proposition about odd orders.
 
 The written proofs are [PROOF.md](PROOF.md) and [EQUALITY.md](EQUALITY.md). The [main Lean module](../../lean/Conjectures/ErdosPurdyStrausAreas.lean) imports the modules in [its directory](../../lean/Conjectures/ErdosPurdyStrausAreas/). All names below are in the namespace `ErdosPurdyStrausAreas`.

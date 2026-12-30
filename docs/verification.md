@@ -2786,6 +2786,8 @@ The [program](https://github.com/1337isnot1337/solved-conjectures/blob/main/resu
 
 ## Submatrices containing every symbol
 
+The [Lean proof](../lean/Conjectures/LatinSquareSymbolCoverage.lean) gives the asymptotic bounds for rectangles with prescribed dimensions or a prescribed number of rows. It also proves $`s(n)\sim\sqrt{n\log n/2}`$ for square submatrices and the upper bound on the cover deficit $`3n-\Gamma(n)`$. The [proof of the lower bound](../results/latin-square-symbol-coverage/FORMALIZATION.md) needs a single Latin square that works for all three choices of target class. It assumes the triangle decomposition theorem of Barber, Kühn, Lo, Osthus and Taylor. The package check `scripts/verify_lean.sh` includes all 17 modules.
+
 The [proofs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/latin-square-symbol-coverage/README.md) give asymptotic results. For the [finite examples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/latin-square-symbol-coverage/REVIEW.md), run the following at the repository root using Python 3.11 or later with assertions enabled.
 
 ```sh
@@ -6231,7 +6233,7 @@ The [Lean proof](../lean/Conjectures/ErdosRogersStarNumber.lean) gives counterex
 
 ## Erdős–Purdy–Straus triangle area ratio
 
-The Lean module [`ErdosPurdyStrausAreas.lean`](../lean/Conjectures/ErdosPurdyStrausAreas.lean) proves both theorems for six points and for sets with many points on a line, and the upper bound for every order. The general theorems are conditional on an unproved proposition about odd orders. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-purdy-straus-areas/FORMALIZATION.md).
+The [Lean proof](../lean/Conjectures/ErdosPurdyStrausAreas.lean) constructs a set of $`n`$ points with area ratio $`\lfloor(n-1)/2\rfloor`$ for every $`n\ge3`$. For six points, Lean proves that the minimum is 2 and classifies the sets attaining it. For $`n\ge6`$, it proves the lower bound and classifies equality when at least $`\lfloor(n-1)/2\rfloor+1`$ points lie on one line. The general lower bound and equality classification still depend on [`OddGeneralPosition`](../results/erdos-purdy-straus-areas/FORMALIZATION.md), an unproved statement about sets of odd cardinality. Run `scripts/verify_lean.sh` to check and replay all 11 modules.
 
 ## The separable derangement limit
 

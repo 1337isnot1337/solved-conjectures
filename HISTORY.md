@@ -4,6 +4,10 @@
 
 New Lean modules prove [the six-point case of the sharp triangle area ratio](results/erdos-purdy-straus-areas/FORMALIZATION.md) and reduce the general case to one proposition on odd orders.
 
+## 30 December 2026 — Lean proof on symbols in submatrices of Latin squares (partial)
+
+New Lean modules prove [the asymptotic results for rectangles and square submatrices of Latin squares](results/latin-square-symbol-coverage/FORMALIZATION.md).
+
 ## 30 December 2026 — Lean proof on pure O-sequences (partial)
 
 New Lean modules prove that [the smallest codimension of a nonunimodal pure O-sequence of socle degree four is 13](results/pure-o-unimodality/FORMALIZATION.md), with the entries of Problem 3 for r at most 2 and r at least 6.
