@@ -1,5 +1,9 @@
 # History
 
+## 30 December 2026 — Lean proof on Hausdorff measures of the plane and the line
+
+New Lean modules prove [the three parts of the theorem on Fremlin’s question](results/hausdorff-measures-plane-line/FORMALIZATION.md): the measure spaces are isomorphic under the continuum hypothesis, they are not isomorphic if non(N) is less than cov(N), and no isomorphism is a Borel map.
+
 ## 29 December 2026 — Lean proof of the fish bone conjecture for bounded width
 
 New Lean modules prove that [every partially ordered set of finite width has a spine](results/aharoni-korman-fish-bone/FORMALIZATION.md), whatever its cardinality. Dilworth's theorem for infinite posets and Zaguia's theorem are proved on the way.

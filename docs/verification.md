@@ -6175,6 +6175,10 @@ The Lean module [`ErdosContinuumLemniscateArea.lean`](../lean/Conjectures/ErdosC
 
 The [Lean check](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52618138636/job/162825841176) for [#3878](https://github.com/1337isnot1337/solved-conjectures/pull/3878) covered 35 modules and 11 declarations in `ProofAudit.lean`.
 
+## Fremlin’s question on Hausdorff measures of the plane and the line
+
+The Lean module [`HausdorffMeasuresPlaneLine.lean`](../lean/Conjectures/HausdorffMeasuresPlaneLine.lean) proves all three parts of the theorem and Remark 2 without assumed results. The continuum hypothesis and the inequality between the two cardinals are hypotheses of the statements themselves. The consistency of that inequality, and so the independence from ZFC, is not formalized. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/hausdorff-measures-plane-line/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

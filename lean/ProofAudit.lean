@@ -20745,7 +20745,22 @@ run_cmd do
     `AharoniKormanFishBone.lemma_24,
     `AharoniKormanFishBone.corollary_25,
     `AharoniKormanFishBone.proposition_26,
-    `AharoniKormanFishBone.proposition_27]
+    `AharoniKormanFishBone.proposition_27,
+    `HausdorffMeasuresPlaneLine.exists_isomorphism_of_continuum_hypothesis,
+    `HausdorffMeasuresPlaneLine.not_exists_isomorphism_of_nonN_lt_covN,
+    `HausdorffMeasuresPlaneLine.IsIsomorphism.not_measurable,
+    `HausdorffMeasuresPlaneLine.IsIsomorphism.not_measurable_symm,
+    `HausdorffMeasuresPlaneLine.not_exists_isomorphism_onto_range_of_nonN_lt_covN,
+    `HausdorffMeasuresPlaneLine.IsIsomorphismOntoRange.not_measurable,
+    `HausdorffMeasuresPlaneLine.covN_le_nonN_of_continuum_hypothesis,
+    `HausdorffMeasuresPlaneLine.isIsomorphism_iff_outer,
+    `HausdorffMeasuresPlaneLine.aleph0_lt_covN,
+    `HausdorffMeasuresPlaneLine.aleph0_lt_nonN,
+    `HausdorffMeasuresPlaneLine.isodiametric,
+    `HausdorffMeasuresPlaneLine.le_hausdorff_of_density,
+    `HausdorffMeasuresPlaneLine.exists_borel_on_lines,
+    `HausdorffMeasuresPlaneLine.eventually_good,
+    `HausdorffMeasuresPlaneLine.no_three_discs]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
