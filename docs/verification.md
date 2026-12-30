@@ -6189,6 +6189,10 @@ The [Lean check](https://github.com/1337isnot1337/solved-conjectures/actions/run
 
 The [Lean proof](../lean/Conjectures/ErdosRogersStarNumber.lean) gives counterexamples in every dimension from six on. It also proves the lower bound for tilings by translates of a zonotope in every dimension. For an arbitrary convex body, the proof in dimensions one through four assumes the Minkowski–Venkov–McMullen theorem. Dimension five also requires Garber’s theorem. The [formalization notes](../results/erdos-rogers-star-number/FORMALIZATION.md) state both hypotheses and describe the centrally symmetric examples and fine covers of the cube. `scripts/verify_lean.sh` checks and replays the Lean modules.
 
+## Balogh–Linz–Patkós on intersecting families with bounded chains
+
+The Lean module [`DeepIntersectingShadows.lean`](../lean/Conjectures/DeepIntersectingShadows.lean) proves every numbered theorem of the note: the exact large-order maximum for every fixed intersection and chain parameter when $`n+t`$ is odd, the classification of the shadow optimizers, and the finite ranges. The reduction of Li and Wu is proved and no published theorem is assumed. The large-order thresholds are not explicit, as in the note. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/deep-intersecting-shadows/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

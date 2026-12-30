@@ -20849,7 +20849,25 @@ run_cmd do
     `AmenableNonElementaryGroup.elementary_iff_ranked,
     `AmenableNonElementaryGroup.xi_lt_omega_one,
     `AmenableNonElementaryGroup.Elementary.of_injective,
-    `AmenableNonElementaryGroup.Elementary.of_denseNormal]
+    `AmenableNonElementaryGroup.Elementary.of_denseNormal,
+    `DeepIntersectingShadows.isGreatest_admissible,
+    `DeepIntersectingShadows.theorem_one,
+    `DeepIntersectingShadows.theorem_two,
+    `DeepIntersectingShadows.g_eq_of_unimodal,
+    `DeepIntersectingShadows.theorem_three,
+    `DeepIntersectingShadows.theorem_four,
+    `DeepIntersectingShadows.fullStar_optimal,
+    `DeepIntersectingShadows.clique_optimal,
+    `DeepIntersectingShadows.qLe_average,
+    `DeepIntersectingShadows.qLe_transfer,
+    `DeepIntersectingShadows.li_wu,
+    `DeepIntersectingShadows.isGreatest_sizes,
+    `DeepIntersectingShadows.odd_order_maximum,
+    `DeepIntersectingShadows.index_zero_iff,
+    `DeepIntersectingShadows.index_zero_lt,
+    `DeepIntersectingShadows.two_two,
+    `DeepIntersectingShadows.isGreatest_distinct,
+    `DeepIntersectingShadows.c_index_zero]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

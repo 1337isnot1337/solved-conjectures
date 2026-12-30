@@ -652,6 +652,7 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 | Huynh and coauthors on a least graph containing every planar graph | Complete | [Scope](../results/least-planar-universal/FORMALIZATION.md) |
 | De Bernardi–Russo–Somaglia on point-finite ball coverings of Hilbert spaces | Complete | [Scope](../results/point-finite-hilbert-balls/FORMALIZATION.md) |
 | Wesolek on amenable groups that are not elementary | Complete | [Scope](../results/amenable-non-elementary-group/FORMALIZATION.md) |
+| Balogh–Linz–Patkós on intersecting families with bounded chains | Complete | [Scope](../results/deep-intersecting-shadows/FORMALIZATION.md) |
 
 The full verification receipts are collected in [Lean verification checkpoints, part 1](lean-checkpoints-1.md), [Lean verification checkpoints, part 2](lean-checkpoints-2.md).
 
