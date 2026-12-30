@@ -25,7 +25,7 @@ The published proof is identical to the version that was read. The reviewer did 
 
 The authors also ran a [small computer check](https://github.com/1337isnot1337/solved-conjectures/blob/435ef8ed9a9cc2d2302e82a4c18c79f587bb8d74/research/least-planar-universal/check.py) of Lemmas 3, 4 and 5 for short words. It includes two cases outside the lemma in which the statement fails, as it should. The proof does not depend on it.
 
-These are internal mathematical reviews by AI systems. The proof has not been refereed or formalized.
+These are internal mathematical reviews by AI systems. The proof has not been refereed. A [Lean formalization](FORMALIZATION.md) was added later.
 
 ## Earlier work
 

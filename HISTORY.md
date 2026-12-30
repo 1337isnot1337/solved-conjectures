@@ -1,12 +1,16 @@
 # History
 
+## 30 December 2026 — Lean proof on Hausdorff measures of the plane and the line
+
+The [Lean proof](results/hausdorff-measures-plane-line/FORMALIZATION.md) gives an isomorphism under the continuum hypothesis and rules one out when `nonN < covN`. It also rules out Borel isomorphisms without either hypothesis. The argument for independence from ZFC uses relative consistency results outside Lean.
+
+## 30 December 2026 — Lean proof that no graph containing every planar graph is least
+
+New Lean modules prove that [two graphs containing every planar graph can have no common subgraph that contains every planar graph](results/least-planar-universal/FORMALIZATION.md).
+
 ## 30 December 2026 — Lean proof on invariant measures of homogeneous compact spaces
 
 New Lean modules prove that [some homogeneous compact Hausdorff space has two different invariant Radon probability measures](results/homogeneous-compact-two-invariant-measures/FORMALIZATION.md), which answers Fremlin’s Problem 442Z, and give a transitive group of homeomorphisms of the Cantor set with two invariant measures.
-
-## 30 December 2026 — Lean proof on Hausdorff measures of the plane and the line
-
-New Lean modules prove [the three parts of the theorem on Fremlin’s question](results/hausdorff-measures-plane-line/FORMALIZATION.md): the measure spaces are isomorphic under the continuum hypothesis, they are not isomorphic if non(N) is less than cov(N), and no isomorphism is a Borel map.
 
 ## 29 December 2026 — Lean proof of the fish bone conjecture for bounded width
 

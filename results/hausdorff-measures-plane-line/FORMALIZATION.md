@@ -1,6 +1,8 @@
 # Lean formalization
 
-The [Lean module](../../lean/Conjectures/HausdorffMeasuresPlaneLine.lean) proves all three parts of the theorem on Fremlin's question (*Measure Theory* 471Z(a), Problem GU) and Remark 2 of the written proof. There are no assumed theorems. The hypotheses on cardinals in parts 1 and 2 are hypotheses of the theorems themselves. All names below are in the namespace `HausdorffMeasuresPlaneLine`.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3895) with Claude Opus 5.6. Claude and Cinna Davis wrote the proof.
+
+The [Lean module](../../lean/Conjectures/HausdorffMeasuresPlaneLine.lean) proves all three parts of the theorem on Fremlin's question (*Measure Theory* 471Z(a), Problem GU) and Remark 2 of the written proof. Parts 1 and 2 take their respective cardinal hypotheses as assumptions. Part 3 needs neither. All names below are in the namespace `HausdorffMeasuresPlaneLine`.
 
 ## Definitions
 
@@ -65,7 +67,7 @@ The auxiliary statements are adapted to the formal proof and are not literal cop
 
 ## Not covered
 
-- The consistency of the hypothesis of part 2, for example after adding random reals, and the resulting independence of ZFC are statements about models of set theory. They are not formalized.
+- The written proof uses relative consistency results for the continuum hypothesis and for `nonN < covN` to deduce that ZFC cannot decide the question if ZFC is consistent. Neither those model constructions nor the independence conclusion is formalized.
 - Remarks 1 and 3 of the written proof, which report results of other authors, are not formalized.
 
 The proofs use only the axioms `propext`, `Classical.choice` and `Quot.sound`.

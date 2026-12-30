@@ -169,7 +169,9 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 
 ## Fremlin’s question on Hausdorff measures of the plane and the line
 
-The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hausdorff-measures-plane-line/PROOF.md) is written and uses no computation, so there is no checker. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hausdorff-measures-plane-line/REVIEW.md) gives the reviewed version, the points checked, the theorems used without checking and the search for earlier work.
+The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hausdorff-measures-plane-line/PROOF.md) uses no numerical computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hausdorff-measures-plane-line/REVIEW.md) gives the reviewed version, the points checked, the theorems used without checking and the search for earlier work.
+
+The Lean module [`HausdorffMeasuresPlaneLine.lean`](../lean/Conjectures/HausdorffMeasuresPlaneLine.lean) proves that the spaces are isomorphic under the continuum hypothesis and are not isomorphic if `nonN < covN`. Without either assumption it proves that neither an isomorphism nor its inverse can be Borel measurable. The [formalization notes](../results/hausdorff-measures-plane-line/FORMALIZATION.md) cover the extension to subspaces in Remark 2. The relative consistency arguments needed for independence from ZFC remain outside Lean. `scripts/verify_lean.sh` checks and replays the Lean modules.
 
 ## Banakh–Protasov on cellular coarse structures
 
@@ -310,6 +312,8 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 ## Huynh and coauthors on a least graph containing every planar graph
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/least-planar-universal/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/least-planar-universal/REVIEW.md) gives the reviewed versions, the points checked and the limits of the search for earlier work.
+
+The Lean module [`LeastPlanarUniversal.lean`](../lean/Conjectures/LeastPlanarUniversal.lean) constructs two countable graphs that each contain every finite or countably infinite planar graph. No graph containing all those planar graphs embeds in both. The copies need not be induced. Lean calls a graph planar when every finite induced subgraph has a crossing-free straight-line drawing. The [formalization notes](../results/least-planar-universal/FORMALIZATION.md) explain this definition and the separate result on faces of genus-zero rotation systems. `scripts/verify_lean.sh` checks and replays the Lean modules.
 
 ## Huynh and coauthors on universal graphs for list colouring
 
@@ -6176,10 +6180,6 @@ Farzan Ahmed Hossain and Claude Opus 5.6 contributed [#3863](https://github.com/
 The Lean module [`ErdosContinuumLemniscateArea.lean`](../lean/Conjectures/ErdosContinuumLemniscateArea.lean) proves the lower bound for every connected set, the upper bound with the constant $`16\pi`$ for a segment, the weak fourth-power bound for derivatives of inverse conformal maps with the sharpness of its exponent, and the estimates for zeros in a disk or on a circle. For $`0\lt c\lt 1`$, the infimum over all positive degrees satisfies $`C_1c^2\le a(c)\le s(c)\le16\pi c^2`$. Here $`a(c)`$ allows any continuum of capacity $`1-c`$, and $`s(c)`$ restricts the zeros to a segment of that capacity. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-continuum-lemniscate-area/FORMALIZATION.md).
 
 The [Lean check](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52618138636/job/162825841176) for [#3878](https://github.com/1337isnot1337/solved-conjectures/pull/3878) covered 35 modules and 11 declarations in `ProofAudit.lean`.
-
-## Fremlin’s question on Hausdorff measures of the plane and the line
-
-The Lean module [`HausdorffMeasuresPlaneLine.lean`](../lean/Conjectures/HausdorffMeasuresPlaneLine.lean) proves all three parts of the theorem and Remark 2 without assumed results. The continuum hypothesis and the inequality between the two cardinals are hypotheses of the statements themselves. The consistency of that inequality, and so the independence from ZFC, is not formalized. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/hausdorff-measures-plane-line/FORMALIZATION.md).
 
 ## The separable derangement limit
 

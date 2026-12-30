@@ -33,4 +33,4 @@ Márton Elekes [proved](https://arxiv.org/abs/1109.5310) that Hausdorff measures
 
 The proof uses no computation.
 
-**Lean status:** full. The [Lean formalization](FORMALIZATION.md) proves all three parts of the theorem without assumed results. The consistency of the cardinal inequality in the second part, which gives the independence from ZFC, is a statement about models of set theory and is not formalized. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3407).
+**Lean status:** partial. The [Lean formalization](FORMALIZATION.md) proves all three parts of the theorem and Remark 2, including the unconditional obstruction to a Borel isomorphism. The relative consistency results used to deduce independence from ZFC remain outside Lean. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3407).
