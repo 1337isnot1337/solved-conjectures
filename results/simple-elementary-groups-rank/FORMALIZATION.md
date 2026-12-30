@@ -1,6 +1,8 @@
 # Lean formalization
 
-The module [`SimpleElementaryGroupsRank`](../../lean/Conjectures/SimpleElementaryGroupsRank.lean) proves all numbered statements of the [written proof](PROOF.md) and its first two remarks. It has no hypotheses for published theorems and uses only the axioms `propext`, `Classical.choice` and `Quot.sound`. All names below are in the namespace `SimpleElementaryGroupsRank`, unless another one is given. The basic theory of elementary groups and of the rank comes from the module [`AmenableNonElementaryGroup`](../../lean/Conjectures/AmenableNonElementaryGroup.lean).
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3901) with Claude Opus 5.6. Claude and Cinna Davis wrote the proof.
+
+The module [`SimpleElementaryGroupsRank`](../../lean/Conjectures/SimpleElementaryGroupsRank.lean) proves the numbered lemmas, proposition and theorems of the [written proof](PROOF.md). It also proves the rank bounds in Remark 1 and the assertion about compact generation in Remark 2. The proofs use only `propext`, `Classical.choice` and `Quot.sound`. All names below are in the namespace `SimpleElementaryGroupsRank`, unless another one is given. The basic theory of elementary groups and of the rank comes from the module [`AmenableNonElementaryGroup`](../../lean/Conjectures/AmenableNonElementaryGroup.lean).
 
 ## Definitions
 

@@ -19,6 +19,8 @@ In [Construction 2](https://arxiv.org/pdf/2511.17000v1#page=3), the same extra v
 * For $`s\le q`$ take all triples meeting a fixed set of $`\min(s,q-1)`$ vertices.
 * For $`s>q`$ choose $`s`$ vertices as centers. Each center extends every pair of a common balanced complete $`q`$-partite graph on the remaining vertices. On the centers themselves one can add exactly $`\mathrm{ex}_3(s,F_{P,q})`$ triples. This last term is given by a finite inclusion-exclusion formula independent of $`n`$.
 
-The large-order threshold is unspecified. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ordered-star-cliques/REVIEW.md) gives sources and independent checks of all three theorems. The proofs are written and use no computation or Lean formalization.
+The large-order threshold is unspecified. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ordered-star-cliques/REVIEW.md) gives sources and independent checks of all three theorems. The written proofs use no computation.
+
+**Lean status:** full. The [Lean formalization](FORMALIZATION.md) proves all three theorems, including the classification of equality and the near-extremal systems.
 
 [Research issue](https://github.com/1337isnot1337/solved-conjectures/issues/3313)

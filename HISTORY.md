@@ -2,11 +2,19 @@
 
 ## 30 December 2026 — Lean proof on topologically simple elementary groups
 
-New Lean modules prove that [every elementary group is a quotient of a closed subgroup of a topologically simple elementary group](results/simple-elementary-groups-rank/FORMALIZATION.md). So such groups need not have rank 2, which answers the question in Problem 9.3 of Caprace and Monod.
+New Lean modules prove that [every elementary group is a quotient of a closed subgroup of a topologically simple elementary group](results/simple-elementary-groups-rank/FORMALIZATION.md). The example of rank at least $`\omega+1`$ answers the rank question in Problem 9.3 of Caprace and Monod. Their request for a characterisation remains open.
+
+## 30 December 2026 — Lean proof on odd-length affine equations
+
+New Lean modules prove the [complete answer to Question 8.2 of Frederickson and Yepremyan](results/frederickson-yepremyan-odd-affine/FORMALIZATION.md): for a finite field with at least three elements the answer is yes exactly when its order is odd.
 
 ## 30 December 2026 — Lean proof on amenable groups that are not elementary
 
 New Lean modules prove that [for every prime $`p`$ there is a compactly generated amenable totally disconnected locally compact second countable group that is not elementary and has a compact open pro-$`p`$ subgroup](results/amenable-non-elementary-group/FORMALIZATION.md). This answers Problem 9.6 of Caprace and Monod and Problem 19.107 of the Kourovka Notebook.
+
+## 30 December 2026 — Lean proof of the star-colored clique conjecture
+
+New Lean modules prove [Conjecture 7.1 of Chen, Liu, Qi and Yang for every order](results/ordered-star-cliques/FORMALIZATION.md), with the case of equality, the structure near equality and the exact large-order maximum for the related triple systems.
 
 ## 30 December 2026 — Lean proof on point-finite ball coverings of Hilbert spaces
 
