@@ -21150,7 +21150,20 @@ run_cmd do
     `ToleranceOneLeray.theorem_B_sharp,
     `ToleranceOneLeray.fact_F1,
     `ToleranceOneLeray.kalai_meshulam_partition,
-    `ToleranceOneLeray.regularity_eq_lerayNumber]
+    `ToleranceOneLeray.regularity_eq_lerayNumber,
+    `ZanelloGorensteinInterval.exists_gap,
+    `ZanelloGorensteinInterval.not_gorensteinIntervalProperty,
+    `ZanelloGorensteinInterval.gorenstein_interval_conjecture_false,
+    `ZanelloGorensteinInterval.gorenstein_interval_conjecture_vector_false,
+    `ZanelloGorensteinInterval.counterexample_fifteen,
+    `ZanelloGorensteinInterval.counterexample_fourteen,
+    `ZanelloGorensteinInterval.transfer_theorem,
+    `ZanelloGorensteinInterval.transfer_theorem_overlap,
+    `ZanelloGorensteinInterval.coefficient_ring,
+    `ZanelloGorensteinInterval.initial_drop_lemma,
+    `ZanelloGorensteinInterval.contraction_observation,
+    `ZanelloGorensteinInterval.isGorensteinHilbert_iff,
+    `ZanelloGorensteinInterval.IsGorensteinHilbert.basic]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

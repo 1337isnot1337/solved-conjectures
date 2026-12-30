@@ -12809,6 +12809,19 @@ modules=(
   Conjectures.ToleranceOneLeray.Sharp
   Conjectures.ToleranceOneLeray.Tolerances
   Conjectures.ToleranceOneLeray
+  Conjectures.ZanelloGorensteinInterval.CoeffRing
+  Conjectures.ZanelloGorensteinInterval.Construct
+  Conjectures.ZanelloGorensteinInterval.Contraction
+  Conjectures.ZanelloGorensteinInterval.Defs
+  Conjectures.ZanelloGorensteinInterval.Drop
+  Conjectures.ZanelloGorensteinInterval.Extension
+  Conjectures.ZanelloGorensteinInterval.Necessity
+  Conjectures.ZanelloGorensteinInterval.Numerics
+  Conjectures.ZanelloGorensteinInterval.Pairing
+  Conjectures.ZanelloGorensteinInterval.Quartics
+  Conjectures.ZanelloGorensteinInterval.Structure
+  Conjectures.ZanelloGorensteinInterval.Transfer
+  Conjectures.ZanelloGorensteinInterval
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

@@ -1,5 +1,9 @@
 # History
 
+## 30 December 2026 — Lean proof on Gorenstein interval
+
+New Lean modules prove that [Zanello's Gorenstein Interval Conjecture is false](results/zanello-gorenstein-interval/FORMALIZATION.md) in every socle degree from 14 on.
+
 ## 30 December 2026 — Lean proof on Leray numbers with tolerance one
 
 New Lean modules prove that [if a complex is d-Leray, then its complex with tolerance one has Leray number at most ⌊(d+3)²/4⌋ − 1](results/tolerance-one-leray/FORMALIZATION.md), and that this is best possible.
