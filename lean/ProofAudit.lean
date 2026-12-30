@@ -20978,7 +20978,23 @@ run_cmd do
     `PeriodicDecompositionAbelianGroups.proposition13_circle,
     `PeriodicDecompositionAbelianGroups.proposition13_padic,
     `PeriodicDecompositionAbelianGroups.proposition14,
-    `PeriodicDecompositionAbelianGroups.remark3]
+    `PeriodicDecompositionAbelianGroups.remark3,
+    `NonElementaryGroupWithoutSimpleSections.theorem_1,
+    `NonElementaryGroupWithoutSimpleSections.theorem_1_universe,
+    `NonElementaryGroupWithoutSimpleSections.problem_9_2_negative,
+    `NonElementaryGroupWithoutSimpleSections.kourovka_19_70_negative,
+    `NonElementaryGroupWithoutSimpleSections.remark_1,
+    `NonElementaryGroupWithoutSimpleSections.remark_1_universe,
+    `NonElementaryGroupWithoutSimpleSections.not_elementary_GG,
+    `NonElementaryGroupWithoutSimpleSections.cg_GG,
+    `NonElementaryGroupWithoutSimpleSections.topology_unique,
+    `NonElementaryGroupWithoutSimpleSections.simple_not_elementary,
+    `NonElementaryGroupWithoutSimpleSections.lemma_6a,
+    `NonElementaryGroupWithoutSimpleSections.lemma_6b,
+    `NonElementaryGroupWithoutSimpleSections.lemma_6c,
+    `NonElementaryGroupWithoutSimpleSections.lemma_7,
+    `NonElementaryGroupWithoutSimpleSections.proposition_8,
+    `NonElementaryGroupWithoutSimpleSections.no_quotient]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

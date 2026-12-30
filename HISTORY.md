@@ -1,5 +1,9 @@
 # History
 
+## 30 December 2026 — Lean proof on simple sections of non-elementary groups
+
+New Lean modules prove that [a compactly generated non-elementary group need not have a section in the class of non-discrete, compactly generated, topologically simple groups](results/non-elementary-group-without-simple-sections/FORMALIZATION.md). This gives negative answers to Problem 9.2 of Caprace and Monod and Problem 19.70 of the Kourovka Notebook.
+
 ## 30 December 2026 — Partial Lean proof on paths of finite length in finely open sets
 
 For a given Brownian motion, the [Lean proof](results/finely-open-finite-paths/FORMALIZATION.md) shows that almost every exit point for the Keldysh measure is accessible by a path of finite length. It assumes four results from classical potential theory.

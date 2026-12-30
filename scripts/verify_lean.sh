@@ -12657,6 +12657,18 @@ modules=(
   Conjectures.PeriodicDecompositionAbelianGroups.Sufficiency
   Conjectures.PeriodicDecompositionAbelianGroups.ThreeSteps
   Conjectures.PeriodicDecompositionAbelianGroups
+  Conjectures.NonElementaryGroupWithoutSimpleSections.CompactGroup
+  Conjectures.NonElementaryGroupWithoutSimpleSections.Descent
+  Conjectures.NonElementaryGroupWithoutSimpleSections.Elements
+  Conjectures.NonElementaryGroupWithoutSimpleSections.Forest
+  Conjectures.NonElementaryGroupWithoutSimpleSections.Length
+  Conjectures.NonElementaryGroupWithoutSimpleSections.LocalAction
+  Conjectures.NonElementaryGroupWithoutSimpleSections.LocalVertex
+  Conjectures.NonElementaryGroupWithoutSimpleSections.NonElementary
+  Conjectures.NonElementaryGroupWithoutSimpleSections.Sequences
+  Conjectures.NonElementaryGroupWithoutSimpleSections.SimpleQuotients
+  Conjectures.NonElementaryGroupWithoutSimpleSections.TheGroup
+  Conjectures.NonElementaryGroupWithoutSimpleSections
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

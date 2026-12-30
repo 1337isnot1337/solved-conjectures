@@ -921,7 +921,9 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 
 ## Wesolek and Caprace on simple sections of non-elementary groups
 
-Read the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-elementary-group-without-simple-sections/PROOF.md). It uses no computation, so there is no program to run. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-elementary-group-without-simple-sections/AUDIT.md) lists the results it takes from the literature and the independent readings.
+The written [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-elementary-group-without-simple-sections/PROOF.md) uses no computation. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-elementary-group-without-simple-sections/AUDIT.md) lists the results it takes from the literature and the independent readings.
+
+The [Lean proof](../lean/Conjectures/NonElementaryGroupWithoutSimpleSections.lean) constructs a compactly generated, totally disconnected, locally compact second countable group that is non-elementary. No closed subgroup admits a continuous surjection onto a non-discrete, compactly generated, topologically simple, totally disconnected locally compact group. The [formalization notes](../results/non-elementary-group-without-simple-sections/FORMALIZATION.md) identify the statements for both questions and Remark 1. The package check `scripts/verify_lean.sh` includes all twelve modules.
 
 ## Caprace and Monod on closed groups of inner automorphisms
 
