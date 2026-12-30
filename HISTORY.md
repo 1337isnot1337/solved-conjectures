@@ -1,5 +1,9 @@
 # History
 
+## 30 December 2026 — Lean proof on minimal actions and mean dimension
+
+New Lean modules prove that [every countably infinite amenable group has a non-trivial minimal action with uniformly positive mean dimension](results/minimal-upmd/FORMALIZATION.md).
+
 ## 30 December 2026 — Lean proof on uniformly recurrent subgroups
 
 New Lean modules prove that [a group whose only uniformly recurrent subgroups are the trivial ones need not be elementary](results/non-elementary-group-without-urs/FORMALIZATION.md). This answers the question in the second sentence of Problem 9.5 of Caprace and Monod.

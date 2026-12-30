@@ -21028,7 +21028,21 @@ run_cmd do
     `BoundedDegreeComplementRigidity.dimVar_Xset_le_mul,
     `BoundedDegreeComplementRigidity.dimVar_Xset_le,
     `BoundedDegreeComplementRigidity.dimVar_blockSet,
-    `BoundedDegreeComplementRigidity.exists_balance]
+    `BoundedDegreeComplementRigidity.exists_balance,
+    `MinimalUpmd.exists_minimal_uniformlyPositiveMeanDimension,
+    `MinimalUpmd.exists_minimal_independent,
+    `MinimalUpmd.exists_glue,
+    `MinimalUpmd.addMarkers_level,
+    `MinimalUpmd.prob_mem_le,
+    `MinimalUpmd.exists_sparse_legal,
+    `MinimalUpmd.exists_mem_many,
+    `MinimalUpmd.exists_folner_limit,
+    `MinimalUpmd.coverDim_joinCover_union,
+    `MinimalUpmd.exists_hasMeanDimension,
+    `MinimalUpmd.HasMeanDimension.unique,
+    `MinimalUpmd.hasMeanDimension_of_tendsto,
+    `MinimalUpmd.isAmenable_int,
+    `MinimalUpmd.not_uniformlyPositiveMeanDimension_of_finite]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

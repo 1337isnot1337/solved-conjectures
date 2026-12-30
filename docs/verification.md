@@ -6211,6 +6211,10 @@ The [Lean check](https://github.com/1337isnot1337/solved-conjectures/actions/run
 
 The [Lean proof](../lean/Conjectures/ErdosRogersStarNumber.lean) gives counterexamples in every dimension from six on. It also proves the lower bound for tilings by translates of a zonotope in every dimension. For an arbitrary convex body, the proof in dimensions one through four assumes the Minkowski–Venkov–McMullen theorem. Dimension five also requires Garber’s theorem. The [formalization notes](../results/erdos-rogers-star-number/FORMALIZATION.md) state both hypotheses and describe the centrally symmetric examples and fine covers of the cube. `scripts/verify_lean.sh` checks and replays the Lean modules.
 
+## García-Ramos–Li on minimal actions with uniformly positive mean dimension
+
+The Lean module [`MinimalUpmd.lean`](../lean/Conjectures/MinimalUpmd.lean) proves all numbered statements of the note. No published theorem is assumed. Lebesgue's covering theorem for cubes and the limit in the definition of mean dimension are proved. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/minimal-upmd/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

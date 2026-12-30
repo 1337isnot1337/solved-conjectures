@@ -662,6 +662,7 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 | Wesolek and Caprace on simple sections of non-elementary groups | Complete | [Scope](../results/non-elementary-group-without-simple-sections/FORMALIZATION.md) |
 | Caprace and Monod on uniformly recurrent subgroups | Complete | [Scope](../results/non-elementary-group-without-urs/FORMALIZATION.md) |
 | Haslegrave–Michaeli–Nixon on the rigidity of complements | Complete | [Scope](../results/bounded-degree-complement-rigidity/FORMALIZATION.md) |
+| García-Ramos–Li on minimal actions with uniformly positive mean dimension | Complete | [Scope](../results/minimal-upmd/FORMALIZATION.md) |
 
 The full verification receipts are collected in [Lean verification checkpoints, part 1](lean-checkpoints-1.md), [Lean verification checkpoints, part 2](lean-checkpoints-2.md).
 
