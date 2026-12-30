@@ -12585,6 +12585,54 @@ modules=(
   Conjectures.DeepIntersectingShadows.TwoStep
   Conjectures.DeepIntersectingShadows.Upper
   Conjectures.DeepIntersectingShadows
+  Conjectures.ElementarySelfChiefFactor.ChiefFactors
+  Conjectures.ElementarySelfChiefFactor.Factor
+  Conjectures.ElementarySelfChiefFactor.Levels
+  Conjectures.ElementarySelfChiefFactor.NormalSubgroups
+  Conjectures.ElementarySelfChiefFactor.QuasiDiscrete
+  Conjectures.ElementarySelfChiefFactor.RestrictedPower
+  Conjectures.ElementarySelfChiefFactor.SelfSimilar
+  Conjectures.ElementarySelfChiefFactor.SelfSimilarTopology
+  Conjectures.ElementarySelfChiefFactor.Stacking
+  Conjectures.ElementarySelfChiefFactor
+  Conjectures.FaithfulUniversalGraphs.Basic
+  Conjectures.FaithfulUniversalGraphs.Chains
+  Conjectures.FaithfulUniversalGraphs.Classes
+  Conjectures.FaithfulUniversalGraphs.CliqueSum
+  Conjectures.FaithfulUniversalGraphs.DenseMinor
+  Conjectures.FaithfulUniversalGraphs.KostochkaThomason
+  Conjectures.FaithfulUniversalGraphs.LowerBound
+  Conjectures.FaithfulUniversalGraphs.Matrices
+  Conjectures.FaithfulUniversalGraphs.Minors
+  Conjectures.FaithfulUniversalGraphs.Parameters
+  Conjectures.FaithfulUniversalGraphs.Separation
+  Conjectures.FaithfulUniversalGraphs.ShortProof
+  Conjectures.FaithfulUniversalGraphs.UpperBound
+  Conjectures.FaithfulUniversalGraphs.WordCount
+  Conjectures.FaithfulUniversalGraphs.Words
+  Conjectures.FaithfulUniversalGraphs
+  Conjectures.FinelyOpenFinitePaths.Approx
+  Conjectures.FinelyOpenFinitePaths.Calc
+  Conjectures.FinelyOpenFinitePaths.Cluster
+  Conjectures.FinelyOpenFinitePaths.Core
+  Conjectures.FinelyOpenFinitePaths.Debut
+  Conjectures.FinelyOpenFinitePaths.Defs
+  Conjectures.FinelyOpenFinitePaths.Energy
+  Conjectures.FinelyOpenFinitePaths.Exit
+  Conjectures.FinelyOpenFinitePaths.Flow
+  Conjectures.FinelyOpenFinitePaths.Green
+  Conjectures.FinelyOpenFinitePaths.Kernel
+  Conjectures.FinelyOpenFinitePaths.Link
+  Conjectures.FinelyOpenFinitePaths.Mollify
+  Conjectures.FinelyOpenFinitePaths.Paths
+  Conjectures.FinelyOpenFinitePaths.Polar
+  Conjectures.FinelyOpenFinitePaths.Potential
+  Conjectures.FinelyOpenFinitePaths.Source
+  Conjectures.FinelyOpenFinitePaths.Superharmonic
+  Conjectures.FinelyOpenFinitePaths.Sweep
+  Conjectures.FinelyOpenFinitePaths.Tail
+  Conjectures.FinelyOpenFinitePaths.Transport
+  Conjectures.FinelyOpenFinitePaths
   Conjectures.PeriodicDecompositionAbelianGroups.Basic
   Conjectures.PeriodicDecompositionAbelianGroups.Characters
   Conjectures.PeriodicDecompositionAbelianGroups.CircleCase

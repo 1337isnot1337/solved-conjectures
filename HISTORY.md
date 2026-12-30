@@ -1,5 +1,17 @@
 # History
 
+## 30 December 2026 — Partial Lean proof on paths of finite length in finely open sets
+
+For a given Brownian motion, the [Lean proof](results/finely-open-finite-paths/FORMALIZATION.md) shows that almost every exit point for the Keldysh measure is accessible by a path of finite length. It assumes four results from classical potential theory.
+
+## 30 December 2026 — Lean proof on faithful universal graphs
+
+For $`t\ge4`$ and $`n\ge n_0(t)`$, the Lean proof gives [exponential lower and upper bounds on the smallest order of a $`K_t`$-minor-free graph containing every such graph on $`n`$ vertices](results/faithful-universal-graphs/FORMALIZATION.md). This gives a negative answer to Problem 6.3 of Bastide and coauthors.
+
+## 30 December 2026 — Lean proof on sequences of chief factors
+
+New Lean modules prove that [an elementary group can have a robust non-abelian chief factor isomorphic to itself](results/elementary-self-chief-factor/FORMALIZATION.md). This gives negative answers to both parts of Question 8.25 of Reid and Wesolek.
+
 ## 30 December 2026 — Lean proof on sums of periodic functions on abelian groups
 
 New Lean modules prove that [the plane does not have the decomposition property for two periods](results/periodic-decomposition-abelian-groups/FORMALIZATION.md) and determine all locally compact abelian groups that have it, for two and for any number of periods. This gives a negative answer to Problem 5.4 of Farkas and Révész.
