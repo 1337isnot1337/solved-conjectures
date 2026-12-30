@@ -27,7 +27,7 @@ The reviewed proof has SHA-256 `7f905af1e2387abf430445637346fbe65973b9ebc7e5c5d0
 - **Sections 2 and 4 (Theorem 2 and Corollary 3)** were read in full by all three sessions, separately. They checked the maximal choice in Lemma A for overlapping coverings, the thresholds in the induction, all three constructions for Question 1, the answers to Questions 3 and 4 and the corona product. None found a gap.
 - All three sessions had also passed an earlier version of Sections 2 and 4. It treated only coverings by two graphs and answered part three of Question 1 only for $`\mu(G_2)=1`$. The Claude session pointed out this limit, and the general Theorem 2 removes it.
 
-These are internal mathematical reviews by AI systems. The proof has not been refereed or formalized.
+These are internal mathematical reviews by AI systems. The proof has not been refereed. It was [formalized in Lean](FORMALIZATION.md) after the reviewed version of the text was written.
 
 ## Search for earlier answers
 

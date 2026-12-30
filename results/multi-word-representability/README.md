@@ -19,7 +19,7 @@ They showed that the lower bound is exact when $`c(G_2)\le\max\{\mu(G_1),\mu(G_2
 | **3.** Are there minimal non-word-representable graphs with $`\mu(G_1\circ G_2)=3`$? | Yes. Every minimal non-word-representable $`G_1`$ has a partner $`G_2`$. |
 | **4.** Can every $`G`$ with $`\mu(G)\ge2`$ be covered by $`\mu(G)`$ word-representable graphs, one of them a comparability graph? | No. There are counterexamples for every value of $`\mu(G)\ge2`$. |
 
-The method also decides a case the authors left open for the corona product $`G_1\odot G_2`$, where every vertex of $`G_1`$ is joined to its own copy of $`G_2`$. For every $`k`$ there is a $`G_2`$ with $`\mu(G_2)=k`$ and $`\mu(G_1\odot G_2)=k+1`$ whenever $`\mu(G_1)\le k`$.
+The method also decides a case the authors left open for the corona product $`G_1\odot G_2`$, where every vertex of $`G_1`$ is joined to its own copy of $`G_2`$. For every $`k\ge1`$ there is a $`G_2`$ with $`\mu(G_2)=k`$ and $`\mu(G_1\odot G_2)=k+1`$ for every finite nonempty $`G_1`$ with $`\mu(G_1)\le k`$.
 
 ## The idea
 
@@ -40,4 +40,4 @@ For Question 3 both factors have to be minimal non-word-representable. Such grap
 - [Full proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/multi-word-representability/PROOF.md).
 - [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/multi-word-representability/REVIEW.md).
 
-**Lean status.** Not formalized. The proof does not depend on any computation. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3291).
+**Lean status:** full. The [Lean formalization](FORMALIZATION.md) proves both theorems and all of Corollary 3. For Question 1 it gives examples of all three values and shows that the three parameters in the table cannot determine the product number. The general problem remains open. The proof does not depend on any computation. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3291).

@@ -1,6 +1,8 @@
 # Lean formalization
 
-The Lean development covers all numbered statements of [PROOF.md](PROOF.md) and [LATTICE.md](LATTICE.md). The [main module](../../lean/Conjectures/SeparablePackingConstant.lean) holds the final theorems, and its submodules are in [this folder](../../lean/Conjectures/SeparablePackingConstant). No published theorem is assumed. Three unnumbered remarks are not covered or only partly covered; see the last section.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3913) with Claude Opus 5.6. Claude wrote both proofs for Cinna Davis’s project.
+
+The Lean development covers all numbered statements of [PROOF.md](PROOF.md) and [LATTICE.md](LATTICE.md). The [main module](../../lean/Conjectures/SeparablePackingConstant.lean) holds the final theorems, and its submodules are in [this folder](../../lean/Conjectures/SeparablePackingConstant). All theorems needed from the literature are either proved here or avoided. The last section lists three remarks outside the full scope of the formalization.
 
 ## Definitions
 

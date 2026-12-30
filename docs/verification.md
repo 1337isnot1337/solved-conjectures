@@ -455,6 +455,8 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/multi-word-representability/PROOF.md) is a written argument and uses no computation. It cites published facts about word-representable graphs, the Hasse diagrams of Suk and Tomon, and the upper bounds in the source paper. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/multi-word-representability/REVIEW.md) lists the source, the versions that were read and the limits of the result.
 
+The [Lean proof](../lean/Conjectures/MultiWordRepresentability.lean) gives examples attaining each of the three values in Question 1 and proves that the same three input numbers can give different product numbers. It also answers Questions 2–4 and proves the statement on corona products. The [formalization notes](../results/multi-word-representability/FORMALIZATION.md) explain how the random graph argument differs from Lemmas 4 and 5. The package check `scripts/verify_lean.sh` includes these modules.
+
 ## Lehner’s problem on universal graphs for classes with few balls
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/small-class-universal/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/small-class-universal/REVIEW.md) gives the reviewed versions, the points checked and the limits of the search for earlier work.
@@ -730,6 +732,8 @@ Run `python3 -I -B results/polyanskii-banach-tverberg/verify_polyanskii_banach_t
 ## De Bernardi and coauthors on Banach spaces with packing and covering constant 2
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/separable-packing-constant/PROOF.md) and its [lattice version](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/separable-packing-constant/LATTICE.md) are written and use no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/separable-packing-constant/REVIEW.md) gives the reviewed versions and the points checked. The [source page](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/separable-packing-constant/SOURCES.md) lists the published theorems used and the search for earlier work.
+
+The [Lean proof](../lean/Conjectures/SeparablePackingConstant.lean) answers both parts of [Problem 7.5](https://arxiv.org/pdf/2602.12934v2#page=38). The packing and covering constant is below 2 for every separable normed space and every super-reflexive Banach space. For the second result the proof bounds the depth of separated dyadic trees. It does not need Enflo’s renorming theorem. The [formalization notes](../results/separable-packing-constant/FORMALIZATION.md) list the lattice bounds and the cases of the cited theorems proved in Lean. The package check `scripts/verify_lean.sh` includes all seventeen modules.
 
 ## De Bernardi and coauthors on packing constants of renormed Hilbert space
 
@@ -6210,10 +6214,6 @@ The [Lean check](https://github.com/1337isnot1337/solved-conjectures/actions/run
 ## Erdős–Rogers on the star number of coverings
 
 The [Lean proof](../lean/Conjectures/ErdosRogersStarNumber.lean) gives counterexamples in every dimension from six on. It also proves the lower bound for tilings by translates of a zonotope in every dimension. For an arbitrary convex body, the proof in dimensions one through four assumes the Minkowski–Venkov–McMullen theorem. Dimension five also requires Garber’s theorem. The [formalization notes](../results/erdos-rogers-star-number/FORMALIZATION.md) state both hypotheses and describe the centrally symmetric examples and fine covers of the cube. `scripts/verify_lean.sh` checks and replays the Lean modules.
-
-## De Bernardi and coauthors on Banach spaces with packing and covering constant 2
-
-The Lean module [`SeparablePackingConstant.lean`](../lean/Conjectures/SeparablePackingConstant.lean) proves all numbered statements of the note and its lattice version. No published theorem is assumed. The needed cases of the theorems of Nash-Williams, Bessaga–Pełczyński and James are proved, and Enflo's renorming theorem is avoided. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/separable-packing-constant/FORMALIZATION.md).
 
 ## The separable derangement limit
 

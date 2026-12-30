@@ -2925,4 +2925,5 @@ import Conjectures.PeriodicDecompositionAbelianGroups
 import Conjectures.NonElementaryGroupWithoutSimpleSections
 import Conjectures.NonElementaryGroupWithoutUrs
 import Conjectures.BoundedDegreeComplementRigidity
+import Conjectures.MultiWordRepresentability
 import Conjectures.SeparablePackingConstant
