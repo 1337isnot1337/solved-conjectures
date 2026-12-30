@@ -12696,6 +12696,16 @@ modules=(
   Conjectures.BoundedDegreeComplementRigidity.Trace
   Conjectures.BoundedDegreeComplementRigidity.Varieties
   Conjectures.BoundedDegreeComplementRigidity
+  Conjectures.MultiWordRepresentability.Basic
+  Conjectures.MultiWordRepresentability.Cover
+  Conjectures.MultiWordRepresentability.Expansion
+  Conjectures.MultiWordRepresentability.Frac
+  Conjectures.MultiWordRepresentability.Levels
+  Conjectures.MultiWordRepresentability.Products
+  Conjectures.MultiWordRepresentability.Random
+  Conjectures.MultiWordRepresentability.Selection
+  Conjectures.MultiWordRepresentability.Sparse
+  Conjectures.MultiWordRepresentability
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

@@ -21028,7 +21028,26 @@ run_cmd do
     `BoundedDegreeComplementRigidity.dimVar_Xset_le_mul,
     `BoundedDegreeComplementRigidity.dimVar_Xset_le,
     `BoundedDegreeComplementRigidity.dimVar_blockSet,
-    `BoundedDegreeComplementRigidity.exists_balance]
+    `BoundedDegreeComplementRigidity.exists_balance,
+    `MultiWordRepresentability.exists_minimal_nonWordRep,
+    `MultiWordRepresentability.not_coverWithComparability_lexPi,
+    `MultiWordRepresentability.mu_lexPi,
+    `MultiWordRepresentability.question_one_parts,
+    `MultiWordRepresentability.question_one_sum,
+    `MultiWordRepresentability.question_one_max,
+    `MultiWordRepresentability.question_one_same_numbers,
+    `MultiWordRepresentability.question_one_not_determined,
+    `MultiWordRepresentability.question_two,
+    `MultiWordRepresentability.question_three,
+    `MultiWordRepresentability.question_three_exists,
+    `MultiWordRepresentability.question_four,
+    `MultiWordRepresentability.corona_products,
+    `MultiWordRepresentability.lemma_A,
+    `MultiWordRepresentability.lemma_B,
+    `MultiWordRepresentability.prop_C,
+    `MultiWordRepresentability.mu_lex_le_add,
+    `MultiWordRepresentability.mu_corona_le,
+    `MultiWordRepresentability.mu_corona_eq_max]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

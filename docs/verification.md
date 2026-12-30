@@ -455,6 +455,8 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/multi-word-representability/PROOF.md) is a written argument and uses no computation. It cites published facts about word-representable graphs, the Hasse diagrams of Suk and Tomon, and the upper bounds in the source paper. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/multi-word-representability/REVIEW.md) lists the source, the versions that were read and the limits of the result.
 
+The [Lean proof](../lean/Conjectures/MultiWordRepresentability.lean) gives examples attaining each of the three values in Question 1 and proves that the same three input numbers can give different product numbers. It also answers Questions 2–4 and proves the statement on corona products. The [formalization notes](../results/multi-word-representability/FORMALIZATION.md) explain how the random graph argument differs from Lemmas 4 and 5. The package check `scripts/verify_lean.sh` includes these modules.
+
 ## Lehner’s problem on universal graphs for classes with few balls
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/small-class-universal/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/small-class-universal/REVIEW.md) gives the reviewed versions, the points checked and the limits of the search for earlier work.
