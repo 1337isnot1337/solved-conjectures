@@ -179,7 +179,7 @@ The added term vanishes for $`u=0`$ and for $`z\in\{0,1,z_1,\dots,z_{n-1}\}`$, a
 1. By White’s Theorem 5.1 the eigenvalue sequences of the functions $`T`$ in Corollary 2 cannot have locally bounded $`\ell^p`$ norms, for any $`p<\infty`$, if $`P\ne D`$ has a limit point in $`D`$.
 2. If the values are compared only as sets, Problem F has a simpler negative answer. The multifunctions $`\{0\}\cup\{1/n:n\ge1\}\cup\{z\}`$ and $`\{0\}\cup\{1/n:n\ge1\}`$ agree at $`z=1/n`$. Here the point $`1/n`$ has multiplicity two in the first and one in the second. The examples above do not depend on this, because $`\{0\}`$ leaves no nonzero point to count.
 3. Theorem 1 and its proof hold for connected Stein manifolds $`D`$.
-4. Let $`f:\mathbb C\times D\to\mathbb C`$ be holomorphic with $`f(\cdot,w)\not\equiv0`$ for all $`w`$, without a normalisation at 0. Near each point of $`D`$ we can translate the first variable so that $`f(0,w)\ne0`$. So the set $`P`$ of all $`w`$ without zeros is closed and satisfies (c) locally.
+4. Let $`f:\mathbb C\times D\to\mathbb C`$ be holomorphic with $`f(\cdot,w)\not\equiv0`$ for all $`w`$, without a normalisation at 0. Let $`P`$ be the set of $`w`$ for which $`f(\cdot,w)`$ has no zeros. Around each point of $`D`$ choose an open ball $`U\subset D`$ and a number $`a\in\mathbb C`$ such that $`f(a,w)\ne0`$ on $`U`$. Either $`P\cap U=U`$ or Theorem 1 applied to $`F(w,u)=f(a+u,w)/f(a,w)`$ gives (c) for $`P\cap U`$ in $`U`$. In either case $`P\cap U`$ is closed in $`U`$, so $`P`$ is closed in $`D`$.
 
 ## Sources
 
