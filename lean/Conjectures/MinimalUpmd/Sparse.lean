@@ -48,7 +48,7 @@ theorem prob_mem_le {Ω : Type*} [MeasurableSpace Ω] (μ : Measure Ω) [IsProba
       simp only [Finite.coe_toFinset] at hd hd'
       refine measure_eq_zero_iff_ae_notMem.2 ?_
       filter_upwards [hD] with ω hω h
-      refine Set.disjoint_left.1 (hω _ h.1 _ h.2 fun h => hne (inv_injective h)) 
+      refine Set.disjoint_left.1 (hω _ h.1 _ h.2 fun h => hne (inv_injective h))
         (⟨d, hd, by simp⟩ : (1 : Γ) ∈ d⁻¹ • D) ⟨d', hd', by simp⟩
   rw [Finset.sum_congr rfl fun d _ => h1 d⁻¹ g, Finset.sum_const, nsmul_eq_mul,
     ← ncard_eq_toFinset_card D hDf] at h2

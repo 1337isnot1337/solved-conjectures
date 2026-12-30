@@ -1,5 +1,7 @@
 # Lean formalization: minimal actions with uniformly positive mean dimension
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3914) with Claude Opus 5.6. Claude found the construction and wrote the proof for Cinna Davis’s project.
+
 F. García-Ramos and H. Li ask in [Question 4.48 of their survey](https://arxiv.org/abs/2401.10012) whether an amenable group has a non-trivial minimal action with uniformly positive mean dimension. The Lean development proves the positive answer for every countably infinite amenable group. It covers Theorem 1, Corollary 2, Lemma 3, Proposition 4, Lemma 5 and Lemma 6 of the written proof and has no unproved hypotheses. All declarations are in the namespace `MinimalUpmd`.
 
 ## Main statements

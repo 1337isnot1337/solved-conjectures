@@ -12696,6 +12696,33 @@ modules=(
   Conjectures.BoundedDegreeComplementRigidity.Trace
   Conjectures.BoundedDegreeComplementRigidity.Varieties
   Conjectures.BoundedDegreeComplementRigidity
+  Conjectures.MultiWordRepresentability.Basic
+  Conjectures.MultiWordRepresentability.Cover
+  Conjectures.MultiWordRepresentability.Expansion
+  Conjectures.MultiWordRepresentability.Frac
+  Conjectures.MultiWordRepresentability.Levels
+  Conjectures.MultiWordRepresentability.Products
+  Conjectures.MultiWordRepresentability.Random
+  Conjectures.MultiWordRepresentability.Selection
+  Conjectures.MultiWordRepresentability.Sparse
+  Conjectures.MultiWordRepresentability
+  Conjectures.SeparablePackingConstant.C0
+  Conjectures.SeparablePackingConstant.C0Lattice
+  Conjectures.SeparablePackingConstant.C0Step
+  Conjectures.SeparablePackingConstant.ContinuousFunctions
+  Conjectures.SeparablePackingConstant.Cubes
+  Conjectures.SeparablePackingConstant.Engine
+  Conjectures.SeparablePackingConstant.Fronts
+  Conjectures.SeparablePackingConstant.James
+  Conjectures.SeparablePackingConstant.PropertyS
+  Conjectures.SeparablePackingConstant.Reductions
+  Conjectures.SeparablePackingConstant.Reflexive
+  Conjectures.SeparablePackingConstant.Small
+  Conjectures.SeparablePackingConstant.Step
+  Conjectures.SeparablePackingConstant.SuperReflexive
+  Conjectures.SeparablePackingConstant.Trees
+  Conjectures.SeparablePackingConstant.UniformlyConvex
+  Conjectures.SeparablePackingConstant
   Conjectures.MinimalUpmd.Basic
   Conjectures.MinimalUpmd.Construct
   Conjectures.MinimalUpmd.CoverDimension
