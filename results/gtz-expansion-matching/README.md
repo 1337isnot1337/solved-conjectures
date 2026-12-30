@@ -30,4 +30,4 @@ Almost all hyperedges meet a set $`A`$ of $`s`$ vertices in exactly one vertex. 
 - [Full proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gtz-expansion-matching/PROOF.md).
 - [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gtz-expansion-matching/REVIEW.md).
 
-**Lean status.** Not formalized. The proof uses no computation. The required size of $`s`$ is not estimated. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3203).
+**Lean status:** full. The [Lean formalization](FORMALIZATION.md) proves Theorem 1, Conjecture 4.4 and the cited extremal results. The proof uses no computation. The required size of $`s`$ is not estimated. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3203).
