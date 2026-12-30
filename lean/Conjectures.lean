@@ -2910,4 +2910,6 @@ import Conjectures.VolterraValues
 import Conjectures.AharoniKormanFishBone
 import Conjectures.HomogeneousCompactTwoInvariantMeasures
 import Conjectures.LeastPlanarUniversal
+import Conjectures.HausdorffMeasuresPlaneLine
+import Conjectures.ErdosRogersStarNumber
 import Conjectures.AmenableNonElementaryGroup

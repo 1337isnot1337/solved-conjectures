@@ -20,7 +20,7 @@ Claude wrote the proof. Three separate Claude sessions that did not develop it e
 
 The readers remarked that in Proposition 11 the removal of centres whose disc has a large part outside $`X_1`$ is not used later. This does no harm, and the text was left unchanged. The readers did not check Remarks 1 and 3, the sources or priority.
 
-The readers used the cited theorems without checking them: the theorem of Besicovitch and Davies on subsets of finite measure, the isomorphism theorem for Borel measures, and the values of the two cardinals in the random real model. This is an internal mathematical review by AI systems. The proof has not been refereed or formalized.
+The readers used the cited theorems without checking them: the theorem of Besicovitch and Davies on subsets of finite measure, the isomorphism theorem for Borel measures, and the values of the two cardinals in the random real model. This is an internal mathematical review by AI systems. The proof has not been refereed. A [Lean formalization](FORMALIZATION.md) of the theorem was added later. It proves the isomorphism theorem in the form needed and does not use the theorem of Besicovitch and Davies.
 
 ## Earlier work
 

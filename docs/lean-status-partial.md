@@ -188,3 +188,5 @@ These results have a Lean proof of part of the stated claim, or a proof that ass
 | Recurrent continued fraction patterns in integer multiples | Partial | [Scope](../results/continued-fraction-patterns-multiples/FORMALIZATION.md) |
 | Bugeaud’s irrationality exponent problem for lacunary binary sums | Partial | [Scope](../results/bugeaud-lacunary-irrationality/FORMALIZATION.md) |
 | White’s question on Volterra values of holomorphic operator functions | Partial | [Scope](../results/volterra-values/FORMALIZATION.md) |
+| Fremlin’s question on Hausdorff measures of the plane and the line | Partial | The [two spaces](../results/hausdorff-measures-plane-line/FORMALIZATION.md) are isomorphic under the continuum hypothesis and are not isomorphic when `nonN < covN`. No isomorphism is Borel measurable. The relative consistency results remain outside Lean. |
+| Erdős–Rogers on the star number of coverings | Partial | [Scope](../results/erdos-rogers-star-number/FORMALIZATION.md) |
