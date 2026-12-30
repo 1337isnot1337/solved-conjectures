@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 621 ranked results:** ✅ 440 verified · 🟡🟢 102 partial · ⬜ 79 none
+**Lean proofs of the 621 ranked results:** ✅ 441 verified · 🟡🟢 102 partial · ⬜ 78 none
 ## Results
 
 The table counts results. A single entry can address several questions or strengthen an earlier answer. The symbols describe Lean coverage of the listed result. See [proof credits](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/prior-art-audit-20261214/lean-credit.md), [third catalogue review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/third-catalogue-review-20261228.md) and [priority corrections](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/priority-20261228.md).
@@ -77,7 +77,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **81.** [Erdős–Hajnal on finite coloring numbers](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-hajnal-finite-coloring-number/README.md) | ✅ | **367.** [Erdős–Nathanson on squarefree partitions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-nathanson-squarefree-partitions/README.md) | ✅ |
 | **82.** [Erdős’s one-third pinned-distance conjecture](results/erdos-general-position-pinned-distances/) | ✅ | **368.** [Johnson’s question on blocks in nearly Sidon sumsets](results/johnson-nearly-sidon-blocks/) | ✅ |
 | **83.** [Aharoni–Korman’s fish bone conjecture for bounded width](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/aharoni-korman-fish-bone/README.md) | ✅ | **369.** [Edel–Pott’s APN switching invariant problem](results/inverse-apn-switching/) | 🟡 |
-| **84.** [Wesolek and Caprace on simple sections of non-elementary groups](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-elementary-group-without-simple-sections/README.md) | ⬜ | **370.** [Prescribed dice tournaments and recurring ties](results/jeffries-dice-tournaments/) | ✅ |
+| **84.** [Wesolek and Caprace on simple sections of non-elementary groups](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-elementary-group-without-simple-sections/README.md) | ✅ | **370.** [Prescribed dice tournaments and recurring ties](results/jeffries-dice-tournaments/) | ✅ |
 | **85.** [Kulesza’s question on metric completions and dimension](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/metric-completions-ind/README.md) | ✅ | **371.** [Botsford’s interval-difference and cycle-spectrum conjectures](results/botsford-cycle-spectra/) | 🟡 |
 | **86.** [Fremlin’s question on liftings that respect coordinates](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/liftings-respect-coordinates/README.md) | ✅ | **372.** [Bezdek and Khan on the covering index of convex bodies](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/covering-index-convex-bodies/README.md) | ✅ |
 | **87.** [Fremlin’s question on invariant measures of homogeneous compact spaces](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/homogeneous-compact-two-invariant-measures/README.md) | ✅ | **373.** [Lángi–Wang’s disk-average question for convex tilings](results/langi-wang-convex-tiling/) | 🟡 |

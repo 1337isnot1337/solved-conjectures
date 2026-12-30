@@ -6203,6 +6203,10 @@ The [Lean check](https://github.com/1337isnot1337/solved-conjectures/actions/run
 
 The [Lean proof](../lean/Conjectures/ErdosRogersStarNumber.lean) gives counterexamples in every dimension from six on. It also proves the lower bound for tilings by translates of a zonotope in every dimension. For an arbitrary convex body, the proof in dimensions one through four assumes the Minkowski–Venkov–McMullen theorem. Dimension five also requires Garber’s theorem. The [formalization notes](../results/erdos-rogers-star-number/FORMALIZATION.md) state both hypotheses and describe the centrally symmetric examples and fine covers of the cube. `scripts/verify_lean.sh` checks and replays the Lean modules.
 
+## Wesolek and Caprace on simple sections of non-elementary groups
+
+The Lean module [`NonElementaryGroupWithoutSimpleSections.lean`](../lean/Conjectures/NonElementaryGroupWithoutSimpleSections.lean) proves that some compactly generated, totally disconnected locally compact second countable group is not elementary and has no non-discrete, compactly generated, topologically simple quotient of a closed subgroup. This answers Problem 9.2 and Problem 19.70. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/non-elementary-group-without-simple-sections/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

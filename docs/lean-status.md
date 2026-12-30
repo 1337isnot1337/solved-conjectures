@@ -658,6 +658,7 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 | Balogh–Linz–Patkós on intersecting families with bounded chains | Complete | [Scope](../results/deep-intersecting-shadows/FORMALIZATION.md) |
 | Reid and Wesolek on sequences of chief factors | Complete | [Scope](../results/elementary-self-chief-factor/FORMALIZATION.md) |
 | Bastide and coauthors on faithful universal graphs without a complete minor | Complete | [Scope](../results/faithful-universal-graphs/FORMALIZATION.md) |
+| Wesolek and Caprace on simple sections of non-elementary groups | Complete | [Scope](../results/non-elementary-group-without-simple-sections/FORMALIZATION.md) |
 
 The full verification receipts are collected in [Lean verification checkpoints, part 1](lean-checkpoints-1.md), [Lean verification checkpoints, part 2](lean-checkpoints-2.md).
 
