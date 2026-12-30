@@ -1,5 +1,9 @@
 # History
 
+## 30 December 2026 — Lean proof on sums of periodic functions on abelian groups
+
+New Lean modules prove that [the plane does not have the decomposition property for two periods](results/periodic-decomposition-abelian-groups/FORMALIZATION.md) and determine all locally compact abelian groups that have it, for two and for any number of periods. This gives a negative answer to Problem 5.4 of Farkas and Révész.
+
 ## 30 December 2026 — Lean proof on topologically simple elementary groups
 
 New Lean modules prove that [every elementary group is a quotient of a closed subgroup of a topologically simple elementary group](results/simple-elementary-groups-rank/FORMALIZATION.md). The example of rank at least $`\omega+1`$ answers the rank question in Problem 9.3 of Caprace and Monod. Their request for a characterisation remains open.

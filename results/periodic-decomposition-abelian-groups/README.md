@@ -34,4 +34,4 @@ For three periods there is a second obstruction. It comes from a function on the
 - [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/periodic-decomposition-abelian-groups/REVIEW.md).
 - Related result from the same survey: [Farkas–Révész on periodic decomposition for one-parameter semigroups](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/periodic-decomposition-semigroups/README.md).
 
-**Lean status.** Not formalized. The proof uses no computation. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3620).
+**Lean status:** full. The [Lean formalization](FORMALIZATION.md) proves all numbered statements without assumed results. The proof uses no computation. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3620).

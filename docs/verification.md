@@ -6197,6 +6197,10 @@ The [Lean check](https://github.com/1337isnot1337/solved-conjectures/actions/run
 
 The [Lean proof](../lean/Conjectures/ErdosRogersStarNumber.lean) gives counterexamples in every dimension from six on. It also proves the lower bound for tilings by translates of a zonotope in every dimension. For an arbitrary convex body, the proof in dimensions one through four assumes the Minkowski–Venkov–McMullen theorem. Dimension five also requires Garber’s theorem. The [formalization notes](../results/erdos-rogers-star-number/FORMALIZATION.md) state both hypotheses and describe the centrally symmetric examples and fine covers of the cube. `scripts/verify_lean.sh` checks and replays the Lean modules.
 
+## Farkas–Révész on sums of periodic functions on abelian groups
+
+The Lean module [`PeriodicDecompositionAbelianGroups.lean`](../lean/Conjectures/PeriodicDecompositionAbelianGroups.lean) proves every numbered statement of the note: the counterexample in the plane and in all higher dimensions, and the classification of the locally compact abelian groups with the property for two periods and for any number of periods. The parts of the structure theory that are needed are proved, and no published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/periodic-decomposition-abelian-groups/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

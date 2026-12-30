@@ -20915,7 +20915,29 @@ run_cmd do
     `DeepIntersectingShadows.index_zero_lt,
     `DeepIntersectingShadows.two_two,
     `DeepIntersectingShadows.isGreatest_distinct,
-    `DeepIntersectingShadows.c_index_zero]
+    `DeepIntersectingShadows.c_index_zero,
+    `PeriodicDecompositionAbelianGroups.problem_5_4,
+    `PeriodicDecompositionAbelianGroups.plane_no_decomposition,
+    `PeriodicDecompositionAbelianGroups.space_no_decomposition,
+    `PeriodicDecompositionAbelianGroups.theorem2,
+    `PeriodicDecompositionAbelianGroups.necessity,
+    `PeriodicDecompositionAbelianGroups.theorem8,
+    `PeriodicDecompositionAbelianGroups.corollary3,
+    `PeriodicDecompositionAbelianGroups.lemma4,
+    `PeriodicDecompositionAbelianGroups.lemma5,
+    `PeriodicDecompositionAbelianGroups.lemma6,
+    `PeriodicDecompositionAbelianGroups.lemma6_full,
+    `PeriodicDecompositionAbelianGroups.lemma7_line,
+    `PeriodicDecompositionAbelianGroups.lemma7_int,
+    `PeriodicDecompositionAbelianGroups.lemma9,
+    `PeriodicDecompositionAbelianGroups.dec_of_discrete,
+    `PeriodicDecompositionAbelianGroups.proposition11,
+    `PeriodicDecompositionAbelianGroups.proposition11_written,
+    `PeriodicDecompositionAbelianGroups.lemma12,
+    `PeriodicDecompositionAbelianGroups.proposition13_circle,
+    `PeriodicDecompositionAbelianGroups.proposition13_padic,
+    `PeriodicDecompositionAbelianGroups.proposition14,
+    `PeriodicDecompositionAbelianGroups.remark3]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
