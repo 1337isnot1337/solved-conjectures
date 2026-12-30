@@ -1,5 +1,9 @@
 # History
 
+## 30 December 2026 — Lean proof of Lyon's conjecture
+
+New Lean modules prove [that the transformed gamma median decreases strictly](results/lyon-gamma-median/FORMALIZATION.md) for every positive shape.
+
 ## 30 December 2026 — Lean proof on minimal additive bases (partial)
 
 New Lean modules prove [the theorem on minimal bases at consecutive orders](results/erdos-nathanson-simultaneous-orders/FORMALIZATION.md) for every order at least 5, and for order 4 under a lemma of Pilatte.

@@ -671,6 +671,7 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 | Kim–Lew on Leray numbers of complexes with tolerance one | Complete | [Scope](../results/tolerance-one-leray/FORMALIZATION.md) |
 | Zanello’s Gorenstein Interval Conjecture | Complete | [Scope](../results/zanello-gorenstein-interval/FORMALIZATION.md) |
 | Gerbner–Tompkins–Zhou on expansions with bounded matching number | Complete | [Scope](../results/gtz-expansion-matching/FORMALIZATION.md) |
+| Lyon's conjecture | Complete | [Scope](../results/lyon-gamma-median/FORMALIZATION.md) |
 
 The full verification receipts are collected in [Lean verification checkpoints, part 1](lean-checkpoints-1.md), [Lean verification checkpoints, part 2](lean-checkpoints-2.md).
 

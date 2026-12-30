@@ -1,6 +1,6 @@
 # Lyon’s conjecture
 
-**Lean status:** none.
+**Lean status:** full. The [Lean formalization](FORMALIZATION.md) proves the theorem for every positive shape, with the finite certificate checked by the kernel.
 
 **Related proof.** [See Hai Ong’s 17 December preprint](https://hexagonmath.org/pdf/2612.03353v1#page=1) also proves the strict monotonicity below. The project recorded its computer-assisted argument in November.
 

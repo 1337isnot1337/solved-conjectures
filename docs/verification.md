@@ -4777,7 +4777,9 @@ The [Lyon package](../results/lyon-gamma-median/) proves the monotonicity assert
 python3 results/lyon-gamma-median/verify.py
 ```
 
-The standard-library verifier independently checks 4258 rational median brackets and 4256 cells covering exactly the interval from one tenth to seven. Every sign assertion uses 128-bit-scaled integer intervals with outward rounding, convergent series and explicit signed remainder bounds. The JSON data are proposed brackets, not trusted quantile values. Both independent full replays passed with minimum margin 38316221661991044002598352939471477 divided by 2^128. Typical replay time is one to two minutes. The package has no Lean formalization; the unformalized marker does not erase the essential role of the exact certificate.
+The standard-library verifier independently checks 4258 rational median brackets and 4256 cells covering exactly the interval from one tenth to seven. Every sign assertion uses 128-bit-scaled integer intervals with outward rounding, convergent series and explicit signed remainder bounds. The JSON data are proposed brackets, not trusted quantile values. Both independent full replays passed with minimum margin 38316221661991044002598352939471477 divided by 2^128. Typical replay time is one to two minutes.
+
+The Lean module [`LyonGammaMedian.lean`](../lean/Conjectures/LyonGammaMedian.lean) proves the monotonicity for every positive shape, including the Berg–Pedersen facts that are used. The finite checks are kernel reductions. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/lyon-gamma-median/FORMALIZATION.md).
 
 ## Exact parking-function excedance counterexample
 

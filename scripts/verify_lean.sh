@@ -12908,6 +12908,26 @@ modules=(
   Conjectures.ErdosNathansonSimultaneousOrders.Thinning
   Conjectures.ErdosNathansonSimultaneousOrders.Tools
   Conjectures.ErdosNathansonSimultaneousOrders
+  Conjectures.LyonGammaMedian.BergPedersen
+  Conjectures.LyonGammaMedian.Cert0
+  Conjectures.LyonGammaMedian.Cert1
+  Conjectures.LyonGammaMedian.Cert2
+  Conjectures.LyonGammaMedian.Cert3
+  Conjectures.LyonGammaMedian.Cert4
+  Conjectures.LyonGammaMedian.Cert5
+  Conjectures.LyonGammaMedian.Cert6
+  Conjectures.LyonGammaMedian.Cert7
+  Conjectures.LyonGammaMedian.Cert8
+  Conjectures.LyonGammaMedian.Check
+  Conjectures.LyonGammaMedian.Defs
+  Conjectures.LyonGammaMedian.Interval
+  Conjectures.LyonGammaMedian.Median
+  Conjectures.LyonGammaMedian.Middle
+  Conjectures.LyonGammaMedian.Series
+  Conjectures.LyonGammaMedian.Stirling
+  Conjectures.LyonGammaMedian.Tails
+  Conjectures.LyonGammaMedian.Xi
+  Conjectures.LyonGammaMedian
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

@@ -21234,7 +21234,19 @@ run_cmd do
     `ErdosNathansonSimultaneousOrders.exists_deletion_order_four_of_pilatte,
     `ErdosNathansonSimultaneousOrders.thinning,
     `ErdosNathansonSimultaneousOrders.reservoir_lemma,
-    `ErdosNathansonSimultaneousOrders.stage]
+    `ErdosNathansonSimultaneousOrders.stage,
+    `LyonGammaMedian.existsUnique_median,
+    `LyonGammaMedian.deriv_A_neg,
+    `LyonGammaMedian.lyon_conjecture,
+    `LyonGammaMedian.lyon_conjecture_gammaMeasure,
+    `LyonGammaMedian.exists_median_function,
+    `LyonGammaMedian.certificate,
+    `LyonGammaMedian.strictAntiOn_lyon,
+    `LyonGammaMedian.median_second_deriv_pos,
+    `LyonGammaMedian.median_strictConvexOn,
+    `LyonGammaMedian.stirling_remainder,
+    `LyonGammaMedian.stirling_remainder_pos,
+    `LyonGammaMedian.gammaMeasure_med]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

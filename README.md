@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 621 ranked results:** ✅ 453 verified · 🟡🟢 107 partial · ⬜ 61 none
+**Lean proofs of the 621 ranked results:** ✅ 454 verified · 🟡🟢 107 partial · ⬜ 60 none
 ## Results
 
 The table counts results. A single entry can address several questions or strengthen an earlier answer. The symbols describe Lean coverage of the listed result. See [proof credits](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/prior-art-audit-20261214/lean-credit.md), [third catalogue review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/third-catalogue-review-20261228.md) and [priority corrections](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/priority-20261228.md).
@@ -303,7 +303,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **307.** [Féray’s conjugate-power word-measure conjectures](results/feray-conjugate-power-word/) | ✅ | **593.** [Currie's conjecture on complexity 2n+1 and critical exponent](results/currie-conjecture-19/) | ✅ |
 | **308.** [Draganić and Girão’s linear chord question](results/linear-chord-fraction/) | ✅ | **594.** [Ekhad–Zeilberger’s most unfair bet conjecture](results/ekhad-zeilberger-unfair-bet/) | 🟡 |
 | **309.** [Unavoidable hypergraphs near complete density](results/unavoidable-near-complete/) | ✅ | **595.** [López Pouso–Segura's node conjecture](results/lopez-pouso-segura-quadrature/) | ✅ |
-| **310.** [Tyomkyn–Uzzell’s twin threshold in strong Turán stability](results/tyomkyn-uzzell-twins/) | ✅ | **596.** [Lyon's conjecture](results/lyon-gamma-median/) | ⬜ |
+| **310.** [Tyomkyn–Uzzell’s twin threshold in strong Turán stability](results/tyomkyn-uzzell-twins/) | ✅ | **596.** [Lyon's conjecture](results/lyon-gamma-median/) | ✅ |
 | **311.** [Caccetta–Erdős–Vijayan’s triangle degree triples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-triangle-degree-triples/README.md) | ✅ | **597.** [Ferreira–Simon's diagonal Mittag–Leffler conjecture](results/ferreira-simon-diagonal/) | ✅ |
 | **312.** [Gishboliner–Huang–Liu on homomorphism thresholds of complete tripartite graphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/homomorphism-threshold-k123/README.md) | ✅ | **598.** [Huang–Kitaev–Pyatkin’s de Bruijn graph question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simplified-de-bruijn/README.md) | ✅ |
 | **313.** [Gishboliner–Huang–Liu on the homomorphism threshold of the gem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/homomorphism-threshold-gem/README.md) | ✅ | **599.** [Chen–Kitaev–Zhang's record conjectures](results/chen-kitaev-zhang-records/) | ✅ |
