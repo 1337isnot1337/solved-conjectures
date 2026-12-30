@@ -9,7 +9,7 @@ Claude and Cinna Davis · 27 December 2026 · [Tracking issue](https://github.co
 - **Problem G.** The same paper asks how large the omitted set of a non-constant analytic multifunction on the plane can be, and says that no uncountable example is known. Corollary 4 gives every closed polar set.
 - **Several parameters.** A. Eremenko, [*Exceptional values in holomorphic families of entire functions*](https://arxiv.org/pdf/math/0503750), Michigan Mathematical Journal 54 (2006), 687–696. He says it is not clear whether his theorem extends to several parameters and arbitrary closed pluripolar sets. Theorem 1 describes the sets for functions with $`F(z,0)=1`$, and Corollary 3 shows that some closed pluripolar sets do not occur.
 
-Two limits. For Problem G the result covers all closed sets that the theorem of Aupetit and Zraïbi allows. Whether an omitted set must be closed is not discussed. For entire functions without the normalization, condition (c) of Theorem 1 is only shown to be necessary locally.
+Two limits. For Problem G the result covers all closed sets that the theorem of Aupetit and Zraïbi allows. Whether an omitted set must be closed is not discussed. For a family of entire functions without the normalization, suppose no fibre is identically zero. Then each parameter has a neighbourhood in which either all fibres are zero-free or the set of zero-free parameters satisfies (c) of Theorem 1.
 
 ## What was known
 
@@ -27,7 +27,7 @@ Three Claude sessions that took no part in the work each read the whole argument
 
 One reader compared the quotations from Eremenko and from Baribeau and Ransford with the sources. The author session also compared the statement of White’s question with the scan of his paper. The readers did not check priority.
 
-The published text differs from the second version in two points that the readers suggested. The citation for Fact 1 names the theorem in Hörmander’s book, and the proposition in Section 3 has the number 5, so that it is not confused with Corollary 4.
+The [first published proof](https://github.com/1337isnot1337/solved-conjectures/blob/3390aa1bed4f7ae352979071956268c48b6b3997/results/volterra-values/PROOF.md) differed from the second version in two points that the readers suggested. The citation for Fact 1 names the theorem in Hörmander’s book, and the proposition in Section 3 has the number 5, so that it is not confused with Corollary 4. The [correction to Remark 4](https://github.com/1337isnot1337/solved-conjectures/blob/dd72f3fe3cb4146b29794201670e7de69940ec8c/results/volterra-values/FORMALIZATION.md?plain=1#L60) came later, with the Lean formalization.
 
 The proof cites these results without proof: the theorems of Oka, Cartan and Hörmander listed in Section 1, Evans’s theorem on potentials, the theorem of Lelong and Tsuji for the bidisc example, and the theorem of Aupetit and Zraïbi for the remark that polar sets are the largest possible.
 
