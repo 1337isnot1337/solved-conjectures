@@ -161,13 +161,13 @@ theorem act_trunc (h : Fam U) {v : Vtx U} {i : ℤ} (hi : v.ht ≤ i) :
 /-- `σ_h v` depends only on the labels above `v`. -/
 theorem act_congr {g h : Fam U} {v : Vtx U} (H : ∀ i > v.ht, g.lab (v.trunc i) = h.lab (v.trunc i)) :
     g.act v = h.act v :=
-  Vtx.ext_above rfl fun i hi => by 
+  Vtx.ext_above rfl fun i hi => by
     have hi : v.ht < i := hi
     rw [act_seq g hi, act_seq h hi, H i hi]
 
 theorem act_eq_self {h : Fam U} {v : Vtx U} (H : ∀ i > v.ht, h.lab (v.trunc i) = 1) :
     h.act v = v :=
-  Vtx.ext_above rfl fun i hi => by 
+  Vtx.ext_above rfl fun i hi => by
     have hi : v.ht < i := hi
     rw [act_seq h hi, H i hi, one_smul]
 

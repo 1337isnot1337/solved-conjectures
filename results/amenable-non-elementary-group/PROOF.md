@@ -15,9 +15,9 @@ This answers two versions of a question of P. Wesolek.
 
 **Proposition 2.** Every t.d.l.c.s.c. group in $`\mathcal{AE}`$ is elementary.
 
-The notes under both problems say that a compactly generated, topologically simple, non-discrete amenable group would settle the question. We do not know whether such a group exists. Theorem 1 gives a relation to [Problem 9.2 of Caprace and Monod](https://arxiv.org/pdf/1801.05187#page=8), which is also Problem 19.70 of the Kourovka Notebook. Let $`\mathcal S`$ be the class of non-discrete, compactly generated, topologically simple t.d.l.c. groups. Problem 9.2 asks whether every non-elementary t.d.l.c.s.c. group $`G`$ has closed subgroups $`K\trianglelefteq H`$ with $`H/K\in\mathcal S`$.
+The notes under both problems say that a compactly generated, topologically simple, non-discrete amenable t.d.l.c. group would settle the question. We do not know whether such a group exists. Theorem 1 gives a relation to [Problem 9.2 of Caprace and Monod](https://arxiv.org/pdf/1801.05187#page=8), which is also Problem 19.70 of the Kourovka Notebook. Let $`\mathcal S`$ be the class of non-discrete, compactly generated, topologically simple t.d.l.c. groups. Problem 9.2 asks whether every non-elementary t.d.l.c.s.c. group $`G`$ has closed subgroups $`K\trianglelefteq H`$ with $`H/K\in\mathcal S`$.
 
-**Corollary 3.** Either Problem 9.2 has a negative answer, or $`\mathcal S`$ contains an amenable group with a pro-$`p`$ compact open subgroup for every prime $`p`$.
+**Corollary 3.** Either Problem 9.2 has a negative answer, or for every prime $`p`$, $`\mathcal S`$ contains an amenable group with a pro-$`p`$ compact open subgroup.
 
 *Proof.* Take $`G`$ from Theorem 1. If $`H/K\in\mathcal S`$ for closed subgroups $`K\trianglelefteq H`$ of $`G`$, then $`H/K`$ is amenable and has a pro-$`p`$ compact open subgroup. $`\square`$
 

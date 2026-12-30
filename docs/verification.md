@@ -739,6 +739,8 @@ The Lean module [`DisjointConvexTilings.lean`](../lean/Conjectures/DisjointConve
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/point-finite-hilbert-balls/PROOF.md) is written and uses only standard facts: Baire’s theorem, uniform boundedness and weak compactness. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/point-finite-hilbert-balls/REVIEW.md) gives the reviewed version and the changes made afterwards. The [source page](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/point-finite-hilbert-balls/SOURCES.md) lists the known results, an erroneous published claim of the opposite, and the search for earlier work.
 
+The Lean module [`PointFiniteHilbertBalls.lean`](../lean/Conjectures/PointFiniteHilbertBalls.lean) proves that a real or complex Hilbert space admits a point-finite cover by closed balls of positive radius exactly when its dimension is finite. The theorem applies at every density. The case of $`\ell_2(\mathbb R)`$ answers Problem 6.3. The [formalization notes](../results/point-finite-hilbert-balls/FORMALIZATION.md) explain why the radius condition matters. `scripts/verify_lean.sh` checks and replays the Lean modules.
+
 ## De Bernardi–Russo–Somaglia on tiling by rotund and smooth balls
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rotund-smooth-ball-tilings/PROOF.md) is written and self-contained apart from the Hahn–Banach theorem and standard convex analysis. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rotund-smooth-ball-tilings/REVIEW.md) gives the reviewed version and the points checked. A small [numerical check](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rotund-smooth-ball-tilings/check.py) of the construction in dimension 17 is a sanity test and not part of the proof. The [source page](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rotund-smooth-ball-tilings/SOURCES.md) lists the known results and the search for earlier work.
@@ -898,6 +900,8 @@ The Lean module [`JustInfiniteCommensuratorTypes.lean`](../lean/Conjectures/Just
 ## Wesolek on amenable groups that are not elementary
 
 Read the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/amenable-non-elementary-group/PROOF.md). It uses no computation, so there is no program to run. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/amenable-non-elementary-group/AUDIT.md) lists the results it takes from the literature and the independent readings.
+
+The Lean module [`AmenableNonElementaryGroup.lean`](../lean/Conjectures/AmenableNonElementaryGroup.lean) proves that for every prime $`p`$ there is a compactly generated amenable totally disconnected locally compact second countable group that is not elementary and has a compact open pro-$`p`$ subgroup. Together with Proposition 2, this answers both Problem 9.6 of Caprace and Monod and Problem 19.107 of the Kourovka Notebook in the negative. Lean also verifies Corollary 3 and the ingredients from decomposition rank theory, descriptive set theory and representation theory. The [formalization notes](../results/amenable-non-elementary-group/FORMALIZATION.md) match the ten numbered results to the Lean declarations checked by `scripts/verify_lean.sh`.
 
 ## Reid on well-founded locally compact groups
 
@@ -6184,10 +6188,6 @@ The [Lean check](https://github.com/1337isnot1337/solved-conjectures/actions/run
 ## Erdős–Rogers on the star number of coverings
 
 The [Lean proof](../lean/Conjectures/ErdosRogersStarNumber.lean) gives counterexamples in every dimension from six on. It also proves the lower bound for tilings by translates of a zonotope in every dimension. For an arbitrary convex body, the proof in dimensions one through four assumes the Minkowski–Venkov–McMullen theorem. Dimension five also requires Garber’s theorem. The [formalization notes](../results/erdos-rogers-star-number/FORMALIZATION.md) state both hypotheses and describe the centrally symmetric examples and fine covers of the cube. `scripts/verify_lean.sh` checks and replays the Lean modules.
-
-## Wesolek on amenable groups that are not elementary
-
-The Lean module [`AmenableNonElementaryGroup.lean`](../lean/Conjectures/AmenableNonElementaryGroup.lean) proves that for every prime $`p`$ there is a compactly generated amenable totally disconnected locally compact second countable group with an open pro-$`p`$ subgroup that is not elementary. It also proves the negative answers to Problem 9.6 of Caprace and Monod and Problem 19.107 of the Kourovka Notebook, and Corollary 3. The facts on the decomposition rank, the Kunen–Martin theorem and the separation of points of a compact group by finite-dimensional representations are proved. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/amenable-non-elementary-group/FORMALIZATION.md).
 
 ## The separable derangement limit
 

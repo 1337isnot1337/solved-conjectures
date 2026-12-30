@@ -1,6 +1,8 @@
-# Lean formalization
+# Lean formalization of the counterexamples to Wesolek’s questions
 
-The module [`AmenableNonElementaryGroup`](../../lean/Conjectures/AmenableNonElementaryGroup.lean) proves all numbered statements of the [written proof](PROOF.md). It has no hypotheses for published theorems and uses only the axioms `propext`, `Classical.choice` and `Quot.sound`. All names below are in the namespace `AmenableNonElementaryGroup`.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3898) with Claude Opus 5.6. Claude and Cinna Davis wrote the proof.
+
+The module [`AmenableNonElementaryGroup`](../../lean/Conjectures/AmenableNonElementaryGroup.lean) proves the ten numbered results in the [written proof](PROOF.md), from Theorem 1 through Lemma 10. It has no hypotheses for published theorems and uses only the axioms `propext`, `Classical.choice` and `Quot.sound`. All names below are in the namespace `AmenableNonElementaryGroup`.
 
 ## Definitions
 
@@ -61,6 +63,8 @@ The decomposition rank is defined by recursion on ordinals from (R1). `elementar
 `lemma_9` says that the set $`\mathcal M`$ is Borel in the space of all closed subgroups of $`\mathrm{Sym}(\mathbb N)`$ with the Effros Borel structure. `lemma_10` holds for every Polish topology that generates this Borel structure.
 
 ## Differences from the written proof
+
+The identity (T1) in the written proof requires trivial labels at the vertex $`v`$ and its descendants. The lemma [`conj_single`](../../lean/Conjectures/AmenableNonElementaryGroup/TreeGroup.lean#L340) assumes trivial labels at $`v`$ and at every vertex of smaller height. This stronger hypothesis holds wherever the Lean proof uses the identity.
 
 - Lemma 10: the Lean proof projects along the closed subgroup $`O`$ and not along finite tuples of generators. It describes compact generation of $`O`$ and the inclusion $`M'\le\mathrm{Res}(O)`$ by paths in countable graphs on finite tuples of natural numbers.
 - Proposition 2: the Lean proof uses neither the Kakutani–Kodaira theorem nor the Gleason–Yamabe theorem. It shows by induction on $`\mathcal{AE}`$ that every σ-compact locally compact group with an injective continuous homomorphism to a group in $`\mathcal{AE}`$ has only elementary t.d.l.c.s.c. quotients. For compact groups this needs two facts that are proved in the module. The finite-dimensional representations of a compact group separate its points (`exists_rep`), and a totally disconnected quotient of a locally compact group with a faithful finite-dimensional representation is discrete (`discrete_of_linear`).

@@ -12482,6 +12482,11 @@ modules=(
   Conjectures.ErdosRogersStarNumber.Weighted
   Conjectures.ErdosRogersStarNumber.Zonotope
   Conjectures.ErdosRogersStarNumber
+  Conjectures.PointFiniteHilbertBalls.GoodPairs
+  Conjectures.PointFiniteHilbertBalls.Slices
+  Conjectures.PointFiniteHilbertBalls.Spheres
+  Conjectures.PointFiniteHilbertBalls.Touching
+  Conjectures.PointFiniteHilbertBalls
   Conjectures.AmenableNonElementaryGroup.Amenable
   Conjectures.AmenableNonElementaryGroup.AmenableExtension
   Conjectures.AmenableNonElementaryGroup.BorelSets
