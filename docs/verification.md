@@ -6175,6 +6175,10 @@ The Lean module [`ErdosContinuumLemniscateArea.lean`](../lean/Conjectures/ErdosC
 
 The [Lean check](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52618138636/job/162825841176) for [#3878](https://github.com/1337isnot1337/solved-conjectures/pull/3878) covered 35 modules and 11 declarations in `ProofAudit.lean`.
 
+## Fremlin’s question on invariant measures of homogeneous compact spaces
+
+The Lean module [`HomogeneousCompactTwoInvariantMeasures.lean`](../lean/Conjectures/HomogeneousCompactTwoInvariantMeasures.lean) proves both theorems of the note, the negative answers to Problem 442Z and Problem FK, and Remark 1. The space is constructed by transfinite recursion in ZFC and its invariant Radon probability measures are identified as a segment. Brouwer’s characterization of the Cantor set is proved. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/homogeneous-compact-two-invariant-measures/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

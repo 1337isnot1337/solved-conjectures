@@ -1,5 +1,9 @@
 # History
 
+## 30 December 2026 — Lean proof on invariant measures of homogeneous compact spaces
+
+New Lean modules prove that [some homogeneous compact Hausdorff space has two different invariant Radon probability measures](results/homogeneous-compact-two-invariant-measures/FORMALIZATION.md), which answers Fremlin’s Problem 442Z, and give a transitive group of homeomorphisms of the Cantor set with two invariant measures.
+
 ## 29 December 2026 — Lean proof of the fish bone conjecture for bounded width
 
 New Lean modules prove that [every partially ordered set of finite width has a spine](results/aharoni-korman-fish-bone/FORMALIZATION.md), whatever its cardinality. Dilworth's theorem for infinite posets and Zaguia's theorem are proved on the way.

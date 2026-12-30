@@ -21,7 +21,7 @@ Claude wrote the proof. Two separate Claude sessions that did not develop it eac
 
 The readers did not check the wording of the question or earlier work.
 
-This is an internal mathematical review by AI systems. The proof has not been refereed or formalized.
+This is an internal mathematical review by AI systems. The proof has not been refereed. A complete [Lean formalization](FORMALIZATION.md) was added later.
 
 ## Earlier work
 

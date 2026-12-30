@@ -20745,7 +20745,22 @@ run_cmd do
     `AharoniKormanFishBone.lemma_24,
     `AharoniKormanFishBone.corollary_25,
     `AharoniKormanFishBone.proposition_26,
-    `AharoniKormanFishBone.proposition_27]
+    `AharoniKormanFishBone.proposition_27,
+    `HomogeneousCompactTwoInvariantMeasures.theorem1,
+    `HomogeneousCompactTwoInvariantMeasures.theorem2,
+    `HomogeneousCompactTwoInvariantMeasures.problem_442Z,
+    `HomogeneousCompactTwoInvariantMeasures.problem_FK,
+    `HomogeneousCompactTwoInvariantMeasures.not_invariant_of_perfect,
+    `HomogeneousCompactTwoInvariantMeasures.not_metrizable_of_invariant,
+    `HomogeneousCompactTwoInvariantMeasures.nonempty_homeomorph_cantor,
+    `HomogeneousCompactTwoInvariantMeasures.exists_mem_Lam,
+    `HomogeneousCompactTwoInvariantMeasures.exists_halves,
+    `HomogeneousCompactTwoInvariantMeasures.exists_set,
+    `HomogeneousCompactTwoInvariantMeasures.exists_combination,
+    `HomogeneousCompactTwoInvariantMeasures.Spl.exists_exchange,
+    `HomogeneousCompactTwoInvariantMeasures.Spl.map_homeo,
+    `HomogeneousCompactTwoInvariantMeasures.Spl.existsUnique_lift,
+    `HomogeneousCompactTwoInvariantMeasures.Spl.encard_limit_fiber_le_two]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
