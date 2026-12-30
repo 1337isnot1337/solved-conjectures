@@ -6175,6 +6175,10 @@ The Lean module [`ErdosContinuumLemniscateArea.lean`](../lean/Conjectures/ErdosC
 
 The [Lean check](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52618138636/job/162825841176) for [#3878](https://github.com/1337isnot1337/solved-conjectures/pull/3878) covered 35 modules and 11 declarations in `ProofAudit.lean`.
 
+## Huynh and coauthors on a least graph containing every planar graph
+
+The Lean module [`LeastPlanarUniversal.lean`](../lean/Conjectures/LeastPlanarUniversal.lean) proves that two countable graphs both contain every planar graph while no graph containing every planar graph is a subgraph of both. No published theorem is assumed. Planarity means straight-line drawings of all finite subgraphs, and the same two graphs contain every countable graph without $`K_5`$ and $`K_{3,3}`$ minors. The clause on faces in Lemma 3(1), which the theorem does not use, is proved for rotation systems of genus zero instead of drawings. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/least-planar-universal/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

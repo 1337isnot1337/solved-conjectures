@@ -12389,6 +12389,20 @@ modules=(
   Conjectures.AharoniKormanFishBone.StableSets
   Conjectures.AharoniKormanFishBone.Towers
   Conjectures.AharoniKormanFishBone
+  Conjectures.LeastPlanarUniversal.Continue
+  Conjectures.LeastPlanarUniversal.Drawing
+  Conjectures.LeastPlanarUniversal.Edges
+  Conjectures.LeastPlanarUniversal.Faces
+  Conjectures.LeastPlanarUniversal.GraphU
+  Conjectures.LeastPlanarUniversal.GraphV
+  Conjectures.LeastPlanarUniversal.Removal
+  Conjectures.LeastPlanarUniversal.Split
+  Conjectures.LeastPlanarUniversal.Structure
+  Conjectures.LeastPlanarUniversal.Tube
+  Conjectures.LeastPlanarUniversal.TubePlanar
+  Conjectures.LeastPlanarUniversal.UniversalU
+  Conjectures.LeastPlanarUniversal.Words
+  Conjectures.LeastPlanarUniversal
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

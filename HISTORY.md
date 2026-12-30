@@ -1,5 +1,9 @@
 # History
 
+## 30 December 2026 — Lean proof that no graph containing every planar graph is least
+
+New Lean modules prove that [two graphs containing every planar graph can have no common subgraph that contains every planar graph](results/least-planar-universal/FORMALIZATION.md).
+
 ## 29 December 2026 — Lean proof of the fish bone conjecture for bounded width
 
 New Lean modules prove that [every partially ordered set of finite width has a spine](results/aharoni-korman-fish-bone/FORMALIZATION.md), whatever its cardinality. Dilworth's theorem for infinite posets and Zaguia's theorem are proved on the way.
