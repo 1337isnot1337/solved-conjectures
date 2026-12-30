@@ -12866,6 +12866,7 @@ modules=(
   Conjectures.ErdosPurdyStrausAreas.Sas
   Conjectures.ErdosPurdyStrausAreas.Six
   Conjectures.ErdosPurdyStrausAreas
+  Conjectures.JohansenHellesethKholosha
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

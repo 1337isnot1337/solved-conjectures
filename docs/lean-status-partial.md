@@ -194,3 +194,4 @@ These results have a Lean proof of part of the stated claim, or a proof that ass
 | Migliore–Nagel–Zanello on unimodal pure O-sequences | Partial | [Scope](../results/pure-o-unimodality/FORMALIZATION.md) |
 | Best–Marbach–Stones–Wanless on submatrices containing every symbol | Partial | [Scope](../results/latin-square-symbol-coverage/FORMALIZATION.md) |
 | Erdős–Purdy–Straus triangle area ratio | Partial | [Scope](../results/erdos-purdy-straus-areas/FORMALIZATION.md) |
+| Johansen–Helleseth–Kholosha exponential-sum conjectures | Partial | [Scope](../results/johansen-helleseth-kholosha/FORMALIZATION.md) |

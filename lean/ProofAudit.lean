@@ -21201,7 +21201,13 @@ run_cmd do
     `ErdosPurdyStrausAreas.sharp_ratio_of_oddGeneralPosition,
     `ErdosPurdyStrausAreas.equality_cases_of_oddGeneralPosition,
     `ErdosPurdyStrausAreas.rows_odd_equivalent_iff,
-    `ErdosPurdyStrausAreas.area_le_of_triangle_le]
+    `ErdosPurdyStrausAreas.area_le_of_triangle_le,
+    `JohansenHellesethKholosha.goldSum_eq_goldSum_gcd_of_generatorIndependence,
+    `JohansenHellesethKholosha.goldSum_eq_goldSum_gcd_of_quotient_mem,
+    `JohansenHellesethKholosha.goldSum_eq_goldSum_gcd_of_n_mem,
+    `JohansenHellesethKholosha.generatorIndependence_of_finrank_mem,
+    `JohansenHellesethKholosha.companionSum_one,
+    `JohansenHellesethKholosha.companionSum_eq_kloosterman]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

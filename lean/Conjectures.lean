@@ -2936,3 +2936,4 @@ import Conjectures.ZanelloGorensteinInterval
 import Conjectures.PureOUnimodality
 import Conjectures.LatinSquareSymbolCoverage
 import Conjectures.ErdosPurdyStrausAreas
+import Conjectures.JohansenHellesethKholosha
