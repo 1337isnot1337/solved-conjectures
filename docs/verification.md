@@ -215,7 +215,9 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 
 ## Bastide and coauthors on faithful universal graphs without a complete minor
 
-The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/faithful-universal-graphs/PROOF.md) is written. It cites the extremal function for complete minors and a separator theorem. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/faithful-universal-graphs/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
+The written [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/faithful-universal-graphs/PROOF.md) cites the extremal function for complete minors and a separator theorem. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/faithful-universal-graphs/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
+
+The [Lean proof](../lean/Conjectures/FaithfulUniversalGraphs.lean) establishes both bounds and answers [Problem 6.3](https://arxiv.org/pdf/2504.19582#page=27) in the negative. It also proves the estimates on complete minors and separators used in the argument. The [formalization notes](../results/faithful-universal-graphs/FORMALIZATION.md) describe these estimates and the results checked by `scripts/verify_lean.sh`.
 
 ## Farkas–Révész on sums of periodic functions on abelian groups
 
@@ -534,6 +536,8 @@ The Lean module [`PlanarFanBlowups.lean`](../lean/Conjectures/PlanarFanBlowups.l
 ## Balogh–Linz–Patkós on intersecting families with bounded chains
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/deep-intersecting-shadows/PROOF.md) reduces the odd-order maximum to a comparison of two levels. It uses a boundary estimate and strict shadow expansion to prove eventual equality, then a matching argument to compare successive finite levels. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/deep-intersecting-shadows/REVIEW.md) identifies the checked versions, prior counterexamples, and the remaining finite problem of Li and Wu. No computation is required.
+
+For fixed $`t,k\ge1`$, the [Lean proof](../lean/Conjectures/DeepIntersectingShadows.lean) gives the exact maximum and an attaining family for all sufficiently large $`n`$ with $`n+t`$ odd. The [formalization notes](../results/deep-intersecting-shadows/FORMALIZATION.md) list the finite ranges and explain which families are classified in the shadow problem. The command `scripts/verify_lean.sh` also checks the reduction of Li and Wu.
 
 ## Balachandran and coauthors on intersecting families with distinct set sizes
 
@@ -933,7 +937,9 @@ Read the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/r
 
 ## Reid and Wesolek on sequences of chief factors
 
-Read the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/elementary-self-chief-factor/PROOF.md). It uses no computation, so there is no program to run. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/elementary-self-chief-factor/AUDIT.md) lists the results it takes from the literature and the independent readings.
+The written [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/elementary-self-chief-factor/PROOF.md) uses no computation. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/elementary-self-chief-factor/AUDIT.md) lists the results it takes from the literature and the independent readings.
+
+The [Lean proof](../lean/Conjectures/ElementarySelfChiefFactor.lean) constructs an elementary group of rank greater than $`\omega+1`$ with a robust non-abelian chief factor isomorphic to the group itself. One can repeat this step indefinitely, which answers both parts of [Question 8.25](https://arxiv.org/pdf/1601.07317#page=48). The [formalization notes](../results/elementary-self-chief-factor/FORMALIZATION.md) give the hypothesis used for Lemma 1 and list the results checked by `scripts/verify_lean.sh`.
 
 ## Caprace and Monod on uniformly recurrent subgroups
 
@@ -6194,10 +6200,6 @@ The [Lean check](https://github.com/1337isnot1337/solved-conjectures/actions/run
 ## Erdős–Rogers on the star number of coverings
 
 The [Lean proof](../lean/Conjectures/ErdosRogersStarNumber.lean) gives counterexamples in every dimension from six on. It also proves the lower bound for tilings by translates of a zonotope in every dimension. For an arbitrary convex body, the proof in dimensions one through four assumes the Minkowski–Venkov–McMullen theorem. Dimension five also requires Garber’s theorem. The [formalization notes](../results/erdos-rogers-star-number/FORMALIZATION.md) state both hypotheses and describe the centrally symmetric examples and fine covers of the cube. `scripts/verify_lean.sh` checks and replays the Lean modules.
-
-## Bastide and coauthors on faithful universal graphs without a complete minor
-
-The Lean module [`FaithfulUniversalGraphs.lean`](../lean/Conjectures/FaithfulUniversalGraphs.lean) proves both theorems of the note and the negative answer to Problem 6.3. The bound of Kostochka and Thomason and a sufficient form of the separator theorem of Alon, Seymour and Thomas are proved too, and no published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/faithful-universal-graphs/FORMALIZATION.md).
 
 ## The separable derangement limit
 

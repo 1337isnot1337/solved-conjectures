@@ -1,5 +1,7 @@
 # Lean formalization
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3905) with Claude Opus 5.6. Claude and Cinna Davis wrote the proof.
+
 The Lean modules prove Theorem 1, Theorem 2 and the negative answer to Problem 6.3 of the [written proof](PROOF.md). There are no hypotheses for published theorems: weaker or explicit forms of all cited results are proved too. The main module is [FaithfulUniversalGraphs.lean](../../lean/Conjectures/FaithfulUniversalGraphs.lean).
 
 ## Definitions
@@ -38,7 +40,7 @@ theorem theorem_two : ∃ c C : ℝ, 0 < c ∧ 0 < C ∧ ∀ t : ℕ, 4 ≤ t �
       (minOrder t n : ℝ) ≤ 2 ^ (C * t * Real.logb 2 t ^ (3 / 2 : ℝ) * n)
 ```
 
-`theorem_two_pathwidth` is the stronger form of the lower bound, in which $`U`$ only has to contain the graphs of pathwidth less than $`2t`$.
+`theorem_two_pathwidth` is the stronger form of the lower bound, in which $`U`$ only has to contain the $`K_t`$-minor-free graphs with $`n`$ vertices and pathwidth less than $`2t`$.
 
 **Lean excerpt**
 
@@ -81,6 +83,6 @@ The words "for large $`t`$" are replaced by explicit inequalities between the pa
 - In Lemma 4 the sets $`S_1,\dots,S_\kappa`$ are chosen one after the other instead of at random.
 - In Theorem 1 the constant $`C_t`$ is not given explicitly in the statement. The letters of a word refer to the older vertices of the clique in an order that depends on the construction, not in the order of their indices.
 - The written proof derives the answer to Problem 6.3 from Theorem 1. The Lean proof derives it from Theorem 2.
-- For small $`t`$ the upper bound in Theorem 2 uses that a graph without a $`K_t`$ minor has no $`K_T`$ minor for $`T\ge t`$. The written proof does not spell out this step.
+- For small $`t`$ the upper bound in Theorem 2 uses that a graph without a $`K_t`$ minor has no $`K_T`$ minor for $`T\ge t`$.
 
 The remarks at the end of the written proof about other papers and the finite checks in `check.py` are not formalized.

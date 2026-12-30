@@ -2,7 +2,11 @@
 
 ## 30 December 2026 — Lean proof on faithful universal graphs
 
-New Lean modules prove [exponential lower and upper bounds for the order of a graph without a $`K_t`$ minor that contains all such graphs with $`n`$ vertices](results/faithful-universal-graphs/FORMALIZATION.md). This gives a negative answer to Problem 6.3 of Bastide and coauthors.
+For $`t\ge4`$ and $`n\ge n_0(t)`$, the Lean proof gives [exponential lower and upper bounds on the smallest order of a $`K_t`$-minor-free graph containing every such graph on $`n`$ vertices](results/faithful-universal-graphs/FORMALIZATION.md). This gives a negative answer to Problem 6.3 of Bastide and coauthors.
+
+## 30 December 2026 — Lean proof on sequences of chief factors
+
+New Lean modules prove that [an elementary group can have a robust non-abelian chief factor isomorphic to itself](results/elementary-self-chief-factor/FORMALIZATION.md). This gives negative answers to both parts of Question 8.25 of Reid and Wesolek.
 
 ## 30 December 2026 — Lean proof on topologically simple elementary groups
 
@@ -11,6 +15,10 @@ New Lean modules prove that [every elementary group is a quotient of a closed su
 ## 30 December 2026 — Lean proof on odd-length affine equations
 
 New Lean modules prove the [complete answer to Question 8.2 of Frederickson and Yepremyan](results/frederickson-yepremyan-odd-affine/FORMALIZATION.md): for a finite field with at least three elements the answer is yes exactly when its order is odd.
+
+## 30 December 2026 — Lean proof on intersecting families with bounded chains
+
+New Lean modules prove the [exact large-order maximum of a $`t`$-intersecting family without a chain of $`k+1`$ members when $`n+t`$ is odd](results/deep-intersecting-shadows/FORMALIZATION.md), for every fixed $`t`$ and $`k`$.
 
 ## 30 December 2026 — Lean proof on amenable groups that are not elementary
 
