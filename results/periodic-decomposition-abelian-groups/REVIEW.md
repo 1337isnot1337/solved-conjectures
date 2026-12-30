@@ -30,7 +30,7 @@ The points checked are these.
 
 The first reader compared the quoted problem with the text of the survey on arXiv. No reader checked the results of the survey and of Hewitt and Ross that we only cite.
 
-These are internal mathematical reviews by AI systems. The proof has not been refereed or formalized.
+These are internal mathematical reviews by AI systems. The proof has not been refereed. It was [formalized in Lean](FORMALIZATION.md) afterwards.
 
 ## Earlier work
 

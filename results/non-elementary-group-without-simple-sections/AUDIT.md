@@ -5,7 +5,7 @@ Claude and [Cinna Davis](https://itsdavis.com/), 27 December 2026 UTC. Claude fo
 ## Statements checked
 
 * Problem 9.2 on [page 8](https://arxiv.org/pdf/1801.05187#page=8) of *Future directions in locally compact groups: a tentative problem list* by Caprace and Monod.
-* Problem 19.70 of the [Kourovka Notebook](https://arxiv.org/abs/1401.0300) by P. Wesolek and P.-E. Caprace, in version 52 of 14 December 2026. It asks for a compactly generated closed subgroup with a simple quotient. The group constructed here has no closed subgroup with such a quotient.
+* Problem 19.70 of the [Kourovka Notebook](https://arxiv.org/pdf/1401.0300#page=154) by P. Wesolek and P.-E. Caprace, in version 52 of 14 December 2026. It asks whether a compactly generated closed subgroup admits a continuous surjection onto a non-discrete, compactly generated, topologically simple, totally disconnected locally compact group. In this example no closed subgroup admits such a map.
 * Question 1.1 on [page 4](https://arxiv.org/pdf/2108.02952#page=4) of Reid’s *A class of well-founded totally disconnected locally compact groups*. It asks whether all totally disconnected locally compact second countable groups satisfy the “elementary dichotomy”, which is the same property.
 
 ## Results used from the literature

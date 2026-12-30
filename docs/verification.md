@@ -223,6 +223,8 @@ The [Lean proof](../lean/Conjectures/FaithfulUniversalGraphs.lean) establishes b
 
 The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/periodic-decomposition-abelian-groups/PROOF.md) uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/periodic-decomposition-abelian-groups/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
 
+The [Lean proof](../lean/Conjectures/PeriodicDecompositionAbelianGroups.lean) classifies the locally compact abelian groups for which the difference equation guarantees a decomposition into bounded continuous periodic functions. It treats two periods and then any finite number. In the plane, even allowing unbounded continuous summands does not suffice. The [formalization notes](../results/periodic-decomposition-abelian-groups/FORMALIZATION.md) explain how the proof handles the structure of the group and which part of Remark 3 lies outside the formalization. The package check `scripts/verify_lean.sh` includes these modules.
+
 ## Farkas–Révész on periodic decomposition for one-parameter semigroups
 
 The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/periodic-decomposition-semigroups/PROOF.md) uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/periodic-decomposition-semigroups/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
@@ -919,7 +921,9 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 
 ## Wesolek and Caprace on simple sections of non-elementary groups
 
-Read the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-elementary-group-without-simple-sections/PROOF.md). It uses no computation, so there is no program to run. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-elementary-group-without-simple-sections/AUDIT.md) lists the results it takes from the literature and the independent readings.
+The written [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-elementary-group-without-simple-sections/PROOF.md) uses no computation. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-elementary-group-without-simple-sections/AUDIT.md) lists the results it takes from the literature and the independent readings.
+
+The [Lean proof](../lean/Conjectures/NonElementaryGroupWithoutSimpleSections.lean) constructs a compactly generated, totally disconnected, locally compact second countable group that is non-elementary. No closed subgroup admits a continuous surjection onto a non-discrete, compactly generated, topologically simple, totally disconnected locally compact group. The [formalization notes](../results/non-elementary-group-without-simple-sections/FORMALIZATION.md) identify the statements for both questions and Remark 1. The package check `scripts/verify_lean.sh` includes all twelve modules.
 
 ## Caprace and Monod on closed groups of inner automorphisms
 
@@ -945,7 +949,9 @@ The [Lean proof](../lean/Conjectures/ElementarySelfChiefFactor.lean) constructs 
 
 ## Caprace and Monod on uniformly recurrent subgroups
 
-Read the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-elementary-group-without-urs/PROOF.md). It uses no computation, so there is no program to run. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-elementary-group-without-urs/AUDIT.md) lists the results it takes from the literature and the independent readings.
+The written [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-elementary-group-without-urs/PROOF.md) uses no computation. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-elementary-group-without-urs/AUDIT.md) lists the results it takes from the literature and the independent readings.
+
+For each prime $`p\ge5`$, the [Lean proof](../lean/Conjectures/NonElementaryGroupWithoutUrs.lean) constructs a non-elementary, topologically simple, totally disconnected locally compact second countable group whose only uniformly recurrent subgroups are the two trivial ones. This answers the second question in [Problem 9.5](https://arxiv.org/pdf/1801.05187#page=8). The first asks for a characterisation, which remains open. The examples are not compactly generated. The [formalization notes](../results/non-elementary-group-without-urs/FORMALIZATION.md) give the Lean statements. The package check `scripts/verify_lean.sh` includes all seventeen modules.
 
 ## Caprace and Monod on topologically simple elementary groups
 
