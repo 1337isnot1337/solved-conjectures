@@ -12867,6 +12867,16 @@ modules=(
   Conjectures.ErdosPurdyStrausAreas.Six
   Conjectures.ErdosPurdyStrausAreas
   Conjectures.JohansenHellesethKholosha
+  Conjectures.GtzExpansionMatching.Cleaning
+  Conjectures.GtzExpansionMatching.Cliques
+  Conjectures.GtzExpansionMatching.Defs
+  Conjectures.GtzExpansionMatching.Extremal
+  Conjectures.GtzExpansionMatching.Final
+  Conjectures.GtzExpansionMatching.Links
+  Conjectures.GtzExpansionMatching.Lower
+  Conjectures.GtzExpansionMatching.Stability
+  Conjectures.GtzExpansionMatching.Upper
+  Conjectures.GtzExpansionMatching
   Conjectures.ErdosNathansonSimultaneousOrders.Auxiliary
   Conjectures.ErdosNathansonSimultaneousOrders.Base
   Conjectures.ErdosNathansonSimultaneousOrders.Basic

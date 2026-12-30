@@ -2308,7 +2308,9 @@ Run `python3 -I -O -B results/simplex-sphere-cover/verify.py` to check the stati
 
 ## Minimal bases of orders four and five
 
-Run `python3 -I -B results/erdos-nathanson-simultaneous-orders/check.py`. It checks the order-four congruences at moduli 7 through 32 and a finite set of symbolic comparisons involving whole groups, including singletons. See the [proof](../results/erdos-nathanson-simultaneous-orders/construction.md) for arbitrary parameters and the [source and review record](../results/erdos-nathanson-simultaneous-orders/REVIEW.md) for the use of Pilatte’s theorem and the limits of the checks. The proof has no computer-assisted step. It has had self-review only and has no Lean formalization.
+Run `python3 -I -B results/erdos-nathanson-simultaneous-orders/check.py`. It checks the order-four congruences at moduli 7 through 32 and a finite set of symbolic comparisons involving whole groups, including singletons. See the [proof](../results/erdos-nathanson-simultaneous-orders/construction.md) for arbitrary parameters and the [source and review record](../results/erdos-nathanson-simultaneous-orders/REVIEW.md) for the use of Pilatte’s theorem and the limits of the checks. The proof has no computer-assisted step. The written proof has had self-review only.
+
+The Lean module [`ErdosNathansonSimultaneousOrders.lean`](../lean/Conjectures/ErdosNathansonSimultaneousOrders.lean) proves the theorem for every h ≥ 5 with no assumption. The case h = 4 assumes Lemma 5.2 of Pilatte as an explicit hypothesis. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-nathanson-simultaneous-orders/FORMALIZATION.md).
 
 ## Ruzsa’s exponent gap for higher sumsets
 
@@ -6237,9 +6239,9 @@ The [Lean proof](../lean/Conjectures/ErdosRogersStarNumber.lean) gives counterex
 
 The [Lean proof](../lean/Conjectures/ErdosPurdyStrausAreas.lean) constructs a set of $`n`$ points with area ratio $`\lfloor(n-1)/2\rfloor`$ for every $`n\ge3`$. For six points, Lean proves that the minimum is 2 and classifies the sets attaining it. For $`n\ge6`$, it proves the lower bound and classifies equality when at least $`\lfloor(n-1)/2\rfloor+1`$ points lie on one line. The general lower bound and equality classification still depend on [`OddGeneralPosition`](../results/erdos-purdy-straus-areas/FORMALIZATION.md), an unproved statement about sets of odd cardinality. Run `scripts/verify_lean.sh` to check and replay all 11 modules.
 
-## Minimal bases of orders four and five
+## Gerbner–Tompkins–Zhou on expansions with bounded matching number
 
-The Lean module [`ErdosNathansonSimultaneousOrders.lean`](../lean/Conjectures/ErdosNathansonSimultaneousOrders.lean) proves the theorem for every h ≥ 5 with no assumption. The case h = 4 assumes Lemma 5.2 of Pilatte as an explicit hypothesis. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-nathanson-simultaneous-orders/FORMALIZATION.md).
+The Lean module [`GtzExpansionMatching.lean`](../lean/Conjectures/GtzExpansionMatching.lean) proves Theorem 1, Conjecture 4.4, the lemmas and the cited extremal results. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/gtz-expansion-matching/FORMALIZATION.md).
 
 ## The separable derangement limit
 

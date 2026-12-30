@@ -2937,4 +2937,5 @@ import Conjectures.PureOUnimodality
 import Conjectures.LatinSquareSymbolCoverage
 import Conjectures.ErdosPurdyStrausAreas
 import Conjectures.JohansenHellesethKholosha
+import Conjectures.GtzExpansionMatching
 import Conjectures.ErdosNathansonSimultaneousOrders
