@@ -1,6 +1,8 @@
 # Lean formalization of the graphs without a least planar universal graph
 
-The Lean development proves the theorem of the [written proof](PROOF.md), its Lemmas 1 to 8 and the remarks of its Section 6. One clause, the description of the faces in Lemma 3(1), is proved for rotation systems of genus zero instead of topological drawings, and the main theorem does not use it. No cited theorem is assumed as a hypothesis. All names below are in the namespace `LeastPlanarUniversal`, and the main module is [LeastPlanarUniversal.lean](../../lean/Conjectures/LeastPlanarUniversal.lean).
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3894) with Claude Opus 5.6. Claude and Cinna Davis wrote the proof.
+
+The Lean development proves the theorem of the [written proof](PROOF.md), its Lemmas 1 to 8 and the claims in Section 6 about deleting one vertex or one edge. The question of whether some universal graph embeds in each of its own universal subgraphs remains outside the scope of the proof. One clause, the description of the faces in Lemma 3(1), is proved for rotation systems of genus zero instead of topological drawings, and the main theorem does not use it. No cited theorem is assumed as a hypothesis. All names below are in the namespace `LeastPlanarUniversal`, and the main module is [LeastPlanarUniversal.lean](../../lean/Conjectures/LeastPlanarUniversal.lean).
 
 ## Main theorems
 
