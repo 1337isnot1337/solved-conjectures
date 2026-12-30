@@ -1,5 +1,9 @@
 # History
 
+## 30 December 2026 — Lean proof on Hausdorff measures of the plane and the line
+
+The [Lean proof](results/hausdorff-measures-plane-line/FORMALIZATION.md) gives an isomorphism under the continuum hypothesis and rules one out when `nonN < covN`. It also rules out Borel isomorphisms without either hypothesis. The argument for independence from ZFC uses relative consistency results outside Lean.
+
 ## 30 December 2026 — Lean proof that no graph containing every planar graph is least
 
 New Lean modules prove that [two graphs containing every planar graph can have no common subgraph that contains every planar graph](results/least-planar-universal/FORMALIZATION.md).
