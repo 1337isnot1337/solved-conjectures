@@ -169,7 +169,7 @@ function full(A,sh,side){
   return changed.every(Boolean)
  })
 }
-let spectral=0,raw=[0,0,0,0],survivors=[],n1Polys=new Map(),after={};
+let spectral=0,raw=[0,0,0,0],survivors=[],n1Polys=new Map(),after={},pencilRows={};
 for(let L of shapes)for(let R of shapes){
  let C=mm(B,R.G).map(r=>r.map(v=>-v/2)),E=mm(BT,L.G).map(r=>r.map(v=>-v/2));
  for(let FL of L.Fs)for(let FR of R.Fs){
@@ -189,7 +189,23 @@ for(let L of shapes)for(let R of shapes){
   if(L.type[0]==="8"||R.type[0]==="8"){
    assert(n===2,"unexpected full-support count");
    if(R.type[0]==="8")assert(fL.every((b,i)=>b===(R.sizes[match[i]]===2)),"wrong nonfull target");
-   if(L.type[0]==="8")assert(fR.every((b,i)=>b===(L.sizes[inv[i]]===2)),"wrong nonfull target")
+   if(L.type[0]==="8")assert(fR.every((b,i)=>b===(L.sizes[inv[i]]===2)),"wrong nonfull target");
+   for(let side of [0,1]){
+    let target=side?L:R;if(target.type[0]!=="8")continue;
+    let source=side?R:L,idx=(side?fR:fL).findIndex(b=>!b);
+    let w=mv(adj(source.G),T[idx]),u=side?[0,0,...w]:[...w,0,0],v=mv(A,u),v2=mv(A,v);
+    let j=u.findIndex(z=>z!==0),h=v.findIndex((z,k)=>v[j]*u[k]-z*u[j]!==0);
+    assert(h!==-1,"Krylov degree one");
+    let det=v[j]*u[h]-v[h]*u[j],tau=(v2[j]*u[h]-v2[h]*u[j])/det,
+        nu=(v2[j]*v[h]-v2[h]*v[j])/det;
+    assert(Number.isInteger(tau)&&Number.isInteger(nu)&&v2.every((z,i)=>z===tau*v[i]-nu*u[i]),"visible quadratic");
+    let cp=char(A),a=cp[1]+tau,b=cp[2]+tau*a-nu,disc=a*a-4*b;
+    assert(cp[3]===-tau*b+nu*a&&cp[4]===nu*b,"quadratic division");
+    assert(disc>0&&!Array.from({length:disc+1},(_,i)=>i*i).includes(disc),"unseen reducible");
+    assert(a!==-tau||b!==nu,"equal visible and unseen factor");
+    let z=mv(side?FR:FL,w),split=w[0]*z[1]===w[1]*z[0],key=[split?"split":"coupled",a,b].join(",");
+    pencilRows[key]=(pencilRows[key]||0)+1
+   }
   }
  }
 }
@@ -198,4 +214,6 @@ assert(survivors.length===708,"count survivors");
 assert([...n1Polys.values()].reduce((s,v)=>s+v,0)===36,"one-type survivors");
 assert([...n1Polys.keys()].sort().join("|")===["1,3,-7,-15,18","1,1,-10,-4,24","1,2,-12,-18,27","1,2,-12,-8,32"].sort().join("|"),"one-type spectra");
 assert(Object.values(after).flat().reduce((s,v)=>s+v,0)===672,"remaining profiles");
-console.log(JSON.stringify({shapes:shapes.map(s=>({type:s.type,actions:s.actions.length,F:s.Fs.length,alphabet:s.good.length})),countStats,spectral,raw,afterCount:survivors.length,n1Polys:[...n1Polys],after},null,2));
+assert(Object.values(pencilRows).reduce((s,v)=>s+v,0)===396,"nonfull pencil count");
+assert(pencilRows['coupled,1,-7']===24&&Object.keys(pencilRows).filter(k=>k.startsWith('coupled')).length===1,"coupled unseen profile");
+console.log(JSON.stringify({shapes:shapes.map(s=>({type:s.type,actions:s.actions.length,F:s.Fs.length,alphabet:s.good.length})),countStats,spectral,raw,afterCount:survivors.length,n1Polys:[...n1Polys],after,pencilRows},null,2));
