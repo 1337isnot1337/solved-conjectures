@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 621 ranked results:** ✅ 432 verified · 🟡🟢 100 partial · ⬜ 89 none
+**Lean proofs of the 621 ranked results:** ✅ 432 verified · 🟡🟢 101 partial · ⬜ 88 none
 ## Results
 
 The table counts results. A single entry can address several questions or strengthen an earlier answer. The symbols describe Lean coverage of the listed result. See [proof credits](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/prior-art-audit-20261214/lean-credit.md), [third catalogue review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/third-catalogue-review-20261228.md) and [priority corrections](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/priority-20261228.md).
@@ -21,7 +21,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **6.** [Kostrykin–Makarov–Motovilov subspace perturbation conjectures](results/kmm-subspace-perturbation/) | ✅ | **31.** [Bencs–Csikvári’s Tutte limit for regular graphs](results/random-cluster-regular/) | ✅ |
 | **7.** [Dong–Mani–Pham–Tidor’s odd-length conjecture](results/odd-linear-equations/) | ✅ | **32.** [Four strictly different conclusions of the central sets theorem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/central-sets-strict-hierarchy/README.md) | ✅ |
 | **8.** [Faust–Tait’s fixed-order postage stamp limit](results/faust-tait-postage-limit/) | ✅ | **33.** [Németh–Seberry–Shu conjecture ★](results/nemeth-seberry-shu/) | ✅ |
-| **9.** [Gromov’s question on smooth isosystolic surfaces](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/smooth-isosystolic/README.md) | ⬜ | **34.** [Erdős–Rogers on the star number of coverings](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-rogers-star-number/README.md) | ⬜ |
+| **9.** [Gromov’s question on smooth isosystolic surfaces](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/smooth-isosystolic/README.md) | ⬜ | **34.** [Erdős–Rogers on the star number of coverings](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-rogers-star-number/README.md) | 🟡 |
 | **10.** [Pointwise normality in arbitrary real bases](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/normality-beyond-pisot/README.md) | ✅ | **35.** [Klee’s question on disjoint convex tilings of normed spaces](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/disjoint-convex-tilings/README.md) | ✅ |
 | **11.** [Costello–Elvin’s interval Ramsey multiplicity limit](results/costello-elvin-interval-limit/) | ✅ | **36.** [Liu–Mubayi’s conjecture on jumps below 4/9](results/liu-mubayi-nonjump/) | ✅ |
 | **12.** [Eze–Jajcay’s cage questions and the fixed-degree Moore bounds](results/bermond-bollobas-cages/) | 🟡 | **37.** [Hall–Tenenbaum’s mean minimum conjecture](results/hall-tenenbaum-minimum/) | ✅ |

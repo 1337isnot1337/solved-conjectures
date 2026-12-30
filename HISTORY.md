@@ -1,5 +1,9 @@
 # History
 
+## 30 December 2026 — Partial Lean proof on the Erdős–Rogers star number
+
+New Lean modules prove that [the conjectured lower bound for the star number of coverings fails in every dimension from six on](results/erdos-rogers-star-number/FORMALIZATION.md), and that it holds for tilings by translates of a zonotope, without assumptions. For translates of a general convex body in dimensions one through five they assume two published theorems.
+
 ## 30 December 2026 — Lean proof on Hausdorff measures of the plane and the line
 
 The [Lean proof](results/hausdorff-measures-plane-line/FORMALIZATION.md) gives an isomorphism under the continuum hypothesis and rules one out when `nonN < covN`. It also rules out Borel isomorphisms without either hypothesis. The argument for independence from ZFC uses relative consistency results outside Lean.

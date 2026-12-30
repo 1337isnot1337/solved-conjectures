@@ -76,7 +76,7 @@ The proposed statement concerns a set of closed convex tiles in real Euclidean s
 
 The first clause uses the bound $`124\cdot2^{n-6}-1`$ for every $`n\ge6`$, as proved in the companion. The second asks, for each $`r\ge1`$ and $`0\le t\lt8`$, for a tiling in dimension $`8r+t`$ and a natural bound $`k`$ with $`12(k+1)\le169\cdot2^t\cdot204^r`$. Equation (2) permits $`k=S`$ because the bounded nonempty set of integer counts has a maximum. The two clauses have separate existential witnesses.
 
-Periodicity, polyhedrality, central symmetry, uniform positive inradius, different shapes, the elementary estimate (5) and the finite cube corollary are additional conclusions in the paper. The proposed Lean statement leaves the proof open.
+Periodicity, polyhedrality, central symmetry, uniform positive inradius, different shapes, the elementary estimate (5) and the finite cube corollary are additional conclusions in the paper. The file with the proposed Lean statement leaves the proof open. The later [Lean formalization](FORMALIZATION.md) proves these conclusions in its own statements.
 
 ## Translates of one body
 
@@ -86,8 +86,8 @@ In a face-to-face tiling the count and equality criterion follow from [Dolbilin'
 
 The facet calculation in Section 3 uses [Gravin, Robins and Shiryaev, Lemma 5.2](https://arxiv.org/pdf/1103.3163#page=15). Their [iteration and solid-angle identity](https://arxiv.org/pdf/1103.3163#page=16) explain the earlier multiple-tiling arguments behind the averaging step. Separate OpenAI Codex reviews checked the signed face equations, packing, sharp brick example, the application of [Garber's Theorem 4.1](https://arxiv.org/pdf/1906.05193v6#page=12), and the dimension-five analysis including ties.
 
-The separate Lean goal concerns every translate in dimensions one through five. The independent reading recovered the compact convex body with nonempty interior, exact coverage with disjoint interiors, contact by even a single point and the inclusive count. The integer dilation identity, sharpness, equality classification and all-dimensional zonotope statement go beyond this goal. The proof remains open in Lean.
+The separate Lean goal concerns every translate in dimensions one through five. The independent reading recovered the compact convex body with nonempty interior, exact coverage with disjoint interiors, contact by even a single point and the inclusive count. The integer dilation identity, sharpness, equality classification and all-dimensional zonotope statement go beyond this goal. The file with this goal leaves the proof open. The later [Lean formalization](FORMALIZATION.md) proves the bound from two published theorems, which it assumes.
 
 ## Review status
 
-OpenAI Codex developed and wrote the proofs. Separate OpenAI Codex readings checked the underlying arguments, the dimension-64 estimate, the six-dimensional proof and the historical scope. These checks provide neither external refereeing nor formal verification. The literature checks included the original articles, later work on neighbor counts of fine covers, lattice coverings and the geometry of $`E_8`$. The searches were incomplete. We make no claim of priority or of a least dimension of failure.
+OpenAI Codex developed and wrote the proofs. Separate OpenAI Codex readings checked the underlying arguments, the dimension-64 estimate, the six-dimensional proof and the historical scope. These checks provide neither external refereeing nor formal verification. A partial [Lean formalization](FORMALIZATION.md) was added later. The literature checks included the original articles, later work on neighbor counts of fine covers, lattice coverings and the geometry of $`E_8`$. The searches were incomplete. We make no claim of priority or of a least dimension of failure.

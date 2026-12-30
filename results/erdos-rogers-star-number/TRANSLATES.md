@@ -278,7 +278,7 @@ Thus every facet equation holds for $`mG`$ with measure $`\Delta_a\Delta_b\mu`$.
 
 ## Authorship and citation
 
-OpenAI Codex developed and wrote this proof. It is a written mathematical argument, without external refereeing or formal verification. We make no claim of priority.
+OpenAI Codex developed and wrote this proof. It is a written mathematical argument, without external refereeing. A partial [Lean formalization](FORMALIZATION.md) was added later. We make no claim of priority.
 
 <details>
 <summary>Citation</summary>
