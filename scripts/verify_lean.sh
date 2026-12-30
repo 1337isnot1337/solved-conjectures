@@ -12855,6 +12855,17 @@ modules=(
   Conjectures.LatinSquareSymbolCoverage.Tripartite
   Conjectures.LatinSquareSymbolCoverage.Union
   Conjectures.LatinSquareSymbolCoverage
+  Conjectures.ErdosPurdyStrausAreas.Affine
+  Conjectures.ErdosPurdyStrausAreas.Classes
+  Conjectures.ErdosPurdyStrausAreas.Defs
+  Conjectures.ErdosPurdyStrausAreas.Examples
+  Conjectures.ErdosPurdyStrausAreas.Lines
+  Conjectures.ErdosPurdyStrausAreas.Local
+  Conjectures.ErdosPurdyStrausAreas.Reduction
+  Conjectures.ErdosPurdyStrausAreas.Rows
+  Conjectures.ErdosPurdyStrausAreas.Sas
+  Conjectures.ErdosPurdyStrausAreas.Six
+  Conjectures.ErdosPurdyStrausAreas
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
