@@ -45,4 +45,6 @@ The proof realizes each factor as a determinant on a Frobenius eigenspace. The m
 
 For the companion identity two projective coordinates turn the original rational expression into the weights of the same cycle. The period matrix at one controls the number of lifts of a labelled cycle. Its similarity class is preserved by the same twist. The correlation consequence uses the published four-variable count for odd degrees.
 
-**Credit and verification.** Written proofs by OpenAI Codex in Cinna Davis's project, 12 December 2026. Author checks and exact finite examples are documented in the [audit](AUDIT.md). No independent review, external refereeing or Lean verification.
+**Credit and verification.** Written proofs by OpenAI Codex in Cinna Davis's project, 12 December 2026. Author checks and exact finite examples are documented in the [audit](AUDIT.md). No independent review or external refereeing.
+
+**Lean status:** partial. The [Lean formalization](FORMALIZATION.md) checks the reductions and some small cases. The main step of each identity is an explicit unproved hypothesis.

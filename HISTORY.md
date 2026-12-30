@@ -1,5 +1,17 @@
 # History
 
+## 30 December 2026 — Lean reductions for the Johansen–Helleseth–Kholosha sums (partial)
+
+A new Lean module checks [the reductions of both identities and some small cases](results/johansen-helleseth-kholosha/FORMALIZATION.md). The main steps are not formalized.
+
+## 30 December 2026 — Lean proof on the Erdős–Purdy–Straus area ratio (partial)
+
+New Lean modules prove [the six-point case of the sharp triangle area ratio](results/erdos-purdy-straus-areas/FORMALIZATION.md) and reduce the general case to one proposition on odd orders.
+
+## 30 December 2026 — Lean proof on symbols in submatrices of Latin squares (partial)
+
+New Lean modules prove [the asymptotic results for rectangles and square submatrices of Latin squares](results/latin-square-symbol-coverage/FORMALIZATION.md).
+
 ## 30 December 2026 — Lean proof on expansions with bounded matching number
 
 New Lean modules prove [Conjecture 4.4 of Gerbner, Tompkins and Zhou](results/gtz-expansion-matching/FORMALIZATION.md) for every uniformity at least 3.
