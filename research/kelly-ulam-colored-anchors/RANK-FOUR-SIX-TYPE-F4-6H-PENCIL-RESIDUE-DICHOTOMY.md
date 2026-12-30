@@ -1,6 +1,6 @@
 # Residue dichotomy for the proper six-type core 6h
 
-30 December 2026. Structural partial theorem for [Kelly–Ulam #1643](https://github.com/1337isnot1337/solved-conjectures/issues/1643). For the proper connected six-type signed discrepancy 6h (F4:024567 in the [ledger](RANK-FOUR-PROPER-SIGNED-CORE-LEDGER.md)) at common ordinary walk corank four and discrepancy rank four, a nonzero extra diagonal resolvent coefficient is possible only in a specific three-root pencil with two prescribed simple rank-two residue lines. Four-simple-root cases with that coefficient are impossible. If the coefficient is identically zero, the triangular F4 pencil gives either a scalar quadratic pencil or a two-plane reflection with equal mixed-type sizes. The remaining branches are open. Arbitrary exterior; no general reconstruction claim. Self-audited only, no independent review or priority claim.
+30 December 2026. Structural partial theorem for [Kelly–Ulam #1643](https://github.com/1337isnot1337/solved-conjectures/issues/1643). For the proper connected six-type signed discrepancy 6h (F4:024567 in the [ledger](RANK-FOUR-PROPER-SIGNED-CORE-LEDGER.md)) at common ordinary walk corank four and discrepancy rank four, a nonzero extra diagonal resolvent coefficient first reduces to a specific three-root pencil with two prescribed simple rank-two residue lines, then the binary midpoint equations exclude that exceptional pencil as well. If the coefficient is identically zero, the triangular F4 pencil gives either a scalar quadratic pencil or a two-plane reflection with equal mixed-type sizes. The remaining triangular branches are open. Arbitrary exterior; no general reconstruction claim. Self-audited only, no independent review or priority claim.
 
 ## 1. Signed types and the exact rank-two residue cone
 
@@ -99,6 +99,42 @@ The adjacency midpoint restriction in this branch is explicitly
 
 This follows by averaging the two pairs of simple eigenprojections with the displayed residue sizes. It is available for further binary midpoint and card-motion restrictions.
 
+## 3a. The binary midpoint forces the simple roots to coincide
+
+In fact the exceptional pencil of section 3 is also impossible. At any h-k site, all entries from that site into the full f-support (the f and f+k types) are changed, hence their midpoint entries equal 1/2. Since f annihilates ones, (F f)_i=0 there. Similarly all entries into the g-support (g and h+g types) are changed and (F g)_i=0 there. These are exact binary adjacency conditions, not consequences of the orthogonal spectral decomposition alone.
+
+Orient the site positively. Its x_+,y_+,x_-,y_- evaluations are 2,0,0,2. We have the exact inner products
+
+    x_+·f=e,    y_-·f=-j,
+    x_+·g=n,    y_-·g=-a.
+
+The f and g evaluations at that site vanish. Substituting the midpoint formula from section 3 gives
+
+    (F f)_i=-(r_+ e-j/r_-)/2=0,
+    (F g)_i=-(r_+ n-a/r_-)/2=0.
+
+Thus
+
+    d=r_+ r_-=j/e=a/n>0.
+
+Put R=b/m>0, so r_+/r_-=R by the earlier old/new simple-eigenvector orthogonality relation. Hence r_+²=d R, r_-²=d/R. Also a+j=d(n+e). With s=n+e the squared norms are
+
+    ||x_+||²=4m+s,       ||y_+||²=4b+d s,
+    ||x_-||²=4b+s,       ||y_-||²=4m+d s.
+
+Let N_+=r_+² ||x_+||²+||y_+||² and N_-=r_-² ||x_-||²+||y_-||². Direct substitution gives
+
+    N_+=4b(d+1)+d s(R+1),
+    N_-=4m(d+1)+d s(R^(-1)+1).
+
+Since b=R m, we have N_+=R N_-, while r_+=R r_-. The exact separation formulas of section 3 therefore imply
+
+    alpha-rho=-N_+/(4r_+)=-N_-/(4r_-)=lambda-rho.
+
+This contradicts the distinct simple roots. No separate integrality or positivity hypothesis on their signs is required. In particular the potential degenerate case e=n,a=j is covered as well.
+
+All nonzero-t pencils are consequently excluded. Every possible 6h pair has t identically zero, and only the two triangular alternatives of the next section remain.
+
 ## 4. The t-zero branch
 
 If t is identically zero, the matrix is precisely the triangular F4 pencil of the [F4 inverse theorem](RANK-FOUR-F4-F5-PENCILS.md):
@@ -119,4 +155,4 @@ If p!=q, the exclusive simple-root residues have perpendicular factor pairs f,h+
 
 The rank-two cone calculation uses the exact six diagonal constraints, and the rank two at simple poles follows from the full spectral projectors rather than a coordinate-rank approximation. In the four-simple-root analysis, all roots have nonzero residues by D invertibility, both leading moment identities are used, and the t-zero residue is not incorrectly treated as arbitrary rank four. The two-line impossibility uses actual old eigenvector planes spanned by two orthogonal old unit vectors at distinct roots. The exceptional three-root normalization fixes both coefficients through their two independent residue lines. The scalar argument only deduces symmetric D spectrum, not scalar D². The t-zero reflection is credited to the preexisting F4 pencil reduction.
 
-The 6h type remains open with three branches: the stated exceptional nonzero-t three-root pencil; the triangular nonscalar reflection; and the scalar common pencil. All other signed-core and general reconstruction status unchanged. Credit [Stanić's signed rank-four classification](https://doi.org/10.26493/1855-3974.3666.43a), [Wang–Wen–Guo](https://arxiv.org/abs/2408.02488), [Shabbir switching note](https://amessbee.github.io/reconstruct/) and [ProofAtlas low-corank routes](https://www.proofatlas.ai/collaboration/graph-reconstruction-conjecture/) (retained proof unavailable). [Rutz aiXiv:2612.12018](https://aixiv.online/abs/2612.12018) proposes distinct-response reconstruction; the full manuscript remains inaccessible and any overlap or subsumption is uncertain, no validation or priority conclusion. No specific prior 6h residue dichotomy found in bounded primary-source review. Self-audited only, no independent review/formal verification; retain on research.
+The 6h type remains open with two branches: the triangular nonscalar reflection and the scalar common pencil. The nonzero-t exceptional case is excluded by the two binary midpoint vanishing equations, whose exact norm substitutions force coinciding simple roots. All other signed-core and general reconstruction status unchanged. Credit [Stanić's signed rank-four classification](https://doi.org/10.26493/1855-3974.3666.43a), [Wang–Wen–Guo](https://arxiv.org/abs/2408.02488), [Shabbir switching note](https://amessbee.github.io/reconstruct/) and [ProofAtlas low-corank routes](https://www.proofatlas.ai/collaboration/graph-reconstruction-conjecture/) (retained proof unavailable). [Rutz aiXiv:2612.12018](https://aixiv.online/abs/2612.12018) proposes distinct-response reconstruction; the full manuscript remains inaccessible and any overlap or subsumption is uncertain, no validation or priority conclusion. No specific prior 6h residue dichotomy found in bounded primary-source review. Self-audited only, no independent review/formal verification; retain on research.
