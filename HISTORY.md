@@ -1,5 +1,9 @@
 # History
 
+## 30 December 2026 — Lean proof on faithful universal graphs
+
+New Lean modules prove [exponential lower and upper bounds for the order of a graph without a $`K_t`$ minor that contains all such graphs with $`n`$ vertices](results/faithful-universal-graphs/FORMALIZATION.md). This gives a negative answer to Problem 6.3 of Bastide and coauthors.
+
 ## 30 December 2026 — Lean proof on topologically simple elementary groups
 
 New Lean modules prove that [every elementary group is a quotient of a closed subgroup of a topologically simple elementary group](results/simple-elementary-groups-rank/FORMALIZATION.md). The example of rank at least $`\omega+1`$ answers the rank question in Problem 9.3 of Caprace and Monod. Their request for a characterisation remains open.

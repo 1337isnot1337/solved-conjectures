@@ -25,4 +25,4 @@ A graph is $`K_t`$-minor-free if one cannot obtain the complete graph on $`t`$ v
 - [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/faithful-universal-graphs/REVIEW.md).
 - [Finite checks of the short proof and of the two minor constructions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/faithful-universal-graphs/check.py). The proof does not depend on them.
 
-**Lean status.** Not formalized. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3548).
+**Lean status:** full. The [Lean formalization](FORMALIZATION.md) proves both theorems and the negative answer to Problem 6.3 without assumed results. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3548).

@@ -20897,7 +20897,24 @@ run_cmd do
     `SimpleElementaryGroupsRank.proposition_5_2,
     `SimpleElementaryGroupsRank.proposition_5_3,
     `SimpleElementaryGroupsRank.three_le_xi_lamp,
-    `SimpleElementaryGroupsRank.thompsonQ_le_thompsonC]
+    `SimpleElementaryGroupsRank.thompsonQ_le_thompsonC,
+    `FaithfulUniversalGraphs.theorem_one,
+    `FaithfulUniversalGraphs.theorem_two,
+    `FaithfulUniversalGraphs.theorem_two_pathwidth,
+    `FaithfulUniversalGraphs.problem_6_3,
+    `FaithfulUniversalGraphs.problem_6_3_all,
+    `FaithfulUniversalGraphs.exists_lt_minOrder,
+    `FaithfulUniversalGraphs.minOrder_ge,
+    `FaithfulUniversalGraphs.claim,
+    `FaithfulUniversalGraphs.lemma_three,
+    `FaithfulUniversalGraphs.lemma_four,
+    `FaithfulUniversalGraphs.lemma_five,
+    `FaithfulUniversalGraphs.lemma_six,
+    `FaithfulUniversalGraphs.lemma_seven,
+    `FaithfulUniversalGraphs.exists_params,
+    `FaithfulUniversalGraphs.arcs_le_sqrt_log,
+    `FaithfulUniversalGraphs.card_cliques_le_sqrt_log,
+    `FaithfulUniversalGraphs.exists_separation]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
