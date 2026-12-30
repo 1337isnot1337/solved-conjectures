@@ -1,5 +1,9 @@
 # History
 
+## 29 December 2026 — Partial Lean proof on Volterra values of holomorphic operator functions
+
+New Lean modules answer [White’s question on compact operator functions](results/volterra-values/FORMALIZATION.md) and Problems F and G of Baribeau and Ransford, and prove the characterization by closed polar sets for plane domains, all without assumptions. One implication for several parameters assumes three theorems from Hörmander’s book.
+
 ## 29 December 2026 — Partial Lean proof on the irrationality exponent of lacunary binary sums
 
 New Lean modules prove [the lower bound in the formula for the irrationality exponent of a lacunary binary sum](results/bugeaud-lacunary-irrationality/FORMALIZATION.md), together with irrationality and several lemmas. The upper bound, which rests on the Subspace Theorem, is not formalized.

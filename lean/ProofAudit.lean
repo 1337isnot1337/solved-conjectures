@@ -20704,7 +20704,29 @@ run_cmd do
     `BugeaudLacunaryIrrationality.reflectList_gap,
     `BugeaudLacunaryIrrationality.leading_partial_sum_ge,
     `BugeaudLacunaryIrrationality.ht_add_le,
-    `BugeaudLacunaryIrrationality.normalizedScore_mem]
+    `BugeaudLacunaryIrrationality.normalizedScore_mem,
+    `VolterraValues.white_question,
+    `VolterraValues.white_question_uncountable,
+    `VolterraValues.theorem1_plane,
+    `VolterraValues.corollary2,
+    `VolterraValues.plane_infinite_zeros,
+    `VolterraValues.plane_rank_one,
+    `VolterraValues.exists_rank_one_family,
+    `VolterraValues.condA_condB,
+    `VolterraValues.condB_condC,
+    `VolterraValues.theorem1_of,
+    `VolterraValues.condC_rank_one_of,
+    `VolterraValues.corollary3_of,
+    `VolterraValues.corollary3_plane,
+    `VolterraValues.corollary3_negative,
+    `VolterraValues.corollary4,
+    `VolterraValues.problemF,
+    `VolterraValues.problemF_negative,
+    `VolterraValues.problemG,
+    `VolterraValues.elementary_family,
+    `VolterraValues.remark2,
+    `VolterraValues.remark4,
+    `VolterraValues.not_isPolar_closedBall]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
