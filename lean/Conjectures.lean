@@ -2908,4 +2908,5 @@ import Conjectures.ContinuedFractionPatternsMultiples
 import Conjectures.BugeaudLacunaryIrrationality
 import Conjectures.VolterraValues
 import Conjectures.AharoniKormanFishBone
+import Conjectures.HomogeneousCompactTwoInvariantMeasures
 import Conjectures.HausdorffMeasuresPlaneLine
