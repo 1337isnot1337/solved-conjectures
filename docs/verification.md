@@ -935,7 +935,9 @@ Read the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/r
 
 ## Reid and Wesolek on sequences of chief factors
 
-Read the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/elementary-self-chief-factor/PROOF.md). It uses no computation, so there is no program to run. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/elementary-self-chief-factor/AUDIT.md) lists the results it takes from the literature and the independent readings.
+The written [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/elementary-self-chief-factor/PROOF.md) uses no computation. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/elementary-self-chief-factor/AUDIT.md) lists the results it takes from the literature and the independent readings.
+
+The [Lean proof](../lean/Conjectures/ElementarySelfChiefFactor.lean) constructs an elementary group of rank greater than $`\omega+1`$ with a robust non-abelian chief factor isomorphic to the group itself. One can repeat this step indefinitely, which answers both parts of [Question 8.25](https://arxiv.org/pdf/1601.07317#page=48). The [formalization notes](../results/elementary-self-chief-factor/FORMALIZATION.md) give the hypothesis used for Lemma 1 and list the results checked by `scripts/verify_lean.sh`.
 
 ## Caprace and Monod on uniformly recurrent subgroups
 

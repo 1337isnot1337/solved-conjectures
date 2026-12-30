@@ -12585,6 +12585,16 @@ modules=(
   Conjectures.DeepIntersectingShadows.TwoStep
   Conjectures.DeepIntersectingShadows.Upper
   Conjectures.DeepIntersectingShadows
+  Conjectures.ElementarySelfChiefFactor.ChiefFactors
+  Conjectures.ElementarySelfChiefFactor.Factor
+  Conjectures.ElementarySelfChiefFactor.Levels
+  Conjectures.ElementarySelfChiefFactor.NormalSubgroups
+  Conjectures.ElementarySelfChiefFactor.QuasiDiscrete
+  Conjectures.ElementarySelfChiefFactor.RestrictedPower
+  Conjectures.ElementarySelfChiefFactor.SelfSimilar
+  Conjectures.ElementarySelfChiefFactor.SelfSimilarTopology
+  Conjectures.ElementarySelfChiefFactor.Stacking
+  Conjectures.ElementarySelfChiefFactor
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
