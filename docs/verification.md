@@ -2308,7 +2308,9 @@ Run `python3 -I -O -B results/simplex-sphere-cover/verify.py` to check the stati
 
 ## Minimal bases of orders four and five
 
-Run `python3 -I -B results/erdos-nathanson-simultaneous-orders/check.py`. It checks the order-four congruences at moduli 7 through 32 and a finite set of symbolic comparisons involving whole groups, including singletons. See the [proof](../results/erdos-nathanson-simultaneous-orders/construction.md) for arbitrary parameters and the [source and review record](../results/erdos-nathanson-simultaneous-orders/REVIEW.md) for the use of Pilatte’s theorem and the limits of the checks. The proof has no computer-assisted step. It has had self-review only and has no Lean formalization.
+Run `python3 -I -B results/erdos-nathanson-simultaneous-orders/check.py`. It checks the order-four congruences at moduli 7 through 32 and a finite set of symbolic comparisons involving whole groups, including singletons. See the [proof](../results/erdos-nathanson-simultaneous-orders/construction.md) for arbitrary parameters and the [source and review record](../results/erdos-nathanson-simultaneous-orders/REVIEW.md) for the use of Pilatte’s theorem and the limits of the checks. The proof has no computer-assisted step. The written proof has had self-review only.
+
+The Lean module [`ErdosNathansonSimultaneousOrders.lean`](../lean/Conjectures/ErdosNathansonSimultaneousOrders.lean) proves the theorem for every h ≥ 5 with no assumption. The case h = 4 assumes Lemma 5.2 of Pilatte as an explicit hypothesis. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-nathanson-simultaneous-orders/FORMALIZATION.md).
 
 ## Ruzsa’s exponent gap for higher sumsets
 
@@ -4775,7 +4777,9 @@ The [Lyon package](../results/lyon-gamma-median/) proves the monotonicity assert
 python3 results/lyon-gamma-median/verify.py
 ```
 
-The standard-library verifier independently checks 4258 rational median brackets and 4256 cells covering exactly the interval from one tenth to seven. Every sign assertion uses 128-bit-scaled integer intervals with outward rounding, convergent series and explicit signed remainder bounds. The JSON data are proposed brackets, not trusted quantile values. Both independent full replays passed with minimum margin 38316221661991044002598352939471477 divided by 2^128. Typical replay time is one to two minutes. The package has no Lean formalization; the unformalized marker does not erase the essential role of the exact certificate.
+The standard-library verifier independently checks 4258 rational median brackets and 4256 cells covering exactly the interval from one tenth to seven. Every sign assertion uses 128-bit-scaled integer intervals with outward rounding, convergent series and explicit signed remainder bounds. The JSON data are proposed brackets, not trusted quantile values. Both independent full replays passed with minimum margin 38316221661991044002598352939471477 divided by 2^128. Typical replay time is one to two minutes.
+
+The Lean module [`LyonGammaMedian.lean`](../lean/Conjectures/LyonGammaMedian.lean) proves the monotonicity for every positive shape, including the Berg–Pedersen facts that are used. The finite checks are kernel reductions. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/lyon-gamma-median/FORMALIZATION.md).
 
 ## Exact parking-function excedance counterexample
 
@@ -6240,10 +6244,6 @@ The [Lean proof](../lean/Conjectures/ErdosPurdyStrausAreas.lean) constructs a se
 ## Gerbner–Tompkins–Zhou on expansions with bounded matching number
 
 The Lean module [`GtzExpansionMatching.lean`](../lean/Conjectures/GtzExpansionMatching.lean) proves Theorem 1, Conjecture 4.4, the lemmas and the cited extremal results. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/gtz-expansion-matching/FORMALIZATION.md).
-
-## Lyon's conjecture
-
-The Lean module [`LyonGammaMedian.lean`](../lean/Conjectures/LyonGammaMedian.lean) proves the monotonicity for every positive shape, including the Berg–Pedersen facts that are used. The finite checks are kernel reductions. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/lyon-gamma-median/FORMALIZATION.md).
 
 ## The separable derangement limit
 

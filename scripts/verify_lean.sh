@@ -12877,6 +12877,37 @@ modules=(
   Conjectures.GtzExpansionMatching.Stability
   Conjectures.GtzExpansionMatching.Upper
   Conjectures.GtzExpansionMatching
+  Conjectures.ErdosNathansonSimultaneousOrders.Auxiliary
+  Conjectures.ErdosNathansonSimultaneousOrders.Base
+  Conjectures.ErdosNathansonSimultaneousOrders.Basic
+  Conjectures.ErdosNathansonSimultaneousOrders.Blocks
+  Conjectures.ErdosNathansonSimultaneousOrders.Coverage
+  Conjectures.ErdosNathansonSimultaneousOrders.Edges
+  Conjectures.ErdosNathansonSimultaneousOrders.Generic
+  Conjectures.ErdosNathansonSimultaneousOrders.Irreducibles
+  Conjectures.ErdosNathansonSimultaneousOrders.Iteration
+  Conjectures.ErdosNathansonSimultaneousOrders.Limit
+  Conjectures.ErdosNathansonSimultaneousOrders.Manyreps
+  Conjectures.ErdosNathansonSimultaneousOrders.Orders
+  Conjectures.ErdosNathansonSimultaneousOrders.PilatteCount
+  Conjectures.ErdosNathansonSimultaneousOrders.PilatteDigits
+  Conjectures.ErdosNathansonSimultaneousOrders.PilatteRandom
+  Conjectures.ErdosNathansonSimultaneousOrders.PilatteReps
+  Conjectures.ErdosNathansonSimultaneousOrders.PilatteSidon
+  Conjectures.ErdosNathansonSimultaneousOrders.PilatteSparse
+  Conjectures.ErdosNathansonSimultaneousOrders.Prob
+  Conjectures.ErdosNathansonSimultaneousOrders.Reservoir
+  Conjectures.ErdosNathansonSimultaneousOrders.ReservoirLemma
+  Conjectures.ErdosNathansonSimultaneousOrders.Sidonize
+  Conjectures.ErdosNathansonSimultaneousOrders.SparseFour
+  Conjectures.ErdosNathansonSimultaneousOrders.Stage
+  Conjectures.ErdosNathansonSimultaneousOrders.StageAux
+  Conjectures.ErdosNathansonSimultaneousOrders.StageGroups
+  Conjectures.ErdosNathansonSimultaneousOrders.StageProof
+  Conjectures.ErdosNathansonSimultaneousOrders.StageShift
+  Conjectures.ErdosNathansonSimultaneousOrders.Thinning
+  Conjectures.ErdosNathansonSimultaneousOrders.Tools
+  Conjectures.ErdosNathansonSimultaneousOrders
   Conjectures.LyonGammaMedian.BergPedersen
   Conjectures.LyonGammaMedian.Cert0
   Conjectures.LyonGammaMedian.Cert1
