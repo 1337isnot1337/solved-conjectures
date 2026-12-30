@@ -691,6 +691,8 @@ The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/mai
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ordered-star-cliques/PROOF.md) uses maximal lists and Hall’s theorem for equality. A countable random sample describes all near-extremal systems, including the extra possibilities when the numbers of colors and stars agree. With a fixed matching bound the application to triples gives an exact formula at sufficiently large orders. Its additive constant for more colors than stars is a finite inclusion-exclusion formula on the centers. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ordered-star-cliques/REVIEW.md) covers all three sections. No computational check is needed.
 
+The [Lean proof](../lean/Conjectures/OrderedStarCliques.lean) gives the exact bound and the equality case for $`1\le q\le s`$ at every order. The stability theorem assumes $`2\le q\le s`$. For triples, the proof gives the maximum and all systems attaining it for fixed $`q\ge2`$ and matching bound $`s\ge0`$ once the order is large enough. The [formalization notes](../results/ordered-star-cliques/FORMALIZATION.md) give the precise statements checked by `scripts/verify_lean.sh`.
+
 ## Gerbner–Tompkins–Zhou on expansions with bounded matching number
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gtz-expansion-matching/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gtz-expansion-matching/REVIEW.md) gives the reviewed versions, the points checked and the search for earlier work.

@@ -1473,7 +1473,7 @@ For the separate open question on maximum independent sets see the [fixed-ratio 
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Chen–Liu–Qi–Yang’s star-colored clique conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ordered-star-cliques/README.md) | [Conjecture 7.1](https://arxiv.org/pdf/2511.17000v1#page=14) holds at every order. The proof also classifies near equality and determines the exact large-order maximum for the triples of Construction 2 under a fixed matching bound. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ordered-star-cliques/PROOF.md) · [Sources and review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ordered-star-cliques/REVIEW.md) |
+| [Chen–Liu–Qi–Yang’s star-colored clique conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ordered-star-cliques/README.md) | [Conjecture 7.1](https://arxiv.org/pdf/2511.17000v1#page=14) holds at every order. The proof also classifies near equality and determines the exact large-order maximum for the triples of Construction 2 under a fixed matching bound. | ✅ Complete | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ordered-star-cliques/PROOF.md) · [Sources and review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ordered-star-cliques/REVIEW.md) · [Lean scope](results/ordered-star-cliques/FORMALIZATION.md) |
 
 ## Graph expansions with bounded matching number
 
