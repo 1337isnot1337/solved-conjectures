@@ -12838,6 +12838,34 @@ modules=(
   Conjectures.PureOUnimodality.Twelve
   Conjectures.PureOUnimodality.Variables
   Conjectures.PureOUnimodality
+  Conjectures.LatinSquareSymbolCoverage.Completion
+  Conjectures.LatinSquareSymbolCoverage.Core
+  Conjectures.LatinSquareSymbolCoverage.Cover
+  Conjectures.LatinSquareSymbolCoverage.Defs
+  Conjectures.LatinSquareSymbolCoverage.EdgeProb
+  Conjectures.LatinSquareSymbolCoverage.Matching
+  Conjectures.LatinSquareSymbolCoverage.Paths
+  Conjectures.LatinSquareSymbolCoverage.Process
+  Conjectures.LatinSquareSymbolCoverage.RandomLemma
+  Conjectures.LatinSquareSymbolCoverage.Rectangle
+  Conjectures.LatinSquareSymbolCoverage.Simultaneous
+  Conjectures.LatinSquareSymbolCoverage.Squares
+  Conjectures.LatinSquareSymbolCoverage.Steps
+  Conjectures.LatinSquareSymbolCoverage.Switching
+  Conjectures.LatinSquareSymbolCoverage.Tripartite
+  Conjectures.LatinSquareSymbolCoverage.Union
+  Conjectures.LatinSquareSymbolCoverage
+  Conjectures.ErdosPurdyStrausAreas.Affine
+  Conjectures.ErdosPurdyStrausAreas.Classes
+  Conjectures.ErdosPurdyStrausAreas.Defs
+  Conjectures.ErdosPurdyStrausAreas.Examples
+  Conjectures.ErdosPurdyStrausAreas.Lines
+  Conjectures.ErdosPurdyStrausAreas.Local
+  Conjectures.ErdosPurdyStrausAreas.Reduction
+  Conjectures.ErdosPurdyStrausAreas.Rows
+  Conjectures.ErdosPurdyStrausAreas.Sas
+  Conjectures.ErdosPurdyStrausAreas.Six
+  Conjectures.ErdosPurdyStrausAreas
   Conjectures.JohansenHellesethKholosha
 )
 # Build proof modules one at a time so independent certificate reductions do

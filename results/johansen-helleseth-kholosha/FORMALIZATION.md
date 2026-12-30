@@ -1,5 +1,7 @@
 # Lean formalization of the Johansen–Helleseth–Kholosha sums (partial)
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3925) with Claude Sonnet 5.6. OpenAI Codex wrote the proofs for Cinna Davis’s project.
+
 Source: [`JohansenHellesethKholosha.lean`](../../lean/Conjectures/JohansenHellesethKholosha.lean), namespace `JohansenHellesethKholosha`. Written proofs: [Gold sum](PROOF.md), [companion identity](COMPANION.md), [cross-correlation](CORRELATION.md), [factorization](FACTORS.md), [blocks](BLOCKS.md), [flags](FLAGS.md).
 
 **Status: partial.** The reductions are kernel-checked. The core algebro-geometric step of the written proofs is not formalized and enters as two explicit hypotheses, which are statements of this repository's own written theorems, not published results. The conditional theorems are therefore not unconditional proofs of the conjectures.

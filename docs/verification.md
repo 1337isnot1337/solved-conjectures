@@ -2786,6 +2786,8 @@ The [program](https://github.com/1337isnot1337/solved-conjectures/blob/main/resu
 
 ## Submatrices containing every symbol
 
+The [Lean proof](../lean/Conjectures/LatinSquareSymbolCoverage.lean) gives the asymptotic bounds for rectangles with prescribed dimensions or a prescribed number of rows. It also proves $`s(n)\sim\sqrt{n\log n/2}`$ for square submatrices and the upper bound on the cover deficit $`3n-\Gamma(n)`$. The [proof of the lower bound](../results/latin-square-symbol-coverage/FORMALIZATION.md) needs a single Latin square that works for all three choices of target class. It assumes the triangle decomposition theorem of Barber, Kühn, Lo, Osthus and Taylor. The package check `scripts/verify_lean.sh` includes all 17 modules.
+
 The [proofs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/latin-square-symbol-coverage/README.md) give asymptotic results. For the [finite examples](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/latin-square-symbol-coverage/REVIEW.md), run the following at the repository root using Python 3.11 or later with assertions enabled.
 
 ```sh
@@ -4111,6 +4113,8 @@ The Lean module [`KlotzLinearEquation.lean`](../lean/Conjectures/KlotzLinearEqua
 The Lean module [`GeLeEssentialComponents.lean`](../lean/Conjectures/GeLeEssentialComponents.lean) proves the negative answer to Ge and Lê over every finite field and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/ge-le-essential-components/FORMALIZATION.md). Run `python3 -I -O -B results/ge-le-essential-components/check_polynomial.py` for forced zeros in binary and extension fields and for the transformed weight distributions. Run `python3 -I -O -B results/ge-le-essential-components/components.py` for the explicit integer and vector lists, interval covers and finite density gains. See the [proof](../results/ge-le-essential-components/polynomial.md), [constructions](../results/ge-le-essential-components/) and [coverage](../results/ge-le-essential-components/REVIEW.md). The mathematical argument is independent of these tests.
 
 ## Johansen–Helleseth–Kholosha exponential-sum conjectures
+
+The [Lean proof](../lean/Conjectures/JohansenHellesethKholosha.lean) verifies the Gold sum identity for $`n/\gcd(n,k)\in\{1,2,3,4,6\}`$ and the companion identity for $`k=1`$. The general results depend on `GeneratorIndependence` and `CompanionIndependence`, respectively. The [formalization notes](../results/johansen-helleseth-kholosha/FORMALIZATION.md) state these two unproved hypotheses. Run `scripts/verify_lean.sh` to check and replay the module.
 
 Run `python3 -B results/johansen-helleseth-kholosha/check.py`, `python3 -B results/johansen-helleseth-kholosha/check_companion.py` and `python3 -B results/johansen-helleseth-kholosha/check_factors.py` with Python 3.12 or later. The first script checks all spectral and joint trace and norm histograms for eight extensions. The second checks both sums and every projective fibre for all generators in degrees three through twelve and fifteen, with a Walsh transform check of the odd-degree frequencies. The third checks 102 twisted traces and the integer factors through index five. The [audit](../results/johansen-helleseth-kholosha/AUDIT.md) distinguishes these examples from the proofs in arbitrary degree. No Lean verification or independent review.
 
@@ -6229,9 +6233,9 @@ The [Lean check](https://github.com/1337isnot1337/solved-conjectures/actions/run
 
 The [Lean proof](../lean/Conjectures/ErdosRogersStarNumber.lean) gives counterexamples in every dimension from six on. It also proves the lower bound for tilings by translates of a zonotope in every dimension. For an arbitrary convex body, the proof in dimensions one through four assumes the Minkowski–Venkov–McMullen theorem. Dimension five also requires Garber’s theorem. The [formalization notes](../results/erdos-rogers-star-number/FORMALIZATION.md) state both hypotheses and describe the centrally symmetric examples and fine covers of the cube. `scripts/verify_lean.sh` checks and replays the Lean modules.
 
-## Johansen–Helleseth–Kholosha exponential-sum conjectures
+## Erdős–Purdy–Straus triangle area ratio
 
-The Lean module [`JohansenHellesethKholosha.lean`](../lean/Conjectures/JohansenHellesethKholosha.lean) checks the reductions of both identities and some small cases. The main step of each identity is an explicit unproved hypothesis, so neither identity is verified in general. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/johansen-helleseth-kholosha/FORMALIZATION.md).
+The [Lean proof](../lean/Conjectures/ErdosPurdyStrausAreas.lean) constructs a set of $`n`$ points with area ratio $`\lfloor(n-1)/2\rfloor`$ for every $`n\ge3`$. For six points, Lean proves that the minimum is 2 and classifies the sets attaining it. For $`n\ge6`$, it proves the lower bound and classifies equality when at least $`\lfloor(n-1)/2\rfloor+1`$ points lie on one line. The general lower bound and equality classification still depend on [`OddGeneralPosition`](../results/erdos-purdy-straus-areas/FORMALIZATION.md), an unproved statement about sets of odd cardinality. Run `scripts/verify_lean.sh` to check and replay all 11 modules.
 
 ## The separable derangement limit
 
