@@ -12,6 +12,10 @@ New Lean modules prove [the six-point case of the sharp triangle area ratio](res
 
 New Lean modules prove [the asymptotic results for rectangles and square submatrices of Latin squares](results/latin-square-symbol-coverage/FORMALIZATION.md).
 
+## 30 December 2026 — Lean proof on expansions with bounded matching number
+
+New Lean modules prove [Conjecture 4.4 of Gerbner, Tompkins and Zhou](results/gtz-expansion-matching/FORMALIZATION.md) for every uniformity at least 3.
+
 ## 30 December 2026 — Lean proof on pure O-sequences (partial)
 
 New Lean modules prove that [the smallest codimension of a nonunimodal pure O-sequence of socle degree four is 13](results/pure-o-unimodality/FORMALIZATION.md), with the entries of Problem 3 for r at most 2 and r at least 6.

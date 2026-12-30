@@ -12867,6 +12867,16 @@ modules=(
   Conjectures.ErdosPurdyStrausAreas.Six
   Conjectures.ErdosPurdyStrausAreas
   Conjectures.JohansenHellesethKholosha
+  Conjectures.GtzExpansionMatching.Cleaning
+  Conjectures.GtzExpansionMatching.Cliques
+  Conjectures.GtzExpansionMatching.Defs
+  Conjectures.GtzExpansionMatching.Extremal
+  Conjectures.GtzExpansionMatching.Final
+  Conjectures.GtzExpansionMatching.Links
+  Conjectures.GtzExpansionMatching.Lower
+  Conjectures.GtzExpansionMatching.Stability
+  Conjectures.GtzExpansionMatching.Upper
+  Conjectures.GtzExpansionMatching
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

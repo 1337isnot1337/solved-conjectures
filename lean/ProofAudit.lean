@@ -21207,7 +21207,26 @@ run_cmd do
     `JohansenHellesethKholosha.goldSum_eq_goldSum_gcd_of_n_mem,
     `JohansenHellesethKholosha.generatorIndependence_of_finrank_mem,
     `JohansenHellesethKholosha.companionSum_one,
-    `JohansenHellesethKholosha.companionSum_eq_kloosterman]
+    `JohansenHellesethKholosha.companionSum_eq_kloosterman,
+    `GtzExpansionMatching.theorem1,
+    `GtzExpansionMatching.conjecture_4_4,
+    `GtzExpansionMatching.upper_bound,
+    `GtzExpansionMatching.lower_bound,
+    `GtzExpansionMatching.example_complete_multipartite,
+    `GtzExpansionMatching.lemma2,
+    `GtzExpansionMatching.lemma3_shadow,
+    `GtzExpansionMatching.lemma3_support,
+    `GtzExpansionMatching.lemma4,
+    `GtzExpansionMatching.lemma5,
+    `GtzExpansionMatching.lemma6,
+    `GtzExpansionMatching.lemma7,
+    `GtzExpansionMatching.link_upper,
+    `GtzExpansionMatching.erdos_box,
+    `GtzExpansionMatching.kovari_sos_turan,
+    `GtzExpansionMatching.clique_removal,
+    `GtzExpansionMatching.stability,
+    `GtzExpansionMatching.fisher_ryan,
+    `GtzExpansionMatching.maclaurin]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
