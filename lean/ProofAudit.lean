@@ -20897,7 +20897,15 @@ run_cmd do
     `SimpleElementaryGroupsRank.proposition_5_2,
     `SimpleElementaryGroupsRank.proposition_5_3,
     `SimpleElementaryGroupsRank.three_le_xi_lamp,
-    `SimpleElementaryGroupsRank.thompsonQ_le_thompsonC]
+    `SimpleElementaryGroupsRank.thompsonQ_le_thompsonC,
+    `FinelyOpenFinitePaths.exists_random_path,
+    `FinelyOpenFinitePaths.ae_accessible,
+    `FinelyOpenFinitePaths.aemeasurable_hittingPoint_compl,
+    `FinelyOpenFinitePaths.exists_random_path_closedBall,
+    `FinelyOpenFinitePaths.keldysh_eq_zero_of_isPolar,
+    `FinelyOpenFinitePaths.finelyOpen_of_isOpen,
+    `FinelyOpenFinitePaths.exists_path_measure,
+    `FinelyOpenFinitePaths.isGreenFunction_green]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

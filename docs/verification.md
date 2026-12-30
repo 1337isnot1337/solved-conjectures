@@ -6195,6 +6195,10 @@ The [Lean check](https://github.com/1337isnot1337/solved-conjectures/actions/run
 
 The [Lean proof](../lean/Conjectures/ErdosRogersStarNumber.lean) gives counterexamples in every dimension from six on. It also proves the lower bound for tilings by translates of a zonotope in every dimension. For an arbitrary convex body, the proof in dimensions one through four assumes the Minkowski–Venkov–McMullen theorem. Dimension five also requires Garber’s theorem. The [formalization notes](../results/erdos-rogers-star-number/FORMALIZATION.md) state both hypotheses and describe the centrally symmetric examples and fine covers of the cube. `scripts/verify_lean.sh` checks and replays the Lean modules.
 
+## Paths of finite length to the boundary of a finely open set
+
+The Lean module [`FinelyOpenFinitePaths.lean`](../lean/Conjectures/FinelyOpenFinitePaths.lean) proves both statements of the theorem in every dimension from 2 on. Four published theorems of classical potential theory are explicit hypotheses: the fundamental convergence theorem, the theorem on the base of a set, and two theorems on hitting times of Brownian motion. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/finely-open-finite-paths/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

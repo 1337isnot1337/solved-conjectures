@@ -1,5 +1,9 @@
 # History
 
+## 30 December 2026 — Partial Lean proof on paths of finite length in finely open sets
+
+New Lean modules prove that [almost every boundary point of a finely open set, for the Keldysh measure, is the end of a path of finite length](results/finely-open-finite-paths/FORMALIZATION.md). Four published theorems of classical potential theory are explicit hypotheses.
+
 ## 30 December 2026 — Lean proof on topologically simple elementary groups
 
 New Lean modules prove that [every elementary group is a quotient of a closed subgroup of a topologically simple elementary group](results/simple-elementary-groups-rank/FORMALIZATION.md). The example of rank at least $`\omega+1`$ answers the rank question in Problem 9.3 of Caprace and Monod. Their request for a characterisation remains open.

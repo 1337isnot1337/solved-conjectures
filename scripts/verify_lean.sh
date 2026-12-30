@@ -12561,6 +12561,28 @@ modules=(
   Conjectures.SimpleElementaryGroupsRank.Wreath
   Conjectures.SimpleElementaryGroupsRank.WreathTopology
   Conjectures.SimpleElementaryGroupsRank
+  Conjectures.FinelyOpenFinitePaths.Approx
+  Conjectures.FinelyOpenFinitePaths.Calc
+  Conjectures.FinelyOpenFinitePaths.Cluster
+  Conjectures.FinelyOpenFinitePaths.Core
+  Conjectures.FinelyOpenFinitePaths.Debut
+  Conjectures.FinelyOpenFinitePaths.Defs
+  Conjectures.FinelyOpenFinitePaths.Energy
+  Conjectures.FinelyOpenFinitePaths.Exit
+  Conjectures.FinelyOpenFinitePaths.Flow
+  Conjectures.FinelyOpenFinitePaths.Green
+  Conjectures.FinelyOpenFinitePaths.Kernel
+  Conjectures.FinelyOpenFinitePaths.Link
+  Conjectures.FinelyOpenFinitePaths.Mollify
+  Conjectures.FinelyOpenFinitePaths.Paths
+  Conjectures.FinelyOpenFinitePaths.Polar
+  Conjectures.FinelyOpenFinitePaths.Potential
+  Conjectures.FinelyOpenFinitePaths.Source
+  Conjectures.FinelyOpenFinitePaths.Superharmonic
+  Conjectures.FinelyOpenFinitePaths.Sweep
+  Conjectures.FinelyOpenFinitePaths.Tail
+  Conjectures.FinelyOpenFinitePaths.Transport
+  Conjectures.FinelyOpenFinitePaths
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
