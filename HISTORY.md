@@ -1,5 +1,9 @@
 # History
 
+## 30 December 2026 — Lean proof on the rigidity of complements
+
+New Lean modules prove that [the complement of a graph with $`n`$ vertices and maximum degree $`o(n)`$ is generically rigid in dimension $`(1-o(1))n`$](results/bounded-degree-complement-rigidity/FORMALIZATION.md). This is Conjecture 1.7 of Haslegrave, Michaeli and Nixon.
+
 ## 30 December 2026 — Partial Lean proof on paths of finite length in finely open sets
 
 For a given Brownian motion, the [Lean proof](results/finely-open-finite-paths/FORMALIZATION.md) shows that almost every exit point for the Keldysh measure is accessible by a path of finite length. It assumes four results from classical potential theory.

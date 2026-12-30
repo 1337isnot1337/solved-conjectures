@@ -28,7 +28,7 @@ All readings are of the published file with the SHA-256 `8bdaa72c38bc3ce9b37f942
 - the bound $`D\rho(1-\frac\rho{2n})`$, with the choice of leading parts, the scaling and the trace estimate (Proposition 10),
 - the three cases of Theorem 1 in both parities, and Corollaries 2 to 5 with their boundary cases.
 
-These are internal readings. There is no external referee report and no Lean proof.
+These are internal readings. There is no external referee report. The results were [verified in Lean](FORMALIZATION.md) afterwards.
 
 ## Finite check
 

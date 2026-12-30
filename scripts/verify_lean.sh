@@ -12633,6 +12633,16 @@ modules=(
   Conjectures.FinelyOpenFinitePaths.Tail
   Conjectures.FinelyOpenFinitePaths.Transport
   Conjectures.FinelyOpenFinitePaths
+  Conjectures.BoundedDegreeComplementRigidity.Balance
+  Conjectures.BoundedDegreeComplementRigidity.Bound
+  Conjectures.BoundedDegreeComplementRigidity.Chain
+  Conjectures.BoundedDegreeComplementRigidity.Dimension
+  Conjectures.BoundedDegreeComplementRigidity.Sharp
+  Conjectures.BoundedDegreeComplementRigidity.Stress
+  Conjectures.BoundedDegreeComplementRigidity.Tangent
+  Conjectures.BoundedDegreeComplementRigidity.Trace
+  Conjectures.BoundedDegreeComplementRigidity.Varieties
+  Conjectures.BoundedDegreeComplementRigidity
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

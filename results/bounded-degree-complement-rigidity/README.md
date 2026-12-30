@@ -28,7 +28,11 @@ For a fixed $`W`$ of rank $`\rho`$ the codimension of the set of such $`B`$ is e
 
 ## Verification
 
-The [proof](PROOF.md) is written and has passed [independent internal reviews](REVIEW.md). It is not Lean verified. A [finite check](check_rigidity.py) compares the two dimension counts for all parameters with $`k\le24`$, proves independence for 300 sample graphs, and tests the main inequality on 400 matrices. It does not prove the theorem. From the repository root, with Python 3.10 or later, run
+The [proof](PROOF.md) is written and has passed [independent internal reviews](REVIEW.md). 
+
+**Lean status:** full. The [Lean formalization](FORMALIZATION.md) proves the theorem, its corollaries and all lemmas without assumed results.
+
+A [finite check](check_rigidity.py) compares the two dimension counts for all parameters with $`k\le24`$, proves independence for 300 sample graphs, and tests the main inequality on 400 matrices. It does not prove the theorem. From the repository root, with Python 3.10 or later, run
 
 ```sh
 python3 -I -B results/bounded-degree-complement-rigidity/check_rigidity.py
