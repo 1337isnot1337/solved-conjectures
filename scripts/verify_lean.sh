@@ -12686,6 +12686,16 @@ modules=(
   Conjectures.NonElementaryGroupWithoutUrs.Shift
   Conjectures.NonElementaryGroupWithoutUrs.Start
   Conjectures.NonElementaryGroupWithoutUrs
+  Conjectures.BoundedDegreeComplementRigidity.Balance
+  Conjectures.BoundedDegreeComplementRigidity.Bound
+  Conjectures.BoundedDegreeComplementRigidity.Chain
+  Conjectures.BoundedDegreeComplementRigidity.Dimension
+  Conjectures.BoundedDegreeComplementRigidity.Sharp
+  Conjectures.BoundedDegreeComplementRigidity.Stress
+  Conjectures.BoundedDegreeComplementRigidity.Tangent
+  Conjectures.BoundedDegreeComplementRigidity.Trace
+  Conjectures.BoundedDegreeComplementRigidity.Varieties
+  Conjectures.BoundedDegreeComplementRigidity
   Conjectures.MultiWordRepresentability.Basic
   Conjectures.MultiWordRepresentability.Cover
   Conjectures.MultiWordRepresentability.Expansion

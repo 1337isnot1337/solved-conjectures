@@ -12,6 +12,10 @@ New Lean modules prove that [a group whose only uniformly recurrent subgroups ar
 
 New Lean modules prove that [a compactly generated non-elementary group need not have a section in the class of non-discrete, compactly generated, topologically simple groups](results/non-elementary-group-without-simple-sections/FORMALIZATION.md). This gives negative answers to Problem 9.2 of Caprace and Monod and Problem 19.70 of the Kourovka Notebook.
 
+## 30 December 2026 — Lean proof on the rigidity of complements
+
+The [Lean proof of Conjecture 1.7](results/bounded-degree-complement-rigidity/FORMALIZATION.md) of Haslegrave, Michaeli and Nixon gives a uniform bound. If a graph on $`n`$ vertices has maximum degree $`o(n)`$, its complement is generically rigid in dimension $`(1-o(1))n`$.
+
 ## 30 December 2026 — Partial Lean proof on paths of finite length in finely open sets
 
 For a given Brownian motion, the [Lean proof](results/finely-open-finite-paths/FORMALIZATION.md) shows that almost every exit point for the Keldysh measure is accessible by a path of finite length. It assumes four results from classical potential theory.
