@@ -28,9 +28,9 @@ For a fixed $`W`$ of rank $`\rho`$ the codimension of the set of such $`B`$ is e
 
 ## Verification
 
-The [proof](PROOF.md) is written and has passed [independent internal reviews](REVIEW.md). 
+The [proof](PROOF.md) is written and has passed [independent internal reviews](REVIEW.md).
 
-**Lean status:** full. The [Lean formalization](FORMALIZATION.md) proves the theorem, its corollaries and all lemmas without assumed results.
+**Lean status:** full. The [Lean formalization](FORMALIZATION.md) proves Theorem 1, its corollaries and all the lemmas using infinitesimal rigidity at algebraically independent coordinates. The equivalence with rigidity for generic frameworks is outside the formalization.
 
 A [finite check](check_rigidity.py) compares the two dimension counts for all parameters with $`k\le24`$, proves independence for 300 sample graphs, and tests the main inequality on 400 matrices. It does not prove the theorem. From the repository root, with Python 3.10 or later, run
 

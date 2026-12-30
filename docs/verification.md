@@ -629,6 +629,8 @@ python3 -I -B results/bounded-degree-complement-rigidity/check_rigidity.py
 
 It compares the dimension counts for all parameters with $`k\le24`$ and proves independence for 300 sample graphs. It does not prove the theorem.
 
+The [Lean proof](../lean/Conjectures/BoundedDegreeComplementRigidity.lean) proves Theorem 1 and its corollaries. For Conjecture 1.7, a single error bound works for every graph with the prescribed degree bound. The [formalization notes](../results/bounded-degree-complement-rigidity/FORMALIZATION.md) give the cases covered for minimum degree and regular graphs and explain the definition of generic rigidity. The package check `scripts/verify_lean.sh` includes these modules.
+
 ## Kim–Lew on Leray numbers of complexes with tolerance one
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tolerance-one-leray/PROOF.md) and the [proof for collapsibility](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tolerance-one-leray/COLLAPSE.md) are written. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tolerance-one-leray/REVIEW.md) records who read them. The following checks use only the Python standard library.
@@ -6208,10 +6210,6 @@ The [Lean check](https://github.com/1337isnot1337/solved-conjectures/actions/run
 ## Erdős–Rogers on the star number of coverings
 
 The [Lean proof](../lean/Conjectures/ErdosRogersStarNumber.lean) gives counterexamples in every dimension from six on. It also proves the lower bound for tilings by translates of a zonotope in every dimension. For an arbitrary convex body, the proof in dimensions one through four assumes the Minkowski–Venkov–McMullen theorem. Dimension five also requires Garber’s theorem. The [formalization notes](../results/erdos-rogers-star-number/FORMALIZATION.md) state both hypotheses and describe the centrally symmetric examples and fine covers of the cube. `scripts/verify_lean.sh` checks and replays the Lean modules.
-
-## Haslegrave–Michaeli–Nixon on the rigidity of complements
-
-The Lean module [`BoundedDegreeComplementRigidity.lean`](../lean/Conjectures/BoundedDegreeComplementRigidity.lean) proves Theorem 1, all corollaries and all lemmas of the note, so Conjecture 1.7 and the stated cases of the two related conjectures. No published theorem is assumed. Generic rigidity is defined as infinitesimal rigidity of frameworks with algebraically independent coordinates. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/bounded-degree-complement-rigidity/FORMALIZATION.md).
 
 ## The separable derangement limit
 

@@ -10,7 +10,7 @@ New Lean modules prove that [a compactly generated non-elementary group need not
 
 ## 30 December 2026 — Lean proof on the rigidity of complements
 
-New Lean modules prove that [the complement of a graph with $`n`$ vertices and maximum degree $`o(n)`$ is generically rigid in dimension $`(1-o(1))n`$](results/bounded-degree-complement-rigidity/FORMALIZATION.md). This is Conjecture 1.7 of Haslegrave, Michaeli and Nixon.
+The [Lean proof of Conjecture 1.7](results/bounded-degree-complement-rigidity/FORMALIZATION.md) of Haslegrave, Michaeli and Nixon gives a uniform bound. If a graph on $`n`$ vertices has maximum degree $`o(n)`$, its complement is generically rigid in dimension $`(1-o(1))n`$.
 
 ## 30 December 2026 — Partial Lean proof on paths of finite length in finely open sets
 
