@@ -535,6 +535,8 @@ The Lean module [`PlanarFanBlowups.lean`](../lean/Conjectures/PlanarFanBlowups.l
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/deep-intersecting-shadows/PROOF.md) reduces the odd-order maximum to a comparison of two levels. It uses a boundary estimate and strict shadow expansion to prove eventual equality, then a matching argument to compare successive finite levels. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/deep-intersecting-shadows/REVIEW.md) identifies the checked versions, prior counterexamples, and the remaining finite problem of Li and Wu. No computation is required.
 
+For fixed $`t,k\ge1`$, the [Lean proof](../lean/Conjectures/DeepIntersectingShadows.lean) gives the exact maximum and an attaining family for all sufficiently large $`n`$ with $`n+t`$ odd. The [formalization notes](../results/deep-intersecting-shadows/FORMALIZATION.md) list the finite ranges and explain which families are classified in the shadow problem. The command `scripts/verify_lean.sh` also checks the reduction of Li and Wu.
+
 ## Balachandran and coauthors on intersecting families with distinct set sizes
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/distinct-size-fractional-families/PROOF.md) is written. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/distinct-size-fractional-families/REVIEW.md) records who read it. The following check uses only the Python standard library.
@@ -6194,10 +6196,6 @@ The [Lean check](https://github.com/1337isnot1337/solved-conjectures/actions/run
 ## Erdős–Rogers on the star number of coverings
 
 The [Lean proof](../lean/Conjectures/ErdosRogersStarNumber.lean) gives counterexamples in every dimension from six on. It also proves the lower bound for tilings by translates of a zonotope in every dimension. For an arbitrary convex body, the proof in dimensions one through four assumes the Minkowski–Venkov–McMullen theorem. Dimension five also requires Garber’s theorem. The [formalization notes](../results/erdos-rogers-star-number/FORMALIZATION.md) state both hypotheses and describe the centrally symmetric examples and fine covers of the cube. `scripts/verify_lean.sh` checks and replays the Lean modules.
-
-## Balogh–Linz–Patkós on intersecting families with bounded chains
-
-The Lean module [`DeepIntersectingShadows.lean`](../lean/Conjectures/DeepIntersectingShadows.lean) proves every numbered theorem of the note: the exact large-order maximum for every fixed intersection and chain parameter when $`n+t`$ is odd, the classification of the shadow optimizers, and the finite ranges. The reduction of Li and Wu is proved and no published theorem is assumed. The large-order thresholds are not explicit, as in the note. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/deep-intersecting-shadows/FORMALIZATION.md).
 
 ## The separable derangement limit
 

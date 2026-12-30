@@ -1,5 +1,7 @@
 # Lean formalization of the deep intersecting shadow theorems
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3902) with Claude Opus 5.6. OpenAI Codex and Cinna Davis wrote the proof.
+
 The Lean development proves every numbered theorem of the [written proof](PROOF.md), the transfer lemma of Section 9 and the statements of Section 11. No published theorem is taken as a hypothesis. In particular the reduction of Li and Wu and the theorem of Lehman and Ron on disjoint chains are proved here. Mathlib supplies the Kruskal–Katona theorem, the Lubell–Yamamoto–Meshalkin inequalities and Hall's theorem.
 
 [Main Lean file](../../lean/Conjectures/DeepIntersectingShadows.lean) · [Reduction and large orders](../../lean/Conjectures/DeepIntersectingShadows/LiWu.lean) · [Theorems 1 and 2](../../lean/Conjectures/DeepIntersectingShadows/FullStar.lean) · [Theorem 3](../../lean/Conjectures/DeepIntersectingShadows/Large.lean) · [Theorem 4](../../lean/Conjectures/DeepIntersectingShadows/TwoStep.lean)
@@ -43,7 +45,7 @@ and an intersecting family of $`(r+1)`$-sets attains it exactly when it is a ful
 ```math
 \sum_{j=1}^{k}\binom{n}{r+t+j}+c_I,
 ```
-and `family n r t k I B` attains it for every set $`B`$ of $`t+2I`$ points. This includes the cases $`t=1`$ and $`k=1`$, which are proved without citing the theorems of Milner and Frankl. `index_zero_iff` says that the candidate with index zero is optimal for all large orders exactly when $`(t-1)(k-1)\le1`$. When $`(t-1)(k-1)\ge2`$, `index_zero_lt` shows that it is beaten for every $`r\ge I+k`$. `isGreatest_distinct` shows that the maximum does not change if only distinct members are compared. `two_two` gives its optimality for $`t=k=2`$ and every odd $`n\ge13`$.
+and `family n r t k I B` attains it for every set $`B`$ of $`t+2I`$ points. This includes the cases $`t=1`$ and $`k=1`$, which are proved without citing the theorems of Milner and Frankl. `index_zero_iff` says that the candidate with index zero is optimal for all large orders exactly when $`(t-1)(k-1)\le1`$. When $`(t-1)(k-1)\ge2`$, `index_zero_lt` shows that it is beaten for every $`r\ge I+k`$. For $`t\le n`$ and $`k\ge1`$, `isGreatest_distinct` shows that the maximum does not change if only distinct members are compared. The theorem `two_two` proves that the index-zero candidate is optimal for $`t=k=2`$ and every odd $`n\ge13`$.
 
 ## Scope
 
