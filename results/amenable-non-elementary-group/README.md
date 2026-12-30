@@ -10,7 +10,9 @@ The proof shows that such a group exists. It does not describe one.
 
 ## What stays open
 
-The notes under both problems point out that a compactly generated, topologically simple, non-discrete amenable group would give the same answer. It is still unknown whether there is one. The theorem links this to [Problem 9.2](https://arxiv.org/pdf/1801.05187#page=8) of the list, which asks whether every non-elementary group involves a compactly generated, topologically simple, non-discrete group. Either the answer to that question is no, or some of these simple groups are amenable.
+Let $`\mathcal S`$ be the class of compactly generated, topologically simple, non-discrete, totally disconnected locally compact groups. The notes under both problems point out that an amenable member of $`\mathcal S`$ would give the same answer. Whether such a group exists remains open.
+
+[Problem 9.2](https://arxiv.org/pdf/1801.05187#page=8) asks whether every non-elementary totally disconnected locally compact second countable group has a closed subgroup with a Hausdorff quotient in $`\mathcal S`$. Corollary 3 shows that if the answer is yes, then for each prime $`p`$ there is an amenable member of $`\mathcal S`$ with a compact open pro-$`p`$ subgroup.
 
 ## Idea of the proof
 
@@ -22,4 +24,4 @@ Second, the ranks would be bounded if all amenable groups were elementary. The g
 
 ## Verification
 
-This is a written proof, with no Lean formalization or external refereeing. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/amenable-non-elementary-group/AUDIT.md) records the independent internal readings and the search for earlier work.
+**Lean status:** full. The [Lean formalization](FORMALIZATION.md) proves the ten numbered results from Theorem 1 through Lemma 10 without taking any published theorem as a hypothesis. The proof has no external refereeing. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/amenable-non-elementary-group/AUDIT.md) records the independent internal readings and the search for earlier work.

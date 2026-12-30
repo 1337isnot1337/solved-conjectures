@@ -901,6 +901,8 @@ The Lean module [`JustInfiniteCommensuratorTypes.lean`](../lean/Conjectures/Just
 
 Read the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/amenable-non-elementary-group/PROOF.md). It uses no computation, so there is no program to run. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/amenable-non-elementary-group/AUDIT.md) lists the results it takes from the literature and the independent readings.
 
+The Lean module [`AmenableNonElementaryGroup.lean`](../lean/Conjectures/AmenableNonElementaryGroup.lean) proves that for every prime $`p`$ there is a compactly generated amenable totally disconnected locally compact second countable group that is not elementary and has a compact open pro-$`p`$ subgroup. Together with Proposition 2, this answers both Problem 9.6 of Caprace and Monod and Problem 19.107 of the Kourovka Notebook in the negative. Lean also verifies Corollary 3 and the ingredients from decomposition rank theory, descriptive set theory and representation theory. The [formalization notes](../results/amenable-non-elementary-group/FORMALIZATION.md) match the ten numbered results to the Lean declarations checked by `scripts/verify_lean.sh`.
+
 ## Reid on well-founded locally compact groups
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/group-not-sim-well-founded/PROOF.md) relies on the construction of the group without simple sections. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/group-not-sim-well-founded/AUDIT.md) lists the results it uses, the independent readings and the search for earlier answers.
