@@ -2912,3 +2912,4 @@ import Conjectures.HomogeneousCompactTwoInvariantMeasures
 import Conjectures.LeastPlanarUniversal
 import Conjectures.HausdorffMeasuresPlaneLine
 import Conjectures.ErdosRogersStarNumber
+import Conjectures.PointFiniteHilbertBalls

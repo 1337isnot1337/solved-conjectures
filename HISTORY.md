@@ -1,5 +1,9 @@
 # History
 
+## 30 December 2026 — Lean proof on point-finite ball coverings of Hilbert spaces
+
+New Lean modules prove that [no infinite-dimensional Hilbert space has a point-finite covering by closed balls of positive radius](results/point-finite-hilbert-balls/FORMALIZATION.md), which answers Problem 6.3 of De Bernardi, Russo and Somaglia.
+
 ## 30 December 2026 — Partial Lean proof on the Erdős–Rogers star number
 
 New Lean modules prove that [the conjectured lower bound for the star number of coverings fails in every dimension from six on](results/erdos-rogers-star-number/FORMALIZATION.md), and that it holds for tilings by translates of a zonotope, without assumptions. For translates of a general convex body in dimensions one through five they assume two published theorems.
