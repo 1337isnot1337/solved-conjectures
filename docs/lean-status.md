@@ -655,6 +655,7 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 | Chen–Liu–Qi–Yang’s star-colored clique conjecture | Complete | [Scope](../results/ordered-star-cliques/FORMALIZATION.md) |
 | Frederickson–Yepremyan’s odd-length affine equation question | Complete | [Scope](../results/frederickson-yepremyan-odd-affine/FORMALIZATION.md) |
 | Caprace and Monod on topologically simple elementary groups | Complete | [Scope](../results/simple-elementary-groups-rank/FORMALIZATION.md) |
+| Reid and Wesolek on sequences of chief factors | Complete | [Scope](../results/elementary-self-chief-factor/FORMALIZATION.md) |
 
 The full verification receipts are collected in [Lean verification checkpoints, part 1](lean-checkpoints-1.md), [Lean verification checkpoints, part 2](lean-checkpoints-2.md).
 

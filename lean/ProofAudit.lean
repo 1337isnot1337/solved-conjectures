@@ -20897,7 +20897,23 @@ run_cmd do
     `SimpleElementaryGroupsRank.proposition_5_2,
     `SimpleElementaryGroupsRank.proposition_5_3,
     `SimpleElementaryGroupsRank.three_le_xi_lamp,
-    `SimpleElementaryGroupsRank.thompsonQ_le_thompsonC]
+    `SimpleElementaryGroupsRank.thompsonQ_le_thompsonC,
+    `ElementarySelfChiefFactor.exists_self_chief_factor,
+    `ElementarySelfChiefFactor.question_8_25,
+    `ElementarySelfChiefFactor.exists_of_admissible,
+    `ElementarySelfChiefFactor.exists_of_admissible_any_rank,
+    `ElementarySelfChiefFactor.exists_self_chief_factor_rank,
+    `ElementarySelfChiefFactor.exists_self_chief_factor_omega_pow,
+    `ElementarySelfChiefFactor.remark_2,
+    `ElementarySelfChiefFactor.lemma_2,
+    `ElementarySelfChiefFactor.lemma_4,
+    `ElementarySelfChiefFactor.NA_H0,
+    `ElementarySelfChiefFactor.NA_W0,
+    `ElementarySelfChiefFactor.center_eq_bot,
+    `ElementarySelfChiefFactor.xi_le_xi_wreath,
+    `ElementarySelfChiefFactor.stackingType,
+    `ElementarySelfChiefFactor.rankLE_three_of_associated,
+    `ElementarySelfChiefFactor.not_isComponent]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
