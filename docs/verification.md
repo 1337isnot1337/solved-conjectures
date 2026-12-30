@@ -6203,6 +6203,10 @@ The [Lean check](https://github.com/1337isnot1337/solved-conjectures/actions/run
 
 The [Lean proof](../lean/Conjectures/ErdosRogersStarNumber.lean) gives counterexamples in every dimension from six on. It also proves the lower bound for tilings by translates of a zonotope in every dimension. For an arbitrary convex body, the proof in dimensions one through four assumes the Minkowski–Venkov–McMullen theorem. Dimension five also requires Garber’s theorem. The [formalization notes](../results/erdos-rogers-star-number/FORMALIZATION.md) state both hypotheses and describe the centrally symmetric examples and fine covers of the cube. `scripts/verify_lean.sh` checks and replays the Lean modules.
 
+## Caprace and Monod on uniformly recurrent subgroups
+
+The Lean module [`NonElementaryGroupWithoutUrs.lean`](../lean/Conjectures/NonElementaryGroupWithoutUrs.lean) proves for every prime $`p\ge5`$ that some topologically simple, totally disconnected locally compact second countable group is not elementary and has only the trivial uniformly recurrent subgroups. This answers the question in the second sentence of Problem 9.5. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/non-elementary-group-without-urs/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

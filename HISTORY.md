@@ -1,5 +1,9 @@
 # History
 
+## 30 December 2026 — Lean proof on uniformly recurrent subgroups
+
+New Lean modules prove that [a group whose only uniformly recurrent subgroups are the trivial ones need not be elementary](results/non-elementary-group-without-urs/FORMALIZATION.md). This answers the question in the second sentence of Problem 9.5 of Caprace and Monod.
+
 ## 30 December 2026 — Partial Lean proof on paths of finite length in finely open sets
 
 For a given Brownian motion, the [Lean proof](results/finely-open-finite-paths/FORMALIZATION.md) shows that almost every exit point for the Keldysh measure is accessible by a path of finite length. It assumes four results from classical potential theory.

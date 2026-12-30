@@ -20956,7 +20956,22 @@ run_cmd do
     `FinelyOpenFinitePaths.keldysh_eq_zero_of_isPolar,
     `FinelyOpenFinitePaths.finelyOpen_of_isOpen,
     `FinelyOpenFinitePaths.exists_path_measure,
-    `FinelyOpenFinitePaths.isGreenFunction_green]
+    `FinelyOpenFinitePaths.isGreenFunction_green,
+    `NonElementaryGroupWithoutUrs.main_theorem,
+    `NonElementaryGroupWithoutUrs.problem_9_5,
+    `NonElementaryGroupWithoutUrs.remark_4,
+    `NonElementaryGroupWithoutUrs.remark_3,
+    `NonElementaryGroupWithoutUrs.lemma_1,
+    `NonElementaryGroupWithoutUrs.lemma_2,
+    `NonElementaryGroupWithoutUrs.statement_6,
+    `NonElementaryGroupWithoutUrs.layer_next,
+    `NonElementaryGroupWithoutUrs.proposition_3,
+    `NonElementaryGroupWithoutUrs.serre,
+    `NonElementaryGroupWithoutUrs.PadicGroup.not_elementary,
+    `NonElementaryGroupWithoutUrs.PadicGroup.isPerfect_SL,
+    `NonElementaryGroupWithoutUrs.PadicGroup.noFin_SL,
+    `NonElementaryGroupWithoutUrs.PropF.smul_eq,
+    `NonElementaryGroupWithoutUrs.metrizableSpace_sub]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
