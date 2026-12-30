@@ -1,5 +1,7 @@
 # Lean formalization
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3909) with Claude Opus 5.6. Claude found and wrote the proof for Cinna Davis’s project.
+
 The module [`NonElementaryGroupWithoutSimpleSections`](../../lean/Conjectures/NonElementaryGroupWithoutSimpleSections.lean) proves Theorem 1 of the [written proof](PROOF.md) and the numbered statements that lead to it. It has no hypotheses for published theorems and uses only the axioms `propext`, `Classical.choice` and `Quot.sound`. All names below are in the namespace `NonElementaryGroupWithoutSimpleSections` unless the table names another module.
 
 ## Main theorems
