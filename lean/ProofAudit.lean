@@ -21028,7 +21028,26 @@ run_cmd do
     `BoundedDegreeComplementRigidity.dimVar_Xset_le_mul,
     `BoundedDegreeComplementRigidity.dimVar_Xset_le,
     `BoundedDegreeComplementRigidity.dimVar_blockSet,
-    `BoundedDegreeComplementRigidity.exists_balance]
+    `BoundedDegreeComplementRigidity.exists_balance,
+    `SeparablePackingConstant.theorem_1,
+    `SeparablePackingConstant.theorem_1_c0,
+    `SeparablePackingConstant.theorem_2,
+    `SeparablePackingConstant.theorem_2_modulus,
+    `SeparablePackingConstant.theorem_3_separable,
+    `SeparablePackingConstant.theorem_3_c0,
+    `SeparablePackingConstant.theorem_3_superReflexive,
+    `SeparablePackingConstant.theorem_3_modulus,
+    `SeparablePackingConstant.proposition_4_1,
+    `SeparablePackingConstant.proposition_4_2,
+    `SeparablePackingConstant.proposition_5_1,
+    `SeparablePackingConstant.proposition_6_1,
+    `SeparablePackingConstant.gamma_mem_Icc,
+    `SeparablePackingConstant.le_gamma_lp,
+    `SeparablePackingConstant.exists_separable_lt_gamma,
+    `SeparablePackingConstant.nash_williams,
+    `SeparablePackingConstant.containsC0_of_bounded_sums,
+    `SeparablePackingConstant.IsC0Seq.james,
+    `SeparablePackingConstant.lattice_lemma_3]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

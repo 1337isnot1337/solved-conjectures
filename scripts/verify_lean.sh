@@ -12696,6 +12696,23 @@ modules=(
   Conjectures.BoundedDegreeComplementRigidity.Trace
   Conjectures.BoundedDegreeComplementRigidity.Varieties
   Conjectures.BoundedDegreeComplementRigidity
+  Conjectures.SeparablePackingConstant.C0
+  Conjectures.SeparablePackingConstant.C0Lattice
+  Conjectures.SeparablePackingConstant.C0Step
+  Conjectures.SeparablePackingConstant.ContinuousFunctions
+  Conjectures.SeparablePackingConstant.Cubes
+  Conjectures.SeparablePackingConstant.Engine
+  Conjectures.SeparablePackingConstant.Fronts
+  Conjectures.SeparablePackingConstant.James
+  Conjectures.SeparablePackingConstant.PropertyS
+  Conjectures.SeparablePackingConstant.Reductions
+  Conjectures.SeparablePackingConstant.Reflexive
+  Conjectures.SeparablePackingConstant.Small
+  Conjectures.SeparablePackingConstant.Step
+  Conjectures.SeparablePackingConstant.SuperReflexive
+  Conjectures.SeparablePackingConstant.Trees
+  Conjectures.SeparablePackingConstant.UniformlyConvex
+  Conjectures.SeparablePackingConstant
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

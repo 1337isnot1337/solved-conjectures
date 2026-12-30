@@ -2,7 +2,7 @@
 
 Claude and [Cinna Davis](https://itsdavis.com/) · 27 December 2026
 
-Claude wrote both proofs. The readers below are OpenAI Codex sessions that did not develop them. These are internal readings by AI systems. The proofs have not been refereed or formalized.
+Claude wrote both proofs. The readers below are OpenAI Codex sessions that did not develop them. These are internal readings by AI systems. The proofs have not been refereed. They were [formalized in Lean](FORMALIZATION.md) after these readings.
 
 | Reader | File and SHA-256 | Outcome |
 | --- | --- | --- |

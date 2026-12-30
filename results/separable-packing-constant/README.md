@@ -30,4 +30,4 @@ The set $`D`$ is built greedily. When a point $`x`$ is farther than $`2-\varepsi
 
 The result does not cover nonseparable spaces that are not super-reflexive. Whether $`\gamma(X)=2`$ can occur for a space of density between $`\omega_1`$ and $`\omega_n`$ is not addressed. This argument leaves out the nonmetrisable case of Problem 7.3. The [separate work on sums with ℓ₁](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/l1-sums-packing-constant/README.md) answers Problems 7.1 and 7.2.
 
-**Lean status.** Not formalized. The proof uses no computation. It relies on published theorems of Enflo, Nash-Williams, Bessaga–Pełczyński and James. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3261).
+**Lean status:** full. The [Lean formalization](FORMALIZATION.md) proves all numbered statements without assumed results. Of the formula for $`\gamma(\ell_p)`$ it proves only the lower bound. The written proof uses no computation. It relies on published theorems of Enflo, Nash-Williams, Bessaga–Pełczyński and James. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3261).
