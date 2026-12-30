@@ -1,5 +1,9 @@
 # History
 
+## 30 December 2026 — Lean proof on odd-length affine equations
+
+New Lean modules prove the [complete answer to Question 8.2 of Frederickson and Yepremyan](results/frederickson-yepremyan-odd-affine/FORMALIZATION.md): for a finite field with at least three elements the answer is yes exactly when its order is odd.
+
 ## 30 December 2026 — Lean proof on amenable groups that are not elementary
 
 New Lean modules prove that [for every prime $`p`$ there is a compactly generated amenable totally disconnected locally compact second countable group that is not elementary and has a compact open pro-$`p`$ subgroup](results/amenable-non-elementary-group/FORMALIZATION.md). This answers Problem 9.6 of Caprace and Monod and Problem 19.107 of the Kourovka Notebook.

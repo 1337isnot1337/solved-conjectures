@@ -653,6 +653,7 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 | De Bernardi–Russo–Somaglia on point-finite ball coverings of Hilbert spaces | Complete | [Scope](../results/point-finite-hilbert-balls/FORMALIZATION.md) |
 | Wesolek on amenable groups that are not elementary | Complete | [Scope](../results/amenable-non-elementary-group/FORMALIZATION.md) |
 | Chen–Liu–Qi–Yang’s star-colored clique conjecture | Complete | [Scope](../results/ordered-star-cliques/FORMALIZATION.md) |
+| Frederickson–Yepremyan’s odd-length affine equation question | Complete | [Scope](../results/frederickson-yepremyan-odd-affine/FORMALIZATION.md) |
 
 The full verification receipts are collected in [Lean verification checkpoints, part 1](lean-checkpoints-1.md), [Lean verification checkpoints, part 2](lean-checkpoints-2.md).
 
