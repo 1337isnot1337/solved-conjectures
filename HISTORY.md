@@ -1,5 +1,9 @@
 # History
 
+## 30 December 2026 — Lean reductions for the Johansen–Helleseth–Kholosha sums (partial)
+
+A new Lean module checks [the reductions of both identities and some small cases](results/johansen-helleseth-kholosha/FORMALIZATION.md). The main steps are not formalized.
+
 ## 30 December 2026 — Lean proof on pure O-sequences (partial)
 
 New Lean modules prove that [the smallest codimension of a nonunimodal pure O-sequence of socle degree four is 13](results/pure-o-unimodality/FORMALIZATION.md), with the entries of Problem 3 for r at most 2 and r at least 6.

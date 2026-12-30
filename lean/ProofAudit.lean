@@ -21177,7 +21177,13 @@ run_cmd do
     `PureOUnimodality.not_forces_three,
     `PureOUnimodality.not_forces_four,
     `PureOUnimodality.not_forces_five,
-    `PureOUnimodality.not_forces_six]
+    `PureOUnimodality.not_forces_six,
+    `JohansenHellesethKholosha.goldSum_eq_goldSum_gcd_of_generatorIndependence,
+    `JohansenHellesethKholosha.goldSum_eq_goldSum_gcd_of_quotient_mem,
+    `JohansenHellesethKholosha.goldSum_eq_goldSum_gcd_of_n_mem,
+    `JohansenHellesethKholosha.generatorIndependence_of_finrank_mem,
+    `JohansenHellesethKholosha.companionSum_one,
+    `JohansenHellesethKholosha.companionSum_eq_kloosterman]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
