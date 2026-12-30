@@ -20760,7 +20760,27 @@ run_cmd do
     `HomogeneousCompactTwoInvariantMeasures.Spl.exists_exchange,
     `HomogeneousCompactTwoInvariantMeasures.Spl.map_homeo,
     `HomogeneousCompactTwoInvariantMeasures.Spl.existsUnique_lift,
-    `HomogeneousCompactTwoInvariantMeasures.Spl.encard_limit_fiber_le_two]
+    `HomogeneousCompactTwoInvariantMeasures.Spl.encard_limit_fiber_le_two,
+    `LeastPlanarUniversal.exists_two_universal,
+    `LeastPlanarUniversal.no_least_universal,
+    `LeastPlanarUniversal.exists_partner,
+    `LeastPlanarUniversal.exists_two_graphs,
+    `LeastPlanarUniversal.exists_universal_fewCommon,
+    `LeastPlanarUniversal.exists_strong,
+    `LeastPlanarUniversal.isPlanar_tube,
+    `LeastPlanarUniversal.planar_wordGraph,
+    `LeastPlanarUniversal.connected_partialTube_compl,
+    `LeastPlanarUniversal.faces_partialTube,
+    `LeastPlanarUniversal.later_vertices,
+    `LeastPlanarUniversal.take_eq_of_agree,
+    `LeastPlanarUniversal.split_word,
+    `LeastPlanarUniversal.isContained_chainGraph,
+    `LeastPlanarUniversal.exists_chain,
+    `LeastPlanarUniversal.exists_committed_word,
+    `LeastPlanarUniversal.not_contained_in_both,
+    `LeastPlanarUniversal.Universal.induce_compl,
+    `LeastPlanarUniversal.Universal.deleteEdges,
+    `LeastPlanarUniversal.Planar.minorFree]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

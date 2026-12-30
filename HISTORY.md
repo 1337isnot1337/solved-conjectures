@@ -1,5 +1,9 @@
 # History
 
+## 30 December 2026 — Lean proof that no graph containing every planar graph is least
+
+New Lean modules prove that [two graphs containing every planar graph can have no common subgraph that contains every planar graph](results/least-planar-universal/FORMALIZATION.md).
+
 ## 30 December 2026 — Lean proof on invariant measures of homogeneous compact spaces
 
 New Lean modules prove that [some homogeneous compact Hausdorff space has two different invariant Radon probability measures](results/homogeneous-compact-two-invariant-measures/FORMALIZATION.md), which answers Fremlin’s Problem 442Z, and give a transitive group of homeomorphisms of the Cantor set with two invariant measures.
