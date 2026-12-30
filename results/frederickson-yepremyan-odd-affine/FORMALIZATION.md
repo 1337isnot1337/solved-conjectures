@@ -1,6 +1,8 @@
 # Lean formalization of the answer to Frederickson–Yepremyan Question 8.2
 
-The Lean development proves the complete Main Theorem of this folder, for every prime power $`q \ge 3`$, together with every numbered statement of the written proof. It uses no `sorry`, no custom axiom and no assumed published theorem; the only axioms are `propext`, `Classical.choice` and `Quot.sound`.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3900) with Claude Opus 5.6. Gemini 4 Neon and Cinna Davis wrote the proof.
+
+For every prime power $`q\ge3`$, the answer to [Question 8.2](https://arxiv.org/pdf/2610.02177v1#page=31) is yes exactly when $`q`$ is odd. Lean verifies the Main Theorem and each numbered statement of the [written proof](PROOF.md) using only `propext`, `Classical.choice` and `Quot.sound`.
 
 [Main Lean source](../../lean/Conjectures/FredericksonYepremyanOddAffine.lean). The submodules are [Basic](../../lean/Conjectures/FredericksonYepremyanOddAffine/Basic.lean), [Even](../../lean/Conjectures/FredericksonYepremyanOddAffine/Even.lean), [Robust](../../lean/Conjectures/FredericksonYepremyanOddAffine/Robust.lean), [Multipartite](../../lean/Conjectures/FredericksonYepremyanOddAffine/Multipartite.lean), [Kernel](../../lean/Conjectures/FredericksonYepremyanOddAffine/Kernel.lean), [LongCase](../../lean/Conjectures/FredericksonYepremyanOddAffine/LongCase.lean) and [ShortCase](../../lean/Conjectures/FredericksonYepremyanOddAffine/ShortCase.lean).
 

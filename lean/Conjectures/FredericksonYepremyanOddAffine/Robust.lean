@@ -410,7 +410,7 @@ theorem lemma_3_1 [Fintype F] [Fintype V] {s : ℕ} (hs : 2 ≤ s) {δ : ℝ} (h
 theorem exists_circuit_of_dep {φ : Module.Dual F V} {D : Finset V}
     (hφ : ∀ v ∈ D, φ v = 1) (hD : ¬ LinearIndepOn F id (D : Set V)) :
     ∃ C ⊆ D, 3 ≤ C.card ∧ IsCircuit F C := by
-  obtain ⟨C, hCD, hC⟩ := 
+  obtain ⟨C, hCD, hC⟩ :=
     exists_minimal_le_of_wellFoundedLT (fun E : Finset V => ¬ LinearIndepOn F id (E : Set V)) D hD
   have hcirc : IsCircuit F C := ⟨hC.prop, fun E hE => by
     by_contra h

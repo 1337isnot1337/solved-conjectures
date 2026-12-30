@@ -691,6 +691,8 @@ The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/mai
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ordered-star-cliques/PROOF.md) uses maximal lists and Hall’s theorem for equality. A countable random sample describes all near-extremal systems, including the extra possibilities when the numbers of colors and stars agree. With a fixed matching bound the application to triples gives an exact formula at sufficiently large orders. Its additive constant for more colors than stars is a finite inclusion-exclusion formula on the centers. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ordered-star-cliques/REVIEW.md) covers all three sections. No computational check is needed.
 
+The [Lean proof](../lean/Conjectures/OrderedStarCliques.lean) gives the exact bound and the equality case for $`1\le q\le s`$ at every order. The stability theorem assumes $`2\le q\le s`$. For triples, the proof gives the maximum and all systems attaining it for fixed $`q\ge2`$ and matching bound $`s\ge0`$ once the order is large enough. The [formalization notes](../results/ordered-star-cliques/FORMALIZATION.md) give the precise statements checked by `scripts/verify_lean.sh`.
+
 ## Gerbner–Tompkins–Zhou on expansions with bounded matching number
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gtz-expansion-matching/PROOF.md) is written and uses no computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gtz-expansion-matching/REVIEW.md) gives the reviewed versions, the points checked and the search for earlier work.
@@ -760,6 +762,8 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 ## Odd-length affine-type linear equations over finite fields
 
 Run `python3 -I -B results/frederickson-yepremyan-odd-affine/verify_question_8_2.py` with Python 3 and its standard library. The [checker](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/frederickson-yepremyan-odd-affine/verify_question_8_2.py) exhaustively checks all $`5,264`$ size-3 and size-5 binary-slice subsets in dimensions $`n \in \{4, 5\}`$ plus $`603`$ dimension-6 size-7 subsets over $`\mathbb{F}_4, \mathbb{F}_8, \mathbb{F}_{16}`$ for rank invariance and absence of odd circuits; verifies all $`529`$ $`\ell \ge 3`$ templates through $`k = 50`$ and $`800`$ concrete affine-slice realizations ($`100`$ pairs $`(k, \ell)`$ through $`k = 24`$) plus $`700`$ exhaustive affine $`4`$-tuples and $`432`$ concrete $`\ell = 2`$ realizations ($`3 \le k \le 20`$) over $`\mathbb{F}_3, \mathbb{F}_5, \mathbb{F}_7, \mathbb{F}_9`$; and checks sampled exact rational and integer parameter inequalities (Lemmas 3.1, 3.2, 4.1, 4.3, 6.1–6.3, Proposition 1.3, and $`17`$ Section 7 constant assemblies for $`s \in \{2, 3\}`$). The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/frederickson-yepremyan-odd-affine/PROOF.md) uses no computation; the [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/frederickson-yepremyan-odd-affine/AUDIT.md) records exact check ranges and two independent internal reviews.
+
+The [Lean proof](../lean/Conjectures/FredericksonYepremyanOddAffine.lean) answers [Question 8.2](https://arxiv.org/pdf/2610.02177v1#page=31) for each prime power $`q\ge3`$. The requested savings tend to $`1`$ for odd $`q`$. For even $`q`$, the construction in Theorem 2.1 rules out such a sequence of savings. The [formalization notes](../results/frederickson-yepremyan-odd-affine/FORMALIZATION.md) list the statements checked by `scripts/verify_lean.sh`.
 
 ## Cameron’s extremal problem related to biplanes
 
@@ -6188,10 +6192,6 @@ The [Lean check](https://github.com/1337isnot1337/solved-conjectures/actions/run
 ## Erdős–Rogers on the star number of coverings
 
 The [Lean proof](../lean/Conjectures/ErdosRogersStarNumber.lean) gives counterexamples in every dimension from six on. It also proves the lower bound for tilings by translates of a zonotope in every dimension. For an arbitrary convex body, the proof in dimensions one through four assumes the Minkowski–Venkov–McMullen theorem. Dimension five also requires Garber’s theorem. The [formalization notes](../results/erdos-rogers-star-number/FORMALIZATION.md) state both hypotheses and describe the centrally symmetric examples and fine covers of the cube. `scripts/verify_lean.sh` checks and replays the Lean modules.
-
-## Frederickson–Yepremyan’s odd-length affine equation question
-
-The Lean module [`FredericksonYepremyanOddAffine.lean`](../lean/Conjectures/FredericksonYepremyanOddAffine.lean) proves the Main Theorem and every numbered statement of the note for all prime powers $`q\ge3`$. The answer to Question 8.2 is yes exactly when $`q`$ is odd. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/frederickson-yepremyan-odd-affine/FORMALIZATION.md).
 
 ## The separable derangement limit
 
