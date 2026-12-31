@@ -1,6 +1,6 @@
 # Lean formalization of the answers on cellular coarse structures
 
-[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the Lean formalization with Claude.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3934) with Claude.
 
 **Status: partial.** Lean proves parts 1 and 4 of Theorem 1 of [PROOF.md](PROOF.md) in full, which answer Problems 2.7 and 2.10, and the step of part 3 that is a theorem of ZFC. It does not formalize the consistency statements: part 2 (Problem 2.8) and the use of Laver's model in part 3 (Problem 2.9). The only axioms used are `propext`, `Classical.choice` and `Quot.sound`.
 
