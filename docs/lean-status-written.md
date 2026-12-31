@@ -183,7 +183,6 @@ These results have no checked Lean proof of the stated claim or of a step in its
 | Mubayi’s non-jump interval question | Not formalized | [Initial intervals of non-jumps for uniformities five through nine, extending the known range from ten onward](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mubayi-initial-interval/README.md). |
 | Reed’s ω, Δ, χ conjecture: substitution surplus | Not formalized | [Sufficiently large substitutions on connected quotients with a bounded number of modules, each satisfying Reed’s bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/reed-chromatic-substitution-surplus/README.md). |
 | Rota’s basis conjecture: common-reference exchange distance | Not formalized | [Sufficient conditions based on exchange distances to a common reference basis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rota-basis-common-reference-distance/README.md). |
-| Stanley’s tree-isomorphism conjecture: joint core reconstruction | Not formalized | [Recovery of the joint cut profile of a proper core with separated divisible weights from the chromatic symmetric function](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stanley-joint-core-reconstruction/README.md). |
 | Tutte’s 5-flow conjecture: prescribed short-factor half-flow pairs | Not formalized | [Criteria for a half-flow pair with a prescribed short-cycle factor](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tutte-five-flow-short-cycle-factors/README.md). |
 | Tutte’s 3-flow conjecture | Not formalized | [Two edge-disjoint routings of a common pairing of odd terminals](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tutte-three-flow/README.md). |
 | Tuza's conjecture | Not formalized | [Transfer across shared-edge interfaces](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tuza-conjecture/README.md). |
@@ -288,7 +287,7 @@ The [necessary conditions for blowup](../results/de-gregorio-circle/) have writt
 
 ### Stanley’s tree-isomorphism conjecture: joint core reconstruction
 
-[Proof and audit](../results/stanley-joint-core-reconstruction/PROOF.md). Joint component weight/order recovery, colored degree and edge-sum recovery, and wedge tests for repeated internal weights. Direct audit, no independent review or formalization.
+[Proof and audit](../results/stanley-joint-core-reconstruction/PROOF.md). Joint component weight/order recovery, colored degree and edge-sum recovery, and wedge tests for repeated internal weights. Direct audit, no independent review. Lean proves the [joint weight/order recovery](../results/stanley-joint-core-reconstruction/FORMALIZATION.md); the other tests are written only.
 
 ### Ryser’s Latin square conjecture
 

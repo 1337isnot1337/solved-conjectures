@@ -1,5 +1,9 @@
 # History
 
+## 31 December 2026 — Lean proof of a joint cut profile theorem for Stanley’s tree conjecture (partial)
+
+A new Lean module proves [that the joint weight and order profile of a tree’s core is determined under arithmetic separation](results/stanley-joint-core-reconstruction/FORMALIZATION.md).
+
 ## 30 December 2026 — Lean proof of Lyon's conjecture
 
 New Lean modules prove [that the transformed gamma median decreases strictly](results/lyon-gamma-median/FORMALIZATION.md) for every positive shape.

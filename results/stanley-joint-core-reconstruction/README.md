@@ -2,7 +2,7 @@
 
 **Status:** Partial result on an open problem.
 
-**Lean status:** none. Direct written audit only; no independent review or priority claim.
+**Lean status:** partial. Lean proves the joint cut profile theorem ([formalization scope](FORMALIZATION.md)). No independent review or priority claim.
 
 The ordinary chromatic symmetric function recovers the joint weight/order cut profile of a proper core with separated divisible weights. Degree signatures and three-weight wedges give reconstruction tests even when some internal weights repeat. Singleton-safe weights give a derivative-free signature test. Centered weights and residues can also mark an entire root component. The unrestricted conjecture remains open.
 
