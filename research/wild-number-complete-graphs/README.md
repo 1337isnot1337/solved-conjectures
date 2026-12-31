@@ -123,6 +123,8 @@ At least **39,721 layouts per million** win or are eligible. At least **7,715 pe
 
 In that case the [cycles of reversible repairs](cost-one.md#cycles-of-repairs-when-there-is-no-win) allow a single isolated triple on intermediate layouts. With at most 331 distinct forbidden triples, [cycles exist entirely within the eligible layouts](cost-one.md#cycles-entirely-within-the-eligible-layouts). For [Steiner colourings](cost-one.md#steiner-colourings), a counterexample would contain a nonempty family of eligible layouts each with at least 20 such neighbours in the family.
 
+The [two-exchange bounds](two-exchange.md) give, in the absence of a win, at least **513 centres per million layouts** with at least nine cost-one repairs each. Reverse any one of them and there are at least fifteen continuations on disjoint points that keep the first two failed colours connected at the end, with at most two other failures. The same centre has three repairs with pairwise disjoint sets of new failures. With at most **366** distinct forbidden triples there is a path through three different sole failures. With at most **201** such triples there is a periodic walk with that property on every three consecutive layouts. [Lean checks the local implications and the pruning argument](two-exchange.md#verification).
+
 These are written partial results with finite checks for the [crossing bound](repair.md#replaying-the-checks) and the [cost-one refinement](cost-one.md#replay). The unrestricted cases at orders 33 and 34 remain open.
 
 ## Further work
