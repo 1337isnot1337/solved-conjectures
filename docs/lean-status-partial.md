@@ -196,3 +196,4 @@ These results have a Lean proof of part of the stated claim, or a proof that ass
 | Erdős–Purdy–Straus triangle area ratio | Partial | [Scope](../results/erdos-purdy-straus-areas/FORMALIZATION.md) |
 | Johansen–Helleseth–Kholosha exponential-sum conjectures | Partial | [Scope](../results/johansen-helleseth-kholosha/FORMALIZATION.md) |
 | Minimal bases of orders four and five | Partial | [Scope](../results/erdos-nathanson-simultaneous-orders/FORMALIZATION.md) |
+| Frankl’s conjecture: conditional occupancy along induced paths | Partial | Lean proves the half bound on eleven-vertex corridors under every outside trace and the 16/37 bound on sixteen-vertex corridors. The weighted limit and strip theorems remain. [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/frankl-conditional-path-occupancy/FORMALIZATION.md). |

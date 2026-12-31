@@ -1302,6 +1302,8 @@ Run `python3 results/standard-simplex/check_tetrahedron.py` for the rational est
 
 [Proof and audit](../results/frankl-conditional-path-occupancy/PROOF.md). Conditional bounds, uniform weighted limits and repeated bipartite strips with arbitrary within-color interfaces. A separate note reproduces [Nelson Daniel Spence’s counterexample](https://doi.org/10.5281/zenodo.20800102) to an auxiliary heavy-column theorem. This matrix is outside the union-closed case. The unconditioned rare-vertex existence in this class is already known. Direct written audit only; no formal or independent verification.
 
+The Lean module [`PathOccupancy.lean`](../lean/Conjectures/PathOccupancy.lean) proves the two conditional path bounds and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/frankl-conditional-path-occupancy/FORMALIZATION.md).
+
 ## Stanley’s tree-isomorphism conjecture: joint core reconstruction
 
 [Proof and audit](../results/stanley-joint-core-reconstruction/PROOF.md). Joint component weight/order recovery, colored degree and edge-sum recovery, and wedge tests for repeated internal weights. Direct audit, no independent review or formalization.

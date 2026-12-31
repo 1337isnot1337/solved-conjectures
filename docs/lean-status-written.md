@@ -166,7 +166,6 @@ These results have no checked Lean proof of the stated claim or of a step in its
 | Shapiro’s separated generators | Not formalized | [Separated products and the conditional number-field bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-951-shapiro/README.md). |
 | Erdős–Gyárfás conjecture: mixed triangle blow-ups and fractional cycle double covers | Not formalized | [Fractional cycle double cover bound for cubic skeletons whose mixed triangle blow-up has no cycle of length 4, 8 or 16](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-gyarfas-mixed-cycle-double-covers/README.md). |
 | Five-cycle double cover conjectures: universal cubic replacements | Not formalized | [Boundary replacements for cubic graphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/five-cycle-double-cover-universal-boundary/README.md). |
-| Frankl’s conjecture: conditional occupancy along induced paths | Not formalized | [Occupancy of adjacent vertices on induced paths under conditioning](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/frankl-conditional-path-occupancy/README.md). |
 | Gallai’s path decomposition conjecture: uniform independent blow-ups | Not formalized | [Path partitions of uniform independent blow-ups and the exact value for cycles](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gallai-uniform-independent-blowups/README.md). |
 | Turán numbers of generalized stars | Not formalized | [Constant-factor estimates for degree lists and stabilization under padding](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/generalized-stars/README.md). |
 | Gilbreath’s conjecture: interior prime windows | Not formalized | [Sieve estimates for windows of consecutive primes](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gilbreath-prime-window-sieve/README.md). |
@@ -284,7 +283,7 @@ The [necessary conditions for blowup](../results/de-gregorio-circle/) have writt
 
 ### Frankl’s conjecture: conditional occupancy along induced paths
 
-[Proof and audit](../results/frankl-conditional-path-occupancy/PROOF.md). Conditional bounds, uniform weighted limits and repeated bipartite strips with arbitrary within-color interfaces. A separate note reproduces [Nelson Daniel Spence’s counterexample](https://doi.org/10.5281/zenodo.20800102) to an auxiliary heavy-column theorem. This matrix is outside the union-closed case. The unconditioned rare-vertex existence in this class is already known. Direct written audit only; no formal or independent verification.
+[Proof and audit](../results/frankl-conditional-path-occupancy/PROOF.md). Conditional bounds, uniform weighted limits and repeated bipartite strips with arbitrary within-color interfaces. A separate note reproduces [Nelson Daniel Spence’s counterexample](https://doi.org/10.5281/zenodo.20800102) to an auxiliary heavy-column theorem. This matrix is outside the union-closed case. The unconditioned rare-vertex existence in this class is already known. [Partial Lean formalization](../results/frankl-conditional-path-occupancy/FORMALIZATION.md); no independent review.
 
 ### Stanley’s tree-isomorphism conjecture: joint core reconstruction
 
