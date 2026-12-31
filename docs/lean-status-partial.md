@@ -196,3 +196,4 @@ These results have a Lean proof of part of the stated claim, or a proof that ass
 | Erdős–Purdy–Straus triangle area ratio | Partial | [Scope](../results/erdos-purdy-straus-areas/FORMALIZATION.md) |
 | Johansen–Helleseth–Kholosha exponential-sum conjectures | Partial | [Scope](../results/johansen-helleseth-kholosha/FORMALIZATION.md) |
 | Minimal bases of orders four and five | Partial | [Scope](../results/erdos-nathanson-simultaneous-orders/FORMALIZATION.md) |
+| Tutte’s 3-flow conjecture | Partial | Lean proves that common routings give a 3-flow, the residual cut test, the forest path lemma and the girth bound. The phase algorithms and forest transfer remain. [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tutte-three-flow/FORMALIZATION.md). |
