@@ -76,7 +76,7 @@ Use the repository’s [Lean 4.35.0 toolchain](../../lean/lean-toolchain) and [p
 lake env bash ../research/bks-tableau-unimodality/verify_hook_gaps.sh
 ```
 
-The [script](verify_hook_gaps.sh) uses a fresh temporary directory. It builds the nine earlier modules needed by the proof and the 26 added here with warnings as errors. It checks the statements of (G1), (G2) and the initial interval theorem, audits 98 public theorems in the added modules and runs `leanchecker -v` on all 35 modules. The local check passed. The only axioms reported were `propext`, `Classical.choice` and `Quot.sound`. The proof needs the Mathlib depth library. A partial cache that lacks this module can be completed with `lake build Mathlib.RingTheory.Depth.Basic Mathlib.RingTheory.MvPolynomial.Ideal Mathlib.Algebra.Module.Submodule.Union`.
+The [script](verify_hook_gaps.sh) uses a fresh temporary directory. The original check of this proof built 35 modules with warnings as errors, checked (G1), (G2) and the initial interval theorem, audited 98 public theorems in the 26 new modules and replayed all 35 with `leanchecker -v`. The [extended script](HOOK-EQUALITY.md#checks-and-scope) includes those checks and the sharp interval. The only axioms reported were `propext`, `Classical.choice` and `Quot.sound`. The proof needs the Mathlib depth library. A partial cache that lacks this module can be completed with `lake build Mathlib.RingTheory.Depth.Basic Mathlib.RingTheory.MvPolynomial.Ideal Mathlib.Algebra.Module.Submodule.Union`.
 
 ## Sources and scope
 

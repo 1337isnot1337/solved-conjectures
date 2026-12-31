@@ -26,6 +26,8 @@ A [separate audit of the finite ranges](HOOK-AUDIT.md) uses the full hook multis
 
 The uniform theorem asserts strict log-concavity after removing an **absolute** number of coefficients at both ends, for every shape with at least five cells off a longest row or column. It also implies that only polynomially many shapes of each size can fail log-concavity. The key combinatorial estimates are [subadditivity of hook counts and dispersion of their phases](HOOKS.md). Even a staircase, which skips every even hook length, is covered.
 
+**[Sharp initial interval](HOOK-EQUALITY.md).** For every nonrectangle of size $`n\ge7`$, the coefficients increase weakly for at least $`n-4`$ steps from the minimum when $`n`$ is even and $`n-3`$ steps when it is odd. Examples attain both bounds at each applicable size. [Lean checks the bounds and the examples](HOOK-EQUALITY.md#checks-and-scope).
+
 ## Argument for the uniform theorem
 
 1. [The proof and consequences](PROOF.md) give the absolute bound by contradiction and reduce the conjectures to finitely many unknown sizes.
