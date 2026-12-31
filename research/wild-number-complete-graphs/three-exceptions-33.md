@@ -6,6 +6,8 @@ Use the [three-team setup at orders 33 and 34](three-teams-33.md). Fix the root 
 
 This is a restricted case of [Dawkins, Nappo, Tong and Zimbizi, Conjecture 6.1](https://arxiv.org/html/2610.22142v1#S6), listed under #155 in the [coordination note](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7655134056). We use [Krystian Boruszewski's three-team construction](https://github.com/NOELOO6/wild-number/tree/94729409d8ef452d4998e4e6e83ae3c95839bf37/cases/three-teams) and the [31-colour prices and cut count](three-teams-33.md). Compare also the [two-home case at order 21](three-exceptions.md). Here the three exceptional root mates may themselves be a forbidden triple. We give a separate placement for the case where all three exceptional colours close it.
 
+[Four exceptions](four-exceptions-33.md) also suffice, with a smaller guarantee on the number of wins. The proof there uses exact counts of connected fillings for the individual colours.
+
 ## The common count
 
 The earlier [31-colour theorem](three-teams-33.md) suffices unless exactly three colours are exceptional. They cannot have just one home. If they did, the other two groups of eleven regular colours would fill their internal edges and all their edges to that home. This forces regularity in the remaining group.

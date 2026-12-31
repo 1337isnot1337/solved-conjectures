@@ -139,9 +139,10 @@ Here are sufficient conditions for the sharp wild number **22**, on both graphs 
 | [Two matchings per colour from the thirteen-move example](switch-prices.md) | 5 | A fixed list of 196 pairs of exchanges works for every such recolouring |
 | [Three teams of eleven with at least 31 regular colours](three-teams-33.md) | 120,982,740,480,000 | A failing start with three winning continuations after the same first move |
 | [At least 30 regular colours](three-exceptions-33.md) on three teams of eleven | 16,000,000,000,000 | Two exchanges in either order to each specified win |
+| [At least 29 regular colours](four-exceptions-33.md) on three teams of eleven | 51,849,745,920 | Two exchanges in either order to each specified win |
 | [At least 21 regular colours at two of the homes](two-homes-33.md) on three teams of eleven | 58,000,000,000,000 | Two exchanges in either order to each specified win |
 
-[Lean](verify_two_exchanges.sh) proves the first two statements from the specified factorization hypotheses. The three team counts combine written arguments with Lean checks of the [first estimates](three-teams-33.md#verification) and the [bounds with three or six special colours](three-exceptions-33.md#verification). The starts in the first and third rows can depend on the colouring. In the second row the fixed start can itself win.
+[Lean](verify_two_exchanges.sh) proves the first two statements from the specified factorization hypotheses. The counts for teams of eleven combine written arguments with Lean checks of the [first estimates](three-teams-33.md#verification), the [bounds with three or six special colours](three-exceptions-33.md#verification) and the [four-exception bound](four-exceptions-33.md#verification). The last of these uses a separate finite enumeration when all three teams have an exception. The starts in the first and third rows can depend on the colouring. In the second row the fixed start can itself win.
 
 [Distance exactly two](two-isolated-triples.md) follows whenever **any** winning partition exists. There are then at least **100** distinct starts from which no single exchange wins but two exchanges on four different triples win in either order. Separately, every specified win can be reached from at least 100 starts failing on two isolated triples. The [Lean proof](WildRepairDistance.lean) checks both implications.
 
