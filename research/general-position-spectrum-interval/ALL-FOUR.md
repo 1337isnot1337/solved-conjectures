@@ -6,7 +6,7 @@ Write $`g(D)`$ for the largest size of a set in general position in an orientati
 
 **Theorem.** Every integer $`t`$ with $`4\le t\le c(G)`$ is a score of $`G`$.
 
-This is a partial result for [#878](https://github.com/1337isnot1337/solved-conjectures/issues/878). The lower bound four is sharp, as in the [example with three cliques](SPLIT.md#a-sharp-example-with-traceable-parts). The only remaining way the interval conjecture can fail in this class is for two to occur and three to be absent.
+This is a partial result for [Chandran, Di Stefano, Erskine, Haritha, Thomas and Tuite, Conjecture 4.30](https://arxiv.org/pdf/2604.15909v1#page=25), tracked in [#878](https://github.com/1337isnot1337/solved-conjectures/issues/878). The lower bound four is sharp, as in the [example with three cliques](SPLIT.md#a-sharp-example-with-traceable-parts). The only remaining way the interval conjecture can fail in this class is for two to occur and three to be absent.
 
 The [high-score theorem](SPLIT.md) and the [proof for score four](LOW-SPLIT.md#applications) leave only the range
 
@@ -66,6 +66,6 @@ Take $`E`$ on $`B`$ of score $`t-2`$ by the Hamilton path theorem.
 
 ## Verification
 
-[GPFour.lean](GPFour.lean) proves `GPInterval.Rank.split_parts_band` for arbitrary nonempty contact sets. The [triple lemma](GPFourTriple.lean), the [single-contact lemma](SINGLE-FOUR.md) and the [construction of $`F_2`$](GPFourAway.lean) are included in the [Lean replay](INTERVAL.md#lean-verification). A [cut vertex](SINGLETON.md) or [a contact endpoint](ENDPOINT.md) also suffices to obtain three if two occurs, giving an interval in these cases.
+[GPFour.lean](GPFour.lean) proves `GPInterval.Rank.split_parts_band` for arbitrary nonempty contact sets. The [triple lemma](GPFourTriple.lean), the [single-contact lemma](SINGLE-FOUR.md) and the [construction](GPFourAway.lean) of $`F_2`$ are included in the [Lean replay](INTERVAL.md#lean-verification). If the graph has a [cut vertex](SINGLETON.md), score two implies score three. The [contact endpoint theorem](ENDPOINT.md) proves the same implication when each side has at least two contacts and a Hamilton path on one side ends at a contact. In either case the spectrum is an interval.
 
 Clear1nsight used OpenAI Codex to develop and check these proofs.
