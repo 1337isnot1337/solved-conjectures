@@ -1,5 +1,9 @@
 # History
 
+## 31 December 2026 — Lean proof of symmetry bounds for plateaued APN maps (partial)
+
+A new Lean module proves [lower bounds on exclude multiplicities under symmetry](results/plateaued-apn-exclude-multiplicities/FORMALIZATION.md).
+
 ## 30 December 2026 — Lean proof of Lyon's conjecture
 
 New Lean modules prove [that the transformed gamma median decreases strictly](results/lyon-gamma-median/FORMALIZATION.md) for every positive shape.

@@ -21246,7 +21246,13 @@ run_cmd do
     `LyonGammaMedian.median_strictConvexOn,
     `LyonGammaMedian.stirling_remainder,
     `LyonGammaMedian.stirling_remainder_pos,
-    `LyonGammaMedian.gammaMeasure_med]
+    `LyonGammaMedian.gammaMeasure_med,
+    `PlateauedAPNSymmetry.mu_eq,
+    `PlateauedAPNSymmetry.odd_dependence,
+    `PlateauedAPNSymmetry.small_offsets,
+    `PlateauedAPNSymmetry.symmetry_bound,
+    `PlateauedAPNSymmetry.mu_of_equivalence,
+    `PlateauedAPNSymmetry.symmetry_bound_of_equivalence]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

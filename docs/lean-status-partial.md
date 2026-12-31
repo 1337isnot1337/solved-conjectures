@@ -196,3 +196,4 @@ These results have a Lean proof of part of the stated claim, or a proof that ass
 | Erdős–Purdy–Straus triangle area ratio | Partial | [Scope](../results/erdos-purdy-straus-areas/FORMALIZATION.md) |
 | Johansen–Helleseth–Kholosha exponential-sum conjectures | Partial | [Scope](../results/johansen-helleseth-kholosha/FORMALIZATION.md) |
 | Minimal bases of orders four and five | Partial | [Scope](../results/erdos-nathanson-simultaneous-orders/FORMALIZATION.md) |
+| Exclude multiplicities of plateaued APN maps | Partial | `PlateauedAPNSymmetry.symmetry_bound_of_equivalence` proves the [bounds under symmetry](../results/plateaued-apn-exclude-multiplicities/extremes.md), with the multiplicity identities derived from the definitions. The extremal, concentration, scalar and quotient results remain. [Scope](../results/plateaued-apn-exclude-multiplicities/FORMALIZATION.md) |
