@@ -189,7 +189,6 @@ These results have no checked Lean proof of the stated claim or of a step in its
 | Tuza's conjecture | Not formalized | [Transfer across shared-edge interfaces](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tuza-conjecture/README.md). |
 | Tuza’s conjecture: single-spine triangles | Not formalized | [The conflict graph and page blocking for single-spine triangles](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tuza-single-spine-triangles/README.md). |
 | Simultaneous Ulam decompositions in higher uniformity | Not formalized | [Simultaneous bounds for several simple uniform hypergraphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ulam-multiple-decompositions/README.md). |
-| Vizing’s domination conjecture: representative-cross projections | Not formalized | [Representative projections for domination-preserving quotients](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/vizing-representative-projections/README.md). |
 | Woodall’s conjecture: balanced single-sink interfaces | Not formalized | [Combining dijoin packings at a balanced single-sink interface](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/woodall-balanced-sink-interfaces/README.md). |
 
 ## Notes on individual results
@@ -362,7 +361,7 @@ The [upper bound](../results/random-order-online-matching/) and [perfect-matchin
 
 ### Vizing’s domination conjecture: representative-cross projections
 
-[Written proof and audit](../results/vizing-representative-projections/PROOF.md). No Lean formalization or independent review. Exact restricted theorem, not an unrestricted resolution.
+[Written proof and audit](../results/vizing-representative-projections/PROOF.md). [Partial Lean formalization](../results/vizing-representative-projections/FORMALIZATION.md); no independent review. Exact restricted theorem, not an unrestricted resolution.
 
 ### Self-avoiding walks on the square lattice
 

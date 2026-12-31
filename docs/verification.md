@@ -1415,6 +1415,8 @@ The finite examples support the written proof. They give no asymptotic cutoff.
 
 [Written proof and audit](../results/vizing-representative-projections/PROOF.md). Check witness retention, macro-cell occupancies, binary sign conditions, and the explicit Aliabadi–Krop 2/3 premise. No independent review.
 
+The Lean module [`VizingProjections.lean`](../lean/Conjectures/VizingProjections.lean) proves the representative-cross lemma and the averaging bound and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/vizing-representative-projections/FORMALIZATION.md).
+
 ## Reed’s ω, Δ, χ conjecture: substitution surplus
 
 The [written review](../results/reed-chromatic-substitution-surplus/SUBSTITUTION-AUDIT.md) checks the supporting matrix, stable-set swaps, lattice rounding, exceptional colors and the state bound for the [explicit order cutoff](../results/reed-chromatic-substitution-surplus/cutoff.md). It includes a reproducible finite check on the graph atlas through seven vertices. The proofs use no enumeration. For the [earlier result](../results/reed-chromatic-substitution-surplus/PROOF.md) check the palette comparison, complement matching, module numerators and rounding.

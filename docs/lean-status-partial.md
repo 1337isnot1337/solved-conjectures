@@ -196,3 +196,4 @@ These results have a Lean proof of part of the stated claim, or a proof that ass
 | Erdős–Purdy–Straus triangle area ratio | Partial | [Scope](../results/erdos-purdy-straus-areas/FORMALIZATION.md) |
 | Johansen–Helleseth–Kholosha exponential-sum conjectures | Partial | [Scope](../results/johansen-helleseth-kholosha/FORMALIZATION.md) |
 | Minimal bases of orders four and five | Partial | [Scope](../results/erdos-nathanson-simultaneous-orders/FORMALIZATION.md) |
+| Vizing’s domination conjecture: representative-cross projections | Partial | Lean proves the representative-cross lemma, the averaged domination bound and the exact bound conditional on the two-thirds theorem. The refinements and other theorems remain. [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/vizing-representative-projections/FORMALIZATION.md). |
