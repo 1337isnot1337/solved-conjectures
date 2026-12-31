@@ -160,7 +160,6 @@ These results have no checked Lean proof of the stated claim or of a step in its
 | Bollobás–Eldridge–Catlin conjecture | Not formalized | [Packing against matched clusters arranged in cycle factors](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bec-matched-triangle-factors/README.md). |
 | Behzad–Vizing Total Colouring Conjecture | Not formalized | [Gluing criteria and matching certificates for total colorings](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/behzad-vizing-total-coloring/README.md). |
 | Berge’s strong path-partition conjecture: directed cographs | Not formalized | [Optimal path partitions with a prescribed parameter in directed cographs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/berge-strong-directed-cographs/README.md). |
-| Cereceda’s conjecture: weighted recoloring fibers | Not formalized | [Synchronized colorings and distances in weighted fibers](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cereceda-weighted-recoloring-fibers/README.md). |
 | Erdős and Szekeres on the least binomial gcd | Not formalized | [Exceptional integers and a divisor argument in part (iii)](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-700-binomial-gcd/README.md). |
 | Erdős–Hajnal local triangles and global cliques | Not formalized | [Lower exponent 8/19 for a clique forced by the local triangle condition](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-813-local-triangle/README.md). |
 | Shapiro’s separated generators | Not formalized | [Separated products and the conditional number-field bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-951-shapiro/README.md). |
@@ -356,7 +355,7 @@ The [upper bound](../results/random-order-online-matching/) and [perfect-matchin
 
 ### Cereceda’s conjecture: weighted recoloring fibers
 
-[Proof and audit](../results/cereceda-weighted-recoloring-fibers/PROOF.md). No Lean formalization or independent review. Unrestricted Cereceda remains open.
+[Proof and audit](../results/cereceda-weighted-recoloring-fibers/PROOF.md). [Partial Lean formalization](../results/cereceda-weighted-recoloring-fibers/FORMALIZATION.md). No independent review. Unrestricted Cereceda remains open.
 
 [Chordal substitution theorem](../results/cereceda-weighted-recoloring-fibers/CHORDAL-SUBSTITUTION.md). No Lean formalization or independent review.
 

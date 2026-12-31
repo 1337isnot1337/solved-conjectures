@@ -1409,6 +1409,8 @@ The finite examples support the written proof. They give no asymptotic cutoff.
 
 [Proof and audit](../results/cereceda-weighted-recoloring-fibers/PROOF.md). Check price marginals, consistency across bags, legal synchronization, and the cyclic precedence obstruction. Direct written self-audit only; no independent review.
 
+The Lean module [`RecoloringFibers.lean`](../lean/Conjectures/RecoloringFibers.lean) proves the distance transfer, domination and merging statements and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/cereceda-weighted-recoloring-fibers/FORMALIZATION.md).
+
 [Chordal substitution theorem](../results/cereceda-weighted-recoloring-fibers/CHORDAL-SUBSTITUTION.md). Check separate endpoint compressions, fixed token counts, global spare reconciliation, and strict chromatic decrease. Direct written self-audit only.
 
 ## Vizing’s domination conjecture: representative-cross projections
