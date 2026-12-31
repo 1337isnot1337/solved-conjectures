@@ -196,3 +196,4 @@ These results have a Lean proof of part of the stated claim, or a proof that ass
 | Erdős–Purdy–Straus triangle area ratio | Partial | [Scope](../results/erdos-purdy-straus-areas/FORMALIZATION.md) |
 | Johansen–Helleseth–Kholosha exponential-sum conjectures | Partial | [Scope](../results/johansen-helleseth-kholosha/FORMALIZATION.md) |
 | Minimal bases of orders four and five | Partial | [Scope](../results/erdos-nathanson-simultaneous-orders/FORMALIZATION.md) |
+| Conventional powers of generalized doubly nonnegative matrices | Partial | `DiagonallyDominantPowers.dominant_power_resolvent_nonneg` proves the [diagonal dominance inequality](../results/gdn-powers/DOMINANCE.md) for scaled row diagonally dominant nonnegative matrices. The limit case, the sharp threshold, the cycle proof and the last-visit argument remain. See the [formalization notes](../results/gdn-powers/FORMALIZATION.md). |

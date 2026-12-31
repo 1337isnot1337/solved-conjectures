@@ -22,7 +22,7 @@ The [diagonal dominance theorem](https://github.com/1337isnot1337/solved-conject
 
 For diagonalizable $A$ with nonnegative real spectrum and $`2\min_i A_{ii}\ge\rho(A)`$, the sharp threshold drops to $n-2$. The [proof by last visits](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gdn-powers/LAZY.md) uses the binomial series on shorter paths and a beta integral on paths through all vertices. A [variance estimate](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gdn-powers/LAZY-SOURCES.md) gives the same threshold if the smallest eigenvalue is positive and the largest is at most $`1+1/\sqrt n`$ times the smallest.
 
-**Lean status:** none. The arguments are written proofs. The exact checks cover examples and do not enter the proofs.
+**Lean status:** partial. Lean proves the resolvent inequality of the diagonal dominance theorem for scaled dominant matrices, not for their limits. See the [formalization notes](FORMALIZATION.md). The other arguments are written proofs. The exact checks cover examples and do not enter the proofs.
 
 ## A polynomial for each set
 
