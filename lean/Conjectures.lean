@@ -2940,3 +2940,4 @@ import Conjectures.JohansenHellesethKholosha
 import Conjectures.GtzExpansionMatching
 import Conjectures.ErdosNathansonSimultaneousOrders
 import Conjectures.LyonGammaMedian
+import Conjectures.NestedLabelPacking

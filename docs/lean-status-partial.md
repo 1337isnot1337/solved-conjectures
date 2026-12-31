@@ -196,3 +196,4 @@ These results have a Lean proof of part of the stated claim, or a proof that ass
 | Erdős–Purdy–Straus triangle area ratio | Partial | [Scope](../results/erdos-purdy-straus-areas/FORMALIZATION.md) |
 | Johansen–Helleseth–Kholosha exponential-sum conjectures | Partial | [Scope](../results/johansen-helleseth-kholosha/FORMALIZATION.md) |
 | Minimal bases of orders four and five | Partial | [Scope](../results/erdos-nathanson-simultaneous-orders/FORMALIZATION.md) |
+| Gyárfás–Lehel tree packing conjecture: nested labels | Partial | Lean proves the exact packing criterion, the parity system and the condition on the largest word. The caterpillar correspondence and the double broom supplement remain. [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gyarfas-lehel-nested-label-packing/FORMALIZATION.md). |

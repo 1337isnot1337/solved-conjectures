@@ -1399,6 +1399,8 @@ The finite examples support the written proof. They give no asymptotic cutoff.
 
 [Proof and audit](../results/gyarfas-lehel-nested-label-packing/PROOF.md). Check rank insertion across edge differences, the parity condition on triples, and both spine directions in the obstruction. Direct written self-audit only.
 
+The Lean module [`NestedLabelPacking.lean`](../lean/Conjectures/NestedLabelPacking.lean) proves the packing criterion and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/gyarfas-lehel-nested-label-packing/FORMALIZATION.md).
+
 [Double brooms, spiders, and rooted switches](../results/gyarfas-lehel-nested-label-packing/LARGEST-DOUBLE-BROOMS-AND-SPIDERS.md). Check donor-interval endpoints, simultaneous two-edge swaps, root-label parity, and distinct pivots. Direct written self-audit only.
 
 ## Woodall’s conjecture: balanced single-sink interfaces
