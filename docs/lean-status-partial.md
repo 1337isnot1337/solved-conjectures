@@ -196,3 +196,4 @@ These results have a Lean proof of part of the stated claim, or a proof that ass
 | Erdős–Purdy–Straus triangle area ratio | Partial | [Scope](../results/erdos-purdy-straus-areas/FORMALIZATION.md) |
 | Johansen–Helleseth–Kholosha exponential-sum conjectures | Partial | [Scope](../results/johansen-helleseth-kholosha/FORMALIZATION.md) |
 | Minimal bases of orders four and five | Partial | [Scope](../results/erdos-nathanson-simultaneous-orders/FORMALIZATION.md) |
+| Gallai’s path decomposition conjecture: uniform independent blow-ups | Partial | Lean proves path lifting for every fibre size and the exact count for blown-up cycles of even length or odd fibre size. The other cycle case and Lovász’s theorem remain. [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gallai-uniform-independent-blowups/FORMALIZATION.md). |
