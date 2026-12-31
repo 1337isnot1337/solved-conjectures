@@ -21246,7 +21246,12 @@ run_cmd do
     `LyonGammaMedian.median_strictConvexOn,
     `LyonGammaMedian.stirling_remainder,
     `LyonGammaMedian.stirling_remainder_pos,
-    `LyonGammaMedian.gammaMeasure_med]
+    `LyonGammaMedian.gammaMeasure_med,
+    `TotalColouringMatching.total_colouring,
+    `TotalColouringMatching.of_bipartite,
+    `TotalColouringMatching.konig,
+    `TotalColouringMatching.combine,
+    `TotalColouringMatching.two_regular]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

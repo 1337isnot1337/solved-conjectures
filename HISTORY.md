@@ -1,5 +1,9 @@
 # History
 
+## 31 December 2026 — Lean proof of a total colouring theorem (partial)
+
+A new Lean module proves [the matching certificate theorem for total colouring](results/behzad-vizing-total-coloring/FORMALIZATION.md).
+
 ## 30 December 2026 — Lean proof of Lyon's conjecture
 
 New Lean modules prove [that the transformed gamma median decreases strictly](results/lyon-gamma-median/FORMALIZATION.md) for every positive shape.
