@@ -196,3 +196,4 @@ These results have a Lean proof of part of the stated claim, or a proof that ass
 | Erdős–Purdy–Straus triangle area ratio | Partial | [Scope](../results/erdos-purdy-straus-areas/FORMALIZATION.md) |
 | Johansen–Helleseth–Kholosha exponential-sum conjectures | Partial | [Scope](../results/johansen-helleseth-kholosha/FORMALIZATION.md) |
 | Minimal bases of orders four and five | Partial | [Scope](../results/erdos-nathanson-simultaneous-orders/FORMALIZATION.md) |
+| Chung–Erdős–Graham on common graph decompositions | Partial | [Formalization](../results/chung-erdos-graham-ulam-decompositions/FORMALIZATION.md). Lean proves the lower bounds and the upper bound for edge counts up to n − 3 + j, where j is about n/2. The upper bounds over all edge counts are not formalized. |

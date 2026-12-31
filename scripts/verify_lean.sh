@@ -12867,6 +12867,13 @@ modules=(
   Conjectures.ErdosPurdyStrausAreas.Six
   Conjectures.ErdosPurdyStrausAreas
   Conjectures.JohansenHellesethKholosha
+  Conjectures.UlamDecompositions.Defs
+  Conjectures.UlamDecompositions.Shapes
+  Conjectures.UlamDecompositions.Packing
+  Conjectures.UlamDecompositions.Lower
+  Conjectures.UlamDecompositions.Triple
+  Conjectures.UlamDecompositions.Upper
+  Conjectures.UlamDecompositions
   Conjectures.GtzExpansionMatching.Cleaning
   Conjectures.GtzExpansionMatching.Cliques
   Conjectures.GtzExpansionMatching.Defs
