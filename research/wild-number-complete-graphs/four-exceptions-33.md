@@ -163,8 +163,8 @@ For $`r`$ rows and $`s`$ columns take the following allowance for all these unio
 ```math
 h(r,s)=w+
 \begin{cases}
-\min(r,s)&\text{for a double},\\
-[cd]&\text{otherwise}.
+\min(r,s)&\text{for a double},
+\\ {[cd]}&\text{otherwise}.
 \end{cases}
 ```
 
@@ -172,8 +172,8 @@ h(r,s)=w+
 
 ```math
 \begin{aligned}
-u&=[ac]+[M_a(c)\in C\setminus\{f\}]+[M_c(a)\in C\setminus\{f\}],\\
-v&=[df]+[M_f(d)\in A\setminus\{a\}]+[M_d(f)\in A\setminus\{a\}].
+u&=[ac]+[M_a(c)\in C\setminus\{f\}]+[M_c(a)\in C\setminus\{f\}],
+\\ v&=[df]+[M_f(d)\in A\setminus\{a\}]+[M_d(f)\in A\setminus\{a\}].
 \end{aligned}
 ```
 
