@@ -6,6 +6,10 @@
 
 [Lean source](../../lean/Conjectures/CellularCoarseStructures.lean), with the parts in [lean/Conjectures/CellularCoarseStructures](../../lean/Conjectures/CellularCoarseStructures).
 
+## Earlier Lean proofs
+
+Problem 2.10 for indiscrete structures already had a Lean proof without extra hypotheses: [`UnboundedCuts.proved`](https://github.com/DRMacIver/topology-by-example/blob/a3c2594ce168d7f808c1a55343069a0541da49ae/lean/TopologyByExample/OpenProblems/Resolved/UnboundedCuts.lean#L218) in David MacIver's topology-by-example, written by Codex. The proof here was written separately and reuses none of its code. It also treats inseparated structures. The earlier formalizations of Problem 2.7 that are linked from the [landing page](README.md) and found in that repository assume the continuum hypothesis.
+
 ## Main statements
 
 All names are in the namespace `CellularCoarseStructures`.
