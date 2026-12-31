@@ -146,9 +146,9 @@ For a price vector $`Q`$, real threshold $`\sigma`$, cap $`u`$, multiplier $`w`$
 
 ```math
 \begin{aligned}
-V_d &= D_d+w(D_d-u)_+,\\
-F_d &= (V_d-Q\cdot Z_d)_+\qquad(d\ne c),\\
-F_c &= (\sigma+Q\cdot M-2R+b(R))_+.
+V_d &= D_d+w(D_d-u)_+,
+\\ F_d &= (V_d-Q\cdot Z_d)_+\qquad(d\ne c),
+\\ F_c &= (\sigma+Q\cdot M-2R+b(R))_+.
 \end{aligned}
 ```
 
