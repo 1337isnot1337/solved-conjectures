@@ -1155,6 +1155,8 @@ The Lean module [`TrifferenceFourthMoment.lean`](../lean/Conjectures/Trifference
 
 ## Hadamard conjecture: sparse cut certificates and compression
 
+The Lean module [`HadamardCuts.lean`](../lean/Conjectures/HadamardCuts.lean) proves the completion and one-extra-cut theorems, and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/hadamard-sparse-cut-certificates/FORMALIZATION.md).
+
 [Proof and audit](../results/hadamard-sparse-cut-certificates/PROOF.md). Rank-size weighted cut certificates give exact completion; a one-extra-cut certificate gives a row replacement under its total-weight hypothesis. Minimum residual type count gives compression to a divisor. The unrestricted conjecture remains open. Direct written self-audit only; no independent mathematical review or Lean verification.
 
 ## Friedgut–Kalai Fourier entropy–influence conjecture
