@@ -196,3 +196,4 @@ These results have a Lean proof of part of the stated claim, or a proof that ass
 | Erdős–Purdy–Straus triangle area ratio | Partial | [Scope](../results/erdos-purdy-straus-areas/FORMALIZATION.md) |
 | Johansen–Helleseth–Kholosha exponential-sum conjectures | Partial | [Scope](../results/johansen-helleseth-kholosha/FORMALIZATION.md) |
 | Minimal bases of orders four and five | Partial | [Scope](../results/erdos-nathanson-simultaneous-orders/FORMALIZATION.md) |
+| Lovász’s Hamiltonian path conjecture: alternating endpoint lifts | Partial | Lean proves the transfer theorems and the cyclic obstruction of the written proof. The later notes on voltage slots, two-stage lifts, obstructions and large neighbor orbits remain. [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/lovasz-alternating-endpoint-lifts/FORMALIZATION.md). |

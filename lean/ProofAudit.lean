@@ -2,6 +2,7 @@ import Solitaire
 import Conjectures
 import Lean.Util.CollectAxioms
 import Lean.PrivateName
+import Conjectures.EndpointLifts
 
 /-! Fail the build if any project declaration uses an axiom beyond Lean's standard
 logical axioms. In particular this rejects sorryAx, native_decide, and any
@@ -21246,7 +21247,21 @@ run_cmd do
     `LyonGammaMedian.median_strictConvexOn,
     `LyonGammaMedian.stirling_remainder,
     `LyonGammaMedian.stirling_remainder_pos,
-    `LyonGammaMedian.gammaMeasure_med]
+    `LyonGammaMedian.gammaMeasure_med,
+    `EndpointLifts.SpanningPath.hamiltonian_path,
+    `EndpointLifts.SpanningPath.hamiltonian_cycle,
+    `EndpointLifts.extend,
+    `EndpointLifts.seed,
+    `EndpointLifts.involution_seed,
+    `EndpointLifts.common_steps,
+    `EndpointLifts.one_involution,
+    `EndpointLifts.index_two,
+    `EndpointLifts.two_generators,
+    `EndpointLifts.abelian_cycle,
+    `EndpointLifts.elementary_cycle,
+    `EndpointLifts.directed_path,
+    `EndpointLifts.matching,
+    `EndpointLifts.cyclic_criterion]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
