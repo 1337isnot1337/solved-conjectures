@@ -130,7 +130,8 @@ theorem apex_out_obstruction (ctx : LeafCtx U t z X P r e x p)
     exact ctx.size
   have low := score_bound D _ g
   rw [card_insert_of_notMem (by simp [xp,nx]), card_insert_of_notMem np] at low
-  exact ctx.miss D st.o ((le_antisymm st.bound low).trans size)
+  exact ctx.cut_gap st (mem_insert_self ..) (insert_subset_insert z (erase_subset _ _)) size
+    ((le_antisymm st.bound low).trans size)
 
 /-- No backward chord from x ends strictly after the start and at or
 before the first neighbour c of z. The path edge ex is excluded. -/

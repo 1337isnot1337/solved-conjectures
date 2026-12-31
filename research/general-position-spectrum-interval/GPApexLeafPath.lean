@@ -11,15 +11,13 @@ variable {V : Type*} [Fintype V] [DecidableEq V] {U : Arcs V}
 
 /-- In any given order on A, cut off its last t−2 vertices and
 distinguish the two vertices along the path at that cut. -/
-theorem leaf_path (sym : ∀ u v, U u v ↔ U v u) (loopless : ∀ u, ¬ U u u)
+theorem leaf_gap_path (sym : ∀ u v, U u v ↔ U v u) (loopless : ∀ u, ¬ U u u)
     (cover : A = univ \ {z}) (ord : PathOrder U A r) (zc : U z c)
-    (lo : 3 ≤ t) (hi : t ≤ cap U univ) (miss : Bip.Missing U t) :
+    (lo : 3 ≤ t) (hi : t ≤ Fintype.card V) (miss : ApexGap U t z) :
     ∃ X P e x p, LeafCtx U t z X P r e x p ∧ P = before A r (A.card - (t-2)) := by
   let k := A.card - (t-2)
   let P := before A r k
   let X := A \ P
-  have ub := hi.trans (capacity_le_card U univ)
-  rw [card_univ] at ub
   have size : A.card + 1 = Fintype.card V := by
     rw [cover, sdiff_singleton_eq_erase, card_erase_add_one (mem_univ _), card_univ]
   have bound : 0 < k ∧ k < A.card := by unfold k; omega
@@ -33,7 +31,11 @@ theorem leaf_path (sym : ∀ u v, U u v ↔ U v u) (loopless : ∀ u, ¬ U u u)
       unfold k
       omega
     simp [a]
-  obtain ⟨cl, anti⟩ := apex_end sym loopless cover (turn_segment sym ord) lo hi miss
+  have ends (s) (path : PathOrder U A s) :
+      Clique U (before A s (t-2)) ∧ ∀ v ∈ before A s (t-2), ¬ U z v := by
+    rw [cover] at path ⊢
+    exact miss.ends s path
+  obtain ⟨cl, anti⟩ := ends _ (turn_segment sym ord)
   rw [← eq] at cl anti
   have out : z ∉ A := by simp [cover]
   obtain ⟨num, _, ini⟩ := path_parts ord bound.2.le
@@ -77,6 +79,17 @@ theorem leaf_path (sym : ∀ u v, U u v ↔ U v u) (loopless : ∀ u, ¬ U u u)
   refine ⟨X,P,e,x,p,⟨sym,loopless,miss,hi,lo,partition,fun h => out (sdiff_subset h),
     cl,anti,xs,ini,ext,mem_filter.mpr ⟨pa,by omega⟩,mem_filter.mpr ⟨ea,by omega⟩,
     hx,rp,by omega,by omega,ord.next _ ea _ xa (by omega),⟨c,hc,zc⟩,?_⟩,rfl⟩
-  exact (apex_end sym loopless cover ord lo hi miss).2 p (mem_filter.mpr ⟨pa,by omega⟩)
+  exact (ends _ ord).2 p (mem_filter.mpr ⟨pa,by omega⟩)
+
+/-- An ordinary missing score gives the selected-sink exclusion and
+the end condition by the path complement theorem. -/
+theorem leaf_path (sym : ∀ u v, U u v ↔ U v u) (loopless : ∀ u, ¬ U u u)
+    (cover : A = univ \ {z}) (ord : PathOrder U A r) (zc : U z c)
+    (lo : 3 ≤ t) (hi : t ≤ cap U univ) (miss : Bip.Missing U t) :
+    ∃ X P e x p, LeafCtx U t z X P r e x p ∧ P = before A r (A.card - (t-2)) := by
+  apply leaf_gap_path sym loopless cover ord zc lo
+  · simpa only [card_univ] using hi.trans (capacity_le_card U univ)
+  exact ⟨fun _ order => apex_end sym loopless rfl order lo hi miss,
+    fun D o _ _ _ _ _ => miss D o⟩
 
 end GPInterval.Rank.Pair.Top

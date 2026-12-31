@@ -58,14 +58,13 @@ private theorem terminal_endpoints (st : Bip.State U H D)
     (last : r b + 1 = (univ \ H).card) (zb : z ≠ b) (source : ∀ u, ¬ D u z)
     (short : ∀ y ∈ H, ∀ u v, D u y → D y v → D u v)
     (early : ∀ w ∈ H, ∃ u ∈ univ \ H, u ≠ b ∧ D u w) :
-    score D = H.card + 2 := by
+    score D = H.card + 2 ∧ General D (insert z (insert b H)) := by
   have zh := (mem_sdiff.mp hz).2
   have bh := (mem_sdiff.mp hb).2
   have size : (insert z (insert b H)).card = H.card + 2 := by
     rw [card_insert_of_notMem (by simp [zb,zh]), card_insert_of_notMem bh]
-  refine le_antisymm st.bound ?_
-  rw [← size]
-  apply score_bound
+  suffices gen : General D (insert z (insert b H)) from
+    ⟨le_antisymm st.bound (size.symm.trans_le (score_bound D _ gen)),gen⟩
   intro x hx y hy w hw xy yw xw bet
   rcases mem_insert.mp hy with rfl | hy
   · exact bypass (fun u _ e => (source u e).elim) xy yw bet
@@ -82,9 +81,10 @@ private theorem terminal_endpoints (st : Bip.State U H D)
 
 /-- The path starting at the leaf gives the exact score when the omitted
 vertices consist of the clique Y and the isolated vertex a. -/
-theorem apex_geo (sym : ∀ u v, U u v ↔ U v u) (loopless : ∀ u, ¬ U u u)
+theorem apex_geo_selected (sym : ∀ u v, U u v ↔ U v u) (loopless : ∀ u, ¬ U u u)
     (leaf : ∀ v, U z v → v = c) (cl : Clique U Y) (cfg : LeafRoute U z c Y) :
-    ∃ D, Orients U D ∧ score D = Y.card + 3 := by
+    ∃ D S, Orients U D ∧ (∀ v, ¬ D v z) ∧ General D S ∧ z ∈ S ∧
+      S.card = Y.card + 3 ∧ score D = Y.card + 3 := by
   obtain ⟨a,b,r,ay,_,_,sep,ord,hz,first,hc,second,hb,last,cb,ca,_,same,u,hu,ub,all⟩ := cfg
   let H := insert a Y
   have isolated (v) (hv : v ∈ H) : ¬ U a v :=
@@ -109,7 +109,7 @@ theorem apex_geo (sym : ∀ u v, U u v ↔ U v u) (loopless : ∀ u, ¬ U u u)
   have source (v) (vz : D v z) : False := by
     obtain rfl := leaf v ((sym v z).mp ((st.o _ _).1 vz))
     exact (st.o _ _).2.1 vz (rank.next _ hz _ hc (by omega))
-  have score_eq : score D = H.card + 2 := by
+  have score_eq : score D = H.card + 2 ∧ General D (insert z (insert b H)) := by
     refine terminal_endpoints st ord rank hz first hb last zb source ?_ ?_
     · intro y hy v w vy yw
       have hw := st.closed hy yw
@@ -122,6 +122,17 @@ theorem apex_geo (sym : ∀ u v, U u v ↔ U v u) (loopless : ∀ u, ¬ U u u)
       rcases mem_insert.mp hw with rfl | wy
       · exact ⟨c,hc,cb,st.into (mem_sdiff.mp hc).2 hw ca⟩
       exact ⟨u,hu,ub,st.into (mem_sdiff.mp hu).2 hw (all w wy)⟩
-  exact ⟨D,st.o,by rwa [show H.card = Y.card + 1 from card_insert_of_notMem ay] at score_eq⟩
+  have bh : b ∉ H := (mem_sdiff.mp hb).2
+  have zh : z ∉ H := (mem_sdiff.mp hz).2
+  have hs : H.card = Y.card + 1 := card_insert_of_notMem ay
+  refine ⟨D,_,st.o,source,score_eq.2,mem_insert_self ..,?_,by rw [score_eq.1,hs]⟩
+  rw [card_insert_of_notMem (by simp [zb,zh]),card_insert_of_notMem bh,hs]
+
+/-- The same exact score without prescribing the selected set. -/
+theorem apex_geo (sym : ∀ u v, U u v ↔ U v u) (loopless : ∀ u, ¬ U u u)
+    (leaf : ∀ v, U z v → v = c) (cl : Clique U Y) (cfg : LeafRoute U z c Y) :
+    ∃ D, Orients U D ∧ score D = Y.card + 3 := by
+  obtain ⟨D,_,o,_,_,_,_,eq⟩ := apex_geo_selected sym loopless leaf cl cfg
+  exact ⟨D,o,eq⟩
 
 end GPInterval.Rank.Pair.Top

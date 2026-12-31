@@ -95,7 +95,8 @@ private theorem entry_order (ctx : LeafCtx U t z X P r e x p)
   have low := score_bound D _ all
   have nxa : x ∉ insert a H := fun hx => nx ((mem_insert.mp hx).resolve_left xa)
   rw [card_insert_of_notMem nxa, card_insert_of_notMem na] at low
-  exact ctx.miss D st.o ((le_antisymm st.bound low).trans size)
+  exact ctx.cut_gap st (mem_insert_self ..) (insert_subset_insert z (erase_subset _ _)) size
+    ((le_antisymm st.bound low).trans size)
 
 /-- The route entering the clique from P is shorter than any route
 that first visits x. -/

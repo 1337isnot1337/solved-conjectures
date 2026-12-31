@@ -8,14 +8,23 @@ open Finset
 
 variable {V : Type*} [Fintype V] [DecidableEq V]
 
+/-- The cut argument only needs to exclude the target in orientations
+where z is a selected sink. The initial clique condition is imposed
+separately for every order on the remaining vertices. -/
+structure ApexGap (U : Arcs V) (t : ℕ) (z : V) : Prop where
+  ends : ∀ r, PathOrder U (univ \ {z}) r →
+    Clique U (before (univ \ {z}) r (t-2)) ∧ ∀ x ∈ before (univ \ {z}) r (t-2), ¬ U z x
+  avoid : ∀ D, Orients U D → (∀ v, ¬ D z v) →
+    ∀ S, General D S → z ∈ S → S.card = t → score D ≠ t
+
 /-- The vertices other than z split into an initial path P from p to e
 and a clique X. The path extends one step to x in the clique. -/
 structure LeafCtx (U : Arcs V) (t : ℕ) (z : V) (X P : Finset V)
     (r : V → ℕ) (e x p : V) : Prop where
   sym : ∀ u v, U u v ↔ U v u
   loopless : ∀ u, ¬ U u u
-  miss : Bip.Missing U t
-  high : t ≤ cap U univ
+  miss : ApexGap U t z
+  high : t ≤ Fintype.card V
   low : 3 ≤ t
   cover : P = univ \ insert z X
   out : z ∉ X
@@ -33,6 +42,26 @@ structure LeafCtx (U : Arcs V) (t : ℕ) (z : V) (X P : Finset V)
   edge : U e x
   hit : ∃ v ∈ P, U z v
   start : ¬ U z p
+
+/-- If the cut bound is attained, all vertices off the path are
+selected. In particular z, isolated on that side, is a selected sink. -/
+theorem LeafCtx.cut_gap {U D : Arcs V} {X P H : Finset V}
+    {z e x p : V} {t : ℕ} {r : V → ℕ}
+    (ctx : LeafCtx U t z X P r e x p) (st : Bip.State U H D)
+    (hz : z ∈ H) (sub : H ⊆ insert z X) (size : H.card + 2 = t) :
+    score D ≠ t := by
+  intro eq
+  obtain ⟨S,gen,n⟩ := score_max D
+  have parts := card_inter_add_card_sdiff S H
+  have few := st.path_count gen
+  have all : H ⊆ S := inter_eq_right.mp
+    (eq_of_subset_of_card_le inter_subset_right (by omega))
+  refine ctx.miss.avoid D st.o ?_ S gen (all hz) (n.trans eq) eq
+  intro v zv
+  have edge := (st.o _ _).1 zv
+  rcases mem_insert.mp (sub (st.closed hz zv)) with rfl | vx
+  · exact ctx.loopless _ edge
+  exact ctx.anti v vx edge
 
 end GPInterval.Rank.Pair.Top
 

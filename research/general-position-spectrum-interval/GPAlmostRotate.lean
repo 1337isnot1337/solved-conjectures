@@ -126,7 +126,7 @@ theorem almost_rotate (ctx : LeafCtx U t z X P r e x p) (last : LastHit U P r z 
       (∀ j ∈ P', s j ≤ s c → j ∈ P ∧ s j = r j) ∧
       w ∈ P ∧ r l < r w ∧ w ∈ X'.erase x' := by
   obtain ⟨s,w,path,keep,hw,late,sw⟩ := rotated_path ctx hy hl ly le
-  obtain ⟨X',P',e',x',p',next,spl⟩ := leaf_path ctx.sym ctx.loopless rfl path last.adj
+  obtain ⟨X',P',e',x',p',next,spl⟩ := leaf_gap_path ctx.sym ctx.loopless rfl path last.adj
     ctx.low ctx.high ctx.miss
   obtain ⟨dis,cover⟩ := path_partition ctx
   obtain ⟨dis',cover'⟩ := path_partition next

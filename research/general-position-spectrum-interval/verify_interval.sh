@@ -54,7 +54,20 @@ modules=(GPProfiles GPPaths GPClones GPJoins GPGeodesics GPShortJoins GPLongJoin
          GPAlmostRotate GPAlmostFinish GPAlmostIsolated GPAlmost
          GPCycleBase GPCyclePaths GPCycleBands GPCycleInterval GPCycleCover
          GPCycleTransit GPCycleSelection GPCycleSplits GPCycleWeights GPCycleGates
-         GPCycleExterior GPCycleThird GPCycleLong GPCycleShort GPCycleMinimum)
+         GPCycleExterior GPCycleThird GPCycleLong GPCycleShort GPCycleMinimum
+         GPModuleDefs GPModuleGlue GPModuleLift GPModuleEnds GPModuleHigh
+         GPModuleMiddle GPModulePath GPModuleRoutes GPModuleCases GPModuleMoveBase
+         GPModuleMove GPModuleSmall GPModuleThree GPModule GPModuleExample
+         GPSplitDefs GPSplitScore GPSplitCapacity GPSplitEnds
+         GPSplitGain GPSplitTail GPSplitHigh GPSplitLow
+         GPSplitLeaf GPSplit
+         GPFourOrder GPFourWalk GPFourTriple GPFourAway
+         GPSingleDefs GPSingleMiddle GPSingleRotate GPSingleOuter GPFour
+         GPCutStrong GPCutRoutes GPCutRooted GPCutForward GPCutOrder
+         GPCutAvoid GPCutSink GPCutBound GPCutThree GPCutParts GPCutInterval
+         GPContactEndOrder GPContactEndPath GPContactEndRoutes GPContactEndReach
+         GPContactEndPairs GPContactEndMove GPContactEndCases
+         GPContactEndSmall GPContactEndThree GPContactEnd)
 cat > Audit.lean <<'LEAN'
 import GPGeodesics
 import GPValueTwo
@@ -90,6 +103,10 @@ import GPApexGeoSpectrum
 import GPAlmost
 import GPCycleCover
 import GPCycleMinimum
+import GPModuleExample
+import GPFour
+import GPCutInterval
+import GPContactEnd
 
 open GPInterval Finset
 variable {V : Type*} [Fintype V]
@@ -904,6 +921,278 @@ example {m i j k : ℕ} (C : Copies.Cycle V m) (hm : 5 ≤ m) (top : C.Top i j k
     (big : 2 ≤ C.size i) (one : C.size j = 1) (t : ℕ) :
     (∃ D, Orients C.graph D ∧ score D = t) ↔ (C.size i + 1)/2 + 1 ≤ t ∧ t ≤ Fintype.card V - m%2 :=
   C.one_enlarged hm top big one t
+
+omit adj in
+example (z : V) (path : HasPath U (univ \ {z})) (touch : ∃ v, U z v)
+    (s : ℕ) (lo : 3 ≤ s) (hi : s ≤ Fintype.card V)
+    (ends : ∀ r, PathOrder U (univ \ {z}) r →
+      Pair.Clique U (Pair.before (univ \ {z}) r (s-2)) ∧
+      ∀ x ∈ Pair.before (univ \ {z}) r (s-2), ¬ U z x) :
+    ∃ D S, Orients U D ∧ (∀ x, ¬ D z x) ∧ General D S ∧ z ∈ S ∧
+      S.card = s ∧ score D = s :=
+  Pair.Top.apex_selected_sink sym loopless z path touch s lo hi ends
+
+omit adj in
+example (A B : Finset V) (cover : A ∪ B = univ) (dis : Disjoint A B)
+    (hom : ∀ a ∈ A, ∀ b ∈ B, ∀ c ∈ B, U a b ↔ U a c)
+    (z : V) (hz : z ∈ B) (D : Arcs V) (o : Orients U D)
+    (into : ∀ a ∈ A, ∀ b ∈ B, U a b → D a b) :
+    score D = max (scoreOn D A) (Pair.Top.sinkScore U D A z + scoreOn D B) :=
+  Pair.Top.module_score ⟨sym,loopless,cover,dis,hom⟩ hz o into
+
+omit adj in
+example (A B : Finset V) (cover : A ∪ B = univ) (dis : Disjoint A B)
+    (hom : ∀ a ∈ A, ∀ b ∈ B, ∀ c ∈ B, U a b ↔ U a c)
+    (path : HasPath U A) (bn : B.Nonempty)
+    (t : ℕ) (lo : cap U B + 2 ≤ t) (hi : t ≤ cap U univ) :
+    ∃ D, Orients U D ∧ score D = t :=
+  module_upper_band U sym loopless A B cover dis hom path bn t lo hi
+
+omit adj in
+example (A B : Finset V) (cover : A ∪ B = univ) (dis : Disjoint A B)
+    (hom : ∀ a ∈ A, ∀ b ∈ B, ∀ c ∈ B, U a b ↔ U a c)
+    (path : HasPath U A) (other : HasPath U B) (touch : ∃ a ∈ A, ∃ b ∈ B, U a b)
+    (t : ℕ) (lo : 3 ≤ t) (hi : t ≤ cap U univ) :
+    ∃ D, Orients U D ∧ score D = t :=
+  traceable_module_band U sym loopless A B cover dis hom path other touch t lo hi
+
+omit adj in
+example (A B : Finset V) (cover : A ∪ B = univ) (dis : Disjoint A B)
+    (hom : ∀ a ∈ A, ∀ b ∈ B, ∀ c ∈ B, U a b ↔ U a c)
+    (path : HasPath U A) (other : HasPath U B) :
+    ∀ D E, Orients U D → Orients U E → ∀ t, score D ≤ t → t ≤ score E →
+      ∃ F, Orients U F ∧ score F = t :=
+  traceable_module_interval U sym loopless A B cover dis hom path other
+
+omit sym loopless adj [DecidableEq V] in
+example (T : Finset (Fin 7)) (path : HasPath Pair.Top.ThreeArms.graph T) : T.card ≤ 5 :=
+  Pair.Top.ThreeArms.path_bound T path
+
+omit sym loopless adj [DecidableEq V] in
+example (t : ℕ) :
+    (∃ D, Orients Pair.Top.ThreeArms.graph D ∧ score D = t) ↔ 3 ≤ t ∧ t ≤ 7 :=
+  Pair.Top.ThreeArms.spectrum t
+
+omit adj in
+example (A B : Finset V) (cover : A ∪ B = univ) (dis : Disjoint A B)
+    (a b : V) (ha : a ∈ A) (hb : b ∈ B) (ab : U a b)
+    (cross : ∀ x ∈ A, ∀ y ∈ B, U x y ↔ U x b ∧ U y a)
+    (D : Arcs V) (o : Orients U D) (into : ∀ x ∈ A, ∀ y ∈ B, U x y → D x y) :
+    score D = max (max (scoreOn D A + Pair.Top.awayScore U (Bip.rev D) B a)
+        (Pair.Top.awayScore U D A b + scoreOn (Bip.rev D) B))
+      (Pair.Top.sinkScore U D A b + Pair.Top.sinkScore U (Bip.rev D) B a) :=
+  Pair.Top.split_score ⟨sym,loopless,cover,dis,ha,hb,ab,cross⟩ o into
+
+omit adj in
+example (A B Z C : Finset V) (cover : A ∪ B = univ) (dis : Disjoint A B)
+    (cross : ∀ x ∈ A, ∀ y ∈ B, U x y ↔ x ∈ Z ∧ y ∈ C)
+    (path : HasPath U A) (bn : B.Nonempty)
+    (t : ℕ) (lo : cap U B + 2 ≤ t) (hi : t ≤ cap U univ) :
+    ∃ D, Orients U D ∧ score D = t :=
+  split_upper_band U sym loopless A B Z C cover dis cross path bn t lo hi
+
+omit adj in
+example (A B : Finset V) (cover : A ∪ B = univ) (dis : Disjoint A B)
+    (a b : V) (ha : a ∈ A) (hb : b ∈ B) (ab : U a b)
+    (cross : ∀ x ∈ A, ∀ y ∈ B, U x y ↔ U x b ∧ U y a)
+    (path : HasPath U A) (other : HasPath U B)
+    (hard : ∀ r, PathOrder U A r → ∀ x ∈ A, r x = 0 → ¬ U x b)
+    (t : ℕ) (lo : 4 ≤ t) (hi : t ≤ cap U B + 1)
+    (miss : ∀ F, Orients U F → score F ≠ t) (E : Arcs V) (e : Orients U E) :
+    max (scoreOn E B) (Pair.Top.sinkScore U E B a + 1) ≠ t - 1 := by
+  obtain ⟨small,large⟩ := Pair.Top.split_reduce
+    ⟨sym,loopless,cover,dis,ha,hb,ab,cross⟩ path other hard t lo hi miss e
+  have := Pair.Top.sinkScore_le U E (disjoint_left.mp dis ha)
+  omega
+
+omit adj in
+example (A B : Finset V) (cover : A ∪ B = univ) (dis : Disjoint A B)
+    (a b : V) (ha : a ∈ A) (hb : b ∈ B) (ab : U a b)
+    (cross : ∀ x ∈ A, ∀ y ∈ B, U x y ↔ U x b ∧ U y a)
+    (path : HasPath U A) (other : HasPath U B) (hi : 4 ≤ cap U univ) :
+    ∃ D, Orients U D ∧ score D = 4 :=
+  Pair.Top.split_four ⟨sym,loopless,cover,dis,ha,hb,ab,cross⟩ path other hi
+
+omit adj in
+example (A B : Finset V) (cover : A ∪ B = univ) (dis : Disjoint A B)
+    (a b : V) (ha : a ∈ A) (hb : b ∈ B) (ab : U a b)
+    (cross : ∀ x ∈ A, ∀ y ∈ B, U x y ↔ U x b ∧ U y a)
+    (path : HasPath U A) (other : HasPath U B)
+    (hard : ∀ r, PathOrder U A r → ∀ x ∈ A, r x = 0 → ¬ U x b)
+    (one : ∀ y ∈ B, U y a → y = b) (t : ℕ) (lo : 4 ≤ t) (hi : t ≤ cap U univ) :
+    ∃ D, Orients U D ∧ score D = t :=
+  Pair.Top.split_hard ⟨sym,loopless,cover,dis,ha,hb,ab,cross⟩ path other hard t lo hi (.inl one)
+
+omit adj in
+example (A B : Finset V) (cover : A ∪ B = univ) (dis : Disjoint A B)
+    (a b : V) (ha : a ∈ A) (hb : b ∈ B) (ab : U a b)
+    (only : ∀ x ∈ A, ∀ y ∈ B, U x y → x = a ∧ y = b)
+    (D : Arcs V) (o : Orients U D) (two : score D ≤ 2) :
+    HasPath U univ :=
+  bridge_two_path sym loopless cover dis ha hb ab only o two
+
+omit adj in
+example (A B : Finset V) (cover : A ∪ B = univ) (dis : Disjoint A B)
+    (a b : V) (ha : a ∈ A) (hb : b ∈ B) (ab : U a b)
+    (only : ∀ x ∈ A, ∀ y ∈ B, U x y → x = a ∧ y = b)
+    (path : HasPath U A) (other : HasPath U B)
+    (t : ℕ) (lo : 4 ≤ t) (hi : t ≤ cap U univ) :
+    ∃ D, Orients U D ∧ score D = t :=
+  bridge_parts_band U sym loopless A B cover dis a b ha hb ab only path other t lo hi
+
+omit adj in
+example (A B : Finset V) (cover : A ∪ B = univ) (dis : Disjoint A B)
+    (a b : V) (ha : a ∈ A) (hb : b ∈ B) (ab : U a b)
+    (only : ∀ x ∈ A, ∀ y ∈ B, U x y → x = a ∧ y = b)
+    (path : HasPath U A) (other : HasPath U B) :
+    ∀ D E, Orients U D → Orients U E → ∀ t, score D ≤ t → t ≤ score E →
+      ∃ F, Orients U F ∧ score F = t :=
+  bridge_parts_interval U sym loopless A B cover dis a b ha hb ab only path other
+
+omit adj in
+example (A B : Finset V) (cover : A ∪ B = univ) (dis : Disjoint A B)
+    (a b : V) (ha : a ∈ A) (hb : b ∈ B) (ab : U a b)
+    (cross : ∀ x ∈ A, ∀ y ∈ B, U x y ↔ U x b ∧ U y a)
+    (path : HasPath U A) (hard : ∀ r, PathOrder U A r → ∀ x ∈ A, r x = 0 → ¬ U x b)
+    (x : V) (hx : x ∈ A) (xb : U x b) (xa : x ≠ a) :
+    ∃ D, Orients U D ∧ scoreOn D A = 3 ∧ Pair.Top.sinkScore U D A b = 3 :=
+  Pair.Top.four_triple ⟨sym,loopless,cover,dis,ha,hb,ab,cross⟩ path hard
+    (fun h => xa (h x hx xb))
+
+omit adj in
+example (A B : Finset V) (cover : A ∪ B = univ) (dis : Disjoint A B)
+    (a b : V) (ha : a ∈ A) (hb : b ∈ B) (ab : U a b)
+    (cross : ∀ x ∈ A, ∀ y ∈ B, U x y ↔ U x b ∧ U y a)
+    (path : HasPath U A) (other : HasPath U B)
+    (hard : ∀ r, PathOrder U A r → ∀ x ∈ A, r x = 0 → ¬ U x b)
+    (x : V) (hx : x ∈ A) (xb : U x b) (xa : x ≠ a)
+    (t : ℕ) (lo : 4 ≤ t) (hi : t ≤ cap U univ) :
+    ∃ D, Orients U D ∧ score D = t :=
+  Pair.Top.four_hard ⟨sym,loopless,cover,dis,ha,hb,ab,cross⟩ path other hard
+    (fun h => xa (h x hx xb)) t lo hi
+
+omit adj in
+example (A B Z C : Finset V) (cover : A ∪ B = univ) (dis : Disjoint A B)
+    (za : Z ⊆ A) (cb : C ⊆ B) (cross : ∀ x ∈ A, ∀ y ∈ B, U x y ↔ x ∈ Z ∧ y ∈ C)
+    (path : HasPath U A) (other : HasPath U B) (left : 2 ≤ Z.card) (right : 2 ≤ C.card)
+    (t : ℕ) (lo : 4 ≤ t) (hi : t ≤ cap U univ) :
+    ∃ D, Orients U D ∧ score D = t :=
+  split_multiple_band U sym loopless A B Z C cover dis za cb cross path other left right t lo hi
+
+omit adj in
+example (A B : Finset V) (cover : A ∪ B = univ) (dis : Disjoint A B)
+    (a b : V) (ha : a ∈ A) (hb : b ∈ B) (ab : U a b)
+    (cross : ∀ x ∈ A, ∀ y ∈ B, U x y ↔ U x b ∧ U y a)
+    (path : HasPath U A) (only : ∀ x ∈ A, U x b → x = a) (size : 4 ≤ A.card)
+    (hard : ∀ r, PathOrder U A r → ∀ x ∈ A, r x = 0 → ¬ U x b) :
+    ∃ D, Orients U D ∧ scoreOn D A ≤ 3 ∧
+      (3 ≤ Pair.Top.sinkScore U D A b ∨ 2 ≤ Pair.Top.awayScore U D A b) :=
+  Pair.Top.single_good ⟨sym,loopless,cover,dis,ha,hb,ab,cross⟩ path only size hard
+
+omit adj in
+example (A B : Finset V) (cover : A ∪ B = univ) (dis : Disjoint A B)
+    (a b : V) (ha : a ∈ A) (hb : b ∈ B) (ab : U a b)
+    (cross : ∀ x ∈ A, ∀ y ∈ B, U x y ↔ U x b ∧ U y a)
+    (path : HasPath U A) (other : HasPath U B)
+    (t : ℕ) (lo : 4 ≤ t) (hi : t ≤ cap U univ) :
+    ∃ D, Orients U D ∧ score D = t :=
+  Pair.Top.split_band ⟨sym,loopless,cover,dis,ha,hb,ab,cross⟩ path other t lo hi
+
+omit adj in
+example (A B Z C : Finset V) (cover : A ∪ B = univ) (dis : Disjoint A B)
+    (za : Z ⊆ A) (cb : C ⊆ B) (cross : ∀ x ∈ A, ∀ y ∈ B, U x y ↔ x ∈ Z ∧ y ∈ C)
+    (path : HasPath U A) (other : HasPath U B) (left : Z.Nonempty) (right : C.Nonempty)
+    (t : ℕ) (lo : 4 ≤ t) (hi : t ≤ cap U univ) :
+    ∃ D, Orients U D ∧ score D = t :=
+  split_parts_band U sym loopless A B Z C cover dis za cb cross path other left right t lo hi
+
+omit sym loopless adj [DecidableEq V] in
+example (D : Arcs V) (small : score D ≤ 2)
+    (cut : ∀ u v, v ∈ X → D u v → u ∈ X)
+    (x y : V) (hx : x ∈ X) (hy : y ∉ X) (edge : D x y) :
+    ∃ r, PathOrder D X r ∧ r x + 1 = X.card :=
+  directed_cut_order small cut hx hy edge
+
+omit sym loopless adj [DecidableEq V] in
+example (D : Arcs V) (small : score D ≤ 2)
+    (cut : ∀ u v, v ∈ X → D u v → u ∈ X)
+    (x y : V) (hx : x ∈ X) (hy : y ∉ X) (edge : D x y) :
+    ∃ r, PathOrder D univ r ∧ r x + 1 = r y ∧ r y = X.card :=
+  directed_cut_path small cut hx hy edge
+
+omit sym loopless adj [DecidableEq V] in
+example (D : Arcs V) (o : Orients U D) (small : score D ≤ 2)
+    (conn : ∀ S : Finset V, S.Nonempty → S ≠ univ → ∃ x ∈ S, ∃ y ∉ S, U x y) :
+    (∀ a b, ∃ n, Walk D n a b) ∨ HasPath U univ :=
+  strong_or_path o small conn
+
+omit loopless adj [DecidableEq V] in
+example (D : Arcs V) (o : Orients U D) (small : score D ≤ 2)
+    (conn : ¬ DisconnectedOn U univ) :
+    (∀ a b, ∃ n, Walk D n a b) ∨ HasPath U univ :=
+  strong_or_path_connected sym o small conn
+
+omit adj [DecidableEq V] in
+example (A B : Finset V) (z : V) (za : z ∈ A) (zb : z ∈ B)
+    (only : ∀ u ∈ A, u ∈ B → u = z) (span : ∀ u, u ∈ A ∨ u ∈ B)
+    (edges : ∀ u v, U u v → (u ∈ A ∧ v ∈ A) ∨ (u ∈ B ∧ v ∈ B))
+    (left : ∃ u ∈ A, u ≠ z) (right : ∃ v ∈ B, v ≠ z)
+    (conn : ¬ DisconnectedOn U univ) (path : HasPath U A)
+    (D : Arcs V) (o : Orients U D) (small : score D ≤ 2) :
+    ∃ E, Orients U E ∧ score E = 3 :=
+  cut_vertex_three ⟨sym,loopless,za,zb,only,span,edges,left,right⟩ conn path o small
+
+omit adj in
+example (A B : Finset V) (cover : A ∪ B = univ) (dis : Disjoint A B)
+    (path : HasPath U A) (other : HasPath U B) (z : V)
+    (cut : DisconnectedOn U (univ.erase z)) :
+    ∃ H K, Joint U H K z ∧ HasPath U H :=
+  Joint.of_partition sym loopless cover dis path other cut
+
+omit adj in
+example (A B : Finset V) (cover : A ∪ B = univ) (dis : Disjoint A B)
+    (path : HasPath U A) (other : HasPath U B) (z : V)
+    (conn : ¬ DisconnectedOn U univ) (cut : DisconnectedOn U (univ.erase z))
+    (D : Arcs V) (o : Orients U D) (small : score D ≤ 2) :
+    ∃ E, Orients U E ∧ score E = 3 :=
+  cut_parts_three sym loopless conn cut cover dis path other o small
+
+omit adj in
+example (A B Z C : Finset V) (cover : A ∪ B = univ) (dis : Disjoint A B)
+    (za : Z ⊆ A) (cb : C ⊆ B) (cross : ∀ x ∈ A, ∀ y ∈ B, U x y ↔ x ∈ Z ∧ y ∈ C)
+    (path : HasPath U A) (other : HasPath U B) (left : Z.Nonempty) (right : C.Nonempty)
+    (z : V) (cut : DisconnectedOn U (univ.erase z)) : Interval U :=
+  cut_split_interval U sym loopless A B Z C cover dis za cb cross path other left right z cut
+
+omit adj in
+example (A B Z C : Finset V) (cover : A ∪ B = univ) (dis : Disjoint A B)
+    (za : Z ⊆ A) (cb : C ⊆ B) (cross : ∀ x ∈ A, ∀ y ∈ B, U x y ↔ x ∈ Z ∧ y ∈ C)
+    (path : HasPath U A) (left : Z.Nonempty) (right : 2 ≤ C.card)
+    (s : V → ℕ) (order : PathOrder U B s) (h : V) (hc : h ∈ C) (last : s h + 1 = B.card)
+    (D : Arcs V) (o : Orients U D) (low : score D ≤ 2) :
+    ∃ E, Orients U E ∧ score E = 3 :=
+  split_contact_end_right_three U sym loopless A B Z C cover dis za cb cross path left right
+    ⟨s,order,h,hc,last⟩ D o low
+
+omit adj in
+example (A B Z C : Finset V) (cover : A ∪ B = univ) (dis : Disjoint A B)
+    (za : Z ⊆ A) (cb : C ⊆ B) (cross : ∀ x ∈ A, ∀ y ∈ B, U x y ↔ x ∈ Z ∧ y ∈ C)
+    (path : HasPath U A) (other : HasPath U B) (left : 2 ≤ Z.card) (right : 2 ≤ C.card)
+    (endpoint : (∃ r, PathOrder U A r ∧ ∃ a ∈ Z, r a + 1 = A.card) ∨
+      (∃ s, PathOrder U B s ∧ ∃ b ∈ C, s b + 1 = B.card))
+    (D : Arcs V) (o : Orients U D) (two : score D = 2) :
+    ∃ E, Orients U E ∧ score E = 3 :=
+  split_contact_end_three U sym loopless A B Z C cover dis za cb cross path other left right
+    endpoint D o two
+
+omit adj in
+example (A B Z C : Finset V) (cover : A ∪ B = univ) (dis : Disjoint A B)
+    (za : Z ⊆ A) (cb : C ⊆ B) (cross : ∀ x ∈ A, ∀ y ∈ B, U x y ↔ x ∈ Z ∧ y ∈ C)
+    (path : HasPath U A) (other : HasPath U B) (left : 2 ≤ Z.card) (right : 2 ≤ C.card)
+    (endpoint : (∃ r, PathOrder U A r ∧ ∃ a ∈ Z, r a + 1 = A.card) ∨
+      (∃ s, PathOrder U B s ∧ ∃ b ∈ C, s b + 1 = B.card)) : Interval U :=
+  split_contact_end_interval U sym loopless A B Z C cover dis za cb cross path other left right
+    endpoint
 LEAN
 lean --version | grep -F 'version 4.35.0,'
 for module in "${modules[@]}"; do
@@ -921,12 +1210,12 @@ for module in "${modules[@]}"; do
         /^theorem / {print "#print axioms " ns "." $2}
     ' "$module.lean" >> Audit.lean
 done
-test "${#modules[@]}" -eq 236
+test "${#modules[@]}" -eq 291
 grep -Fxq '#print axioms GPInterval.Rank.Pair.Top.mem_remaining' Audit.lean
-test "$(grep -c '^example ' Audit.lean)" -eq 112
-test "$(grep -c '^#print axioms ' Audit.lean)" -eq 794
+test "$(grep -c '^example ' Audit.lean)" -eq 144
+test "$(grep -c '^#print axioms ' Audit.lean)" -eq 1022
 lean -j1 -M2200 -DwarningAsError=true Audit.lean | tee audit.txt
 allowed='does not depend on any axioms$|depends on axioms: \[propext(, Classical\.choice)?(, Quot\.sound)?\]$'
-test "$(grep -Ec "$allowed" audit.txt)" -eq 794
-echo 'Checked 112 conclusions and 794 axiom reports.'
+test "$(grep -Ec "$allowed" audit.txt)" -eq 1022
+echo 'Checked 144 conclusions and 1022 axiom reports.'
 leanchecker -v "${modules[@]}"

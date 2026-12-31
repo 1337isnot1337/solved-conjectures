@@ -161,7 +161,9 @@ theorem almost_failure {b : V → ℕ} (ctx : LeafCtx U t z X P r e x p)
     rw [card_insert_of_notMem (fun h => ctx.out (mem_of_mem_erase h)),
       card_erase_add_one ctx.hx, ctx.size] at high
     have := card_erase_add_one xs
-    exact ctx.miss E st.o (by omega)
+    exact ctx.cut_gap st (mem_insert_self ..) (insert_subset_insert z (erase_subset _ _))
+      (by rw [card_insert_of_notMem (fun h => ctx.out (mem_of_mem_erase h)),
+        card_erase_add_one ctx.hx, ctx.size]) (by omega)
   obtain ⟨a, ha, w, _, away, no, bt, i, old, geo⟩ := through same change re g xs two.le bad
   have xq : x ∈ insert x P := mem_insert_self ..
   have wz : w = z := by

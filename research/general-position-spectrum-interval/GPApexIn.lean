@@ -107,6 +107,8 @@ theorem apex_in (ctx : LeafCtx U t z X P r e x p) {c : V}
   rw [card_insert_of_notMem ctx.out] at count
   have := ctx.size
   have := card_erase_add_one xs
-  exact ctx.miss E oe (by omega)
+  have zx : z ≠ x := fun eq => ctx.out (eq.symm ▸ ctx.hx)
+  exact ctx.cut_gap st (mem_erase.mpr ⟨zx,mem_insert_self ..⟩)
+    (erase_subset _ _) (by omega) (by omega)
 
 end GPInterval.Rank.Pair.Top
