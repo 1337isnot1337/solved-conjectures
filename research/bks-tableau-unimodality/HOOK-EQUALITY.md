@@ -4,8 +4,8 @@
 
 ```math
  K=\begin{cases}
- n-4 & \text{if }n\text{ is even},\\
- n-3 & \text{if }n\text{ is odd}.
+ n-4 & \text{if }n\text{ is even},
+ \\ n-3 & \text{if }n\text{ is odd}.
  \end{cases}
 ```
 
