@@ -6600,3 +6600,7 @@ Read the [proof and review](../docs/research-results/skew-schur-width-interlacin
 python3 -B docs/research-results/skew-schur-width-interlacing/verify_width_interlacing_obstruction.py
 python3 -B docs/research-results/skew-schur-width-interlacing/verify_width_interlacing_roots.py
 ```
+
+## Balanced single-sink interfaces
+
+The Lean module [`WoodallSinkInterfaces.lean`](../lean/Conjectures/WoodallSinkInterfaces.lean) proves that capped pieces keep the directed-cut size and that their disjoint dijoins glue. The planarity statement is not formalized. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/woodall-balanced-sink-interfaces/FORMALIZATION.md).
