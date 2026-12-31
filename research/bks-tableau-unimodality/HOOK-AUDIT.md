@@ -350,17 +350,18 @@ The first four power sums of the $`d_i`$ are $`0,M,T,U`$. Checking the eleven ta
 
 For the 15 pair sums they are $`0,4M,2T,3M^2-2U`$. We also have $`d_i\le7`$ and $`d_i+d_j\le12`$ for distinct indices. [HookBounds.lean](HookBounds.lean) proves the following estimates for $`r\ge75`$ and $`ry\ge732`$.
 
-* If $`y>r`$, discard the nonnegative pair terms. The quartic terms give
-  $`(z+r)^4-6z^4-6z^2M+4zT-U`$.
-  For $`0\le z\le r`$ expansion gives $`(z+r)^4-6z^4\ge r^4`$. For $`-2\le z\lt0`$ use $`35(z+r)\ge34r`$ and $`z^4\le16`$ to get a lower bound of $`17r^4/20`$. The quadratic errors are at most $`1600r^2+64(6r^2+310)`$. Including the triple and the constant errors gives a lower bound
-  $`17r^4/20-3844r^2-11520r-1106054\ge0`$.
-* If $`1\le y\le r`$, the arguments $`x`$ for the leading, single and pair terms are $`3r-y,2r-y-d_i,r-y-d_i-d_j`$. Substituting the moments into the quartics gives
+If $`y>r`$, discard the nonnegative pair terms. The quartic terms give
+$`(z+r)^4-6z^4-6z^2M+4zT-U`$.
+For $`0\le z\le r`$ expansion gives $`(z+r)^4-6z^4\ge r^4`$. For $`-2\le z\lt0`$ use $`35(z+r)\ge34r`$ and $`z^4\le16`$ to get a lower bound of $`17r^4/20`$. The quadratic errors are at most $`1600r^2+64(6r^2+310)`$. Including the triple and the constant errors gives a lower bound
+$`17r^4/20-3844r^2-11520r-1106054\ge0`$.
 
-  ```math
-  24ry(r^2-y^2-M)+10y^4+18My^2+4Ty+3(M^2-U).
-  ```
+If $`1\le y\le r`$, the arguments $`x`$ for the leading, single and pair terms are $`3r-y,2r-y-d_i,r-y-d_i-d_j`$. Substituting the moments into the quartics gives
 
-  The negative contributions from $`M,T`$ cost at most $`2r^3 y`$. The sum $`24ry(r^2-y^2)+10y^4`$ is at least $`18r^3y`$ for $`2y\le r`$. For larger $`y`$ it is at least $`10r^3y`$ by $`(r-y)(14r^2+14ry-10y^2)\ge0`$. In the first case $`ry\ge732`$ and in the second $`ry\ge1464`$. Either way the quartic expression is at least $`11712r^2`$. The total error, including the triple, is at most $`11136r^2+3168320`$, which is smaller for $`r\ge75`$.
+```math
+24ry(r^2-y^2-M)+10y^4+18My^2+4Ty+3(M^2-U).
+```
+
+The negative contributions from $`M,T`$ cost at most $`2r^3 y`$. The sum $`24ry(r^2-y^2)+10y^4`$ is at least $`18r^3y`$ for $`2y\le r`$. For larger $`y`$ it is at least $`10r^3y`$ by $`(r-y)(14r^2+14ry-10y^2)\ge0`$. In the first case $`ry\ge732`$ and in the second $`ry\ge1464`$. Either way the quartic expression is at least $`11712r^2`$. The total error, including the triple, is at most $`11136r^2+3168320`$, which is smaller for $`r\ge75`$.
 
 [HookSixSign.lean](HookSixSign.lean) reduces the remaining signs to $`L\le34`$ or $`1\le y\le9`$ with $`35\le L\le366/y`$ and integral $`k`$. [HookSix.lean](HookSix.lean) checks these for the lengths outside the displayed exceptions. It proves failure on the remaining shapes using the verified list or the general sign test. `HookAudit.Six.classification` combines the cases up to six cells in every size.
 
