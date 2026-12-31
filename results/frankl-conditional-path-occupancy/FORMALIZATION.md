@@ -33,4 +33,4 @@ On 31 December 2026 we searched the shared `lean` package and `integrations/` on
 
 The module builds with warnings as errors, and `scripts/verify_lean_target.py` passes on the five theorems above: only `propext`, `Classical.choice` and `Quot.sound`, with stock-kernel replay. No independent review of the statements has been made.
 
-[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the Lean formalization with Claude.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3946) with Claude.
