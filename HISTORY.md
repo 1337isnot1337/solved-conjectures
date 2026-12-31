@@ -1,5 +1,9 @@
 # History
 
+## 31 December 2026 — Conditional Lean proof for Tuza’s conjecture with one spine per triangle (partial)
+
+A new Lean module proves [the packing and cover argument, assuming the weighted lemma](results/tuza-single-spine-triangles/FORMALIZATION.md).
+
 ## 30 December 2026 — Lean proof of Lyon's conjecture
 
 New Lean modules prove [that the transformed gamma median decreases strictly](results/lyon-gamma-median/FORMALIZATION.md) for every positive shape.
