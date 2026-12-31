@@ -16,6 +16,22 @@ Without any restriction on $`m`$, either at least **471 centres per million layo
 
 These are partial results on [Dawkins, Nappo, Tong and Zimbizi, Conjecture 6.1](https://arxiv.org/html/2610.22142v1#S6). The [12 December 2026 coordination note](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7655134056) lists orders 33 and 34 under #155. By [root completion](order-39/README.md#reduction-to-triples) they apply to every minimum proper edge colouring of $`K_{33}`$ and $`K_{34}`$, with any specified singleton in the latter case. A win gives 22 wild edges, two on each triple. The new estimates still permit a positive number of failures after the second exchange.
 
+For several families the second exchange can reach a **win**. See the [mixed circle construction](circle-switches.md), the [fixed exchanges with edge prices](switch-prices.md) and the counts with [31 regular colours](three-teams-33.md), [30 regular colours](three-exceptions-33.md), [29 regular colours](four-exceptions-33.md) or [21 at two homes](two-homes-33.md). Their starting partitions need not be eligible in the sense used below.
+
+[Distance exactly two](two-isolated-triples.md) follows whenever **any** winning partition exists. There are then at least **100** distinct starts from which no single exchange wins but two exchanges on four different triples win in either order. Separately, every specified win can be reached from at least 100 starts failing on two isolated triples. The [Lean proof](WildRepairDistance.lean) checks both implications.
+
+A [bound on distinct starts](repair-density.md) holds for every factorization. If there are $`W`$ winning partitions at a fixed root, at least $`\lceil W/440\rceil`$ partitions at that root require exactly two exchanges. For instance, 29 regular colours give at least **117,840,332** such starts. The [Lean proof](WildDensityFinish.lean) also gives stronger bounds when fewer colours close the same four-set through the root.
+
+[Five triangular prisms](prisms.md) give a family with one common failing start and two fixed exchanges on four different triples. Every single exchange fails, and the two prescribed exchanges win in either order. Each intermediate partition has exactly one failure. The [Lean proof](WildPrismRepairs.lean) checks the outcomes for all permitted matchings.
+
+[Alternating six-cycles](six-cycles.md) give another simultaneous repair with the same pattern of failures. The [Lean proof](WildSixRepairs.lean) covers 462 partner maps. Some examples have at most 27 regular colours even if the root and the teams can be changed.
+
+[Changes on three teams](switched-columns.md) can affect **every** matching. The individual matching test guarantees at least 1,188 different wins, with two-exchange paths to each of them. The example with all 33 colours changed is outside both the row-and-split and the near-regular three-team tests, even after relabelling.
+
+[Switching at all five steps](cycle-moves.md) allows the same two exchanges to win for every choice in the family. Every single exchange fails. In one example the numbers of failures are exactly 7 initially, 2 or 5 after one exchange and 0 after both. [Lean excludes any one-switch description of that example](WildCycleExclude.lean), even with a different root and teams.
+
+[Permuting 55 triangular prisms](sectors.md) allows the home to vary on each of six sets in every matching. At most eleven arbitrary triples of origins suffice for the [Lean theorem](WildSectorFinish.lean). It gives the sharp value **22** at both orders and at least **100** failing starts requiring two exchanges. A count using the orthomorphism graph gives over $`3\cdot10^{48}`$ labelled factorizations up to colour names.
+
 ## The question about two moves
 
 Partition the 33 ordinary vertices into eleven triples. Keep the root on its own. A colour succeeds when its matching connects the blocks after contraction. A win means every colour succeeds. A layout is eligible ($`E`$) if exactly one colour fails, with exactly two components each containing at least two triples. Its failed cut has a smaller side consisting of $`k`$ triples, $`2\le k\le5`$. A forbidden triple consists of the root mate of a colour and both ends of another edge of that colour. Write $`m`$ for their number after removing duplicates, so $`176\le m\le528`$.

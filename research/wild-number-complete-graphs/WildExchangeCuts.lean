@@ -1,4 +1,5 @@
 import WildTwoExchanges
+import Mathlib.Algebra.BigOperators.Fin
 import Mathlib.Data.Fintype.EquivFin
 import Mathlib.Data.Fintype.Powerset
 
@@ -88,11 +89,13 @@ private theorem all_ports (p : Option Port) : p ∈ ports := by
 
 variable {V C : Type*} (F : Factorization V C) (L : Layout V) (c : C)
 
-private def mark (ps : List (Option Port)) : ℕ :=
+private def mask (m : V → V) (ps : List (Option Port)) : ℕ :=
   ps.foldr (fun p acc =>
-    let q := L.symm (F.mate c (L p))
+    let q := L.symm (m (L p))
     (digit (index (p.map Prod.fst)) &&& (full ^^^ digit (index (q.map Prod.fst)))) ||| acc)
     (1 ||| 2^4095)
+
+private def mark := mask L (F.mate c)
 
 private theorem mark_spec (j : Fin 4096) (ps : List (Option Port)) :
     (mark F L c ps).testBit j.val = false ↔
@@ -144,6 +147,15 @@ theorem failedTest_iff : failedTest F L c = true ↔ Fails F L c := by
     have bit := congrArg (fun w : ℕ => w.testBit j.val) eq
     simp only [Nat.testBit_and, h, full_bit, decide_eq_true j.isLt, Bool.false_and] at bit
     contradiction
+
+/-- The same cut test on a partner map, without a surrounding colouring. -/
+def mapTest (m : V → V) : Bool := (mask L m ports &&& full) != full
+
+/-- Transport one matching back along a relabelling of the vertices. -/
+theorem mapTest_iff {W : Type*} (P : Layout W) (e : W ≃ V) :
+    mapTest P (fun x => e.symm (F.mate c (e x))) = true ↔ Fails F (P.trans e) c := by
+  rw [← failedTest_iff]
+  rfl
 
 /-! Test many possible second moves in one integer. At offset 4096 i
 we use another copy of the preceding cut representation. This time both
@@ -358,5 +370,152 @@ theorem winning_spec (ts : List Move) :
     exact Bool.eq_iff_iff.mpr ((passes_iff L G (List.mem_zipIdx_iff_getElem?.mp hw)).trans
       decide_eq_true_iff.symm)
   rw [eq, ← List.filter_map, List.zipIdx_map_fst]
+
+/-! Evaluate an arbitrary list of layouts against one partner map.
+A good bit in every nontrivial position of a block certifies success.
+We need just this implication for the price bound. -/
+
+namespace Bundle
+abbrev Vertex := Fin 34
+
+private def width := 2^2048 - 1
+
+private def half (i : Fin 12) := digit i &&& width
+private def extend (j : Fin 2048) : Fin 4096 := ⟨j.val,by omega⟩
+
+private theorem width_bit (n : ℕ) : width.testBit n = decide (n < 2048) :=
+  Nat.testBit_two_pow_sub_one 2048 n
+
+private theorem half_test (i : Fin 12) (j : Fin 2048) :
+    (half i).testBit j.val = (extend j).val.testBit i.val := by
+  rw [half,Nat.testBit_and,width_bit,decide_eq_true j.isLt,Bool.and_true]
+  exact digit_test i (extend j)
+
+private def line : List (Fin 12) → ℕ
+  | [] => 0
+  | i :: ps => half i ||| (line ps <<< 2048)
+
+variable {n : ℕ} (A : Fin n → Layout Vertex)
+
+def labels (x : Vertex) (i : Fin n) := index (((A i).symm x).map Prod.fst)
+
+def panels (names : Vertex → Fin n → Fin 12) (x : Vertex) : ℕ :=
+  (((List.finRange 34).map fun v => line ((List.finRange n).map (names v)))[x.val]?).getD 0
+
+private theorem get_index {d : ℕ} (i : Fin d) : (List.finRange d)[i.val]? = some i := by
+  simp
+
+private theorem line_bit {ps : List (Fin 12)} {i : ℕ} {P : Fin 12}
+    (hi : ps[i]? = some P) (j : Fin 2048) :
+    (line ps).testBit (2048*i+j.val) = (extend j).val.testBit P.val := by
+  have small : ∀ b : Fin 12, half b < 2^2048 := by decide +kernel
+  induction ps generalizing i with
+  | nil => simp at hi
+  | cons Q ps ih =>
+    cases i with
+    | zero =>
+      simp only [List.getElem?_cons_zero,Option.some.injEq] at hi
+      subst Q
+      rw [line,Nat.testBit_or,Nat.testBit_shiftLeft,Nat.mul_zero,zero_add,
+        decide_eq_false (show ¬ j.val ≥ 2048 by omega),Bool.false_and,Bool.or_false,half_test]
+    | succ i =>
+      simp only [List.getElem?_cons_succ] at hi
+      have high : 2048 ≤ 2048*(i+1)+j.val := by omega
+      rw [line,Nat.testBit_or,Nat.testBit_lt_two_pow ((small _).trans_le
+        (Nat.pow_le_pow_right (by decide : 0 < 2) high)),Bool.false_or,
+        Nat.testBit_shiftLeft,decide_eq_true high,Bool.true_and,
+        show 2048*(i+1)+j.val-2048=2048*i+j.val by omega]
+      exact ih hi
+
+private theorem lines_bit (x : Vertex) (i : Fin n) (j : Fin 2048) :
+    (panels (labels A) x).testBit (2048*i.val+j.val) = true ↔
+    ((A i).symm x).map Prod.fst ∈ side (extend j) := by
+  rw [panels,List.getElem?_map,get_index,Option.map_some,Option.getD_some,
+    line_bit (P := labels A x i) (by rw [List.getElem?_map,get_index]; rfl) j]
+  simp [side,labels]
+
+private def edges (G : Vertex → ℕ) (m : Vertex → Vertex) (vs : List Vertex) :=
+  vs.foldr (fun v t =>
+    if v < m v then ((G v ^^^ G (m v)) ||| t) else t) 0
+
+private def passesHalf (mask i : ℕ) : Bool :=
+  (((mask >>> (2048*i)) &&& width) ||| 1) == width
+
+def pass (G : Vertex → ℕ) (m : Vertex → Vertex) (i : Fin n) :=
+  passesHalf (edges G m (List.finRange 34)) i.val
+
+def safe (m : Vertex → Vertex) (i : Fin n) := pass (panels (labels A)) m i
+
+theorem safe_ok {D : Type*} (B : Factorization Vertex D) (d : D) (i : Fin n)
+    (h : safe A (B.mate d) i = true) : ¬ Fails B (A i) d := by
+  rintro ⟨S,ne,nt,shut⟩
+  let L := A i
+  let flag := fun x => (L.symm x).map Prod.fst
+  have fwd (x) (hx : flag x ∈ S) : flag (B.mate d x) ∈ S := by
+    simpa only [flag,L,Equiv.apply_symm_apply] using shut (L.symm x) hx
+  let U := if none ∈ S then Sᶜ else S
+  have neU : U ≠ ∅ := by
+    unfold U
+    split
+    · simpa using nt
+    exact ne.ne_empty
+  have out : none ∉ U := by
+    unfold U
+    split
+    · exact fun h => (mem_compl.mp h) ‹none ∈ S›
+    exact ‹none ∉ S›
+  have sameSide (x) : flag x ∈ U ↔ flag (B.mate d x) ∈ U := by
+    have e : flag x ∈ S ↔ flag (B.mate d x) ∈ S :=
+      ⟨fwd _,fun hx => by simpa only [B.invol] using fwd _ hx⟩
+    unfold U
+    split
+    · simp only [mem_compl,e]
+    exact e
+  obtain ⟨a,ea⟩ := side_bij.2 U
+  have hi : a.val < 2048 := by
+    by_contra! low
+    apply out
+    rw [← ea]
+    exact mem_filter.mpr ⟨mem_univ _,
+      Nat.testBit_of_two_pow_le_and_two_pow_add_one_gt (i := 11) low a.isLt⟩
+  let j : Fin 2048 := ⟨a.val,hi⟩
+  have nz : j.val ≠ 0 := fun e => neU
+    (ea.symm.trans ((congrArg side (show a=0 from Fin.ext e)).trans empty_side))
+  have z (vs) : (edges (panels (labels A)) (B.mate d) vs).testBit (2048*i.val+j.val) = false := by
+    induction vs with
+    | nil => simp [edges]
+    | cons v vs ih =>
+      have same : (panels (labels A) v).testBit (2048*i.val+j.val) =
+          (panels (labels A) (B.mate d v)).testBit (2048*i.val+j.val) := by
+        apply Bool.eq_iff_iff.mpr
+        rw [lines_bit,lines_bit]
+        rw [show extend j = a from rfl,ea]
+        exact sameSide v
+      unfold edges at ih ⊢
+      rw [List.foldr_cons]
+      split
+      · rw [Nat.testBit_or,Nat.testBit_xor,same,ih]
+        simp
+      exact ih
+  rw [safe,pass,passesHalf,beq_iff_eq] at h
+  have bit := congrArg (fun v : ℕ => v.testBit j.val) h
+  rw [Nat.testBit_or,Nat.testBit_and,Nat.testBit_shiftRight,width_bit,
+    decide_eq_true j.isLt,Bool.and_true,z,Bool.false_or,Nat.testBit_one_eq_true_iff_self_eq_zero] at bit
+  exact nz bit
+
+def damage (G : Vertex → ℕ) (wt : Fin n → ℕ) (m : Vertex → Vertex) :=
+  ((List.finRange n).map fun i => if pass G m i then 0 else wt i).sum
+
+theorem damage_bound {D : Type*} (B : Factorization Vertex D) (d : D) (wt : Fin n → ℕ) :
+    ∑ i ∈ univ.filter (fun j => safe A (B.mate d) j = false), wt i =
+      damage (panels (labels A)) wt (B.mate d) := by
+  rw [sum_filter,Fin.sum_univ_def,damage]
+  unfold safe
+  congr 1
+  apply List.map_congr_left
+  intro i _
+  cases h : pass (panels (labels A)) (B.mate d) i <;> simp
+
+end Bundle
 
 end WildExchange

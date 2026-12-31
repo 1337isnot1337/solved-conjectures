@@ -8,7 +8,12 @@ cd "$work"
 export LEAN_PATH="$work:$LEAN_PATH" LEAN_NUM_THREADS=1
 modules=(WildFourDefs WildExchangeBudget WildExchangePositions WildExchangeCore WildExchangeMass WildExchangeChoices WildTwoExchanges WildExchangeScore
          WildExchangeGreedy WildExchangeMatching WildExchangeSupports WildExchangePoints WildExchangeProduct WildExchangeCycles WildComplete WildThreeDefs WildThreePartition WildColourCuts WildThreeLower WildExchangeLift
-         WildExchangeCuts WildExchangeExample)
+         WildExchangeCuts WildExchangeExample WildExchangeSharp WildExchangeTickets
+         WildCircle WildCircleAffine WildCircleData WildCircleWin WildCircleMix WildCircleDistinct
+         WildCircleMoves WildCircleCount WildCirclePaths WildExchangeForce WildCircleRepairs
+         WildTeamsCost WildTeamsProfiles WildTeamsExcess WildTeamsFees WildTeamsAverage
+         WildTeamsSwaps WildTeamsRepairs WildTeamsThirtyOne WildTeamsOrbits WildTeamsTotal
+         WildSwitchWalks WildSwitchPrice WildSwitchData WildSwitchSquare WildSwitchCheck WildSwitchWin)
 for module in "${modules[@]}"; do
     cp "$here/$module.lean" .
     lean -DElab.async=false -j1 -M5000 -DwarningAsError=true -o "$module.olean" "$module.lean"
@@ -24,6 +29,11 @@ import WildExchangeSupports
 import WildExchangePoints
 import WildExchangeCycles
 import WildExchangeLift
+import WildCircleDistinct
+import WildCircleRepairs
+import WildTeamsTotal
+import WildSwitchSquare
+import WildSwitchWin
 open Finset WildFour WildExchange
 variable {V C : Type*} [Fintype C] [DecidableEq C]
 variable {F : Factorization V C} {L : Layout V} {c : C} {X : Finset Block}
@@ -181,6 +191,71 @@ example {S B : Finset Move} (lo : 2 ≤ X.card) (hi : X.card ≤ 9)
     (large : 8 ≤ S.card) (many : 27 ≤ B.card) (total : 42 ≤ S.card+B.card) :
     45 ≤ ∑ s ∈ S, (B.filter (Separate s)).card :=
   point_pairs lo hi sub subB dis large many total
+
+open WildExchange.Cyclic in
+example (G : Factorization Point C) (nc : Fintype.card C = 33)
+    (h : ∀ d, usesTwo (G.mate d)) :
+    132 ≤ (good G).card ∧ HasWildNumber G.colour 22 ∧
+      HasWildNumber (fun x y => G.colour (some x) (some y)) 22 :=
+  cyclic_two G nc h
+
+open WildExchange.Cyclic in
+example {g h : Action}
+    (same : ∀ x y, name (base.trans (relabel g)) x = name (base.trans (relabel g)) y ↔
+        name (base.trans (relabel h)) x = name (base.trans (relabel h)) y) : g = h :=
+  distinct same
+
+open WildExchange.Cyclic in
+example (G : Factorization Point C) (nc : Fintype.card C = 33)
+    (h : fits G) :
+    ∃ (P : Line) (u s t : Move), P none = none ∧ bad G P ≠ ∅ ∧
+      simple u ∧ simple s ∧ simple t ∧ Separate u s ∧ Separate u t ∧
+      let Q := change (change P u) s
+      let R := change (change P u) t
+      bad G Q = ∅ ∧ bad G R = ∅ ∧ ∃ x y, name Q x = name Q y ∧ name R x ≠ name R y :=
+  Cyclic.repairs G nc h
+
+open WildExchange.Bundle in
+example (G : Factorization Vertex C) (nc : Fintype.card C = 33)
+    (h : twoFrom WildExchange.Example.palette G) :
+    (∃ U : Finset (Fin 196), 5 ≤ U.card ∧ ∀ i ∈ U, bad G (layout i) = ∅) ∧
+    HasWildNumber G.colour 22 ∧
+      HasWildNumber (fun x y : Fin 33 => G.colour x.castSucc y.castSucc) 22 :=
+  ⟨successful G h nc,switched G h nc⟩
+
+open WildExchange.Bundle in
+example :
+    let (s,t) := moves 33
+    twoFrom WildExchange.Example.palette changed ∧
+    bad changed centre = {28} ∧
+    bad changed (change centre s) = {14} ∧
+    bad changed (change centre t) = {1} ∧
+    bad changed (change (change centre s) t) = ∅ ∧
+    change (change centre s) t = change (change centre t) s :=
+  ⟨changed_uses,square⟩
+
+open WildExchange.Cyclic WildExchange.Teams in
+example {S : Type*} (G : Factorization Point C) (nc : Fintype.card C = 33)
+    (U : Finset S) (L : S → Finset Line) (h : Allocation G U L)
+    (closed : ∀ s ∈ U, stable (L s))
+    (root : ∀ s ∈ U, ∀ P ∈ L s, P none = none)
+    (loc : ∀ s ∈ U, ∀ P ∈ L s, position G P) :
+    Three G ∧ HasWildNumber G.colour 22 ∧
+      HasWildNumber (fun x y => G.colour (some x) (some y)) 22 :=
+  Teams.repairs G U L h nc closed root loc
+
+open scoped Classical in
+open WildExchange.Cyclic WildExchange.Teams in
+example {I S : Type*} (G : Factorization Point C)
+    (U : Finset I) (W : I → Finset S) (L : I → S → Finset Line)
+    {T : Point → ℕ} {a : Point}
+    (many : 8 ≤ U.card) (A : ∀ i ∈ U, Allocation G (W i) (L i))
+    (ordered : ∀ i ∈ U, ∀ s ∈ W i, ∀ P ∈ L i s, Ordered T a P)
+    (key : Line → I × S)
+    (keys : ∀ i ∈ U, ∀ s ∈ W i, ∀ P ∈ L i s, key P = (i,s)) :
+    ∃ Z : Finset Line, (∀ P ∈ Z, P none = none ∧ bad G P = ∅) ∧
+      120982740480000 ≤ (Z.image Teams.together).card :=
+  distinct_wins G U W L many A ordered key keys
 LEAN
 
 for module in "${modules[@]}"; do
@@ -191,7 +266,7 @@ for module in "${modules[@]}"; do
     ' "$module.lean" >> Audit.lean
 done
 n=$(grep -c '^#print axioms ' Audit.lean)
-test "$n" -ge 94
+test "$n" -ge 168
 lean -j1 -M5000 -DwarningAsError=true Audit.lean | tee audit.txt
 allowed='does not depend on any axioms$|depends on axioms: \[propext(, Classical\.choice)?(, Quot\.sound)?\]$'
 test "$(grep -Ec "$allowed" audit.txt)" -eq "$n"

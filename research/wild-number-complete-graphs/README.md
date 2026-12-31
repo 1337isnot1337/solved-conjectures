@@ -129,6 +129,35 @@ Either at least 471 centres per million give cost-one moves isolating triples in
 
 These are written partial results with finite checks for the [crossing bound](repair.md#replaying-the-checks) and the [cost-one refinement](cost-one.md#replay). The unrestricted cases at orders 33 and 34 remain open.
 
+### When two exchanges win
+
+Here are sufficient conditions for the sharp wild number **22**, on both graphs at a prescribed root. For the first two, a new perfect matching may take any edges from the union of two old ones. Different new colours can use different pairs.
+
+| Hypothesis | Distinct winning partitions guaranteed | Two exchanges |
+| --- | ---: | --- |
+| [Two cyclic matchings per colour](circle-switches.md), or the more general mixture of row and split matchings | 132 | A failing start with two winning continuations after the same first move |
+| [Two matchings per colour from the thirteen-move example](switch-prices.md) | 5 | A fixed list of 196 pairs of exchanges works for every such recolouring |
+| [Three teams of eleven with at least 31 regular colours](three-teams-33.md) | 120,982,740,480,000 | A failing start with three winning continuations after the same first move |
+| [At least 30 regular colours](three-exceptions-33.md) on three teams of eleven | 16,000,000,000,000 | Two exchanges in either order to each specified win |
+| [At least 29 regular colours](four-exceptions-33.md) on three teams of eleven | 51,849,745,920 | Two exchanges in either order to each specified win |
+| [At least 21 regular colours at two of the homes](two-homes-33.md) on three teams of eleven | 58,000,000,000,000 | Two exchanges in either order to each specified win |
+
+[Lean](verify_two_exchanges.sh) proves the first two statements from the specified factorization hypotheses. The counts for teams of eleven combine written arguments with Lean checks of the [first estimates](three-teams-33.md#verification), the [bounds with three or six special colours](three-exceptions-33.md#verification) and the [four-exception bound](four-exceptions-33.md#verification). The last of these uses a separate finite enumeration when all three teams have an exception. The starts in the first and third rows can depend on the colouring. In the second row the fixed start can itself win.
+
+[Distance exactly two](two-isolated-triples.md) follows whenever **any** winning partition exists. There are then at least **100** distinct starts from which no single exchange wins but two exchanges on four different triples win in either order. Separately, every specified win can be reached from at least 100 starts failing on two isolated triples. The [Lean proof](WildRepairDistance.lean) checks both implications.
+
+A [bound on distinct starts](repair-density.md) holds for every factorization. If there are $`W`$ winning partitions at a fixed root, at least $`\lceil W/440\rceil`$ partitions at that root require exactly two exchanges. For instance, 29 regular colours give at least **117,840,332** such starts. The [Lean proof](WildDensityFinish.lean) also gives stronger bounds when fewer colours close the same four-set through the root.
+
+[Five triangular prisms](prisms.md) give a family with one common failing start and two fixed exchanges on four different triples. Every single exchange fails, and the two prescribed exchanges win in either order. Each intermediate partition has exactly one failure. The [Lean proof](WildPrismRepairs.lean) checks the outcomes for all permitted matchings.
+
+[Alternating six-cycles](six-cycles.md) give another simultaneous repair with the same pattern of failures. The [Lean proof](WildSixRepairs.lean) covers 462 partner maps. Some examples have at most 27 regular colours even if the root and the teams can be changed.
+
+[One six-cycle change per matching](switched-columns.md) permits **all 33 colours to change**. There are at least **1,188** winning partitions and the two-exchange conclusions above apply. The [Lean proof](WildColumnWins.lean) uses an individual condition on each partner map. An example has at most three regular colours for any choice of root and teams.
+
+[Switching at all five steps](cycle-moves.md) allows the same two exchanges to win for every choice in the family. Every single exchange fails. In one example the numbers of failures are exactly 7 initially, 2 or 5 after one exchange and 0 after both. [Lean excludes any one-switch description of that example](WildCycleExclude.lean), even with a different root and teams.
+
+[Permuting 55 triangular prisms](sectors.md) allows the home to vary on each of six sets in every matching. At most eleven arbitrary triples of origins suffice for the [Lean theorem](WildSectorFinish.lean). It gives the sharp value **22** at both orders and at least **100** failing starts requiring two exchanges. A count using the orthomorphism graph gives over $`3\cdot10^{48}`$ labelled factorizations up to colour names.
+
 ## Further work
 
 [Counting surviving subdivisions of nine points](surviving-subdivisions.md) turns a positive margin in the two-frame test into an explicit fraction of winning partitions. The [order-51 proof](order-51/) now covers all 225 counts above 1,050. Combined with the earlier cases, this proves the formula at orders 51 and 52 and completes the range from 47 onward.
