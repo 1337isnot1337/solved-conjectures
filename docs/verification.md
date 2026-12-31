@@ -6600,3 +6600,7 @@ Read the [proof and review](../docs/research-results/skew-schur-width-interlacin
 python3 -B docs/research-results/skew-schur-width-interlacing/verify_width_interlacing_obstruction.py
 python3 -B docs/research-results/skew-schur-width-interlacing/verify_width_interlacing_roots.py
 ```
+
+## Graphs with a narrow non-main spectrum
+
+The Lean module [`NonMainSpectralWidth.lean`](../lean/Conjectures/NonMainSpectralWidth.lean) proves the switching step of the [non-main spectral width result](../results/kelly-ulam-nonmain-spectral-width/README.md) and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/kelly-ulam-nonmain-spectral-width/FORMALIZATION.md).

@@ -196,3 +196,4 @@ These results have a Lean proof of part of the stated claim, or a proof that ass
 | Erdős–Purdy–Straus triangle area ratio | Partial | [Scope](../results/erdos-purdy-straus-areas/FORMALIZATION.md) |
 | Johansen–Helleseth–Kholosha exponential-sum conjectures | Partial | [Scope](../results/johansen-helleseth-kholosha/FORMALIZATION.md) |
 | Minimal bases of orders four and five | Partial | [Scope](../results/erdos-nathanson-simultaneous-orders/FORMALIZATION.md) |
+| Kelly–Ulam reconstruction conjecture: non-main spectral width | Partial | `NonMainSpectralWidth.isomorphic_of_narrow_nonmain` proves that graphs with the same walk vectors and a [narrow non-main spectrum](../results/kelly-ulam-nonmain-spectral-width/FORMALIZATION.md) are isomorphic. The reconstruction of those data from the vertex deck is not formalized. |
