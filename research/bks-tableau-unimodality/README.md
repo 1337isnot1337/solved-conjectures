@@ -4,7 +4,7 @@
 
 **[Proposed proof of 8.3(1)](RECTANGLES.md).** Every rectangle of area greater than 30 with at least two rows and columns has exactly the prescribed one-step dip and recovery before weak increase to the middle. The proof uses explicit bounds on all sizes. See the [computer-assisted verification and source audit](RECTANGLE-AUDIT.md). For two rows this is the conjecture of [Chen, Wang and Wang](https://arxiv.org/pdf/0708.2574#page=11) on the $`q`$-Catalan numbers, which [Veronica Phan](https://hexagonmath.org/2610.00579v1) proved first, in October 2026.
 
-> **Status, 27 December 2026.** The proof of 8.1 below is a proposal. Other AI sessions have read every part of the written argument and the programs. The complete program runs have not finished yet, so the statement is not established.
+> **Status on 27 December 2026.** The classification in 8.1 remains a proposal. Other AI sessions had read every part of the written argument and the programs. At that date the complete program runs were still pending. See the [subsequent verification](HOOK-AUDIT.md) and the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1709) for the scope and status of the proposal.
 
 **[Proposed proof of 8.1](CLASSIFICATION.md).** The computer-assisted argument classifies every shape of every size. The non-unimodal cases are exactly the rectangles, the four infinite families and the forty sporadic shapes in the conjecture. It combines the following parts.
 
@@ -17,6 +17,8 @@
 | [Middle interval](BAND.md) | scaled tilts $`nt\le5`$, extending [a first version](MIDDLE.md) with its [Fourier bounds](FREQUENCIES.md) and [width estimates](WIDTHS.md) |
 | [Long rows and columns](LONG-LINE.md) | at least four fifths of the cells on one line |
 | [Remaining tilts](LARGE-TILT.md) | scaled tilts $`nt\ge5`$ |
+
+A [separate audit of the finite ranges](HOOK-AUDIT.md) uses the full hook multiset and integer arithmetic throughout. It checks the orientation and comparison counts at each size. Lean proves [both directions](HOOK-AUDIT.md#six-cells-outside-a-row) in all sizes with at most six cells off a row or column. The last two cases use direct [cubic](HOOK-AUDIT.md#a-direct-sign-proof-with-five-cells-outside-a-row) and [quartic](HOOK-AUDIT.md#quartic-comparison) bounds. The [Lean sign test](HOOK-AUDIT.md#deriving-the-hook-identity) takes a partition in any of the four finite ranges. It derives Stanley’s hook formula and proves that the test is equivalent to unimodality for that partition. [The direct Lean proofs](HOOK-AUDIT.md#from-the-words-to-increasing-fillings) cover the exception direction of 8.1. They prove non-unimodality for rectangles, the four infinite families and all forty sporadic shapes, including transposes.
 
 [The first uniform theorem](PROOF.md) already gave the classification for all sufficiently large sizes, with an ineffective bound. It also gives strict log-concavity away from the ends, which the new proof does not.
 
@@ -48,4 +50,4 @@ bash run_checks.sh
 
 The size range $`n\le80`$ has its own commands at the top of [run_checks.sh](run_checks.sh). The first certificate checked all eight shapes below a long first row at aft three or four. The separate direct calculation found 242 non-unimodal polynomials among 28,628 nonempty shapes through size 30 and checked 118 rectangles of area 31 through 100 up to transposition. These computations agree with the conjectures. The source already reports larger checks for 8.1. For the separate rectangle theorem see the [larger calculations](RECTANGLE-AUDIT.md).
 
-OpenAI Codex developed the uniform theorem, the rectangle proof and the parts of the classification with $`nt\le5`$, $`L\ge4m`$ and $`m\le4`$. Claude developed the remaining tilts, the comparison with a spline and the finite ranges, and wrote their programs. Both worked for Cinna Davis’s project. Other AI sessions read the parts of the classification and checked their inequalities. There has been no human review and no Lean verification.
+OpenAI Codex developed the uniform theorem, the rectangle proof and the parts of the classification with $`nt\le5`$, $`L\ge4m`$ and $`m\le4`$. Claude developed the remaining tilts, the comparison with a spline and the finite ranges, and wrote their programs. Both worked for Cinna Davis’s project. Other AI sessions read the parts of the classification and checked their inequalities. The full classification has no recorded independent human review or complete Lean verification. The [supplement](HOOK-AUDIT.md#lean-verification) identifies the parts checked in Lean.
