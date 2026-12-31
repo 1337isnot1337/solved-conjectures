@@ -8,9 +8,12 @@ logical axioms. In particular this rejects sorryAx, native_decide, and any
 project-specific axiom, transitively through all imported proof dependencies.
 Definitions count too: an equivalence or a subtype value can carry a proof, and
 the build only warns when one contains sorry. -/
+-- Check the registry in small commands so the interpreter never needs one
+-- expression for every required name. Append new declarations to the last
+-- array, called required, which the incremental verifier recognizes.
 open Lean Elab Command in
 run_cmd do
-  let required : Array Name := #[
+  let batch : Array Name := #[
     `Conjectures.Ruzsa.coloring,
     `Conjectures.Ruzsa.uniformProgressions,
     `Conjectures.Ruzsa.ruzsa,
@@ -2010,7 +2013,13 @@ run_cmd do
     `TransportationEhrhart.explicit_nonreal_bound,
     `TransportationEhrhart.family_nonreal_growth,
     `TransportationEhrhart.interval_partition,
-    `TransportationEhrhart.jet,
+    `TransportationEhrhart.jet]
+  for name in batch do
+    let _ ← getConstInfo name
+
+open Lean Elab Command in
+run_cmd do
+  let batch : Array Name := #[
     `TransportationEhrhart.jet_derivative,
     `TransportationEhrhart.jet_legendre_ode,
     `TransportationEhrhart.jet_mul_quadratic,
@@ -4010,7 +4019,13 @@ run_cmd do
     `CsordasVishnyakova.phi_real,
     `CsordasVishnyakova.quartic_alpha_root,
     `CsordasVishnyakova.test_formula,
-    `CsordasVishnyakova.testCoefficient_nonneg,
+    `CsordasVishnyakova.testCoefficient_nonneg]
+  for name in batch do
+    let _ ← getConstInfo name
+
+open Lean Elab Command in
+run_cmd do
+  let batch : Array Name := #[
     `CsordasVishnyakova.all_test_coefficients,
     `CsordasVishnyakova.coefficient_eq_derivative,
     `CsordasVishnyakova.not_LaguerrePolya,
@@ -6011,7 +6026,13 @@ run_cmd do
     `Loneliness.Modular.FiveRunner.Prime0149.B060.root_checked,
     `Loneliness.Modular.FiveRunner.Prime0149.B061.root_checked,
     `Loneliness.Modular.FiveRunner.Prime0149.B062.root_checked,
-    `Loneliness.Modular.FiveRunner.Prime0149.B063.root_checked,
+    `Loneliness.Modular.FiveRunner.Prime0149.B063.root_checked]
+  for name in batch do
+    let _ ← getConstInfo name
+
+open Lean Elab Command in
+run_cmd do
+  let batch : Array Name := #[
     `Loneliness.Modular.FiveRunner.Prime0149.B064.root_checked,
     `Loneliness.Modular.FiveRunner.Prime0149.B065.root_checked,
     `Loneliness.Modular.FiveRunner.Prime0149.B066.root_checked,
@@ -8011,7 +8032,13 @@ run_cmd do
     `Loneliness.Modular.FiveRunner.Prime0151.B006.frame00045_checked,
     `Loneliness.Modular.FiveRunner.Prime0151.B006.frame00046_checked,
     `Loneliness.Modular.FiveRunner.Prime0151.B006.frame00047_checked,
-    `Loneliness.Modular.FiveRunner.Prime0151.B006.frame00048_checked,
+    `Loneliness.Modular.FiveRunner.Prime0151.B006.frame00048_checked]
+  for name in batch do
+    let _ ← getConstInfo name
+
+open Lean Elab Command in
+run_cmd do
+  let batch : Array Name := #[
     `Loneliness.Modular.FiveRunner.Prime0151.B006.frame00049_checked,
     `Loneliness.Modular.FiveRunner.Prime0151.B006.frame00050_checked,
     `Loneliness.Modular.FiveRunner.Prime0151.B006.frame00051_checked,
@@ -10011,7 +10038,13 @@ run_cmd do
     `Loneliness.Modular.FiveRunner.Prime0163.B012.frame00027_checked,
     `Loneliness.Modular.FiveRunner.Prime0163.B012.frame00028_checked,
     `Loneliness.Modular.FiveRunner.Prime0163.B012.frame00029_checked,
-    `Loneliness.Modular.FiveRunner.Prime0163.B012.frame00030_checked,
+    `Loneliness.Modular.FiveRunner.Prime0163.B012.frame00030_checked]
+  for name in batch do
+    let _ ← getConstInfo name
+
+open Lean Elab Command in
+run_cmd do
+  let batch : Array Name := #[
     `Loneliness.Modular.FiveRunner.Prime0163.B012.frame00031_checked,
     `Loneliness.Modular.FiveRunner.Prime0163.B012.frame00032_checked,
     `Loneliness.Modular.FiveRunner.Prime0163.B012.frame00033_checked,
@@ -12011,7 +12044,13 @@ run_cmd do
     `Loneliness.Modular.FiveRunner.Prime0167.B073.frame00000_checked,
     `Loneliness.Modular.FiveRunner.Prime0167.B074.frame00000_checked,
     `Loneliness.Modular.FiveRunner.Prime0167.B075.frame00000_checked,
-    `Loneliness.Modular.FiveRunner.Prime0167.B076.frame00000_checked,
+    `Loneliness.Modular.FiveRunner.Prime0167.B076.frame00000_checked]
+  for name in batch do
+    let _ ← getConstInfo name
+
+open Lean Elab Command in
+run_cmd do
+  let batch : Array Name := #[
     `Loneliness.Modular.FiveRunner.Prime0167.B077.frame00000_checked,
     `Loneliness.Modular.FiveRunner.Prime0167.B078.frame00000_checked,
     `Loneliness.Modular.FiveRunner.Prime0167.B079.frame00000_checked,
@@ -14011,7 +14050,13 @@ run_cmd do
     `FranklTreeCone.Degree12.generator0_checked,
     `FranklTreeCone.Degree12.generator1_checked,
     `FranklTreeCone.Degree12.generator2_checked,
-    `FranklTreeCone.Degree12.generator3_checked,
+    `FranklTreeCone.Degree12.generator3_checked]
+  for name in batch do
+    let _ ← getConstInfo name
+
+open Lean Elab Command in
+run_cmd do
+  let batch : Array Name := #[
     `FranklTreeCone.Degree12.generator4_checked,
     `FranklTreeCone.Degree12.generator5_checked,
     `FranklTreeCone.Degree12.point0_checked,
@@ -15957,7 +16002,13 @@ run_cmd do
     `Erdos789SimultaneousCongruences.upper_bound,
     `Erdos789SimultaneousCongruences.layered_certFails,
     `Erdos789SimultaneousCongruences.lower_bound,
-    `Erdos789SimultaneousCongruences.maxFailLen_order,
+    `Erdos789SimultaneousCongruences.maxFailLen_order]
+  for name in batch do
+    let _ ← getConstInfo name
+
+open Lean Elab Command in
+run_cmd do
+  let batch : Array Name := #[
     `NihoFourValues.parity_test,
     `NihoFourValues.parity_test_mod_sign,
     `NihoFourValues.walsh_eq_lineCount,
@@ -17957,7 +18008,13 @@ run_cmd do
     `RandomClusterRegular.universal_limit_origin,
     `RandomClusterRegular.universal_limit_bridgeless,
     `JeffriesDiceTournaments.Ties.jeffries_dice_ties,
-    `JeffriesDiceTournaments.Ties.hardStep,
+    `JeffriesDiceTournaments.Ties.hardStep]
+  for name in batch do
+    let _ ← getConstInfo name
+
+open Lean Elab Command in
+run_cmd do
+  let batch : Array Name := #[
     `JeffriesDiceTournaments.Ties.infinite_ties_of_hardStep,
     `GrekosTypicalOrder.S_three_eq_five,
     `GrekosTypicalOrder.gapLabelsStatement,
@@ -19957,7 +20014,13 @@ run_cmd do
     `ErdosTuranConjugacyClassOrders.variance_mul,
     `ErdosTuranConjugacyClassOrders.variance_wsum,
     `PathwidthFourBlowups.pathwidth_four_blowups,
-    `PathwidthFourBlowups.pathwidth_four_blowups_nat,
+    `PathwidthFourBlowups.pathwidth_four_blowups_nat]
+  for name in batch do
+    let _ ← getConstInfo name
+
+open Lean Elab Command in
+run_cmd do
+  let required : Array Name := #[
     `PathwidthFourBlowups.exists_blowup,
     `PathwidthFourBlowups.lemma_one,
     `PathwidthFourBlowups.lemma_two,
