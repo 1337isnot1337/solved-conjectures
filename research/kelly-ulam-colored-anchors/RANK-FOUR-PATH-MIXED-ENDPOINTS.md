@@ -1,8 +1,8 @@
-# Mixed endpoint path: degree-band and split-pencil reductions
+# Mixed endpoint path: nonzero cross response excluded and split-pencil reduction
 
-31 December 2026. Restricted progress on [Kelly–Ulam #1643](https://github.com/1337isnot1337/solved-conjectures/issues/1643), not a completed reconstruction theorem. At walk corank four with full-rank aligned discrepancy, consider the remaining connected four-type path with both shores mixed and their two large types nonadjacent. The nonzero large-endpoint cross-response branch has a forced degree-band alternative. The zero branch forces complementary invariant two-planes and sixteen possible integer coefficient profiles, up to the signed convention below. The arbitrary exterior and actual-card extension are not resolved.
+31 December 2026. Restricted progress on [Kelly–Ulam #1643](https://github.com/1337isnot1337/solved-conjectures/issues/1643), not a completed reconstruction theorem. At walk corank four with full-rank aligned discrepancy, consider the remaining connected four-type path with both shores mixed and their two large types nonadjacent. The nonzero large-endpoint cross-response branch is impossible. The remaining zero branch forces complementary invariant two-planes and sixteen possible integer coefficient profiles, up to the signed convention below. The arbitrary exterior and actual-card extension are not resolved.
 
-## 1. Degree-band restriction for nonzero endpoint cross response
+## 1. Nonzero endpoint cross response is impossible
 
 Use the [path shore bound](RANK-FOUR-PATH-SHORE-BOUND.md). Take separate balanced signed indicators x,w of size four, y,z of size two, with shores (x,y),(w,z). Choose their signs so the discrepancy is
 
@@ -22,7 +22,20 @@ Crucially, the leading adjacency discrepancy between x and w is zero. The litera
 
 If the difference is +1 or -1, the two columns on x must be respectively all-one and all-zero. Such a difference is compatible with equal local degrees. There can be at most two full degree bands and, as shown by the incident y omission's degree histogram, each band is signed-balanced. Thus in the two-band case each has two sites; every high site is joined to all x sites, and every low site to none.
 
-The reverse argument applies since w is also low. Both endpoints cannot have two bands: the forward two-band condition requires the entire x by w-high block to be one, while the reverse condition requires the x-low by w-high block to be zero. Nor can both have one band. A single band on w forces internal y high, since a low y omission has a nonzero leading discrepancy on w and forces two adjacent full degree bands by the low-omission degree-normalization proof. A single band on x likewise forces z high, contradicting adjacency of y,z. Consequently exactly one endpoint has two bands, the other one band. Up to exchanging shores, w has two adjacent signed-balanced bands and x one band. The entire x by w-high block is one, the entire x by w-low block zero. The incident z is high, y low (otherwise adjacent high). This is a necessary alternative; we do not claim it impossible.
+The reverse argument applies since w is also low. Both endpoints cannot have two bands: the forward two-band condition requires the entire x by w-high block to be one, while the reverse condition requires the x-low by w-high block to be zero. Nor can both have one band. A single band on w forces internal y high, since a low y omission has a nonzero leading discrepancy on w and forces two adjacent full degree bands by the low-omission degree-normalization proof. A single band on x likewise forces z high, contradicting adjacency of y,z. Consequently exactly one endpoint has two bands, the other one band. Up to exchanging shores, w has two adjacent signed-balanced bands and x one band. The entire x by w-high block is one, the entire x by w-low block zero. The incident z is high, y low (otherwise adjacent high). We now exclude this alternative.
+
+In unnormalized indicators write the restriction of A as in section 2, with b=2 beta and f=2 phi, beta,phi in {-1,0,1}. The four-site induced adjacency on each endpoint admits the actual rotation supplied by a low omission on the other endpoint. The realigned reflection does not alter the induced adjacency: the signed indicator is its eigenvector, and the orthogonal reflection therefore commutes with that induced matrix. The rotation's skew plane contains the signed indicator, so opposite sites have opposite signs. The only two edge orbits of the rotation are the cycle edges and the opposite-pair matching, acting on the signed indicator by 0 and -1 respectively. This gives d,k in {0,-1}, even though the leading endpoint-to-endpoint discrepancy is zero.
+
+Since z is high, its cyclic plane is span(z,h), where h=phi w-x-y. Directly,
+
+    A h = (phi k+1)w -(d+beta)x -(a+2phi+2beta)y +(2phi^2+3)z.
+
+Invariance implies A h=t h + s z for real t,s. Its w coefficient forces phi!=0, and comparison gives
+
+    t=k+phi=d+beta=a+2phi+2beta,
+    k=a+phi+2beta,   d=a+2phi+beta.
+
+Here a,d,k are all in {0,-1}. If phi=1 and beta>=0, d>=1; if phi=-1 and beta<=0, d<=-2. The only remaining possibility is beta=-phi, giving k=a-phi and d=a+phi. Their difference has absolute value two, again impossible for d,k in {0,-1}. This is a complete contradiction. Thus the large endpoint cross response on K must vanish identically.
 
 ## 2. Exact split-pencil reduction in the zero-cross-response branch
 
@@ -54,6 +67,6 @@ At a z omission realign y by its literal transposition, reflecting exactly x. Th
 
 ## 3. Scope and audit
 
-The cross response here is the restriction to K, not the full entry of the vertex resolvent. The nonzero branch gives a precise degree-band obstruction, but equal local degrees do not alone imply equal full degrees, as explicitly checked in section 1. In the zero branch no assumption of simple global spectrum is needed: repeated roots of the two invariant pencils remain visible on each tiny internal direction. The coefficient arithmetic uses the unnormalized indicator lengths (four and two sites), and the two-plane bases have equal lengths. These arguments are uniform over arbitrary unchanged exterior and parent order. Neither branch is a complete ordinary reconstruction proof.
+The cross response here is the restriction to K, not the full entry of the vertex resolvent. The nonzero branch first forces a precise degree-band obstruction, then contradicts the high internal direction's two-dimensional invariant plane with the endpoint rotation eigenvalue flags. Equal local degrees do not alone imply equal full degrees, as explicitly checked in section 1. In the zero branch no assumption of simple global spectrum is needed: repeated roots of the two invariant pencils remain visible on each tiny internal direction. The coefficient arithmetic uses the unnormalized indicator lengths (four and two sites), and the two-plane bases have equal lengths. These arguments are uniform over arbitrary unchanged exterior and parent order. The nonzero branch is excluded; the zero branch is not yet an ordinary reconstruction proof.
 
 Credit [Stanić](https://doi.org/10.26493/1855-3974.3666.43a), [Wang–Wen–Guo](https://arxiv.org/abs/2408.02488), the earlier campaign's paired-card line and skew support methods, and [ProofAtlas](https://www.proofatlas.ai/collaboration/graph-reconstruction-conjecture/) for its low-corank framework (retained proof inaccessible). [Rutz](https://aixiv.online/abs/2612.12018) proposes a distinct-walk-sequence result; abstract only available here, no priority or validity conclusion. Written self-audit only; retain on research.
