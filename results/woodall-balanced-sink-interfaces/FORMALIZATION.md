@@ -1,6 +1,6 @@
 # Lean formalization of the balanced single-sink interface theorem
 
-[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the Lean formalization with Claude.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3937) with Claude.
 
 **Status: partial.** Lean proves Sections 1 to 3 of the [written proof](PROOF.md): capped pieces keep the directed-cut size, and disjoint dijoins of all pieces glue to disjoint dijoins of the whole digraph. The planarity statement and the example family are not formalized. The only axioms used are `propext`, `Classical.choice` and `Quot.sound`.
 
