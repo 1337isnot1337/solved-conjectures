@@ -2,6 +2,9 @@
 #include <algorithm>
 #include <cassert>
 #include <cstdio>
+#ifdef PATH_COUNTS
+#include <vector>
+#endif
 
 #define COST_ONE
 namespace starting {
@@ -159,6 +162,9 @@ void supports() {
 
 }  // namespace starting
 
+#ifdef PATH_COUNTS
+#include "path-counts.h"
+#else
 namespace repairs {
 #include "repair.cpp"
 
@@ -261,3 +267,4 @@ int main() {
     starting::supports();
     repairs::write_events();
 }
+#endif
