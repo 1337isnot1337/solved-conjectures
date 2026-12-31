@@ -12867,7 +12867,6 @@ modules=(
   Conjectures.ErdosPurdyStrausAreas.Six
   Conjectures.ErdosPurdyStrausAreas
   Conjectures.JohansenHellesethKholosha
-  Conjectures.TuzaInterfaces
   Conjectures.GtzExpansionMatching.Cleaning
   Conjectures.GtzExpansionMatching.Cliques
   Conjectures.GtzExpansionMatching.Defs
@@ -12929,6 +12928,7 @@ modules=(
   Conjectures.LyonGammaMedian.Tails
   Conjectures.LyonGammaMedian.Xi
   Conjectures.LyonGammaMedian
+  Conjectures.TuzaInterfaces
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
