@@ -11,8 +11,8 @@
 | Theorem | Statement |
 | --- | --- |
 | `ReedSubstitution.colorable_subst_iff` | `Q[H]` and the clique blow-up with sizes `χ(H i)` are colourable with the same numbers of colours. |
-| `ReedSubstitution.two_mul_chromatic_le` | `2 χ ≤ |V| + ω`. |
-| `ReedSubstitution.maxDegree_subst`, `cliqueNum_subst` | `Δ(Q[H]) = Δ(H) + |H| Δ(Q)` and `ω(Q[H]) = ω(Q) ω(H)`. |
+| `ReedSubstitution.two_mul_chromatic_le` | `2 χ ≤ n + ω` for a graph on `n` vertices. |
+| `ReedSubstitution.maxDegree_subst`, `cliqueNum_subst` | `Δ(Q[H]) = Δ(H) + n Δ(Q)` with `n` the order of `H`, and `ω(Q[H]) = ω(Q) ω(H)`. |
 | `ReedSubstitution.reed_subst` | If `ω(Q) ≤ Δ(Q)` and the clique blow-up of `Q` by `χ(H)` satisfies Reed's bound, then so does `Q[H]`. |
 | `ReedSubstitution.reed_subst_of_connected` | The same for every connected quotient which is not complete. |
 
