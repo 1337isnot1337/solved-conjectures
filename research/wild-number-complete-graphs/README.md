@@ -129,6 +129,18 @@ Either at least 471 centres per million give cost-one moves isolating triples in
 
 These are written partial results with finite checks for the [crossing bound](repair.md#replaying-the-checks) and the [cost-one refinement](cost-one.md#replay). The unrestricted cases at orders 33 and 34 remain open.
 
+### When two exchanges win
+
+Here are three sufficient conditions for the sharp wild number **22**, on both graphs at a prescribed root. For the first two, a new perfect matching may take any edges from the union of two old ones. Different new colours can use different pairs.
+
+| Hypothesis | Distinct winning partitions guaranteed | Two exchanges |
+| --- | ---: | --- |
+| [Two cyclic matchings per colour](circle-switches.md), or the more general mixture of row and split matchings | 132 | A failing start with two winning continuations after the same first move |
+| [Two matchings per colour from the thirteen-move example](switch-prices.md) | 5 | A fixed list of 196 pairs of exchanges works for every such recolouring |
+| [Three teams of eleven with at least 31 regular colours](three-teams-33.md) | 120,982,740,480,000 | A failing start with three winning continuations after the same first move |
+
+[Lean](verify_two_exchanges.sh) proves the first two statements from the specified factorization hypotheses. The third combines a written counting argument with [Lean checks of the costs, averaging and repairs](three-teams-33.md#verification). The starts in the first and third rows can depend on the colouring. In the second row the fixed start can itself win.
+
 ## Further work
 
 [Counting surviving subdivisions of nine points](surviving-subdivisions.md) turns a positive margin in the two-frame test into an explicit fraction of winning partitions. The [order-51 proof](order-51/) now covers all 225 counts above 1,050. Combined with the earlier cases, this proves the formula at orders 51 and 52 and completes the range from 47 onward.

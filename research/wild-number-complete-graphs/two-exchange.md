@@ -16,6 +16,8 @@ Without any restriction on $`m`$, either at least **471 centres per million layo
 
 These are partial results on [Dawkins, Nappo, Tong and Zimbizi, Conjecture 6.1](https://arxiv.org/html/2610.22142v1#S6). The [12 December 2026 coordination note](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7655134056) lists orders 33 and 34 under #155. By [root completion](order-39/README.md#reduction-to-triples) they apply to every minimum proper edge colouring of $`K_{33}`$ and $`K_{34}`$, with any specified singleton in the latter case. A win gives 22 wild edges, two on each triple. The new estimates still permit a positive number of failures after the second exchange.
 
+For three families the second exchange can reach a **win**. See the [mixed circle construction](circle-switches.md), the [fixed exchanges with edge prices](switch-prices.md) and the [three-team argument](three-teams-33.md). Their starting partitions need not be eligible in the sense used below.
+
 ## The question about two moves
 
 Partition the 33 ordinary vertices into eleven triples. Keep the root on its own. A colour succeeds when its matching connects the blocks after contraction. A win means every colour succeeds. A layout is eligible ($`E`$) if exactly one colour fails, with exactly two components each containing at least two triples. Its failed cut has a smaller side consisting of $`k`$ triples, $`2\le k\le5`$. A forbidden triple consists of the root mate of a colour and both ends of another edge of that colour. Write $`m`$ for their number after removing duplicates, so $`176\le m\le528`$.
