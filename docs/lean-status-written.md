@@ -156,7 +156,6 @@ These results have no checked Lean proof of the stated claim or of a step in its
 | Erdős Matching Conjecture for matroid bases and covers | Not formalized | [Matroid basis families and covers by threshold conditions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-matching-matroid-bases/README.md). |
 | Linial’s path-partition conjecture: joins and substitutions | Not formalized | [Complete bidirected joins, module replacement and transfer through special quotients](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/linial-path-partition-join-closure/README.md). |
 | 1/3–2/3 conjecture | Not formalized | [Total variation for the law of a whole segment of a linear extension](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-third-two-thirds/README.md). |
-| Alon–Tarsi conjecture: fixed autotopism strata | Not formalized | [The signed contribution of strata with even row and column cycles](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-tarsi-autotopism-signed-strata/README.md). |
 | Bollobás–Eldridge–Catlin conjecture | Not formalized | [Packing against matched clusters arranged in cycle factors](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bec-matched-triangle-factors/README.md). |
 | Behzad–Vizing Total Colouring Conjecture | Not formalized | [Gluing criteria and matching certificates for total colorings](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/behzad-vizing-total-coloring/README.md). |
 | Berge’s strong path-partition conjecture: directed cographs | Not formalized | [Optimal path partitions with a prescribed parameter in directed cographs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/berge-strong-directed-cographs/README.md). |
@@ -300,7 +299,7 @@ The [approximate character theorem](../results/ryser-latin-square/) is a written
 
 ### Alon–Tarsi conjecture: fixed autotopism strata
 
-[Proof and audit](../results/alon-tarsi-autotopism-signed-strata/PROOF.md). Structural parity and exact quotient counts for labeled symmetry strata only. No independent review or formalization.
+[Proof and audit](../results/alon-tarsi-autotopism-signed-strata/PROOF.md). Structural parity and exact quotient counts for labeled symmetry strata only. No independent review. [Partial Lean formalization](../results/alon-tarsi-autotopism-signed-strata/FORMALIZATION.md).
 
 ### Kelly–Ulam reconstruction conjecture: non-main spectral width
 

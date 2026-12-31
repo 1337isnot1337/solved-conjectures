@@ -1331,7 +1331,9 @@ python3 -I -B -O results/erdos-matching-matroid-bases/check_nested.py
 
 ## Alon–Tarsi conjecture: fixed autotopism strata
 
-[Proof and audit](../results/alon-tarsi-autotopism-signed-strata/PROOF.md). Structural parity and exact quotient counts for labeled symmetry strata only. No independent review or formalization.
+[Proof and audit](../results/alon-tarsi-autotopism-signed-strata/PROOF.md). Structural parity and exact quotient counts for labeled symmetry strata only. No independent review.
+
+The Lean module [`AutotopismStrata.lean`](../lean/Conjectures/AutotopismStrata.lean) proves the sign criterion and the lift counts and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/alon-tarsi-autotopism-signed-strata/FORMALIZATION.md).
 
 ## Kelly–Ulam reconstruction conjecture: non-main spectral width
 

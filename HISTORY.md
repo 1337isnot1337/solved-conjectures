@@ -1,5 +1,9 @@
 # History
 
+## 31 December 2026 — Lean proof on autotopism strata of Latin squares (partial)
+
+A new Lean module proves [the sign criterion and the quotient lift counts](results/alon-tarsi-autotopism-signed-strata/FORMALIZATION.md).
+
 ## 30 December 2026 — Lean proof of Lyon's conjecture
 
 New Lean modules prove [that the transformed gamma median decreases strictly](results/lyon-gamma-median/FORMALIZATION.md) for every positive shape.
