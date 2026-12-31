@@ -21246,7 +21246,18 @@ run_cmd do
     `LyonGammaMedian.median_strictConvexOn,
     `LyonGammaMedian.stirling_remainder,
     `LyonGammaMedian.stirling_remainder_pos,
-    `LyonGammaMedian.gammaMeasure_med]
+    `LyonGammaMedian.gammaMeasure_med,
+    `TuzaInterfaces.Gluing.nu_glue,
+    `TuzaInterfaces.Gluing.tau_le,
+    `TuzaInterfaces.Gluing.certificate,
+    `TuzaInterfaces.Gluing.g_le_q,
+    `TuzaInterfaces.Gluing.tuza_of_exact,
+    `TuzaInterfaces.Gluing.tuza_of_card_le_two,
+    `TuzaInterfaces.Gluing.tuza_of_triangle,
+    `TuzaInterfaces.Gluing.tau_le_succ,
+    `TuzaInterfaces.Gluing.obstruction,
+    `TuzaInterfaces.Gluing.tuza_hereditary,
+    `TuzaInterfaces.not_submodular]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

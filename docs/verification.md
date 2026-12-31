@@ -1517,6 +1517,8 @@ For [prescribed-pair extension](../results/berge-fulkerson/PRESCRIBED-PAIR.md), 
 
 ## Tuza's shared-edge interface criterion
 
+The Lean module [`TuzaInterfaces.lean`](../lean/Conjectures/TuzaInterfaces.lean) proves the gluing theorems, and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/tuza-conjecture/FORMALIZATION.md).
+
 [Written proof and audit](../results/tuza-conjecture/PROOF.md). Check the exact packing objective over disjoint port sets, the Edmonds rank cut and contraction, and the case where all three edges of a triangle interface are active. The [mixed extension](../results/tuza-conjecture/MIXED-INTERFACE-GAINS.md) checks rank compatibility after buying a signature cover. The [anti-Gallai proof](../results/tuza-conjecture/CLAW-FREE-ANTI-GALLAI.md) includes polynomial packing and cover certificates. Self-audited; no independent review or Lean verification.
 
 New to the repository? Complete the [setup and local smoke tests](setup.md) first.

@@ -186,7 +186,6 @@ These results have no checked Lean proof of the stated claim or of a step in its
 | Stanley’s tree-isomorphism conjecture: joint core reconstruction | Not formalized | [Recovery of the joint cut profile of a proper core with separated divisible weights from the chromatic symmetric function](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stanley-joint-core-reconstruction/README.md). |
 | Tutte’s 5-flow conjecture: prescribed short-factor half-flow pairs | Not formalized | [Criteria for a half-flow pair with a prescribed short-cycle factor](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tutte-five-flow-short-cycle-factors/README.md). |
 | Tutte’s 3-flow conjecture | Not formalized | [Two edge-disjoint routings of a common pairing of odd terminals](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tutte-three-flow/README.md). |
-| Tuza's conjecture | Not formalized | [Transfer across shared-edge interfaces](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tuza-conjecture/README.md). |
 | Tuza’s conjecture: single-spine triangles | Not formalized | [The conflict graph and page blocking for single-spine triangles](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tuza-single-spine-triangles/README.md). |
 | Simultaneous Ulam decompositions in higher uniformity | Not formalized | [Simultaneous bounds for several simple uniform hypergraphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ulam-multiple-decompositions/README.md). |
 | Vizing’s domination conjecture: representative-cross projections | Not formalized | [Representative projections for domination-preserving quotients](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/vizing-representative-projections/README.md). |
@@ -378,4 +377,4 @@ The [finite box bounds](../results/square-lattice-saw/) and [locality comparison
 
 ### Tuza's shared-edge interface criterion (partial theorem)
 
-[Written proof and audit](../results/tuza-conjecture/PROOF.md); no Lean formalization. Unrestricted Tuza remains open.
+[Written proof and audit](../results/tuza-conjecture/PROOF.md). [Partial Lean formalization](../results/tuza-conjecture/FORMALIZATION.md) of the gluing theorems. Unrestricted Tuza remains open.
