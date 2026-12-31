@@ -15,7 +15,7 @@ Both endpoints are best possible at each size. The same argument reaches $`K=n-2
  (u+1,1^v), \qquad (u,2,1^{v-2}).
 ```
 
-This strengthens the [initial interval](EARLY.md) in the project on [Billey, Konvalinka and Swanson, Conjecture 8.1](https://arxiv.org/pdf/1905.00975#page=24). The proof uses the [matching argument](HOOK-GAPS.md#a-counting-proof-with-rooks) and the same regular sequence criterion. We determine exactly when the strict hook inequality used there fails through degree $`n-2`$. The hook inequality is sufficient for weak increase. Equality can occur without a coefficient drop. The [classification through degree $`n-2`$](DROPS.md) settles those comparisons directly.
+This strengthens the [initial interval](EARLY.md) in the project on [Billey, Konvalinka and Swanson, Conjecture 8.1](https://arxiv.org/pdf/1905.00975#page=24). The proof uses the [matching argument](HOOK-GAPS.md#a-counting-proof-with-rooks) and the same regular sequence criterion. We determine exactly when the strict hook inequality used there fails through degree $`n-2`$. The hook inequality is sufficient for weak increase. Equality can occur without a coefficient drop. The [classification of early decreases](DROPS.md) settles those comparisons directly through degree $`n-2`$.
 
 ## Equality theorem
 
