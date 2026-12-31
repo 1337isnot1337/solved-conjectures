@@ -1,0 +1,63 @@
+# Two disconnected rectangles: uniform type-size bound and decoupled reduction
+
+31 December 2026. Restricted progress for [Kelly–Ulam #1643](https://github.com/1337isnot1337/solved-conjectures/issues/1643). The last full-rank signed discrepancy type at walk corank four, two disconnected rectangles, has all four signed type sizes in {2,4} in a nonisomorphic aligned ordinary-deck candidate. In the decoupled midpoint case any tiny type reduces the discrepancy to rank two or gives graph isomorphism. The remaining coupled profiles and decoupled all-four case are not closed. Arbitrary graph order and exterior.
+
+## 1. Midpoint normal form
+
+Use [the four-type midpoint reflection theorem](RANK-FOUR-FOUR-TYPE-MIDPOINT-REFLECTION.md), section 2. Name the disjoint individually balanced signed indicators x,y,z,w so that
+
+    D=x odot z+y odot w,
+
+and the two orthogonal shores L=span(x,y), R=span(z,w) are invariant under the midpoint. The two possible cross-midpoint matching entries in the disconnected discrepancy classification have become the within-shore off-diagonal entries. In the **normalized** signed basis, the old adjacency restriction has form
+
+    A_K = [[d,b,p,0],
+           [b,e,0,q],
+           [p,0,f,h],
+           [0,q,h,k]],    p q != 0.
+
+The two signed cross coefficients p,q have nonzero magnitude from the changed rectangle blocks. All four type sizes are positive even, since their separate balanced indicators belong to K. If either whole shore consists of two size-two types, its reflection is a literal product of transpositions and already an isomorphism. Reflecting either whole shore otherwise supplies a rank-two card conjugator on every fixed omission. All sites of any size-at-least-four type have globally unique full ones responses, since the four disjoint balanced indicators span K. As usual the invertible cross block implies each invisible eigenspace projects injectively onto either shore and any doubled root is visible at every active omitted site. Only unseen simple roots contribute to residual skew, at most two of them at any active omission. We call such a type low if b(v)<=1, high otherwise (here b(v), the unseen-root count, is not the matrix coefficient b).
+
+Write R_K(t)=(tI-A_K)^(-1). The only potentially identically zero rational cross entries are the nonincident pairs x,w and y,z; the incident entries x,z and y,w are nonzero from the leading adjacency cross entries. A full cross row has both opposite signed types changed.
+
+## 2. Coupled midpoint gives a suitable low full row, or two doubled roots
+
+Suppose at least one within-shore coefficient b,h is nonzero.
+
+If both nonincident rational cross entries are nonzero, both source rows on either shore are full. Both pure source directions on a shore cannot be high: two high directions see two simple roots each, and together see all four invisible roots by injectivity of projection onto their shore. Their root sets are disjoint, giving orthogonal complementary cyclic planes. The source component of each adjacency image is then parallel to that source direction, forcing its within-shore cross coefficient zero. Since the corresponding cross adjacency image is the single opposite signed type, the two planes are precisely span(x,z) and span(y,w), also forcing the other within-shore coefficient zero. This contradicts coupling. Thus there is a full low row on each shore.
+
+Suppose instead <x,R_K(t)w> vanishes identically; exchange type names if necessary to assume this nonincident entry. The Laurent coefficients and symmetry imply that the cyclic subspaces of x,w are orthogonal. Each has dimension at least two by the nonzero cross coupling, so both are complementary invariant two-planes,
+
+    V=span(x,b y+p z), W=span(w,q y+h z).
+
+Their second directions have inner product b q+p h=0. Since p,q nonzero and at least one of b,h nonzero, both b,h are nonzero. Hence y and z each have nonzero projection on the second direction of both planes. Within either plane each eigenvector has nonzero projection on both basis directions, because the endpoint's off-diagonal coupling is nonzero. Thus y,z each see every distinct root of the full invisible spectrum. In particular both are low with zero unseen simple roots.
+
+If <y,R_K(t)z> is nonzero identically as a rational function, both these low rows are full since the other (incident) cross entries are nonzero. This again gives a full low row on each shore. If <y,R_K(t)z> also vanishes identically, their cyclic spaces are orthogonal (same Laurent argument), each of dimension at least two, hence of dimension exactly two. Because each sees every distinct invisible root, there are only two distinct invisible roots. Each has multiplicity two. Every active omitted direction sees both, and all residuals of the two-shore reflections are symmetric. This final possibility is treated separately below, and no generic simple-spectrum assertion is used.
+
+## 3. Coupled midpoint: type sizes at most four
+
+In the cases of section 2 with a full low row on each shore, the support estimates of [the four-cycle shore theorem](RANK-FOUR-UNBALANCED-C4-SHORE-BOUND.md), sections 3 and 4 before its high-high discussion, apply unchanged. They depend only on the two-shore reflection, unchanged exterior, injective eigenspace projections, full changed-row support and the low unseen-root bound. In detail, when both target types are at least four with total at least ten, at least ten unique changed sites force rank-six skew saturation, containing both target lines and an original unseen eigenvector with at least two source sites. The resulting exactly three four-cycles have a quarter-turn compression whose residual skew is perpendicular to the target shore, contrary to that eigenvector's target projection. Thus both large target sizes are four. If one target type is tiny and the other at least six, transpose the tiny type literally in the partner, giving a rank-one reflection on the larger line with nonzero scalar cross row after realignment. At a low omission rank(skew P)<=4. All large-type sites are on one cycle by the signed restriction argument. Eight or more require rank at least six; six requires a sole six-cycle with saturated rank four and original unseen eigenvector in the skew range, impossible because that eigenvector has surviving nonzero source projection. Exchange shores for the remaining bounds.
+
+In the two-doubled-root case of section 2, every source row changes only its incident opposite type and the residual under the rank-two opposite-shore reflection is symmetric (a doubled root is visible, reducing the invisible card eigenspace to dimension one by the apex equation). Suppose one target type has at least six sites. Its source omission changes it by a nonzero scalar row, so all its sites belong to one actual cycle. The skew rank is at most four, making eight or more sites impossible. Six sites require a sole exact six-cycle and rank four. Equality of the rank-four expansion with symmetric residual puts the entire reflected opposite shore in the skew range, including the other nonempty target line. This is impossible with skew support only on the six sites of the first type. Thus again all sizes are at most four.
+
+## 4. Decoupled midpoint: the same uniform bound
+
+Now b=h=0 in the normalized matrix. The two plane blocks V=span(x,z) and W=span(y,w) are invariant, with nonzero coupling in each. At an x omission the rational discrepancy row only changes z, and every z site of a size-at-least-four type is unique in full response. The two rank-two reflection conjugators fixing the omitted site are
+
+    q_1=Q_z Q_w,   q_2=Q_z Q_y.
+
+Their relative product negates W, which commutes with the old adjacency. Thus residuals B_i=q_i P for an actual permutation P have complementary determinant signs at each possible two-dimensional invisible card eigenspace belonging to an unseen simple W root. Roots shared by V and W are visible at the omission and contribute no rotation: dotting the zero-extended card eigen-equation with the visible full eigenvector kills its apex coefficient, leaving only the one unseen full direction in that eigenspace. At the other roots the apex bound gives invisible card dimension at most one. In total
+
+    rank(skew B_1)+rank(skew B_2)<=4,
+    rank(skew P)<=4+min(rank(skew B_1),rank(skew B_2))<=6.
+
+Suppose z has at least six sites. All its sites belong to one actual cycle by the scalar signed restriction. If skew rank is six, both inequalities are equalities with both residual skew ranks two. The range N of skew(P) contains both movement planes, hence all three signed lines z,y,w. Their required support has at least ten sites. A z cycle of length seven/eight consumes the entire rank six on at most eight sites, impossible; a longer cycle exceeds the rank. If z has six sites the only remaining length is six, consuming rank four with the remaining rank two on at most four sites. In particular the six-cycle consists exactly of z support. As z belongs to N, its six signs must sum to zero on each parity class of size three (even-cycle skew range is perpendicular to both the constant and alternating vectors), impossible. Thus rank six is excluded.
+
+At rank four the only possible z cycle is exactly six, with all other cycles involutory. If one residual is symmetric then equality in its skew expansion puts its movement plane (z together with y or w) into N, impossible with support only on z. If neither is symmetric, both skew ranks are two. The first residual B_1 preserves the z coordinate block (q_1 and P each preserve it) and its restriction there is Q_z P_z. A rank-one reflection times a symmetric orthogonal matrix has skew rank at most two; since the actual six-cycle P_z has skew rank four, Q_z P_z cannot be symmetric. Thus B_1 has a nonzero skew block supported only on z, consuming its entire rank-two budget. But its rotating invisible eigenspace must contain an original unseen W eigenvector, which has no z support and is nonzero. Contradiction. Rank at most two is too small for six distinct changed sites. Hence z has size two or four. The same reasoning applies to all four directions by exchange of the two rectangle components and shores.
+
+Finally if a decoupled rectangle has a tiny type, its reflection is a literal transposition. Since the two plane blocks are invariant, reflecting one line of that rectangle alone reverses exactly its own cross discrepancy and leaves the other rectangle's switch unchanged. Apply that transposition to the new parent to remove one rectangle discrepancy while preserving its entire ordinary deck. The remaining aligned discrepancy has rank two (unless it too is removed by another tiny transposition, giving an isomorphism). The common walk space and corank remain unchanged: the literal reflection fixes M pointwise. Thus the decoupled full-rank case with any tiny type reduces to the still-open rank-two branch, not a new solved case. If neither rectangle has a tiny type, all four sizes are four, by the bound above.
+
+## 5. Audit and attribution
+
+The normalized matrix uses no hidden equality of type sizes or cross amplitudes. The off-diagonal within-shore couplings are not assumed zero from disconnected discrepancy alone. The cyclic orthogonality argument treats identically zero rational entries, not merely zero leading incidence. The full-row support estimates are used only after a full low omission is established; the two-root case instead uses saturation of a sole changed-type six-cycle. The decoupled complementary-reflection argument allows repeated visible roots; rotating residual blocks only arise at the unseen simple roots as verified by the apex extension. The six-cycle parity and rank-four block argument do not require the opposite other rectangle to have any particular size beyond nonemptiness. Reducing to rank two by a literal transposition does not establish reconstruction. This is a uniform structural support bound with arbitrary exterior, not a graph-order enumeration.
+
+Credit [Stanić](https://doi.org/10.26493/1855-3974.3666.43a) signed classification, the campaign midpoint and paired-card skew support arguments, [Wang–Wen–Guo](https://arxiv.org/abs/2408.02488), and [ProofAtlas](https://www.proofatlas.ai/collaboration/graph-reconstruction-conjecture/) earlier low-corank framework (retained proof inaccessible). [Rutz](https://aixiv.online/abs/2612.12018) distinct-response proposal remains abstract-only accessible in this bounded direct review; no exact priority or validity conclusion. Written self-audit only, no independent mathematical review or formal verification. General reconstruction remains open. Retain on research.
