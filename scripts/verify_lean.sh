@@ -12908,10 +12908,6 @@ modules=(
   Conjectures.ErdosNathansonSimultaneousOrders.Thinning
   Conjectures.ErdosNathansonSimultaneousOrders.Tools
   Conjectures.ErdosNathansonSimultaneousOrders
-  Conjectures.MaximalTriangleFreeColourings.Basic
-  Conjectures.MaximalTriangleFreeColourings.Columns
-  Conjectures.MaximalTriangleFreeColourings.CH
-  Conjectures.MaximalTriangleFreeColourings
   Conjectures.LyonGammaMedian.BergPedersen
   Conjectures.LyonGammaMedian.Cert0
   Conjectures.LyonGammaMedian.Cert1
@@ -12932,6 +12928,10 @@ modules=(
   Conjectures.LyonGammaMedian.Tails
   Conjectures.LyonGammaMedian.Xi
   Conjectures.LyonGammaMedian
+  Conjectures.MaximalTriangleFreeColourings.Basic
+  Conjectures.MaximalTriangleFreeColourings.Columns
+  Conjectures.MaximalTriangleFreeColourings.CH
+  Conjectures.MaximalTriangleFreeColourings
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
