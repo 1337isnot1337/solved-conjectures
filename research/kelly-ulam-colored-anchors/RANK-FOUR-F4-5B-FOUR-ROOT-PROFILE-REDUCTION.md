@@ -93,10 +93,19 @@ The additional exact integer condition l/(2k) in section 2 further removes all k
 
 All remaining leaf attachments to circuit sites are extreme, since |R|=1. The bound on alpha additionally gives alpha=0 or -1 when at least one circuit type is singleton (according to U=+1 or -1 respectively); all-two gives alpha in {0,1} or {-2,-1}. The plane on V,e remains coupled, with theta=alpha and the displayed exact leaf moment.
 
-## 5. Audit and limits
+## 5. Literal reconstruction of the all-singleton family
+
+For (m,n,p,q)=(1,1,1,1), the four signs coincide, so normalize them positive. The extreme unchanged ad and bc incidence is present if U=+1, absent if U=-1. Since R=-1/U, the old leaf sign profile is (+,R,-,-R); only a,c flip in the new graph. These are precisely the two patterns in section 5 of the [three-root closure](RANK-FOUR-F4-5B-THREE-ROOT-CLOSURE.md): R=+1 corresponds to absent ad,bc, and R=-1 to both present. The very same literal permutations reconstruct, without making any assumption on the roots of the coupled plane P:
+
+- R=+1: old a to new b, b to c, c to a, d to d.
+- R=-1: old a to new c, b to a, c to b, d to d.
+
+Every exterior column on the singleton circuit is constant (orthogonality to a-b,a-c,a-d), all circuit-to-leaf columns match after the permutation, the old and new circuit edges match, and adjacency elsewhere is unchanged. Fix all vertices outside the circuit. This closes the entire singleton family for arbitrary l, in particular all four sizes in the table. Only the all-two and unequal 1,1,3,3 circuit families remain.
+
+## 6. Audit and limits
 
 All computations are in signed-indicator coordinates, not a switch of the simple parents. The circuit operator formula follows from the weighted projectors, including theta of the two-root plane rather than incorrectly assigning either of its roots to V. The actual sign-normalized binary row bounds retain the common S shift; the self-site is excluded in the diagonal bound. The orthogonal difference span is computed using both eigenvectors in P, not only its single circuit line. The rank-six saturation uses at least nine guaranteed unique changed sites. The odd support reduction permits possible repeats on singleton types. The final divisibility uses the exact leaf action, legitimate because its balanced support consists of actual binary neighbors. No numeric graph-order search or exterior restrictions are involved.
 
-The listed families still require actual ordinary-card arguments or literal isomorphisms. This is substantial progress on 5b, not its full closure. General corank four, nonscalar 5c and smaller/disconnected/rank-two branches remain open.
+The two nonsingleton families still require actual ordinary-card arguments or literal isomorphisms. This is substantial progress on 5b, not its full closure. General corank four, nonscalar 5c and smaller/disconnected/rank-two branches remain open.
 
 Sources and attribution as in the three-root closure: [Stanić](https://doi.org/10.26493/1855-3974.3666.43a), [Wang–Wen–Guo](https://arxiv.org/abs/2408.02488), [ProofAtlas](https://www.proofatlas.ai/collaboration/graph-reconstruction-conjecture/) prior low-corank routes, [Rutz](https://aixiv.online/abs/2612.12018) proposed distinct-response theorem, full text not accessible. No independent review or priority guarantee. Retain on research.
