@@ -1,5 +1,9 @@
 # History
 
+## 31 December 2026 — Lean proof of the pentagon half-flow criterion (partial)
+
+A new Lean module proves that [a pentagon factor carries a compatible half-flow pair exactly when its quotient is bipartite](results/tutte-five-flow-short-cycle-factors/FORMALIZATION.md).
+
 ## 30 December 2026 — Lean proof of Lyon's conjecture
 
 New Lean modules prove [that the transformed gamma median decreases strictly](results/lyon-gamma-median/FORMALIZATION.md) for every positive shape.

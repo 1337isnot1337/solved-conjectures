@@ -184,7 +184,6 @@ These results have no checked Lean proof of the stated claim or of a step in its
 | Reed’s ω, Δ, χ conjecture: substitution surplus | Not formalized | [Sufficiently large substitutions on connected quotients with a bounded number of modules, each satisfying Reed’s bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/reed-chromatic-substitution-surplus/README.md). |
 | Rota’s basis conjecture: common-reference exchange distance | Not formalized | [Sufficient conditions based on exchange distances to a common reference basis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rota-basis-common-reference-distance/README.md). |
 | Stanley’s tree-isomorphism conjecture: joint core reconstruction | Not formalized | [Recovery of the joint cut profile of a proper core with separated divisible weights from the chromatic symmetric function](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stanley-joint-core-reconstruction/README.md). |
-| Tutte’s 5-flow conjecture: prescribed short-factor half-flow pairs | Not formalized | [Criteria for a half-flow pair with a prescribed short-cycle factor](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tutte-five-flow-short-cycle-factors/README.md). |
 | Tutte’s 3-flow conjecture | Not formalized | [Two edge-disjoint routings of a common pairing of odd terminals](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tutte-three-flow/README.md). |
 | Tuza's conjecture | Not formalized | [Transfer across shared-edge interfaces](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tuza-conjecture/README.md). |
 | Tuza’s conjecture: single-spine triangles | Not formalized | [The conflict graph and page blocking for single-spine triangles](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tuza-single-spine-triangles/README.md). |
@@ -264,7 +263,7 @@ The [partial theorem](../results/gnrs-edge-sums/) has a written proof and [finit
 
 ### Tutte’s 5-flow conjecture: prescribed short-factor half-flow pairs
 
-[Proof and audit](../results/tutte-five-flow-short-cycle-factors/PROOF.md). Exact local matching-flow criterion, the pentagon-quotient equivalence, and strand and Hall-slot constructions, sharp pentagon thresholds, and odd-cycle routing. Direct written audit only; no independent review or formal verification.
+[Proof and audit](../results/tutte-five-flow-short-cycle-factors/PROOF.md). Exact local matching-flow criterion, the pentagon-quotient equivalence, and strand and Hall-slot constructions, sharp pentagon thresholds, and odd-cycle routing. [Partial Lean formalization](../results/tutte-five-flow-short-cycle-factors/FORMALIZATION.md); no independent review.
 
 ### Erdős–Gyárfás conjecture: mixed triangle blow-ups and fractional cycle double covers
 
