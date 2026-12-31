@@ -672,6 +672,7 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 | Zanello’s Gorenstein Interval Conjecture | Complete | [Scope](../results/zanello-gorenstein-interval/FORMALIZATION.md) |
 | Gerbner–Tompkins–Zhou on expansions with bounded matching number | Complete | [Scope](../results/gtz-expansion-matching/FORMALIZATION.md) |
 | Lyon's conjecture | Complete | [Scope](../results/lyon-gamma-median/FORMALIZATION.md) |
+| Turán density on one more vertex than the uniformity | Complete | `TuranGrowingFacets.turanDensity_facets_bounds` proves the density theorem and `TuranPrimeMultiples.mass_asymptotic` the reciprocal-mass corollary for prime multiples (Erdős 538). [Scope](../results/turan-growing-facets/FORMALIZATION.md) |
 
 The full verification receipts are collected in [Lean verification checkpoints, part 1](lean-checkpoints-1.md), [Lean verification checkpoints, part 2](lean-checkpoints-2.md).
 
@@ -728,4 +729,3 @@ Lean verifies the [obstruction and signed-lift equality](https://github.com/1337
 ## Unranked aside on self-avoiding walks
 
 The [marble problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/lean-receipts-20261227.md#marble-problem) has a Lean proof for uniform completed self-avoiding walks. The extra quantitative estimate has two hypotheses.
-| Turán density on one more vertex than the uniformity | Complete | `TuranGrowingFacets.turanDensity_facets_bounds` proves the density theorem and `TuranPrimeMultiples.mass_asymptotic` the reciprocal-mass corollary for prime multiples (Erdős 538). [Scope](../results/turan-growing-facets/FORMALIZATION.md) |
