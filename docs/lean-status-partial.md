@@ -196,3 +196,4 @@ These results have a Lean proof of part of the stated claim, or a proof that ass
 | Erdős–Purdy–Straus triangle area ratio | Partial | [Scope](../results/erdos-purdy-straus-areas/FORMALIZATION.md) |
 | Johansen–Helleseth–Kholosha exponential-sum conjectures | Partial | [Scope](../results/johansen-helleseth-kholosha/FORMALIZATION.md) |
 | Minimal bases of orders four and five | Partial | [Scope](../results/erdos-nathanson-simultaneous-orders/FORMALIZATION.md) |
+| List Edge-Coloring Conjecture | Partial | Lean proves that a kernel-perfect line orientation within the half-degree budget forces bipartiteness and matching degree parity. The slack bounds and the absorbing bands theorem remain. [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/list-edge-coloring/FORMALIZATION.md). |

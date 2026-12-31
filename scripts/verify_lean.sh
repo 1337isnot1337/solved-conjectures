@@ -12867,6 +12867,7 @@ modules=(
   Conjectures.ErdosPurdyStrausAreas.Six
   Conjectures.ErdosPurdyStrausAreas
   Conjectures.JohansenHellesethKholosha
+  Conjectures.KernelBarrier
   Conjectures.GtzExpansionMatching.Cleaning
   Conjectures.GtzExpansionMatching.Cliques
   Conjectures.GtzExpansionMatching.Defs
