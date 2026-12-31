@@ -92,7 +92,7 @@ Each row and each column of either forbidden set has size at most three. For exa
 100(u+v)-u(v-6)\le100(s+t)-s(t-6).
 ```
 
-The last expression uses monotonicity in these ranges. We gain at least $`23\cdot17=391`$ from the intersection.
+The last expression uses monotonicity in these ranges. Since $`s,t\ge23`$, this improves the upper bound $`100(s+t)`$ by at least $`23\cdot17=391`$. The estimate does not require the actual intersection to contain that many choices.
 
 At most 660 further choices have all six seed points paired among themselves. Each of the eleven colours at home in $`A`$ and eleven at home in $`C`$ can do this in at most 20 choices unless $`c,d`$ are paired. Indeed both must be paired to the same outer team since there is no $`AB`$ edge in an $`A`$ colour and the $`C`$ colours are regular. Their mates then have two possible orders. The other outer pair must be an internal edge, in at most ten orders including the choice of edge. The two exceptional $`B`$ colours use a seed point at the root. Regular $`B`$ colours require the edge $`cd`$. In the unique colour of $`cd`$, the four outer points must be paired across $`A,C`$, since there is no $`CC`$ edge in this colour. This allows at most $`2\cdot11\cdot10=220`$ choices. We may thus use the upper bound $`22\cdot20+220`$.
 
@@ -209,7 +209,7 @@ We use only the basic bound for this placement. The program tests the split plac
 
 ### The rectangle bound
 
-Return to the split placements. For each colour separately, run over **all** submatrices with $`r`$ rows and $`s`$ columns. The row and column names can change from one matching to another. Within a submatrix delete the $`h(r,s)`$ smallest adjusted costs and sum the rest. In the double case first delete a smallest cost in each row if $`r\le s`$, then delete the $`h(r,s)-r`$ smallest costs left. When $`s\le r`$ the same test works with columns. Either direction bounds the sum from above, so if the sides are equal take the better bound. Finally take the **maximum** over submatrices.
+Return to the split placements. For each colour separately, run over **all** submatrices with $`r`$ rows and $`s`$ columns. The row and column names can change from one matching to another. Within a submatrix delete the $`h(r,s)`$ smallest adjusted costs and sum the rest. In the double case first delete a smallest cost in each row if $`r\le s`$, then delete the $`h(r,s)-r`$ smallest costs left. When $`s\le r`$ the same test works with columns. For each applicable direction, take the **maximum** over all submatrices. For a square in the double case, the row and column maxima are both upper bounds, so the program takes the smaller of the two maxima.
 
 To justify the row test, designate one minimum in each row. If it belongs to the chosen set, replace it by a missing entry of that row. This can only increase the sum. Each row now has one prescribed deletion. All other deletions can be placed where they cost least. This argument forgets the requirement that the first deleted cells occupy different columns, which only increases the bound. The argument for columns interchanges the coordinates.
 
