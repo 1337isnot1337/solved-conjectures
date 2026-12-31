@@ -1,6 +1,6 @@
 # Strictness in Tallini’s partial ovoid bound
 
-**Lean status:** partial. [Lean proves the bound $`q^2-q`$ for every odd $`q\ge5`$](FORMALIZATION.md).
+**Lean status:** partial. Lean proves the bound $`q^2-q`$ for every odd $`q\ge5`$ ([formalization scope](FORMALIZATION.md)).
 
 How many points can one choose in symplectic projective three-space over $`\mathbb F_q`$ with no two perpendicular? Write $`\mu(q)`$ for this number. In the generalized quadrangle $`W(3,q)`$ the chosen points form a partial ovoid. Equivalently, $`\mu(q)`$ is the maximum size of a partial spread of the parabolic quadric $`Q(4,q)`$.
 
