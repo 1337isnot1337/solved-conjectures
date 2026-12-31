@@ -1,5 +1,9 @@
 # History
 
+## 31 December 2026 — Lean proofs of no-dimensional Tverberg constants (partial)
+
+A new Lean module proves [the supremum-norm value, the universal ceiling and the even value in finite-dimensional ℓ₁](results/polyanskii-banach-tverberg/FORMALIZATION.md).
+
 ## 30 December 2026 — Lean proof of Lyon's conjecture
 
 New Lean modules prove [that the transformed gamma median decreases strictly](results/lyon-gamma-median/FORMALIZATION.md) for every positive shape.

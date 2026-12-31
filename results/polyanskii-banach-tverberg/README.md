@@ -64,7 +64,7 @@ This settles Open Problems 27 and 29 of [`arXiv:2506.13451v1`](https://arxiv.org
 - [Independent written review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polyanskii-banach-tverberg/REVIEW.md)
 - [Research issue](https://github.com/1337isnot1337/solved-conjectures/issues/3191)
 
-The main arguments were developed with Google Gemini (Gemini Neon) and checked independently by two OpenAI Codex sessions (the first also contributed the classical hyperplane maximizer $`\ell_1^0`$, which the second checked independently), alongside an exact rational-arithmetic check script on finite cases. There is no Lean formalization.
+The main arguments were developed with Google Gemini (Gemini Neon) and checked independently by two OpenAI Codex sessions (the first also contributed the classical hyperplane maximizer $`\ell_1^0`$, which the second checked independently), alongside an exact rational-arithmetic check script on finite cases. [Lean checks part of these results](FORMALIZATION.md): the supremum-norm value, the universal ceiling and the even value in finite-dimensional ℓ₁.
 
 <details>
 <summary>Citation</summary>
