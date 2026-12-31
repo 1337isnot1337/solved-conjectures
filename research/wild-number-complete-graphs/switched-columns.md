@@ -6,6 +6,8 @@ This is a sufficient condition for [Dawkins, Nappo, Tong and Zimbizi, Conjecture
 
 By the [two-exchange theorem](two-isolated-triples.md), each winning partition can be reached from at least **100** different failing partitions by two exchanges on four different triples. Both intermediate partitions fail. There are also at least 100 starts from which no single exchange wins but two exchanges on four different triples win in either order. These two collections can differ.
 
+For [independent choices on all five six-cycles of each designated pair](cycle-moves.md) there is a common start and a fixed pair of exchanges, with no successful single exchange. That family includes the example below and also an example outside the present theorem under every relabelling.
+
 ## Allowed matchings
 
 Give each of three teams $`A,B,C`$ eleven coordinates modulo 11. Use their cyclic order. Write $`v=(a,b,c)`$ for an origin in each team, in the fixed order $`A,B,C`$. The offset of a vertex with coordinate $`x`$ in team $`i`$ is $`x-v_i`$.

@@ -26,6 +26,8 @@ For several families the second exchange can reach a **win**. See the [mixed cir
 
 [Changes on three teams](switched-columns.md) can affect **every** matching. The individual matching test guarantees at least 1,188 different wins, with two-exchange paths to each of them. The example with all 33 colours changed is outside both the row-and-split and the near-regular three-team tests, even after relabelling.
 
+[Switching at all five steps](cycle-moves.md) allows the same two exchanges to win for every choice in the family. Every single exchange fails. In one example the numbers of failures are exactly 7 initially, 2 or 5 after one exchange and 0 after both. [Lean excludes any one-switch description of that example](WildCycleExclude.lean), even with a different root and teams.
+
 ## The question about two moves
 
 Partition the 33 ordinary vertices into eleven triples. Keep the root on its own. A colour succeeds when its matching connects the blocks after contraction. A win means every colour succeeds. A layout is eligible ($`E`$) if exactly one colour fails, with exactly two components each containing at least two triples. Its failed cut has a smaller side consisting of $`k`$ triples, $`2\le k\le5`$. A forbidden triple consists of the root mate of a colour and both ends of another edge of that colour. Write $`m`$ for their number after removing duplicates, so $`176\le m\le528`$.

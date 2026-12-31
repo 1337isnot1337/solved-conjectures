@@ -151,6 +151,8 @@ Here are sufficient conditions for the sharp wild number **22**, on both graphs 
 
 [One six-cycle change per matching](switched-columns.md) permits **all 33 colours to change**. There are at least **1,188** winning partitions and the two-exchange conclusions above apply. The [Lean proof](WildColumnWins.lean) uses an individual condition on each partner map. An example has at most three regular colours for any choice of root and teams.
 
+[Switching at all five steps](cycle-moves.md) allows the same two exchanges to win for every choice in the family. Every single exchange fails. In one example the numbers of failures are exactly 7 initially, 2 or 5 after one exchange and 0 after both. [Lean excludes any one-switch description of that example](WildCycleExclude.lean), even with a different root and teams.
+
 ## Further work
 
 [Counting surviving subdivisions of nine points](surviving-subdivisions.md) turns a positive margin in the two-frame test into an explicit fraction of winning partitions. The [order-51 proof](order-51/) now covers all 225 counts above 1,050. Combined with the earlier cases, this proves the formula at orders 51 and 52 and completes the range from 47 onward.
