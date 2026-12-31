@@ -2,7 +2,7 @@
 
 ## 31 December 2026 — Lean proof on boundary replacements for five-cycle double covers (partial)
 
-A new Lean module proves that [a cubic network with 19d − 36 vertices extends exactly the zero-sum boundaries](results/five-cycle-double-cover-universal-boundary/FORMALIZATION.md).
+A new Lean module proves that [a cubic network with 19d − 36 vertices extends exactly the zero-sum boundaries](results/five-cycle-double-cover-universal-boundary/FORMALIZATION.md). A second module proves the signed four-port network of the orientable version.
 
 ## 30 December 2026 — Lean proof of Lyon's conjecture
 

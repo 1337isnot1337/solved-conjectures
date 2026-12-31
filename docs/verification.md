@@ -1213,7 +1213,7 @@ The [author audit](../results/relay-initial-slope/AUDIT.md) checks the support c
 
 [Ordinary boundary proof](../results/five-cycle-double-cover-universal-boundary/PROOF.md) and [orientable boundary proof](../results/five-cycle-double-cover-universal-boundary/ORIENTABLE-BOUNDARY.md). Exact cubic replacements preserve every prescribed exterior cover. The signed topology works for every palette of at least five members. Both unrestricted conjectures remain open. Direct written audit only; no independent review or formal verification.
 
-The Lean module [`FiveCoverBoundary.lean`](../lean/Conjectures/FiveCoverBoundary.lean) proves the ordinary universal network and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/five-cycle-double-cover-universal-boundary/FORMALIZATION.md).
+The Lean module [`FiveCoverBoundary.lean`](../lean/Conjectures/FiveCoverBoundary.lean) proves the ordinary universal network, and [`FiveCoverSigned.lean`](../lean/Conjectures/FiveCoverSigned.lean) the signed four-port network. Both are part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/five-cycle-double-cover-universal-boundary/FORMALIZATION.md).
 
 ## Stanley’s pure O-sequence conjecture
 

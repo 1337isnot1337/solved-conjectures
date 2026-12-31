@@ -21247,7 +21247,7 @@ run_cmd do
     `LyonGammaMedian.stirling_remainder,
     `LyonGammaMedian.stirling_remainder_pos,
     `LyonGammaMedian.gammaMeasure_med,
-    `FiveCoverBoundary.universal,
+    `FiveCoverSigned.sum_ports, `FiveCoverSigned.signed_glue, `FiveCoverSigned.signed_eight, `FiveCoverSigned.signed_sixteen, `FiveCoverBoundary.universal,
     `FiveCoverBoundary.extends_four,
     `FiveCoverBoundary.extends_six,
     `FiveCoverBoundary.extends_glue,
