@@ -49,7 +49,7 @@ Reversing the paths doubles the count. Different moves give different neighbouri
 The finite calculation below gives $`2\Pr(W)+\Pr(E_q)`$ at least the indicated bound, where $`W`$ is the event of a win. It also gives the following statement allowing wins. Write $`P_q`$ for the centres of $`E_q`$ with no winning neighbour. At most $`\binom{11}2\cdot9=495`$ centres are adjacent to any win. Thus
 
 ```math
-497\Pr(W)+\Pr(P_q)\ \ge\
+497\Pr(W)+\Pr(P_q)\ge
 \begin{cases}
 1318/10^6 & q=0,
 \\ 66/10^6 & q=1.
