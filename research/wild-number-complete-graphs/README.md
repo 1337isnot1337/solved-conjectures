@@ -131,19 +131,23 @@ These are written partial results with finite checks for the [crossing bound](re
 
 ### When two exchanges win
 
-Here are three sufficient conditions for the sharp wild number **22**, on both graphs at a prescribed root. For the first two, a new perfect matching may take any edges from the union of two old ones. Different new colours can use different pairs.
+Here are sufficient conditions for the sharp wild number **22**, on both graphs at a prescribed root. For the first two, a new perfect matching may take any edges from the union of two old ones. Different new colours can use different pairs.
 
 | Hypothesis | Distinct winning partitions guaranteed | Two exchanges |
 | --- | ---: | --- |
 | [Two cyclic matchings per colour](circle-switches.md), or the more general mixture of row and split matchings | 132 | A failing start with two winning continuations after the same first move |
 | [Two matchings per colour from the thirteen-move example](switch-prices.md) | 5 | A fixed list of 196 pairs of exchanges works for every such recolouring |
 | [Three teams of eleven with at least 31 regular colours](three-teams-33.md) | 120,982,740,480,000 | A failing start with three winning continuations after the same first move |
+| [At least 30 regular colours](three-exceptions-33.md) on three teams of eleven | 16,000,000,000,000 | Two exchanges in either order to each specified win |
+| [At least 21 regular colours at two of the homes](two-homes-33.md) on three teams of eleven | 58,000,000,000,000 | Two exchanges in either order to each specified win |
 
-[Lean](verify_two_exchanges.sh) proves the first two statements from the specified factorization hypotheses. The third combines a written counting argument with [Lean checks of the costs, averaging and repairs](three-teams-33.md#verification). The starts in the first and third rows can depend on the colouring. In the second row the fixed start can itself win.
+[Lean](verify_two_exchanges.sh) proves the first two statements from the specified factorization hypotheses. The three team counts combine written arguments with Lean checks of the [first estimates](three-teams-33.md#verification) and the [bounds with three or six special colours](three-exceptions-33.md#verification). The starts in the first and third rows can depend on the colouring. In the second row the fixed start can itself win.
 
 [Distance exactly two](two-isolated-triples.md) follows whenever **any** winning partition exists. There are then at least **100** distinct starts from which no single exchange wins but two exchanges on four different triples win in either order. Separately, every specified win can be reached from at least 100 starts failing on two isolated triples. The [Lean proof](WildRepairDistance.lean) checks both implications.
 
 [Five triangular prisms](prisms.md) give a family with one common failing start and two fixed exchanges on four different triples. Every single exchange fails, and the two prescribed exchanges win in either order. Each intermediate partition has exactly one failure. The [Lean proof](WildPrismRepairs.lean) checks the outcomes for all permitted matchings.
+
+[Alternating six-cycles](six-cycles.md) give another simultaneous repair with the same pattern of failures. The [Lean proof](WildSixRepairs.lean) covers 462 partner maps. Some examples have at most 27 regular colours even if the root and the teams can be changed.
 
 ## Further work
 

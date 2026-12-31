@@ -8,6 +8,8 @@ This extends [Krystian Boruszewski's three-team proof](https://github.com/NOELOO
 
 The [reduction to triples](order-39/README.md#reduction-to-triples) and [Lean transfer](WildExchangeLift.lean) apply to minimum proper colourings. The prescribed singleton at order 34 is $`x`$. At order 33 add it in the colours missing at the vertices, then delete it at the end. This is a restricted case of [Dawkins, Nappo, Tong and Zimbizi, Conjecture 6.1](https://arxiv.org/html/2610.22142v1#S6), listed as #155 in the [coordination note](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7655134056).
 
+Two extensions give the sharp value with [30 regular colours](three-exceptions-33.md) or [21 regular colours at two homes](two-homes-33.md). The latter includes examples with only [27 regular colours at any root](six-cycles.md).
+
 ## Choosing the seeds
 
 Each team has eleven home colours. If the only exceptions have the same home, the other two groups fill their respective internal edges and all their cross edges. This forces every remaining colour to be regular. Thus we may single out two colours of different homes $`A,B`$, with root mates $`a,c`$, leaving 31 regular colours. If all colours are regular, choose such a pair arbitrarily.

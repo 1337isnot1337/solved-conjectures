@@ -46,12 +46,12 @@ theorem orders :
 theorem success (h : Fits F) : bad F finalLayout = ∅ := by
   exact eq_empty_iff_forall_notMem.mpr fun c => (outcomes F h c).2.2.2
 
-private def side (P : Layout Vertex) (D : Finset (Option Block)) (m : Partner) :=
+def side (P : Layout Vertex) (D : Finset (Option Block)) (m : Partner) :=
   ∀ p : Option Port, p.map Prod.fst ∈ D → (P.symm (m (P p))).map Prod.fst ∈ D
 
-private def first : Finset (Option Block) := {none, some 0}
-private def second : Finset (Option Block) := {none, some 1}
-private def pair : Finset (Option Block) := {some 0, some 1}
+def first : Finset (Option Block) := {none, some 0}
+def second : Finset (Option Block) := {none, some 1}
+def pair : Finset (Option Block) := {some 0, some 1}
 
 private theorem cuts {m : Partner} (h : allowed m) :
     (m 33 = 2 → side start first m) ∧
@@ -60,10 +60,10 @@ private theorem cuts {m : Partner} (h : allowed m) :
   rcases h with ⟨n,rfl⟩|⟨n,rfl⟩ <;> refine ⟨?_,?_,?_⟩ <;> revert n <;>
     unfold side <;> decide +kernel
 
-private theorem preserve (p : Move) (D : Finset (Option Block))
+private theorem preserve (Q : Layout Vertex) (p : Move) (D : Finset (Option Block))
     (same : some p.1.1 ∈ D ↔ some p.2.1 ∈ D)
-    (c : C) (closed : side start D (F.mate c))
-    (ne : D.Nonempty) (small : D ≠ univ) : bad F (change start p) ≠ ∅ := by
+    (c : C) (closed : side Q D (F.mate c))
+    (ne : D.Nonempty) (small : D ≠ univ) : bad F (change Q p) ≠ ∅ := by
   let a := Equiv.swap (some p.1) (some p.2)
   have eq (q : Option Port) : (a q).map Prod.fst ∈ D ↔ q.map Prod.fst ∈ D := by
     by_cases h : q = some p.1
@@ -79,13 +79,10 @@ private theorem preserve (p : Move) (D : Finset (Option Block))
   exact (eq _).mpr (closed _ ((eq q).mpr hq))
 
 /-- A single exchange cannot open the two rooted triples and their union. -/
-theorem no_shortcut (h : Fits F) (p : Move) : bad F (change start p) ≠ ∅ := by
-  have a := (cuts (h (F.colour 33 2))).1
-    ((F.edge _ _ _ (by decide : (33 : Vertex) ≠ 2)).mp rfl)
-  have b := (cuts (h (F.colour 33 8))).2.1
-    ((F.edge _ _ _ (by decide : (33 : Vertex) ≠ 8)).mp rfl)
-  have d := (cuts (h (F.colour 33 5))).2.2
-    ((F.edge _ _ _ (by decide : (33 : Vertex) ≠ 5)).mp rfl)
+theorem three_sides (Q : Layout Vertex) (p : Move) {x y z : C}
+    (a : side Q first (F.mate x))
+    (b : side Q second (F.mate y))
+    (d : side Q pair (F.mate z)) : bad F (change Q p) ≠ ∅ := by
   have choice : (some p.1.1 ∈ first ↔ some p.2.1 ∈ first) ∨
       (some p.1.1 ∈ second ↔ some p.2.1 ∈ second) ∨
       (some p.1.1 ∈ pair ↔ some p.2.1 ∈ pair) := by
@@ -94,9 +91,18 @@ theorem no_shortcut (h : Fits F) (p : Move) : bad F (change start p) ≠ ∅ := 
     have u : (0 : Block) ≠ 1 := by decide
     grind
   rcases choice with u|u|u
-  · exact preserve F p first u _ a ⟨none,by decide⟩ (by decide)
-  · exact preserve F p second u _ b ⟨none,by decide⟩ (by decide)
-  exact preserve F p pair u _ d ⟨some 0,by decide⟩ (by decide)
+  · exact preserve F Q p first u _ a ⟨none,by decide⟩ (by decide)
+  · exact preserve F Q p second u _ b ⟨none,by decide⟩ (by decide)
+  exact preserve F Q p pair u _ d ⟨some 0,by decide⟩ (by decide)
+
+theorem no_shortcut (h : Fits F) (p : Move) : bad F (change start p) ≠ ∅ := by
+  have a := (cuts (h (F.colour 33 2))).1
+    ((F.edge _ _ _ (by decide : (33 : Vertex) ≠ 2)).mp rfl)
+  have b := (cuts (h (F.colour 33 8))).2.1
+    ((F.edge _ _ _ (by decide : (33 : Vertex) ≠ 8)).mp rfl)
+  have d := (cuts (h (F.colour 33 5))).2.2
+    ((F.edge _ _ _ (by decide : (33 : Vertex) ≠ 5)).mp rfl)
+  exact three_sides F start p a b d
 
 def names : Option (Fin 33) ≃ Vertex where
   toFun

@@ -43,7 +43,7 @@ for module in "${modules[@]}"; do
     ' "$module.lean" >> Audit.lean
 done
 n=$(grep -c '^#print axioms ' Audit.lean)
-test "$n" -ge 63
+test "$n" -ge 64
 lean -DElab.async=false -j1 -M5000 -DwarningAsError=true Audit.lean | tee audit.txt
 axiom='(propext|Classical\.choice|Quot\.sound)'
 allowed="does not depend on any axioms$|depends on axioms: \[$axiom(, $axiom)*\]$"

@@ -16,11 +16,13 @@ Without any restriction on $`m`$, either at least **471 centres per million layo
 
 These are partial results on [Dawkins, Nappo, Tong and Zimbizi, Conjecture 6.1](https://arxiv.org/html/2610.22142v1#S6). The [12 December 2026 coordination note](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7655134056) lists orders 33 and 34 under #155. By [root completion](order-39/README.md#reduction-to-triples) they apply to every minimum proper edge colouring of $`K_{33}`$ and $`K_{34}`$, with any specified singleton in the latter case. A win gives 22 wild edges, two on each triple. The new estimates still permit a positive number of failures after the second exchange.
 
-For three families the second exchange can reach a **win**. See the [mixed circle construction](circle-switches.md), the [fixed exchanges with edge prices](switch-prices.md) and the [three-team argument](three-teams-33.md). Their starting partitions need not be eligible in the sense used below.
+For several families the second exchange can reach a **win**. See the [mixed circle construction](circle-switches.md), the [fixed exchanges with edge prices](switch-prices.md) and the counts with [31 regular colours](three-teams-33.md), [30 regular colours](three-exceptions-33.md) or [21 at two homes](two-homes-33.md). Their starting partitions need not be eligible in the sense used below.
 
 [Distance exactly two](two-isolated-triples.md) follows whenever **any** winning partition exists. There are then at least **100** distinct starts from which no single exchange wins but two exchanges on four different triples win in either order. Separately, every specified win can be reached from at least 100 starts failing on two isolated triples. The [Lean proof](WildRepairDistance.lean) checks both implications.
 
 [Five triangular prisms](prisms.md) give a family with one common failing start and two fixed exchanges on four different triples. Every single exchange fails, and the two prescribed exchanges win in either order. Each intermediate partition has exactly one failure. The [Lean proof](WildPrismRepairs.lean) checks the outcomes for all permitted matchings.
+
+[Alternating six-cycles](six-cycles.md) give another simultaneous repair with the same pattern of failures. The [Lean proof](WildSixRepairs.lean) covers 462 partner maps. Some examples have at most 27 regular colours even if the root and the teams can be changed.
 
 ## The question about two moves
 
