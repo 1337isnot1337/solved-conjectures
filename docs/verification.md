@@ -1417,6 +1417,8 @@ The finite examples support the written proof. They give no asymptotic cutoff.
 
 ## Reed’s ω, Δ, χ conjecture: substitution surplus
 
+The Lean module [`ReedSubstitution.lean`](../lean/Conjectures/ReedSubstitution.lean) proves the colour reduction and the uniform replacement theorem, and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/reed-chromatic-substitution-surplus/FORMALIZATION.md).
+
 The [written review](../results/reed-chromatic-substitution-surplus/SUBSTITUTION-AUDIT.md) checks the supporting matrix, stable-set swaps, lattice rounding, exceptional colors and the state bound for the [explicit order cutoff](../results/reed-chromatic-substitution-surplus/cutoff.md). It includes a reproducible finite check on the graph atlas through seven vertices. The proofs use no enumeration. For the [earlier result](../results/reed-chromatic-substitution-surplus/PROOF.md) check the palette comparison, complement matching, module numerators and rounding.
 
 ## Lovász’s Hamiltonian path conjecture: alternating endpoint lifts

@@ -1,5 +1,9 @@
 # History
 
+## 31 December 2026 — Lean proof of uniform substitution for Reed’s bound (partial)
+
+A new Lean module proves [the colour reduction and the uniform replacement theorem](results/reed-chromatic-substitution-surplus/FORMALIZATION.md).
+
 ## 30 December 2026 — Lean proof of Lyon's conjecture
 
 New Lean modules prove [that the transformed gamma median decreases strictly](results/lyon-gamma-median/FORMALIZATION.md) for every positive shape.
