@@ -149,6 +149,8 @@ Here are sufficient conditions for the sharp wild number **22**, on both graphs 
 
 [Alternating six-cycles](six-cycles.md) give another simultaneous repair with the same pattern of failures. The [Lean proof](WildSixRepairs.lean) covers 462 partner maps. Some examples have at most 27 regular colours even if the root and the teams can be changed.
 
+[One six-cycle change per matching](switched-columns.md) permits **all 33 colours to change**. There are at least **1,188** winning partitions and the two-exchange conclusions above apply. The [Lean proof](WildColumnWins.lean) uses an individual condition on each partner map. An example has at most three regular colours for any choice of root and teams.
+
 ## Further work
 
 [Counting surviving subdivisions of nine points](surviving-subdivisions.md) turns a positive margin in the two-frame test into an explicit fraction of winning partitions. The [order-51 proof](order-51/) now covers all 225 counts above 1,050. Combined with the earlier cases, this proves the formula at orders 51 and 52 and completes the range from 47 onward.

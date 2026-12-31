@@ -4,6 +4,8 @@ We use [Krystian Boruszewski's three-team construction](https://github.com/NOELO
 
 **Theorem.** There is a family of **4,588,850,656,051,200,000** labelled factorizations, up to colour names, on which the same two exchanges win from the same failing start. No single exchange wins. Each intermediate layout has exactly one failure. The wild number is 22 both at order 34 with the root prescribed and at order 33 upon deleting it. Each factorization has at most **27 regular colours** for any choice of root and division into teams. These examples attain the minimum number of regular colours implied by the [two-home hypothesis](two-homes-33.md).
 
+See also the [individual column test](switched-columns.md), where the choice of the two teams and the six points can depend on the changed matching. It allows all 33 colours to change. The winning partition and the exchanges there may depend on the factorization.
+
 ## The switches
 
 Use coordinates modulo eleven on $`A,B,C`$, numbered 0 to 10, 11 to 21 and 22 to 32 respectively. The root is 33. Use $`M(j,i,k)`$ for the matching with home $`j`$, centre $`i`$ and shift $`k`$. It pairs the root with the centre, reflects the other points of the home team about the centre and pairs the next team to the last by adding $`k`$, with teams in cyclic order.

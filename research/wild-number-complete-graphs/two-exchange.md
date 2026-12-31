@@ -24,6 +24,8 @@ For several families the second exchange can reach a **win**. See the [mixed cir
 
 [Alternating six-cycles](six-cycles.md) give another simultaneous repair with the same pattern of failures. The [Lean proof](WildSixRepairs.lean) covers 462 partner maps. Some examples have at most 27 regular colours even if the root and the teams can be changed.
 
+[Changes on three teams](switched-columns.md) can affect **every** matching. The individual matching test guarantees at least 1,188 different wins, with two-exchange paths to each of them. The example with all 33 colours changed is outside both the row-and-split and the near-regular three-team tests, even after relabelling.
+
 ## The question about two moves
 
 Partition the 33 ordinary vertices into eleven triples. Keep the root on its own. A colour succeeds when its matching connects the blocks after contraction. A win means every colour succeeds. A layout is eligible ($`E`$) if exactly one colour fails, with exactly two components each containing at least two triples. Its failed cut has a smaller side consisting of $`k`$ triples, $`2\le k\le5`$. A forbidden triple consists of the root mate of a colour and both ends of another edge of that colour. Write $`m`$ for their number after removing duplicates, so $`176\le m\le528`$.
