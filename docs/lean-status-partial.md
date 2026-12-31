@@ -196,3 +196,4 @@ These results have a Lean proof of part of the stated claim, or a proof that ass
 | Erdős–Purdy–Straus triangle area ratio | Partial | [Scope](../results/erdos-purdy-straus-areas/FORMALIZATION.md) |
 | Johansen–Helleseth–Kholosha exponential-sum conjectures | Partial | [Scope](../results/johansen-helleseth-kholosha/FORMALIZATION.md) |
 | Minimal bases of orders four and five | Partial | [Scope](../results/erdos-nathanson-simultaneous-orders/FORMALIZATION.md) |
+| Erdős–Linial–Moran on dihedral displacement | Partial | Lean proves the matching construction: both radii equal n − k for a range of lengths above k(k − 1). The upper bound on the last exceptional length, the count and the algorithm remain. [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-linial-moran-dihedral-displacement/FORMALIZATION.md). |

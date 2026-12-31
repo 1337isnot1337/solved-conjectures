@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 621 ranked results:** ✅ 454 verified · 🟡🟢 107 partial · ⬜ 60 none
+**Lean proofs of the 621 ranked results:** ✅ 454 verified · 🟡🟢 108 partial · ⬜ 59 none
 ## Results
 
 The table counts results. A single entry can address several questions or strengthen an earlier answer. The symbols describe Lean coverage of the listed result. See [proof credits](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/prior-art-audit-20261214/lean-credit.md), [third catalogue review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/third-catalogue-review-20261228.md) and [priority corrections](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/priority-20261228.md).
@@ -323,7 +323,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **327.** [Erlbacher’s five-positive-summand conjecture](results/erdos-866-positive-five/) | 🟢 | **613.** [Alexandersson’s parking-function excedance conjecture](results/alexandersson-parking-excedance/) | ✅ |
 | **328.** [Hegyvári–Hennecart–Plagne’s restricted-gap conjecture](results/hhp-gap-monotonicity/) | ✅ | **614.** [Circular chromatic indices after multiple edge deletions](results/circular-index-complete-minus-edges/) | 🟡 |
 | **329.** [Kohonen’s symmetry question for extremal two-stamp bases](results/kohonen-extremal-symmetry/) | 🟡 | **615.** [Uniqueness in Batista’s Egyptian fraction problem](results/batista-egyptian-fractions/) | ✅ |
-| **330.** [Erdős–Linial–Moran on dihedral displacement](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-linial-moran-dihedral-displacement/README.md) | ⬜ | **616.** [CUT arithmetic-tail test for finite cut sets](results/cut-arithmetic-periodicity/) | ✅ |
+| **330.** [Erdős–Linial–Moran on dihedral displacement](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-linial-moran-dihedral-displacement/README.md) | 🟡 | **616.** [CUT arithmetic-tail test for finite cut sets](results/cut-arithmetic-periodicity/) | ✅ |
 | **331.** [Erdős–Tuza’s rainbow disjoint-triangles problem](results/erdos-tuza-rainbow-triangles/) | ⬜ | **617.** [Oravcová–Soták classification for five to eight distances under spectrum hypotheses](results/oravcova-sotak/) | ✅ |
 | **332.** [Erdős–Harary–Klawe on connected residual graphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-harary-klawe-residual-graphs/README.md) | ✅ | **618.** [Eleven through fourteen lonely runners, all equality cases](results/tight-eleven-to-fourteen/) | 🟢 |
 | **333.** [Van Doorn–Liu–Tang’s eventual uniqueness question](results/eventual-additive-complements/) | ✅ | **619.** [Ten lonely runners, unique equality case](results/tight-nine-speeds/) | 🟢 |

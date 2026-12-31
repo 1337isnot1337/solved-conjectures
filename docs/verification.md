@@ -6600,3 +6600,7 @@ Read the [proof and review](../docs/research-results/skew-schur-width-interlacin
 python3 -B docs/research-results/skew-schur-width-interlacing/verify_width_interlacing_obstruction.py
 python3 -B docs/research-results/skew-schur-width-interlacing/verify_width_interlacing_roots.py
 ```
+
+## Maximum displacement under rotation and reversal
+
+The Lean module [`DihedralDisplacement.lean`](../lean/Conjectures/DihedralDisplacement.lean) proves the matching construction, and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-linial-moran-dihedral-displacement/FORMALIZATION.md).

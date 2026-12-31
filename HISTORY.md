@@ -1,5 +1,9 @@
 # History
 
+## 31 December 2026 — Lean proof of the displacement construction (partial)
+
+A new Lean module proves [the matching construction for rotation and reversal](results/erdos-linial-moran-dihedral-displacement/FORMALIZATION.md).
+
 ## 30 December 2026 — Lean proof of Lyon's conjecture
 
 New Lean modules prove [that the transformed gamma median decreases strictly](results/lyon-gamma-median/FORMALIZATION.md) for every positive shape.

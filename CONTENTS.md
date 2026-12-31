@@ -730,7 +730,7 @@ These entries have later solutions, pending claims or earlier work that affects 
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Erdős–Linial–Moran on dihedral displacement](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-linial-moran-dihedral-displacement/README.md) | The last length with equal cyclic and dihedral radii in the interval $`k(k-1)\le n\lt k(k+1)`$ is $`k(k-1)+2\sqrt2\,k^{1/4}+O(1)`$. The equality lengths form an initial interval. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-linial-moran-dihedral-displacement/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-linial-moran-dihedral-displacement/REVIEW.md) |
+| [Erdős–Linial–Moran on dihedral displacement](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-linial-moran-dihedral-displacement/README.md) | The last length with equal cyclic and dihedral radii in the interval $`k(k-1)\le n\lt k(k+1)`$ is $`k(k-1)+2\sqrt2\,k^{1/4}+O(1)`$. The equality lengths form an initial interval. | Partial | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-linial-moran-dihedral-displacement/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-linial-moran-dihedral-displacement/REVIEW.md) · [Lean scope](results/erdos-linial-moran-dihedral-displacement/FORMALIZATION.md) |
 
 ## An exact minimum and a unique product for residual graphs
 

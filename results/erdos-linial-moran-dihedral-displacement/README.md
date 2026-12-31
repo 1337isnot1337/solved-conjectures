@@ -36,8 +36,8 @@ A December 2026 posting by Abhi Dinkale reports further values through 36 <https
 * The proof derives the two alternatives in §§1–3, bounds the last exceptional length in §§4–7, constructs matching circles and counts exceptions in §8, and gives the exact test in §9. <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-linial-moran-dihedral-displacement/PROOF.md>
 * The review checks the earlier predictions, the deletion argument, the constants and the algorithm. <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-linial-moran-dihedral-displacement/REVIEW.md>
 
-OpenAI Codex developed the written proof and checked the arguments in separate review passes. There has been no Lean verification or external refereeing.
-**Lean status:** none. The [formalization plan](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-linial-moran-displacement-threshold) groups the statements from this paper. Each theorem awaits a proof.
+OpenAI Codex developed the written proof and checked the arguments in separate review passes. Lean verification is partial, and there has been no external refereeing.
+**Lean status:** partial. [Lean checks the matching construction of Section 8](FORMALIZATION.md). The [formalization plan](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-linial-moran-displacement-threshold) groups the statements from this paper. Each of those theorems awaits a proof.
 
 <details>
 <summary>Citation</summary>
