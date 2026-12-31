@@ -71,7 +71,13 @@ modules=(SuffixLoss SuffixEntropy SuffixChain SuffixFibers SuffixSubmodular Suff
          StarGreedyDefs StarGreedyCommon
          StarGreedyCover StarGreedyUnion StarGreedyForced
          StarGreedyPrice StarGreedySelection StarGreedyReduction
-         StarGreedySharp)
+         StarGreedySharp
+         StarFirstAnyDefs StarFirstAnyValue StarFirstAnyEligible
+         StarFirstSingleton StarFirstAnyReach StarFirstAnyMixed
+         StarFirstAnyCount StarFirstAnyMate StarFirstAnyPairs
+         StarFirstAny StarFirstAnyOdd StarFirstAnyLower
+         StarFirstAnyTwo StarFirstAnyLast StarFirstAnyUpper
+         StarFirstAnyEndpoint StarFirstAnyPacking StarFirstAnyTransfer)
 cd "$work"
 export LEAN_PATH="$PWD:${LEAN_PATH:?Run under lake env from lean/}"
 export LEAN_NUM_THREADS=1
@@ -1777,6 +1783,126 @@ run_cmd do
       ``Stars.Extras.all_gaps_upper, ``Stars.Extras.all_gaps_relation,
       ``Stars.Extras.all_gaps_stars, ``Stars.Extras.all_gaps_exact,
       ``Stars.Extras.exact_field, ``Stars.Extras.exact_wide] do
+    let axs ← collectAxioms name
+    for ax in axs do
+      unless [``propext, ``Classical.choice, ``Quot.sound].contains ax do
+        throwError m!"Unexpected axiom {ax} in {name}"
+    logInfo m!"{name} uses {axs}"
+LEAN
+lean -j1 -M5000 -DwarningAsError=true --stdin <<'LEAN'
+import StarFirstAnyTransfer
+open Finset Stars Stars.FirstAny
+
+section
+variable {r n b c : ℕ} {d : ℕ → ℕ}
+  (size : r = b+c) (pos : ∀ k ∈ Ico 1 r, 0 < d k) (ab : 1 < b)
+  (active : ∀ k, k ∈ [1,b] ↔ 1 ≤ k ∧ k < r ∧ 1 < d k)
+  (fit : d 1 * d b ≤ n)
+include pos ab active fit
+include size
+
+example :
+    let s := min (b+1) (r-1)
+    let D := d 1 * d b
+    let H := max (max (n^(r-s) * D^s)
+      (if b = 2 then n^(r-2) * d 1 * D else n^(r-2) * d 1^2))
+      (max (n^b * d b^c) (if c = b ∧ Odd b then n^b * D * d b^(b-1) else 0))
+    relationMaximum r n d ≤ H ∧
+      2^b * H ≤ 3^b * r.choose c * relationMaximum r n d :=
+  first_pair_relation size pos ab active fit
+
+example (room : r ≤ n) :
+    let u := r^r * (2 * (r*r*((r*r+1)*(2*r.factorial)))^r.factorial)
+    let v := (2*r)^r * (4*r.factorial)^r.factorial
+    let H := formula r n b c (d 1) (d b)
+    starMaximum r n d ≤ u * H ∧
+      2^b * H ≤ 3^b * r.choose c * (v * starMaximum r n d) :=
+  first_pair_stars size pos ab active fit room
+
+example (dvd : d b ∣ n) :
+    formula r n b c (d 1) (d b) ≤ r.choose c * relationMaximum r n d :=
+  divisible_lower size pos ab active fit dvd
+
+example (two : 2 ≤ c)
+    (big : n^b * d b^c ≤ max (max (prefixValue r n b (d 1) (d b))
+      (markedPair r n b (d 1) (d b))) (paired n b c (d 1) (d b))) :
+    relationMaximum r n d = formula r n b c (d 1) (d b) :=
+  first_pair_exact size two pos ab active fit (.inl big)
+
+example (two : 2 ≤ c) (K : Type*) [Field K] [Fintype K]
+    (enough : r ≤ Fintype.card K) (eq : n = Fintype.card K * d b) :
+    relationMaximum r n d = formula r n b c (d 1) (d b) :=
+  first_pair_field size two pos ab active fit K enough eq
+
+omit size
+example (rank : r = b+1) :
+    formula r n b 1 (d 1) (d b) ≤ 2 * relationMaximum r n d :=
+  endpoint_lower rank pos ab active fit
+
+example (rank : r = b+1) (dvd : d 1 * d b ∣ n) :
+    relationMaximum r n d = formula r n b 1 (d 1) (d b) :=
+  first_pair_endpoint rank pos ab active fit (.inl dvd)
+
+end
+
+private def pairedFive (k : ℕ) := if k = 1 then 2 else if k = 5 then 2^25 else 1
+
+-- The odd-middle term exceeds the other three.
+example : relationMaximum 10 (2^31) pairedFive = 2^281 := by
+  have pos : ∀ k ∈ Ico 1 10, 0 < pairedFive k := by
+    intro k _
+    unfold pairedFive
+    split_ifs <;> decide
+  have active : ∀ k, k ∈ [1,5] ↔ 1 ≤ k ∧ k < 10 ∧ 1 < pairedFive k := by
+    intro k
+    simp only [List.mem_cons,List.not_mem_nil,or_false,pairedFive]
+    split_ifs <;> omega
+  rw [first_pair_exact (c := 5) (n := 2^31) (by decide) (by decide) pos (by decide)
+    active (by decide) (.inl (by decide +kernel))]
+  decide +kernel
+
+private def finalFour (k : ℕ) := if k = 1 then 2 else if k = 4 then 3 else 1
+
+-- Neither degree divides 13. The cyclic sum still attains the last term.
+example : relationMaximum 5 13 finalFour = 85683 := by
+  have pos : ∀ k ∈ Ico 1 5, 0 < finalFour k := by
+    intro k _
+    unfold finalFour
+    split_ifs <;> decide
+  have active : ∀ k, k ∈ [1,4] ↔ 1 ≤ k ∧ k < 5 ∧ 1 < finalFour k := by
+    intro k
+    simp only [List.mem_cons,List.not_mem_nil,or_false,finalFour]
+    split_ifs <;> omega
+  rw [first_pair_endpoint (n := 13) (by decide) pos (by decide) active (by decide)
+    (.inr (by decide))]
+  decide
+
+open Lean
+run_cmd do
+  for name in [
+      ``Stars.Nested.cyclic, ``Stars.FirstAny.mem_K,
+      ``Stars.FirstAny.arrow_out, ``Stars.FirstAny.avoid_in_set,
+      ``Stars.FirstAny.first_facts, ``Stars.select_singletons,
+      ``Stars.FirstAny.reach_bound, ``Stars.FirstAny.target_bound,
+      ``Stars.FirstAny.no_two_steps, ``Stars.FirstAny.support_product,
+      ``Stars.FirstAny.mixed_bound, ``Stars.FirstAny.arrow_free_bound,
+      ``Stars.FirstAny.mixed_compare, ``Stars.FirstAny.late_bound,
+      ``Stars.FirstAny.mates_exist, ``Stars.FirstAny.Mates.diff,
+      ``Stars.FirstAny.Mates.untouched, ``Stars.FirstAny.Mates.transversal,
+      ``Stars.FirstAny.Mates.closed, ``Stars.FirstAny.Mates.free,
+      ``Stars.FirstAny.Mates.safe_pair, ``Stars.FirstAny.Mates.padding,
+      ``Stars.FirstAny.middle_bound, ``Stars.FirstAny.obstruction_bound,
+      ``Stars.FirstAny.odd_lower, ``Stars.FirstAny.pair_lower,
+      ``Stars.FirstAny.paired_lower, ``Stars.FirstAny.prefix_lower,
+      ``Stars.FirstAny.two_relation_bound, ``Stars.FirstAny.last_formula,
+      ``Stars.FirstAny.last_bounds, ``Stars.FirstAny.formula_upper,
+      ``Stars.FirstAny.final_suffix, ``Stars.FirstAny.first_blocks,
+      ``Stars.FirstAny.endpoint_terms, ``Stars.FirstAny.endpoint_lower,
+      ``Stars.FirstAny.packed_suffix, ``Stars.FirstAny.scaled_lower,
+      ``Stars.FirstAny.uniform_lower, ``Stars.FirstAny.divisible_lower,
+      ``Stars.FirstAny.first_pair_relation, ``Stars.FirstAny.first_pair_stars,
+      ``Stars.FirstAny.first_pair_exact, ``Stars.FirstAny.first_pair_field,
+      ``Stars.FirstAny.first_pair_endpoint] do
     let axs ← collectAxioms name
     for ax in axs do
       unless [``propext, ``Classical.choice, ``Quot.sound].contains ax do

@@ -72,7 +72,9 @@ The [arbitrary first degree theorem](first.md) starts the [greedy order](interva
 
 The [bound on loss inside a smaller set](two.md) uses the [successive suffix argument](suffix-entropy.md) together with the [Frankl–Katona selection step](large.md#a-set-selection-fact) and [polynomial construction](small.md#proof-of-every-lower-bound) from [PR 1920](https://github.com/1337isnot1337/solved-conjectures/pull/1920). For a gap $`g`$, the [closed-set argument](SuffixSmallerClosed.lean) finds $`g+1`$ witness losses within $`2g+2`$ points. The [conditional loss lemma](SuffixSmallerLoss.lean) then bounds the loss on the remaining points when at least $`g`$ remain. Clear1nsight used OpenAI Codex for the argument, [Lean proofs](two.md#lean-verification) and [finite checks](two_check.py). Human review is pending.
 
-The [verifier](verify_suffix.sh) is configured to compile 254 modules on Lean 4.35.0 with warnings treated as errors, check 144 statements, audit 658 public theorems and replay the modules with `leanchecker`. The only permitted axioms are `propext`, `Classical.choice` and `Quot.sound`.
+## Lean verification
+
+The [verifier](verify_suffix.sh) compiles 274 modules on Lean 4.35.0 with warnings treated as errors, checks 156 statements, audits 709 theorems and replays the modules with `leanchecker`. The only permitted axioms are `propext`, `Classical.choice` and `Quot.sound`.
 
 ## Trailing levels of degree one
 
@@ -91,3 +93,11 @@ Clear1nsight used OpenAI Codex to develop and formalize these proofs. The [four-
 The [two-split proof](two-levels.md) extends [the consecutive case](nested.md) from [#3834](https://github.com/1337isnot1337/solved-conjectures/pull/3834). It uses the conditional supports and finite reduction of [Cinna Davis](https://itsdavis.com/solved-conjectures/results/generalized-stars/) in [#1920](https://github.com/1337isnot1337/solved-conjectures/pull/1920) and the [two marked-coordinate constructions](trailing.md#two-splits). The new step uses the same greedy order for all possible safe suffixes. Two extensions of the Frankl–Katona argument supply [nested selections of prescribed shifts](nested-pair.md) and [extra rows containing an intersection](analytic.md). The row counts are sharp for the stated shift ranges. The optimal shifts are a separate question. The [lower estimate](StarPacking.lean) applies [Gilbert’s covering argument](https://www.cs.cmu.edu/~venkatg/teaching/codingtheory/notes/notes2.pdf#page=1) to the labels on the marked coordinates.
 
 [Lean](StarGreedySharp.lean) verifies the relation inequalities and their hypergraph consequences. The [finite table](StarSharpTable.lean) for $`1\le q\lt12`$ contains 48 entries checked by kernel reduction. The [generator](rebuild_table.py) is optional. Clear1nsight used OpenAI Codex for the argument, verification and checks.
+
+## A split at level one and any single later split
+
+The [all-rank argument](first-any.md) uses [Cinna Davis's reduction](https://itsdavis.com/solved-conjectures/results/generalized-stars/) in [#1920](https://github.com/1337isnot1337/solved-conjectures/pull/1920), the [first-level formula](first.md), the [range before the middle](two-levels.md) in [#3850](https://github.com/1337isnot1337/solved-conjectures/pull/3850) and the [construction with three pairs at rank six](six.md#three-constructions) from [#2986](https://github.com/1337isnot1337/solved-conjectures/pull/2986). The [December 12 research note](https://github.com/1337isnot1337/solved-conjectures/blob/414f508ce259524957876fbee6b8f4e97c178e1a/research/c2-03-archive/NEXT.txt) proposed the common class of modular sums used in the three-pair construction.
+
+The singleton lemma contracts a minimum nonempty member and invokes the Frankl–Katona selection lemma as presented in [Bradač, Bucić and Sudakov, Proposition 6](https://people.math.ethz.ch/~sudakovb/sunflowers-turan-number.pdf#page=7). The suffix estimate uses the same [covering argument](StarPacking.lean) on all coordinates. The proof after the middle uses a bound on the number of successive choices determined by one point. Equality of the two tail lengths forces a partition into pairs in any putative violation.
+
+Clear1nsight used OpenAI Codex to develop the argument, formalization and [finite checks](first_any_check.py). The [Lean replay](first-any.md#lean-verification) includes the odd middle construction, the cyclic endpoint argument and both numerical examples.

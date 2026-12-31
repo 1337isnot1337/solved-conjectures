@@ -15,7 +15,7 @@ variable {r n a b D K : ℕ} {d : ℕ → ℕ}
 
 /-- Symbols at the marked coordinates belong to a D-letter alphabet.
 Once all other marked symbols are known, a sum restriction leaves K choices. -/
-private theorem cyclic (fit : D ≤ n) (pos : 0 < D) (small : K ≤ D)
+theorem cyclic (fit : D ≤ n) (pos : 0 < D) (small : K ≤ D)
     {C : Finset (Fin r)} (ne : C.Nonempty) :
     ∃ R : Finset (Fin r → Fin n), R.card = n^(r-C.card) * D^(C.card-1) * K ∧
       (∀ S y, y ∈ C → peak R S y ≤ D) ∧
