@@ -100,6 +100,7 @@ lemma exists_perm_eqOn {K : ℕ} (Q : Finset V) (f g : V → Fin K)
 
 variable [Fintype V] [DecidableEq V] {G : SimpleGraph V} [DecidableRel G.Adj] {K : ℕ}
 
+omit [Fintype V] [DecidableRel G.Adj] in
 /-- A vertex-critical graph has no separating clique. -/
 lemma Critical.no_clique_cut (hG : Critical G K) (Q : Finset V)
     (hQ : (Q : Set V).Pairwise G.Adj) (A : V → Prop) {a b : V} (haQ : a ∉ Q) (hbQ : b ∉ Q)
@@ -160,6 +161,7 @@ lemma Critical.le_degree (hG : Critical G K) (v : V) : K ≤ G.degree v := by
   rw [Function.update_of_ne ha, Function.update_of_ne hb]
   exact hf a b ha hb hab
 
+omit [Fintype V] [DecidableRel G.Adj] in
 /-- A clique missing some vertex has at most `K` vertices. -/
 lemma Critical.card_clique_le (hG : Critical G K) (Q : Finset V)
     (hQ : (Q : Set V).Pairwise G.Adj) {v : V} (hv : v ∉ Q) : Q.card ≤ K := by
@@ -228,6 +230,7 @@ lemma ne_of_mem_branch (hI : MaxIndep G I) {i j v : V} (hi : i ∈ I) (hj : j �
   obtain ⟨-, rfl | h⟩ := mem_branch.mp hv
   exacts [hij rfl, hI.indep _ hj _ hi h]
 
+omit [Fintype V] in
 /-- Three members of `I` avoiding two given ones. -/
 lemma three_others (h5 : 5 ≤ I.card) (i j : V) :
     ∃ x y z, x ∈ I ∧ y ∈ I ∧ z ∈ I ∧ [x, y, z].Nodup ∧
@@ -510,12 +513,12 @@ lemma Closed.rotate {W : Type*} {H : SimpleGraph W} {l : List W} (h : Closed H l
   refine ⟨t ++ x :: s, w, perm, perm.nodup_iff.mpr hnd, ?_, c3 w wlast z rfl⟩
   exact s1.append e s2
 
-variable [Fintype V] [DecidableEq V] {G : SimpleGraph V} [DecidableRel G.Adj] {K : ℕ}
 
 /-- Connectivity of the graph after deleting `v`. -/
 def ConnAvoid (G : SimpleGraph V) (v : V) : Prop :=
   ∀ a b, a ≠ v → b ≠ v → Relation.ReflTransGen (fun x y => G.Adj x y ∧ y ≠ v) a b
 
+omit [Fintype V] [DecidableRel G.Adj] in
 lemma Critical.connAvoid (hG : Critical G K) (v : V) : ConnAvoid G v := by
   intro a b ha hb
   by_contra h
@@ -525,6 +528,7 @@ lemma Critical.connAvoid (hG : Critical G K) (v : V) : ConnAvoid G v := by
   rw [mem_singleton] at hy
   exact hx.tail ⟨hxy, hy⟩
 
+omit [Fintype V] [DecidableRel G.Adj] in
 /-- A path from `b` to a set, meeting the set only at its end, and avoiding `w`. -/
 lemma exists_path_to {w b c : V} (h : Relation.ReflTransGen (fun x y => G.Adj x y ∧ y ≠ w) b c)
     (hb : b ≠ w) (X : List V) (hbX : b ∉ X) (hcX : c ∈ X) :
@@ -549,6 +553,7 @@ lemma exists_path_to {w b c : V} (h : Relation.ReflTransGen (fun x y => G.Adj x 
   rw [List.head?_append_of_ne_nil _ qne] at hhd
   exact hhd
 
+omit [Fintype V] [DecidableRel G.Adj] in
 /-- In a graph with no cut vertex any two vertices lie on a common cycle. -/
 lemma exists_closed_two (h2 : ∀ v, ConnAvoid G v) (hdeg : ∀ v : V, ∀ w, ∃ u, G.Adj v u ∧ u ≠ w)
     {a b : V} (hab : Relation.ReflTransGen (fun x y => G.Adj x y ∧ True) a b) (hne : a ≠ b) :
@@ -635,6 +640,7 @@ lemma exists_closed_two (h2 : ∀ v, ConnAvoid G v) (hdeg : ∀ v : V, ∀ w, �
             exact List.mem_append_right _ hv)
   exact (main b hab).resolve_left hne
 
+omit [Fintype V] [DecidableRel G.Adj] in
 /-- A path through three prescribed vertices. -/
 lemma exists_path_three (h2 : ∀ v, ConnAvoid G v) (hdeg : ∀ v : V, ∀ w, ∃ u, G.Adj v u ∧ u ≠ w)
     (hconn : ∀ a b : V, Relation.ReflTransGen (fun x y => G.Adj x y ∧ True) a b)
@@ -664,6 +670,7 @@ lemma exists_path_three (h2 : ∀ v, ConnAvoid G v) (hdeg : ∀ v : V, ∀ w, �
   rintro rfl
   exact (hq v hv).1 (perm.mem_iff.mp hv')
 
+omit [DecidableRel G.Adj] in
 /-- A critical graph which is not two-colorable and whose deletions are has a spanning cycle. -/
 lemma spanning_path_of_two (hG : Critical G 2) : ∃ l, IsPath G l ∧ ∀ v, v ∈ l := by
   classical
@@ -791,6 +798,7 @@ lemma le_card_adj (hF : Free G) {I : Finset V} (hI : MaxIndep G I) (h5 : 5 ≤ I
   exact not_three_exceptions hF hI h5 hs (I.filter fun i => ¬G.Adj s i) (filter_subset _ _)
     (by lia) fun i hi => ⟨i, self_mem_branch (mem_filter.mp hi).1, (mem_filter.mp hi).2⟩
 
+omit [Fintype V] [DecidableRel G.Adj] in
 /-- A clique of a critical graph with an independent set of size five has at most `K` vertices. -/
 lemma card_le_of_clique (hG : Critical G K) {I : Finset V}
     (hI : ∀ x ∈ I, ∀ y ∈ I, ¬G.Adj x y) (h5 : 5 ≤ I.card) (Q : Finset V)
@@ -1316,12 +1324,15 @@ def cone (G : SimpleGraph V) : SimpleGraph (Option V) where
 instance : DecidableRel (cone G).Adj := fun a b => by
   rcases a with - | x <;> rcases b with - | y <;> unfold cone <;> infer_instance
 
+omit [Fintype V] [DecidableEq V] [DecidableRel G.Adj] in
 @[simp] lemma cone_some {x y : V} : (cone G).Adj (some x) (some y) ↔ G.Adj x y := Iff.rfl
 
+omit [Fintype V] [DecidableEq V] [DecidableRel G.Adj] in
 lemma cone_none {a : Option V} (h : a ≠ none) : (cone G).Adj none a := by
   rcases a with - | x
   exacts [absurd rfl h, trivial]
 
+omit [Fintype V] [DecidableEq V] [DecidableRel G.Adj] in
 lemma free_cone (hF : Free G) : Free (cone G) := by
   intro a b c x y z hnd hab hbc hac hxy hxz hyz hfar
   have far : ∀ p ∈ [a, b, c], ∀ q ∈ [x, y, z], p ≠ none ∧ q ≠ none := by
@@ -2720,6 +2731,7 @@ theorem exists_spanning_path (hF : Free G) (hG : Critical G K) {I : Finset V}
 def CutCondition (G : SimpleGraph V) : Prop :=
   ∀ S : Finset V, Nat.card (G.induce (↑S : Set V)ᶜ).ConnectedComponent ≤ S.card + 1
 
+omit [DecidableRel G.Adj] in
 /-- A spanning path gives the cut condition. -/
 lemma cutCondition_of_path {l : List V} (hl : IsPath G l) (all : ∀ v, v ∈ l) :
     CutCondition G := by

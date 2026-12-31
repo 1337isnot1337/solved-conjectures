@@ -196,3 +196,4 @@ These results have a Lean proof of part of the stated claim, or a proof that ass
 | Erdős–Purdy–Straus triangle area ratio | Partial | [Scope](../results/erdos-purdy-straus-areas/FORMALIZATION.md) |
 | Johansen–Helleseth–Kholosha exponential-sum conjectures | Partial | [Scope](../results/johansen-helleseth-kholosha/FORMALIZATION.md) |
 | Minimal bases of orders four and five | Partial | [Scope](../results/erdos-nathanson-simultaneous-orders/FORMALIZATION.md) |
+| Cameron–Clow path-perfectness with a forbidden path and three isolates | Partial | `PathPerfectThreeIsolates.spanning_path_tfae` proves the [cut criterion](../results/cameron-clow-path-perfect-cut/TRACEABILITY-CUT.md) for independence number at least five. Smaller cases and the ten-color bound remain. See the [formalization notes](../results/cameron-clow-path-perfect-cut/FORMALIZATION.md). |
