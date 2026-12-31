@@ -141,6 +141,8 @@ Here are three sufficient conditions for the sharp wild number **22**, on both g
 
 [Lean](verify_two_exchanges.sh) proves the first two statements from the specified factorization hypotheses. The third combines a written counting argument with [Lean checks of the costs, averaging and repairs](three-teams-33.md#verification). The starts in the first and third rows can depend on the colouring. In the second row the fixed start can itself win.
 
+[Distance exactly two](two-isolated-triples.md) follows whenever **any** winning partition exists. There are then at least **100** distinct starts from which no single exchange wins but two exchanges on four different triples win in either order. Separately, every specified win can be reached from at least 100 starts failing on two isolated triples. The [Lean proof](WildRepairDistance.lean) checks both implications.
+
 ## Further work
 
 [Counting surviving subdivisions of nine points](surviving-subdivisions.md) turns a positive margin in the two-frame test into an explicit fraction of winning partitions. The [order-51 proof](order-51/) now covers all 225 counts above 1,050. Combined with the earlier cases, this proves the formula at orders 51 and 52 and completes the range from 47 onward.

@@ -18,6 +18,8 @@ These are partial results on [Dawkins, Nappo, Tong and Zimbizi, Conjecture 6.1](
 
 For three families the second exchange can reach a **win**. See the [mixed circle construction](circle-switches.md), the [fixed exchanges with edge prices](switch-prices.md) and the [three-team argument](three-teams-33.md). Their starting partitions need not be eligible in the sense used below.
 
+[Distance exactly two](two-isolated-triples.md) follows whenever **any** winning partition exists. There are then at least **100** distinct starts from which no single exchange wins but two exchanges on four different triples win in either order. Separately, every specified win can be reached from at least 100 starts failing on two isolated triples. The [Lean proof](WildRepairDistance.lean) checks both implications.
+
 ## The question about two moves
 
 Partition the 33 ordinary vertices into eleven triples. Keep the root on its own. A colour succeeds when its matching connects the blocks after contraction. A win means every colour succeeds. A layout is eligible ($`E`$) if exactly one colour fails, with exactly two components each containing at least two triples. Its failed cut has a smaller side consisting of $`k`$ triples, $`2\le k\le5`$. A forbidden triple consists of the root mate of a colour and both ends of another edge of that colour. Write $`m`$ for their number after removing duplicates, so $`176\le m\le528`$.
