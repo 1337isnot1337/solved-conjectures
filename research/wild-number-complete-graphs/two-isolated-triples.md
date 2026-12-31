@@ -13,6 +13,8 @@ Thus at these orders finding even one win and finding a start that needs exactly
 
 This is a partial result toward [Dawkins, Nappo, Tong and Zimbizi, Conjecture 6.1](https://arxiv.org/html/2610.22142v1#S6), tracked as #155 in the [coordination note](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7655134056). The hypothesis remains open for arbitrary factorizations. The argument uses the rooted triples of [Krystian Boruszewski's one-failure proof](https://github.com/NOELOO6/wild-number/tree/94729409d8ef452d4998e4e6e83ae3c95839bf37/cases/two-triple-cuts/one-failure), the [earlier two-exchange convention](two-exchange.md) and the idea of forcing a failure used in the [circle argument](circle-switches.md#two-exchanges-from-a-failing-centre).
 
+A [bound on distinct starts](repair-density.md) holds for every factorization. If there are $`W`$ winning partitions at a fixed root, at least $`\lceil W/440\rceil`$ partitions at that root require exactly two exchanges. For instance, 29 regular colours give at least **117,840,332** such starts. The [Lean proof](WildDensityFinish.lean) also gives stronger bounds when fewer colours close the same four-set through the root.
+
 ## Forcing two failures
 
 For each ordinary point $`p`$ of $`W`$, let $`c(p)`$ be the colour on the other two points of its triple. Write $`f(p)`$ for the mate of the root in this colour. It is in a different triple from $`p`$. Otherwise that triple together with the root would be closed in $`c(p)`$.
