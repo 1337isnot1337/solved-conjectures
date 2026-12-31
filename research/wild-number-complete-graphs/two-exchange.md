@@ -10,7 +10,7 @@ A second test gives **601 centres per million layouts** with at least **seven** 
 
 At **2,037 centres per million** there is a further [alternative](#five-disjoint-repairs-or-three-frequent-sole-failures). Either **five** repairs have disjoint sets of at most two failures each or at least **42** cost-one repairs give at least **798** ordered paths through the centre with three different sole failures and different block pairs.
 
-There is also a stronger conclusion for colourings with few distinct forbidden triples. For at most **366** such triples we can keep **one failure throughout** and change its colour twice, with three different colours in succession. For at most **254** we can keep any three consecutive sole failures distinct on a periodic walk. For at most **203** we can do so for any **four** consecutive failures.
+The calculation here gives a path changing the sole failure twice through three different colours for at most **366** distinct forbidden triples. The [new count](three-colours.md) gives such paths for **every** number of distinct forbidden triples whenever no layout wins, and bounds the numbers of centres, starts and pairs of endpoints. For at most **254** we can keep any three consecutive sole failures distinct on a periodic walk. For at most **203** we can do so for any **four** consecutive failures.
 
 Without any restriction on $`m`$, either at least **471 centres per million layouts** allow the path of three different sole failures with both ends isolating a triple, or there are at least $`10^{14}`$ vertex-disjoint cycles of length at most **62** [with neither side ever reduced to one triple](#exchanges-isolating-a-triple).
 

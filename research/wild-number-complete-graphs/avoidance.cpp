@@ -69,6 +69,10 @@ struct Table {
 
 int m; // number of distinct forbidden triples
 
+#ifdef PATH_COUNTS
+#include "path-bounds.h"
+#endif
+
 // Optional lower bound on ordered disjoint pairs and root-mate constraint.
 // Both are applied at this level only.
 Table avoid(int q, int j, bool upper, I extra = 0, bool rooted = false) {
@@ -88,6 +92,9 @@ Table avoid(int q, int j, bool upper, I extra = 0, bool rooted = false) {
     s = min(s, (3 * (q - 1) / 2 + spare) / 3);
     for (int h = a.first; h <= a.last; ++h) {
         if (h == 0) {
+#ifdef PATH_COUNTS
+            if (improved && upper && rooted && q >= 12) path_store(q, 0, 0, 0, Hull{});
+#endif
             a.value[h] = upper ? up(scale, max(1, j)) : down(scale, max(1, j));
             continue;
         }
@@ -99,6 +106,9 @@ Table avoid(int q, int j, bool upper, I extra = 0, bool rooted = false) {
             int y = max({h, 3 * h - spare, c - pairs(p)});
             int t = 12 * h - 3 * y;
             I base = h * (h - 1);
+#ifdef PATH_COUNTS
+            if (improved) lo = max(lo, path_lower(q, h, r, s));
+#endif
             lo = max(lo, base - down(18LL * h * h + (q - 6) * (q - 1) * t,
                                     4 * (q - 1)));
             if (rooted && q % 2) hi = min(hi, 1LL * (h - q / 2) * (h + q / 2 - 5));
@@ -112,6 +122,9 @@ Table avoid(int q, int j, bool upper, I extra = 0, bool rooted = false) {
         Hull f;
         for (int t = first; t <= last; ++t)
             if (b.value[t] >= 0) f.add(t, upper ? b.value[t] : -b.value[t]);
+#ifdef PATH_COUNTS
+        if (improved && upper && rooted && q >= 12) path_store(q, h, lo, hi, f);
+#endif
         I bound = f.minimum(lo, hi, h);
         if (bound == inf) continue;
         int d = pairs(q - 1);
