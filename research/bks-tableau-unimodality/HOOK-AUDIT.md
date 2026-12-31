@@ -218,8 +218,8 @@ Let $`D`$ be the degree after shifting and take $`1\le k\le D/2`$. For $`k<L-3`$
 ```math
 u=k+3-L,\qquad
 v=\begin{cases}
-D-2k & (m=3),\\
-D/2-k & (m=4).
+D-2k & (m=3),
+\\ D/2-k & (m=4).
 \end{cases}
 ```
 
