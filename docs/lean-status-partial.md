@@ -196,3 +196,4 @@ These results have a Lean proof of part of the stated claim, or a proof that ass
 | Erdős–Purdy–Straus triangle area ratio | Partial | [Scope](../results/erdos-purdy-straus-areas/FORMALIZATION.md) |
 | Johansen–Helleseth–Kholosha exponential-sum conjectures | Partial | [Scope](../results/johansen-helleseth-kholosha/FORMALIZATION.md) |
 | Minimal bases of orders four and five | Partial | [Scope](../results/erdos-nathanson-simultaneous-orders/FORMALIZATION.md) |
+| Tree chromatic Ramsey numbers | Partial | `TreeChromaticRamsey.exists_weak_coloring` proves the [general coloring theorem](../results/gyarfas-tree-ramsey/PROOF.md) with `1 + 32 t b² k³` colors. The bounded-depth theorem remains. See the [formalization notes](../results/gyarfas-tree-ramsey/FORMALIZATION.md). |
