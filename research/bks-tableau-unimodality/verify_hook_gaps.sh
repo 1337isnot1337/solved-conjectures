@@ -1,0 +1,56 @@
+#!/usr/bin/env bash
+# From lean/ run lake env bash ../research/bks-tableau-unimodality/verify_hook_gaps.sh
+set -euo pipefail
+here=$(cd "$(dirname "$0")" && pwd)
+work=$(mktemp -d)
+trap 'rm -rf -- "$work"' EXIT
+cd "$work"
+export LEAN_PATH="$work:$LEAN_PATH" LEAN_NUM_THREADS=1
+prior=(HookAudit HookFamilies HookSporadic HookRectangles HookRows
+       HookCells HookDeterminant HookRecurrence HookProduct)
+new=(HookMoves HookScore HookLabels HookGaps HookSuffix HookSingle HookDouble
+     HookRuns HookStrict HookReflect HookGrid HookCover
+     HookKills HookFree HookLocal HookChoice HookVariables HookDegrees
+     HookBuild HookComponent HookHilbert HookOrigin HookPrefix
+     HookDepth HookSystem HookEarly)
+modules=("${prior[@]}" "${new[@]}")
+for module in "${modules[@]}"; do
+    cp "$here/$module.lean" .
+    lean -j1 -M5000 -DwarningAsError=true -o "$module.olean" "$module.lean"
+done
+
+cat > Audit.lean <<'LEAN'
+import HookEarly
+open HookAudit HookAudit.Cells HookAudit.Formula HookAudit.Gaps
+
+example (a : List ℕ) (shape : a.Pairwise (· ≥ ·)) (G : Finset ℕ)
+    (zero : 0 ∉ G) (add : ∀ i, i ∉ G → ∀ j, j ∉ G → i+j ∉ G) :
+    (G.filter (fun i => i ≤ a.sum)).card ≤
+      ((hooks a).filter fun h => h ∈ G).length :=
+  lower shape ⟨zero,add⟩
+
+example (a : List ℕ) (shape : a.Pairwise (· ≥ ·)) (pos : ∀ i ∈ a, 0 < i)
+    (unequal : ∃ i, 0 < width a i ∧ width a i < width a 0) (seven : 7 ≤ a.sum)
+    (G : Finset ℕ) (zero : 0 ∉ G) (add : ∀ i, i ∉ G → ∀ j, j ∉ G → i+j ∉ G)
+    (ne : G.Nonempty) (low : ∀ i ∈ G, 2*i ≤ a.sum) :
+    G.card < ((hooks a).filter fun h => h ∈ G).length :=
+  strict shape pos unequal ⟨zero,add⟩ ne seven low
+
+example (a : List ℕ) (shape : a.Pairwise (· ≥ ·)) (pos : ∀ i ∈ a, 0 < i)
+    (unequal : ∃ i, 0 < width a i ∧ width a i < width a 0) (seven : 7 ≤ a.sum) :
+    (∀ j < shift a, distribution (diagram a) j = 0) ∧
+    distribution (diagram a) (shift a) = 1 ∧
+    ∀ j, 1 ≤ j → j ≤ a.sum/2 →
+      distribution (diagram a) (shift a + (j-1)) ≤ distribution (diagram a) (shift a + j) :=
+  early shape pos unequal seven
+LEAN
+
+# Each file has one namespace. Audit the public theorems of the new modules.
+awk '/^namespace / {ns=$2} /^theorem / {print "#print axioms " ns "." $2}' \
+    "${new[@]/%/.lean}" >> Audit.lean
+n=$(grep -c '^#print axioms ' Audit.lean)
+test "$n" -ge 98
+lean -j1 -M5000 -DwarningAsError=true Audit.lean | tee audit.txt
+allowed='does not depend on any axioms$|depends on axioms: \[propext(, Classical\.choice)?(, Quot\.sound)?\]$'
+test "$(grep -Ec "$allowed" audit.txt)" -eq "$n"
+leanchecker -v "${modules[@]}"

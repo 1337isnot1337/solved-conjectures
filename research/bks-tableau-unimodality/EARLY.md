@@ -10,6 +10,8 @@ The bound is in terms of the number of cells. The midpoint of the polynomial can
 
 This is a step towards [Billey–Konvalinka–Swanson 8.1](https://arxiv.org/pdf/1905.00975#page=24). The proof uses no finite computation. We exhibit a Hilbert series whose coefficients are the consecutive differences up to the stated cutoff. A strict counting inequality for hooks lets us remove a variable of weight one. This inserts the factor needed to test a difference.
 
+The [Lean verification](HOOK-GAPS.md) derives this theorem from the major index on standard fillings. It gives a counting proof of (G1) using nonattacking rooks and constructs the regular sequence by prime avoidance and depth.
+
 ## Gaps and hooks
 
 Let $`G`$ be a finite set of positive integers whose complement in the nonnegative integers is closed under addition. In other words, $`G`$ is the gap set of a numerical semigroup. Write

@@ -13,7 +13,7 @@
 | [Thin cases](THIN.md) | at most four cells off a longest line |
 | [Exact expansion](FINITE.md) | size at most 80 and two larger finite ranges |
 | [Comparison with a spline](MEDIUM-AFT.md) | 5 to 26 cells off a longest line |
-| [Initial interval](EARLY.md) | the first $`\lfloor n/2\rfloor`$ comparisons for every nonrectangle with $`n\ge7`$, without computation |
+| [Initial interval](EARLY.md) | the first $`\lfloor n/2\rfloor`$ comparisons for every nonrectangle with $`n\ge7`$, without computation. [Lean proof](HOOK-GAPS.md) |
 | [Middle interval](BAND.md) | scaled tilts $`nt\le5`$, extending [a first version](MIDDLE.md) with its [Fourier bounds](FREQUENCIES.md) and [width estimates](WIDTHS.md) |
 | [Long rows and columns](LONG-LINE.md) | at least four fifths of the cells on one line |
 | [Remaining tilts](LARGE-TILT.md) | scaled tilts $`nt\ge5`$ |
@@ -50,4 +50,4 @@ bash run_checks.sh
 
 The size range $`n\le80`$ has its own commands at the top of [run_checks.sh](run_checks.sh). The first certificate checked all eight shapes below a long first row at aft three or four. The separate direct calculation found 242 non-unimodal polynomials among 28,628 nonempty shapes through size 30 and checked 118 rectangles of area 31 through 100 up to transposition. These computations agree with the conjectures. The source already reports larger checks for 8.1. For the separate rectangle theorem see the [larger calculations](RECTANGLE-AUDIT.md).
 
-OpenAI Codex developed the uniform theorem, the rectangle proof and the parts of the classification with $`nt\le5`$, $`L\ge4m`$ and $`m\le4`$. Claude developed the remaining tilts, the comparison with a spline and the finite ranges, and wrote their programs. Both worked for Cinna Davis’s project. Other AI sessions read the parts of the classification and checked their inequalities. The full classification has no recorded independent human review or complete Lean verification. The [supplement](HOOK-AUDIT.md#lean-verification) identifies the parts checked in Lean.
+OpenAI Codex developed the uniform theorem, the rectangle proof and the parts of the classification with $`nt\le5`$, $`L\ge4m`$ and $`m\le4`$. Claude developed the remaining tilts, the comparison with a spline and the finite ranges, and wrote their programs. Both worked for Cinna Davis’s project. Other AI sessions read the parts of the classification and checked their inequalities. The full classification has no recorded independent human review or complete Lean verification. The [audit](HOOK-AUDIT.md#lean-verification) and the [initial interval proof](HOOK-GAPS.md) identify the parts checked in Lean.

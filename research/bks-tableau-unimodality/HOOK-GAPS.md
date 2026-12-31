@@ -1,0 +1,89 @@
+# The initial interval in Lean
+
+[`HookAudit.early`](HookEarly.lean) proves the [initial interval theorem](EARLY.md). For a nonrectangular partition $`\lambda`$ of $`n\ge7`$, put $`s=\sum_i(i-1)\lambda_i`$, numbering the rows from one. If $`a_j`$ counts the standard tableaux of this shape with major index $`j`$, then
+
+```math
+ a_j=0\quad(j\lt s),\qquad a_s=1,\qquad
+ a_{s+k-1}\le a_{s+k}\quad(1\le k\le\lfloor n/2\rfloor).
+```
+
+The Lean input is a weakly decreasing list of positive row lengths, with some row shorter than the first. [`distribution`](HookCells.lean) counts lists of cells in decreasing order of their entries. The pairwise constraint makes those entries increase along rows and columns. The value at $`s`$ identifies the actual minimum. No bound on the number of rows or columns occurs.
+
+This is one part of the proposed answer to [Billey, Konvalinka and Swanson, Conjecture 8.1](https://arxiv.org/pdf/1905.00975#page=24). It uses the [earlier Lean hook formula](HOOK-AUDIT.md#deriving-the-hook-identity) and requires no enumeration of partitions. The interval can end well before the middle of the polynomial.
+
+## A counting proof with rooks
+
+Mark any $`e`$ cells of a partition of size $`n`$. There are **at least** $`e+1`$ **distinct sums** of hook lengths of nonattacking rooks on the marks, including the empty sum. All lie in $`[0,n]`$.
+
+Use the usual pivots $`p_i=\lambda_i+d-i`$ for $`d`$ rows and holes $`b_j=j-1+d-\lambda'_j`$. The pivots and holes have disjoint labels, with no repetition on either side. A cell gives an edge of positive weight $`p_i-b_j`$, its hook length.
+
+Process the pivots in increasing order. Keep a matching of maximum sum among the sums constructed so far. When processing $`p`$, take each marked edge from $`p`$ to $`b`$ in turn, starting each time with that same matching. Add the edge, displacing the old edge at $`b`$ if necessary. The gain is $`p-b`$ at an unused hole or $`p-p'`$ at a hole previously occupied by $`p'`$. The gains are positive and pairwise distinct. Thus every new edge gives a different sum greater than all the old sums. This is [`Moves.scores`](HookMoves.lean).
+
+Moving each matched pivot into its hole leaves $`d`$ distinct nonnegative integers. Their sum is at least $`\binom{d}{2}`$, and the original sum was $`n+\binom{d}{2}`$. The total decrease is the matching sum. See [`Moves.budget`](HookScore.lean) and [`Gaps.rooks`](HookLabels.lean).
+
+For a finite set $`G`$ of positive integers with additively closed complement in the nonnegative integers, mark the hooks outside $`G`$. All the resulting sums are outside $`G`$. If $`H`$ counts hooks in $`G`$ with multiplicity, there are $`n-H`$ marks. Hence
+
+```math
+ n-H+1\le n+1-|G\cap[1,n]|.
+```
+
+This proves [(G1)](HookGaps.lean) by counting. The original [argument via the Wronski map](EARLY.md#gaps-and-hooks) uses [Mukhin, Tarasov and Varchenko, §§3.1 and 3.4](https://arxiv.org/pdf/0711.4079#page=10).
+
+For nonempty $`G`$ with largest element at most $`K=\lfloor n/2\rfloor`$, [`Gaps.strict`](HookGrid.lean) proves $`H\gt |G|`$ under the shape hypotheses above. This follows the [strict inequality argument](EARLY.md#a-strict-inequality). [Suffixes](HookSuffix.lean) with at least $`\max G`$ cells already supply the entire required count under a putative equality. The [run of longest rows](HookRuns.lean) then reduces to [one](HookSingle.lean) or [two](HookDouble.lean). [Transposing](HookReflect.lean) preserves the counts. Thus [one hook of length one can be removed](HookCover.lean), leaving indexed weights $`w_i`$ with
+
+```math
+ |G|\le\#\{i:w_i\in G\}.
+ \tag{1}
+```
+
+The empty gap set also satisfies (1).
+
+## From the counts to a regular sequence
+
+Work in a polynomial ring $`R`$ over $`\mathbb Q`$ with variable weights $`w_i`$. Condition (1) suffices for a regular sequence with degrees $`1,\ldots,K`$. The criterion used in the original proof is [Bender and Spaenlehauer, Theorem 3.8](https://arxiv.org/pdf/2305.07439#page=21). Here is a proof of the needed implication by prime avoidance and depth.
+
+For a prime $`P`$, let $`v(P)`$ count the variables it contains. Let $`G_r(P)`$ be the degrees through $`r`$ in which **every** form belongs to $`P`$. This set excludes zero. Its complement is closed under addition because two forms surviving modulo a prime have a surviving product. Degrees above $`r`$ automatically belong to the complement. Any variable with weight in $`G_r(P)`$ belongs to $`P`$. Therefore (1) gives $`|G_r(P)|\le v(P)`$ for $`r\le K`$, as proved in [`HookDegrees`](HookDegrees.lean).
+
+After choosing the first $`r`$ forms, maintain the following property at every prime containing them. In $`R_P`$ there is a regular sequence drawn from the variables and the forms already chosen, contained in the maximal ideal and of length at least
+
+```math
+ v(P)+r-|G_r(P)|.
+```
+
+Start with the [distinct variables](HookVariables.lean) in $`P`$. To choose a form of degree $`r+1`$, consider all ideals generated by subsets of the current pool of variables and forms. Their quotients have finitely many associated primes in total. [Choose one form](HookChoice.lean) outside every such prime that fails to contain the entire weight space. This is possible over the infinite field $`\mathbb Q`$ by avoidance of finitely many proper linear subspaces.
+
+If multiplication by that form failed to be injective modulo the $`r`$ earlier forms, some associated prime $`P`$ of this quotient would contain it. The choice forces $`r+1\in G_{r+1}(P)`$. Thus $`|G_r(P)|+1\le v(P)`$, so the maintained sequence has length at least $`r+1`$. But the [length bound](HookDepth.lean) gives at most $`r`$. Indeed, after [localization](HookLocal.lean) the quotient has a nonzero element killed by the maximal ideal, hence depth zero. Each of the $`r`$ regular elements can lower depth by at most one. The depth of $`R_P`$ bounds the length of every regular sequence there in the maximal ideal.
+
+To [maintain the property](HookBuild.lean) at a prime containing all $`r+1`$ forms, keep the old local sequence if $`r+1`$ is missing. Otherwise append the new form. A [local obstruction](HookKills.lean) would give an associated prime contained in $`P`$ for a quotient generated from the old pool. That prime would contain the entire weight space, contradicting the assumption that the degree survives at $`P`$. This finishes the [induction](HookSystem.lean).
+
+## Identifying the coefficients
+
+Measure the dimension of each weight space minus the dimension of its intersection with the ideal. [Projecting to one degree](HookComponent.lean) and using the dimension formula for a sum of two subspaces proves that adjoining a regular form of weight $`j`$ takes the [difference with lag](HookHilbert.lean) $`j`$. Killing [all variables](HookOrigin.lean) leaves only the constants. Thus the quotient by the chosen sequence has nonnegative coefficients and Hilbert series
+
+```math
+ \frac{\prod_{j=1}^{K}(1-q^j)}{\prod_i(1-q^{w_i})}
+ =\frac{(1-q)\prod_{j=1}^{K}(1-q^j)}
+        {\prod_{x\in\lambda}(1-q^{h(x)})}.
+```
+
+The factors of degrees above $`K`$ have no effect through degree $`K`$. [Cancel the denominator](HookPrefix.lean) using the modulus-zero case of the exact coefficient comparison in [`HookAudit`](HookAudit.lean). By [Stanley’s hook formula](HookProduct.lean) the result through that degree is $`(1-q)\sum_{k\ge0}a_{s+k}q^k`$. Its nonnegativity gives the asserted comparisons.
+
+## Reproducing the Lean check
+
+Use the repository’s [Lean 4.35.0 toolchain](../../lean/lean-toolchain) and [pinned Mathlib](../../lean/lake-manifest.json). From `lean/`, with the Mathlib cache populated, run
+
+```bash
+lake env bash ../research/bks-tableau-unimodality/verify_hook_gaps.sh
+```
+
+The [script](verify_hook_gaps.sh) uses a fresh temporary directory. It builds the nine earlier modules needed by the proof and the 26 added here with warnings as errors. It checks the statements of (G1), (G2) and the initial interval theorem, audits 98 public theorems in the added modules and runs `leanchecker -v` on all 35 modules. The local check passed. The only axioms reported were `propext`, `Classical.choice` and `Quot.sound`. The proof needs the Mathlib depth library. A partial cache that lacks this module can be completed with `lake build Mathlib.RingTheory.Depth.Basic Mathlib.RingTheory.MvPolynomial.Ideal Mathlib.Algebra.Module.Submodule.Union`.
+
+## Sources and scope
+
+The theorem and (G1)–(G2) are from [EARLY.md](https://github.com/1337isnot1337/solved-conjectures/blob/b7b2ab3f564fd2154ff9f88f35c884112f250135/research/bks-tableau-unimodality/EARLY.md) in Cinna Davis’s project. The [project credits](README.md#source-and-status) describe the work of OpenAI Codex and Claude on the classification. Clear1nsight used OpenAI Codex for this supplement, including the counting proof, the regular-sequence argument and the formalization. The tableau definitions, normalized hook product and cancellation lemmas come from [the preceding audit](https://github.com/1337isnot1337/solved-conjectures/pull/3959).
+
+The source search included the tableau major index and hook formula, nonattacking rooks, numerical semigroup gaps, weighted regular sequences, Hilbert functions and the Bender–Spaenlehauer criterion. At the pin, Mathlib supplies [weighted homogeneous components](https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/RingTheory/MvPolynomial/WeightedHomogeneous.lean), [associated primes](https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/RingTheory/Ideal/AssociatedPrime/Finiteness.lean), [subspace avoidance](https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/Algebra/Module/Submodule/Union.lean), [regular sequences](https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/RingTheory/Regular/RegularSequence.lean) and [depth](https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/RingTheory/Depth/Basic.lean).
+
+Other relevant formalizations include the Tau Ceti contributors’ [rook numbers](https://github.com/TauCetiProject/TauCeti/blob/20ae8a5501ee5723520886dcce0052971b6901a7/TauCeti/Combinatorics/Enumerative/Rook/Basic.lean) and [major-index hook formula](https://github.com/TauCetiProject/TauCeti/blob/20ae8a5501ee5723520886dcce0052971b6901a7/TauCeti/RingTheory/MvPolynomial/Symmetric/Stable/MajorIndex.lean) on Lean 4.38.0-rc2, and the PaperLib contributors’ [weighted Hilbert series](https://github.com/google-deepmind/formal-papers/blob/8391c739c56881e15eedc60678b787bd7d558f9f/PaperLib/RingTheory/Groebner/WeightedHilbert.lean) on Lean 4.37.0. The latter gives a product formula under a height hypothesis. Here the proof constructs the sequence from (1) and works directly with integer coefficients indexed by degree. The matching argument counts distinct sums, allowing different numbers of rooks. The external libraries are references only. The proof uses the existing package and its dependencies.
+
+This verifies the initial interval. The rest of the proposed classification, including comparisons beyond the interval, has the scope recorded in [the overview](README.md). No independent human review is claimed.
