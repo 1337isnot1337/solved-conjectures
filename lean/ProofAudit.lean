@@ -21246,7 +21246,13 @@ run_cmd do
     `LyonGammaMedian.median_strictConvexOn,
     `LyonGammaMedian.stirling_remainder,
     `LyonGammaMedian.stirling_remainder_pos,
-    `LyonGammaMedian.gammaMeasure_med]
+    `LyonGammaMedian.gammaMeasure_med,
+    `HighDegreeCores.absorb,
+    `HighDegreeCores.contained_of_core,
+    `HighDegreeCores.relay,
+    `HighDegreeCores.relay_three_leaves,
+    `HighDegreeCores.surplus,
+    `HighDegreeCores.many_tight_neighbours]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

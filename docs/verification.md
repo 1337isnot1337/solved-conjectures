@@ -1357,6 +1357,8 @@ python3 -I -B -O results/erdos-matching-matroid-bases/check_nested.py
 
 [Proofs and audit](../results/loebl-komlos-sos-high-degree-cores/README.md). Multiple rounds of leaf absorption, exact high-core boundary via Erdős–Sós rigidity, and a long-arm nonedge relay. Partial only; no independent mathematical review, Lean formalization, or priority claim.
 
+The Lean module [`HighDegreeCores.lean`](../lean/Conjectures/HighDegreeCores.lean) proves the elementary embedding arguments and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/loebl-komlos-sos-high-degree-cores/FORMALIZATION.md).
+
 ## Gallai’s path decomposition conjecture: uniform independent blow-ups
 
 [Proof and audit](../results/gallai-uniform-independent-blowups/PROOF.md). Check the lifted path seams, clean matching preservation, and distinct Hamilton-cycle cuts. Direct written self-audit only.
