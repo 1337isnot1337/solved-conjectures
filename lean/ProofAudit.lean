@@ -21246,7 +21246,19 @@ run_cmd do
     `LyonGammaMedian.median_strictConvexOn,
     `LyonGammaMedian.stirling_remainder,
     `LyonGammaMedian.stirling_remainder_pos,
-    `LyonGammaMedian.gammaMeasure_med]
+    `LyonGammaMedian.gammaMeasure_med,
+    `TriangleFreeColourings.triangleFree_extend_iff,
+    `TriangleFreeColourings.aleph0_lt_covMeagre,
+    `TriangleFreeColourings.covMeagre_le_mk,
+    `TriangleFreeColourings.isMaximal_delta,
+    `TriangleFreeColourings.maximal_bounds,
+    `TriangleFreeColourings.covMeagre_le_continuum,
+    `TriangleFreeColourings.exists_extension_of_aleph_one_lt_covMeagre,
+    `TriangleFreeColourings.exists_isMaximal_of_continuum_eq,
+    `TriangleFreeColourings.exists_goodColumn,
+    `TriangleFreeColourings.exists_isMaximal_without_labels,
+    `TriangleFreeColourings.exists_isMaximal_columnBound_two,
+    `TriangleFreeColourings.not_isMaximal_of_columnBound_one]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

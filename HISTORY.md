@@ -1,5 +1,9 @@
 # History
 
+## 31 December 2026 — Lean proof on maximal triangle-free colourings (partial)
+
+New Lean modules prove [the category bounds and the CH constructions](results/maximal-triangle-free-colourings/FORMALIZATION.md) for the questions of Lambie-Hanson and Soukup.
+
 ## 30 December 2026 — Lean proof of Lyon's conjecture
 
 New Lean modules prove [that the transformed gamma median decreases strictly](results/lyon-gamma-median/FORMALIZATION.md) for every positive shape.

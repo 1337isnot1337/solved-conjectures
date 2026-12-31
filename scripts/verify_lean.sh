@@ -12908,6 +12908,10 @@ modules=(
   Conjectures.ErdosNathansonSimultaneousOrders.Thinning
   Conjectures.ErdosNathansonSimultaneousOrders.Tools
   Conjectures.ErdosNathansonSimultaneousOrders
+  Conjectures.MaximalTriangleFreeColourings.Basic
+  Conjectures.MaximalTriangleFreeColourings.Columns
+  Conjectures.MaximalTriangleFreeColourings.CH
+  Conjectures.MaximalTriangleFreeColourings
   Conjectures.LyonGammaMedian.BergPedersen
   Conjectures.LyonGammaMedian.Cert0
   Conjectures.LyonGammaMedian.Cert1
