@@ -64,7 +64,9 @@ def read_marks(stream):
     return data, prices
 
 
-def witness(key, data, price):
+def witness(key, data, price, *, loss_limit=None):
+    # Supplying a bound on 528 - m enables the refinements in two-exchange.md.
+    refined = loss_limit is not None
     k, z, g = key
     y = 33 - 3 * k
     nr, nb = 1 - z, 3 * k - z - 2 * g
@@ -83,9 +85,9 @@ def witness(key, data, price):
         n = counts(nr, nb, ni, t)
         cap[t] = n
         if r:
-            cap[t] = min(cap[t], mx - forced)
+            cap[t] = min(cap[t], y - 1 if refined else mx - forced)
         if l:
-            cap[t] = min(cap[t], (3 - nr) * ni)
+            cap[t] = min(cap[t], (2 if refined else 3 - nr) * ni)
         if r and l:
             cap[t] = 0
         if b >= 2:
@@ -120,6 +122,29 @@ def witness(key, data, price):
         assert total == counts(nr, nb, ni, t) * comb(y - 3, 3)
         assert hits == data[t, -1, -1] * (y // 3 - 1)
 
+    def partner_limit(t, u):
+        # Available triples of type u disjoint from a given triple of type t.
+        if not refined:
+            return cap[u]
+        r, b, l, f = decode(t)
+        root, cross, loop, _ = decode(u)
+        limit = cap[u]
+        if root:
+            limit = min(limit, 0 if r else y - 4)
+            if cross:
+                limit = min(limit, 2 * (nb - b) // cross)
+        if loop:
+            limit = min(limit, 2 * (ni - l - f))
+        if cross >= 2:
+            limit = min(limit, 3 * comb(nb - b, 2) // comb(cross, 2))
+        return limit
+
+    fees = {t: sum(price[t, u] * partner_limit(t, u) for u in types) for t in types}
+    degrees = 3 * (y - 17)
+    if refined:
+        degrees = max(degrees, 9 * (y - 17) - loss_limit - 6)
+    partner_degree = 3 * (y - 4) // 2 if refined else mx - nr
+
     def bound(h):
         h -= forced
         if h < 0:
@@ -129,13 +154,13 @@ def witness(key, data, price):
         costs = []
         for t in types:
             r, b, l, f = decode(t)
-            number = h - 3 * (y - 17) + 8
+            number = h - degrees + 8
             if forced:
-                number += forced if r else 3
+                number += forced if r else (l + f if refined else 3)
             penalty = (price[t, -3] * number
-                       + price[t, -2] * f * (mx - nr)
+                       + price[t, -2] * f * partner_degree
                        + price[t, -1] * 3 * comb(f, 2)
-                       + sum(price[t, u] * cap[u] for u in types))
+                       + fees[t])
             costs.append((4 * d2 * first[t] - 2 * penalty, cap[t]))
         # Fill the cheapest types first.
         free = h

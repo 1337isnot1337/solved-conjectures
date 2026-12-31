@@ -68,6 +68,14 @@ const Row table[Cases][6] = {
      {{610, 38, 362, 432, -36}, 7187, 32},
      {{680, 22, 410, 450, -32}, 7614, 35}}
 };
+#ifdef TWO_EXCHANGE
+#include "two-exchange.h"
+#else
+const Row &all_row(int k) { return table[All][k]; }
+int extra_hit(int, int) { return 0; }
+int extra_failed(int, int) { return 0; }
+#endif
+
 int m; // ordinary triples, root 0 present exactly when m is odd
 int degree[12], from[17], to[17];
 Int total, excess[Cases][6][2][8], sides[10][6][20];
@@ -170,12 +178,14 @@ void evaluate() {
         if (m == 11) {
             assert(2 * (l + e) <= 3 * k - z);
             for (int test = 0; test < Cases; ++test) {
-                const Row &r = table[test][k];
+                const Row &r = test == All ? all_row(k) : table[test][k];
                 int v = test == Ordinary ? cross[1][s] : d;
+                if (test == All) v += extra_hit(k, d);
                 if (test == Protect) v += 2 * std::max(0, d - r.t);
                 int charge = std::max(0, unit * v - r.price(1, z, l, h, e));
                 excess[test][k][z][l + e] += weight * charge;
 #ifdef COST_ONE
+#ifndef TWO_EXCHANGE
                 if (test == All && d > cross[1][s]) {
                     int roots = d - cross[1][s];
                     int loops_away = z ? h : l;
@@ -186,6 +196,7 @@ void evaluate() {
                     singleton[k][z][l + e][0] += amount * loops_away;
                     singleton[k][z][l + e][1] += amount * (roots - loops_away);
                 }
+#endif
                 if (test == All && charge > 0)
                     observe_charge(k, z, l + e, s, graph, weight * charge);
 #endif
@@ -311,7 +322,7 @@ void costs() {
 
 // Average the remaining charge over both components of the failed colour.
 int failed(int k, int test, int allowance) {
-    const Row &r = table[test][k];
+    const Row &r = test == All ? all_row(k) : table[test][k];
     Int sum = 0;
     for (int a = 0; a <= 5; ++a)
         for (int x = 0; x < 20; ++x) {
@@ -324,6 +335,7 @@ int failed(int k, int test, int allowance) {
                                     9 * k * (k - 1) / 2 - 3 * k / 2 + a);
                     int target = test == Protect ? 3 * repairs - 4 * r.t - allowance
                                                  : 2 * repairs - allowance;
+                    if (test == All) target -= extra_failed(k, repairs);
                     int charge = std::max(0, r.norm + v - target * unit);
                     sum += sides[k][a][x] * sides[11 - k][b][y] * charge;
                 }

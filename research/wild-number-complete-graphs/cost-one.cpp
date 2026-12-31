@@ -193,7 +193,7 @@ void observe_charge(int k, int z, int g, int mask, int graph[12][12], Int weight
 // Pair this connected larger side with every connected smaller side.
 void observe_side(int b, int y, int graph[12][12], Int weight) {
     int k = 11 - m;
-    const Row &r = table[All][k];
+    const Row &r = all_row(k);
     Int sum = 0;
     for (int a = 0; a <= 5; ++a)
         for (int x = 0; x < 20; ++x) {
@@ -201,7 +201,8 @@ void observe_side(int b, int y, int graph[12][12], Int weight) {
             int v = r.price(32, 3 * k - k % 2, 3 * k - a, 33 - 3 * k - b,
                             9 * k * (k - 1) / 2 - 3 * k / 2 + a);
             int repairs = 9 * k * (11 - k) - x * y;
-            sum += sides[k][a][x] * std::max(0, r.norm + v - 2 * repairs * unit);
+            int target = 2 * repairs - extra_failed(k, repairs);
+            sum += sides[k][a][x] * std::max(0, r.norm + v - target * unit);
         }
     observe_charge(k, k % 2, 3 * k / 2, 0, graph, weight * sum);
 }
@@ -252,6 +253,11 @@ void write_events() {
 }  // namespace repairs
 
 int main() {
+#ifdef TWO_EXCHANGE
+    std::printf("%d", TWO_EXCHANGE);
+    for (int k = 2; k <= 5; ++k) std::printf(" %d", repairs::normalization(k));
+    std::putchar('\n');
+#endif
     starting::supports();
     repairs::write_events();
 }
