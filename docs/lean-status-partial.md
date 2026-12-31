@@ -196,3 +196,4 @@ These results have a Lean proof of part of the stated claim, or a proof that ass
 | Erdős–Purdy–Straus triangle area ratio | Partial | [Scope](../results/erdos-purdy-straus-areas/FORMALIZATION.md) |
 | Johansen–Helleseth–Kholosha exponential-sum conjectures | Partial | [Scope](../results/johansen-helleseth-kholosha/FORMALIZATION.md) |
 | Minimal bases of orders four and five | Partial | [Scope](../results/erdos-nathanson-simultaneous-orders/FORMALIZATION.md) |
+| Erdős–Gyárfás conjecture: mixed triangle blow-ups and fractional cycle double covers | Partial | Lean proves the fractional cover weight bound from the short-cycle structure. The derivation of that structure from the blow-up remains. [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-gyarfas-mixed-cycle-double-covers/FORMALIZATION.md). |

@@ -1,5 +1,9 @@
 # History
 
+## 31 December 2026 — Lean proof of the fractional cycle double cover weight bound (partial)
+
+A new Lean module proves [the weight bound 27n/65 from the short-cycle structure](results/erdos-gyarfas-mixed-cycle-double-covers/FORMALIZATION.md).
+
 ## 30 December 2026 — Lean proof of Lyon's conjecture
 
 New Lean modules prove [that the transformed gamma median decreases strictly](results/lyon-gamma-median/FORMALIZATION.md) for every positive shape.
