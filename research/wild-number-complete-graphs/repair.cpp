@@ -180,18 +180,31 @@ void evaluate() {
             for (int test = 0; test < Cases; ++test) {
                 const Row &r = test == All ? all_row(k) : table[test][k];
                 int v = test == Ordinary ? cross[1][s] : d;
+#if defined(TWO_EXCHANGE) && (TWO_EXCHANGE == 3 || TWO_EXCHANGE == 5)
+                if (test == All) v += extra_hit(k, cross[1][s]);
+#elif defined(TWO_EXCHANGE) && TWO_EXCHANGE == 4
+                if (test == All) v += extra_hit(k, d - cross[1][s]);
+#else
                 if (test == All) v += extra_hit(k, d);
+#endif
                 if (test == Protect) v += 2 * std::max(0, d - r.t);
-                int charge = std::max(0, unit * v - r.price(1, z, l, h, e));
+                int raw = unit * v - r.price(1, z, l, h, e);
+#if defined(TWO_EXCHANGE) && (TWO_EXCHANGE == 3 || TWO_EXCHANGE == 5)
+                // Start with weight 2/3 on every isolation. Restore the
+                // extra weight needed for one or two labels below.
+                if (test == All) raw -= (unit / 3) * (d - cross[1][s]);
+#endif
+                int charge = std::max(0, raw);
                 excess[test][k][z][l + e] += weight * charge;
 #ifdef COST_ONE
-#ifndef TWO_EXCHANGE
+#if !defined(TWO_EXCHANGE) || TWO_EXCHANGE == 3 || TWO_EXCHANGE == 5
                 if (test == All && d > cross[1][s]) {
                     int roots = d - cross[1][s];
                     int loops_away = z ? h : l;
                     assert(loops_away <= roots && roots <= 8);
-                    int surplus = unit * (d + roots) - r.price(1, z, l, h, e);
+                    int surplus = unit * (v + roots) - r.price(1, z, l, h, e);
                     int delta = std::max(0, surplus) - charge;
+                    assert(0 <= delta && delta <= (4 * unit / 3) * roots);
                     Int amount = weight * delta * (840 / roots);
                     singleton[k][z][l + e][0] += amount * loops_away;
                     singleton[k][z][l + e][1] += amount * (roots - loops_away);

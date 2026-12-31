@@ -159,7 +159,7 @@ The intermediate input is a [one-factorization](WildFourDefs.lean) on the 22 poi
 
 The proof obtains the [seeds](WildThreeSeed.lean) and [weights](WildThreeRuns.lean), verifies the [matching counts](WildThreeSides.lean) and [budget](WildThreeBudget.lean), and counts the [labelled fillings](WildThreeFills.lean) lost to [individual colours](WildThreeBad.lean). It needs only 28 seeds in the all-regular case. The sharper count there and the concrete examples use separate calculations.
 
-Run the [Lean verifier](verify_three.sh) from the repository root with the pinned Lean dependencies built. It compiles and kernel-replays 39 modules, independently checks 17 statements including the original colouring hypotheses, and audits 328 public theorems for axioms.
+Run the [Lean verifier](verify_three.sh) from the repository root with the pinned Lean dependencies built. It compiles and kernel-replays 39 modules, independently checks 17 statements including the original colouring hypotheses, and audits 330 public theorems for axioms.
 
 ```sh
 cd lean

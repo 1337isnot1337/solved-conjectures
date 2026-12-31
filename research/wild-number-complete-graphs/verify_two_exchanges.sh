@@ -6,16 +6,24 @@ work=$(mktemp -d)
 trap 'rm -rf -- "$work"' EXIT
 cd "$work"
 export LEAN_PATH="$work:$LEAN_PATH" LEAN_NUM_THREADS=1
-modules=(WildFourDefs WildExchangeBudget WildExchangePositions WildExchangeCore WildExchangeMass WildExchangeChoices WildTwoExchanges WildExchangeScore WildExchangeCuts WildExchangeExample)
+modules=(WildFourDefs WildExchangeBudget WildExchangePositions WildExchangeCore WildExchangeMass WildExchangeChoices WildTwoExchanges WildExchangeScore
+         WildExchangeGreedy WildExchangeMatching WildExchangeSupports WildExchangePoints WildExchangeProduct WildExchangeCycles WildComplete WildThreeDefs WildThreePartition WildColourCuts WildThreeLower WildExchangeLift
+         WildExchangeCuts WildExchangeExample)
 for module in "${modules[@]}"; do
     cp "$here/$module.lean" .
-    lean -j1 -M5000 -DwarningAsError=true -o "$module.olean" "$module.lean"
+    lean -DElab.async=false -j1 -M5000 -DwarningAsError=true -o "$module.olean" "$module.lean"
 done
 
 cat > Audit.lean <<'LEAN'
 import WildExchangeScore
 import WildExchangeCore
 import WildExchangeExample
+import WildExchangeGreedy
+import WildExchangeMatching
+import WildExchangeSupports
+import WildExchangePoints
+import WildExchangeCycles
+import WildExchangeLift
 open Finset WildFour WildExchange
 variable {V C : Type*} [Fintype C] [DecidableEq C]
 variable {F : Factorization V C} {L : Layout V} {c : C} {X : Finset Block}
@@ -44,6 +52,135 @@ example : bad palette start = {12} ∧ (∀ s, (after palette start s).Nonempty)
       after palette start s = {3} ∧ ∃ t, Separate s t ∧ t.1.1 < t.2.1 ∧
         bad palette (change (change start s) t) = ∅ :=
   ⟨initial, no_single, thirteen.2⟩
+
+open WildExchange.Example in
+example :
+    let A := cheap (repairs palette start 12 {0, 1}) (after palette start)
+    (∑ s ∈ A, (continuations s).card) = 512 ∧
+      ∀ s ∈ A, 11 ≤ (continuations s).card :=
+  paths_count
+
+example {U : Finset V} [DecidableEq V] {A : V → Finset V}
+    (label : V → C) (m : ℕ) (start : U.Nonempty)
+    (distinct : ∀ v ∈ U, ∀ w ∈ near A U v, label w ≠ label v)
+    (more : ∀ v ∈ U, ∀ D : Finset C, D.card ≤ m → ∃ w ∈ near A U v, label w ∉ D) :
+    ∃ f : ℕ → V, ∃ p > 0, ∀ n : ℕ, f (n+p) = f n ∧ f n ∈ U ∧ f (n+1) ∈ A (f n) ∧
+      ∀ k, 0 < k → k ≤ m+1 → label (f (n+k)) ≠ label (f n) :=
+  periodic label m start distinct more
+
+example {s t : Move} {d : C} (start : bad F L = {c})
+    (hs : s ∈ repairs F L c X) (ht : t ∈ repairs F L c X) (ne : s ≠ t)
+    (U W : Finset (Option Block)) (hu : U.Nonempty) (proper : U ≠ univ)
+    (closed : ∀ x ∈ support (change L s) U, F.mate d x ∈ support (change L s) U) :
+    support (change L s) U ≠ support (change L t) W :=
+  break_support start hs ht ne U hu proper closed W
+
+example (D Q : C → ℕ) (σ u b q : ℕ) {s : Move} (R : Finset Move) (fail : Move → Finset C)
+    (caps : ∀ d, (hit R fail d).card ≤ D d)
+    (small : score R D Q σ u 2 b + 72 * q < σ)
+    (correction : 6 * u ≤ R.card + b + q)
+    (pos : ∀ t ∈ R, 0 < (fail t).card)
+    (hs : s ∈ cheap R fail) :
+    ∃ S ⊆ R, s ∈ S ∧ S.card = 4 ∧ (∀ t ∈ S, (fail t).card ≤ 2) ∧
+      (S : Set Move).PairwiseDisjoint fail :=
+  greedy_of_score D Q σ u b q 3 caps small (by omega) pos hs
+
+example {d : C} (start : bad F L = {c}) (lo : 2 ≤ X.card) (hi : X.card ≤ 9)
+    (pos : ∀ u ∈ repairs F L c X, 0 < (after F L u).card)
+    (budget : Budget (repairs F L c X) (after F L) 7 100)
+    (pair : Paired (repairs F L c X) (after F L) 51)
+    (fixed : ∀ s ∈ cheap (repairs F L c X) (after F L), after F L s = {d}) :
+    ∃ T ⊆ repairs F L c X, 78 ≤ T.card ∧ ∀ t ∈ T,
+      ∃ s ∈ cheap (repairs F L c X) (after F L), ∃ v ∈ repairs F L c X,
+        apart s t ∧ apart v t ∧ apart v s ∧ Disjoint (after F L t) (after F L v) ∧
+        Path F (change L s) s t d c 2 ∧ Path F (change L s) s v d c 2 :=
+  six_points start lo hi pos budget pair fixed
+
+example (D Q : C → ℕ) (σ u : ℕ) (R : Finset Move) (fail : Move → Finset C)
+    (caps : ∀ d, (hit R fail d).card ≤ D d)
+    (small : packedScore R D Q σ u 3 < σ)
+    (pos : ∀ t ∈ R, 0 < (fail t).card) :
+    ∃ S ⊆ R, S.card = 4 ∧ (∀ t ∈ S, (fail t).card ≤ 2) ∧
+      (S : Set Move).PairwiseDisjoint fail :=
+  packed_of_score D Q σ u 3 caps small pos
+
+example (D Q : C → ℕ) (σ u : ℕ) (R : Finset Move) (fail : Move → Finset C)
+    (caps : ∀ d, (hit R fail d).card ≤ D d)
+    (small : packedScore R D Q σ u 4 < σ)
+    (pos : ∀ t ∈ R, 0 < (fail t).card) :
+    ∃ S ⊆ R, S.card = 5 ∧ (∀ t ∈ S, (fail t).card ≤ 2) ∧
+      (S : Set Move).PairwiseDisjoint fail :=
+  packed_of_score D Q σ u 4 caps small pos
+
+example (D Q : C → ℕ) (σ u : ℕ) (R : Finset Move) (fail : Move → Finset C)
+    (caps : ∀ d, (hit R fail d).card ≤ D d)
+    (small : packedScore R D Q σ u 5 < σ)
+    (pos : ∀ t ∈ R, 0 < (fail t).card) :
+    ∃ S ⊆ R, S.card = 6 ∧ (∀ t ∈ S, (fail t).card ≤ 2) ∧
+      (S : Set Move).PairwiseDisjoint fail :=
+  packed_of_score D Q σ u 5 caps small pos
+
+example [DecidableEq V] {G : SimpleGraph V} {A : V → Finset V} {S : Finset V}
+    (adj : ∀ u v, v ∈ A u ↔ G.Adj u v)
+    (size : S.card ≤ 599606337852121600000)
+    (bounded : ∀ v ∈ S, (near A S v).card ≤ 270) (j : V → ℕ)
+    (cap : ∀ v ∈ S, j v ≤ 32)
+    (surplus : 10^6 * (6*S.card) + 1*64068*599606337852121600000 ≤
+      10^6 * (1*(degrees A S + 4 * ∑ v ∈ S, (j v - 1)))) :
+    471*599606337852121600000 ≤ 10^6 * (S.filter fun v => 1 < j v).card ∨
+      ∃ F : Finset (Finset V), F.card = 10^14 ∧
+        (∀ T ∈ F, T ⊆ S ∧ Short G 62 T) ∧ (F : Set (Finset V)).PairwiseDisjoint id :=
+  isolate_or_pack adj size bounded j cap (a := 6) (b := 1) (g := 64068) (by decide) surplus
+
+example [DecidableEq V] {G : SimpleGraph V} {A : V → Finset V} {S : Finset V}
+    (adj : ∀ u v, v ∈ A u ↔ G.Adj u v)
+    (size : S.card ≤ 599606337852121600000)
+    (bounded : ∀ v ∈ S, (near A S v).card ≤ 270) (j : V → ℕ)
+    (cap : ∀ v ∈ S, j v ≤ 32)
+    (surplus : 10^6 * (8*S.card) + 3*45687*599606337852121600000 ≤
+      10^6 * (3*(degrees A S + 4 * ∑ v ∈ S, (j v - 2)))) :
+    239*599606337852121600000 ≤ 10^6 * (S.filter fun v => 2 < j v).card ∨
+      ∃ F : Finset (Finset V), F.card = 10^14 ∧
+        (∀ T ∈ F, T ⊆ S ∧ Short G 188 T) ∧ (F : Set (Finset V)).PairwiseDisjoint id :=
+  isolate_or_pack adj size bounded j cap (a := 8) (b := 3) (g := 45687) (by decide) surplus
+
+variable [DecidableEq V] [Fintype V]
+
+example (col : V → V → C) (nv : Fintype.card V = 33)
+    (nc : Fintype.card C = 33) (sym : ∀ x y, col x y = col y x)
+    (inj : ∀ x y w, x ≠ y → x ≠ w → col x y = col x w → y = w) :
+    ∃ G : Factorization (Option V) C, (∀ x y, G.colour (some x) (some y) = col x y) ∧
+    ∀ P : Layout (Option V), P none = none →
+      let E := (spokes P).image eraseNone
+      E.card = 22 ∧ (∀ e ∈ E, e.card = 2) ∧
+      (∀ d, crosses col E d ↔ d ∉ bad G P) ∧ (bad G P = ∅ → HasWildNumber col 22) :=
+  order33 col nv nc sym inj
+
+example (col : V → V → C) (nv : Fintype.card V = 34)
+    (nc : Fintype.card C = 33) (sym : ∀ x y, col x y = col y x)
+    (inj : ∀ x y w, x ≠ y → x ≠ w → col x y = col x w → y = w) :
+    ∃ G : Factorization V C, G.colour = col ∧ ∀ P : Layout V,
+      (spokes P).card = 22 ∧ (∀ e ∈ spokes P, e.card = 2 ∧ P none ∉ e) ∧
+      (∀ d, crosses col (spokes P) d ↔ d ∉ bad G P) ∧
+      (bad G P = ∅ → HasWildNumber col 22) := order34 col nv nc sym inj
+
+example (D Q : C → ℕ) (σ u : ℕ) (R : Finset Move) (fail : Move → Finset C)
+    (lo : 15 ≤ u)
+    (caps : ∀ d, (hit R fail d).card ≤ D d)
+    (small : matchingScore R D Q σ u < σ)
+    (pos : ∀ t ∈ R, 0 < (fail t).card) :
+    (∃ S ⊆ R, 5 ≤ S.card ∧ (∀ t ∈ S, (fail t).card ≤ 2) ∧
+      (S : Set Move).PairwiseDisjoint fail) ∨
+    (42 ≤ (cheap R fail).card ∧ (∀ d, 27 ≤ (keep R fail d 1).card) ∧
+      (∀ d e, 12 ≤ ((cheap R fail).filter fun t => d ∉ fail t ∧ e ∉ fail t).card) ∧
+      ∃ U : Finset C, 3 ≤ U.card ∧ ∀ d ∈ U, 8 ≤ (hit (cheap R fail) fail d).card) :=
+  five_or_many D Q σ u lo caps small pos
+
+example {S B : Finset Move} (lo : 2 ≤ X.card) (hi : X.card ≤ 9)
+    (sub : S ⊆ cross X) (subB : B ⊆ cross X) (dis : Disjoint S B)
+    (large : 8 ≤ S.card) (many : 27 ≤ B.card) (total : 42 ≤ S.card+B.card) :
+    45 ≤ ∑ s ∈ S, (B.filter (Separate s)).card :=
+  point_pairs lo hi sub subB dis large many total
 LEAN
 
 for module in "${modules[@]}"; do
@@ -54,7 +191,7 @@ for module in "${modules[@]}"; do
     ' "$module.lean" >> Audit.lean
 done
 n=$(grep -c '^#print axioms ' Audit.lean)
-test "$n" -ge 45
+test "$n" -ge 94
 lean -j1 -M5000 -DwarningAsError=true Audit.lean | tee audit.txt
 allowed='does not depend on any axioms$|depends on axioms: \[propext(, Classical\.choice)?(, Quot\.sound)?\]$'
 test "$(grep -Ec "$allowed" audit.txt)" -eq "$n"

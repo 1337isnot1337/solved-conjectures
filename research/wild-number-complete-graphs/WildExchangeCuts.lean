@@ -145,4 +145,218 @@ theorem failedTest_iff : failedTest F L c = true ↔ Fails F L c := by
     simp only [Nat.testBit_and, h, full_bit, decide_eq_true j.isLt, Bool.false_and] at bit
     contradiction
 
+/-! Test many possible second moves in one integer. At offset 4096 i
+we use another copy of the preceding cut representation. This time both
+directions of an edge are marked simultaneously, using exclusive or. -/
+
+private def rank : Option Port → ℕ
+  | none => 0
+  | some (b,i) => 3*b.val+i.val+1
+
+private theorem at_rank : ∀ p, ports[rank p]? = some p := by decide +kernel
+
+private theorem rank_inj {p q : Option Port} (h : rank p = rank q) : p = q := by
+  have e := at_rank p
+  rwa [h, at_rank, Option.some.injEq, eq_comm] at e
+
+private def flip (t : Move) := Equiv.swap (some t.1) (some t.2)
+
+private def grid (p : Option Port) : List Move → ℕ
+  | [] => 0
+  | t :: ts => digit (index ((flip t p).map Prod.fst)) ||| (grid p ts <<< 4096)
+
+-- Tabulate one column per port. Only the lookup index depends on the mate.
+private def column (ts : List Move) (p : Option Port) :=
+  ((ports.map (fun q => grid q ts))[rank p]?).getD 0
+
+private theorem column_bit {ts : List Move} {i : ℕ} {t : Move} (hi : ts[i]? = some t)
+    (p : Option Port) (j : Fin 4096) :
+    (column ts p).testBit (4096*i+j.val) = true ↔ (flip t p).map Prod.fst ∈ side j := by
+  simp only [column, List.getElem?_map, at_rank, Option.map_some, Option.getD_some,
+    side, mem_filter, mem_univ, true_and]
+  have small : ∀ x : Fin 12, digit x < 2^4096 := by decide +kernel
+  induction ts generalizing i with
+  | nil => simp at hi
+  | cons s ts ih =>
+    cases i with
+    | zero =>
+      simp only [List.getElem?_cons_zero, Option.some.injEq] at hi
+      subst s
+      rw [grid, Nat.testBit_or, Nat.testBit_shiftLeft, Nat.mul_zero, zero_add,
+        decide_eq_false (show ¬j.val ≥ 4096 by omega), Bool.false_and, Bool.or_false, digit_test]
+    | succ i =>
+      rw [List.getElem?_cons_succ] at hi
+      have high : 4096 ≤ 4096*(i+1)+j.val := by omega
+      rw [grid, Nat.testBit_or, Nat.testBit_lt_two_pow ((small _).trans_le
+        (Nat.pow_le_pow_right (by decide : 0 < 2) high)), Bool.false_or,
+        Nat.testBit_shiftLeft, decide_eq_true high, Bool.true_and,
+        show 4096*(i+1)+j.val-4096=4096*i+j.val by omega]
+      exact ih hi
+
+private def nextPort (p : Option Port) := L.symm (F.mate c (L p))
+
+private theorem next_twice (p : Option Port) : nextPort F L c (nextPort F L c p) = p := by
+  simp [nextPort, F.invol]
+
+private def marked (ts : List Move) (ps : List (Option Port)) :=
+  ps.foldr (fun p acc =>
+    let q := nextPort F L c p
+    if rank p < rank q then ((column ts p ^^^ column ts q) ||| acc) else acc) 0
+
+private def inside (U : Finset (Option Block)) (t : Move) (p : Option Port) : Prop :=
+  (flip t p).map Prod.fst ∈ U
+
+private theorem marked_spec {ts : List Move} {i : ℕ} {t : Move} (hi : ts[i]? = some t)
+    (j : Fin 4096) (ps : List (Option Port)) :
+    (marked F L c ts ps).testBit (4096*i+j.val) = false ↔
+    ∀ p ∈ ps, rank p < rank (nextPort F L c p) →
+      (inside (side j) t p ↔ inside (side j) t (nextPort F L c p)) := by
+  induction ps with
+  | nil => simp [marked]
+  | cons p ps ih =>
+    let q := nextPort F L c p
+    change ((if rank p < rank q then ((column ts p ^^^ column ts q) ||| marked F L c ts ps)
+      else marked F L c ts ps) : ℕ).testBit _ = false ↔ _
+    by_cases h : rank p < rank q
+    · rw [ite_eq_left h, Nat.testBit_or, Bool.or_eq_false_iff, Nat.testBit_xor, ih,
+        List.forall_mem_cons]
+      apply and_congr_left'
+      rw [show (rank p < rank (nextPort F L c p)) = True from eq_true h, true_implies]
+      change _ ↔ (inside (side j) t p ↔ inside (side j) t q)
+      simp only [inside, ← column_bit hi]
+      cases (column ts p).testBit (4096*i+j.val) <;>
+        cases (column ts q).testBit (4096*i+j.val) <;> decide
+    · rw [ite_eq_right h, ih, List.forall_mem_cons]
+      simp only [q] at h
+      simp [h]
+
+private theorem marked_closed {ts : List Move} {i : ℕ} {t : Move} (hi : ts[i]? = some t)
+    (j : Fin 4096) :
+    (marked F L c ts ports).testBit (4096*i+j.val) = false ↔
+    ∀ p : Option Port, p.map Prod.fst ∈ side j →
+        ((change L t).symm (F.mate c (change L t p))).map Prod.fst ∈ side j := by
+  rw [marked_spec _ _ _ hi]
+  constructor
+  · intro h u hu
+    let p := flip t u
+    let q := nextPort F L c p
+    have hp : inside (side j) t p := by simpa [inside, p, flip] using hu
+    change inside (side j) t q
+    rcases lt_trichotomy (rank p) (rank q) with lt | eq | gt
+    · exact (h p (all_ports _) lt).mp hp
+    · exact rank_inj eq ▸ hp
+    · have e := h q (all_ports q)
+      rw [show nextPort F L c q = p from next_twice _ _ _ _] at e
+      exact (e gt).mpr hp
+  · intro h p _ _
+    have follow (u) : inside (side j) t u → inside (side j) t (nextPort F L c u) := by
+      intro hx
+      have r := h (flip t u) hx
+      simpa only [inside, flip, change, nextPort, Equiv.symm_trans_apply,
+        Equiv.trans_apply, Equiv.symm_swap, Equiv.swap_apply_self] using r
+    exact ⟨follow p, by simpa only [next_twice] using follow (nextPort F L c p)⟩
+
+variable (G : Factorization V (Fin 33))
+
+private def common (ts : List Move) : ℕ :=
+  let one := fun c => marked G L c ts ports
+  (List.finRange 32).foldr (fun c acc => one c.castSucc &&& acc) (one 32)
+
+private theorem common_spec (ts : List Move) (n : ℕ) :
+    (common L G ts).testBit n = true ↔ ∀ d, (marked G L d ts ports).testBit n = true := by
+  have aux (l : List (Fin 32)) :
+      (l.foldr (fun c acc => marked G L c.castSucc ts ports &&& acc)
+        (marked G L 32 ts ports)).testBit n = true ↔
+      (marked G L 32 ts ports).testBit n = true ∧
+        ∀ d ∈ l, (marked G L d.castSucc ts ports).testBit n = true := by
+    induction l with
+    | nil => simp
+    | cons d l ih =>
+      rw [List.foldr_cons, Nat.testBit_and, Bool.and_eq_true, ih, List.forall_mem_cons]
+      tauto
+  rw [common, aux]
+  constructor
+  · rintro ⟨last,rest⟩ d
+    have cases : ∀ v : Fin 33, v = 32 ∨ ∃ u : Fin 32, u.castSucc = v := by decide +kernel
+    rcases cases d with rfl | ⟨u,rfl⟩
+    · exact last
+    · exact rest u (List.mem_finRange _)
+  · exact fun h => ⟨h _, fun _ _ => h _⟩
+
+private def passes (mask i : ℕ) : Bool :=
+  (((mask >>> (4096*i)) &&& full) ||| (1 ||| 2^4095)) == full
+
+private theorem passes_iff {ts : List Move} {i : ℕ} {t : Move} (hi : ts[i]? = some t) :
+    passes (common L G ts) i = true ↔ bad G (change L t) = ∅ := by
+  rw [passes, beq_iff_eq]
+  constructor
+  · intro h
+    apply eq_empty_of_forall_notMem
+    intro d hd
+    obtain ⟨U, ne, nt, shut⟩ := (mem_bad _ _ _).mp hd
+    obtain ⟨j, rfl⟩ := side_bij.2 U
+    have nz : j.val ≠ 0 := fun z => ne.ne_empty
+      ((congrArg side (show j=0 from Fin.ext z)).trans empty_side)
+    have nl : j.val ≠ 4095 := fun z => nt
+      ((congrArg side (show j=4095 from Fin.ext z)).trans all_side)
+    have bit := congrArg (fun v : ℕ => v.testBit j.val) h
+    rw [Nat.testBit_or, Nat.testBit_or, Nat.testBit_and, Nat.testBit_shiftRight,
+      full_bit, Nat.testBit_two_pow, decide_eq_true j.isLt, Bool.and_true, Bool.or_eq_true,
+      Bool.or_eq_true, Nat.testBit_one_eq_true_iff_self_eq_zero, decide_eq_true_eq,
+      common_spec] at bit
+    rcases bit with bit | he | he
+    · have fail := (marked_closed G L d hi j).mpr shut
+      have has := bit d
+      rw [fail] at has
+      contradiction
+    · exact nz he
+    · exact nl he.symm
+  · intro h
+    apply Nat.eq_of_testBit_eq
+    intro n
+    rw [Nat.testBit_or, Nat.testBit_or, Nat.testBit_and, Nat.testBit_shiftRight, full_bit,
+      Nat.testBit_two_pow]
+    by_cases small : n < 4096
+    · rw [decide_eq_true small, Bool.and_true, Bool.or_eq_true,
+        Bool.or_eq_true, Nat.testBit_one_eq_true_iff_self_eq_zero, decide_eq_true_eq]
+      by_cases nz : n = 0
+      · exact Or.inr (Or.inl nz)
+      by_cases nl : n = 4095
+      · exact Or.inr (Or.inr nl.symm)
+      left
+      rw [common_spec]
+      intro d
+      let j : Fin 4096 := ⟨n,small⟩
+      apply Bool.eq_true_of_not_eq_false
+      intro e
+      have fail : d ∈ bad G (change L t) := by
+        apply (mem_bad _ _ _).mpr
+        refine ⟨side j, nonempty_iff_ne_empty.mpr ?_, ?_, (marked_closed _ _ _ hi j).mp e⟩
+        · rw [← empty_side]
+          exact side_bij.1.ne (show j ≠ 0 from fun he => nz (congrArg Fin.val he))
+        · rw [← all_side]
+          exact side_bij.1.ne (show j ≠ 4095 from fun he => nl (congrArg Fin.val he))
+      simp [h] at fail
+    · have z : (1 : ℕ).testBit n = false := by
+        rw [← Bool.not_eq_true, Nat.testBit_one_eq_true_iff_self_eq_zero]
+        omega
+      rw [z, decide_eq_false small, decide_eq_false (by omega : ¬4095=n)]
+      simp
+
+/-- Filter any list of second moves by testing all their cuts in parallel. -/
+def winning (ts : List Move) : List Move :=
+  let mask := common L G ts
+  (ts.zipIdx.filter (fun w => passes mask w.2)).map Prod.fst
+
+theorem winning_spec (ts : List Move) :
+    winning L G ts = ts.filter (fun t => decide (bad G (change L t) = ∅)) := by
+  rw [winning]
+  have eq : (ts.zipIdx.filter fun w => passes (common L G ts) w.2) =
+      (ts.zipIdx.filter ((fun t => decide (bad G (change L t) = ∅)) ∘ Prod.fst)) := by
+    apply List.filter_congr
+    intro w hw
+    exact Bool.eq_iff_iff.mpr ((passes_iff L G (List.mem_zipIdx_iff_getElem?.mp hw)).trans
+      decide_eq_true_iff.symm)
+  rw [eq, ← List.filter_map, List.zipIdx_map_fst]
+
 end WildExchange
