@@ -220,6 +220,22 @@ private theorem alternatives (s : Move) (hs : s ∈ cross {0, 1}) :
     exact one_lt_card.mpr ⟨_, (mem_bad _ _ _).mpr ((failedTest_iff _ _ _).mp h₀),
       _, (mem_bad _ _ _).mpr ((failedTest_iff _ _ _).mp h₁), ne⟩
 
+private theorem first_moves :
+    cheap (repairs palette start 12 {0, 1}) (after palette start) = first.toFinset := by
+  ext s
+  simp only [cheap, repairs, mem_filter, List.mem_toFinset]
+  constructor
+  · rintro ⟨⟨hc, _⟩, he⟩
+    by_contra hn
+    have ha := alternatives s hc
+    rw [ite_eq_right hn] at ha
+    omega
+  · intro h
+    have hc := first_cut s h
+    have ha := alternatives s hc
+    rw [ite_eq_left h] at ha
+    simp [hc, ha]
+
 /-- No crossing move wins. Exactly thirteen cost one, all break colour
 three and all admit a separate winning second exchange. -/
 theorem thirteen :
@@ -228,20 +244,7 @@ theorem thirteen :
     (∀ s ∈ R, (after palette start s).Nonempty) ∧ A.card = 13 ∧
       ∀ s ∈ A, after palette start s = {3} ∧ ∃ t, Separate s t ∧ t.1.1 < t.2.1 ∧
         bad palette (change (change start s) t) = ∅ := by
-  have eq : cheap (repairs palette start 12 {0, 1}) (after palette start) = first.toFinset := by
-    ext s
-    simp only [cheap, repairs, mem_filter, List.mem_toFinset]
-    constructor
-    · rintro ⟨⟨hc, _⟩, he⟩
-      by_contra hn
-      have ha := alternatives s hc
-      rw [ite_eq_right hn] at ha
-      omega
-    · intro h
-      have hc := first_cut s h
-      have ha := alternatives s hc
-      rw [ite_eq_left h] at ha
-      simp [hc, ha]
+  have eq := first_moves
   dsimp only
   rw [eq]
   refine ⟨?_, ?_, ?_⟩
@@ -309,5 +312,121 @@ theorem no_single (s : Move) : (after palette start s).Nonempty := by
   · exact hc _ small (by change 2 ≤ b.val; omega)
   have h := hc ((b, j), (a, i)) (by change b.val < 2; omega) (by change 2 ≤ a.val; omega)
   simpa only [after, change, Equiv.swap_comm (some (b,j)) (some (a,i))] using h
+
+private def fromBlock (b : Block) : List Port := (List.finRange 3).map (Prod.mk b)
+
+private def ordinary : List Port := (List.finRange 11).flatMap fromBlock
+
+private theorem mem_ordinary : ∀ p, p ∈ ordinary := by decide +kernel
+
+private def allowed (s t : Move) : Bool :=
+  decide (t.1 ≠ s.1 ∧ t.2 ≠ s.2 ∧ t.1 ≠ s.2 ∧ t.2 ≠ s.1 ∧
+    (t.1.1 ≠ s.1.1 ∨ t.2.1 ≠ s.2.1) ∧ t.1.1 < t.2.1)
+
+private noncomputable def listWins (s : Move) :=
+  (List.finRange 11).flatMap fun b =>
+    winning (change start s) palette ((fromBlock b ×ˢ ordinary).filter (allowed s))
+
+private noncomputable def tally (s : Move) := (listWins s).length
+
+/-- Put the smaller block first, so each exchange is counted once. -/
+noncomputable def continuations (s : Move) : Finset Move := by
+  classical
+  exact univ.filter fun t => Separate s t ∧ t.1.1 < t.2.1 ∧
+    bad palette (change (change start s) t) = ∅
+
+private theorem tally_eq (s : Move) : (continuations s).card = tally s := by
+  let win (t : Move) := decide (bad palette (change (change start s) t) = ∅)
+  have e : listWins s = ((ordinary ×ˢ ordinary).filter (allowed s)).filter win := by
+    simp only [listWins, winning_spec, SProd.sprod, List.product, ordinary, List.flatMap_assoc,
+      List.filter_flatMap, win]
+  have h : (listWins s).Nodup := by
+    have u : ordinary.Nodup := by decide +kernel
+    rw [e]
+    exact ((u.product u).filter _).filter _
+  have eq : continuations s = (listWins s).toFinset := by
+    ext t
+    obtain ⟨u,v⟩ := t
+    simp only [e, continuations, mem_filter, mem_univ, true_and, List.mem_toFinset,
+      List.mem_filter, List.mem_product, mem_ordinary, allowed, win,
+      decide_eq_true_eq, Separate, and_assoc]
+  rw [eq, List.toFinset_card_of_nodup h]
+  rfl
+
+-- Split each first exchange into two kernel reductions. No
+-- cardinality depends on the choice of this partition.
+private def firstBlocks := (List.finRange 11).take 3
+private def lastBlocks := (List.finRange 11).drop 3
+
+private noncomputable def part (s : Move) (bs : List Block) :=
+  (bs.flatMap fun b =>
+    winning (change start s) palette ((fromBlock b ×ˢ ordinary).filter (allowed s))).length
+
+private theorem split_count (s : Move) :
+    tally s = part s firstBlocks + part s lastBlocks := by
+  unfold tally listWins part
+  rw [← List.length_append, ← List.flatMap_append, firstBlocks, lastBlocks, List.take_append_drop]
+
+set_option maxHeartbeats 5000000
+private theorem left1 : part (move 0 18) firstBlocks = 1 := by decide +kernel
+private theorem right1 : part (move 0 18) lastBlocks = 10 := by decide +kernel
+private theorem left2 : part (move 0 21) firstBlocks = 9 := by decide +kernel
+private theorem right2 : part (move 0 21) lastBlocks = 15 := by decide +kernel
+private theorem left3 : part (move 0 28) firstBlocks = 19 := by decide +kernel
+private theorem right3 : part (move 0 28) lastBlocks = 41 := by decide +kernel
+private theorem left4 : part (move 0 31) firstBlocks = 14 := by decide +kernel
+private theorem right4 : part (move 0 31) lastBlocks = 40 := by decide +kernel
+private theorem left5 : part (move 1 9) firstBlocks = 7 := by decide +kernel
+private theorem right5 : part (move 1 9) lastBlocks = 24 := by decide +kernel
+private theorem left6 : part (move 1 24) firstBlocks = 10 := by decide +kernel
+private theorem right6 : part (move 1 24) lastBlocks = 21 := by decide +kernel
+private theorem left7 : part (move 3 18) firstBlocks = 28 := by decide +kernel
+private theorem right7 : part (move 3 18) lastBlocks = 34 := by decide +kernel
+private theorem left8 : part (move 3 21) firstBlocks = 10 := by decide +kernel
+private theorem right8 : part (move 3 21) lastBlocks = 23 := by decide +kernel
+private theorem left9 : part (move 3 28) firstBlocks = 10 := by decide +kernel
+private theorem right9 : part (move 3 28) lastBlocks = 20 := by decide +kernel
+private theorem left10 : part (move 3 31) firstBlocks = 21 := by decide +kernel
+private theorem right10 : part (move 3 31) lastBlocks = 29 := by decide +kernel
+private theorem left11 : part (move 4 8) firstBlocks = 13 := by decide +kernel
+private theorem right11 : part (move 4 8) lastBlocks = 21 := by decide +kernel
+private theorem left12 : part (move 4 9) firstBlocks = 26 := by decide +kernel
+private theorem right12 : part (move 4 9) lastBlocks = 36 := by decide +kernel
+private theorem left13 : part (move 4 24) firstBlocks = 10 := by decide +kernel
+private theorem right13 : part (move 4 24) lastBlocks = 20 := by decide +kernel
+
+private theorem tally1 : tally (move 0 18) = 11 := by rw [split_count, left1, right1]
+private theorem tally2 : tally (move 0 21) = 24 := by rw [split_count, left2, right2]
+private theorem tally3 : tally (move 0 28) = 60 := by rw [split_count, left3, right3]
+private theorem tally4 : tally (move 0 31) = 54 := by rw [split_count, left4, right4]
+private theorem tally5 : tally (move 1 9) = 31 := by rw [split_count, left5, right5]
+private theorem tally6 : tally (move 1 24) = 31 := by rw [split_count, left6, right6]
+private theorem tally7 : tally (move 3 18) = 62 := by rw [split_count, left7, right7]
+private theorem tally8 : tally (move 3 21) = 33 := by rw [split_count, left8, right8]
+private theorem tally9 : tally (move 3 28) = 30 := by rw [split_count, left9, right9]
+private theorem tally10 : tally (move 3 31) = 50 := by rw [split_count, left10, right10]
+private theorem tally11 : tally (move 4 8) = 34 := by rw [split_count, left11, right11]
+private theorem tally12 : tally (move 4 9) = 62 := by rw [split_count, left12, right12]
+private theorem tally13 : tally (move 4 24) = 30 := by rw [split_count, left13, right13]
+
+private theorem totals : first.map tally =
+    [11,24,60,54,31,31,62,33,30,50,34,62,30] := by
+  simp only [first, paths, List.map_cons, List.map_nil,
+    tally1, tally2, tally3, tally4, tally5, tally6, tally7, tally8, tally9, tally10, tally11, tally12, tally13]
+
+/-- Every one of the thirteen first moves has at least eleven winning
+continuations. There are exactly 512 eligible ordered pairs. -/
+theorem paths_count :
+    let A := cheap (repairs palette start 12 {0, 1}) (after palette start)
+    (∑ s ∈ A, (continuations s).card) = 512 ∧
+      ∀ s ∈ A, 11 ≤ (continuations s).card := by
+  have nodup : first.Nodup := by decide +kernel
+  dsimp only
+  simp only [tally_eq, first_moves, List.sum_toFinset tally nodup, totals, List.mem_toFinset]
+  constructor
+  · decide
+  · intro s hs
+    have bound : ∀ v ∈ first.map tally, 11 ≤ v := by rw [totals]; decide
+    exact bound _ (List.mem_map_of_mem hs)
 
 end WildExchange.Example

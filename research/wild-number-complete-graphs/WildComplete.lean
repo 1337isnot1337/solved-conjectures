@@ -3,10 +3,10 @@ import Mathlib.Data.Fintype.EquivFin
 import Mathlib.Data.Fintype.Option
 
 /-!
-# Completing proper colourings of orders 21 and 22
+# Completing proper colourings at odd order and the following even order
 
-A row lists the colours on edges incident with a vertex. At order 22
-each row exhausts the palette. At order 21 each row omits one colour,
+A row lists the colours on edges incident with a vertex. At even order
+each row exhausts the palette. At odd order each row omits one colour,
 and every colour has an omission because a matching cannot cover an
 odd number of vertices. This gives the colours of the new root edges.
 No condition is imposed on the diagonal.
@@ -25,16 +25,16 @@ private theorem row_card [DecidableEq V] [DecidableEq C] (col : V → V → C)
     inj x y w (mem_erase.mp hy).1.symm (mem_erase.mp hw).1.symm
   rw [card_image_iff.mpr h, card_erase_of_mem (mem_univ x), card_univ]
 
-/-- At order 22 every proper colouring with 21 colours is already a
+/-- At order 2n+2 every proper colouring with 2n+1 colours is already a
 one-factorization. The chosen mates recover the given colour function. -/
-theorem complete22 (col : V → V → C) (nv : Fintype.card V = 22)
-    (nc : Fintype.card C = 21) (sym : ∀ x y, col x y = col y x)
+theorem completeEven (n : ℕ) (col : V → V → C) (nv : Fintype.card V = 2*n+2)
+    (nc : Fintype.card C = 2*n+1) (sym : ∀ x y, col x y = col y x)
     (inj : ∀ x y w, x ≠ y → x ≠ w → col x y = col x w → y = w) :
     ∃ F : Factorization V C, F.colour = col := by
   classical
   have full (c : C) (x : V) : ∃ y, y ≠ x ∧ col x y = c := by
     have all : (univ.erase x).image (col x) = univ :=
-      eq_univ_of_card _ (by rw [row_card col inj, nv, nc])
+      eq_univ_of_card _ (by rw [row_card col inj, nv, nc]; omega)
     obtain ⟨y,hy,eq⟩ := mem_image.mp (all.symm ▸ mem_univ c :
       c ∈ (univ.erase x).image (col x))
     exact ⟨y,(mem_erase.mp hy).1,eq⟩
@@ -44,14 +44,15 @@ theorem complete22 (col : V → V → C) (nv : Fintype.card V = 22)
   exact ⟨fun h => inj x _ _ (ne c x).symm xy ((colour c x).trans h.symm),
     fun h => h ▸ colour c x⟩
 
-private theorem row_missed (col : V → V → C) (nv : Fintype.card V = 21)
-    (nc : Fintype.card C = 21)
+private theorem row_missed {n : ℕ} (col : V → V → C) (nv : Fintype.card V = 2*n+1)
+    (nc : Fintype.card C = 2*n+1)
     (inj : ∀ x y w, x ≠ y → x ≠ w → col x y = col x w → y = w) (x : V) :
     ∃! c, ∀ y, x ≠ y → col x y ≠ c := by
   classical
   let row := (univ.erase x).image (col x)
   have size : rowᶜ.card = 1 := by
     rw [card_compl, show row.card = _ from row_card col inj x, nv, nc]
+    omega
   obtain ⟨c,eq⟩ := card_eq_one.mp size
   have iff_miss (d : C) : (∀ y, x ≠ y → col x y ≠ d) ↔ d = c := by
     rw [← mem_singleton, ← eq, mem_compl]
@@ -66,7 +67,7 @@ private theorem row_missed (col : V → V → C) (nv : Fintype.card V = 21)
 omit [Fintype C] in
 /-- If a colour covered all vertices, the two ends of each pair could
 be distinguished by their ranks and the two endpoint sets would be equal in size. -/
-private theorem one_omission (col : V → V → C) (nv : Fintype.card V = 21)
+private theorem one_omission {n : ℕ} (col : V → V → C) (nv : Fintype.card V = 2*n+1)
     (sym : ∀ x y, col x y = col y x)
     (inj : ∀ x y w, x ≠ y → x ≠ w → col x y = col x w → y = w) (c : C) :
     ∃ x, ∀ y, x ≠ y → col x y ≠ c := by
@@ -93,8 +94,8 @@ private theorem one_omission (col : V → V → C) (nv : Fintype.card V = 21)
   omega
 
 /-- Each colour is absent at a unique vertex of the odd complete graph. -/
-theorem missed21 (col : V → V → C) (nv : Fintype.card V = 21)
-    (nc : Fintype.card C = 21) (sym : ∀ x y, col x y = col y x)
+private theorem missedOdd (n : ℕ) (col : V → V → C) (nv : Fintype.card V = 2*n+1)
+    (nc : Fintype.card C = 2*n+1) (sym : ∀ x y, col x y = col y x)
     (inj : ∀ x y w, x ≠ y → x ≠ w → col x y = col x w → y = w) (c : C) :
     ∃! x, ∀ y, x ≠ y → col x y ≠ c := by
   choose loc miss using one_omission col nv sym inj
@@ -111,8 +112,8 @@ theorem missed21 (col : V → V → C) (nv : Fintype.card V = 21)
 
 /-- Join the new root to each vertex with the colour omitted there.
 The completion keeps even the original, immaterial diagonal entries. -/
-theorem complete21 (col : V → V → C) (nv : Fintype.card V = 21)
-    (nc : Fintype.card C = 21) (sym : ∀ x y, col x y = col y x)
+theorem completeOdd (n : ℕ) (col : V → V → C) (nv : Fintype.card V = 2*n+1)
+    (nc : Fintype.card C = 2*n+1) (sym : ∀ x y, col x y = col y x)
     (inj : ∀ x y w, x ≠ y → x ≠ w → col x y = col x w → y = w) :
     ∃ F : Factorization (Option V) C,
       (∀ x y, F.colour (some x) (some y) = col x y) ∧
@@ -120,7 +121,7 @@ theorem complete21 (col : V → V → C) (nv : Fintype.card V = 21)
   choose missing miss using fun x => (row_missed col nv nc inj x).exists
   have root : Function.Injective missing := by
     intro x y eq
-    exact (missed21 col nv nc sym inj (missing y)).unique (eq ▸ miss x) (miss y)
+    exact (missedOdd n col nv nc sym inj (missing y)).unique (eq ▸ miss x) (miss y)
   obtain ⟨base⟩ := Fintype.card_pos_iff.mp (show 0 < Fintype.card C by omega)
   let ext : Option V → Option V → C
     | none, none => base
@@ -139,7 +140,7 @@ theorem complete21 (col : V → V → C) (nv : Fintype.card V = 21)
     · exact (miss x w (mt (congrArg some) xw) eq.symm).elim
     · exact (miss x y (mt (congrArg some) xy) eq).elim
     exact congrArg some (inj x y w (mt (congrArg some) xy) (mt (congrArg some) xw) eq)
-  obtain ⟨F,hF⟩ := complete22 ext (by rw [Fintype.card_option, nv]) nc comm proper
+  obtain ⟨F,hF⟩ := completeEven n ext (by rw [Fintype.card_option, nv]) nc comm proper
   refine ⟨F,?_,?_⟩
   · intro x y
     rw [hF]
@@ -147,5 +148,26 @@ theorem complete21 (col : V → V → C) (nv : Fintype.card V = 21)
   rw [← F.edge c none (some x) (by simp), hF]
   change missing x = c ↔ _
   exact ⟨fun eq => eq ▸ miss x,fun h => (row_missed col nv nc inj x).unique (miss x) h⟩
+
+-- Keep the order 21 and 22 interfaces used by WildThreeExact.
+theorem complete22 (col : V → V → C) (nv : Fintype.card V = 22)
+    (nc : Fintype.card C = 21) (sym : ∀ x y, col x y = col y x)
+    (inj : ∀ x y w, x ≠ y → x ≠ w → col x y = col x w → y = w) :
+    ∃ F : Factorization V C, F.colour = col :=
+  completeEven 10 col nv nc sym inj
+
+theorem missed21 (col : V → V → C) (nv : Fintype.card V = 21)
+    (nc : Fintype.card C = 21) (sym : ∀ x y, col x y = col y x)
+    (inj : ∀ x y w, x ≠ y → x ≠ w → col x y = col x w → y = w) (c : C) :
+    ∃! x, ∀ y, x ≠ y → col x y ≠ c :=
+  missedOdd 10 col nv nc sym inj c
+
+theorem complete21 (col : V → V → C) (nv : Fintype.card V = 21)
+    (nc : Fintype.card C = 21) (sym : ∀ x y, col x y = col y x)
+    (inj : ∀ x y w, x ≠ y → x ≠ w → col x y = col x w → y = w) :
+    ∃ F : Factorization (Option V) C,
+      (∀ x y, F.colour (some x) (some y) = col x y) ∧
+      (∀ c x, F.mate c none = some x ↔ ∀ y, x ≠ y → col x y ≠ c) :=
+  completeOdd 10 col nv nc sym inj
 
 end WildFour

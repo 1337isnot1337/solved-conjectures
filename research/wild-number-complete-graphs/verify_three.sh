@@ -209,8 +209,8 @@ for module in "${modules[@]}"; do
     ' "$module.lean" >> Audit.lean
 done
 test "$(grep -c '^example ' Audit.lean)" -eq 17
-test "$(grep -c '^#print axioms ' Audit.lean)" -eq 328
+test "$(grep -c '^#print axioms ' Audit.lean)" -eq 330
 lean -j1 -M5000 -DwarningAsError=true Audit.lean | tee audit.txt
 allowed='does not depend on any axioms$|depends on axioms: \[propext(, Classical\.choice)?(, Quot\.sound)?\]$'
-test "$(grep -Ec "$allowed" audit.txt)" -eq 328
+test "$(grep -Ec "$allowed" audit.txt)" -eq 330
 leanchecker -v "${modules[@]}"
