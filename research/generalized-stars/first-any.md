@@ -48,9 +48,12 @@ For $`c\gt b`$ this follows already from the
 for $`b=2`$, since then $`n^bB^c\le n^{r-b-1}D^{b+1}`$. The endpoint
 $`c=1`$ is covered by the [arbitrary first degree theorem](first.md),
 and $`b=c=2`$ by the [rank-four formula](small.md#the-formula).
-We give a uniform argument for $`c\le b`$. The parity term extends
-the [three pairs in uniformity six](six.md#three-constructions)
-to every odd $`b`$.
+The [earlier two-split bound](two-levels.md) from [#3850](https://github.com/1337isnot1337/solved-conjectures/pull/3850) assumes $`r\gt 2b`$.
+The argument below also covers $`2\le c\le b`$ for $`b\ge3`$.
+At $`r=2b`$ it explains why the parity of $`b`$ matters. The
+[December 12 research note](https://github.com/1337isnot1337/solved-conjectures/blob/414f508ce259524957876fbee6b8f4e97c178e1a/research/c2-03-archive/NEXT.txt) proposed using a common class of modular sums for three pairs.
+The [six-uniform proof](six.md#three-constructions) in [#2986](https://github.com/1337isnot1337/solved-conjectures/pull/2986) verified that construction.
+We extend it to every odd $`b\ge3`$ and show why the upper bound needs the extra term.
 
 ## Constructions
 
@@ -281,7 +284,7 @@ finite field of the required size as input.
 
 [StarFirstAnyUpper.lean](StarFirstAnyUpper.lean) combines the
 [early range](two-levels.md), the [last level](StarFirstAnyLast.lean),
-the [case $`b=2`$](StarFirstAnyTwo.lean) and the [middle argument](StarFirstAny.lean).
+the [second-level case](StarFirstAnyTwo.lean) for $`b=2`$ and the [middle argument](StarFirstAny.lean).
 The [singleton lemma](StarFirstSingleton.lean) applies to arbitrary
 union-closed families. The [successive-cost argument](StarFirstAnyReach.lean)
 uses the formulation that all safe sets avoiding the starting point
@@ -290,7 +293,7 @@ also avoid the newly determined points.
 The [odd construction](StarFirstAnyOdd.lean) includes both the exact
 row count and the obstruction test. The [packing proof](StarFirstAnyPacking.lean)
 gives the improvement under divisibility. The [endpoint argument](StarFirstAnyEndpoint.lean)
-uses the cyclic sum construction from [the consecutive case](StarNestedLower.lean).
+reuses the cyclic sum construction from [the consecutive case](StarNestedLower.lean). Its proof is unchanged. The verifier now audits `Stars.Nested.cyclic` directly.
 
 Run the [verifier](verify_suffix.sh) from the repository root with
 the pinned dependencies built.
