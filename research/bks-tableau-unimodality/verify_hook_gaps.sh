@@ -17,7 +17,9 @@ new=(HookMoves HookScore HookLabels HookGaps HookSuffix HookSingle HookDouble
      HookAdvanceMass HookAdvanceGain HookAdvanceFrame HookAdvanceCount
      HookAdvanceLabels HookAdvanceStrict HookAdvance HookAdvanceSharp
      HookAdvanceSteps HookAdvanceDivisor HookAdvanceEquality HookAdvanceEdge
-     HookAdvanceIff HookAdvanceRefined)
+     HookAdvanceIff HookAdvanceRefined
+     HookDropParts HookDropLower HookDropOne HookDropWindow HookDropSign
+     HookDropMarks HookDropLists HookDropFormula HookDrops HookDropShapes)
 modules=("${prior[@]}" "${new[@]}")
 for module in "${modules[@]}"; do
     cp "$here/$module.lean" .
@@ -27,7 +29,7 @@ done
 cat > Audit.lean <<'LEAN'
 import HookAdvanceSharp
 import HookAdvanceIff
-import HookAdvanceRefined
+import HookDropShapes
 open HookAudit HookAudit.Cells HookAudit.Formula HookAudit.Gaps
 
 example (a : List ℕ) (shape : a.Pairwise (· ≥ ·)) (G : Finset ℕ)
@@ -94,14 +96,37 @@ example (a : List ℕ) (shape : a.Pairwise (· ≥ ·)) (pos : ∀ i ∈ a, 0 < 
     ∀ j, 1 ≤ j → j ≤ a.sum-2 →
       distribution (diagram a) (shift a + (j-1)) ≤ distribution (diagram a) (shift a + j) :=
   early_refined shape pos unequal seven ⟨hook,pair⟩
+
+example (a : List ℕ) (shape : a.Pairwise (· ≥ ·)) (pos : ∀ i ∈ a, 0 < i)
+    (unequal : ∃ i, 0 < width a i ∧ width a i < width a 0) (seven : 7 ≤ a.sum)
+    (k : ℕ) (lo : 1 ≤ k) (hi : k ≤ a.sum-2) :
+    let down := (a.sum%2 = 0 ∧ k = a.sum-3 ∧ a.sum = width a 0+a.length ∧
+      (width a 0 = 2 ∨ a.length = 2)) ∨
+      (a.sum%2 = 1 ∧ k = a.sum-2 ∧ a.sum+1 = width a 0+a.length ∧
+        (width a 0 = 3 ∨ a.length = 3))
+    (distribution (diagram a) (shift a+k) < distribution (diagram a) (shift a+(k-1)) ↔ down) ∧
+    (down → distribution (diagram a) (shift a+k) + 1 = distribution (diagram a) (shift a+(k-1))) :=
+  early_drops shape pos unequal seven lo hi
+
+example (a : List ℕ) (shape : a.Pairwise (· ≥ ·)) (pos : ∀ i ∈ a, 0 < i)
+    (unequal : ∃ i, 0 < width a i ∧ width a i < width a 0) (n : ℕ) (size : a.sum = n)
+    (seven : 7 ≤ n) (k : ℕ) (lo : 1 ≤ k) (hi : k ≤ n-2) :
+    let down := (n%2 = 0 ∧ k = n-3 ∧ (a = [n-2,2] ∨ a = 2 :: 2 :: List.replicate (n-4) 1)) ∨
+      (n%2 = 1 ∧ k = n-2 ∧ (a = [n-2,1,1] ∨ a = 3 :: List.replicate (n-3) 1))
+    (distribution (diagram a) (shift a+k) < distribution (diagram a) (shift a+(k-1)) ↔ down) ∧
+    (down → distribution (diagram a) (shift a+k) + 1 = distribution (diagram a) (shift a+(k-1))) :=
+  early_drops_explicit shape pos unequal size seven lo hi
 LEAN
 
 # Each file has one namespace. Audit the public theorems of the new modules.
 awk '/^namespace / {ns=$2} /^theorem / {print "#print axioms " ns "." $2}' \
     "${new[@]/%/.lean}" >> Audit.lean
 n=$(grep -c '^#print axioms ' Audit.lean)
-test "$n" -ge 151
+test "$n" -ge 181
 lean -j1 -M5000 -DwarningAsError=true Audit.lean | tee audit.txt
 allowed='does not depend on any axioms$|depends on axioms: \[propext(, Classical\.choice)?(, Quot\.sound)?\]$'
 test "$(grep -Ec "$allowed" audit.txt)" -eq "$n"
-leanchecker -v "${modules[@]}"
+# Keep replay batches small when checking the larger list of modules.
+for ((offset=0; offset<${#modules[@]}; offset+=10)); do
+    leanchecker -v "${modules[@]:offset:10}"
+done

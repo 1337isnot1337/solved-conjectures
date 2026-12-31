@@ -15,7 +15,7 @@ Both endpoints are best possible at each size. The same argument reaches $`K=n-2
  (u+1,1^v), \qquad (u,2,1^{v-2}).
 ```
 
-This strengthens the [initial interval](EARLY.md) in the project on [Billey, Konvalinka and Swanson, Conjecture 8.1](https://arxiv.org/pdf/1905.00975#page=24). The proof uses the [matching argument](HOOK-GAPS.md#a-counting-proof-with-rooks) and the same regular sequence criterion. We determine exactly when the strict hook inequality used there fails through degree $`n-2`$. The hook inequality is sufficient for weak increase. Equality can occur without a coefficient drop.
+This strengthens the [initial interval](EARLY.md) in the project on [Billey, Konvalinka and Swanson, Conjecture 8.1](https://arxiv.org/pdf/1905.00975#page=24). The proof uses the [matching argument](HOOK-GAPS.md#a-counting-proof-with-rooks) and the same regular sequence criterion. We determine exactly when the strict hook inequality used there fails through degree $`n-2`$. The hook inequality is sufficient for weak increase. Equality can occur without a coefficient drop. The [classification through degree $`n-2`$](DROPS.md) settles those comparisons directly.
 
 ## Equality theorem
 
@@ -136,7 +136,7 @@ The [script](verify_hook_gaps.sh) builds in a fresh temporary directory. The sam
 * [the equality criterion in both directions](HookAdvanceIff.lean) for a nonempty finite gap set in $`[1,n-2]`$,
 * [the extension](HookAdvanceRefined.lean) through degree $`n-2`$ under the two coprimality conditions above.
 
-The local check built 55 modules with warnings as errors. It checked eight statement restatements, audited 151 public theorems in the 26 earlier gap modules and 18 new modules and replayed all 55 modules with `leanchecker`. Only `propext`, `Classical.choice` and `Quot.sound` occurred. Neither finite test below is used by the Lean proof.
+The first local check built 55 modules with warnings as errors. It checked eight statement restatements, audited 151 public theorems in the 26 earlier gap modules and 18 new modules and replayed all 55 modules with `leanchecker`. Only `propext`, `Classical.choice` and `Quot.sound` occurred. The [extended check](DROPS.md#checks) includes all these modules. Neither finite test below is used by the Lean proof.
 
 From this directory run the optional tests with Python 3.12 and GCC supporting C++20 and 128-bit integers.
 
