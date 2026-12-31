@@ -21246,7 +21246,23 @@ run_cmd do
     `LyonGammaMedian.median_strictConvexOn,
     `LyonGammaMedian.stirling_remainder,
     `LyonGammaMedian.stirling_remainder_pos,
-    `LyonGammaMedian.gammaMeasure_med]
+    `LyonGammaMedian.gammaMeasure_med,
+    `CellularCoarseStructures.exists_inseparated_cellular_finitary,
+    `CellularCoarseStructures.isLeast_weight_indiscrete,
+    `CellularCoarseStructures.isLeast_weight_inseparated,
+    `CellularCoarseStructures.exists_inseparated_weight_le_bb,
+    `CellularCoarseStructures.bb_le_weight,
+    `CellularCoarseStructures.exists_goodBase,
+    `CellularCoarseStructures.exists_isRapid_of_large,
+    `CellularCoarseStructures.exists_rapid_ultrafilter_of_large,
+    `CellularCoarseStructures.exists_hh_sequence,
+    `CellularCoarseStructures.exists_levels,
+    `CellularCoarseStructures.exists_many_branches,
+    `CellularCoarseStructures.orbit_card,
+    `CellularCoarseStructures.bounded_classes,
+    `CellularCoarseStructures.eq_nil_of_walk_self,
+    `CellularCoarseStructures.wmap_eq,
+    `CellularCoarseStructures.Inseparated.indiscrete]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

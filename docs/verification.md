@@ -177,6 +177,8 @@ The Lean module [`HausdorffMeasuresPlaneLine.lean`](../lean/Conjectures/Hausdorf
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cellular-coarse-structures/PROOF.md) is written. It quotes Blass on interval partitions, Miller on rapid ultrafilters in Laver’s model and a lower bound of Banakh. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cellular-coarse-structures/REVIEW.md) gives the reviewed version, the points checked, the comparison with these sources and the search for earlier work.
 
+The Lean module [`CellularCoarseStructures.lean`](../lean/Conjectures/CellularCoarseStructures.lean) proves the answers to Problems 2.7 and 2.10, and that a large cellular locally finite structure gives a rapid ultrafilter, without assuming published theorems. The consistency statements are not formalized. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/cellular-coarse-structures/FORMALIZATION.md).
+
 ## Banakh–Protasov on thin partitions for permutation groups
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/thin-partitions-on-omega/PROOF.md) is written. It quotes Theorem 6.3 of the source for the models in which an example exists. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/thin-partitions-on-omega/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.

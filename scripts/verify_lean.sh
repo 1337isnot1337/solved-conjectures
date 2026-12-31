@@ -12908,6 +12908,14 @@ modules=(
   Conjectures.ErdosNathansonSimultaneousOrders.Thinning
   Conjectures.ErdosNathansonSimultaneousOrders.Tools
   Conjectures.ErdosNathansonSimultaneousOrders
+  Conjectures.CellularCoarseStructures.Defs
+  Conjectures.CellularCoarseStructures.Bounding
+  Conjectures.CellularCoarseStructures.Rapid
+  Conjectures.CellularCoarseStructures.Distributivity
+  Conjectures.CellularCoarseStructures.Tree
+  Conjectures.CellularCoarseStructures.Step
+  Conjectures.CellularCoarseStructures.Finitary
+  Conjectures.CellularCoarseStructures
   Conjectures.LyonGammaMedian.BergPedersen
   Conjectures.LyonGammaMedian.Cert0
   Conjectures.LyonGammaMedian.Cert1
