@@ -196,3 +196,4 @@ These results have a Lean proof of part of the stated claim, or a proof that ass
 | Erdős–Purdy–Straus triangle area ratio | Partial | [Scope](../results/erdos-purdy-straus-areas/FORMALIZATION.md) |
 | Johansen–Helleseth–Kholosha exponential-sum conjectures | Partial | [Scope](../results/johansen-helleseth-kholosha/FORMALIZATION.md) |
 | Minimal bases of orders four and five | Partial | [Scope](../results/erdos-nathanson-simultaneous-orders/FORMALIZATION.md) |
+| Five-cycle double cover conjectures: universal cubic replacements | Partial | Lean proves the ordinary universal network with `19d − 36` vertices for every `d ≥ 3`. Planarity, the global substitution, bridgelessness and the orientable theorem remain. [Scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/five-cycle-double-cover-universal-boundary/FORMALIZATION.md). |
