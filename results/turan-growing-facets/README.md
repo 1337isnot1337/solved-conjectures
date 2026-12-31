@@ -27,7 +27,7 @@ problem, including the augmented triangle, and the fixed-cap leading
 constant in the arithmetic problem remain separate. The proof does
 not treat the [augmented pentagon](https://github.com/1337isnot1337/solved-conjectures/issues/1356).
 
-**Lean status:** complete.
+**Lean status:** full.
 [`TuranGrowingFacets.lean`](../../lean/Conjectures/TuranGrowingFacets.lean)
 proves the density theorem in the full range with only the standard axioms and
 no assumed theorem. [`TuranPrimeMultiples.lean`](../../lean/Conjectures/TuranPrimeMultiples.lean)
