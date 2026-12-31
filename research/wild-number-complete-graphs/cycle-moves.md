@@ -4,6 +4,8 @@ Use the [three teams and ordinary matchings](switched-columns.md#allowed-matchin
 
 **Theorem.** The same two exchanges work throughout the following family of $`2^{75}6^5`$ one-factorizations up to colour names on the labelled vertices. The wild number is **22** at both orders 33 and 34. At order 34 the singleton is prescribed. For order 33 the hypothesis concerns the completion by the missing colours.
 
+For a different extension see [permutations on all 55 prisms](sectors.md). There the winning pair of exchanges may depend on the colouring.
+
 ## The family
 
 Begin with the [ordinary factorization](switched-columns.md#changing-all-33-colours) in which the colour with centre $`a`$ matches the next team to the last by adding $`-2a`$. Name each colour by the mate of 33. Keep the same fifteen pairs of colours. For each cyclic choice of first team and each $`a\in\{1,3,4,5,9\}`$, take the colours centred at $`a`$ and $`8a`$ in the first two teams. Use origins $`a,8a,6a`$ in this cyclic order.

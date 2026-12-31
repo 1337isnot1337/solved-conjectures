@@ -28,6 +28,8 @@ For several families the second exchange can reach a **win**. See the [mixed cir
 
 [Switching at all five steps](cycle-moves.md) allows the same two exchanges to win for every choice in the family. Every single exchange fails. In one example the numbers of failures are exactly 7 initially, 2 or 5 after one exchange and 0 after both. [Lean excludes any one-switch description of that example](WildCycleExclude.lean), even with a different root and teams.
 
+[Permuting 55 triangular prisms](sectors.md) allows the home to vary on each of six sets in every matching. At most eleven arbitrary triples of origins suffice for the [Lean theorem](WildSectorFinish.lean). It gives the sharp value **22** at both orders and at least **100** failing starts requiring two exchanges. A count using the orthomorphism graph gives over $`3\cdot10^{48}`$ labelled factorizations up to colour names.
+
 ## The question about two moves
 
 Partition the 33 ordinary vertices into eleven triples. Keep the root on its own. A colour succeeds when its matching connects the blocks after contraction. A win means every colour succeeds. A layout is eligible ($`E`$) if exactly one colour fails, with exactly two components each containing at least two triples. Its failed cut has a smaller side consisting of $`k`$ triples, $`2\le k\le5`$. A forbidden triple consists of the root mate of a colour and both ends of another edge of that colour. Write $`m`$ for their number after removing duplicates, so $`176\le m\le528`$.
