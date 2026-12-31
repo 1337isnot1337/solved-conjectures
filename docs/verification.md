@@ -6600,3 +6600,7 @@ Read the [proof and review](../docs/research-results/skew-schur-width-interlacin
 python3 -B docs/research-results/skew-schur-width-interlacing/verify_width_interlacing_obstruction.py
 python3 -B docs/research-results/skew-schur-width-interlacing/verify_width_interlacing_roots.py
 ```
+
+## Fan gains with five colors per list
+
+The Lean module [`FanGainFiveLists.lean`](../lean/Conjectures/FanGainFiveLists.lean) proves the gain statement for five colors per list and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-167-fan-gain/FORMALIZATION.md).

@@ -21246,7 +21246,11 @@ run_cmd do
     `LyonGammaMedian.median_strictConvexOn,
     `LyonGammaMedian.stirling_remainder,
     `LyonGammaMedian.stirling_remainder_pos,
-    `LyonGammaMedian.gammaMeasure_med]
+    `LyonGammaMedian.gammaMeasure_med,
+    `FanGainFiveLists.local_estimate,
+    `FanGainFiveLists.exists_gain,
+    `FanGainFiveLists.fan_eq,
+    `FanGainFiveLists.five_lists_or_four_shared_edges]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
