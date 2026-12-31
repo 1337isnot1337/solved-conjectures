@@ -21252,16 +21252,19 @@ run_cmd do
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
   let prefixes := #["RevisedTanZhou.", "NuttallCumulants.", "NemethSeberryShu.", "Conjectures.BursteinDescentTop.", "BenfieldLippardParity.", "CardonZeroSector.", "CurgusMascioniQuadratic.", "Conjectures.FMPCylindric.", "CsordasVishnyakova.", "MaTangCoreBalance.", "MaTangCoreIndexed.", "MaTangCoreMatrix.", "MaTangCoreOccupancy.", "MaTangCoreSubspace.", "MaTangCoreRank.", "MaTangCoreGenerator.", "MaTangCoreDecay.", "MaTangCoreQuotient.", "MaTangCoreLinear.", "MaTangCoreEncoding.", "MaTangCoreFactor.", "MaTangCoreMultiplicity.", "MaTangCoreCoupling.", "MaTangCoreLowerBound.", "MaTangCoreBirthday.", "MaTangCoreUpperDyadic.", "MaTangCoreUpperDistinct.", "MaTangCoreUpperPrefixes.", "MaTangCoreUpperShift.", "MaTangCoreUpperMoment.", "MaTangCoreUpperCollision.", "MaTangCoreTranspose.", "MaTangCoreDistinct.", "MaTangCoreSetCoverage.", "MaTangCoreUniformSubset.", "MaTangCoreUpperUniform.", "MaTangCoreThreshold.", "MaTangCoreLeast.", "MaTangCoreAllDimensions.", "MaTangCoreMixedThreshold.", "MaTangLimsup.", "GravgaardLeeDiameter.", "UlasDisjointSquareBlocks.", "HartkeMatchingExcess.", "GravgaardLeeUpperLower.", "FanTringali.", "ChenKhareSahi.", "SolitaireCounterexample.", "SolitaireGeneral.", "War.", "Denominator.", "DenominatorDynamics.", "Egyptian.", "CutFamily.", "BinaryAutomata.", "CutPeriod.", "FiniteCertificate.", "PackingFourPoint.", "CutGeneral.", "Loneliness.", "NonmixedGap.", "SymmetricFourPoint.", "Haralambis.", "ThreeDistanceGraph.", "RectangleFinite.", "RectanglePartitions.", "RectangleEuler.", "LineSize.", "BabaiPathSpectrum.", "CircularIndex.", "BernardiMorales.", "OravcovaSotak."]
   let env ← getEnv
+  let projectModules := env.header.modules.map fun mod =>
+    let moduleName := mod.module.toString
+    moduleName == "Solitaire" || moduleName.startsWith "Solitaire." ||
+      moduleName == "Conjectures" || moduleName.startsWith "Conjectures."
+  let matchesPrefix := fun name =>
+    let userName := (privateToUserName name).toString
+    prefixes.any fun p => userName.startsWith p
   let mut theorems : Nat := 0
   let mut others : Nat := 0
-  for (name, info) in env.constants.toList do
-    let projectModule := match env.getModuleIdxFor? name |>.bind (env.header.modules[·]?) with
-      | some mod =>
-        let moduleName := mod.module.toString
-        moduleName == "Solitaire" || moduleName.startsWith "Solitaire." ||
-          moduleName == "Conjectures" || moduleName.startsWith "Conjectures."
-      | none => false
-    if projectModule || prefixes.any (fun p => (privateToUserName name).toString.startsWith p) then
+  -- Visit both parts of the environment map without materializing a second copy of every entry.
+  for (name, info) in env.constants do
+    let projectModule := (env.getModuleIdxFor? name).bind (projectModules[·]?) |>.getD false
+    if projectModule || matchesPrefix name then
       if let .axiomInfo _ := info then
         unless allowed.contains name do
           throwError "Unapproved project axiom {name}"
