@@ -2,7 +2,6 @@ import Solitaire
 import Conjectures
 import Lean.Util.CollectAxioms
 import Lean.PrivateName
-import Conjectures.EndpointLifts
 
 /-! Fail the build if any project declaration uses an axiom beyond Lean's standard
 logical axioms. In particular this rejects sorryAx, native_decide, and any
