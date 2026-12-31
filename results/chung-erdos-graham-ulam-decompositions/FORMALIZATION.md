@@ -1,6 +1,6 @@
 # Lean formalization of the common decomposition maxima
 
-[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the Lean formalization with Claude.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3936) with Claude.
 
 **Status: partial.** Lean proves the lower bounds of the [written theorem](PROOF.md) and the matching upper bound for every edge count up to $`n-3+j`$, where $`j`$ is the largest number of odd components at $`n-1`$ edges and is about $`n/2`$. The only axioms used are `propext`, `Classical.choice` and `Quot.sound`.
 
