@@ -1,5 +1,9 @@
 # History
 
+## 31 December 2026 — Lean proof that Tallini’s partial ovoid bound is strict (partial)
+
+A new Lean module proves [that a partial ovoid of W(3,q) has at most q² − q points for odd q ≥ 5](results/tallini-partial-ovoids/FORMALIZATION.md).
+
 ## 30 December 2026 — Lean proof of Lyon's conjecture
 
 New Lean modules prove [that the transformed gamma median decreases strictly](results/lyon-gamma-median/FORMALIZATION.md) for every positive shape.
