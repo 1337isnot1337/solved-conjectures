@@ -8,7 +8,7 @@ For every one-factorization on 34 vertices with a prescribed root, either there 
 
 There is also a stronger conclusion for colourings with few distinct forbidden triples. For at most **366** such triples we can keep **one failure throughout** and change its colour twice, with three different colours in succession. For at most **201** we can continue indefinitely, changing the failure at every step and always keeping the preceding two colours connected at the next layout.
 
-These are partial results on [Dawkins, Nappo, Tong and Zimbizi, Conjecture 6.1](https://arxiv.org/html/2610.22142v1#S6), tracked as #155 ([coordination note](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7655134056)). By [root completion](order-39/README.md#reduction-to-triples) they apply to every minimum proper edge colouring of $`K_{33}`$ and $`K_{34}`$, with any specified singleton in the latter case. A win gives 22 wild edges, two on each triple. The new estimates still permit a positive number of failures after the second exchange.
+These are partial results on [Dawkins, Nappo, Tong and Zimbizi, Conjecture 6.1](https://arxiv.org/html/2610.22142v1#S6). The [12 December 2026 coordination note](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7655134056) lists orders 33 and 34 under #155. By [root completion](order-39/README.md#reduction-to-triples) they apply to every minimum proper edge colouring of $`K_{33}`$ and $`K_{34}`$, with any specified singleton in the latter case. A win gives 22 wild edges, two on each triple. The new estimates still permit a positive number of failures after the second exchange.
 
 ## The question about two moves
 
