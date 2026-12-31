@@ -12867,13 +12867,6 @@ modules=(
   Conjectures.ErdosPurdyStrausAreas.Six
   Conjectures.ErdosPurdyStrausAreas
   Conjectures.JohansenHellesethKholosha
-  Conjectures.UlamDecompositions.Defs
-  Conjectures.UlamDecompositions.Shapes
-  Conjectures.UlamDecompositions.Packing
-  Conjectures.UlamDecompositions.Lower
-  Conjectures.UlamDecompositions.Triple
-  Conjectures.UlamDecompositions.Upper
-  Conjectures.UlamDecompositions
   Conjectures.GtzExpansionMatching.Cleaning
   Conjectures.GtzExpansionMatching.Cliques
   Conjectures.GtzExpansionMatching.Defs
@@ -12935,6 +12928,13 @@ modules=(
   Conjectures.LyonGammaMedian.Tails
   Conjectures.LyonGammaMedian.Xi
   Conjectures.LyonGammaMedian
+  Conjectures.UlamDecompositions.Defs
+  Conjectures.UlamDecompositions.Shapes
+  Conjectures.UlamDecompositions.Packing
+  Conjectures.UlamDecompositions.Lower
+  Conjectures.UlamDecompositions.Triple
+  Conjectures.UlamDecompositions.Upper
+  Conjectures.UlamDecompositions
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
