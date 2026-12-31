@@ -1,5 +1,9 @@
 # History
 
+## 31 December 2026 — Lean proof of the prime-multiple corollary
+
+A new Lean module proves the [reciprocal-mass asymptotic related to Erdős problem 538](results/turan-growing-facets/FORMALIZATION.md#the-corollary-on-prime-multiples). The Turán density result on one more vertex than the uniformity is now fully verified in Lean.
+
 ## 30 December 2026 — Lean proof of Lyon's conjecture
 
 New Lean modules prove [that the transformed gamma median decreases strictly](results/lyon-gamma-median/FORMALIZATION.md) for every positive shape.

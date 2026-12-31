@@ -728,3 +728,4 @@ Lean verifies the [obstruction and signed-lift equality](https://github.com/1337
 ## Unranked aside on self-avoiding walks
 
 The [marble problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/lean-receipts-20261227.md#marble-problem) has a Lean proof for uniform completed self-avoiding walks. The extra quantitative estimate has two hypotheses.
+| Turán density on one more vertex than the uniformity | Complete | `TuranGrowingFacets.turanDensity_facets_bounds` proves the density theorem and `TuranPrimeMultiples.mass_asymptotic` the reciprocal-mass corollary for prime multiples (Erdős 538). [Scope](../results/turan-growing-facets/FORMALIZATION.md) |
