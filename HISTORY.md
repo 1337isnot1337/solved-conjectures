@@ -1,5 +1,9 @@
 # History
 
+## 31 December 2026 — Lean proof of Tuza interface gluing theorems (partial)
+
+Lean now checks [packing and conditional cover bounds across shared edges](results/tuza-conjecture/FORMALIZATION.md). Transfer uses local cover bounds. The step from submodularity to the packing equality remains a written argument.
+
 ## 31 December 2026 — Lean proof of the fractional cycle double cover weight bound (partial)
 
 A new Lean module proves [the weight bound 27n/65 from the short-cycle structure](results/erdos-gyarfas-mixed-cycle-double-covers/FORMALIZATION.md).

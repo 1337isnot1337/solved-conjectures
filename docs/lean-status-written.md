@@ -171,7 +171,6 @@ These results have no checked Lean proof of the stated claim or of a step in its
 | Rota’s basis conjecture: common-reference exchange distance | Not formalized | [Sufficient conditions based on exchange distances to a common reference basis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rota-basis-common-reference-distance/README.md). |
 | Stanley’s tree-isomorphism conjecture: joint core reconstruction | Not formalized | [Recovery of the joint cut profile of a proper core with separated divisible weights from the chromatic symmetric function](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stanley-joint-core-reconstruction/README.md). |
 | Tutte’s 3-flow conjecture | Not formalized | [Two edge-disjoint routings of a common pairing of odd terminals](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tutte-three-flow/README.md). |
-| Tuza's conjecture | Not formalized | [Transfer across shared-edge interfaces](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tuza-conjecture/README.md). |
 | Simultaneous Ulam decompositions in higher uniformity | Not formalized | [Simultaneous bounds for several simple uniform hypergraphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ulam-multiple-decompositions/README.md). |
 
 ## Notes on individual results
@@ -342,6 +341,6 @@ The [factor characterization and quantitative bounds](../results/list-edge-color
 
 [Written proof and audit](../results/hajos-cycle-decomposition/PROOF.md); no Lean formalization. The full conjecture remains open.
 
-### Tuza's shared-edge interface criterion (partial theorem)
+### Tuza’s conjecture and matroid union
 
-[Written proof and audit](../results/tuza-conjecture/PROOF.md); no Lean formalization. Unrestricted Tuza remains open.
+The [written proof](../results/tuza-conjecture/PROOF.md) uses matroid union to deduce equality of two packing expressions from submodularity. This step, the iteration that forgets ports and the general conjecture remain outside Lean.

@@ -2959,3 +2959,4 @@ import Conjectures.ReedSubstitution
 import Conjectures.HadamardCuts
 import Conjectures.TuzaSpine
 import Conjectures.CubicCoverWeight
+import Conjectures.TuzaInterfaces

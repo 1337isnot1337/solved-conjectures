@@ -1545,7 +1545,9 @@ For [prescribed-pair extension](../results/berge-fulkerson/PRESCRIBED-PAIR.md), 
 
 ## Tuza's shared-edge interface criterion
 
-[Written proof and audit](../results/tuza-conjecture/PROOF.md). Check the exact packing objective over disjoint port sets, the Edmonds rank cut and contraction, and the case where all three edges of a triangle interface are active. The [mixed extension](../results/tuza-conjecture/MIXED-INTERFACE-GAINS.md) checks rank compatibility after buying a signature cover. The [anti-Gallai proof](../results/tuza-conjecture/CLAW-FREE-ANTI-GALLAI.md) includes polynomial packing and cover certificates. Self-audited; no independent review or Lean verification.
+Run `scripts/verify_lean.sh` to check [`TuzaInterfaces.lean`](../lean/Conjectures/TuzaInterfaces.lean). It proves the packing identity and conditional transfer results for pieces with shared edges. See the [hypotheses and limits](../results/tuza-conjecture/FORMALIZATION.md).
+
+[Written proof and audit](../results/tuza-conjecture/PROOF.md). The matroid-union argument, the iteration that contracts ports, the [mixed extension](../results/tuza-conjecture/MIXED-INTERFACE-GAINS.md) and the [anti-Gallai proof](../results/tuza-conjecture/CLAW-FREE-ANTI-GALLAI.md) remain outside Lean.
 
 New to the repository? Complete the [setup and local smoke tests](setup.md) first.
 Run the result-specific commands below from the repository root; their additional
