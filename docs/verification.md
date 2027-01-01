@@ -6313,6 +6313,10 @@ The Lean module [`SimmonsWeissHausdorff.lean`](../lean/Conjectures/SimmonsWeissH
 
 The Lean module [`SphericalCapDiscrepancy.lean`](../lean/Conjectures/SphericalCapDiscrepancy.lean) proves the sharp cap discrepancy estimate, its asymptotic form and the stated consequences. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-spherical-cap-discrepancy/FORMALIZATION.md).
 
+## Caprace and Monod on closed groups of inner automorphisms
+
+The Lean module [`InnerAutomorphismsNotClosed.lean`](../lean/Conjectures/InnerAutomorphismsNotClosed.lean) constructs a simple locally compact group whose inner automorphisms do not form a closed subgroup. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/inner-automorphisms-not-closed/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

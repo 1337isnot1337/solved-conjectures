@@ -13042,6 +13042,29 @@ modules=(
   Conjectures.CommonDecompositions.Stars
   Conjectures.CommonDecompositions.Steinitz
   Conjectures.CommonDecompositions
+  Conjectures.InnerAutomorphismsNotClosed.Amalgam
+  Conjectures.InnerAutomorphismsNotClosed.AutPolish
+  Conjectures.InnerAutomorphismsNotClosed.Completion
+  Conjectures.InnerAutomorphismsNotClosed.ConvBasis
+  Conjectures.InnerAutomorphismsNotClosed.Coordinates
+  Conjectures.InnerAutomorphismsNotClosed.ElementX
+  Conjectures.InnerAutomorphismsNotClosed.Elementary
+  Conjectures.InnerAutomorphismsNotClosed.FreeProduct
+  Conjectures.InnerAutomorphismsNotClosed.Gamma
+  Conjectures.InnerAutomorphismsNotClosed.GroupG
+  Conjectures.InnerAutomorphismsNotClosed.Kurosh
+  Conjectures.InnerAutomorphismsNotClosed.LemmaEight
+  Conjectures.InnerAutomorphismsNotClosed.LemmaFive
+  Conjectures.InnerAutomorphismsNotClosed.LemmaFour
+  Conjectures.InnerAutomorphismsNotClosed.LemmaSeven
+  Conjectures.InnerAutomorphismsNotClosed.LemmaSix
+  Conjectures.InnerAutomorphismsNotClosed.LemmaTen
+  Conjectures.InnerAutomorphismsNotClosed.LemmaThree
+  Conjectures.InnerAutomorphismsNotClosed.Matrices
+  Conjectures.InnerAutomorphismsNotClosed.PartialBasis
+  Conjectures.InnerAutomorphismsNotClosed.Simple
+  Conjectures.InnerAutomorphismsNotClosed.TopologyG
+  Conjectures.InnerAutomorphismsNotClosed
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

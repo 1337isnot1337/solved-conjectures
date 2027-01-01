@@ -21589,7 +21589,14 @@ run_cmd do
     `CommonDecompositions.can_large,
     `CommonDecompositions.can_all,
     `CommonDecompositions.isCommonDecomposition_U,
-    `CommonDecompositions.U_of_three_le_nonisomorphic]
+    `CommonDecompositions.U_of_three_le_nonisomorphic,
+    `InnerAutomorphismsNotClosed.theorem_one,
+    `InnerAutomorphismsNotClosed.exists_inner_not_closed,
+    `InnerAutomorphismsNotClosed.problem_5_4,
+    `InnerAutomorphismsNotClosed.remark_one,
+    `InnerAutomorphismsNotClosed.remark_two,
+    `InnerAutomorphismsNotClosed.hasBasis_nhds_one_braconnier,
+    `InnerAutomorphismsNotClosed.polishSpace_aut]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
