@@ -21376,7 +21376,13 @@ run_cmd do
     `HighDegreeCores.relay,
     `HighDegreeCores.relay_three_leaves,
     `HighDegreeCores.surplus,
-    `HighDegreeCores.many_tight_neighbours]
+    `HighDegreeCores.many_tight_neighbours,
+    `AutotopismStrata.sign_of_even_cycles,
+    `AutotopismStrata.exists_alternating,
+    `AutotopismStrata.latin_iff,
+    `AutotopismStrata.pow_components_dvd,
+    `AutotopismStrata.labelSum_eq_zero,
+    `AutotopismStrata.card_lifts_two]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

@@ -1,6 +1,6 @@
 # Alon–Tarsi conjecture: signed autotopism strata and cyclic quotient counts
 
-**Restricted calculations only.** These identify signs and exact lift counts for selected symmetry strata. They do not prove that the unsigned remainder cannot cancel these strata, and do not prove the unrestricted even-order conjecture. Direct written audit; no independent review or priority claim.
+**Restricted calculations only.** The original written self-audit covers signs and lift counts on selected symmetry strata. A later [partial Lean formalization](FORMALIZATION.md) checks results from Sections 1 to 3. The calculation leaves open whether the remaining squares cancel this contribution. The unrestricted even-order conjecture remains open. No independent review or priority claim.
 
 ## 1. Sign on a fixed autotopism stratum
 

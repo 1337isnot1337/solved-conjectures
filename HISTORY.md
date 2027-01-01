@@ -1,5 +1,9 @@
 # History
 
+## 31 December 2026 — Lean proof on autotopism strata of Latin squares (partial)
+
+A new Lean module proves [the sign criterion and the quotient lift counts](results/alon-tarsi-autotopism-signed-strata/FORMALIZATION.md).
+
 ## 31 December 2026 — Lean proof on tree embeddings around high-degree cores (partial)
 
 A new Lean module proves [leaf absorption, a non-edge relay and a deletion inequality](results/loebl-komlos-sos-high-degree-cores/FORMALIZATION.md).

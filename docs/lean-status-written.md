@@ -153,7 +153,6 @@ These results have no checked Lean proof of the stated claim or of a step in its
 | Erdős Matching Conjecture for matroid bases and covers | Not formalized | [Matroid basis families and covers by threshold conditions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-matching-matroid-bases/README.md). |
 | Linial’s path-partition conjecture: joins and substitutions | Not formalized | [Complete bidirected joins, module replacement and transfer through special quotients](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/linial-path-partition-join-closure/README.md). |
 | 1/3–2/3 conjecture | Not formalized | [Total variation for the law of a whole segment of a linear extension](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-third-two-thirds/README.md). |
-| Alon–Tarsi conjecture: fixed autotopism strata | Not formalized | [The signed contribution of strata with even row and column cycles](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-tarsi-autotopism-signed-strata/README.md). |
 | Bollobás–Eldridge–Catlin conjecture | Not formalized | [Packing against matched clusters arranged in cycle factors](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bec-matched-triangle-factors/README.md). |
 | Behzad–Vizing Total Colouring Conjecture | Not formalized | [Gluing criteria and matching certificates for total colorings](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/behzad-vizing-total-coloring/README.md). |
 | Berge’s strong path-partition conjecture: directed cographs | Not formalized | [Optimal path partitions with a prescribed parameter in directed cographs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/berge-strong-directed-cographs/README.md). |
@@ -285,9 +284,9 @@ The [approximate character theorem](../results/ryser-latin-square/) is a written
 
 [Matroid bases and covers](../results/erdos-matching-matroid-bases/). The written proofs cover matroid bases, thresholds of bounded total cost, Schubert matroid nonbases and unions of two tests. A [second Codex worker](https://github.com/1337isnot1337/solved-conjectures/pull/2470#issuecomment-7718646157) reviewed the arguments. These local proofs have no external refereeing or Lean verification. Rasmus Hjulskov’s [Lean theorem](https://github.com/rasmushjulskov/erdos-matching-conjecture/blob/ea93ec7369cd69b7a527b2a4f7c30b320c037902/proof/Statements.lean#L11-L18) gives the extremal value for ordinary uniform families in the full parameter range.
 
-### Alon–Tarsi conjecture: fixed autotopism strata
+### Alon–Tarsi conjecture: subclass counts and cuts
 
-[Proof and audit](../results/alon-tarsi-autotopism-signed-strata/PROOF.md). Structural parity and exact quotient counts for labeled symmetry strata only. No independent review or formalization.
+[Section 4](../results/alon-tarsi-autotopism-signed-strata/PROOF.md) counts a particular subclass for even quotient sizes. The parametrization of equivariant squares and the [two-edge-cut rules](../results/alon-tarsi-autotopism-signed-strata/TWO-EDGE-CUTS.md) also remain outside Lean. No independent review.
 
 ### Kelly–Ulam reconstruction conjecture: non-main spectral width
 
