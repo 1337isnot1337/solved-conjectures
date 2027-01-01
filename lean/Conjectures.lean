@@ -2977,3 +2977,4 @@ import Conjectures.PathPerfectTenColors
 import Conjectures.PathPerfectForest
 import Conjectures.PathPerfectTen
 import Conjectures.GatedEntropyInfluence
+import Conjectures.HajosSplicing

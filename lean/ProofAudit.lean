@@ -21498,7 +21498,14 @@ run_cmd do
     `GatedEntropy.influence_ge,
     `GatedEntropy.Monomials.entropy_le,
     `GatedEntropy.gate_monomial,
-    `GatedEntropy.Monomials.built]
+    `GatedEntropy.Monomials.built,
+    `HajosSplicing.isCycle_substitute,
+    `HajosSplicing.isPath_bridge,
+    `HajosSplicing.isPath_toLeft,
+    `HajosSplicing.weight_glued,
+    `HajosSplicing.weight_apex,
+    `HajosSplicing.splice,
+    `HajosSplicing.weights_of_one_omission]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

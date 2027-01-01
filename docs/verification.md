@@ -1539,7 +1539,9 @@ The Lean module [`KernelBarrier.lean`](../lean/Conjectures/KernelBarrier.lean) p
 
 ## Hajós cycle decomposition: routed even cuts
 
-[Written proof and audit](../results/hajos-cycle-decomposition/PROOF.md). Check the weighted floor bound, spare pair repair, the hub cut capacity, and disjointness of all insertions in one cycle. No independent review or Lean formalization.
+[Written proof and audit](../results/hajos-cycle-decomposition/PROOF.md). Check the weighted floor bound, spare pair repair, the hub cut capacity, and disjointness of all insertions in one cycle. The written proof has no independent review.
+
+[Lean verifies](../results/hajos-cycle-decomposition/FORMALIZATION.md) the splice criterion given the two bounded cycle decompositions, routes for unmarked pairs, disjointness and the weight inequality. The weight inequality follows for one marked pair when the number of cut edges exceeds the number of distinct endpoints on the first shore by at most one. The induction and flow certificates remain outside Lean.
 
 ## Tutte 3-flow terminal pairing and residual cuts
 

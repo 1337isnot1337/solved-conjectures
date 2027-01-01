@@ -154,7 +154,6 @@ These results have no checked Lean proof of the stated claim or of a step in its
 | Frankl’s conjecture: conditional occupancy along induced paths | Not formalized | [Occupancy of adjacent vertices on induced paths under conditioning](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/frankl-conditional-path-occupancy/README.md). |
 | Turán numbers of generalized stars | Not formalized | [Constant-factor estimates for degree lists and stabilization under padding](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/generalized-stars/README.md). |
 | Gilbreath’s conjecture: interior prime windows | Not formalized | [Sieve estimates for windows of consecutive primes](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gilbreath-prime-window-sieve/README.md). |
-| Hajós’ cycle decomposition conjecture | Not formalized | [Reductions across even cuts with few repeated endpoints](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hajos-cycle-decomposition/README.md). |
 | Illumination of products and bodies with nearly cubical projections | Not formalized | [Product bodies and the criterion using a nearly cubical projection](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/illumination-smooth-planar-products/README.md). |
 | Linear arboricity conjecture: anchored independent blow-ups | Not formalized | [Independent blow-ups with specified cycle anchors](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/linear-arboricity-anchored-blowups/README.md). |
 | Mubayi’s non-jump interval question | Not formalized | [Initial intervals of non-jumps for uniformities five through nine, extending the known range from ten onward](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mubayi-initial-interval/README.md). |
@@ -323,7 +322,7 @@ The [factor characterization and quantitative bounds](../results/list-edge-color
 
 ### Hajós cycle decomposition (partial theorem)
 
-[Written proof and audit](../results/hajos-cycle-decomposition/PROOF.md); no Lean formalization. The full conjecture remains open.
+The [written proof](../results/hajos-cycle-decomposition/PROOF.md) also covers the induction and flow certificates for several cut classes. These steps and the full conjecture remain outside the [Lean splice criterion](../results/hajos-cycle-decomposition/FORMALIZATION.md).
 
 ### Tuza’s conjecture and matroid union
 

@@ -1,5 +1,9 @@
 # History
 
+## 1 January 2027 — Hajós cycle decompositions (partial)
+
+[Lean verifies](results/hajos-cycle-decomposition/FORMALIZATION.md) the splice criterion given the two bounded cycle decompositions, routes for unmarked pairs, disjointness and the weight inequality. It also proves the weight inequality in the one-omission case with at most one excess endpoint on the first shore. The existence of routes and the general conjecture remain outside this proof.
+
 ## 1 January 2027 — Fourier entropy and influence (partial)
 
 Lean verifies the [gated extension bounds](results/fei-gated-phase-extensions/FORMALIZATION.md) and their iteration from a constant sign. For an XOR of monomials with bounded reuse and more fresh than reused variables per step, the entropy bound depends only on the reuse limit.
