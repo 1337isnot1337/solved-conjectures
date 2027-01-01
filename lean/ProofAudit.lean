@@ -21361,7 +21361,16 @@ run_cmd do
     `NestedLabelPacking.Profile.packs_reflect_iff,
     `NestedLabelPacking.Profile.paths_iff,
     `NestedLabelPacking.Profile.obstruction,
-    `NestedLabelPacking.Packs.covers]
+    `NestedLabelPacking.Packs.covers,
+    `FiveCoverBoundary.universal,
+    `FiveCoverBoundary.extends_four,
+    `FiveCoverBoundary.extends_six,
+    `FiveCoverBoundary.extends_glue,
+    `FiveCoverBoundary.isPair_iff,
+    `FiveCoverSigned.sum_ports,
+    `FiveCoverSigned.signed_glue,
+    `FiveCoverSigned.signed_eight,
+    `FiveCoverSigned.signed_sixteen]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

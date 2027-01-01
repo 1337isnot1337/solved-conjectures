@@ -1,5 +1,9 @@
 # History
 
+## 31 December 2026 — Lean proof on boundary replacements for five-cycle double covers (partial)
+
+For `d ≥ 3`, [Lean checks the ordinary boundary criterion and a signed four-port construction](results/five-cycle-double-cover-universal-boundary/FORMALIZATION.md). The ordinary network has `19d − 36` vertices. The signed network uses sixteen vertices and five colours.
+
 ## 31 December 2026 — Lean proof on tree packing with nested labels (partial)
 
 [Lean checks when supplied nested labellings pack by reflections and translations](results/gyarfas-lehel-nested-label-packing/FORMALIZATION.md).

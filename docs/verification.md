@@ -1213,7 +1213,9 @@ The [author audit](../results/relay-initial-slope/AUDIT.md) checks the support c
 
 ## Five-cycle double cover conjectures: exact cubic boundary replacements
 
-[Ordinary boundary proof](../results/five-cycle-double-cover-universal-boundary/PROOF.md) and [orientable boundary proof](../results/five-cycle-double-cover-universal-boundary/ORIENTABLE-BOUNDARY.md). Exact cubic replacements preserve every prescribed exterior cover. The signed topology works for every palette of at least five members. Both unrestricted conjectures remain open. Direct written audit only; no independent review or formal verification.
+[Ordinary boundary proof](../results/five-cycle-double-cover-universal-boundary/PROOF.md) and [orientable boundary proof](../results/five-cycle-double-cover-universal-boundary/ORIENTABLE-BOUNDARY.md). Exact cubic replacements preserve every prescribed exterior cover. The signed topology works for every palette of at least five members. Both unrestricted conjectures remain open. The original written audits include local finite checks. No independent review.
+
+[`FiveCoverBoundary.lean`](../lean/Conjectures/FiveCoverBoundary.lean) checks the ordinary network for at least three ports. [`FiveCoverSigned.lean`](../lean/Conjectures/FiveCoverSigned.lean) checks four signed ports and five colours. Both networks have a zero-sum criterion. The planar embeddings, general signed case and global substitution remain outside Lean. See the [formalization scope](../results/five-cycle-double-cover-universal-boundary/FORMALIZATION.md).
 
 ## Stanley’s pure O-sequence conjecture
 

@@ -161,7 +161,6 @@ These results have no checked Lean proof of the stated claim or of a step in its
 | Erdős–Hajnal local triangles and global cliques | Not formalized | [Lower exponent 8/19 for a clique forced by the local triangle condition](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-813-local-triangle/README.md). |
 | Shapiro’s separated generators | Not formalized | [Separated products and the conditional number-field bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-951-shapiro/README.md). |
 | Erdős–Gyárfás conjecture: mixed triangle blow-ups and fractional cycle double covers | Not formalized | [Fractional cycle double cover bound for cubic skeletons whose mixed triangle blow-up has no cycle of length 4, 8 or 16](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-gyarfas-mixed-cycle-double-covers/README.md). |
-| Five-cycle double cover conjectures: universal cubic replacements | Not formalized | [Boundary replacements for cubic graphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/five-cycle-double-cover-universal-boundary/README.md). |
 | Frankl’s conjecture: conditional occupancy along induced paths | Not formalized | [Occupancy of adjacent vertices on induced paths under conditioning](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/frankl-conditional-path-occupancy/README.md). |
 | Turán numbers of generalized stars | Not formalized | [Constant-factor estimates for degree lists and stabilization under padding](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/generalized-stars/README.md). |
 | Gilbreath’s conjecture: interior prime windows | Not formalized | [Sieve estimates for windows of consecutive primes](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gilbreath-prime-window-sieve/README.md). |
@@ -238,10 +237,6 @@ The [reduction and finite test bounds](../results/shannon-capacity/) have writte
 ### Relay channels, initial slope and exponential converse
 
 The [slope classification](../results/relay-initial-slope/) and [finite-length converse](../results/relay-initial-slope/TWO-AUXILIARIES.md) have no Lean formalization. The [scope audit](../results/relay-initial-slope/AUDIT.md) distinguishes the slope criterion from the general relay capacity problem.
-
-### Five-cycle double cover conjectures: exact cubic boundary replacements
-
-[Ordinary boundary proof](../results/five-cycle-double-cover-universal-boundary/PROOF.md) and [orientable boundary proof](../results/five-cycle-double-cover-universal-boundary/ORIENTABLE-BOUNDARY.md). Exact cubic replacements preserve every prescribed exterior cover. The signed topology works for every palette of at least five members. Both unrestricted conjectures remain open. Direct written audit only; no independent review or formal verification.
 
 ### Rota’s basis conjecture: common-reference exchange distance
 

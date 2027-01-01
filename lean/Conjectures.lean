@@ -2947,3 +2947,5 @@ import Conjectures.WoodallSinkInterfaces
 import Conjectures.GallaiBlowups
 import Conjectures.RecoloringFibers
 import Conjectures.NestedLabelPacking
+import Conjectures.FiveCoverBoundary
+import Conjectures.FiveCoverSigned
