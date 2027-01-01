@@ -5186,8 +5186,10 @@ requires that every module was replayed exactly once. Each group uploads only it
 build directory. The final job requires all eight groups from the same run and
 stops if any file would overwrite another. It builds the aggregate roots, runs
 the complete audit and checks that the groups contain every accepted module.
-Each stage must pass before the full check can succeed. The aggregate build and audit use a
-12 GiB limit without changing the checked-in Lake configuration.
+Each stage must pass before the full check can succeed. The temporary Lake
+configuration gives the Conjectures build a 12 GiB limit. Both the build of
+`ProofAudit` and its separate run with warnings treated as errors have a
+14 GiB limit. The checked-in Lake configuration stays unchanged.
 
 `scripts/replay_lean.py` checks that the replay list exactly matches the project
 source-import closure. It stages those compiled objects, including their server
