@@ -2943,3 +2943,4 @@ import Conjectures.LyonGammaMedian
 import Conjectures.CellularCoarseStructures
 import Conjectures.MaximalTriangleFreeColourings
 import Conjectures.UlamDecompositions
+import Conjectures.WoodallSinkInterfaces

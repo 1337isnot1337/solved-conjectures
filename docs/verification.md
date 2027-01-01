@@ -6610,3 +6610,7 @@ python3 -B docs/research-results/skew-schur-width-interlacing/verify_width_inter
 ## Common graph decompositions
 
 The Lean module [`UlamDecompositions.lean`](../lean/Conjectures/UlamDecompositions.lean) proves the lower bounds and, for n ≥ 20, the upper bound for the whole family through n − 3 + j edges. Among graphs with n vertices and n − 1 edges, j is the largest number of components with an odd number of edges. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/chung-erdos-graham-ulam-decompositions/FORMALIZATION.md).
+
+## Balanced single-sink interfaces
+
+The Lean module [`WoodallSinkInterfaces.lean`](../lean/Conjectures/WoodallSinkInterfaces.lean) proves that each directed cut of a capped piece lifts with the same arcs and that disjoint local packings glue in a weakly connected digraph. `scripts/verify_lean.sh` checks this module. Planarity and the example family remain outside Lean. See the [formalization scope](../results/woodall-balanced-sink-interfaces/FORMALIZATION.md).

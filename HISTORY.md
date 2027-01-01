@@ -1,5 +1,9 @@
 # History
 
+## 31 December 2026 — Lean proof on balanced single-sink interfaces (partial)
+
+A new Lean module proves [the capping and gluing theorem for disjoint dijoins](results/woodall-balanced-sink-interfaces/FORMALIZATION.md).
+
 ## 31 December 2026 — Lean proof on common graph decompositions (partial)
 
 New Lean modules prove [the lower bounds and the upper bound up to n − 3 + j edges](results/chung-erdos-graham-ulam-decompositions/FORMALIZATION.md) for the maxima of Chung, Erdős and Graham.

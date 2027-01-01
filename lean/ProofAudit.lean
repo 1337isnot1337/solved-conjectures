@@ -21341,7 +21341,9 @@ run_cmd do
     `UlamDecompositions.familyValue_mem_kGraphMinima,
     `UlamDecompositions.familyValue_mem_fullFamilyMinima,
     `UlamDecompositions.minimum_le_familyValue,
-    `UlamDecompositions.exists_pair_minimum]
+    `UlamDecompositions.exists_pair_minimum,
+    `WoodallSinkInterfaces.Interface.piece_cut_card,
+    `WoodallSinkInterfaces.Interface.exists_disjoint_dijoins]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
