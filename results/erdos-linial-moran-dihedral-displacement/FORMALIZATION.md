@@ -1,6 +1,6 @@
 # Lean formalization
 
-[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3958) with Claude.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3958) with Claude Sonnet 5.6.
 
 [`DihedralDisplacement.lean`](../../lean/Conjectures/DihedralDisplacement.lean) checks the matching construction of Section 8 of the [written proof](PROOF.md). It is partial. The upper bound on the last exceptional length and the exceptional count are not formalized.
 

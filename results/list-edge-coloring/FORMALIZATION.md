@@ -1,6 +1,6 @@
 # Lean formalization
 
-[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3945) with Claude.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3945) with Claude Sonnet 5.6.
 
 **Status: partial.** [`KernelBarrier.lean`](../../lean/Conjectures/KernelBarrier.lean) checks the obstruction in the [written proof](PROOF.md). A kernel-perfect orientation within the half-degree budget can exist only when the original graph is bipartite. A graph without this certificate may still be list edge-colourable.
 

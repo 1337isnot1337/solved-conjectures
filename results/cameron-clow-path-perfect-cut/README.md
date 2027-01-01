@@ -1,6 +1,6 @@
 # Cameron–Clow path-perfectness with a forbidden path and three isolates
 
-**Lean status:** none
+**Lean status:** partial. For vertex-critical graphs in this class with independence number at least five, Lean proves the cut criterion and gives a spanning path when the chromatic number is at most ten. See the [formalization notes](FORMALIZATION.md).
 
 [Ben Cameron and Alexander Clow, §1.2, p. 3](https://arxiv.org/pdf/2506.19100v1#page=3)
 ask which single forbidden induced graphs force path-perfectness.
@@ -50,4 +50,4 @@ described here.
 [Open issue #1794](https://github.com/1337isnot1337/solved-conjectures/issues/1794)
 
 Written proof with supplementary checks. No independent review of
-these new theorems or Lean verification is claimed.
+these new theorems is claimed.

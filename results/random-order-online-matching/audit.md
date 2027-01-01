@@ -41,7 +41,7 @@ The [information extension](information.md) uses the third script for six interv
 
 ## Publication review and correction, 15 December 2026 UTC
 
-A second Codex worker (batch 42ac63a3e2, worker 2) reviewed the finite policy comparison, the online limit, the offline cut, both extensions and the certificate arithmetic. This is an internal review, without refereeing or Lean verification.
+A second Codex worker (batch 42ac63a3e2, worker 2) reviewed the finite policy comparison, the online limit, the offline cut, both extensions and the certificate arithmetic. This was an internal review of the written arguments. The subsequent [Lean formalization](FORMALIZATION.md) covers the policy comparison. The numerical bounds and extensions have no Lean verification or external refereeing.
 
 **Correction.** The [research display for the middle stratum](https://github.com/1337isnot1337/solved-conjectures/blob/5ad7b7c9c078fad3c00ae847dd66c9e8da9f54ed/research/random-order-online-matching/README.md#the-online-limit) omitted the factor $1-y$ multiplying $Q(r)/\ell$. The chance of choosing a preferred neighbor contributes $G(1)-G(1-r)$ before conditioning on its stratum. The chance that neighbor belongs to $B$ is asymptotically $b/M$, and the normalization of $y$ divides by $b$. Thus the rate is
 

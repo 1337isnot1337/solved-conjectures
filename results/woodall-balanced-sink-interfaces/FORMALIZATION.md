@@ -1,8 +1,8 @@
 # Lean formalization of the balanced single-sink interface theorem
 
-[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3937) with Claude.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3937) with Claude Sonnet 5.6.
 
-**Status: partial.** Lean proves the cut and gluing results in Sections 1 to 3 of the [written proof](PROOF.md). Every directed cut of a capped piece lifts to a cut of the original digraph with the same arcs. If each piece has a packing of k disjoint dijoins, the whole weakly connected digraph has one too. These proofs use only `propext`, `Classical.choice` and `Quot.sound`.
+**Status: partial.** Lean proves the cut and gluing results in Sections 1 to 3 of the [written proof](PROOF.md). Every directed cut of a capped piece lifts to a cut of the original digraph with the same arcs. If the original digraph is weakly connected and each capped piece has a packing of k disjoint dijoins, these packings combine to give k disjoint dijoins in the original digraph. These proofs use only `propext`, `Classical.choice` and `Quot.sound`.
 
 [Lean source](../../lean/Conjectures/WoodallSinkInterfaces.lean).
 

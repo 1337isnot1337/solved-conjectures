@@ -2,7 +2,7 @@
 
 **Status:** Partial result on an open problem.
 
-**Lean status:** none. Direct written audit only; no independent review or priority claim.
+**Lean status:** partial. [Lean checks the repeated-layer strip theorem](FORMALIZATION.md). The [separate path proofs](https://github.com/1337isnot1337/solved-conjectures/blob/19cd50c37ece52c412f1e9433ed1701d2fc1e1e1/research/frankl-conditional-path-occupancy/PathFibres.lean#L189-L208) on the research branch cover the half and 16/37 bounds. The balanced refinement and explicit margins are outside the strip module. No independent review or priority claim.
 
 For induced paths with internal degree two, a specified adjacent pair is rare in every exterior trace. A longer path gives a strict bound of 16/37, and weighted occupancy has a uniform interior limit. A separate bridge theorem treats every bipartite Cartesian cross-section and supplies a fixed rare edge for all feasible boundary conditions. Existing low-degree results already give unconditioned existence. No unrestricted resolution.
 
