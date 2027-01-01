@@ -1,6 +1,6 @@
 # Cameron–Clow path-perfectness with a forbidden path and three isolates
 
-**Lean status:** partial. Lean proves the cut criterion for independence number at least five, not the smaller cases or the ten-color bound. See the [formalization notes](FORMALIZATION.md).
+**Lean status:** partial. Lean proves the cut criterion and the ten-color range for independence number at least five, not the smaller cases. See the [formalization notes](FORMALIZATION.md).
 
 [Ben Cameron and Alexander Clow, §1.2, p. 3](https://arxiv.org/pdf/2506.19100v1#page=3)
 ask which single forbidden induced graphs force path-perfectness.

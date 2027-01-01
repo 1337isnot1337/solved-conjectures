@@ -453,7 +453,7 @@ lemma Forest.dest_eq (B : Bad G J K d) (T : Forest G J K d F own rank) {C y z : 
 /-! ## Merging -/
 
 /-- Moving `z` into the class of its nonneighbor `y`, both being alone. -/
-lemma merge_proper {σ : V → Fin K} (h : Proper G J σ) {y z : V} (yS : y ∈ conn G J)
+lemma merge_proper {σ : V → Fin K} (h : Proper G J σ) {y z : V} (_ : y ∈ conn G J)
     (ay : Alone G J σ y) (nadj : ¬G.Adj y z) :
     Proper G J (Function.update σ z (σ y)) := by
   intro a ha b hb ab

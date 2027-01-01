@@ -21248,7 +21248,10 @@ run_cmd do
     `LyonGammaMedian.stirling_remainder_pos,
     `LyonGammaMedian.gammaMeasure_med,
     `PathPerfectThreeIsolates.spanning_path_tfae,
-    `PathPerfectThreeIsolates.exists_spanning_path]
+    `PathPerfectThreeIsolates.exists_spanning_path,
+    `PathPerfectThreeIsolates.Forest.strict_hall,
+    `PathPerfectThreeIsolates.Bad.false_of_le_nine,
+    `PathPerfectThreeIsolates.exists_spanning_path_of_le_nine]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

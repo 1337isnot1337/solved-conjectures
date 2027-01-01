@@ -2941,3 +2941,6 @@ import Conjectures.GtzExpansionMatching
 import Conjectures.ErdosNathansonSimultaneousOrders
 import Conjectures.LyonGammaMedian
 import Conjectures.PathPerfectThreeIsolates
+import Conjectures.PathPerfectTenColors
+import Conjectures.PathPerfectForest
+import Conjectures.PathPerfectTen

@@ -96,7 +96,8 @@ lemma Forest.injOn_marked (T : Forest G J K d F own rank) {σ : V → Fin K} (pr
   · exact ne (alone a ha ax b (T.sub hb) e.symm).symm
 
 /-- A root which is not protected uses a color with no marked connector. -/
-lemma Forest.serve (B : Bad G J K d) (T : Forest G J K d F own rank) {σ : V → Fin K} (sp : spare G J σ + 1 = d) {C : V}
+lemma Forest.serve (B : Bad G J K d) (T : Forest G J K d F own rank) {σ : V → Fin K}
+    (sp : spare G J σ + 1 = d) {C : V}
     (nm : ¬Match G J C F ((branch G J C).card + 1 - d)) (fit : Fits G J σ C) :
     ∃ c ∈ used G J σ \ F.image σ, ∃ v ∈ branch G J C, Usable G J σ c v := by
   classical
