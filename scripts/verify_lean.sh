@@ -12982,6 +12982,12 @@ modules=(
   Conjectures.PathPerfectTen
   Conjectures.GatedEntropyInfluence
   Conjectures.HajosSplicing
+  Conjectures.GyiresRankTwo.Analytic
+  Conjectures.GyiresRankTwo.Bernoulli
+  Conjectures.GyiresRankTwo.Gram
+  Conjectures.GyiresRankTwo.Counts
+  Conjectures.GyiresRankTwo.Peak
+  Conjectures.GyiresRankTwo.Main
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

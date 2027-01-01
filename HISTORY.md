@@ -1,5 +1,9 @@
 # History
 
+## 1 January 2027 — Gyires’s inequality (partial)
+
+[Lean verifies](results/gyires-rank-two/FORMALIZATION.md) both strict inequalities for non-flat doubly stochastic matrices of rank at most two and order at least 16, assuming the cut estimate. The Gram and probability bounds are independent of that estimate.
+
 ## 1 January 2027 — Hajós cycle decompositions (partial)
 
 [Lean verifies](results/hajos-cycle-decomposition/FORMALIZATION.md) the splice criterion given the two bounded cycle decompositions, routes for unmarked pairs, disjointness and the weight inequality. It also proves the weight inequality in the one-omission case with at most one excess endpoint on the first shore. The existence of routes and the general conjecture remain outside this proof.

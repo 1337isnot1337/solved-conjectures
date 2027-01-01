@@ -2978,3 +2978,9 @@ import Conjectures.PathPerfectForest
 import Conjectures.PathPerfectTen
 import Conjectures.GatedEntropyInfluence
 import Conjectures.HajosSplicing
+import Conjectures.GyiresRankTwo.Analytic
+import Conjectures.GyiresRankTwo.Bernoulli
+import Conjectures.GyiresRankTwo.Gram
+import Conjectures.GyiresRankTwo.Counts
+import Conjectures.GyiresRankTwo.Peak
+import Conjectures.GyiresRankTwo.Main

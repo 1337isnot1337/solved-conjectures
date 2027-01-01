@@ -2779,6 +2779,8 @@ Run `python3 docs/research-results/erdos-sauer-multiplicity/check_multiplicity.p
 
 Run `python3 results/gyires-rank-two/constants.py` from the repository root. The standard-library checker bounds the Bessel maximum by rational series estimates and checks the probability constants and overlap of the two ranges. See the [proof](../results/gyires-rank-two/) and [scope of the checks](../results/gyires-rank-two/audit.md). The entropy argument and the cited result through order 15 are mathematical inputs.
 
+[Lean verifies](../results/gyires-rank-two/FORMALIZATION.md) both strict inequalities for non-flat doubly stochastic matrices of rank at most two and order at least 16, assuming the cut estimate. The Gram and probability bounds do not use this hypothesis. The proof of the cut estimate, the small orders, equality at the flat matrix, and the moment and spectral results are outside this formalization.
+
 For the [moment theorem](../results/gyires-rank-two/moment/small-entries.md) and [bounded comparison](../results/gyires-rank-two/moment/bounded.md), use Python 3.12 with SymPy 1.14.0.
 
 ```sh

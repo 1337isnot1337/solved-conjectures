@@ -21505,7 +21505,15 @@ run_cmd do
     `HajosSplicing.weight_glued,
     `HajosSplicing.weight_apex,
     `HajosSplicing.splice,
-    `HajosSplicing.weights_of_one_omission]
+    `HajosSplicing.weights_of_one_omission,
+    `GyiresRankTwo.hI_bound,
+    `GyiresRankTwo.agree_le,
+    `GyiresRankTwo.gram_bound,
+    `GyiresRankTwo.central,
+    `GyiresRankTwo.peak,
+    `GyiresRankTwo.param_bound,
+    `GyiresRankTwo.gyires_rank_two,
+    `GyiresRankTwo.gyires_rank_two_transpose]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
