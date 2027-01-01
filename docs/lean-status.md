@@ -683,6 +683,10 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 | Caprace and Monod on closed groups of inner automorphisms | Complete | [Scope](../results/inner-automorphisms-not-closed/FORMALIZATION.md) |
 | Csáki–Erdős–Révész on ranked excursions | Complete | [Scope](../results/csaki-erdos-revesz-excursion-coverage/FORMALIZATION.md) |
 | Chaudhary–Khmiri–Mazhouda conjecture | Complete | [Scope](../results/chaudhary-khmiri-mazhouda/FORMALIZATION.md) |
+| Berndtsson’s conjecture on zeros close to the reals | Complete | [Scope](../results/berndtsson-zeros-near-reals/FORMALIZATION.md) |
+| Benjamini–Schramm on minimal spanning forests and uniqueness | Complete | [Scope](../results/benjamini-schramm-minimal-spanning-forests/FORMALIZATION.md) |
+| Squares of totally real quintics of even discriminant | Complete | [Scope](../results/quintic-squares/FORMALIZATION.md) |
+| Fuglede’s conjecture in cyclic groups above density one thirtieth | Complete | [Scope](../results/fuglede-cyclic-density/FORMALIZATION.md) |
 
 The full verification receipts are collected in [Lean verification checkpoints, part 1](lean-checkpoints-1.md), [Lean verification checkpoints, part 2](lean-checkpoints-2.md).
 

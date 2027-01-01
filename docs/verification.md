@@ -6353,6 +6353,22 @@ The Lean module [`ExcursionCoverage.lean`](../lean/Conjectures/ExcursionCoverage
 
 The Lean module [`ChaudharyKhmiriMazhouda.lean`](../lean/Conjectures/ChaudharyKhmiriMazhouda.lean) proves that the real parts of the Li coefficients of an explicit Hecke character decrease from the first to the second. The kernel checks the interval computation, and no published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/chaudhary-khmiri-mazhouda/FORMALIZATION.md).
 
+## Berndtsson’s conjecture on zeros close to the reals
+
+The Lean module [`BerndtssonZeros.lean`](../lean/Conjectures/BerndtssonZeros.lean) proves that the convergence condition fails in every dimension at least two, that the squares of the shell densities are summable, and that the exponent two is best possible. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/berndtsson-zeros-near-reals/FORMALIZATION.md).
+
+## Benjamini–Schramm on minimal spanning forests and uniqueness
+
+The Lean module [`MinimalSpanningForests.lean`](../lean/Conjectures/MinimalSpanningForests.lean) proves the counterexample to the Benjamini–Schramm conjecture for every finite group of order at least 200. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/benjamini-schramm-minimal-spanning-forests/FORMALIZATION.md).
+
+## Squares of totally real quintics of even discriminant
+
+The Lean module [`QuinticSquares.lean`](../lean/Conjectures/QuinticSquares.lean) proves that the square of every monic irreducible totally real quintic of even discriminant is the characteristic polynomial of a symmetric integer matrix. No published theorem is assumed. The odd-discriminant case remains open. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/quintic-squares/FORMALIZATION.md).
+
+## Fuglede’s conjecture in cyclic groups above density one thirtieth
+
+The Lean module [`FugledeCyclicDensity.lean`](../lean/Conjectures/FugledeCyclicDensity.lean) proves that one set of shifts tiles with every partner of a fixed spectrum above density one thirtieth, and at the two families of indices. No published theorem is assumed. The real-line problem remains open. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/fuglede-cyclic-density/FORMALIZATION.md).
+
 ## Erdős–Révész on discoveries in short planar windows
 
 The Lean module [`PlanarShortWindows.lean`](../lean/Conjectures/PlanarShortWindows.lean) proves the count, tail, moment and fluctuation laws for new sites of a planar walk. The cover-time theorem of Dembo, Peres, Rosen and Zeitouni is an explicit hypothesis of the first two main theorems. The fluctuation theorem is unconditional. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-revesz-planar-short-windows/FORMALIZATION.md).
