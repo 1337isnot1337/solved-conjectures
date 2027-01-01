@@ -14,7 +14,7 @@ On 27 December 2026 UTC, separate OpenAI Codex sessions read the proofs. Each re
 
 The Claude reading repeated these points. It also compared the constant with an independent value. A typical closed geodesic has self-intersection close to $`L^2/(2\pi^2q)`$. At that budget the upper bound $`\pi\sqrt{2q\epsilon}`$ equals exactly 1, the growth rate of all closed geodesics, so the coefficient cannot be lowered.
 
-The proofs assume the published theorems cited in them, namely Huber's prime geodesic theorem, Lalley's concentration theorem, the continuity of the intersection form, and weak periodic closing with entropy density. All checks are internal. There is no numerical certificate and no formal verification.
+The proofs assume the published theorems cited in them, namely Huber's prime geodesic theorem, Lalley's concentration theorem, the continuity of the intersection form, and weak periodic closing with entropy density. All checks are internal. There is no numerical certificate. A partial [Lean formalization](FORMALIZATION.md) came later.
 
 ## From research to publication
 

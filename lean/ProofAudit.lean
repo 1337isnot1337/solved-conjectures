@@ -21804,7 +21804,20 @@ run_cmd do
     `PythagoreanAverages.not_totallyBounded_bernoulli,
     `PythagoreanAverages.MultAction.isAperiodic_iff,
     `PythagoreanAverages.MultAction.conditionC_loglog,
-    `PythagoreanAverages.MultAction.conditionC_iff_integer_centers]
+    `PythagoreanAverages.MultAction.conditionC_iff_integer_centers,
+    `GeodesicIntersectionEntropy.rates_le_one,
+    `GeodesicIntersectionEntropy.rate_div_sqrt_monotone,
+    `GeodesicIntersectionEntropy.sharpRate_le_rateInf_countG,
+    `GeodesicIntersectionEntropy.closed_surface_limit_large_budget,
+    `GeodesicIntersectionEntropy.closed_surface_limit_of_upper,
+    `GeodesicIntersectionEntropy.small_budget_limit_of_bounds,
+    `GeodesicIntersectionEntropy.card_wordFamilies_le,
+    `GeodesicIntersectionEntropy.rateSup_le_of_covers,
+    `GeodesicIntersectionEntropy.projection_lemma,
+    `GeodesicIntersectionEntropy.long_excursions_le,
+    `GeodesicIntersectionEntropy.lower_of_covers,
+    `GeodesicIntersectionEntropy.components_le,
+    `GeodesicIntersectionEntropy.sameType_set_eq_iff]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

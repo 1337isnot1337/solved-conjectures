@@ -1,5 +1,9 @@
 # History
 
+## 1 January 2027 — Partial Lean proof on curves with bounded self-intersection
+
+New Lean modules prove [parts of the entropy theorem for curves with few self-intersections](results/geodesic-intersection-entropy/FORMALIZATION.md). On closed surfaces they give the exact rate for large budgets, assuming the theorems of Huber and Lalley. The main theorem is not proved in Lean.
+
 ## 1 January 2027 — Partial Lean proof on Pythagorean averages
 
 New Lean modules prove [the vanishing and recurrence results for Pythagorean averages](results/pythagorean-averages/FORMALIZATION.md). A theorem of Frantzikinakis, Klurman and Moreira and one of Frantzikinakis and Mountakis are hypotheses. The lemma on prime counts is unconditional.

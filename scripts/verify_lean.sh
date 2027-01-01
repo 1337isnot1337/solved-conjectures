@@ -13440,6 +13440,22 @@ modules=(
   Conjectures.PythagoreanAverages.Spectral
   Conjectures.PythagoreanAverages.Vanishing
   Conjectures.PythagoreanAverages
+  Conjectures.GeodesicIntersectionEntropy.Area
+  Conjectures.GeodesicIntersectionEntropy.Axis
+  Conjectures.GeodesicIntersectionEntropy.BitWords
+  Conjectures.GeodesicIntersectionEntropy.Counts
+  Conjectures.GeodesicIntersectionEntropy.Covers
+  Conjectures.GeodesicIntersectionEntropy.Cusps
+  Conjectures.GeodesicIntersectionEntropy.Encoding
+  Conjectures.GeodesicIntersectionEntropy.Excursions
+  Conjectures.GeodesicIntersectionEntropy.LowerClosed
+  Conjectures.GeodesicIntersectionEntropy.Model
+  Conjectures.GeodesicIntersectionEntropy.Names
+  Conjectures.GeodesicIntersectionEntropy.OrbitCount
+  Conjectures.GeodesicIntersectionEntropy.Projection
+  Conjectures.GeodesicIntersectionEntropy.Rates
+  Conjectures.GeodesicIntersectionEntropy.UpperOne
+  Conjectures.GeodesicIntersectionEntropy
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

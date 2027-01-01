@@ -1115,7 +1115,7 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 
 ## Entropy of curves with bounded self-intersection
 
-The [counting lemma](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/geodesic-intersection-entropy/PIECES.md) gives random directions and sheets to short pieces of geodesics and counts binary words by their inversions. [Long windings](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/geodesic-intersection-entropy/WINDING.md) extends it to cusps, and the [lower bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/geodesic-intersection-entropy/LOWER.md) projects typical geodesics from finite covers. The [written checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/geodesic-intersection-entropy/REVIEW.md) cover every file and record the digests that were read. The proof uses no numerical certificate. It has no Lean verification.
+The [counting lemma](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/geodesic-intersection-entropy/PIECES.md) gives random directions and sheets to short pieces of geodesics and counts binary words by their inversions. [Long windings](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/geodesic-intersection-entropy/WINDING.md) extends it to cusps, and the [lower bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/geodesic-intersection-entropy/LOWER.md) projects typical geodesics from finite covers. The [written checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/geodesic-intersection-entropy/REVIEW.md) cover every file and record the digests that were read. The proof uses no numerical certificate. The Lean verification is partial.
 
 ## The growth constant for sparse curve systems
 
@@ -6384,6 +6384,10 @@ The Lean module [`SymmetricPowersFixedDegree.lean`](../lean/Conjectures/Symmetri
 ## Pythagorean recurrence in multiplicative actions
 
 The Lean module [`PythagoreanAverages.lean`](../lean/Conjectures/PythagoreanAverages.lean) proves the vanishing, convergence and recurrence results. Theorem 3.1 of Frantzikinakis, Klurman and Moreira and Theorem 4.1 of Frantzikinakis and Mountakis are explicit hypotheses. The lemma on prime counts is unconditional. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/pythagorean-averages/FORMALIZATION.md).
+
+## Parlier on the entropy of curves with bounded self-intersection
+
+The Lean module [`GeodesicIntersectionEntropy.lean`](../lean/Conjectures/GeodesicIntersectionEntropy.lean) proves that the rates are at most one, and the exact rate on closed surfaces for large budgets, with the theorems of Huber and Lalley as explicit hypotheses. The sharp upper bound for small budgets and the result on invariant measures are not proved in Lean. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/geodesic-intersection-entropy/FORMALIZATION.md).
 
 ## The separable derangement limit
 
