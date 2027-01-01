@@ -21530,7 +21530,21 @@ run_cmd do
     `IlluminationPlanar.several_lower_odd,
     `IlluminationPlanar.illumination_smooth_several,
     `HallObstruction.radiusSq_le_distSq,
-    `HallObstruction.exists_small_permanent]
+    `HallObstruction.exists_small_permanent,
+    `CommonDecompositions.main,
+    `CommonDecompositions.U_two,
+    `CommonDecompositions.U_all,
+    `CommonDecompositions.U_of_three_le,
+    `CommonDecompositions.U_star_pair,
+    `CommonDecompositions.U_star_tri,
+    `CommonDecompositions.sparse_bound,
+    `CommonDecompositions.isGreatest_oddComponents,
+    `CommonDecompositions.can_linear,
+    `CommonDecompositions.can_to_thousand,
+    `CommonDecompositions.can_large,
+    `CommonDecompositions.can_all,
+    `CommonDecompositions.isCommonDecomposition_U,
+    `CommonDecompositions.U_of_three_le_nonisomorphic]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

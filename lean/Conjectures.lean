@@ -2991,3 +2991,4 @@ import Conjectures.NestedHiddenPolicy
 import Conjectures.IlluminationPlanar
 import Conjectures.IlluminationSeveral
 import Conjectures.HallObstruction
+import Conjectures.CommonDecompositions

@@ -1,5 +1,9 @@
 # History
 
+## 1 January 2027 — Lean proof on common graph decompositions completed
+
+New Lean modules prove [both maxima of Chung, Erdős and Graham](results/chung-erdos-graham-ulam-decompositions/FORMALIZATION.md) for all large n and every edge count. They complete the partial formalization of 31 December.
+
 ## 1 January 2027 — The Hall obstruction (partial)
 
 For real matrices with unit row and column sums, [Lean checks the sharp distance to supports without a perfect matching](results/real-van-der-waerden-radius/FORMALIZATION.md) and a strict upper bound on the radius for orders at least three.
