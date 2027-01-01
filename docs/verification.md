@@ -6393,6 +6393,10 @@ The Lean module [`GeodesicIntersectionEntropy.lean`](../lean/Conjectures/Geodesi
 
 The Lean module [`PartialCubeProfiles.lean`](../lean/Conjectures/PartialCubeProfiles.lean) proves the joint limits of the visit statistics, the leading size, location and unique profile of the largest partially covered cubes, and the count of their centres at smaller radii. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-revesz-partial-cube-profiles/FORMALIZATION.md).
 
+## Gyárfás’s nearly bipartite graph conjecture
+
+The Lean module [`GyarfasNearlyBipartite.lean`](../lean/Conjectures/GyarfasNearlyBipartite.lean) proves that five deletions can be necessary, that five suffice for subdivided Möbius grids, and the finite calculations of the written proof. The bound for all nearly bipartite graphs is not proved in Lean. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/gyarfas-nearly-bipartite/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

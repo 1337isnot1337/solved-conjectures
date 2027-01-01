@@ -21832,7 +21832,24 @@ run_cmd do
     `PartialCubeProfiles.Hpb_not_flat,
     `PartialCubeProfiles.origin_stable,
     `PartialCubeProfiles.region_lim,
-    `PartialCubeProfiles.moving_cube_limits]
+    `PartialCubeProfiles.moving_cube_limits,
+    `GyarfasNearlyBipartite.nearlyBipartite_iff,
+    `GyarfasNearlyBipartite.NearlyBipartite.not_disjoint_odd_cycles,
+    `GyarfasNearlyBipartite.NearlyBipartite.not_hasTotallyOddK4,
+    `GyarfasNearlyBipartite.five_is_sharp,
+    `GyarfasNearlyBipartite.horizontalGraphA_not_nearlyBipartite,
+    `GyarfasNearlyBipartite.horizontalGraphB_not_nearlyBipartite,
+    `GyarfasNearlyBipartite.mobiusGrid_subdivision,
+    `GyarfasNearlyBipartite.NearlyBipartite.seven_le_of_not_deletableTo,
+    `GyarfasNearlyBipartite.BalancedOff.cliqueSum,
+    `GyarfasNearlyBipartite.BalancedOff.replace,
+    `GyarfasNearlyBipartite.eleven_dichotomy,
+    `GyarfasNearlyBipartite.eleven_linked,
+    `GyarfasNearlyBipartite.gateTest_hasOddK4,
+    `GyarfasNearlyBipartite.gatePairs_linked,
+    `GyarfasNearlyBipartite.SplitConfiguration.mem_splitSolutions,
+    `GyarfasNearlyBipartite.SplitConfiguration.outcome,
+    `GyarfasNearlyBipartite.splitConfiguration_of_mem]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
