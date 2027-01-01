@@ -1,6 +1,6 @@
 # Lean formalization
 
-[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed this formalization with Claude.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed [this formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3987) with Claude.
 
 **Status: partial.** [`IlluminationPlanar.lean`](../../lean/Conjectures/IlluminationPlanar.lean) checks the [product theorem](PROOF.md) for one planar factor: the lower bounds for arbitrary convex bodies and the exact value for smooth ones.
 
