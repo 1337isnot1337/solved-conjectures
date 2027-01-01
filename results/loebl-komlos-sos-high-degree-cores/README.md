@@ -2,7 +2,7 @@
 
 **Status:** Partial result on an open problem.
 
-**Lean status:** none. Direct written audit; no independent review or priority claim.
+**Lean status:** partial. [Lean checks the leaf absorption, the non-edge relay and the deletion inequality](FORMALIZATION.md). The density theorem is not formalized. No independent review or priority claim.
 
 Under the median-degree hypothesis, high-induced average degree at least k−4 suffices for every k-edge tree. The proofs include a multiple-round leaf-pruning transfer, exact equality at the high-core threshold, and a nonedge relay for some long-arm targets. The unrestricted conjecture remains open.
 

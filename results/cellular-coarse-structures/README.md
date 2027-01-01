@@ -19,9 +19,9 @@ T. Banakh and I. Protasov ask in [*Set-Theoretical Problems in Asymptology*](htt
 
 **What it does not say.** The exact least weight of an indiscrete cellular finitary structure is not determined in ZFC. It lies between $`\mathrm{non}(\mathcal M)`$ and $`\mathfrak c`$.
 
-[Proof](PROOF.md) · [Review](REVIEW.md) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3521)
+[Proof](PROOF.md) · [Review](REVIEW.md) · [Lean formalization](FORMALIZATION.md) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3521)
 
-**Lean status.** Not formalized.
+**Lean status.** Partial. Lean proves the answers to Problems 2.7 and 2.10, and that a large structure gives a rapid ultrafilter. The consistency statements for Problems 2.8 and 2.9 are not formalized. See the [formalization](FORMALIZATION.md).
 
 ## How the proof works
 

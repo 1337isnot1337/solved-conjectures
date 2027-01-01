@@ -25,4 +25,4 @@ The [Python checker](https://github.com/1337isnot1337/solved-conjectures/blob/f6
 
 The earlier checker (SHA-256 `432d4b55265b2f61cef5f0d6918e82d34c2aa7fb66892ea7cbdd79098d40d99b`, Git blob `46ad016e094182e90c20d2acdcd845222ffb5c84`) passed all seven suites on the homelab and in the [hosted run](https://github.com/1337isnot1337/solved-conjectures/actions/runs/52081096863/job/161037798683). The eight output lines have SHA-256 `23c26285a3a06f87dc618814700a1a9a203cd37a71fd266e11f913d0cc769d12`. The publication edits to the checker affect only comments and docstrings. The Python syntax trees agree after removing docstrings.
 
-These reviews were internal. There is no Lean formalization or external referee report.
+These internal reviews predate the [partial Lean formalization](FORMALIZATION.md). There is no external referee report.
