@@ -1,5 +1,9 @@
 # History
 
+## 31 December 2026 — Lean proof on the kernel-method barrier for list edge-colouring (partial)
+
+A new Lean module proves that [a kernel-perfect line orientation at the exact budget forces bipartiteness](results/list-edge-coloring/FORMALIZATION.md).
+
 ## 31 December 2026 — Lean proof on autotopism strata of Latin squares (partial)
 
 A new Lean module proves [the sign criterion and the quotient lift counts](results/alon-tarsi-autotopism-signed-strata/FORMALIZATION.md).

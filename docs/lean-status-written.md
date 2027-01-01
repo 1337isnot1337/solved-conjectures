@@ -169,7 +169,6 @@ These results have no checked Lean proof of the stated claim or of a step in its
 | Illumination of products and bodies with nearly cubical projections | Not formalized | [Product bodies and the criterion using a nearly cubical projection](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/illumination-smooth-planar-products/README.md). |
 | Kelly–Ulam reconstruction conjecture: non-main spectral width | Not formalized | [Reconstruction under a restriction on the non-main spectrum](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kelly-ulam-nonmain-spectral-width/README.md). |
 | Linear arboricity conjecture: anchored independent blow-ups | Not formalized | [Independent blow-ups with specified cycle anchors](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/linear-arboricity-anchored-blowups/README.md). |
-| List Edge-Coloring Conjecture | Not formalized | [When the line graph of a regular graph admits a kernel-perfect orientation at the exact outdegree budget](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/list-edge-coloring/README.md). |
 | Lovász’s Hamiltonian path conjecture: alternating endpoint lifts | Not formalized | [Lifting a spanning path using terminal orbits](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/lovasz-alternating-endpoint-lifts/README.md). |
 | Mubayi’s non-jump interval question | Not formalized | [Initial intervals of non-jumps for uniformities five through nine, extending the known range from ten onward](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mubayi-initial-interval/README.md). |
 | Reed’s ω, Δ, χ conjecture: substitution surplus | Not formalized | [Sufficiently large substitutions on connected quotients with a bounded number of modules, each satisfying Reed’s bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/reed-chromatic-substitution-surplus/README.md). |
@@ -342,9 +341,9 @@ The [upper bound](../results/random-order-online-matching/) and [perfect-matchin
 
 The [finite box bounds](../results/square-lattice-saw/) and [locality comparison](../results/square-lattice-saw/LOCALITY.md) have written proofs with small exact checks. A [second worker](https://github.com/1337isnot1337/solved-conjectures/pull/2480#issuecomment-7718594878) reviewed the proof and corrected the long-piece estimate. No Lean formalization or external review. The exact connective constant remains open.
 
-### List Edge-Coloring (method barrier)
+### List edge-colouring: factors and quantitative bounds
 
-[Written proof and audit](../results/list-edge-coloring/PROOF.md); no Lean formalization. The [absorbing-bands theorem](../results/list-edge-coloring/ABSORBING-BANDS.md) and [prefix-slack theorem](../results/list-edge-coloring/PREFIX-SLACK.md) are written only as well. The full conjecture remains open.
+The [factor characterization and quantitative bounds](../results/list-edge-coloring/PROOF.md), the [absorbing-bands theorem](../results/list-edge-coloring/ABSORBING-BANDS.md) and the [prefix-slack theorem](../results/list-edge-coloring/PREFIX-SLACK.md) remain outside Lean. The general list edge-colouring conjecture remains open.
 
 ### Hajós cycle decomposition (partial theorem)
 

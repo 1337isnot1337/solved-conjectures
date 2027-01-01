@@ -1511,6 +1511,8 @@ Run python3 with the [independent-cut replay](../results/chvatal-toughness/check
 
 [Written proof and audit](../results/list-edge-coloring/PROOF.md). Check the centered local ranks, the directed odd-cycle obstruction, and the source-cut slack bound. [Absorbing bands](../results/list-edge-coloring/ABSORBING-BANDS.md): check the outdegree counts, the two-part kernel construction and the bipartite quotas. [Prefix slack](../results/list-edge-coloring/PREFIX-SLACK.md) uses the no-incoming-arc condition across every topological prefix. Direct self-audit only; no independent review or Lean formalization.
 
+The Lean module [`KernelBarrier.lean`](../lean/Conjectures/KernelBarrier.lean) proves the obstruction and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/list-edge-coloring/FORMALIZATION.md).
+
 ## Hajós cycle decomposition: routed even cuts
 
 [Written proof and audit](../results/hajos-cycle-decomposition/PROOF.md). Check the weighted floor bound, spare pair repair, the hub cut capacity, and disjointness of all insertions in one cycle. No independent review or Lean formalization.

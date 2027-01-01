@@ -21382,7 +21382,9 @@ run_cmd do
     `AutotopismStrata.latin_iff,
     `AutotopismStrata.pow_components_dvd,
     `AutotopismStrata.labelSum_eq_zero,
-    `AutotopismStrata.card_lifts_two]
+    `AutotopismStrata.card_lifts_two,
+    `KernelBarrier.bipartite_of_half_budget,
+    `KernelBarrier.bipartite_of_regular]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
