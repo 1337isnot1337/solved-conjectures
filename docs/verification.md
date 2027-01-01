@@ -6349,6 +6349,10 @@ The Lean module [`InnerAutomorphismsNotClosed.lean`](../lean/Conjectures/InnerAu
 
 The Lean module [`ExcursionCoverage.lean`](../lean/Conjectures/ExcursionCoverage.lean) proves the sharp coverage test for arbitrary deterministic counts, the threshold at 3/2 and the answer to Question 2. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/csaki-erdos-revesz-excursion-coverage/FORMALIZATION.md).
 
+## Chaudhary–Khmiri–Mazhouda conjecture
+
+The Lean module [`ChaudharyKhmiriMazhouda.lean`](../lean/Conjectures/ChaudharyKhmiriMazhouda.lean) proves that the real parts of the Li coefficients of an explicit Hecke character decrease from the first to the second. The kernel checks the interval computation, and no published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/chaudhary-khmiri-mazhouda/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

@@ -1,5 +1,9 @@
 # History
 
+## 1 January 2027 — Lean disproof of the monotonicity of automorphic Li coefficients
+
+New Lean modules prove [the counterexample to the Chaudhary–Khmiri–Mazhouda conjecture](results/chaudhary-khmiri-mazhouda/FORMALIZATION.md), with the interval computation checked by the kernel.
+
 ## 1 January 2027 — Lean proof on rational approximation at a finite limit
 
 New Lean modules give [a negative answer to Problem 9 of Erdős and Reddy and the matching approximation rates](results/erdos-reddy-monotone-rational-approximation/FORMALIZATION.md).
