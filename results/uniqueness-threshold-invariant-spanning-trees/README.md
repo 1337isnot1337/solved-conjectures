@@ -36,6 +36,8 @@ The copies of $`A`$ are not points, and a small part of their vertices lies outs
 
 **Lean status:** full. The [Lean formalization](FORMALIZATION.md) proves the theorem and every lemma that its [written proof](PROOF.md) uses. No published theorem is assumed. The [review record](REVIEW.md) says who read it and what was checked. A [small program](check.py) checks the facts about the two free products, the planar duality on finite trees, and the constants. The proof does not depend on it. It uses only the Python standard library. From this directory, run
 
+If you use the Lean formalization, please credit [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) with Claude Opus 5.6 ([#4019](https://github.com/1337isnot1337/solved-conjectures/pull/4019)).
+
 ```sh
 python3 -I -B check.py
 ```

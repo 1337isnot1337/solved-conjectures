@@ -1,5 +1,7 @@
 # Lean formalization of the Pythagorean averages
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the partial Lean formalization in [#4021](https://github.com/1337isnot1337/solved-conjectures/pull/4021) with Claude Opus 5.6. OpenAI Codex and Cinna Davis wrote the [three arguments](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pythagorean-averages/README.md#proof-and-checks).
+
 The development covers the results stated in [the landing page](README.md), [the finitely generated case](finitely-generated.md), [the extension to infinitely many prime maps](prime-approximation.md) and [the lemma on prime counts](prime-count-bound.md). The main statements are in [the top module](../../lean/Conjectures/PythagoreanAverages.lean). All declarations are in the namespace `PythagoreanAverages`.
 
 **Status: partial.** Two published theorems are explicit hypotheses and are not proved here. Everything else is proved, and the only axioms used are `propext`, `Classical.choice` and `Quot.sound`. The statement for arbitrary finite colorings remains open and is not touched.
