@@ -91,10 +91,9 @@ theorem card_through (a : Finset E) (haT : a ∈ T) (F : Finset E) (N : Finset (
   unfold mult at this
   omega
 
-/-- **Tuza's conjecture for one spine per triple**, for a linear family of triples: given
-the weighted lemma, there are a packing `P` and a cover `C` with `|C| ≤ 2 |P|`, with the
-slack of the written proof. -/
-theorem packing_cover (lemma_ : WeightedLemma) (three : ∀ t ∈ T, #t = 3)
+/-- In the quantitative packing bound, `U` is precisely the set of spines missed
+by the packing `P`, and `p` counts the remaining spines. -/
+theorem packing_cover_spines (lemma_ : WeightedLemma) (three : ∀ t ∈ T, #t = 3)
     (one : ∀ t ∈ T, #(t ∩ spines T) ≤ 1)
     (noTriangle : ∀ a b c, (conflict T).Adj a b → (conflict T).Adj b c →
       (conflict T).Adj a c → ∃ d, d ≠ a ∧ d ≠ b ∧ d ≠ c ∧
@@ -102,6 +101,7 @@ theorem packing_cover (lemma_ : WeightedLemma) (three : ∀ t ∈ T, #t = 3)
     ∃ P ⊆ T, ∃ C : Finset E, (∀ a ∈ P, ∀ b ∈ P, a ≠ b → Disjoint a b) ∧
       (∀ t ∈ T, (t ∩ C).Nonempty) ∧ #C ≤ 2 * #P ∧
       ∃ p U, U ⊆ spines T ∧ #U + p = #(spines T) ∧
+        (∀ e, e ∈ U ↔ e ∈ spines T ∧ ∀ t ∈ P, e ∉ t) ∧
         3 * #C + p + ∑ e ∈ U, (mult T e - 3) ≤ 6 * #P := by
   classical
   set X := conflict T with hX
@@ -350,7 +350,17 @@ theorem packing_cover (lemma_ : WeightedLemma) (three : ∀ t ∈ T, #t = 3)
     rw [sum_add_distrib, sum_const, smul_eq_mul] at weight
     rw [P_card]
     omega
-  refine ⟨J ∪ Q, P_sub, C, Qgood, fun t ht => ?_, by omega, #Q, U, sdiff_subset, U_card, bound⟩
+  have unused : ∀ e, e ∈ U ↔ e ∈ spines T ∧ ∀ t ∈ J ∪ Q, e ∉ t := by
+    intro e
+    constructor
+    · intro he
+      exact ⟨(mem_sdiff.1 he).1, fun t ht et => disjoint_left.1 (avoid t ht) et he⟩
+    · rintro ⟨hs, missed⟩
+      refine mem_sdiff.2 ⟨hs, fun hr => ?_⟩
+      obtain ⟨t, ht, et⟩ := mem_biUnion.1 hr
+      exact missed t (mem_union_right _ ht) (mem_inter.1 et).1
+  refine ⟨J ∪ Q, P_sub, C, Qgood, fun t ht => ?_, by omega, #Q, U, sdiff_subset,
+    U_card, unused, bound⟩
   by_cases h : t ∈ ordinary T
   · obtain ⟨e, he⟩ := C₁_cover ⟨t, h⟩
     rw [mem_inter] at he
@@ -358,6 +368,20 @@ theorem packing_cover (lemma_ : WeightedLemma) (three : ∀ t ∈ T, #t = 3)
   · obtain ⟨e, he⟩ := card_pos.1 (by rw [spine t (mem_sdiff.2 ⟨ht, h⟩)]; omega)
     rw [mem_inter] at he
     exact ⟨e, mem_inter.2 ⟨he.1, mem_union_right _ he.2⟩⟩
+
+/-- The packing and cover inequality without specifying which spines are missed. -/
+theorem packing_cover (lemma_ : WeightedLemma) (three : ∀ t ∈ T, #t = 3)
+    (one : ∀ t ∈ T, #(t ∩ spines T) ≤ 1)
+    (noTriangle : ∀ a b c, (conflict T).Adj a b → (conflict T).Adj b c →
+      (conflict T).Adj a c → ∃ d, d ≠ a ∧ d ≠ b ∧ d ≠ c ∧
+        ((conflict T).Adj a d ∨ (conflict T).Adj b d ∨ (conflict T).Adj c d)) :
+    ∃ P ⊆ T, ∃ C : Finset E, (∀ a ∈ P, ∀ b ∈ P, a ≠ b → Disjoint a b) ∧
+      (∀ t ∈ T, (t ∩ C).Nonempty) ∧ #C ≤ 2 * #P ∧
+      ∃ p U, U ⊆ spines T ∧ #U + p = #(spines T) ∧
+        3 * #C + p + ∑ e ∈ U, (mult T e - 3) ≤ 6 * #P := by
+  obtain ⟨P, sub, C, disj, cover, bound, p, U, hU, count, -, slack⟩ :=
+    packing_cover_spines lemma_ three one noTriangle
+  exact ⟨P, sub, C, disj, cover, bound, p, U, hU, count, slack⟩
 
 /-! ### Triangles of a graph -/
 
@@ -523,19 +547,21 @@ theorem no_triangle_component (a b c : ordinary (triangles G))
     rw [edges_three tu tv uv]
     exact mem_insert_self _ _
 
-/-- **Tuza's conjecture when no triangle has two edges of high multiplicity**, given the
-weighted lemma: there are edge-disjoint triangles `P` and a set `C` of edges meeting every
-triangle with `|C| ≤ 2 |P|`. -/
-theorem tuza_single_spine (lemma_ : WeightedLemma)
+/-- The single-spine packing bound with a penalty for each represented spine
+and for the excess multiplicity of each unrepresented spine. -/
+theorem tuza_single_spine_slack (lemma_ : WeightedLemma)
     (one : ∀ t ∈ triangles G, #(t ∩ spines (triangles G)) ≤ 1) :
     ∃ P ⊆ G.cliqueFinset 3, ∃ C ⊆ G.edgeFinset,
       (∀ a ∈ P, ∀ b ∈ P, a ≠ b → Disjoint (edges a) (edges b)) ∧
-      (∀ t ∈ G.cliqueFinset 3, (edges t ∩ C).Nonempty) ∧ #C ≤ 2 * #P := by
+      (∀ t ∈ G.cliqueFinset 3, (edges t ∩ C).Nonempty) ∧ #C ≤ 2 * #P ∧
+      ∃ p U, U ⊆ spines (triangles G) ∧ #U + p = #(spines (triangles G)) ∧
+        (∀ e, e ∈ U ↔ e ∈ spines (triangles G) ∧ ∀ a ∈ P, e ∉ edges a) ∧
+        3 * #C + p + ∑ e ∈ U, (mult (triangles G) e - 3) ≤ 6 * #P := by
   have three : ∀ t ∈ triangles G, #t = 3 := fun t ht => by
     obtain ⟨A, hA, rfl⟩ := mem_triangles.1 ht
     exact card_edges hA.card_eq
-  obtain ⟨P, PT, C, disj, cover, bound, -⟩ :=
-    packing_cover lemma_ three one no_triangle_component
+  obtain ⟨P, PT, C, disj, cover, bound, p, U, hU, count, unused, slack⟩ :=
+    packing_cover_spines lemma_ three one no_triangle_component
   set P' := (G.cliqueFinset 3).filter fun A => edges A ∈ P with hP'
   have size : ∀ A ∈ P', 1 < #A := fun A hA => by
     rw [(G.mem_cliqueFinset_iff.1 (mem_filter.1 hA).1).card_eq]
@@ -553,7 +579,8 @@ theorem tuza_single_spine (lemma_ : WeightedLemma)
     rw [← image, card_image_of_injOn]
     exact fun a ha b hb e => edges_injective (size a ha) (size b hb) e
   refine ⟨P', filter_subset _ _, C.filter fun e => e ∈ G.edgeFinset,
-    fun e he => (mem_filter.1 he).2, fun a ha b hb ab => ?_, fun t ht => ?_, ?_⟩
+    fun e he => (mem_filter.1 he).2, fun a ha b hb ab => ?_, fun t ht => ?_,
+    ?_, p, U, hU, count, ?_, ?_⟩
   · refine disj _ (mem_filter.1 ha).2 _ (mem_filter.1 hb).2 fun h => ab ?_
     exact edges_injective (size a ha) (size b hb) h
   · have clique := G.mem_cliqueFinset_iff.1 ht
@@ -565,6 +592,27 @@ theorem tuza_single_spine (lemma_ : WeightedLemma)
       ⟨he.2, G.mem_edgeFinset.2 (clique.isClique hx hy xy)⟩⟩⟩
   · rw [card]
     exact (card_filter_le _ _).trans bound
+  · intro e
+    rw [unused]
+    refine and_congr_right fun _ => ⟨fun h a ha => h (edges a) (mem_filter.1 ha).2, ?_⟩
+    intro h t ht
+    rw [← image] at ht
+    obtain ⟨a, ha, rfl⟩ := mem_image.1 ht
+    exact h a ha
+  · rw [card]
+    have shrink : #(C.filter fun e => e ∈ G.edgeFinset) ≤ #C := card_filter_le _ _
+    omega
+
+/-- **Tuza's conjecture when no triangle has two edges of high multiplicity**, given the
+weighted lemma: there are edge-disjoint triangles `P` and a set `C` of edges meeting every
+triangle with `|C| ≤ 2 |P|`. -/
+theorem tuza_single_spine (lemma_ : WeightedLemma)
+    (one : ∀ t ∈ triangles G, #(t ∩ spines (triangles G)) ≤ 1) :
+    ∃ P ⊆ G.cliqueFinset 3, ∃ C ⊆ G.edgeFinset,
+      (∀ a ∈ P, ∀ b ∈ P, a ≠ b → Disjoint (edges a) (edges b)) ∧
+      (∀ t ∈ G.cliqueFinset 3, (edges t ∩ C).Nonempty) ∧ #C ≤ 2 * #P := by
+  obtain ⟨P, sub, C, hC, disj, cover, bound, -⟩ := tuza_single_spine_slack lemma_ one
+  exact ⟨P, sub, C, hC, disj, cover, bound⟩
 
 end Graph
 

@@ -1,6 +1,6 @@
 # Vizing’s domination conjecture: representative-cross projections
 
-14 December 2026. Restricted exact factor-one theorem for broad graph substitutions, not a resolution of [Vizing’s Cartesian domination conjecture](https://doi.org/10.1070/RM1968v023n06ABEH001252). Direct written self-audit only; no independent review, formal certification, or priority claim.
+14 December 2026. Restricted exact factor-one theorem for broad graph substitutions, not a resolution of [Vizing’s Cartesian domination conjecture](https://doi.org/10.1070/RM1968v023n06ABEH001252). The original written self-audit predates the [partial Lean formalization](FORMALIZATION.md) of the representative-cross argument. No independent review or priority claim.
 
 Let G',H' be finite nonempty simple graphs. Let A:V(G')→V(G) and B:V(H')→V(H) be surjections that map every edge to an edge or an equality. Denote their nonempty fibers by A_g and B_h. For each g choose one representative a_g∈A_g, and for each h one b_h∈B_h. Given a dominating set D of G'□H', retain each pair (x,y) in D if x=a_(A(x)) or y=b_(B(y)), and then map retained pairs to G□H, removing duplicates.
 
