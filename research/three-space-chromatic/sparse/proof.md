@@ -129,9 +129,9 @@ This proves part 1 since $`D_k\ge D_q`$. The normalization is important here. A 
 **Cuts.** Take $`S\subset P`$ of size $`1\le s\le N/2`$ and put $`Z=P\setminus S`$. The [selection lemma](SparseSelection.lean) gives
 
 ```math
- W_t(P)-W_t(S)-W_t(Z)\ \ge\
+ W_t(P)-W_t(S)-W_t(Z)\ \ge
  \begin{cases}
- s/4 & s\lt r^2,\\
+ s/4 & s\lt r^2,\\[2pt]
  ar^2+\lambda s & s\ge r^2 .
  \end{cases}                                                   \tag{4}
 ```

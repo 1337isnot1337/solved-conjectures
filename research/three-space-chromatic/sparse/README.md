@@ -13,32 +13,32 @@ Fix $`n\ge2`$ and write $`K=\chi(\mathbb R^n)`$ for the chromatic number at dist
 
 **Theorem.** For every $`\varepsilon\gt0`$ there are constants $`c,C,L\gt0`$ and an integer $`t_0`$ depending only on $`n,\varepsilon`$. For all integers $`t\ge t_0`$ and $`g\ge5`$ there is a nonempty finite $`P\subset[-L,L]^n`$. Write $`N=\lvert P\rvert`$, $`M=t^2(t+g)`$ and join **all** pairs of points of $`P`$ at distance one to form $`G`$.
 
-1. For every $`1\le k\le q`$ and every partial $`k`$-colouring, let $`h`$ count uncoloured vertices and $`b`$ count unordered monochromatic edges between coloured vertices. Then
+**1. Colouring cost.** For every $`1\le k\le q`$ and every partial $`k`$-colouring, let $`h`$ count uncoloured vertices and $`b`$ count unordered monochromatic edges between coloured vertices. Then
 
-   ```math
-   h+\frac{b}{t}\ \ge\ \max\{D_k-\varepsilon,D_q/2\}\,N .
-   ```
+```math
+h+\frac{b}{t}\ \ge\ \max\{D_k-\varepsilon,D_q/2\}\,N .
+```
 
-   For each $`k`$ some proper partial colouring has $`h\le D_k N`$. Thus the normalized minimum of this combined cost approximates $`D_k`$ within $`\varepsilon`$ simultaneously for all palettes.
+For each $`k`$ some proper partial colouring has $`h\le D_k N`$. Thus the normalized minimum of this combined cost approximates $`D_k`$ within $`\varepsilon`$ simultaneously for all palettes.
 
-2. The graph has girth at least $`g`$ and
+**2. Degrees and cuts.** The graph has girth at least $`g`$ and
 
-   ```math
-   \frac{t}{4q}\le\delta(G)\le\Delta(G)\le Ct .
-   ```
+```math
+\frac{t}{4q}\le\delta(G)\le\Delta(G)\le Ct .
+```
 
-   Its vertex connectivity equals its minimum degree. Every minimum vertex cut isolates a vertex of minimum degree. Every minimum edge cut consists of the edges at such a vertex.
+Its vertex connectivity equals its minimum degree. Every minimum vertex cut isolates a vertex of minimum degree. Every minimum edge cut consists of the edges at such a vertex.
 
-3. For each $`S\subseteq P`$ with $`1\le\lvert S\rvert\le N/2`$, write $`\partial S`$ for the vertices outside $`S`$ with a neighbour in $`S`$. Then
+**3. Boundaries.** For each $`S\subseteq P`$ with $`1\le\lvert S\rvert\le N/2`$, write $`\partial S`$ for the vertices outside $`S`$ with a neighbour in $`S`$. Then
 
-   ```math
-   \lvert\partial S\rvert\ge\frac{c}{M}\lvert S\rvert,\qquad
-   e(S,P\setminus S)\ge\frac{ct}{M}\lvert S\rvert .
-   ```
+```math
+\lvert\partial S\rvert\ge\frac{c}{M}\lvert S\rvert,\qquad
+e(S,P\setminus S)\ge\frac{ct}{M}\lvert S\rvert .
+```
 
-   Both estimates hold with $`1/(4q)`$ in place of $`c/M`$ when $`\lvert S\rvert\lt\lfloor t/(8q)\rfloor^2`$.
+Both estimates hold with $`1/(4q)`$ in place of $`c/M`$ when $`\lvert S\rvert\lt\lfloor t/(8q)\rfloor^2`$.
 
-4. There are at most $`\exp(CM)`$ vertices and at most $`CM`$ unoriented edge directions. The coordinates belong to a fixed finite tower of real quadratic extensions of $`\mathbb Q`$. Their coefficients in a fixed rational basis have numerators and denominators of at most $`CM`$ bits. Distinct points are separated by at least $`\exp(-CM)`$, and every nonunit distance differs from one by at least that amount.
+**4. Drawing.** There are at most $`\exp(CM)`$ vertices and at most $`CM`$ unoriented edge directions. The coordinates belong to a fixed finite tower of real quadratic extensions of $`\mathbb Q`$. Their coefficients in a fixed rational basis have numerators and denominators of at most $`CM`$ bits. Distinct points are separated by at least $`\exp(-CM)`$, and every nonunit distance differs from one by at least that amount.
 
 In particular, with $`t`$ fixed the maximum degree is bounded independently of the girth and the size is at most exponential in $`g`$.
 
