@@ -20,7 +20,12 @@ modules=(WildFourDefs WildFourMass WildFourBase WildFourLink WildFourBlocks
          WildDensityStart WildDensityPlant WildDensityExit WildDensityNames WildDensityRoot
          WildDensityPairs WildDensityFinish WildComplete WildThreeDefs WildThreePartition
          WildColourCuts WildThreeLower WildExchangeLift WildExchangeSharp WildSupportCount
-         WildSupportApply WildSupportRedraw)
+         WildSupportApply WildSupportRedraw
+         WildNearLoad WildNearCutoffs WildNearTurn WildNearReserve WildNearArrival
+         WildNearPressure WildNearCentral WildNearDense WildNearTriangle WildNearJoint
+         WildNearGraph WildNearCommon WildNearNested WildNearBalanced WildNearCentres
+         WildNearOrbit WildNearFour WildNearBound WildNearApply
+         WildExchangeCuts WildNearPalette WildNearLabels WildNearWitness)
 for module in "${modules[@]}"; do
     cp "$here/$module.lean" .
     lean -DElab.async=false -j1 -M5000 -DwarningAsError=true -o "$module.olean" "$module.lean"
@@ -30,6 +35,8 @@ cat > Audit.lean <<'LEAN'
 import WildSupportRedraw
 import WildSupportDegree
 import WildSupportFlags
+import WildNearApply
+import WildNearWitness
 
 open Finset WildFour WildExchange WildExchange.Double WildExchange.Double.Density
 open WildFour.Factorization.Rooted WildFour.Factorization.Rooted.Design
@@ -118,6 +125,41 @@ example {U : Type*} [Fintype U] [DecidableEq U]
     HasWildNumber (fun x y => F.colour (e (some x)) (e (some y))) 22 ∧
     ∃ Q, distance_two F P Q ∧ guarded F Q univ :=
   at_both_orders F P e nu root w
+include nv in
+example : (Tight.edges (tight F) univ).card ≤ 358 ∧ allSquares F ≤ 3526 :=
+  ⟨Tight.Near.tight_bound F nv,Tight.Near.squares_bound F nv⟩
+
+include nv in
+example : Tight.Free (tight F) univ 8 := Tight.Near.no_eight F nv
+
+example (h : Estimate F P) (small : (blocks F (P none)).card ≤ 310) :
+    75124955464023 ≤ partitionCount (winning F P) ∧ 170738535146 ≤ partitionCount (distant F P) :=
+  support310 F P h small
+
+example (h : Estimate F P) (small : (blocks F (P none)).card ≤ 309) :
+    4442854924302548 ≤ partitionCount (winning F P) ∧ 10097397555234 ≤ partitionCount (distant F P) :=
+  support309 F P h small
+
+example (h : Estimate F P) (small : (blocks F (P none)).card ≤ 310)
+    {U : Type*} [Fintype U] [DecidableEq U] (e : Option U ≃ V) (nu : Fintype.card U = 33)
+    (root : P none = e none) :
+    HasWildNumber F.colour 22 ∧
+    HasWildNumber (fun x y => F.colour (e (some x)) (e (some y))) 22 ∧
+    ∃ Q, distance_two F P Q ∧ guarded F Q univ :=
+  sharp310 F P h small e nu root
+example : (blocks Boundary.palette 33).card = 310 ∧ hist Boundary.palette 33 2 = 0 ∧
+    hist Boundary.palette 33 1 = 201 ∧ hist Boundary.palette 33 3 = 109 :=
+  Boundary.support
+
+example :
+    HasWildNumber Boundary.palette.colour 22 ∧
+    HasWildNumber (fun x y : Port =>
+      Boundary.palette.colour (Boundary.finish (some x)) (Boundary.finish (some y))) 22 :=
+  Boundary.sharp
+
+example : distance_two Boundary.palette Boundary.finish Boundary.start ∧
+    distance_two Boundary.palette Boundary.finish Boundary.four :=
+  ⟨Boundary.two,Boundary.four_two⟩
 LEAN
 
 for module in "${modules[@]}"; do
@@ -128,7 +170,7 @@ for module in "${modules[@]}"; do
     ' "$module.lean" >> Audit.lean
 done
 n=$(grep -c '^#print axioms ' Audit.lean)
-test "$n" -ge 389
+test "$n" -ge 464
 lean -DElab.async=false -j1 -M5000 -DwarningAsError=true Audit.lean |
     awk '/,$/ {printf "%s", $0; next} {print}' | tee audit.txt
 axiom='(propext|Classical\.choice|Quot\.sound)'

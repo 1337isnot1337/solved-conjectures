@@ -1,12 +1,12 @@
 # Winning partitions at orders 33 and 34 with few distinct forbidden triples
 
-**Theorem.** Fix a one-factorization of $`K_{34}`$ and a root $`z`$. For each colour, record its root mate together with the two ends of each of its 16 other edges. If there are at most **309 distinct triples** among these 528 records, the wild number is **22** both before and after deleting the root. At least **3,752,753,589,226,061** partitions of the ordinary points into eleven triples win. At least **8,528,985,430,060** partitions require exactly two exchanges to win.
+**Theorem.** Fix a one-factorization of $`K_{34}`$ and a root $`z`$. For each colour, record its root mate together with the two ends of each of its 16 other edges. If there are at most **310 distinct triples** among these 528 records, the wild number is **22** both before and after deleting the root. At least **75,124,955,464,023** partitions of the ordinary points into eleven triples win. At least **170,738,535,146** partitions require exactly two exchanges to win.
 
-These counts hold for any prescribed root satisfying the 309-triple bound. Every Steiner triple-system colouring meets the bound, even after redrawing up to eight colour classes.
+These counts hold for any prescribed root satisfying the 310-triple bound. An [example at the endpoint](dense-pairs.md#an-example-at-310) gives two partitions for which all 495 single exchanges fail. Every Steiner triple-system colouring meets the bound, even after redrawing up to eight colour classes.
 
-A separate argument gives the same wild number for [certain redraws on nine or ten classes](steiner-redraws.md), with smaller guaranteed counts of wins and starts as shown in the table below. The ten-colour example has 336 distinct triples. A different sufficient condition at order 34, with the root chosen after seeing the colouring, is at least **2,610 alternating squares**. Both unrestricted cases of [Dawkins, Nappo, Tong and Zimbizi, Conjecture 6.1](https://arxiv.org/html/2610.22142v1#S6) remain open.
+A separate argument gives the same wild number for [certain redraws on nine or ten classes](steiner-redraws.md), with the guaranteed counts shown separately in the table below. The ten-colour example has 336 distinct triples. A different sufficient condition at order 34, with the root chosen after seeing the colouring, is at least **2,610 alternating squares**. Both unrestricted cases of [Dawkins, Nappo, Tong and Zimbizi, Conjecture 6.1](https://arxiv.org/html/2610.22142v1#S6) remain open.
 
-This is a computer-assisted proof. The [audit](audit.md) separates the written arguments, the exact numerical certificate and the Lean theorems. In particular, [the transfer in Lean](../WildSupportApply.lean) takes the two numerical estimates below as explicit hypotheses.
+This is a computer-assisted proof. The [audit](audit.md) separates the written arguments, the exact numerical certificate and the Lean theorems. In particular, the [transfer at 310](../WildNearApply.lean) takes the two numerical estimates below as explicit hypotheses.
 
 ## Wins and two exchanges
 
@@ -41,7 +41,7 @@ The [frame proof](frames.md) and [exact check](verify_33.py) give
 \end{aligned}
 ```
 
-The new ingredients in the frame calculation are [degree moments by multiplicity](frames.md#degree-moments-using-multiplicities) and a [joint count of subdivisions](bands.md) that keeps the same nine-point family when passing between hub sizes. Separately, [the geometry of alternating hexagons](tight-pairs.md) gives $`T\le363`$ and $`S\le3531`$. In particular $`m-0.045n_2\lt309.8592`$ suffices, even without counting cycles in the given factorization.
+The new ingredients in the frame calculation are [degree moments by multiplicity](frames.md#degree-moments-using-multiplicities) and a [joint count of subdivisions](bands.md) that keeps the same nine-point family when passing between hub sizes. The [hexagon analysis](tight-pairs.md) and [counts in tight neighbourhoods](dense-pairs.md) give $`T\le358`$ and $`S\le3526`$. Thus $`m-0.045n_2\lt310.0172`$ suffices without counting cycles in the given factorization.
 
 ## Quantitative consequences
 
@@ -49,7 +49,8 @@ The margin in the table is 10,000 times a guaranteed lower bound on $`137281p`$.
 
 | Condition | Margin | Distinct wins | Distinct starts |
 | --- | ---: | ---: | ---: |
-| $`m\le309`$ | 8,592 | 3,752,753,589,226,061 | 8,528,985,430,060 |
+| $`m\le310`$ | 172 | 75,124,955,464,023 | 170,738,535,146 |
+| $`m\le309`$ | 10,172 | 4,442,854,924,302,548 | 10,097,397,555,234 |
 | $`m=176`$ | 1,338,592 | 584,660,839,444,749,934 | 1,328,774,635,101,705 |
 | At most eight redrawn colours | 90,992 | 39,742,848,532,455,510 | 90,324,655,755,581 |
 | [Nine colours under the incidence bound](steiner-redraws.md#substitution) | 160 | 69,883,679,501,417 | 158,826,544,322 |
@@ -57,6 +58,6 @@ The margin in the table is 10,000 times a guaranteed lower bound on $`137281p`$.
 | Ten colours, no Pasches | 73,230 | 31,984,886,561,804,522 | 72,692,924,004,102 |
 | $`S\ge2610`$, free root | 2,210 | 965,268,323,113,315 | 2,193,791,643,440 |
 
-* Even using only $`T\le528`$ proves a positive margin of 6,452 for $`m\le304`$. Substituting 363 in the first inequality gives the first two rows.
+* Even using only $`T\le528`$ proves a positive margin of 6,452 for $`m\le304`$. Substituting 358 in the first inequality gives the first two rows. For the Steiner and eight-colour rows we retain the earlier counts [checked with 363](../WildSupportApply.lean).
 * If $`r\le8`$ colours are redrawn, $`m\le176+16r\le304`$. Also $`m\le176+n_2+r(r-1)\le232+n_2`$. For the latter, [count old triples by the number of changed colours](../WildSupportSteiner.lean). Alternatively [name the new colours by their root mates](steiner-redraws.md) and eliminate $`\lambda`$ from the two bounds there. Hence $`m-0.045n_2\le304-0.045\cdot72`$. For nine and ten colours use the second estimate and the square bounds in that proof.
 * When choosing the root, the sum of $`R`$ over the 34 choices is $`4S`$. Take a root with $`17R\ge2S`$. If $`S\ge2610`$ then $`R\ge308`$, hence $`m\le322`$. At $`m=322`$ we have $`4S\le51(528-m)`$, so $`S\le2626`$. For $`m\le321`$ the same linear bound gives $`m+0.0165S\le321+0.0165\cdot51\cdot207/4`$, which is smaller than $`322+0.0165\cdot2626`$. This proves the last row.

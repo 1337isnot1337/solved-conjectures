@@ -141,7 +141,7 @@ theorem deletion_four (bound : Sparse G) {S K : Finset C}
 
 def Limit (n b : ℕ) : Prop := ∀ S : Finset C, S.card = n → (edges G S).card ≤ b
 
-private theorem next (bound : Sparse G) {n b t : ℕ} (prev : Limit G n b)
+theorem next (bound : Sparse G) {n b t : ℕ} (prev : Limit G n b)
     (free : (n+4)^2 ≤ 3*t+2) (cost : b + (2*(n+4)+8) ≤ t) :
     Limit G (n+4) t := by
   intro S hs

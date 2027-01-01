@@ -34,7 +34,7 @@ private theorem shape {c d : C} (ne : c ≠ d) :
 
 /-- Every candidate colour pair determines the three points of any
 common triple, even before checking the last edge. -/
-private theorem determined {c d : C} (ne : c ≠ d) {T : Finset V}
+theorem determined {c d : C} (ne : c ≠ d) {T : Finset V}
     (ht : T ∈ blocks F z) (hc : c ∈ F.doubles (insert z T))
     (hd : d ∈ F.doubles (insert z T)) :
     T = {F.mate c z, F.mate d z, F.mate c (F.mate d z)} := by
