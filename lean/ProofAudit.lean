@@ -21575,7 +21575,21 @@ run_cmd do
     `SphericalCapDiscrepancy.local_comparison,
     `SphericalCapDiscrepancy.toSphere_cap,
     `SphericalCapDiscrepancy.Dsup_isLittleO,
-    `SphericalCapDiscrepancy.Prove2Me.sharp_uniform_discrepancy]
+    `SphericalCapDiscrepancy.Prove2Me.sharp_uniform_discrepancy,
+    `CommonDecompositions.main,
+    `CommonDecompositions.U_two,
+    `CommonDecompositions.U_all,
+    `CommonDecompositions.U_of_three_le,
+    `CommonDecompositions.U_star_pair,
+    `CommonDecompositions.U_star_tri,
+    `CommonDecompositions.sparse_bound,
+    `CommonDecompositions.isGreatest_oddComponents,
+    `CommonDecompositions.can_linear,
+    `CommonDecompositions.can_to_thousand,
+    `CommonDecompositions.can_large,
+    `CommonDecompositions.can_all,
+    `CommonDecompositions.isCommonDecomposition_U,
+    `CommonDecompositions.U_of_three_le_nonisomorphic]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

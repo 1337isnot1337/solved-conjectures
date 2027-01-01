@@ -13024,6 +13024,24 @@ modules=(
   Conjectures.SphericalCapDiscrepancy.Phases
   Conjectures.SphericalCapDiscrepancy.Zeros
   Conjectures.SphericalCapDiscrepancy
+  Conjectures.CommonDecompositions.Batches
+  Conjectures.CommonDecompositions.Blocks
+  Conjectures.CommonDecompositions.Comparison
+  Conjectures.CommonDecompositions.Defs
+  Conjectures.CommonDecompositions.Dense
+  Conjectures.CommonDecompositions.Large
+  Conjectures.CommonDecompositions.Linear
+  Conjectures.CommonDecompositions.Lower
+  Conjectures.CommonDecompositions.Matched
+  Conjectures.CommonDecompositions.Matchings
+  Conjectures.CommonDecompositions.Mid
+  Conjectures.CommonDecompositions.Odd
+  Conjectures.CommonDecompositions.PairBound
+  Conjectures.CommonDecompositions.Pairs
+  Conjectures.CommonDecompositions.Sparse
+  Conjectures.CommonDecompositions.Stars
+  Conjectures.CommonDecompositions.Steinitz
+  Conjectures.CommonDecompositions
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

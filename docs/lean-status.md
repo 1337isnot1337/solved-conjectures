@@ -675,6 +675,7 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 | Turán density on one more vertex than the uniformity | Complete | `TuranGrowingFacets.turanDensity_facets_bounds` proves the density theorem and `TuranPrimeMultiples.mass_asymptotic` the reciprocal-mass corollary for prime multiples (Erdős 538). [Scope](../results/turan-growing-facets/FORMALIZATION.md) |
 | Coffey–Smith conjecture | Complete | [Scope](../results/coffey-smith/FORMALIZATION.md) |
 | Erdős on cap discrepancy under a distance product bound | Complete | [Scope](../results/erdos-spherical-cap-discrepancy/FORMALIZATION.md) |
+| Chung–Erdős–Graham on common graph decompositions | Complete | [Scope](../results/chung-erdos-graham-ulam-decompositions/FORMALIZATION.md) |
 
 The full verification receipts are collected in [Lean verification checkpoints, part 1](lean-checkpoints-1.md), [Lean verification checkpoints, part 2](lean-checkpoints-2.md).
 

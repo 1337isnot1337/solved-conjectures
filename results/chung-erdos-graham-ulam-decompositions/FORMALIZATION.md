@@ -1,55 +1,77 @@
-# Lean formalization of the common decomposition maxima
+# Lean formalization of the two decomposition maxima
 
-[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3936) with Claude Sonnet 5.6.
+[Main Lean file](../../lean/Conjectures/CommonDecompositions.lean) and [its submodules](../../lean/Conjectures/CommonDecompositions). The namespace is `CommonDecompositions`. The written argument is [the proof](PROOF.md).
 
-**Status: partial.** Lean proves the lower bounds in the [written theorem](PROOF.md). For $`n\ge20`$ it also proves the upper bound for the whole family through $`n-3+j`$ edges. Here $`j`$ is the largest possible number of components with an odd number of edges in a graph on $`n`$ vertices with $`n-1`$ edges. The proofs use only `propext`, `Classical.choice` and `Quot.sound`.
+The formalization proves the theorem of Section 1 with no assumed published result and no added axiom.
 
-[Lean source](../../lean/Conjectures/UlamDecompositions.lean), with the parts in [lean/Conjectures/UlamDecompositions](../../lean/Conjectures/UlamDecompositions).
+An earlier module, [UlamDecompositions](../../lean/Conjectures/UlamDecompositions.lean), proves part of the theorem by a separate argument and is kept. [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed it in [this pull request](https://github.com/1337isnot1337/solved-conjectures/pull/3936). It gives explicit ranges that the new module does not:
 
-## Main statements
+- the lower bounds, for $`n\ge20`$ for the whole family, for $`n\ge\max(20,k)`$ for $`k\ge3`$ graphs, and for $`n\ge4`$ for pairs;
+- for $`n\ge20`$, the upper bound for the whole family with at most $`n-3+j`$ edges, where $`j`$ is the number of Section 5.
 
-All names are in the namespace `UlamDecompositions`. The sets `commonPieceCounts`, `kGraphMinima` and `fullFamilyMinima` copy the definitions of the [formalization goal](../../integrations/prove2me/missions/chung-erdos-graham-ulam-decompositions).
+Its main theorems are `UlamDecompositions.familyValue_mem_kGraphMinima`, `UlamDecompositions.familyValue_mem_fullFamilyMinima`, `UlamDecompositions.minimum_le_familyValue` and `UlamDecompositions.exists_pair_minimum`. The new module does not import it.
+
+## Definitions
+
+Graphs are Mathlib's `SimpleGraph (Fin n)`.
+
+- `IsCommonDecomposition F r` says that there are graphs $`H_1,\ldots,H_r`$, each with at least one edge, such that every member of $`F`$ is the supremum of pairwise disjoint graphs $`P_1,\ldots,P_r`$ with `P i ≃g H i`. All graphs have the same vertex set, so each part is spanning after adding isolated vertices.
+- `U F` is the least such $`r`$.
+- `graphs n m` is the set of graphs on $`n`$ labelled vertices with $`m`$ edges.
+- `valuesOfSize n k` is the set of values `U F` over sets `F` of $`k`$ graphs in one `graphs n m`. Its greatest element is $`U_k(n)`$.
+- `valuesOfAll n` is the set of values `U (graphs n m)` over the $`m`$ for which `graphs n m` is nonempty. Its greatest element is $`U(n)`$.
+- `T n` is $`\lfloor(2n-1)/3\rfloor`$ and `Q n` is $`\lfloor(3n-1-\sqrt{n-1})/4\rfloor`$.
+
+## The theorem
 
 **Lean excerpt**
 
 ```lean
-theorem familyValue_mem_kGraphMinima (k : ℕ) (hk : 3 ≤ k) (hn : max 20 k ≤ n) :
-    familyValue n ∈ kGraphMinima n k
-
-theorem familyValue_mem_fullFamilyMinima (hn : 20 ≤ n) :
-    familyValue n ∈ fullFamilyMinima n
-
-theorem minimum_le_familyValue (hn : 20 ≤ n) {m s : ℕ} (hm : m + 2 ≤ n - 1 + oddMax n)
-    {F : Set (SimpleGraph (Fin n))} (hF : F ⊆ graphsWithEdges n m)
-    (hs : IsLeast (commonPieceCounts F) s) : s ≤ familyValue n
-
-theorem exists_pair_minimum (hn : 4 ≤ n) :
-    ∃ s ∈ kGraphMinima n 2, (2 * n - 1) / 3 ≤ s
+theorem main :
+    (∃ N : ℕ, ∀ n ≥ N, IsGreatest (valuesOfSize n 2) ((2 * n - 1) / 3) ∧
+      IsGreatest (valuesOfAll n) ⌊(3 * (n : ℝ) - 1 - Real.sqrt (n - 1)) / 4⌋₊) ∧
+    ∀ k ≥ 3, ∃ N : ℕ, ∀ n ≥ N,
+      IsGreatest (valuesOfSize n k) ⌊(3 * (n : ℝ) - 1 - Real.sqrt (n - 1)) / 4⌋₊
 ```
 
-Here `familyValue n` is $`\lfloor(3n-1-\sqrt{n-1})/4\rfloor`$ and `oddMax n` is $`j`$. The two membership statements quantify over the edge count. Both proofs use $`n-1`$ edges. For fixed $`k`$ the proof requires $`3\le k`$ and $`n\ge\max(20,k)`$. The proof for the full family requires $`n\ge20`$. The lower bound for pairs starts at four vertices.
+`U_two`, `U_all` and `U_of_three_le` state the three parts separately and add that the maximum is attained with $`n-1`$ edges. The thresholds $`N`$ are not computed, and small orders are not treated.
 
-Section 5 gives the formula for $`j`$. Lean uses that arithmetic expression in `oddMax` and bounds the edges left by a maximum packing of two-edge paths.
+## Sections 2 to 6
 
-## The written proof, step by step
+- `U_star_pair`: a star and a graph with equally many edges have `U` equal to the least size of a vertex cover of the second graph.
+- `sInf_coverSizes_tri` and `U_star_tri`: for the disjoint triangles with the remainder of the table in Section 2, the least cover size and the cost against the spanning star are `T n`.
+- `exists_cover`: inequality (2).
+- `sparse_bound`: (3) and (4), with the error $`100(r+1)^3`$ in the first estimate of (4) and $`100(r+1)^3+2`$ in the second, where $`r=\lfloor\sqrt{\lfloor\sqrt n\rfloor}\rfloor`$. The numbers $`D,M`$ of the construction appear existentially, with $`D\le M\le m`$, $`Dm\le nM+m`$, a vertex of degree at least $`D`$ in one graph and a bound $`m-M+(r+1)^2`$ on the degrees of the other.
+- `matched_star` is the replacement of the decomposition in Section 4, and `matched_pair` is the pair bound for every number of edges.
+- `max_cherries` is (5). Smaller numbers of two-edge paths follow by taking fewer of them.
+- `oddNum_eq_oddComponents` identifies the count used in the proofs with the number of components with an odd number of edges. `oddNum_parity` and `oddNum_conditions` give the conditions (6), and `exists_of_admissible` is the converse construction.
+- `isGreatest_oddComponents`: the largest odd count with $`n-1`$ edges is $`2Q+1-n`$ for $`n\ge10^6`$, which is (7). `tendsto_oddCount_div` and `tendsto_Q_div` give the limits $`1/2`$ and $`3/4`$.
+- `lower_triple`, `cover_of_star` and `exists_three` are the lower bound from three graphs.
+- `oddNum_le_add` and `split_small` are the upper bound up to $`n-1`$ edges.
+- `split_mid` is the list (8), with its part types.
 
-| PROOF.md | Lean name |
-|---|---|
-| Section 2, star against triangles | `parts_of_star`, `le_card_of_cover`, `exists_pair_minimum` |
-| Section 5, the number $`j`$ | `lastGroup`, `oddMax`, `familyValue_eq` |
-| Section 5, the three graphs | `exists_oddGraph`, `triple_lower_bound`, `exists_hard_family` |
-| Section 5, identity (5) and the bound on odd components | `left_not_joined`, `card_left_le`, `card_left_le_of_le` |
-| Section 5, upper bound up to $`n-1`$ edges | `upper_small` |
-| Section 6, control of the degrees | `exists_paths_bounded` |
-| Section 6, pairs of disjoint edges | `exists_pairs`, `upper_large` |
+## Sections 7 to 9
 
-Where Lean differs from the written text:
+- `can_matchings`: for $`E\le1000n`$ edges and degrees at most $`D`$, the common matchings of Section 7, with $`D+4001r`$ colors for any $`r\gt0`$ with $`n\le r^2`$.
+- `can_block`: the update (10), under gaps with explicit constants in place of the linear margins of (9). The statement records the number of new parts, not their star types; those appear in the proof through `exists_part`.
+- `exists_phase`: a run of blocks at the cost (11).
+- `exists_starForest_of_card`: inequality (12).
+- `can_linear`: for $`1.45n\le m\le1000n`$ at most $`(3/4-\eta)n`$ parts suffice. The written proof argues by contradiction along a subsequence. The Lean proof covers a neighborhood of each limit ratio and uses compactness.
+- `can_to_thousand`: reducing to $`1000n`$ edges costs at most $`0.09n`$ parts.
+- `can_large`: every edge count from $`1000n`$ on needs at most $`0.6n`$ parts.
+- `can_all`: for large $`n`$, `Q n` parts suffice for every edge count.
 
-- Identity (5) is not proved through spanning trees. Lean takes a largest packing by paths with two edges and shows that no walk joins two of the edges left over. So the leftover edges lie in different components, and the capacity bound is applied to them.
-- Lean bounds the leftover edges at $`n-1`$ edges and passes to fewer edges by extending the graph.
+In these statements `Can F r` allows empty parts among the $`r`$. `Can.strict` removes them.
 
-## What is not formalized
+## Section 10
 
-- The upper bound $`U_2(n)\le\lfloor(2n-1)/3\rfloor`$ of Sections 3 and 4.
-- The upper bound $`U(n,m)\le\lfloor(3n-1-\sqrt{n-1})/4\rfloor`$ for $`m\ge n-2+j`$, which is Sections 7 to 9.
-- The comparison with the printed estimates in Section 10.
+- `sub_T`: for $`n=3a,3a+1,3a+2`$ the difference $`(2n-1)/3-T_n`$ is $`2/3,1/3,0`$ (the first for $`a\ge1`$).
+- `not_pair_lower_estimate`: the strict estimate $`2n/3-1/3\lt U_2(n)`$ fails for the value `T n`.
+- `deficit_bounds`: the two displayed bounds on $`3n/4-U(n)`$, stated for `Q n`.
+- `tendsto_deficit`: $`(3n/4-Q(n))/\sqrt n\to1/4`$.
+- `not_bounded_error`: no constant bounds $`\lvert Q(n)-3n/4\rvert`$.
+- `consistent_estimates`: $`3n/4-\sqrt{n-1}\lt Q(n)\le 3n/4`$ for $`n\ge4`$.
+
+Two remarks of the [review](REVIEW.md) are also proved. `U_star_le_T` says that a star and any graph with equally many edges, at most $`n-1`$, cost at most `T n` at every order. `U_of_three_le_nonisomorphic` says that the $`k\ge3`$ graphs attaining `Q n` can be chosen pairwise nonisomorphic. The computation in the review for the example in Graham's 1987 figure is not formalized.
+
+`U_two` and `U_all` turn these statements about `T n` and `Q n` into statements about the maxima for large $`n`$.
