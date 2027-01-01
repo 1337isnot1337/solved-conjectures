@@ -13179,6 +13179,53 @@ modules=(
   Conjectures.ExcursionCoverage.ZeroOne
   Conjectures.ExcursionCoverage
   Conjectures.SidonTransfer
+  Conjectures.ChaudharyKhmiriMazhouda.Ball
+  Conjectures.ChaudharyKhmiriMazhouda.Certificate
+  Conjectures.ChaudharyKhmiriMazhouda.Character
+  Conjectures.ChaudharyKhmiriMazhouda.Completed
+  Conjectures.ChaudharyKhmiriMazhouda.DigammaSeries
+  Conjectures.ChaudharyKhmiriMazhouda.EulerMaclaurin
+  Conjectures.ChaudharyKhmiriMazhouda.Hecke
+  Conjectures.ChaudharyKhmiriMazhouda.HeckeL
+  Conjectures.ChaudharyKhmiriMazhouda.Ideles
+  Conjectures.ChaudharyKhmiriMazhouda.Jets
+  Conjectures.ChaudharyKhmiriMazhouda.LiExistence
+  Conjectures.ChaudharyKhmiriMazhouda.LocalCharacters
+  Conjectures.ChaudharyKhmiriMazhouda.PartialFractions
+  Conjectures.ChaudharyKhmiriMazhouda.Twist
+  Conjectures.ChaudharyKhmiriMazhouda.ZeroSums
+  Conjectures.ChaudharyKhmiriMazhouda
+  Conjectures.BerndtssonZeros.Block
+  Conjectures.BerndtssonZeros.Coord
+  Conjectures.BerndtssonZeros.Core
+  Conjectures.BerndtssonZeros.Defs
+  Conjectures.BerndtssonZeros.Gauss
+  Conjectures.BerndtssonZeros.Grid
+  Conjectures.BerndtssonZeros.Growth
+  Conjectures.BerndtssonZeros.Hardy
+  Conjectures.BerndtssonZeros.Jensen
+  Conjectures.BerndtssonZeros.Lelong
+  Conjectures.BerndtssonZeros.Local
+  Conjectures.BerndtssonZeros.Mass
+  Conjectures.BerndtssonZeros.Mollify
+  Conjectures.BerndtssonZeros.Muntz
+  Conjectures.BerndtssonZeros.OneVar
+  Conjectures.BerndtssonZeros.Param
+  Conjectures.BerndtssonZeros.Power
+  Conjectures.BerndtssonZeros.Psh
+  Conjectures.BerndtssonZeros.Riesz
+  Conjectures.BerndtssonZeros.Segment
+  Conjectures.BerndtssonZeros.Semiconvex
+  Conjectures.BerndtssonZeros.Seq
+  Conjectures.BerndtssonZeros.Series
+  Conjectures.BerndtssonZeros.Sharp
+  Conjectures.BerndtssonZeros.Square
+  Conjectures.BerndtssonZeros.Square2
+  Conjectures.BerndtssonZeros.Uniform
+  Conjectures.BerndtssonZeros.Vanish
+  Conjectures.BerndtssonZeros.Volume
+  Conjectures.BerndtssonZeros.Zeros
+  Conjectures.BerndtssonZeros
   Conjectures.MinimalSpanningForests.Amalgam
   Conjectures.MinimalSpanningForests.Animals
   Conjectures.MinimalSpanningForests.Barrier
