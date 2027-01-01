@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 621 ranked results:** ✅ 454 verified · 🟡🟢 111 partial · ⬜ 56 none
+**Lean proofs of the 621 ranked results:** ✅ 454 verified · 🟡🟢 113 partial · ⬜ 54 none
 ## Results
 
 The table counts results. A single entry can address several questions or strengthen an earlier answer. The symbols describe Lean coverage of the listed result. See [proof credits](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/prior-art-audit-20261214/lean-credit.md), [third catalogue review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/third-catalogue-review-20261228.md) and [priority corrections](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/priority-20261228.md).
@@ -263,7 +263,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **267.** [Guo–Kang–Zwaneveld on vertex-transitive Seymour orientations](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/transitive-spheres/README.md) | ✅ | **553.** [Sagan–Wilson’s plactic centralizer conjecture](results/sagan-wilson-plactic/) | ✅ |
 | **268.** [Parashar’s regular constituent conjecture](results/parashar-gln-regular-principal-series/) | 🟡 | **554.** [Chern–Fu–Lin’s joint Eulerian equidistribution conjecture](results/chern-fu-lin-joint-eulerian/) | ✅ |
 | **269.** [Anil Kumar–Prajapati on noncommuting sets in unitriangular groups](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unitriangular-cliques/README.md) | 🟡 | **555.** [Defant–Engen–Miller’s Lassalle refinement conjecture](results/defant-engen-miller-lassalle/) | ✅ |
-| **270.** [Anil Kumar–Prajapati on Tallini’s partial ovoid bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/README.md) | ⬜ | **556.** [Chern–Fu–Lin’s three-statistic equidistribution conjecture](results/chern-fu-lin-three-statistic/) | ✅ |
+| **270.** [Anil Kumar–Prajapati on Tallini’s partial ovoid bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/README.md) | 🟡 | **556.** [Chern–Fu–Lin’s three-statistic equidistribution conjecture](results/chern-fu-lin-three-statistic/) | ✅ |
 | **271.** [Baek’s interweaving conjecture for laced cups](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/baek-laced-cups/README.md) | ✅ | **557.** [Sagan–Wilson’s plactic coefficient-mode conjecture](results/sagan-wilson-plactic-mode/) | ✅ |
 | **272.** [Buys–van den Heuvel–Kang’s average-degree occupancy conjecture](results/buys-van-den-heuvel-kang-occupancy/) | ✅ | **558.** [Liang’s 0.3123 slice problem](results/liang-03123-slice/) | ✅ |
 | **273.** [Aistleitner–Blomer–Radziwiłł on bounded gaps with Poissonian correlations](results/poisson-correlations-bounded-gaps/) | 🟡 | **559.** [Liang’s slice-period conjecture](results/liang-slice-period/) | ✅ |
@@ -323,7 +323,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **327.** [Erlbacher’s five-positive-summand conjecture](results/erdos-866-positive-five/) | 🟢 | **613.** [Alexandersson’s parking-function excedance conjecture](results/alexandersson-parking-excedance/) | ✅ |
 | **328.** [Hegyvári–Hennecart–Plagne’s restricted-gap conjecture](results/hhp-gap-monotonicity/) | ✅ | **614.** [Circular chromatic indices after multiple edge deletions](results/circular-index-complete-minus-edges/) | 🟡 |
 | **329.** [Kohonen’s symmetry question for extremal two-stamp bases](results/kohonen-extremal-symmetry/) | 🟡 | **615.** [Uniqueness in Batista’s Egyptian fraction problem](results/batista-egyptian-fractions/) | ✅ |
-| **330.** [Erdős–Linial–Moran on dihedral displacement](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-linial-moran-dihedral-displacement/README.md) | ⬜ | **616.** [CUT arithmetic-tail test for finite cut sets](results/cut-arithmetic-periodicity/) | ✅ |
+| **330.** [Erdős–Linial–Moran on dihedral displacement](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-linial-moran-dihedral-displacement/README.md) | 🟡 | **616.** [CUT arithmetic-tail test for finite cut sets](results/cut-arithmetic-periodicity/) | ✅ |
 | **331.** [Erdős–Tuza’s rainbow disjoint-triangles problem](results/erdos-tuza-rainbow-triangles/) | ⬜ | **617.** [Oravcová–Soták classification for five to eight distances under spectrum hypotheses](results/oravcova-sotak/) | ✅ |
 | **332.** [Erdős–Harary–Klawe on connected residual graphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-harary-klawe-residual-graphs/README.md) | ✅ | **618.** [Eleven through fourteen lonely runners, all equality cases](results/tight-eleven-to-fourteen/) | 🟢 |
 | **333.** [Van Doorn–Liu–Tang’s eventual uniqueness question](results/eventual-additive-complements/) | ✅ | **619.** [Ten lonely runners, unique equality case](results/tight-nine-speeds/) | 🟢 |

@@ -46,8 +46,31 @@ The Lean version differs from the written construction in a few details.
 
 The lower bound is informative only when $`k\gt 100^{10}`$, since the factor $`1-100k^{-1/10}`$ is otherwise not positive. The formalization gives no leading constant for fixed $`k`$. In the dense range it proves the rate $`k^{-1/10}`$ and does not reproduce the sharper error term quoted from the literature.
 
-The arithmetic corollary on prime multiples related to Erdős problem 538 is not formalized.
-
 The three main theorems depend only on the axioms `propext`, `Classical.choice` and `Quot.sound`.
 
 [Lean source](../../lean/Conjectures/TuranGrowingFacets.lean)
+
+## The corollary on prime multiples
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [prime-multiple formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3966) with Claude Sonnet 5.6.
+
+[`TuranPrimeMultiples.lean`](../../lean/Conjectures/TuranPrimeMultiples.lean) proves the [corollary related to Erdős problem 538](PROOF.md#consequence-for-prime-multiples). With the density theorem this covers the whole of the written proof's two statements.
+
+**Lean excerpt**
+
+```lean
+theorem mass_asymptotic {ε : ℝ} (hε : 0 < ε) :
+    ∃ K : ℝ, ∀ (N s : ℕ) (P : Set ℕ), K ≤ s → K ≤ lam P N →
+      (1 - ε) * (Real.log N * min 1 ((s : ℝ) / lam P N)) ≤ mass P s N ∧
+      mass P s N ≤ (1 + ε) * (Real.log N * min 1 ((s : ℝ) / lam P N))
+```
+
+- `mass P s N` is the largest sum of `1 / a` over sets `A ⊆ {1, …, N}` for which every integer has at most `s` representations `p * a` with `p ∈ P` prime and `a ∈ A`.
+- `lam P N` is the sum of `1 / p` over the primes `p ∈ P` with `p ≤ N`. Elements of `P` that are not prime play no role.
+- `K` depends only on `ε`, so there is no condition on the relative growth of `s` and `lam P N`.
+
+`mass_asymptotic_primes` is the version for all primes with `log (log N)` in place of `lam`. The Mertens estimate is reused from [`HallTenenbaumMinimum.sum_inv_primes_bounds`](../../lean/Conjectures/HallTenenbaumMinimum/Primes.lean). The lower bound averages over all orderings of one finite set of prime slots, as in the written proof. The moment bounds use explicit constants.
+
+On 31 December 2026 we searched the shared `lean` package, the other branches and upstream pull requests and found no Lean for this corollary. [Blair's formalization](https://github.com/williamjblair/lean-proofs/blob/4f915a323443bfb1709a6805a013812016dca88a/starfleet/erdos-538/Research/FinalMatchingOrder.lean) proves a matching-order bound for a fixed cap, which is a different statement. [The source comparison](REVIEW.md#arithmetic-scope-and-priority) records Henriksson's related written theorem and formalization submission.
+
+The Lean kernel replayed this module and its six project dependencies. A separate check expressed the cap as a count of pairs `(p, a)` with `p * a = m`, including products above `N`. It also checked that `mass` is the maximum over admissible sets and that `lam` sums reciprocals of the selected primes up to `N`. No independent human review is claimed.

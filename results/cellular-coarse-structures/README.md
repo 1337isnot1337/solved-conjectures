@@ -21,7 +21,7 @@ T. Banakh and I. Protasov ask in [*Set-Theoretical Problems in Asymptology*](htt
 
 [Proof](PROOF.md) · [Review](REVIEW.md) · [Lean formalization](FORMALIZATION.md) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3521)
 
-**Lean status.** Partial. Lean proves the answers to Problems 2.7 and 2.10, and that a large structure gives a rapid ultrafilter. The consistency statements for Problems 2.8 and 2.9 are not formalized. See the [formalization](FORMALIZATION.md).
+**Lean status:** partial. Lean proves the answers to Problems 2.7 and 2.10, and that a large structure gives a rapid ultrafilter. The consistency statements for Problems 2.8 and 2.9 are not formalized. See the [formalization](FORMALIZATION.md).
 
 ## How the proof works
 

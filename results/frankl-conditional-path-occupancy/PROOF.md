@@ -1,6 +1,6 @@
 # Frankl's conjecture: conditional occupancy along induced paths
 
-**Status.** Restricted theorem in the graph formulation of Frankl's union-closed sets conjecture. Direct written audit only. No independent mathematical review, formal verification, or priority claim. The unrestricted conjecture remains open.
+**Status.** Restricted theorem in the graph formulation of Frankl's union-closed sets conjecture. The [separate path proofs](https://github.com/1337isnot1337/solved-conjectures/blob/19cd50c37ece52c412f1e9433ed1701d2fc1e1e1/research/frankl-conditional-path-occupancy/PathFibres.lean#L189-L208) on the research branch cover the half and 16/37 bounds. The weighted path limit lies outside those proofs. See also the [Lean result on repeated layers](FORMALIZATION.md). No independent mathematical review or priority claim. The unrestricted conjecture remains open.
 
 ## Statements
 

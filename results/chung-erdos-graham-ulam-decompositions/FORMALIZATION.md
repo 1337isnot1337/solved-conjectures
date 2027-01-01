@@ -1,6 +1,6 @@
 # Lean formalization of the common decomposition maxima
 
-[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3936) with Claude.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3936) with Claude Sonnet 5.6.
 
 **Status: partial.** Lean proves the lower bounds in the [written theorem](PROOF.md). For $`n\ge20`$ it also proves the upper bound for the whole family through $`n-3+j`$ edges. Here $`j`$ is the largest possible number of components with an odd number of edges in a graph on $`n`$ vertices with $`n-1`$ edges. The proofs use only `propext`, `Classical.choice` and `Quot.sound`.
 

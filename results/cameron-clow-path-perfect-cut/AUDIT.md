@@ -103,4 +103,4 @@ the two terminal cases. The 1,275 configurations on five
 vertices support at most two roots of the required three.
 The 6,300 on six vertices support at most four of the required
 five. These finite checks supplement the written arguments.
-There is no exhaustive host-graph search or Lean verification.
+There is no exhaustive host-graph search. Lean coverage is described in the [formalization notes](FORMALIZATION.md).
