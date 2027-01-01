@@ -2955,3 +2955,4 @@ import Conjectures.KernelBarrier
 import Conjectures.PentagonHalfFlows
 import Conjectures.BanachTverberg
 import Conjectures.VizingProjections
+import Conjectures.FranklStrips
