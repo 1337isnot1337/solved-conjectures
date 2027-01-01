@@ -12995,6 +12995,10 @@ modules=(
   Conjectures.IlluminationPlanar
   Conjectures.IlluminationSeveral
   Conjectures.HallObstruction
+  Conjectures.CoffeySmith.Integral
+  Conjectures.CoffeySmith.Local
+  Conjectures.CoffeySmith.Zeta
+  Conjectures.CoffeySmith
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

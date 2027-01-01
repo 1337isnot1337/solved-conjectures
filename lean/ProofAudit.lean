@@ -21530,7 +21530,22 @@ run_cmd do
     `IlluminationPlanar.several_lower_odd,
     `IlluminationPlanar.illumination_smooth_several,
     `HallObstruction.radiusSq_le_distSq,
-    `HallObstruction.exists_small_permanent]
+    `HallObstruction.exists_small_permanent,
+    `CoffeySmith.coffey_smith_conjecture_false,
+    `CoffeySmith.not_coffey_smith_at,
+    `CoffeySmith.coffey_smith_false_proportion,
+    `CoffeySmith.dyadic_energy_bound,
+    `CoffeySmith.dyadic_energy_bound_sq,
+    `CoffeySmith.count_bound,
+    `CoffeySmith.density_zero,
+    `CoffeySmith.dyadic_count_bound,
+    `CoffeySmith.riemannHypothesis_iff_summable_coeff_sq,
+    `CoffeySmith.riemannHypothesis_of_coeff_bound,
+    `CoffeySmith.riemannHypothesis_of_upperBound,
+    `CoffeySmith.summable_weighted,
+    `CoffeySmith.translation_modulus,
+    `CoffeySmith.coeff_eq,
+    `CoffeySmith.coeff_one]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 621 ranked results:** ✅ 454 verified · 🟡🟢 113 partial · ⬜ 54 none
+**Lean proofs of the 621 ranked results:** ✅ 455 verified · 🟡🟢 113 partial · ⬜ 53 none
 ## Results
 
 The table counts results. A single entry can address several questions or strengthen an earlier answer. The symbols describe Lean coverage of the listed result. See [proof credits](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/prior-art-audit-20261214/lean-credit.md), [third catalogue review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/third-catalogue-review-20261228.md) and [priority corrections](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/priority-20261228.md).
@@ -216,7 +216,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **220.** [Erdős–Rényi’s singular radii question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-renyi-singular-radii/README.md) | ✅ | **506.** [Cameron–Clow’s co-diamond path-perfect conjecture](results/cameron-clow-co-diamond-path-perfect/) | ✅ |
 | **221.** [Constantinescu’s question on the stability of hyperbolic sewings](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/constantinescu-sewing-stability/README.md) | ⬜ | **507.** [Cameron–Clow’s claw-free path-perfect conjecture](results/cameron-clow-claw-free-path-perfect/) | ✅ |
 | **222.** [García-Ramos–Li on minimal actions with uniformly positive mean dimension](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/minimal-upmd/README.md) | ✅ | **508.** [de Berg–Sadhukhan–Spieksma’s one-stable domination conjecture](results/de-berg-sadhukhan-spieksma-one-stable-domination/) | ✅ |
-| **223.** [Zhang–Zhou on uniformly positive entropy and threefold mixing](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/upe-higher-mixing/README.md) | ✅ | **509.** [Coffey–Smith conjecture](results/coffey-smith/) | ⬜ |
+| **223.** [Zhang–Zhou on uniformly positive entropy and threefold mixing](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/upe-higher-mixing/README.md) | ✅ | **509.** [Coffey–Smith conjecture](results/coffey-smith/) | ✅ |
 | **224.** [Brown–Mol's conjecture](results/brown-mol/) | ✅ | **510.** [Alexandersson’s transportation polytope conjecture](results/alexandersson-transportation/) | ✅ |
 | **225.** [Erdős–Révész on ties among the longest head runs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-longest-head-runs/README.md) | ✅ | **511.** [Alexandersson’s graphical dist conjecture](results/alexandersson-graphical-dist/) | ✅ |
 | **226.** [Erdős–Révész on discoveries in short planar windows](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-planar-short-windows/README.md) | ⬜ | **512.** [Merlini–Sala–Sala conjecture](results/merlini-sala-sala/) | ✅ |
