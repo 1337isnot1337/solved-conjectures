@@ -32,7 +32,7 @@ def Fits (G : SimpleGraph V) [DecidableRel G.Adj] (J : Finset V) (σ : V → Fin
 def exc (G : SimpleGraph V) [DecidableRel G.Adj] (J : Finset V) (i : V) : Finset V :=
   (conn G J).filter fun s => ∃ z ∈ branch G J i, ¬G.Adj s z
 
-/-- Some branch refuses every proper coloring of the connectors. -/
+/-- For each proper coloring of the connectors, some branch refuses that coloring. -/
 lemma exists_not_fits (hF : Free G) (hG : Critical G K) (hJ : MaxIndep G J) (h5 : 5 ≤ J.card)
     {σ : V → Fin K} (hσ : Proper G J σ) : ∃ i ∈ J, ¬Fits G J σ i := by
   classical
@@ -338,9 +338,10 @@ lemma card_exc_ne_two (hF : Free G) (hG : Critical G K) (hJ : MaxIndep G J) (h5 
   · exact absurd (es.symm.trans (h2 ▸ e.trans (h1 ▸ et))) fab
   · rw [h1, h2]
 
-/-! ## The two tree components -/
+/-! ## Two disjoint sets of branches -/
 
-/-- A set of branches whose exceptions form a tree with no stubs. -/
+/-- Incidence and counting conditions on a nonempty set of branches. Each exception
+belongs to two branches in the set and to none outside it. Connectivity is not assumed. -/
 structure Tight (G : SimpleGraph V) [DecidableRel G.Adj] (J C : Finset V) : Prop where
   sub : C ⊆ J
   ne : C.Nonempty
@@ -543,15 +544,15 @@ lemma exists_two_tight (hF : Free G) (hJ : MaxIndep G J) (h5 : 5 ≤ J.card)
 def leaves (G : SimpleGraph V) [DecidableRel G.Adj] (J C : Finset V) : Finset V :=
   C.filter fun i => (exc G J i).card = 1
 
-/-- There are two tree components, each with at least three single-exception branches, and no
-branch is without an exception. -/
+/-- There exist two disjoint sets satisfying `Tight`, each with at least three branches that
+have a single exception. Every branch in `J` has an exception. -/
 theorem exists_six_leaves (hF : Free G) (hG : Critical G K) (hJ : MaxIndep G J) (h5 : 5 ≤ J.card)
     (cut : (conn G J).card + 2 ≤ J.card) :
     (∀ i ∈ J, (exc G J i).Nonempty) ∧
       ∃ C D : Finset V, Tight G J C ∧ Tight G J D ∧ Disjoint C D ∧
         3 ≤ (leaves G J C).card ∧ 3 ≤ (leaves G J D).card := by
   obtain ⟨C, D, hC, hD, dis⟩ := exists_two_tight hF hJ h5 cut
-  -- a tree component with two branches has a single-exception branch
+  -- A tight set with at least two branches has a single-exception branch.
   have leaf2 : ∀ C, Tight G J C → 1 < C.card → 1 < (leaves G J C).card := by
     intro C hC big
     have s := hC.sum

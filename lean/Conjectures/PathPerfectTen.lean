@@ -4,8 +4,7 @@ import Conjectures.PathPerfectForest
 # The ten-color range
 
 `results/cameron-clow-path-perfect-cut/TEN-COLORS.md`: a vertex-critical graph with no induced
-`P₃ + 3P₁`, at most nine colors short of coloring, and independence number at least five has a
-spanning path.
+`P₃ + 3P₁`, chromatic number at most ten and independence number at least five has a spanning path.
 -/
 
 namespace PathPerfectThreeIsolates
@@ -1472,9 +1471,8 @@ theorem Bad.false_of_le_nine (B : Bad G J K d) (hK : K ≤ 9) : False := by
   rw [(count σ proper sp y yF rest).1] at supply
   exact T.false_of_w_one B stuck (by lia) (by lia) count served
 
-/-- **Traceability through chromatic number ten.** A vertex-critical graph with no induced
-`P₃ + 3P₁` which cannot be colored with `K ≤ 9` colors, and whose independence number is at
-least five, has a spanning path. -/
+/-- A vertex-critical graph with no induced `P₃ + 3P₁`, chromatic number at most ten and
+independence number at least five has a spanning path. -/
 theorem exists_spanning_path_of_le_nine (hF : Free G) (hG : Critical G K) (hK : K ≤ 9)
     {I : Finset V} (hI : ∀ x ∈ I, ∀ y ∈ I, ¬G.Adj x y)
     (hmax : ∀ A : Finset V, (∀ x ∈ A, ∀ y ∈ A, ¬G.Adj x y) → A.card ≤ I.card)

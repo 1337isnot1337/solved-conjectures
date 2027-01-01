@@ -1,6 +1,6 @@
 # Tuza's conjecture: edge-interface packing profiles
 
-**Status:** exact gluing criteria, not a solution of unrestricted Tuza. Direct written self-audit only; no independent review, formal verification, or priority claim.
+**Status:** exact gluing criteria for Tuza’s conjecture. The original written self-audit predates the [partial Lean formalization](FORMALIZATION.md). The unrestricted conjecture remains open. No independent mathematical review or priority claim.
 
 ## Setting and exact packing optimization
 

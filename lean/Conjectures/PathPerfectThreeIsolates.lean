@@ -1384,8 +1384,8 @@ end Arc
 
 set_option maxHeartbeats 2000000 in
 -- The longest-cycle argument is one long proof with a large context.
-/-- A vertex-critical graph with no induced `P₃ + 3P₁` whose maximum independent set `I`, of size
-at least five, has at least `|I| - 1` vertices with two neighbors in `I` has a spanning path. -/
+/-- A vertex-critical `P₃ + 3P₁`-free graph with a maximum independent set `I` of size ≥ 5 has
+a spanning path if at least `|I| - 1` vertices outside `I` have two or more neighbors in `I`. -/
 theorem exists_spanning_path (hF : Free G) (hG : Critical G K) {I : Finset V}
     (hI : ∀ x ∈ I, ∀ y ∈ I, ¬G.Adj x y)
     (hmax : ∀ A : Finset V, (∀ x ∈ A, ∀ y ∈ A, ¬G.Adj x y) → A.card ≤ I.card)
@@ -2809,8 +2809,8 @@ lemma cutCondition_of_path {l : List V} (hl : IsPath G l) (all : ∀ v, v ∈ l)
 
 /-- **The cut criterion.** A vertex-critical graph with no induced `P₃ + 3P₁` and a maximum
 independent set `I` of size at least five has a spanning path if and only if deleting any vertex
-set `S` leaves at most `|S| + 1` components. Both are equivalent to `I` having at least `|I| - 1`
-vertices with two neighbors in it. -/
+set `S` leaves at most `|S| + 1` components. Both hold exactly when at least `|I| - 1` vertices
+outside `I` each have at least two neighbors in `I`. -/
 theorem spanning_path_tfae (hF : Free G) (hG : Critical G K) {I : Finset V}
     (hI : ∀ x ∈ I, ∀ y ∈ I, ¬G.Adj x y)
     (hmax : ∀ A : Finset V, (∀ x ∈ A, ∀ y ∈ A, ¬G.Adj x y) → A.card ≤ I.card)
