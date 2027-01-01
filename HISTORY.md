@@ -4,6 +4,18 @@
 
 New Lean modules prove [parts of the entropy theorem for curves with few self-intersections](results/geodesic-intersection-entropy/FORMALIZATION.md). On closed surfaces they give the exact rate for large budgets, assuming the theorems of Huber and Lalley. The main theorem is not proved in Lean.
 
+## 1 January 2027 — Partial Lean proof on Pythagorean averages
+
+New Lean modules prove [the vanishing and recurrence results for Pythagorean averages](results/pythagorean-averages/FORMALIZATION.md). A theorem of Frantzikinakis, Klurman and Moreira and one of Frantzikinakis and Mountakis are hypotheses. The lemma on prime counts is unconditional.
+
+## 1 January 2027 — Partial Lean proof on Bukh’s matrix realization problem
+
+New Lean modules prove [the fixed-degree theorem in degrees one and two](results/symmetric-powers-fixed-degree/FORMALIZATION.md) with explicit bounds, and the reduction from an exponent bound to a finite search. The theorem in higher degrees is not proved in Lean.
+
+## 1 January 2027 — Lean proof on the uniqueness threshold and invariant spanning trees
+
+New Lean modules prove that [several infinite clusters at the uniqueness threshold do not exclude an invariant random spanning tree](results/uniqueness-threshold-invariant-spanning-trees/FORMALIZATION.md). With the companion example this settles both directions of Question 11.31 of Lyons and Peres.
+
 ## 1 January 2027 — Radical test for quadratic 3-to-1 functions completed in Lean
 
 New Lean modules prove [the remaining implication of the radical test](results/quadratic-triplicate-functions/FORMALIZATION.md), from one good input to an order-three symmetry. They also prove the witness count and the density bound, which completes the partial formalization of 24 December. Both conjectures of Budaghyan, Ivkovic and Kaleyski remain open.

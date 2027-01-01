@@ -19,4 +19,4 @@ This reading covered the precision chosen before fixing a realization, adjoints 
 * At a bad prime the enlargement loses at most $`l`$ powers of $`p`$. The two changes of basis cost at most $`2k`$ more. An error in $`p^{l+2k}`$ on the enlarged lattice therefore becomes integral on the original lattice. At almost all primes the rational action itself can serve as the local representative, since the generator already preserves the lattice and the order is maximal.
 * In §4 of the proof, if $`J`$ and $`D`$ are fixed, the quotient of $`D\cap\mathop{\mathrm{End}}_{\mathbb Z} J`$ by $`D\cap\eta_i(R_i)`$ injects into $`A_i/R_i`$ under $`\eta_i^{-1}`$. Thus the bounded index controls the intersection even when $`R_i`$ varies.
 
-These are written arguments. They use no computational certificate. There is no Lean formalization or external referee report.
+These are written arguments. They use no computational certificate. There is no external referee report. A partial [Lean formalization](FORMALIZATION.md) came later.
