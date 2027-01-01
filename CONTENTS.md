@@ -937,7 +937,7 @@ These entries have later solutions, pending claims or earlier work that affects 
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Erdős on cap discrepancy under a distance product bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-spherical-cap-discrepancy/README.md) | If the maximum product of distances to $`n`$ points on the unit sphere is at most $`e^b`$ times the minimum, the largest absolute cap count discrepancy is $`(3b/2)^{1/3}n^{2/3}+O_B(\sqrt n)`$, uniformly for $`0\le b\le B`$. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-spherical-cap-discrepancy/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-spherical-cap-discrepancy/REVIEW.md) |
+| [Erdős on cap discrepancy under a distance product bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-spherical-cap-discrepancy/README.md) | If the maximum product of distances to $`n`$ points on the unit sphere is at most $`e^b`$ times the minimum, the largest absolute cap count discrepancy is $`(3b/2)^{1/3}n^{2/3}+O_B(\sqrt n)`$, uniformly for $`0\le b\le B`$. | ✅ Complete | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-spherical-cap-discrepancy/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-spherical-cap-discrepancy/REVIEW.md) · [Lean scope](results/erdos-spherical-cap-discrepancy/FORMALIZATION.md) |
 
 ## Planar rigidity at a specified placement
 

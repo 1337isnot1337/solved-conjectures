@@ -6309,6 +6309,10 @@ The Lean module [`CoffeySmith.lean`](../lean/Conjectures/CoffeySmith.lean) refut
 
 The Lean module [`SimmonsWeissHausdorff.lean`](../lean/Conjectures/SimmonsWeissHausdorff.lean) proves the theorem under one explicit hypothesis, Corollary 1.2(b) of Benoist and Quint (2011). It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/simmons-weiss-hausdorff/FORMALIZATION.md).
 
+## Erdős on cap discrepancy under a distance product bound
+
+The Lean module [`SphericalCapDiscrepancy.lean`](../lean/Conjectures/SphericalCapDiscrepancy.lean) proves the sharp cap discrepancy estimate, its asymptotic form and the stated consequences. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-spherical-cap-discrepancy/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

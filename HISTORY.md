@@ -1,5 +1,9 @@
 # History
 
+## 1 January 2027 — Lean proof on spherical cap discrepancy
+
+New Lean modules prove [the sharp cap discrepancy under a distance product bound](results/erdos-spherical-cap-discrepancy/FORMALIZATION.md), answering two questions of Erdős.
+
 ## 1 January 2027 — Lean proof on a question of Simmons and Weiss (partial)
 
 New Lean modules prove [the theorem on irrational translates of bounded-digit Cantor sets](results/simmons-weiss-hausdorff/FORMALIZATION.md) under one published theorem of Benoist and Quint.

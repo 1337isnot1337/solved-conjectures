@@ -2993,3 +2993,4 @@ import Conjectures.IlluminationSeveral
 import Conjectures.HallObstruction
 import Conjectures.CoffeySmith
 import Conjectures.SimmonsWeissHausdorff
+import Conjectures.SphericalCapDiscrepancy
