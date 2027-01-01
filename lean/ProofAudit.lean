@@ -21530,7 +21530,19 @@ run_cmd do
     `IlluminationPlanar.several_lower_odd,
     `IlluminationPlanar.illumination_smooth_several,
     `HallObstruction.radiusSq_le_distSq,
-    `HallObstruction.exists_small_permanent]
+    `HallObstruction.exists_small_permanent,
+    `SimmonsWeissHausdorff.irrational_translate,
+    `SimmonsWeissHausdorff.mobius_image,
+    `SimmonsWeissHausdorff.ae_mobius_of_branching,
+    `SimmonsWeissHausdorff.digitSet_regular,
+    `SimmonsWeissHausdorff.exists_hausdorff_law,
+    `SimmonsWeissHausdorff.ae_not_isCompact_closure_walk,
+    `SimmonsWeissHausdorff.ae_accumulation_invariant,
+    `SimmonsWeissHausdorff.zariskiDense_Gam,
+    `SimmonsWeissHausdorff.group_closure_Gam,
+    `SimmonsWeissHausdorff.isLatticeSL_Lam,
+    `SimmonsWeissHausdorff.translate_measure_pos,
+    `SimmonsWeissHausdorff.irrational_translate_full]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 621 ranked results:** ✅ 454 verified · 🟡🟢 113 partial · ⬜ 54 none
+**Lean proofs of the 621 ranked results:** ✅ 454 verified · 🟡🟢 114 partial · ⬜ 53 none
 ## Results
 
 The table counts results. A single entry can address several questions or strengthen an earlier answer. The symbols describe Lean coverage of the listed result. See [proof credits](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/prior-art-audit-20261214/lean-credit.md), [third catalogue review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/third-catalogue-review-20261228.md) and [priority corrections](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/priority-20261228.md).
@@ -137,7 +137,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **141.** [Aougab–Souto’s conjecture on the number of curve types](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/curve-type-growth/README.md) | ⬜ | **427.** [Steinerberger’s closed-geodesic compactness problem](results/steinerberger-closed-geodesic-compactness/) | ✅ |
 | **142.** [Parlier on the entropy of curves with bounded self-intersection](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/geodesic-intersection-entropy/README.md) | ⬜ | **428.** [Mauldin’s circle subgroup problem](results/mauldin-circle-origami/) | ✅ |
 | **143.** [Bin–Fuladi–de Mesmay–Tinarrage on universal families for pants decompositions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/universal-pants-families/README.md) | ⬜ | **429.** [The Steiner triple system sail problem](results/steiner-triple-system-sail/) | ✅ |
-| **144.** [Baader–Jörg–Kosanović on the growth of sparse curve systems](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/sparse-curve-systems/README.md) | ⬜ | **430.** [Simmons–Weiss’s Hausdorff-measure question](results/simmons-weiss-hausdorff/) | ⬜ |
+| **144.** [Baader–Jörg–Kosanović on the growth of sparse curve systems](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/sparse-curve-systems/README.md) | ⬜ | **430.** [Simmons–Weiss’s Hausdorff-measure question](results/simmons-weiss-hausdorff/) | 🟡 |
 | **145.** [Baader–Jörg–Kosanović on dense curve systems](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/dense-curve-systems/README.md) | ⬜ | **431.** [Karp–Vishnyakova–Zhang's gamma-quotient conjecture](results/kvz-gamma-quotient/) | ✅ |
 | **146.** [Baader–Jörg–Parlier on the crossing number of polynomial curve systems](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polynomial-curve-systems/README.md) | ⬜ | **432.** [Bressoud–Goulden’s unimodality conjecture](results/bressoud-goulden-unimodality/) | ✅ |
 | **147.** [Girão–Illingworth–Scott–Wood on the growth of non-homotopic multigraphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/non-homotopic-multigraph-growth/README.md) | ⬜ | **433.** [Erdős–Loxton’s primorial chain sums](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-loxton-chain-sums/README.md) | 🟡 |

@@ -12995,6 +12995,15 @@ modules=(
   Conjectures.IlluminationPlanar
   Conjectures.IlluminationSeveral
   Conjectures.HallObstruction
+  Conjectures.SimmonsWeissHausdorff.Arithmetic
+  Conjectures.SimmonsWeissHausdorff.Basic
+  Conjectures.SimmonsWeissHausdorff.Covolume
+  Conjectures.SimmonsWeissHausdorff.Dim
+  Conjectures.SimmonsWeissHausdorff.Lattice
+  Conjectures.SimmonsWeissHausdorff.Regular
+  Conjectures.SimmonsWeissHausdorff.Trials
+  Conjectures.SimmonsWeissHausdorff.Walk
+  Conjectures.SimmonsWeissHausdorff
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

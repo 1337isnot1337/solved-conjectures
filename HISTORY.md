@@ -1,5 +1,9 @@
 # History
 
+## 1 January 2027 — Lean proof on a question of Simmons and Weiss (partial)
+
+New Lean modules prove [the theorem on irrational translates of bounded-digit Cantor sets](results/simmons-weiss-hausdorff/FORMALIZATION.md) under one published theorem of Benoist and Quint.
+
 ## 1 January 2027 — The Hall obstruction (partial)
 
 For real matrices with unit row and column sums, [Lean checks the sharp distance to supports without a perfect matching](results/real-van-der-waerden-radius/FORMALIZATION.md) and a strict upper bound on the radius for orders at least three.
