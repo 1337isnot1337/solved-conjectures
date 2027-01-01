@@ -13353,6 +13353,39 @@ modules=(
   Conjectures.QuadraticTriplicateRadicalTest.Density
   Conjectures.QuadraticTriplicateRadicalTest.GF64
   Conjectures.QuadraticTriplicateRadicalTest
+  Conjectures.UniquenessThresholdSpanningTrees.AutTree
+  Conjectures.UniquenessThresholdSpanningTrees.Average
+  Conjectures.UniquenessThresholdSpanningTrees.Barrier
+  Conjectures.UniquenessThresholdSpanningTrees.Cells
+  Conjectures.UniquenessThresholdSpanningTrees.Clusters
+  Conjectures.UniquenessThresholdSpanningTrees.Const
+  Conjectures.UniquenessThresholdSpanningTrees.Critical
+  Conjectures.UniquenessThresholdSpanningTrees.Cross
+  Conjectures.UniquenessThresholdSpanningTrees.CrossLaw
+  Conjectures.UniquenessThresholdSpanningTrees.Cut
+  Conjectures.UniquenessThresholdSpanningTrees.CutLaw
+  Conjectures.UniquenessThresholdSpanningTrees.Extinct
+  Conjectures.UniquenessThresholdSpanningTrees.FaceUnique
+  Conjectures.UniquenessThresholdSpanningTrees.FreeForest
+  Conjectures.UniquenessThresholdSpanningTrees.Gam
+  Conjectures.UniquenessThresholdSpanningTrees.Glue
+  Conjectures.UniquenessThresholdSpanningTrees.Graph
+  Conjectures.UniquenessThresholdSpanningTrees.Jump
+  Conjectures.UniquenessThresholdSpanningTrees.Lam
+  Conjectures.UniquenessThresholdSpanningTrees.Lemmas
+  Conjectures.UniquenessThresholdSpanningTrees.LowerBound
+  Conjectures.UniquenessThresholdSpanningTrees.NodeLaw
+  Conjectures.UniquenessThresholdSpanningTrees.Nodes
+  Conjectures.UniquenessThresholdSpanningTrees.OneEnd
+  Conjectures.UniquenessThresholdSpanningTrees.PathSum
+  Conjectures.UniquenessThresholdSpanningTrees.Perc
+  Conjectures.UniquenessThresholdSpanningTrees.SpanTree
+  Conjectures.UniquenessThresholdSpanningTrees.Stable
+  Conjectures.UniquenessThresholdSpanningTrees.Tree
+  Conjectures.UniquenessThresholdSpanningTrees.TwoSets
+  Conjectures.UniquenessThresholdSpanningTrees.Upper
+  Conjectures.UniquenessThresholdSpanningTrees.Words
+  Conjectures.UniquenessThresholdSpanningTrees
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
