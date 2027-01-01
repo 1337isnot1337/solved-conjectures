@@ -2986,3 +2986,4 @@ import Conjectures.GyiresRankTwo.Peak
 import Conjectures.GyiresRankTwo.Main
 import Conjectures.LinearArboricityBlowups
 import Conjectures.HalfFlowFactors
+import Conjectures.FranklStrips

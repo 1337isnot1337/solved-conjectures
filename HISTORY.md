@@ -1,5 +1,9 @@
 # History
 
+## 1 January 2027 — Frankl’s conjecture on repeated layers (partial)
+
+[Lean proves conditional rarity](results/frankl-conditional-path-occupancy/FORMALIZATION.md) for one label deep inside the strip. The label and margin work in every finite host. A sufficiently long strip has an adjacent pair of rare vertices.
+
 ## 1 January 2027 — Half-flow pairs on prescribed factors (partial)
 
 Lean checks when boundary values extend around each cycle. It also proves the pentagon and hexagon rules and gives a sufficient colouring condition for smoothing even cycles in a finite factor of pentagons and even cycles. See the [formalization and remaining gaps](results/tutte-five-flow-short-cycle-factors/FORMALIZATION.md).

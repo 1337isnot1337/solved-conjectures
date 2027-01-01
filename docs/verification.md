@@ -1320,7 +1320,7 @@ Run `python3 results/standard-simplex/check_tetrahedron.py` for the rational est
 
 ## Frankl’s conjecture: conditional occupancy along induced paths
 
-[Proof and audit](../results/frankl-conditional-path-occupancy/PROOF.md). Conditional bounds, uniform weighted limits and repeated bipartite strips with arbitrary within-color interfaces. A separate note reproduces [Nelson Daniel Spence’s counterexample](https://doi.org/10.5281/zenodo.20800102) to an auxiliary heavy-column theorem. This matrix is outside the union-closed case. The unconditioned rare-vertex existence in this class is already known. Direct written audit only; no formal or independent verification.
+[Proof and audit](../results/frankl-conditional-path-occupancy/PROOF.md). Conditional bounds, uniform weighted limits and repeated bipartite strips with arbitrary within-color interfaces. A separate note reproduces [Nelson Daniel Spence’s counterexample](https://doi.org/10.5281/zenodo.20800102) to an auxiliary heavy-column theorem. This matrix is outside the union-closed case. The unconditioned rare-vertex existence in this class is already known. The [strip formalization](../results/frankl-conditional-path-occupancy/FORMALIZATION.md) proves conditional rarity and a rare edge. The [separate path proofs](https://github.com/1337isnot1337/solved-conjectures/blob/19cd50c37ece52c412f1e9433ed1701d2fc1e1e1/research/frankl-conditional-path-occupancy/PathFibres.lean#L189-L208) on the research branch cover the half and 16/37 bounds. The weighted path limit, explicit margins and balanced refinement are outside these proofs. No independent review.
 
 ## Stanley’s tree-isomorphism conjecture: joint core reconstruction
 
