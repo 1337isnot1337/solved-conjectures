@@ -6321,6 +6321,10 @@ The Lean module [`ConstantinescuSewing.lean`](../lean/Conjectures/Constantinescu
 
 The Lean module [`KrillTreeErdosPosa.lean`](../lean/Conjectures/KrillTreeErdosPosa.lean) proves the thresholds for trees and the failure of the equivalence in Problem 1.21. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/krill-tree-erdos-posa/FORMALIZATION.md).
 
+## Erdős–Reddy on rational approximation at a finite limit
+
+The Lean module [`ErdosReddyRational.lean`](../lean/Conjectures/ErdosReddyRational.lean) proves that the errors can tend to zero arbitrarily slowly, and the matching rates under power decay and derivative signs. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-reddy-monotone-rational-approximation/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

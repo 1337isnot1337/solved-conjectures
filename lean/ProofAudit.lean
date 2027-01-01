@@ -21626,7 +21626,21 @@ run_cmd do
     `KrillTreeErdosPosa.tree_separation_iff,
     `KrillTreeErdosPosa.properSelf_of_isFirstRV,
     `KrillTreeErdosPosa.exists_kappaEPP_not_EPP,
-    `KrillTreeErdosPosa.problem_1_21_not_equivalent_le]
+    `KrillTreeErdosPosa.problem_1_21_not_equivalent_le,
+    `ErdosReddyRational.theorem1,
+    `ErdosReddyRational.theorem1_tendsto_zero,
+    `ErdosReddyRational.erdos_reddy_problem_nine,
+    `ErdosReddyRational.not_erdos_reddy_problem_nine,
+    `ErdosReddyRational.eq_const_of_bounded_ray,
+    `ErdosReddyRational.theorem2_upper,
+    `ErdosReddyRational.theorem2_examples,
+    `ErdosReddyRational.theorem2_examples_increasing,
+    `ErdosReddyRational.increasing_upper,
+    `ErdosReddyRational.increasing_sharp,
+    `ErdosReddyRational.lemma3,
+    `ErdosReddyRational.gonchar_estimate,
+    `ErdosReddyRational.obstruction,
+    `ErdosReddyRational.not_monotone_example]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

@@ -13090,6 +13090,26 @@ modules=(
   Conjectures.KrillTreeErdosPosa.TreeTheorems
   Conjectures.KrillTreeErdosPosa.Unroot
   Conjectures.KrillTreeErdosPosa
+  Conjectures.ErdosReddyRational.Asymptotic
+  Conjectures.ErdosReddyRational.Basic
+  Conjectures.ErdosReddyRational.Bernstein
+  Conjectures.ErdosReddyRational.Construction
+  Conjectures.ErdosReddyRational.Cutoff
+  Conjectures.ErdosReddyRational.Differences
+  Conjectures.ErdosReddyRational.Examples
+  Conjectures.ErdosReddyRational.Factor
+  Conjectures.ErdosReddyRational.Growth
+  Conjectures.ErdosReddyRational.Lemma3
+  Conjectures.ErdosReddyRational.LocalApprox
+  Conjectures.ErdosReddyRational.MittagLeffler
+  Conjectures.ErdosReddyRational.Newman
+  Conjectures.ErdosReddyRational.Obstruction
+  Conjectures.ErdosReddyRational.Oscillator
+  Conjectures.ErdosReddyRational.RealDeriv
+  Conjectures.ErdosReddyRational.Tail
+  Conjectures.ErdosReddyRational.TheoremTwo
+  Conjectures.ErdosReddyRational.Upper
+  Conjectures.ErdosReddyRational
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

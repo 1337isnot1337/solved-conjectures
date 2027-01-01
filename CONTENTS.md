@@ -1003,7 +1003,7 @@ These entries have later solutions, pending claims or earlier work that affects 
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Erdős–Reddy on rational approximation at a finite limit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-reddy-monotone-rational-approximation/README.md) | For every positive type at order $`1/2`$, an entire function can increase strictly from 1 to 2 while the best rational approximation of its reciprocal converges arbitrarily slowly. Power decay and derivative signs give matching rates. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-reddy-monotone-rational-approximation/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-reddy-monotone-rational-approximation/REVIEW.md) |
+| [Erdős–Reddy on rational approximation at a finite limit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-reddy-monotone-rational-approximation/README.md) | For every positive type at order $`1/2`$, an entire function can increase strictly from 1 to 2 while the best rational approximation of its reciprocal converges arbitrarily slowly. Power decay and derivative signs give matching rates. | ✅ Complete | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-reddy-monotone-rational-approximation/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-reddy-monotone-rational-approximation/REVIEW.md) · [Lean scope](results/erdos-reddy-monotone-rational-approximation/FORMALIZATION.md) |
 
 ## Hard-core occupancy and the degree sequence
 
