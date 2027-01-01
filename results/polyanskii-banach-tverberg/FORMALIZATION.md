@@ -1,10 +1,16 @@
 # Lean formalization
 
-[`BanachTverberg.lean`](../../lean/Conjectures/BanachTverberg.lean) checks the supremum-norm value `1/2`, the universal ceiling and the even-`k` value in finite-dimensional `ℓ₁` from the [written proof](PROOF.md). It is partial.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3948) with Claude.
+
+**Status: partial.** [`BanachTverberg.lean`](../../lean/Conjectures/BanachTverberg.lean) checks the universal ceiling, the supremum-norm value `1/2` and a finite-dimensional `ℓ₁` construction from the [written proof](PROOF.md). The construction attains the ceiling for even `k` under the within-class diameter convention.
 
 ## Definitions
 
-`q j i` is point `i` of colour class `j`. A transversal partition is a family `σ` of permutations, and `part q σ a` lists the points of part `a`. `Meets q σ o ρ` says that the closed ball of radius `ρ` about `o` meets the convex hull of every part. A bound `R(X, k, r) ≤ c` is stated as: for colour classes of diameter at most `D`, every `σ` has a ball of radius `c D`. A lower bound is stated by colour classes for which every ball meeting all parts has radius at least `c D`.
+In the written problem each of `r ≥ 1` colour classes has `k ≥ 2` points. The point `q j i` is point `i` of class `j`. A permutation `σ j` of each class sends one point to each part. The list `part q σ a` contains the points in part `a`.
+
+The proposition `Meets q σ o ρ` says that the closed ball of radius `ρ` about `o` meets the convex hull of every part. The upper bounds work for every transversal partition. For the lower bounds the proof supplies distinct points and bounds the radius for every partition and every such ball.
+
+In the within-class convention, `D` bounds distances between points of the same colour. In the between-class convention, `D` bounds distances between points of different colours and `r ≥ 2`.
 
 ## Checked statements
 
@@ -12,9 +18,9 @@
 | --- | --- |
 | `BanachTverberg.ceiling`, `ceiling_inter` | In every real normed space the radius `(k − 1)/k · D` suffices, in both normalizations. |
 | `BanachTverberg.half_upper`, `half_upper_inter` | For bounded continuous real functions on any space the radius `D/2` suffices, in both normalizations. |
-| `BanachTverberg.half_lower` | On every infinite normal `T₁` space the radius `D/2` is needed, with `D = 2`. |
-| `BanachTverberg.l1_lower` | In a finite-dimensional `ℓ₁` space the radius `(k − 1)/(2(k − ⌊k/2⌋)) · D` is needed. |
-| `BanachTverberg.l1_even` | For even `k` the constant there is exactly `(k − 1)/k`. |
+| `BanachTverberg.half_lower` | For bounded continuous real functions on an infinite normal `T₁` space, there are distinct points at pairwise distance at most 2 for which every ball meeting all parts has radius at least 1. |
+| `BanachTverberg.l1_lower` | Let `m = ⌊k/2⌋`. In `ℓ₁` on `r · binom(k, m)` coordinates, some configuration with within-class distances at most `D > 0` requires radius at least `(k − 1) D / (2(k − m))`. |
+| `BanachTverberg.l1_even` | For even `k`, the same space contains a configuration where the least radius for each partition is exactly `(k − 1) D / k`. |
 
 The supremum-norm theorems cover `ℓ∞`, as functions on a discrete `ℕ`, and `C([0,1])`. The lower bound places the sign vectors on points of the space by the Tietze extension theorem. The `ℓ₁` theorems use `PiLp 1` over a finite index.
 
@@ -34,5 +40,3 @@ On 31 December 2026 we searched the shared `lean` package and `integrations/` on
 ## Checks
 
 The module builds with warnings as errors, and `scripts/verify_lean_target.py` passes on the seven theorems above: only `propext`, `Classical.choice` and `Quot.sound`, with stock-kernel replay. No independent review of the statements has been made.
-
-[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3948) with Claude.

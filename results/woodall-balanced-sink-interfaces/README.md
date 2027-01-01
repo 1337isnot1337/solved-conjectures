@@ -2,7 +2,7 @@
 
 **Status:** Partial result on an open problem.
 
-**Lean status:** none. Direct written self-audit only; no independent review or priority claim.
+**Lean status:** partial. [Lean proves](FORMALIZATION.md) the capping and gluing theorem. It does not prove the planarity statement or the example family. No independent review or priority claim.
 
 Full local dijoin packings glue across arbitrary balanced single-sink interfaces, with planar capping for connected blocks. The result yields a structural reduction and examples with unbounded discrepancy. Unrestricted Woodall remains open.
 

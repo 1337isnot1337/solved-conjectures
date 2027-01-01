@@ -4,7 +4,6 @@ These results have no checked Lean proof of the stated claim or of a step in its
 
 | Note | Status | Checked scope and remaining gap |
 | --- | --- | --- |
-| Banakh–Protasov on cellular coarse structures | Not formalized | [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cellular-coarse-structures/PROOF.md) of the answers to Problems 2.7 to 2.10 of Banakh and Protasov. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cellular-coarse-structures/REVIEW.md) describes the independent internal check. |
 | An unbranched level curve of infinite length for a bounded analytic function | Not formalized | [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unbranched-level-curve/PROOF.md) of the construction. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/unbranched-level-curve/REVIEW.md) lists the readings. |
 | Berndtsson’s conjecture on zeros close to the reals | Not formalized | [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/berndtsson-zeros-near-reals/PROOF.md) that the conjecture is false in all dimensions $`n\ge2`$, with a sharp replacement. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/berndtsson-zeros-near-reals/REVIEW.md) describes the independent internal checks. |
 | Ransford’s question on power series bounded on their singular set | Not formalized | Later proof of an earlier result, unranked. [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ransford-singular-set/PROOF.md) for every closed singular set. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ransford-singular-set/REVIEW.md) lists the readings. |
@@ -22,7 +21,6 @@ These results have no checked Lean proof of the stated claim or of a step in its
 | Reid on primitive groups with finite suborbits | Not formalized | [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/primitive-group-not-well-founded/PROOF.md) that a primitive closed permutation group with finite suborbits need not be well-founded in the sense of Reid, even if it is topologically simple and one-ended. |
 | Metsch’s conjecture on lines blocking the planes of PG(5,q) | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/metsch-plane-blockers/proof.md) for all prime powers. For $`q=2`$ and $`q=3`$ part of the case analysis is a [finite search](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/metsch-plane-blockers/small_fields.py) with a SAT solver. The proof has no Lean formalization. |
 | Anil Kumar–Prajapati on Tallini’s partial ovoid bound | Not formalized | [Strictness](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/tallini-strict.md) and the stronger upper bounds use finite geometry. Five scripts check examples of the projection counts, plane interpolation, digit and [trace constructions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tallini-partial-ovoids/cubic-lift.md). The proofs have no Lean formalization. |
-| Lambie-Hanson and Soukup’s maximal triangle-free colourings | Not formalized | [Category bound and CH constructions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/maximal-triangle-free-colourings/COLUMNS.md) and [strict inequality after Sacks forcing](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/maximal-triangle-free-colourings/SACKS.md). The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/maximal-triangle-free-colourings/REVIEW.md) identifies both written proofs. |
 | Lambie-Hanson–Uhrik’s regressive Hajnal–Máté problem | Not formalized | [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/regressive-hajnal-mate/SEPARATION.md) of the relative consistency of an HM graph with no regressive HM graph in the same model. [Independent checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/regressive-hajnal-mate/REVIEW.md) cover the preservation argument and final coloring. |
 | Reciprocal sums after a block of powers of two | Not formalized | [Prescribed minimum](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-876-reciprocal-threshold/THIRD.md) · [Fixed block](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-876-reciprocal-threshold/SHARP.md) · [Growing block](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-876-reciprocal-threshold/UNIFORM.md) · [First-term transition](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-876-reciprocal-threshold/TRANSITION.md) · [Near equality](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-876-reciprocal-threshold/RANKS.md) · [Arbitrary prefix](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-876-reciprocal-threshold/ESCAPE.md) · [Bounded window](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-876-reciprocal-threshold/WINDOW.md) · [Measurable case](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-876-reciprocal-threshold/REGULAR.md). The 2.10 question is open. |
 | Squares of totally real quintics of even discriminant | Not formalized | [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/quintic-squares/PROOF.md) for every even polynomial discriminant. The odd case is open. |
@@ -42,7 +40,6 @@ These results have no checked Lean proof of the stated claim or of a step in its
 | Csáki–Erdős–Révész on ranked excursions | Not formalized | [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/csaki-erdos-revesz-excursion-coverage/PROOF.md). The sharp test addresses Question 1. Question 2 is included as a consequence. |
 | Erdős–Purdy on similar triangles on a sphere | Not formalized | [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-spherical-triangles/PROOF.md). The optimal exponent on a sphere and the unrestricted problem remain open. |
 | Fischler and Rivoal on rational approximation to E-values | Not formalized | [Degree bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fischler-rivoal-e-values/DEGREES.md) and [continued fractions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fischler-rivoal-e-values/CONTINUED.md) assuming the real box theorem. [Written checks and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fischler-rivoal-e-values/REVIEW.md). |
-| Chung–Erdős–Graham on common graph decompositions | Not formalized | [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/chung-erdos-graham-ulam-decompositions/PROOF.md). The formulas apply to ordinary graphs of sufficiently large order. The result includes the square-root correction to the full-family maximum. |
 | Erdős on cap discrepancy under a distance product bound | Not formalized | [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-spherical-cap-discrepancy/PROOF.md). Matching configurations may have distinct points whenever the budget is positive. The sharp order at equality remains open here. |
 | Erdős–Révész on exact visit counts | Not formalized | [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-occupation-counts/PROOF.md). The normalized comparison is simultaneous. The unscaled test allows the exceptional null set to depend on the prescribed sequence. |
 | Erdős–Purdy triangle maxima in even dimensions | Not formalized | [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-triangle-shapes/PROOF.md). These are eventual exact results in even dimensions. The odd-dimensional problem remains open. |
@@ -155,41 +152,32 @@ These results have no checked Lean proof of the stated claim or of a step in its
 | Erdős Matching Conjecture for matroid bases and covers | Not formalized | [Matroid basis families and covers by threshold conditions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-matching-matroid-bases/README.md). |
 | Linial’s path-partition conjecture: joins and substitutions | Not formalized | [Complete bidirected joins, module replacement and transfer through special quotients](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/linial-path-partition-join-closure/README.md). |
 | 1/3–2/3 conjecture | Not formalized | [Total variation for the law of a whole segment of a linear extension](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-third-two-thirds/README.md). |
-| Alon–Tarsi conjecture: fixed autotopism strata | Not formalized | [The signed contribution of strata with even row and column cycles](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/alon-tarsi-autotopism-signed-strata/README.md). |
 | Bollobás–Eldridge–Catlin conjecture | Not formalized | [Packing against matched clusters arranged in cycle factors](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bec-matched-triangle-factors/README.md). |
 | Behzad–Vizing Total Colouring Conjecture | Not formalized | [Gluing criteria and matching certificates for total colorings](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/behzad-vizing-total-coloring/README.md). |
 | Berge’s strong path-partition conjecture: directed cographs | Not formalized | [Optimal path partitions with a prescribed parameter in directed cographs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/berge-strong-directed-cographs/README.md). |
-| Cereceda’s conjecture: weighted recoloring fibers | Not formalized | [Synchronized colorings and distances in weighted fibers](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cereceda-weighted-recoloring-fibers/README.md). |
 | Erdős and Szekeres on the least binomial gcd | Not formalized | [Exceptional integers and a divisor argument in part (iii)](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-700-binomial-gcd/README.md). |
 | Erdős–Hajnal local triangles and global cliques | Not formalized | [Lower exponent 8/19 for a clique forced by the local triangle condition](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-813-local-triangle/README.md). |
 | Shapiro’s separated generators | Not formalized | [Separated products and the conditional number-field bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-951-shapiro/README.md). |
 | Erdős–Gyárfás conjecture: mixed triangle blow-ups and fractional cycle double covers | Not formalized | [Fractional cycle double cover bound for cubic skeletons whose mixed triangle blow-up has no cycle of length 4, 8 or 16](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-gyarfas-mixed-cycle-double-covers/README.md). |
-| Five-cycle double cover conjectures: universal cubic replacements | Not formalized | [Boundary replacements for cubic graphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/five-cycle-double-cover-universal-boundary/README.md). |
 | Frankl’s conjecture: conditional occupancy along induced paths | Not formalized | [Occupancy of adjacent vertices on induced paths under conditioning](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/frankl-conditional-path-occupancy/README.md). |
-| Gallai’s path decomposition conjecture: uniform independent blow-ups | Not formalized | [Path partitions of uniform independent blow-ups and the exact value for cycles](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gallai-uniform-independent-blowups/README.md). |
 | Turán numbers of generalized stars | Not formalized | [Constant-factor estimates for degree lists and stabilization under padding](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/generalized-stars/README.md). |
 | Gilbreath’s conjecture: interior prime windows | Not formalized | [Sieve estimates for windows of consecutive primes](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gilbreath-prime-window-sieve/README.md). |
-| Gyárfás–Lehel tree packing conjecture: nested labels | Not formalized | [Packing criteria with nested labels](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gyarfas-lehel-nested-label-packing/README.md). |
 | Tree chromatic Ramsey numbers | Not formalized | [A linear estimate for a restricted family of rooted trees](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gyarfas-tree-ramsey/README.md). |
 | Hadamard conjecture: sparse cut certificates | Not formalized | [Completion from a certificate for the residual cut distances](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hadamard-sparse-cut-certificates/README.md). |
 | Hajós’ cycle decomposition conjecture | Not formalized | [Reductions across even cuts with few repeated endpoints](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hajos-cycle-decomposition/README.md). |
 | Illumination of products and bodies with nearly cubical projections | Not formalized | [Product bodies and the criterion using a nearly cubical projection](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/illumination-smooth-planar-products/README.md). |
 | Kelly–Ulam reconstruction conjecture: non-main spectral width | Not formalized | [Reconstruction under a restriction on the non-main spectrum](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kelly-ulam-nonmain-spectral-width/README.md). |
 | Linear arboricity conjecture: anchored independent blow-ups | Not formalized | [Independent blow-ups with specified cycle anchors](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/linear-arboricity-anchored-blowups/README.md). |
-| List Edge-Coloring Conjecture | Not formalized | [When the line graph of a regular graph admits a kernel-perfect orientation at the exact outdegree budget](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/list-edge-coloring/README.md). |
-| Loebl–Komlós–Sós conjecture: high-degree cores | Not formalized | [Embedding trees under an extra density condition on vertices of high degree](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/loebl-komlos-sos-high-degree-cores/README.md). |
 | Lovász’s Hamiltonian path conjecture: alternating endpoint lifts | Not formalized | [Lifting a spanning path using terminal orbits](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/lovasz-alternating-endpoint-lifts/README.md). |
 | Mubayi’s non-jump interval question | Not formalized | [Initial intervals of non-jumps for uniformities five through nine, extending the known range from ten onward](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mubayi-initial-interval/README.md). |
 | Reed’s ω, Δ, χ conjecture: substitution surplus | Not formalized | [Sufficiently large substitutions on connected quotients with a bounded number of modules, each satisfying Reed’s bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/reed-chromatic-substitution-surplus/README.md). |
 | Rota’s basis conjecture: common-reference exchange distance | Not formalized | [Sufficient conditions based on exchange distances to a common reference basis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rota-basis-common-reference-distance/README.md). |
 | Stanley’s tree-isomorphism conjecture: joint core reconstruction | Not formalized | [Recovery of the joint cut profile of a proper core with separated divisible weights from the chromatic symmetric function](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stanley-joint-core-reconstruction/README.md). |
-| Tutte’s 5-flow conjecture: prescribed short-factor half-flow pairs | Not formalized | [Criteria for a half-flow pair with a prescribed short-cycle factor](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tutte-five-flow-short-cycle-factors/README.md). |
 | Tutte’s 3-flow conjecture | Not formalized | [Two edge-disjoint routings of a common pairing of odd terminals](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tutte-three-flow/README.md). |
 | Tuza's conjecture | Not formalized | [Transfer across shared-edge interfaces](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tuza-conjecture/README.md). |
 | Tuza’s conjecture: single-spine triangles | Not formalized | [The conflict graph and page blocking for single-spine triangles](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tuza-single-spine-triangles/README.md). |
 | Simultaneous Ulam decompositions in higher uniformity | Not formalized | [Simultaneous bounds for several simple uniform hypergraphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ulam-multiple-decompositions/README.md). |
 | Vizing’s domination conjecture: representative-cross projections | Not formalized | [Representative projections for domination-preserving quotients](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/vizing-representative-projections/README.md). |
-| Woodall’s conjecture: balanced single-sink interfaces | Not formalized | [Combining dijoin packings at a balanced single-sink interface](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/woodall-balanced-sink-interfaces/README.md). |
 
 ## Notes on individual results
 
@@ -245,10 +233,6 @@ The [reduction and finite test bounds](../results/shannon-capacity/) have writte
 
 The [slope classification](../results/relay-initial-slope/) and [finite-length converse](../results/relay-initial-slope/TWO-AUXILIARIES.md) have no Lean formalization. The [scope audit](../results/relay-initial-slope/AUDIT.md) distinguishes the slope criterion from the general relay capacity problem.
 
-### Five-cycle double cover conjectures: exact cubic boundary replacements
-
-[Ordinary boundary proof](../results/five-cycle-double-cover-universal-boundary/PROOF.md) and [orientable boundary proof](../results/five-cycle-double-cover-universal-boundary/ORIENTABLE-BOUNDARY.md). Exact cubic replacements preserve every prescribed exterior cover. The signed topology works for every palette of at least five members. Both unrestricted conjectures remain open. Direct written audit only; no independent review or formal verification.
-
 ### Rota’s basis conjecture: common-reference exchange distance
 
 [Proof and audit](../results/rota-basis-common-reference-distance/PROOF.md). Latin completion and a rank-two repair handle total exchange distance at most n; the local lemma extends to superlinear defects and gives universal last rows under explicit sparsity hypotheses. Direct written audit only; no independent review or formal verification.
@@ -261,9 +245,9 @@ The [component and extension theorems](../results/erdos-nesetril/) have written 
 
 The [partial theorem](../results/gnrs-edge-sums/) has a written proof and [finite checks](../results/gnrs-edge-sums/audit.md). It is not formalized.
 
-### Tutte’s 5-flow conjecture: prescribed short-factor half-flow pairs
+### Tutte’s 5-flow conjecture and short factors
 
-[Proof and audit](../results/tutte-five-flow-short-cycle-factors/PROOF.md). Exact local matching-flow criterion, the pentagon-quotient equivalence, and strand and Hall-slot constructions, sharp pentagon thresholds, and odd-cycle routing. Direct written audit only; no independent review or formal verification.
+The [hexagon criterion, smoothing and Hall slot tests](../results/tutte-five-flow-short-cycle-factors/PROOF.md), [pair thresholds](../results/tutte-five-flow-short-cycle-factors/PENTAGON-PAIR-THRESHOLD.md) and [odd-cycle routing](../results/tutte-five-flow-short-cycle-factors/ODD-FACTOR-ROUTING.md) remain outside Lean. The general conjecture remains open.
 
 ### Erdős–Gyárfás conjecture: mixed triangle blow-ups and fractional cycle double covers
 
@@ -297,9 +281,9 @@ The [approximate character theorem](../results/ryser-latin-square/) is a written
 
 [Matroid bases and covers](../results/erdos-matching-matroid-bases/). The written proofs cover matroid bases, thresholds of bounded total cost, Schubert matroid nonbases and unions of two tests. A [second Codex worker](https://github.com/1337isnot1337/solved-conjectures/pull/2470#issuecomment-7718646157) reviewed the arguments. These local proofs have no external refereeing or Lean verification. Rasmus Hjulskov’s [Lean theorem](https://github.com/rasmushjulskov/erdos-matching-conjecture/blob/ea93ec7369cd69b7a527b2a4f7c30b320c037902/proof/Statements.lean#L11-L18) gives the extremal value for ordinary uniform families in the full parameter range.
 
-### Alon–Tarsi conjecture: fixed autotopism strata
+### Alon–Tarsi conjecture: subclass counts and cuts
 
-[Proof and audit](../results/alon-tarsi-autotopism-signed-strata/PROOF.md). Structural parity and exact quotient counts for labeled symmetry strata only. No independent review or formalization.
+[Section 4](../results/alon-tarsi-autotopism-signed-strata/PROOF.md) counts a particular subclass for even quotient sizes. The parametrization of equivariant squares and the [two-edge-cut rules](../results/alon-tarsi-autotopism-signed-strata/TWO-EDGE-CUTS.md) also remain outside Lean. No independent review.
 
 ### Kelly–Ulam reconstruction conjecture: non-main spectral width
 
@@ -321,13 +305,9 @@ The [approximate character theorem](../results/ryser-latin-square/) is a written
 
 [Proof and audit](../results/gallai-uniform-independent-blowups/ENDPOINT-ABSORPTION.md). Exact signed slot allocation for fixed lifts and simultaneous Euler-tour sign balance. Restricted partial result only; no independent review or Lean work.
 
-### Loebl–Komlós–Sós conjecture: high-degree cores
+### Loebl–Komlós–Sós conjecture: the high-core density theorem
 
-[Proofs and audit](../results/loebl-komlos-sos-high-degree-cores/README.md). Multiple rounds of leaf absorption, exact high-core boundary via Erdős–Sós rigidity, and a long-arm nonedge relay. Partial only; no independent mathematical review, Lean formalization, or priority claim.
-
-### Gallai’s path decomposition conjecture: uniform independent blow-ups
-
-[Proof and audit](../results/gallai-uniform-independent-blowups/PROOF.md). No Lean formalization or independent review. Restricted result only.
+[Proof and audit](../results/loebl-komlos-sos-high-degree-cores/HIGH-CORE-BOUNDARY.md). The median-degree condition and average degree at least k − 4 among the high vertices suffice for all k-edge trees. The density argument uses Erdős–Sós and its equality case. It remains outside Lean. No independent review.
 
 ### Online bipartite matching in random vertex order
 
@@ -343,19 +323,11 @@ The [upper bound](../results/random-order-online-matching/) and [perfect-matchin
 
 [Fractional product rates and angle-scheme limits](../results/illumination-smooth-planar-products/FRACTIONAL-PRODUCT-RATES.md). No Lean formalization or independent review.
 
-### Gyárfás–Lehel tree packing conjecture: nested-label recognition
-
-[Proof and audit](../results/gyarfas-lehel-nested-label-packing/PROOF.md). No Lean formalization or independent review. Structural result only.
+### Gyárfás–Lehel tree packing conjecture: double brooms, spiders and rooted switches
 
 [Double brooms, spiders, and rooted switches](../results/gyarfas-lehel-nested-label-packing/LARGEST-DOUBLE-BROOMS-AND-SPIDERS.md). No Lean formalization or independent review.
 
-### Woodall’s conjecture: balanced single-sink interfaces
-
-[Proof and audit](../results/woodall-balanced-sink-interfaces/PROOF.md). No Lean formalization or independent review. Exact structural reduction; the unrestricted conjecture remains open.
-
-### Cereceda’s conjecture: weighted recoloring fibers
-
-[Proof and audit](../results/cereceda-weighted-recoloring-fibers/PROOF.md). No Lean formalization or independent review. Unrestricted Cereceda remains open.
+### Cereceda’s conjecture: chordal substitution
 
 [Chordal substitution theorem](../results/cereceda-weighted-recoloring-fibers/CHORDAL-SUBSTITUTION.md). No Lean formalization or independent review.
 
@@ -367,9 +339,9 @@ The [upper bound](../results/random-order-online-matching/) and [perfect-matchin
 
 The [finite box bounds](../results/square-lattice-saw/) and [locality comparison](../results/square-lattice-saw/LOCALITY.md) have written proofs with small exact checks. A [second worker](https://github.com/1337isnot1337/solved-conjectures/pull/2480#issuecomment-7718594878) reviewed the proof and corrected the long-piece estimate. No Lean formalization or external review. The exact connective constant remains open.
 
-### List Edge-Coloring (method barrier)
+### List edge-colouring: factors and quantitative bounds
 
-[Written proof and audit](../results/list-edge-coloring/PROOF.md); no Lean formalization. The [absorbing-bands theorem](../results/list-edge-coloring/ABSORBING-BANDS.md) and [prefix-slack theorem](../results/list-edge-coloring/PREFIX-SLACK.md) are written only as well. The full conjecture remains open.
+The [factor characterization and quantitative bounds](../results/list-edge-coloring/PROOF.md), the [absorbing-bands theorem](../results/list-edge-coloring/ABSORBING-BANDS.md) and the [prefix-slack theorem](../results/list-edge-coloring/PREFIX-SLACK.md) remain outside Lean. The general list edge-colouring conjecture remains open.
 
 ### Hajós cycle decomposition (partial theorem)
 

@@ -2,7 +2,7 @@
 
 **Status:** Partial results on open problems.
 
-**Lean status:** none. Direct written audit and local witness checks only; no independent review or priority claim.
+**Lean status:** partial. [Lean checks the ordinary network for at least three ports and the signed four-port network with five colours](FORMALIZATION.md). No independent review or priority claim.
 
 The ordinary boundary theorem uses a six-vertex four-port network and a planar linear-size composition. A second theorem uses a sixteen-vertex signed four-port network and a fixed permutation network for arbitrary oriented boundary labels. The signed construction does not claim planarity. Neither unrestricted conjecture is resolved.
 
