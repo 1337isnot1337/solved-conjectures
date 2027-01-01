@@ -6333,6 +6333,10 @@ The Lean module [`StickySubgroups.lean`](../lean/Conjectures/StickySubgroups.lea
 
 The Lean module [`InnerAutomorphismsNotClosed.lean`](../lean/Conjectures/InnerAutomorphismsNotClosed.lean) constructs a simple locally compact group whose inner automorphisms do not form a closed subgroup. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/inner-automorphisms-not-closed/FORMALIZATION.md).
 
+## Csáki–Erdős–Révész on ranked excursions
+
+The Lean module [`ExcursionCoverage.lean`](../lean/Conjectures/ExcursionCoverage.lean) proves the sharp coverage test for arbitrary deterministic counts, the threshold at 3/2 and the answer to Question 2. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/csaki-erdos-revesz-excursion-coverage/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

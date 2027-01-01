@@ -13147,6 +13147,37 @@ modules=(
   Conjectures.InnerAutomorphismsNotClosed.Simple
   Conjectures.InnerAutomorphismsNotClosed.TopologyG
   Conjectures.InnerAutomorphismsNotClosed
+  Conjectures.ExcursionCoverage.Binom
+  Conjectures.ExcursionCoverage.Blocks
+  Conjectures.ExcursionCoverage.Converge
+  Conjectures.ExcursionCoverage.Core
+  Conjectures.ExcursionCoverage.CoreLower
+  Conjectures.ExcursionCoverage.Defs
+  Conjectures.ExcursionCoverage.Diverge
+  Conjectures.ExcursionCoverage.Law
+  Conjectures.ExcursionCoverage.Local
+  Conjectures.ExcursionCoverage.LocalLower
+  Conjectures.ExcursionCoverage.MInt
+  Conjectures.ExcursionCoverage.Moment
+  Conjectures.ExcursionCoverage.Monotone
+  Conjectures.ExcursionCoverage.Near
+  Conjectures.ExcursionCoverage.OneLower
+  Conjectures.ExcursionCoverage.OneTime
+  Conjectures.ExcursionCoverage.Order
+  Conjectures.ExcursionCoverage.Paths
+  Conjectures.ExcursionCoverage.Positive
+  Conjectures.ExcursionCoverage.Rate
+  Conjectures.ExcursionCoverage.Renewal
+  Conjectures.ExcursionCoverage.Resid
+  Conjectures.ExcursionCoverage.Rest
+  Conjectures.ExcursionCoverage.Scale
+  Conjectures.ExcursionCoverage.Smooth
+  Conjectures.ExcursionCoverage.Threshold
+  Conjectures.ExcursionCoverage.Transforms
+  Conjectures.ExcursionCoverage.TwoTimes
+  Conjectures.ExcursionCoverage.Wide
+  Conjectures.ExcursionCoverage.ZeroOne
+  Conjectures.ExcursionCoverage
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

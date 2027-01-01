@@ -21660,7 +21660,20 @@ run_cmd do
     `InnerAutomorphismsNotClosed.remark_one,
     `InnerAutomorphismsNotClosed.remark_two,
     `InnerAutomorphismsNotClosed.hasBasis_nhds_one_braconnier,
-    `InnerAutomorphismsNotClosed.polishSpace_aut]
+    `InnerAutomorphismsNotClosed.polishSpace_aut,
+    `ExcursionCoverage.coverage_iff,
+    `ExcursionCoverage.eventually_covered,
+    `ExcursionCoverage.failures_infinitely_often,
+    `ExcursionCoverage.covered_of_one_le,
+    `ExcursionCoverage.monotone_test,
+    `ExcursionCoverage.threshold,
+    `ExcursionCoverage.fraction_tendsto_one_iff,
+    `ExcursionCoverage.one_time,
+    `ExcursionCoverage.rho_isLeast,
+    `ExcursionCoverage.rho_pos,
+    `ExcursionCoverage.exists_beta,
+    `ExcursionCoverage.existsUnique_B_eq_one,
+    `ExcursionCoverage.isFairWalk_W]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

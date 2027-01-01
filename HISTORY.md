@@ -8,6 +8,10 @@ New Lean modules give [a negative answer to Problem 9 of Erdős and Reddy and th
 
 New Lean modules prove [the thresholds for trees and the failure of the equivalence in Problem 1.21](results/krill-tree-erdos-posa/FORMALIZATION.md), including the theorem of Shelah that the proof uses.
 
+## 1 January 2027 — Lean proof on ranked excursions of random walk
+
+New Lean modules prove [the sharp coverage test for the longest excursions](results/csaki-erdos-revesz-excursion-coverage/FORMALIZATION.md), which answers two questions of Csáki, Erdős and Révész.
+
 ## 1 January 2027 — Lean proof on the stability of hyperbolic sewings
 
 New Lean modules give [a negative answer to Constantinescu’s question](results/constantinescu-sewing-stability/FORMALIZATION.md) for every sewing function.
