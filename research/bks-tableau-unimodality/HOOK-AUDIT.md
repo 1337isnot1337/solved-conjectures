@@ -4,7 +4,7 @@
 
 This audit concerns [Billey, Konvalinka and Swanson, Conjecture 8.1](https://arxiv.org/pdf/1905.00975#page=24). The Lean theorem [`HookAudit.Cells.exceptions`](HookCells.lean) proves the **exception direction**. It uses increasing fillings throughout. For the four infinite families and the forty sporadic shapes, including transposes, the proof passes through words recording the rows or columns of the entries. This direction requires no numerical output. Excluding further exceptions also requires the other parts of the proposed classification.
 
-Lean proves **both directions** of the classification for every shape with [at most four cells](#both-directions-for-up-to-four-cells) or with [five](#a-direct-sign-proof-with-five-cells-outside-a-row) or [six](#six-cells-outside-a-row) cells outside its longest row or column.
+Lean proves **both directions** of the classification for every shape with [at most four cells](#both-directions-for-up-to-four-cells) or with [five](#a-direct-sign-proof-with-five-cells-outside-a-row), [six](#six-cells-outside-a-row) or [seven](#seven-cells-outside-a-row) cells outside its longest row or column.
 
 The Lean theorem [`HookAudit.Formula.check`](HookSign.lean) proves correctness of the sign test from the diagram for any individual partition in the four finite ranges. It uses the [derivation of Stanley’s hook formula](#deriving-the-hook-identity) from the corner recursion.
 
@@ -365,6 +365,101 @@ The negative contributions from $`M,T`$ cost at most $`2r^3 y`$. The sum $`24ry(
 
 [HookSixSign.lean](HookSixSign.lean) reduces the remaining signs to $`L\le34`$ or $`1\le y\le9`$ with $`35\le L\le366/y`$ and integral $`k`$. [HookSix.lean](HookSix.lean) checks these for the lengths outside the displayed exceptions. It proves failure on the remaining shapes using the verified list or the general sign test. `HookAudit.Six.classification` combines the cases up to six cells in every size.
 
+## Seven cells outside a row
+
+[HookSeven.lean](HookSeven.lean) proves both directions for every shape with at most seven cells outside a row or column, in every size. For $`\lambda=(L,\nu)`$ with $`|\nu|=7`$ and $`L\ge\nu_1`$, the distribution fails to be unimodal exactly in the following cases, also allowing transposition.
+
+| Tail $`\nu`$ | Exceptional lengths $`L`$ |
+| --- | --- |
+| $`(7)`$ | 7, 9, 11 |
+| $`(5,2),(5,1,1)`$ | 5 |
+| $`(3,2,2)`$ | 3, 5 |
+| $`(3,1,1,1,1)`$ | 3 |
+| Other partitions of seven | none |
+
+These are a rectangle, the transpose of $`(6,2,2)`$ and six sporadic shapes in their applicable orientations. The classification agrees with the [proposed written proof](CLASSIFICATION.md). Here the full range of $`L`$ is covered by a direct sign calculation in Lean. This extends [the proof through six](https://github.com/1337isnot1337/solved-conjectures/pull/3959). Shapes with more than seven cells outside every row and column still require a separate proof.
+
+### A sharp threshold for strict increase
+
+[HookAudit.Seven.strict](HookSeven.lean) proves more for $`|\nu|=7`$. Normalize the major-index counts by subtracting the least attained index. Write $`f_k`$ for the resulting coefficients and $`D`$ for the degree. For every $`L\ge16`$ in either orientation,
+
+```math
+1=f_0\le f_1,\qquad f_{k-1}\lt f_k\quad(2\le k\le\lfloor D/2\rfloor).
+```
+
+The first comparison ties exactly for the two tails $`(7)`$ and $`(1^7)`$.
+
+The threshold is best possible uniformly over the fifteen tails. For $`(15,7)`$ the degree is 98 and [HookAudit.Seven.sharp](HookSeven.lean) gives $`f_{48}=f_{49}=2721`$. In unshifted indices these are 55 and 56. For odd $`D`$ the two equal central coefficients are related by symmetry, outside the strict comparisons.
+
+There is prior work on the hook case $`\nu=(1^7)`$. Here the normalized polynomial is the Gaussian binomial coefficient with parameters $`7`$ and $`L-1`$. [Pak and Panova, Theorem 6](https://arxiv.org/pdf/1306.5085#page=3) already classify strict increase from the second comparison for this hook when $`L-1\ge2`$. Their exceptional pair $`(7,10)`$ accounts for the tie at step 35 when $`L=11`$. The argument below checks all tails together, including the hook. The [spline proof](MEDIUM-AFT.md) and [finite computation](FINITE.md) in Cinna Davis's project address the weak inequalities in the proposed classification. No priority claim is made for the strict inequalities.
+
+### All ties and drops in the first half
+
+[HookAudit.Seven.steps](HookSeven.lean) locates every tie and drop through the midpoint for shapes with exactly seven cells below the first row and for their transposes. The indices here are the normalized ones, with $`1\le k\le\lfloor D/2\rfloor`$.
+
+* At $`k=1`$ there is a drop by one for one distinct row length, a tie for two distinct lengths and a rise for three or more. This is the usual corner rule for the first comparison.
+* From $`k=2`$ on, the table `stalls` in [HookSeven.lean](HookSeven.lean) records the shape and pairs $`(k,f_{k-1}-f_k)`$. A zero entry means a tie. Every step missing from that table is a strict rise. Over the 15 tails and all admissible lengths, 27 shapes in the displayed orientation contribute **38 ties and 11 drops**. Eight drops have size one, two have size two and the largest has size three, at $`k=35`$ for $`(11,7)`$.
+
+For instance, $`(9,7)`$ has a tie at step three and a drop by one at step 27. At $`(15,7)`$ only the final step ties after the first. Across all fifteen tails with $`L\ge12`$, this is the only tie or drop from step two onward. The threshold is uniform over the tails. Individual tails can have smaller thresholds.
+
+### Six reciprocal factors
+
+Pad $`\nu`$ to seven entries. Delete one hook of length one and call the remaining six hooks $`H`$. Write $`s=\sum_{h\in H}h`$, $`r=L+3`$ and $`d_i=i-\nu_i-3`$ for $`1\le i\le 7`$. The numerator exponents are $`r+d_i`$, their sum is $`7r`$ and the normalized polynomial has degree $`D=7r-s-1`$. Define
+
+```math
+ Q=11520\prod_{h\in H}h,\qquad
+ Z(n)=Q[q^n]\prod_{h\in H}(1-q^h)^{-1},\qquad
+ P(x)=3x^5-10\left(\sum_{h\in H}h^2\right)x^3.
+```
+
+Use $`Z(n)=0`$ for $`n\lt0`$. For $`n\ge0`$ and $`x=2n+s`$, the [eight hook tables](HookSevenTables.lean) give $`Z(n)=P(x)+a_n x^2+b_n x+c_n`$. Each triple of corrections is a sum of periodic triples of periods at most seven. Conjugate tails use the same table.
+
+To recover the entries, put $`p=\mathop{\mathrm{lcm}}(H)`$. For each $`0\le j\lt p`$ interpolate the quadratic in $`x`$ from $`Z(n)-P(x)`$ at $`n=j,j+p,j+2p`$. For each divisor $`d\le7`$ of $`p`$ in increasing order, average those triples over each residue modulo $`d`$ and subtract the contributions already assigned to proper divisors of $`d`$. Omit zero tables.
+
+[HookWave.lean](HookWave.lean) certifies the entries directly. Multiplying by the six denominator factors gives $`Q`$ at zero and zero at all indices from one through $`s-1`$. From $`s`$ on, each summand after multiplication has zero sixth difference at its own step $`d`$, taking $`d=1`$ for $`P`$. Indeed all the shifted arguments are nonnegative there. Testing its first $`6d`$ values from $`s`$ suffices by induction. This avoids a sixth difference at step 420.
+
+[HookQuintic.lean](HookQuintic.lean) proves the error bound
+
+```math
+ \lvert Z(n)-P(x)\rvert\le Bx^2+E\qquad (x=2n+s\ge-22).
+```
+
+For nonnegative indices the check over one period uses $`\lvert a_n\rvert+2400\le B`$ and $`b_n^2+9600\lvert c_n\rvert\le9600E`$. Complete the square to bound $`\lvert b_nx\rvert`$ by $`2400x^2+b_n^2/9600`$. For negative indices test $`-22\le x\le s-2`$ directly. The tables also give $`17\le s\le27`$ and $`Z(n)\le60000000`$ for $`n\le1`$.
+
+### Three intervals
+
+Set $`x=2k+s`$. By first-row cancellation, the difference at $`k`$ multiplied by $`Q`$ is a sum over subsets of the seven numerator exponents. A subset of size $`j`$ with offset sum $`d`$ contributes $`(-1)^j Z(k-jr-d)`$. In the first half $`x\le 7r-1`$. Below $`2r-1`$ only the empty subset contributes, since $`d_i\ge-9`$.
+
+For strictness in this initial range, $`Z(2),\ldots,Z(8)`$ are positive in every table. For any $`h\in H`$ the sequence $`Z(k)-Z(k-h)`$ is nonnegative by cancellation of that factor, so positivity propagates from this interval since $`1\le h\le7`$. At lengths $`L\ge16`$ every numerator exponent exceeds one. The first difference then vanishes exactly when $`Z(1)=0`$, which the tables check for each tail.
+
+Every subset has $`-10\le d\le10`$. For $`r\ge R`$, where each threshold in [HookSevenCases.lean](HookSevenCases.lean) is at least 13, all terms of order four and higher vanish. [HookSevenTerms.lean](HookSevenTerms.lean) uses the following lower bounds with $`X=x-2jr-2d`$.
+
+| Interval for $`x`$ | Orders retained | Remaining nonzero terms |
+| --- | --- | --- |
+| $`[2r-1,4r]`$ | 0, 1 | Discard the nonnegative pairs. |
+| $`[4r,6r]`$ | 0, 1, 2 | Each triple has $`X\le20`$, so its index is at most one. Charge each triple $`-60000000`$. |
+| $`[6r,7r-1]`$ | 0 through 3 | none |
+
+For every retained term $`X\ge-22`$. Its contribution is at least $`(-1)^jP(X)-BX^2-E`$. To check the sign of the sum on an interval $`[\ell(r),h(r)]`$, put $`u=h(r)-x`$, $`v=x-\ell(r)`$ and $`z=r-R`$. Then
+
+```math
+ (u+v)X=u(\ell(r)-2jr-2d)+v(h(r)-2jr-2d).
+```
+
+Subtract one from the bound and multiply by the positive factor $`(u+v)^5`$. [HookSevenGrid.lean](HookSevenGrid.lean) and [HookIntervals.lean](HookIntervals.lean) expand it in the monomials $`u^{5-i}v^iz^j`$. Kernel reduction checks every coefficient is nonnegative in all 45 cases. This covers every length with $`r\ge R`$, including the endpoints.
+
+### Short rows and a separate check
+
+For $`r\lt R`$ outside the displayed exceptions, [HookPacked.lean](HookPacked.lean) evaluates the numerator and the six-factor denominator at $`b=2^{64}`$. Take $`K=\lfloor D/2\rfloor`$. To check strictness, when $`L\ge16`$ subtract $`\sum_{i=2}^K b^i`$ from the integer quotient. Reduce modulo $`b^{K+1}`$. A bit mask checks that each of the first $`K+1`$ digits is below $`2^{48}`$. Restore one to each digit where it was subtracted and check that multiplying back gives the numerator modulo $`b^{K+1}`$.
+
+Multiplication by the six factors gives signed coefficients of magnitude at most $`2^6(2^{48}+1)`$. The seven-factor numerator has coefficients of magnitude at most $`2^7`$. The difference is strictly smaller than $`b`$ in magnitude at each tested index. Reducing successively modulo $`b`$ forces the coefficients to agree. Cancellation recovers the differences of the tableau counts and shows that every difference where one was restored is positive.
+
+[HookSevenSign.lean](HookSevenSign.lean) derives both checks from the same padded diagram and applies the symmetry and hook formula proved above. The theorem `HookAudit.Seven.classification` includes the failure direction and uses the earlier classification for smaller tails.
+
+To locate all ties and drops at $`L\lt16`$, Lean evaluates the scaled differences from the reciprocal tables. There are 5,975 comparisons on 186 shapes. The proof of `HookAudit.Seven.steps` divides by $`Q`$ using the exact product identity. For $`L\ge16`$ it applies `HookAudit.Seven.strict` directly.
+
+Run `python3 -B check_seven.py` in this directory for a [separate finite check](check_seven.py). With $`L\le300`$ it checks 2,369,550 comparisons on 4,461 shapes by cancelling the full hook multiset. It finds exactly the eight exceptions. In the range $`16\le L\le300`$, 2,359,300 comparisons from step two through the midpoint are strict. For all 216 shapes of total size at most 24, recursion by the last corner agrees on every coefficient. This script is independent of the Lean certificates.
+
 ## Reproduction
 
 Use Bash, Python 3.12 and a C++17 compiler with OpenMP and 128-bit unsigned integers. Run from this directory. The first command checks the predicted counts, the sporadic tableaux and the small regression cases. The complete expansion takes considerably longer.
@@ -449,7 +544,7 @@ From the repository's `lean/` directory run
 lake env bash ../research/bks-tableau-unimodality/verify_hook_audit.sh
 ```
 
-The script restates the results, checks the axioms of 156 public theorems and runs kernel replay on all twenty-four modules. The enumeration of the four large finite ranges, the execution of the C++ and Python programs and the proposal’s analytic arguments for the infinite ranges are outside these Lean proofs. The direct estimates for five and six cells are part of the Lean proofs.
+The script restates the results, checks the axioms of 200 public theorems and runs kernel replay on all 34 modules. The enumeration of the four large finite ranges, the execution of the C++ and Python programs and the proposal’s analytic arguments for the infinite ranges are outside these Lean proofs. The direct estimates for five, six and seven cells are part of the Lean proofs.
 
 ## Related formalizations
 
