@@ -13179,6 +13179,43 @@ modules=(
   Conjectures.ExcursionCoverage.ZeroOne
   Conjectures.ExcursionCoverage
   Conjectures.SidonTransfer
+  Conjectures.MinimalSpanningForests.Amalgam
+  Conjectures.MinimalSpanningForests.Animals
+  Conjectures.MinimalSpanningForests.Barrier
+  Conjectures.MinimalSpanningForests.BranchPoints
+  Conjectures.MinimalSpanningForests.ClosedPaths
+  Conjectures.MinimalSpanningForests.Cluster
+  Conjectures.MinimalSpanningForests.Constants
+  Conjectures.MinimalSpanningForests.Crossing
+  Conjectures.MinimalSpanningForests.CrossingBound
+  Conjectures.MinimalSpanningForests.CrossingSum
+  Conjectures.MinimalSpanningForests.Cut
+  Conjectures.MinimalSpanningForests.Dangerous
+  Conjectures.MinimalSpanningForests.Ends
+  Conjectures.MinimalSpanningForests.Ergodic
+  Conjectures.MinimalSpanningForests.FaceUnique
+  Conjectures.MinimalSpanningForests.Fmsf
+  Conjectures.MinimalSpanningForests.FreeWords
+  Conjectures.MinimalSpanningForests.Geometry
+  Conjectures.MinimalSpanningForests.Group
+  Conjectures.MinimalSpanningForests.Invariance
+  Conjectures.MinimalSpanningForests.Isoperimetry
+  Conjectures.MinimalSpanningForests.LowerBound
+  Conjectures.MinimalSpanningForests.Modular
+  Conjectures.MinimalSpanningForests.NoTree
+  Conjectures.MinimalSpanningForests.Perc
+  Conjectures.MinimalSpanningForests.Polygon
+  Conjectures.MinimalSpanningForests.PropFive
+  Conjectures.MinimalSpanningForests.Separation
+  Conjectures.MinimalSpanningForests.SeveralBarriers
+  Conjectures.MinimalSpanningForests.Sites
+  Conjectures.MinimalSpanningForests.Stable
+  Conjectures.MinimalSpanningForests.Tools
+  Conjectures.MinimalSpanningForests.Triangle
+  Conjectures.MinimalSpanningForests.Uniqueness
+  Conjectures.MinimalSpanningForests.UpperBound
+  Conjectures.MinimalSpanningForests.Weights
+  Conjectures.MinimalSpanningForests
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

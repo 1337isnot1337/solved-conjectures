@@ -39,7 +39,9 @@ Question 11.31 in the book asks, for Cayley graphs with $`p_u\lt1`$, whether the
 
 ## Verification
 
-The [proof](PROOF.md) is written and is not Lean verified. Two independent readers found no gap. The [review record](REVIEW.md) says who read it and what was checked. A [small program](check.py) checks the combinatorial facts about the Farey tessellation and the numerical inequalities on examples. The proof does not depend on it. It uses only the Python standard library. From this directory, run
+**Lean status:** full. The [Lean formalization](FORMALIZATION.md) proves the theorem and every lemma that its [written proof](PROOF.md) uses. No published theorem is assumed.
+
+Two independent readers of the written proof found no gap. The [review record](REVIEW.md) says who read it and what was checked. A [small program](check.py) checks the combinatorial facts about the Farey tessellation and the numerical inequalities on examples. The proof does not depend on it. It uses only the Python standard library. From this directory, run
 
 ```sh
 python3 -I -B check.py
@@ -47,5 +49,5 @@ python3 -I -B check.py
 
 ## What is not decided
 
-- An explicit size of $`B`$. The proof says "large enough".
+- The smallest size of $`B`$ that works. The written proof says "large enough". The Lean proof covers every $`B`$ with at least 200 elements.
 - For which natural classes of graphs the conjecture does hold.

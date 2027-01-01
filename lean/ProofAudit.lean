@@ -21677,7 +21677,18 @@ run_cmd do
     `SidonTransfer.discrepancy,
     `SidonTransfer.le_meanSq,
     `SidonTransfer.sidon_char_bound,
-    `SidonTransfer.sidon_image]
+    `SidonTransfer.sidon_image,
+    `MinimalSpanningForests.exists_cayley_graph,
+    `MinimalSpanningForests.gr_counterexample,
+    `MinimalSpanningForests.not_benjaminiSchrammConjecture,
+    `MinimalSpanningForests.uic_iff,
+    `MinimalSpanningForests.exists_no_tree_and_unique,
+    `MinimalSpanningForests.gr_no_matching,
+    `MinimalSpanningForests.no_invariant_spanning_tree,
+    `MinimalSpanningForests.ofAmalgam_bijective,
+    `MinimalSpanningForests.uniqueAt_one,
+    `MinimalSpanningForests.pu_mem_Icc,
+    `MinimalSpanningForests.isLeast_pu]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
