@@ -2970,3 +2970,4 @@ import Conjectures.TuranPrimeMultiples
 import Conjectures.PlateauedAPNSymmetry
 import Conjectures.FanGainFiveLists
 import Conjectures.NonMainSpectralWidth
+import Conjectures.DiagonallyDominantPowers

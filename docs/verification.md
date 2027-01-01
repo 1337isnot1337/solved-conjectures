@@ -889,6 +889,8 @@ For externally checked Lean proofs, see the [Prove2Me statement comparisons](htt
 
 The [written proofs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gdn-powers/README.md) give entrywise signs of shifted resolvents and ordinary real powers. The [source notes](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gdn-powers/SOURCES.md) describe the restrictions and internal review. The [last-visit proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gdn-powers/LAZY.md) and [spectral test](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gdn-powers/LAZY-SOURCES.md) have independent written review and need no computation. The checker compares both sides of a cycle identity, reconstructs the erased walks, checks the prefix condition and evaluates example resolvents by integer determinants. The proof does not depend on these finite checks.
 
+The [Lean proof](../lean/Conjectures/DiagonallyDominantPowers.lean) verifies the [resolvent inequality](../results/gdn-powers/FORMALIZATION.md) for real entrywise nonnegative matrices of order at least two that a positive diagonal similarity makes row diagonally dominant. The proof works for every positive shift and needs no spectral assumptions. It does not cover the limit case or the sharp threshold for real powers.
+
 ```sh
 python3 -I -B results/gdn-powers/check_walks.py
 ```

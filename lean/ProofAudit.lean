@@ -21482,7 +21482,8 @@ run_cmd do
     `FanGainFiveLists.fan_eq,
     `FanGainFiveLists.five_lists_or_four_shared_edges,
     `NonMainSpectralWidth.switch,
-    `NonMainSpectralWidth.isomorphic_of_narrow_nonmain]
+    `NonMainSpectralWidth.isomorphic_of_narrow_nonmain,
+    `DiagonallyDominantPowers.dominant_power_resolvent_nonneg]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
