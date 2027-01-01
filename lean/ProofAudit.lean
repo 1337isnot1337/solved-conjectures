@@ -21435,7 +21435,9 @@ run_cmd do
     `DihedralDisplacement.cyclicRadius_le,
     `DihedralDisplacement.dihedralRadius_le_cyclicRadius,
     `IlluminationPlanar.planar_lower_odd,
-    `IlluminationPlanar.illumination_smooth_planar]
+    `IlluminationPlanar.illumination_smooth_planar,
+    `IlluminationPlanar.several_lower_odd,
+    `IlluminationPlanar.illumination_smooth_several]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

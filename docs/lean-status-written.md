@@ -311,7 +311,7 @@ The [upper bound](../results/random-order-online-matching/) and [perfect-matchin
 
 ### Illumination conjecture: mixed smooth products
 
-[Proof and audit](../results/illumination-smooth-planar-products/PROOF.md). The one-planar-factor theorem now has a [partial Lean formalization](lean-status-partial.md); several planar factors remain outside Lean. No independent review. Restricted product result only.
+[Proof and audit](../results/illumination-smooth-planar-products/PROOF.md). The planar product theorem now has a [partial Lean formalization](lean-status-partial.md). No independent review. Restricted product result only.
 
 [Fractional product rates and angle-scheme limits](../results/illumination-smooth-planar-products/FRACTIONAL-PRODUCT-RATES.md). No Lean formalization or independent review.
 

@@ -2,7 +2,7 @@
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed [this formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3987) with Claude.
 
-**Status: partial.** [`IlluminationPlanar.lean`](../../lean/Conjectures/IlluminationPlanar.lean) checks the [product theorem](PROOF.md) for one planar factor: the lower bounds for arbitrary convex bodies and the exact value for smooth ones.
+**Status: partial.** [`IlluminationPlanar.lean`](../../lean/Conjectures/IlluminationPlanar.lean) checks the [product theorem](PROOF.md) for one planar factor: the lower bounds for arbitrary convex bodies and the exact value for smooth ones. [`IlluminationSeveral.lean`](../../lean/Conjectures/IlluminationSeveral.lean) extends it to any number of planar factors.
 
 ## Model
 
@@ -19,9 +19,19 @@ Write `d` for the dimension of the first factor, which is at least one. The seco
 | `IlluminationPlanar.illumination_smooth_planar` | For smooth `A` and `B`, the least size is `2d+3` for even `d` and `2d+4` for odd `d`. |
 | `IlluminationPlanar.card_prod_ge` | Antipodal slicing: if `B` needs `m` directions, a list of at least `d-1` directions illuminating `A × B` has at least `2m+d-1`. |
 
+## Several planar factors
+
+Here the second factor is a product of `r` planar bodies.
+
+| Theorem | Statement |
+| --- | --- |
+| `IlluminationPlanar.several_lower` | Every illumination has at least `(d+2)·2ʳ−1` directions. |
+| `IlluminationPlanar.several_lower_odd` | For odd `d` and at least one planar factor, at least `(2d+5)·2^(r−1)−1`. |
+| `IlluminationPlanar.several_upper` | For smooth factors, `(d+1+ε)·2ʳ−ε` directions suffice, with `ε=1` for even `d` and `ε=2` for odd `d`. |
+| `IlluminationPlanar.illumination_smooth_several` | For smooth factors and even `d`, the least size is exactly `(d+2)·2ʳ−1`. |
+
 ## Not formalized
 
-- Several planar factors, including the angle-doubling construction and the value `(d+2)·2ʳ−1`.
 - Factors with uniformly narrow normal cones, and parallelotope factors.
 - The [cubical projection theorem](CUBICAL-PROJECTIONS.md) and the [fractional product rates](FRACTIONAL-PRODUCT-RATES.md).
 
