@@ -1,5 +1,7 @@
 # Lean formalization
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed this Lean formalization with Claude Opus 5.6 in [#4004](https://github.com/1337isnot1337/solved-conjectures/pull/4004). See [Problem 5.4 of Caprace and Monod](https://arxiv.org/pdf/1801.05187#page=3). OpenAI Codex and Cinna Davis made the homomorphism explicit in the Kurosh proof during integration.
+
 Theorem 1 and all numbered lemmas of the [written proof](PROOF.md) are proved in Lean, without unproved hypotheses. The main file is [InnerAutomorphismsNotClosed.lean](../../lean/Conjectures/InnerAutomorphismsNotClosed.lean).
 
 **Lean excerpt**

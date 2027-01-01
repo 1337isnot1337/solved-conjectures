@@ -1,5 +1,7 @@
 # Lean formalization of the rational approximation estimates
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed this Lean formalization with Claude Opus 5.6 in [#4002](https://github.com/1337isnot1337/solved-conjectures/pull/4002).
+
 Theorems 1 and 2, Lemma 3, the negative answer to Problem 9 of Erdős and Reddy and the other precise estimates in the [overview](README.md) are proved in Lean 4. The statements have no unproved hypotheses and use only the axioms `propext`, `Classical.choice` and `Quot.sound`.
 
 Main file: [ErdosReddyRational.lean](../../lean/Conjectures/ErdosReddyRational.lean), with the supporting files in [lean/Conjectures/ErdosReddyRational](../../lean/Conjectures/ErdosReddyRational). All names below are in the namespace `ErdosReddyRational`.
@@ -22,7 +24,7 @@ An entire function is a map `F : ℂ → ℂ` with `Differentiable ℂ F`. It is
 R_n(1/f)\gt\exp\left(-\frac{n}{(\log n)^{1+\varepsilon}}\right).
 ```
 
-- `not_erdos_reddy_problem_nine` · the literal negation of Problem 9 as printed, for real entire functions that are positive on the ray and have a finite positive limit.
+- `not_erdos_reddy_problem_nine` · a counterexample to [Problem 9](https://www.renyi.hu/~p_erdos/1976-37.pdf#page=8) even among real entire functions that are positive on the ray and have a finite positive limit.
 - `eq_const_of_bounded_ray` · an entire function bounded on $`[0,\infty)`$ with $`\log^+M_f(r)=o(\sqrt r)`$ is constant.
 
 ## Theorem 2
