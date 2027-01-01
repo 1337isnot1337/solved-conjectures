@@ -13284,6 +13284,19 @@ modules=(
   Conjectures.QuinticSquares.Switch
   Conjectures.QuinticSquares.Theta
   Conjectures.QuinticSquares
+  Conjectures.FugledeCyclicDensity.Basic
+  Conjectures.FugledeCyclicDensity.Branch
+  Conjectures.FugledeCyclicDensity.Cuts
+  Conjectures.FugledeCyclicDensity.FourPoints
+  Conjectures.FugledeCyclicDensity.Isolate
+  Conjectures.FugledeCyclicDensity.OddAux
+  Conjectures.FugledeCyclicDensity.OddPrime
+  Conjectures.FugledeCyclicDensity.OddStep
+  Conjectures.FugledeCyclicDensity.SmallPrime
+  Conjectures.FugledeCyclicDensity.Support
+  Conjectures.FugledeCyclicDensity.Transfer
+  Conjectures.FugledeCyclicDensity.Tree
+  Conjectures.FugledeCyclicDensity
   Conjectures.QuadraticTriplicateRadicalTest.Lin
   Conjectures.QuadraticTriplicateRadicalTest.Stab
   Conjectures.QuadraticTriplicateRadicalTest.Stab2
