@@ -43,6 +43,8 @@ The [frame proof](frames.md) and [exact check](verify_33.py) give
 
 The new ingredients in the frame calculation are [degree moments by multiplicity](frames.md#degree-moments-using-multiplicities) and a [joint count of subdivisions](bands.md) that keeps the same nine-point family when passing between hub sizes. The [hexagon analysis](tight-pairs.md) and [counts in tight neighbourhoods](dense-pairs.md) give $`T\le358`$ and $`S\le3526`$. Thus $`m-0.045n_2\lt310.0172`$ suffices without counting cycles in the given factorization.
 
+For a prescribed root, at most 272 tight pairs have the root on their hexagon. The [rooted hexagon bound](root-hexagons.md) gives $`2T+3m+n_2\le2128`$ and $`2S+3m+n_2\le8464`$ independently of the frame estimates.
+
 ## Quantitative consequences
 
 The margin in the table is 10,000 times a guaranteed lower bound on $`137281p`$. Multiply it by $`N`$, divide by 1,372,810,000 and round up for the wins. Divide by 440 and round up for the starts. The last row alone chooses the root. In the redraw rows the hypotheses concern the initial Steiner system and the specified colours.
