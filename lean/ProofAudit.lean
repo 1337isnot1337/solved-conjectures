@@ -21732,7 +21732,24 @@ run_cmd do
     `FugledeCyclicDensity.small_prime_three,
     `FugledeCyclicDensity.odd_prime_reduction,
     `FugledeCyclicDensity.tiles_of_density,
-    `FugledeCyclicDensity.tiles_of_index]
+    `FugledeCyclicDensity.tiles_of_index,
+    `PlanarShortWindows.theorem_one,
+    `PlanarShortWindows.theorem_one_curve,
+    `PlanarShortWindows.theorem_two,
+    `PlanarShortWindows.theorem_three,
+    `PlanarShortWindows.discovery_free,
+    `PlanarShortWindows.discovery_free_list,
+    `PlanarShortWindows.discovery_free_incl,
+    `PlanarShortWindows.no_discovery_list,
+    `PlanarShortWindows.win_exists,
+    `PlanarShortWindows.size_law_list,
+    `PlanarShortWindows.critical_zero_list,
+    `PlanarShortWindows.ratio_law_list,
+    `PlanarShortWindows.zero_critical,
+    `PlanarShortWindows.many_critical,
+    `PlanarShortWindows.exponent_law,
+    `PlanarShortWindows.exponent_cdf,
+    `PlanarShortWindows.fluctuations_incl]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

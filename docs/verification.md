@@ -6369,6 +6369,10 @@ The Lean module [`QuinticSquares.lean`](../lean/Conjectures/QuinticSquares.lean)
 
 The Lean module [`FugledeCyclicDensity.lean`](../lean/Conjectures/FugledeCyclicDensity.lean) proves that one set of shifts tiles with every partner of a fixed spectrum above density one thirtieth, and at the two families of indices. No published theorem is assumed. The real-line problem remains open. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/fuglede-cyclic-density/FORMALIZATION.md).
 
+## Erdős–Révész on discoveries in short planar windows
+
+The Lean module [`PlanarShortWindows.lean`](../lean/Conjectures/PlanarShortWindows.lean) proves the count, tail, moment and fluctuation laws for new sites of a planar walk. The cover-time theorem of Dembo, Peres, Rosen and Zeitouni is an explicit hypothesis of the first two main theorems. The fluctuation theorem is unconditional. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-revesz-planar-short-windows/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

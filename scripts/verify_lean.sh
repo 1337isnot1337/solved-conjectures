@@ -13297,6 +13297,48 @@ modules=(
   Conjectures.FugledeCyclicDensity.Transfer
   Conjectures.FugledeCyclicDensity.Tree
   Conjectures.FugledeCyclicDensity
+  Conjectures.PlanarShortWindows.Basic
+  Conjectures.PlanarShortWindows.Concentration
+  Conjectures.PlanarShortWindows.Conditional
+  Conjectures.PlanarShortWindows.Core
+  Conjectures.PlanarShortWindows.Corollaries
+  Conjectures.PlanarShortWindows.Counts
+  Conjectures.PlanarShortWindows.Couple
+  Conjectures.PlanarShortWindows.Cover
+  Conjectures.PlanarShortWindows.CoverLimit
+  Conjectures.PlanarShortWindows.CoverRange
+  Conjectures.PlanarShortWindows.Cross
+  Conjectures.PlanarShortWindows.Curve
+  Conjectures.PlanarShortWindows.Endpoint
+  Conjectures.PlanarShortWindows.Escape
+  Conjectures.PlanarShortWindows.Exits
+  Conjectures.PlanarShortWindows.Fluctuation
+  Conjectures.PlanarShortWindows.Joint
+  Conjectures.PlanarShortWindows.Joint3
+  Conjectures.PlanarShortWindows.Kernel
+  Conjectures.PlanarShortWindows.KernelDef
+  Conjectures.PlanarShortWindows.Law
+  Conjectures.PlanarShortWindows.Levels
+  Conjectures.PlanarShortWindows.Limit
+  Conjectures.PlanarShortWindows.LocalTime
+  Conjectures.PlanarShortWindows.Miss
+  Conjectures.PlanarShortWindows.Moments
+  Conjectures.PlanarShortWindows.Occupation
+  Conjectures.PlanarShortWindows.Pairs
+  Conjectures.PlanarShortWindows.Plain
+  Conjectures.PlanarShortWindows.Range
+  Conjectures.PlanarShortWindows.RangeLimit
+  Conjectures.PlanarShortWindows.Relative
+  Conjectures.PlanarShortWindows.Sharp
+  Conjectures.PlanarShortWindows.Sites
+  Conjectures.PlanarShortWindows.Size
+  Conjectures.PlanarShortWindows.Tail
+  Conjectures.PlanarShortWindows.TailLaw
+  Conjectures.PlanarShortWindows.Threshold
+  Conjectures.PlanarShortWindows.Transform
+  Conjectures.PlanarShortWindows.Walk
+  Conjectures.PlanarShortWindows.Windows
+  Conjectures.PlanarShortWindows
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

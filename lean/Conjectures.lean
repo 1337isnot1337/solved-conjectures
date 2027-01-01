@@ -3007,3 +3007,4 @@ import Conjectures.BerndtssonZeros
 import Conjectures.MinimalSpanningForests
 import Conjectures.QuinticSquares
 import Conjectures.FugledeCyclicDensity
+import Conjectures.PlanarShortWindows
