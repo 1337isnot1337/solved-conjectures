@@ -2998,3 +2998,4 @@ import Conjectures.CommonDecompositions
 import Conjectures.ConstantinescuSewing
 import Conjectures.KrillTreeErdosPosa
 import Conjectures.ErdosReddyRational
+import Conjectures.StickySubgroups

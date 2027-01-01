@@ -679,6 +679,7 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 | Constantinescu’s question on the stability of hyperbolic sewings | Complete | [Scope](../results/constantinescu-sewing-stability/FORMALIZATION.md) |
 | Krill’s problems on trees and the κ-Erdős–Pósa property | Complete | [Scope](../results/krill-tree-erdos-posa/FORMALIZATION.md) |
 | Erdős–Reddy on rational approximation at a finite limit | Complete | [Scope](../results/erdos-reddy-monotone-rational-approximation/FORMALIZATION.md) |
+| Barnea, Ershov and Weigel on infinite sticky subgroups | Complete | [Scope](../results/sticky-subgroups-not-open/FORMALIZATION.md) |
 
 The full verification receipts are collected in [Lean verification checkpoints, part 1](lean-checkpoints-1.md), [Lean verification checkpoints, part 2](lean-checkpoints-2.md).
 

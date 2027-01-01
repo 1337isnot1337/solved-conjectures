@@ -21640,7 +21640,20 @@ run_cmd do
     `ErdosReddyRational.lemma3,
     `ErdosReddyRational.gonchar_estimate,
     `ErdosReddyRational.obstruction,
-    `ErdosReddyRational.not_monotone_example]
+    `ErdosReddyRational.not_monotone_example,
+    `StickySubgroups.theorem1,
+    `StickySubgroups.theorem1_explicit,
+    `StickySubgroups.not_question3,
+    `StickySubgroups.theorem2_1,
+    `StickySubgroups.theorem2_2,
+    `StickySubgroups.theorem2_2_sequence,
+    `StickySubgroups.problem5_3,
+    `StickySubgroups.problem5_4,
+    `StickySubgroups.sticky_Tor,
+    `StickySubgroups.sticky_of_isOpen,
+    `StickySubgroups.sticky_of_finite,
+    `StickySubgroups.emb_injective_WW,
+    `StickySubgroups.AA_tdlc]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

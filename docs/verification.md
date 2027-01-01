@@ -6325,6 +6325,10 @@ The Lean module [`KrillTreeErdosPosa.lean`](../lean/Conjectures/KrillTreeErdosPo
 
 The Lean module [`ErdosReddyRational.lean`](../lean/Conjectures/ErdosReddyRational.lean) proves that the errors can tend to zero arbitrarily slowly, and the matching rates under power decay and derivative signs. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-reddy-monotone-rational-approximation/FORMALIZATION.md).
 
+## Barnea, Ershov and Weigel on infinite sticky subgroups
+
+The Lean module [`StickySubgroups.lean`](../lean/Conjectures/StickySubgroups.lean) constructs an infinite sticky subgroup that is not open, and examples for two problems of Caprace and Monod. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/sticky-subgroups-not-open/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite
