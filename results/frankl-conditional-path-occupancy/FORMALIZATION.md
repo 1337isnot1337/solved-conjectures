@@ -1,6 +1,6 @@
 # Lean formalization
 
-[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed this formalization with Claude.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed [this formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3985) with Claude.
 
 **Status: partial.** [`FranklStrips.lean`](../../lean/Conjectures/FranklStrips.lean) checks the [repeated-layer theorem](LAYER-INTERFACES.md), which contains the [Cartesian strips](CARTESIAN-STRIPS.md) as the diagonal interface. Frankl’s conjecture remains open.
 
