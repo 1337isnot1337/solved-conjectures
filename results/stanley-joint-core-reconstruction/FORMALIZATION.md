@@ -1,6 +1,8 @@
 # Lean formalization
 
-[`StanleyCoreProfile.lean`](../../lean/Conjectures/StanleyCoreProfile.lean) proves the recovery of the joint cut profile in [Section 1 of the proof](PROOF.md). The status is partial: the reconstruction criteria of the later sections are not formalized, and Stanley's conjecture remains open.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the Lean formalization with Claude.
+
+[`StanleyCoreProfile.lean`](../../lean/Conjectures/StanleyCoreProfile.lean) proves the recovery of the joint cut profile in [Section 1 of the proof](PROOF.md). The status is partial. The later reconstruction criteria remain outside Lean, and Stanley’s conjecture remains open.
 
 ## Statement
 
@@ -17,9 +19,9 @@ theorem joint_profile (hw : ∀ v, 2 ≤ w v) (hw' : ∀ v, 2 ≤ w' v) {d : ℕ
 - `subsetTypes G` is the multiset, over all sets of edges of `G`, of the multisets of component sizes.
 - `coreProfile w Q` is the multiset, over all sets of core edges, of the multisets of pairs (weight, number of vertices) of the components.
 
-The chromatic symmetric function does not appear in the Lean statement. Stanley's expansion writes it as the sum over edge sets `S` of `(-1)^|S| p_λ(S)`. For a tree on `N` vertices the sign is `(-1)^(N - number of parts)`, so two trees have equal functions exactly when their `subsetTypes` agree. This identification is cited and not formalized.
+The chromatic symmetric function does not appear in the Lean statement. Stanley's expansion writes it as the sum over edge sets `S` of `(-1)^|S| p_λ(S)`. For a tree on `N` vertices the sign is `(-1)^(N - number of parts)`, so two trees have equal functions exactly when their `subsetTypes` agree. Theorem 2.5 in Stanley’s 1995 paper, linked in the proof, gives this expansion. Since the power sums form a basis and the sign is fixed by the partition, each coefficient recovers the multiplicity of that partition up to the known sign. Lean starts with equality of `subsetTypes`.
 
-The statement is slightly more general than the written one: the cores may be any finite graphs, the divisibility is assumed for one side only, and the two numbers of core vertices and weight multisets are derived (`weights_eq`).
+The cores can be arbitrary finite simple graphs. The weights on both sides are at least two. The common divisor need only be given for one side, because `weights_eq` recovers both the number of core vertices and the multiset of their weights. The conclusion counts each joint profile with its multiplicity. It gives no correspondence between labelled edge subsets.
 
 ## Proof route
 
@@ -31,6 +33,4 @@ On 31 December 2026 we searched the shared `lean` package, `integrations/`, the 
 
 ## Checks
 
-The module builds with warnings as errors, and `scripts/verify_lean_target.py` passes on the theorems above: only `propext`, `Classical.choice` and `Quot.sound`, with stock-kernel replay. No independent review of the statements has been made.
-
-[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the Lean formalization with Claude.
+The module compiled with warnings treated as errors. The target audit checked every owned declaration and replayed the proof in the Lean kernel. Only `propext`, `Classical.choice` and `Quot.sound` occurred. A separate Lean check restated all three registered signatures, transferred divisibility to the second graph and specialized the theorem to three core vertices with divisor four.

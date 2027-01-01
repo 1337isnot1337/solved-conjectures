@@ -7,15 +7,15 @@ import Mathlib.Data.Nat.Choose.Sum
 /-!
 # The joint cut profile of a weighted core
 
-Let `Q` be a finite graph, the core, and let `w v ≥ 2`. The tree `corona Q w` attaches `w v - 1`
+Let `Q` be a finite graph, the core, and let `w v ≥ 2`. The graph `corona w Q` attaches `w v - 1`
 pendant leaves to every core vertex `v`. `subsetTypes G` is the multiset, over all sets of edges of
 `G`, of the multisets of component sizes. For a tree it carries the same information as the
 chromatic symmetric function, by Stanley's power sum expansion.
 
-`coreProfile Q w` records, for every set of core edges, the multiset of pairs
-(weight of a component, number of its vertices).
+`coreProfile w Q` collects a multiset over all core edge subsets. Each entry is a multiset of
+pairs (component weight, number of core vertices).
 
-The main result `joint_profile` recovers `coreProfile Q w` from `subsetTypes (corona Q w)` when all
+The main result `joint_profile` recovers `coreProfile w Q` from `subsetTypes (corona w Q)` when all
 weights are multiples of a common `d` larger than the number of core vertices.
 -/
 

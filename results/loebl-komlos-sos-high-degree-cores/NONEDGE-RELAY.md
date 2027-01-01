@@ -1,6 +1,6 @@
 # Loebl–Komlós–Sós: a second high-core reduction for three-leaf trees
 
-Research checkpoint. This addresses one long-arm part of the target class left by the [sharp boundary proof](HIGH-CORE-BOUNDARY.md). It does not resolve the unrestricted conjecture or every three-leaf target at the lower boundary.
+Research checkpoint. This addresses one long-arm part of the target class left by the [sharp boundary proof](HIGH-CORE-BOUNDARY.md). It does not resolve the unrestricted conjecture or every three-leaf target at the lower boundary. A [partial Lean formalization](FORMALIZATION.md) checks the relay below and a version for any core size. The later consequences for regular cores remain written arguments.
 
 Let $`T`$ have $`k`$ edges and exactly three leaves. Let $`C`$ be its core after deleting the original leaves. Suppose $`C`$ has a path $`w-a-x-b`$ where $`w`$ is a leaf of $`C`$, the degree of $`x`$ in $`T`$ is two, and $`x`$ has no original leaf neighbor. This includes every three-leaf tree with an arm of length at least four (choose the corresponding end of the arm), and the arm pattern with lengths three, two, and at least one (use the length-two arm for $`w`$ and the length-three arm for $`x,b`$).
 
