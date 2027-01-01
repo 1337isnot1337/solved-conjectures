@@ -1,10 +1,14 @@
 # Lean formalization
 
-[`CubicCoverWeight.lean`](../../lean/Conjectures/CubicCoverWeight.lean) checks the counting argument of the [fractional cover proof](PROOF.md): the bound `27n/65`, **assuming** the structure which the written proof derives from the absence of cycles of length 4, 8 and 16. That derivation is not formalized, so this is partial. The Erdős–Gyárfás conjecture remains open.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3953) with Claude.
+
+**Status: partial.** [`CubicCoverWeight.lean`](../../lean/Conjectures/CubicCoverWeight.lean) checks the counting argument in the [fractional cover proof](PROOF.md). It takes two conditions on the cover as hypotheses. The written proof derives them from the absence of cycles of lengths 4, 8 and 16 in the mixed blow-up. The Erdős–Gyárfás conjecture remains open.
 
 ## Definitions
 
-`Cover G c w` is a fractional cycle double cover of a cubic graph `G`. Each member is an edge set with two or no edges at every vertex, and the weights of the members through each edge add up to two. Connectedness of the members is not needed.
+A `Cover G c w` assigns nonnegative real weights to a finite indexed family of edge sets in a finite cubic simple graph `G`. Each member has degree zero or two at every vertex. Its length is its number of edges. Members may be disconnected. For each edge of `G`, the weights of the members containing it sum to two.
+
+Write `n` for the number of vertices of `G` and `F` for the sum of all weights. The last two statements require every positive-weight member to have length 5, 6 or at least 9. They also require any two positive-weight members of length at most 6 that meet at a vertex to have the same edge set. Distinct indices may name the same member.
 
 ## Checked statements
 
@@ -12,8 +16,8 @@
 | --- | --- |
 | `CubicCoverWeight.through_eq` | The members through a vertex have total weight three. |
 | `CubicCoverWeight.turn_eq` | The members through a vertex which avoid a given edge there have total weight one. |
-| `CubicCoverWeight.weight_bound` | If members of positive weight have length five, six or at least nine, and those of length at most six which share a vertex are equal, the total weight is at most `27n/65`. |
-| `CubicCoverWeight.euler_bound` | With `χ = F - n/2`, the same hypotheses give `11 n ≤ -130 χ`. |
+| `CubicCoverWeight.weight_bound` | Under both conditions, `65 F ≤ 27 n`. |
+| `CubicCoverWeight.euler_bound` | Under both conditions and the identity `χ = F − n/2`, the conclusion is `11 n ≤ −130 χ`. |
 
 The proof of the bound includes the parity argument for members of length nine.
 
@@ -29,5 +33,3 @@ On 31 December 2026 we searched the shared `lean` package and `integrations/` on
 ## Checks
 
 The module builds with warnings as errors, and `scripts/verify_lean_target.py` passes on the four theorems above: only `propext`, `Classical.choice` and `Quot.sound`, with stock-kernel replay. No independent review of the statements has been made.
-
-[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3953) with Claude.
