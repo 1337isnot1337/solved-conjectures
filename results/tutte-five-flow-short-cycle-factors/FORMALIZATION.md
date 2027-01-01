@@ -1,10 +1,14 @@
 # Lean formalization
 
-[`PentagonHalfFlows.lean`](../../lean/Conjectures/PentagonHalfFlows.lean) checks the pentagon criterion of the [written proof](PROOF.md): a compatible half-flow pair exists exactly when the quotient multigraph is bipartite. It is partial, and Tutte's 5-flow conjecture remains open.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3947) with Claude.
+
+**Status: partial.** [`PentagonHalfFlows.lean`](../../lean/Conjectures/PentagonHalfFlows.lean) checks the pentagon criterion in the [written proof](PROOF.md). A compatible half-flow pair exists exactly when the quotient multigraph is bipartite. Tutte’s 5-flow conjecture remains open.
 
 ## Model
 
-A `Stub C` is a pentagon `c : C` with a position in `Fin 5`, in cyclic order. The complementary matching is an involution `m` on stubs. `HalfFlow m` holds the matching flow `b`, antisymmetric with values of absolute value 2 or 3, and the pentagon-edge flow `y`, of absolute value at most 3, with conservation at every vertex. The 2-flow is one unit round every pentagon, so it does not appear as a field. `QuotientBipartite m` is a two-colouring of the pentagons in which every matching edge joins the two colours.
+For a finite collection `C` of pentagons, a `Stub C` is a pentagon and a position in `Fin 5`, in cyclic order. An involution `m` on the stubs describes the complementary matching. The proposition `QuotientBipartite m` asks for two colours on the pentagons, with different colours at the ends of every matching edge.
+
+The unit flow `α` goes around each pentagon and vanishes on the matching. A `HalfFlow m` gives the second flow `β`. Its value `b` on a matching edge changes sign at the other end and has magnitude 2 or 3. Its value `y` on a pentagon edge has magnitude at most 3. At each stub the outgoing matching value plus the change in pentagon value is zero.
 
 The involution is not assumed to have no fixed points. A fixed stub makes both sides of the criterion false.
 
@@ -13,9 +17,9 @@ The involution is not assumed to have no fixed points. A fixed stub makes both s
 | Theorem | Statement |
 | --- | --- |
 | `PentagonHalfFlows.halfFlow_iff` | For an involution `m`, `HalfFlow m` is inhabited exactly when `QuotientBipartite m` holds. |
-| `PentagonHalfFlows.circular_five_flow` | The values of `5 α + β` are conserved on pentagon edges and have absolute value from 2 to 8. |
-| `PentagonHalfFlows.bipartite_of_halfFlow` | The forward direction, without assuming that `m` is an involution. |
-| `PentagonHalfFlows.halfFlow_of_bipartite` | The converse, using Hall's theorem twice to take two matching edges at every pentagon. |
+| `PentagonHalfFlows.circular_five_flow` | The scaled flow `5 α + β` conserves flow at each stub. Both `5 + y` on pentagon edges and `b` on matching edges have magnitude between 2 and 8. |
+| `PentagonHalfFlows.bipartite_of_halfFlow` | A half-flow gives a two-colouring even without finiteness or the assumption that `m` is an involution. |
+| `PentagonHalfFlows.halfFlow_of_bipartite` | For a finite collection and an involution, two applications of Hall’s theorem select two matching edges at each pentagon and give a half-flow. |
 
 ## Not formalized
 
@@ -30,5 +34,3 @@ On 31 December 2026 we searched the shared `lean` package and `integrations/` on
 ## Checks
 
 The module builds with warnings as errors, and `scripts/verify_lean_target.py` passes on the four theorems above: only `propext`, `Classical.choice` and `Quot.sound`, with stock-kernel replay. No independent review of the statements has been made.
-
-[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3947) with Claude.

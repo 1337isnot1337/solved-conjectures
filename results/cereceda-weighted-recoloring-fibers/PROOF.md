@@ -1,6 +1,6 @@
 # Cereceda’s conjecture: weighted recoloring through independent fibers
 
-14 December 2026. Exact distance transfer and a structural quadratic-diameter theorem. The unrestricted named conjecture remains open. Direct written self-audit only; no independent review, formal verification, or priority claim.
+The written self-audit dates from 14 December 2026. A later [partial Lean formalization](FORMALIZATION.md) checks the distance transfer and the bounds for dominated fibers and successive merges. The individual move bound for the chordal cases remains a hypothesis. The unrestricted conjecture remains open. No independent review or priority claim.
 
 ## Setup and exact distance
 
