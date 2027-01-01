@@ -168,7 +168,6 @@ These results have no checked Lean proof of the stated claim or of a step in its
 | Mubayi’s non-jump interval question | Not formalized | [Initial intervals of non-jumps for uniformities five through nine, extending the known range from ten onward](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mubayi-initial-interval/README.md). |
 | Rota’s basis conjecture: common-reference exchange distance | Not formalized | [Sufficient conditions based on exchange distances to a common reference basis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rota-basis-common-reference-distance/README.md). |
 | Stanley’s tree-isomorphism conjecture: joint core reconstruction | Not formalized | [Recovery of the joint cut profile of a proper core with separated divisible weights from the chromatic symmetric function](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stanley-joint-core-reconstruction/README.md). |
-| Tutte’s 3-flow conjecture | Not formalized | [Two edge-disjoint routings of a common pairing of odd terminals](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tutte-three-flow/README.md). |
 | Simultaneous Ulam decompositions in higher uniformity | Not formalized | [Simultaneous bounds for several simple uniform hypergraphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ulam-multiple-decompositions/README.md). |
 
 ## Notes on individual results

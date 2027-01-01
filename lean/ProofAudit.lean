@@ -21447,7 +21447,15 @@ run_cmd do
     `EndpointLifts.elementary_cycle,
     `EndpointLifts.directed_path,
     `EndpointLifts.matching,
-    `EndpointLifts.cyclic_criterion]
+    `EndpointLifts.cyclic_criterion,
+    `ThreeFlowRoutings.augment,
+    `ThreeFlowRoutings.orientation_iff,
+    `ThreeFlowRoutings.euler_orientation,
+    `ThreeFlowRoutings.threeFlow_of_modThree,
+    `ThreeFlowRoutings.common_pairing,
+    `ThreeFlowRoutings.aligned_iff,
+    `ThreeFlowRoutings.girth_bound,
+    `ThreeFlowRoutings.forest_load_two]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

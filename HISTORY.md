@@ -1,5 +1,9 @@
 # History
 
+## 31 December 2026 — Lean proof of the 3-flow routing theorems (partial)
+
+A new Lean module proves [the common-pairing and residual cut theorems](results/tutte-three-flow/FORMALIZATION.md).
+
 ## 31 December 2026 — Lean proof of the alternating endpoint lifts (partial)
 
 A new Lean module proves [the transfer theorems and the cyclic obstruction](results/lovasz-alternating-endpoint-lifts/FORMALIZATION.md).
