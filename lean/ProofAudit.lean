@@ -21589,7 +21589,32 @@ run_cmd do
     `CommonDecompositions.can_large,
     `CommonDecompositions.can_all,
     `CommonDecompositions.isCommonDecomposition_U,
-    `CommonDecompositions.U_of_three_le_nonisomorphic]
+    `CommonDecompositions.U_of_three_le_nonisomorphic,
+    `KrillTreeErdosPosa.theoremA,
+    `KrillTreeErdosPosa.kappaEPP_of_arrow,
+    `KrillTreeErdosPosa.properSelf_of_erdos,
+    `KrillTreeErdosPosa.theoremB,
+    `KrillTreeErdosPosa.theoremB_isInaccessible,
+    `KrillTreeErdosPosa.theoremB_lt,
+    `KrillTreeErdosPosa.theoremC,
+    `KrillTreeErdosPosa.theoremC_aleph0,
+    `KrillTreeErdosPosa.theoremD_one,
+    `KrillTreeErdosPosa.theoremD_two,
+    `KrillTreeErdosPosa.theoremD_three,
+    `KrillTreeErdosPosa.problem_1_13,
+    `KrillTreeErdosPosa.problem_1_16,
+    `KrillTreeErdosPosa.problem_1_17,
+    `KrillTreeErdosPosa.problem_1_18_epp,
+    `KrillTreeErdosPosa.problem_1_18_antichain,
+    `KrillTreeErdosPosa.problem_1_18_properSelf,
+    `KrillTreeErdosPosa.problem_1_13_iff,
+    `KrillTreeErdosPosa.problem_1_16_iff,
+    `KrillTreeErdosPosa.problem_1_17_iff,
+    `KrillTreeErdosPosa.problem_1_21,
+    `KrillTreeErdosPosa.problem_1_21_finite,
+    `KrillTreeErdosPosa.problem_1_21_not_equivalent,
+    `KrillTreeErdosPosa.tree_separation_iff,
+    `KrillTreeErdosPosa.properSelf_of_isFirstRV]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
