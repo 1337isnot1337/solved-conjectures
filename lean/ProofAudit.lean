@@ -21476,7 +21476,11 @@ run_cmd do
     `PlateauedAPNSymmetry.small_offsets,
     `PlateauedAPNSymmetry.symmetry_bound,
     `PlateauedAPNSymmetry.mu_of_equivalence,
-    `PlateauedAPNSymmetry.symmetry_bound_of_equivalence]
+    `PlateauedAPNSymmetry.symmetry_bound_of_equivalence,
+    `FanGainFiveLists.local_estimate,
+    `FanGainFiveLists.exists_gain,
+    `FanGainFiveLists.fan_eq,
+    `FanGainFiveLists.five_lists_or_four_shared_edges]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

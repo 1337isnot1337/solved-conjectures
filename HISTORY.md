@@ -1,5 +1,9 @@
 # History
 
+## 31 December 2026 — Lean proof of the fan gain with five colors per list (partial)
+
+A new Lean module proves that [five colors per list suffice for the fan-gain criterion after recoloring](results/erdos-167-fan-gain/FORMALIZATION.md).
+
 ## 31 December 2026 — Lean proof of symmetry bounds for plateaued APN maps (partial)
 
 A new Lean module proves [lower bounds on exclude multiplicities under symmetry](results/plateaued-apn-exclude-multiplicities/FORMALIZATION.md).

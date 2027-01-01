@@ -6658,3 +6658,7 @@ The Lean module [`WoodallSinkInterfaces.lean`](../lean/Conjectures/WoodallSinkIn
 ## Maximum displacement under rotation and reversal
 
 The Lean module [`DihedralDisplacement.lean`](../lean/Conjectures/DihedralDisplacement.lean) proves the matching construction, and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-linial-moran-dihedral-displacement/FORMALIZATION.md).
+
+## Fan gains with five colors per list
+
+The Lean module [`FanGainFiveLists.lean`](../lean/Conjectures/FanGainFiveLists.lean) proves the gain statement for five colors per list and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-167-fan-gain/FORMALIZATION.md).
