@@ -1,6 +1,6 @@
 # Review of the proof
 
-27 December 2026. This record covers [PROOF.md](PROOF.md). All checks were internal to the project and done by reading. There is no external referee report and no Lean verification.
+27 December 2026. This record covers [PROOF.md](PROOF.md). All checks were internal to the project and done by reading. There is no external referee report. The [Lean formalization](FORMALIZATION.md) came later.
 
 ## Who checked what
 

@@ -20,7 +20,7 @@ If $`\kappa(\omega)`$ does not exist, read $`\kappa\lt\kappa(\omega)`$ as true f
 
 [Proof](PROOF.md) · [Review](REVIEW.md) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3212)
 
-**Lean status.** Not formalized.
+**Lean status:** full. The [Lean formalization](FORMALIZATION.md) proves Theorems A to D and the answers in the table. No published theorem is assumed. The statements about provability in ZFC are not formalized.
 
 ## How the proof works
 

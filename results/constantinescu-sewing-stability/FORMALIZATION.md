@@ -1,5 +1,7 @@
 # Lean formalization of the uniform density of sewing functions of every type
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed this Lean formalization with Claude Opus 5.6 in [#4000](https://github.com/1337isnot1337/solved-conjectures/pull/4000). See [Problem 6.63 in Hayman and Lingham](https://arxiv.org/pdf/1809.07200#page=141).
+
 The [written proof](PROOF.md) is formalized completely, with no assumed theorem. The target is the question of C. Constantinescu, Problem 6.63 in [Hayman and Lingham, Research Problems in Function Theory](https://arxiv.org/pdf/1809.07200).
 
 - `ConstantinescuSewing.dense_sewing` is Theorem 1 with all parts (a), (b) and (c).
