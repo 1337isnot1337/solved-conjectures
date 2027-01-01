@@ -1,6 +1,8 @@
 # Lean formalization
 
-[`VizingProjections.lean`](../../lean/Conjectures/VizingProjections.lean) checks the representative-cross argument of the [written proof](PROOF.md). It is partial, and Vizing's conjecture remains open.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3949) with Claude.
+
+**Status: partial.** [`VizingProjections.lean`](../../lean/Conjectures/VizingProjections.lean) checks the representative-cross argument in the [written proof](PROOF.md). Vizing’s conjecture remains open.
 
 ## Definitions
 
@@ -10,11 +12,11 @@
 
 | Theorem | Statement |
 | --- | --- |
-| `VizingProjections.dom_cross` | For any representatives, the image of the cross dominates `G □ H`. |
-| `VizingProjections.average_bound` | If the fibres have at least `s` and `t` vertices, then `γ(G □ H) · s t ≤ (s + t − 1) · γ(G' □ H')`. |
-| `VizingProjections.vizing_of_two_thirds` | If both quotients preserve `γ`, the fibres have at least 2 and 3 vertices, and `2 γ(G) γ(H) ≤ 3 γ(G □ H)`, then `γ(G') γ(H') ≤ γ(G' □ H')`. |
+| `VizingProjections.dom_cross` | For weak quotient maps and a dominating set `D` in `G′ □ H′`, every pair of representative functions gives a cross whose image dominates `G □ H`. |
+| `VizingProjections.average_bound` | For finite graphs, let `s` and `t` be positive lower bounds for the respective fibre sizes. Then `γ(G □ H) · s t ≤ (s + t − 1) · γ(G′ □ H′)`. |
+| `VizingProjections.vizing_of_two_thirds` | Assume `γ(G′) ≤ γ(G)`, `γ(H′) ≤ γ(H)`, fibre sizes at least 2 and 3 respectively, and `2 γ(G) γ(H) ≤ 3 γ(G □ H)`. Then `γ(G′) γ(H′) ≤ γ(G′ □ H′)`. |
 
-The two-thirds inequality is the published theorem of Aliabadi and Krop. It is a hypothesis here and is not proved in Lean.
+The final implication assumes the two-thirds inequality for the quotient graphs. Aliabadi and Krop prove this inequality in Theorem 1.3 of their preprint, cited in the written proof. The Lean proof uses it as a hypothesis.
 
 ## Not formalized on this branch
 
@@ -29,5 +31,3 @@ On 31 December 2026 we searched the shared `lean` package and `integrations/` on
 ## Checks
 
 The module builds with warnings as errors, and `scripts/verify_lean_target.py` passes on the three theorems above: only `propext`, `Classical.choice` and `Quot.sound`, with stock-kernel replay. No independent review of the statements has been made.
-
-[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3949) with Claude.
