@@ -2,9 +2,9 @@
 
 [Landing page](README.md) · [Projection proof](PROOF.md) · [Radical test](RADICALS.md)
 
-[@FarzanAhmedHossain](https://github.com/FarzanAhmedHossain) contributed the Lean proofs with Claude Sonnet 5.6 in [PR #2881](https://github.com/1337isnot1337/solved-conjectures/pull/2881). The [hosted check at `35855b2cf`](https://github.com/1337isnot1337/solved-conjectures/actions/runs/51624724224/job/159569226990) compiled the 13 modules, audited their declarations and replayed them in the kernel.
+[@FarzanAhmedHossain](https://github.com/FarzanAhmedHossain) contributed the first 13 Lean modules with Claude Sonnet 5.6 in [PR #2881](https://github.com/1337isnot1337/solved-conjectures/pull/2881). The [hosted check at `35855b2cf`](https://github.com/1337isnot1337/solved-conjectures/actions/runs/51624724224/job/159569226990) compiled the 13 modules, audited their declarations and replayed them in the kernel.
 
-[QuadraticTriplicate.lean](../../lean/Conjectures/QuadraticTriplicate.lean) imports the proofs. [Basic.lean](../../lean/Conjectures/QuadraticTriplicate/Basic.lean) proves the image parameters from Theorems 1, 2 and 4 of [Budaghyan, Ivkovic and Kaleyski](https://doi.org/10.1007/s12095-022-00587-2).
+[QuadraticTriplicate.lean](../../lean/Conjectures/QuadraticTriplicate.lean) imports the proofs from the first submission. [Basic.lean](../../lean/Conjectures/QuadraticTriplicate/Basic.lean) proves the image parameters from Theorems 1, 2 and 4 of [Budaghyan, Ivkovic and Kaleyski](https://doi.org/10.1007/s12095-022-00587-2).
 
 ## Formalized
 
@@ -21,7 +21,9 @@
 
 ## Radical test, completed
 
-A later extension adds [QuadraticTriplicateRadicalTest.lean](../../lean/Conjectures/QuadraticTriplicateRadicalTest.lean) and its submodules in [QuadraticTriplicateRadicalTest/](../../lean/Conjectures/QuadraticTriplicateRadicalTest/). The namespace is `QuadraticTriplicateRadicalTest`. The statements about a fixed `hF : Triplicate F m` are in `RadTest`. The modules reuse the definitions above and leave the earlier files unchanged.
+Farzan Ahmed Hossain used Claude Opus 5.6 in [#4016](https://github.com/1337isnot1337/solved-conjectures/pull/4016) to complete the radical test. The [hosted check](https://github.com/1337isnot1337/solved-conjectures/actions/runs/53169919276/job/164649619600) compiled the 14 new modules and their 12 dependencies, audited the declarations and replayed the proofs in the Lean kernel.
+
+The extension adds [QuadraticTriplicateRadicalTest.lean](../../lean/Conjectures/QuadraticTriplicateRadicalTest.lean) and its submodules in [QuadraticTriplicateRadicalTest/](../../lean/Conjectures/QuadraticTriplicateRadicalTest/). The namespace is `QuadraticTriplicateRadicalTest`. The statements about a fixed `hF : Triplicate F m` are in `RadTest`. The modules reuse the definitions above and leave the earlier files unchanged.
 
 * **Stability lemma.** `stability` ([Stab3.lean](../../lean/Conjectures/QuadraticTriplicateRadicalTest/Stab3.lean)) covers a binary space `X` with `card X = 2^d` and `d ≥ 4`, an injective additive map `ψ : X → Y` (the inclusion of `U` in `W`) and `K : X → Y` with biadditive polar form and `K 0 = 0`. If `K z ∉ {0, ψ z}` for fewer than `2^(d-2)` inputs, then `K z = (ε + μ z) • ψ z`, possibly plus `ψ p` on `A = {α = a, β = b}`. Here `α` and `β` are independent functionals, `(a, b) ≠ (0, 0)` and `p ∈ A`. Thus `A` is an affine subspace of codimension two that misses zero and contains `p`. The hypothesis `d ≥ 4` is weaker than the written `d ≥ 5`.
 * **Pair test.** `RadTest.fail_iff` ([Fail.lean](../../lean/Conjectures/QuadraticTriplicateRadicalTest/Fail.lean)) is formula (1). For nonzero `x, y` with `B(x, u) = F x` and `B(y, u') = F y`, the pair fails exactly when `B(u, y) + B(x, u')` is neither `0` nor `B(x, y)`. Pairs with a zero entry never fail.
@@ -48,4 +50,4 @@ The elimination also differs in detail. The eigenspace bound for `D = 0` and the
 
 Neighbours `nbrs F u` are counted for a fixed enumeration of `u`; `compat_reindex` shows this agrees with `FibresCompat`, which quantifies over enumerations. The `m = 2` instance is `exF_triplicate`. The `m = 3` instance `cube64_triplicate` has the symmetry, so it satisfies all four conditions. Conjectures 1 and 2 of the source remain open in general. For `m ≥ 3` the radical test shows that Conjecture 2 for a given map is equivalent to condition 3 or 4, and that either condition implies Conjecture 1 for that map. It decides neither conjecture.
 
-OpenAI Codex wrote the original arguments in Cinna Davis’s research session. The contributor reports an agent review of the formal statements against those arguments. The written proofs have had no independent human review. A separate agent reviewed the statements of the radical-test extension against the written proof. This is not independent human review.
+OpenAI Codex wrote the original arguments in Cinna Davis’s research session. The contributor reports that agents compared the statements in both submissions with the written arguments. The written proofs have had no independent human review.
