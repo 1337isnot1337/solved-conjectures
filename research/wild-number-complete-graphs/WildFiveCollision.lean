@@ -74,7 +74,8 @@ private theorem block_subset {c : C} {A : Finset V}
   obtain ⟨hx, hy, _⟩ := F.mem_roots.mp hp
   simp [block, insert_subset_iff, hx, hy, closed _ hx, closed _ hy]
 
-private def pairs (T : Finset V) (c : C) :=
+/-- Four-subsets covered by two edges of a fixed matching. -/
+def pairs (T : Finset V) (c : C) :=
   (T.powersetCard 4).filter fun A => F.ends A c = A
 
 private theorem block_fibre {T A : Finset V} {c : C} (ha : A ∈ F.pairs T c) :
@@ -96,7 +97,7 @@ private theorem block_fibre {T A : Finset V} {c : C} (ha : A ∈ F.pairs T c) :
 /-- Choosing an ordered pair of endpoints from different matching edges
 counts each collision eight times, with four choices for the first
 endpoint and two for the second. -/
-private theorem pairs_count (T : Finset V) (c : C) :
+theorem pairs_count (T : Finset V) (c : C) :
     8 * (F.pairs T c).card = (F.ends T c).card * ((F.ends T c).card - 2) := by
   have closed (x : V) (hx : x ∈ F.ends T c) : F.mate c x ∈ F.ends T c := by
     obtain ⟨h, m⟩ := mem_filter.mp hx
