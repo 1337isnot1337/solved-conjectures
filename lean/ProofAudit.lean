@@ -8,9 +8,12 @@ logical axioms. In particular this rejects sorryAx, native_decide, and any
 project-specific axiom, transitively through all imported proof dependencies.
 Definitions count too: an equivalence or a subtype value can carry a proof, and
 the build only warns when one contains sorry. -/
+-- Check the registry in small commands so the interpreter never needs one
+-- expression for every required name. Append new declarations to the last
+-- array, called required, which the incremental verifier recognizes.
 open Lean Elab Command in
 run_cmd do
-  let required : Array Name := #[
+  let batch : Array Name := #[
     `Conjectures.Ruzsa.coloring,
     `Conjectures.Ruzsa.uniformProgressions,
     `Conjectures.Ruzsa.ruzsa,
@@ -2010,7 +2013,13 @@ run_cmd do
     `TransportationEhrhart.explicit_nonreal_bound,
     `TransportationEhrhart.family_nonreal_growth,
     `TransportationEhrhart.interval_partition,
-    `TransportationEhrhart.jet,
+    `TransportationEhrhart.jet]
+  for name in batch do
+    let _ ← getConstInfo name
+
+open Lean Elab Command in
+run_cmd do
+  let batch : Array Name := #[
     `TransportationEhrhart.jet_derivative,
     `TransportationEhrhart.jet_legendre_ode,
     `TransportationEhrhart.jet_mul_quadratic,
@@ -4010,7 +4019,13 @@ run_cmd do
     `CsordasVishnyakova.phi_real,
     `CsordasVishnyakova.quartic_alpha_root,
     `CsordasVishnyakova.test_formula,
-    `CsordasVishnyakova.testCoefficient_nonneg,
+    `CsordasVishnyakova.testCoefficient_nonneg]
+  for name in batch do
+    let _ ← getConstInfo name
+
+open Lean Elab Command in
+run_cmd do
+  let batch : Array Name := #[
     `CsordasVishnyakova.all_test_coefficients,
     `CsordasVishnyakova.coefficient_eq_derivative,
     `CsordasVishnyakova.not_LaguerrePolya,
@@ -6011,7 +6026,13 @@ run_cmd do
     `Loneliness.Modular.FiveRunner.Prime0149.B060.root_checked,
     `Loneliness.Modular.FiveRunner.Prime0149.B061.root_checked,
     `Loneliness.Modular.FiveRunner.Prime0149.B062.root_checked,
-    `Loneliness.Modular.FiveRunner.Prime0149.B063.root_checked,
+    `Loneliness.Modular.FiveRunner.Prime0149.B063.root_checked]
+  for name in batch do
+    let _ ← getConstInfo name
+
+open Lean Elab Command in
+run_cmd do
+  let batch : Array Name := #[
     `Loneliness.Modular.FiveRunner.Prime0149.B064.root_checked,
     `Loneliness.Modular.FiveRunner.Prime0149.B065.root_checked,
     `Loneliness.Modular.FiveRunner.Prime0149.B066.root_checked,
@@ -8011,7 +8032,13 @@ run_cmd do
     `Loneliness.Modular.FiveRunner.Prime0151.B006.frame00045_checked,
     `Loneliness.Modular.FiveRunner.Prime0151.B006.frame00046_checked,
     `Loneliness.Modular.FiveRunner.Prime0151.B006.frame00047_checked,
-    `Loneliness.Modular.FiveRunner.Prime0151.B006.frame00048_checked,
+    `Loneliness.Modular.FiveRunner.Prime0151.B006.frame00048_checked]
+  for name in batch do
+    let _ ← getConstInfo name
+
+open Lean Elab Command in
+run_cmd do
+  let batch : Array Name := #[
     `Loneliness.Modular.FiveRunner.Prime0151.B006.frame00049_checked,
     `Loneliness.Modular.FiveRunner.Prime0151.B006.frame00050_checked,
     `Loneliness.Modular.FiveRunner.Prime0151.B006.frame00051_checked,
@@ -10011,7 +10038,13 @@ run_cmd do
     `Loneliness.Modular.FiveRunner.Prime0163.B012.frame00027_checked,
     `Loneliness.Modular.FiveRunner.Prime0163.B012.frame00028_checked,
     `Loneliness.Modular.FiveRunner.Prime0163.B012.frame00029_checked,
-    `Loneliness.Modular.FiveRunner.Prime0163.B012.frame00030_checked,
+    `Loneliness.Modular.FiveRunner.Prime0163.B012.frame00030_checked]
+  for name in batch do
+    let _ ← getConstInfo name
+
+open Lean Elab Command in
+run_cmd do
+  let batch : Array Name := #[
     `Loneliness.Modular.FiveRunner.Prime0163.B012.frame00031_checked,
     `Loneliness.Modular.FiveRunner.Prime0163.B012.frame00032_checked,
     `Loneliness.Modular.FiveRunner.Prime0163.B012.frame00033_checked,
@@ -12011,7 +12044,13 @@ run_cmd do
     `Loneliness.Modular.FiveRunner.Prime0167.B073.frame00000_checked,
     `Loneliness.Modular.FiveRunner.Prime0167.B074.frame00000_checked,
     `Loneliness.Modular.FiveRunner.Prime0167.B075.frame00000_checked,
-    `Loneliness.Modular.FiveRunner.Prime0167.B076.frame00000_checked,
+    `Loneliness.Modular.FiveRunner.Prime0167.B076.frame00000_checked]
+  for name in batch do
+    let _ ← getConstInfo name
+
+open Lean Elab Command in
+run_cmd do
+  let batch : Array Name := #[
     `Loneliness.Modular.FiveRunner.Prime0167.B077.frame00000_checked,
     `Loneliness.Modular.FiveRunner.Prime0167.B078.frame00000_checked,
     `Loneliness.Modular.FiveRunner.Prime0167.B079.frame00000_checked,
@@ -14011,7 +14050,13 @@ run_cmd do
     `FranklTreeCone.Degree12.generator0_checked,
     `FranklTreeCone.Degree12.generator1_checked,
     `FranklTreeCone.Degree12.generator2_checked,
-    `FranklTreeCone.Degree12.generator3_checked,
+    `FranklTreeCone.Degree12.generator3_checked]
+  for name in batch do
+    let _ ← getConstInfo name
+
+open Lean Elab Command in
+run_cmd do
+  let batch : Array Name := #[
     `FranklTreeCone.Degree12.generator4_checked,
     `FranklTreeCone.Degree12.generator5_checked,
     `FranklTreeCone.Degree12.point0_checked,
@@ -15957,7 +16002,13 @@ run_cmd do
     `Erdos789SimultaneousCongruences.upper_bound,
     `Erdos789SimultaneousCongruences.layered_certFails,
     `Erdos789SimultaneousCongruences.lower_bound,
-    `Erdos789SimultaneousCongruences.maxFailLen_order,
+    `Erdos789SimultaneousCongruences.maxFailLen_order]
+  for name in batch do
+    let _ ← getConstInfo name
+
+open Lean Elab Command in
+run_cmd do
+  let batch : Array Name := #[
     `NihoFourValues.parity_test,
     `NihoFourValues.parity_test_mod_sign,
     `NihoFourValues.walsh_eq_lineCount,
@@ -17957,7 +18008,13 @@ run_cmd do
     `RandomClusterRegular.universal_limit_origin,
     `RandomClusterRegular.universal_limit_bridgeless,
     `JeffriesDiceTournaments.Ties.jeffries_dice_ties,
-    `JeffriesDiceTournaments.Ties.hardStep,
+    `JeffriesDiceTournaments.Ties.hardStep]
+  for name in batch do
+    let _ ← getConstInfo name
+
+open Lean Elab Command in
+run_cmd do
+  let batch : Array Name := #[
     `JeffriesDiceTournaments.Ties.infinite_ties_of_hardStep,
     `GrekosTypicalOrder.S_three_eq_five,
     `GrekosTypicalOrder.gapLabelsStatement,
@@ -19957,7 +20014,13 @@ run_cmd do
     `ErdosTuranConjugacyClassOrders.variance_mul,
     `ErdosTuranConjugacyClassOrders.variance_wsum,
     `PathwidthFourBlowups.pathwidth_four_blowups,
-    `PathwidthFourBlowups.pathwidth_four_blowups_nat,
+    `PathwidthFourBlowups.pathwidth_four_blowups_nat]
+  for name in batch do
+    let _ ← getConstInfo name
+
+open Lean Elab Command in
+run_cmd do
+  let required : Array Name := #[
     `PathwidthFourBlowups.exists_blowup,
     `PathwidthFourBlowups.lemma_one,
     `PathwidthFourBlowups.lemma_two,
@@ -21247,6 +21310,157 @@ run_cmd do
     `LyonGammaMedian.stirling_remainder,
     `LyonGammaMedian.stirling_remainder_pos,
     `LyonGammaMedian.gammaMeasure_med,
+    `CellularCoarseStructures.exists_inseparated_cellular_finitary,
+    `CellularCoarseStructures.isLeast_weight_indiscrete,
+    `CellularCoarseStructures.isLeast_weight_inseparated,
+    `CellularCoarseStructures.exists_inseparated_weight_le_bb,
+    `CellularCoarseStructures.bb_le_weight,
+    `CellularCoarseStructures.exists_goodBase,
+    `CellularCoarseStructures.exists_isRapid_of_large,
+    `CellularCoarseStructures.exists_rapid_ultrafilter_of_large,
+    `CellularCoarseStructures.exists_hh_sequence,
+    `CellularCoarseStructures.exists_levels,
+    `CellularCoarseStructures.exists_many_branches,
+    `CellularCoarseStructures.orbit_card,
+    `CellularCoarseStructures.bounded_classes,
+    `CellularCoarseStructures.eq_nil_of_walk_self,
+    `CellularCoarseStructures.wmap_eq,
+    `CellularCoarseStructures.Inseparated.indiscrete,
+    `TriangleFreeColourings.triangleFree_extend_iff,
+    `TriangleFreeColourings.aleph0_lt_covMeagre,
+    `TriangleFreeColourings.covMeagre_le_mk,
+    `TriangleFreeColourings.isMaximal_delta,
+    `TriangleFreeColourings.maximal_bounds,
+    `TriangleFreeColourings.covMeagre_le_continuum,
+    `TriangleFreeColourings.exists_extension_of_aleph_one_lt_covMeagre,
+    `TriangleFreeColourings.exists_isMaximal_of_continuum_eq,
+    `TriangleFreeColourings.exists_goodColumn,
+    `TriangleFreeColourings.exists_isMaximal_without_labels,
+    `TriangleFreeColourings.exists_isMaximal_columnBound_two,
+    `TriangleFreeColourings.not_isMaximal_of_columnBound_one,
+    `UlamDecompositions.familyValue_mem_kGraphMinima,
+    `UlamDecompositions.familyValue_mem_fullFamilyMinima,
+    `UlamDecompositions.minimum_le_familyValue,
+    `UlamDecompositions.exists_pair_minimum,
+    `WoodallSinkInterfaces.Interface.piece_cut_card,
+    `WoodallSinkInterfaces.Interface.exists_disjoint_dijoins,
+    `GallaiBlowups.hasPaths_blowup,
+    `GallaiBlowups.hasPaths_cycle,
+    `GallaiBlowups.lt_of_hasPaths_cycle,
+    `GallaiBlowups.hasPaths_of_paths_and_cycles,
+    `RecoloringFibers.Fibered.distance_eq,
+    `RecoloringFibers.Fibered.balanced_of_complete,
+    `RecoloringFibers.Fibered.dominated_path,
+    `RecoloringFibers.Fibered.dominated_bound,
+    `RecoloringFibers.Merges.normalize,
+    `RecoloringFibers.Merges.bound,
+    `RecoloringFibers.Merges.unit_cost,
+    `RecoloringFibers.Merges.bound_le,
+    `NestedLabelPacking.Profile.isTree,
+    `NestedLabelPacking.Profile.packs_iff,
+    `NestedLabelPacking.Profile.packs_reflect_iff,
+    `NestedLabelPacking.Profile.paths_iff,
+    `NestedLabelPacking.Profile.obstruction,
+    `NestedLabelPacking.Packs.covers,
+    `FiveCoverBoundary.universal,
+    `FiveCoverBoundary.extends_four,
+    `FiveCoverBoundary.extends_six,
+    `FiveCoverBoundary.extends_glue,
+    `FiveCoverBoundary.isPair_iff,
+    `FiveCoverSigned.sum_ports,
+    `FiveCoverSigned.signed_glue,
+    `FiveCoverSigned.signed_eight,
+    `FiveCoverSigned.signed_sixteen,
+    `HighDegreeCores.absorb,
+    `HighDegreeCores.contained_of_core,
+    `HighDegreeCores.relay,
+    `HighDegreeCores.relay_three_leaves,
+    `HighDegreeCores.surplus,
+    `HighDegreeCores.many_tight_neighbours,
+    `AutotopismStrata.sign_of_even_cycles,
+    `AutotopismStrata.exists_alternating,
+    `AutotopismStrata.latin_iff,
+    `AutotopismStrata.pow_components_dvd,
+    `AutotopismStrata.labelSum_eq_zero,
+    `AutotopismStrata.card_lifts_two,
+    `KernelBarrier.bipartite_of_half_budget,
+    `KernelBarrier.bipartite_of_regular,
+    `PentagonHalfFlows.halfFlow_iff,
+    `PentagonHalfFlows.circular_five_flow,
+    `PentagonHalfFlows.bipartite_of_halfFlow,
+    `PentagonHalfFlows.halfFlow_of_bipartite,
+    `BanachTverberg.ceiling,
+    `BanachTverberg.ceiling_inter,
+    `BanachTverberg.half_upper,
+    `BanachTverberg.half_upper_inter,
+    `BanachTverberg.half_lower,
+    `BanachTverberg.l1_lower,
+    `BanachTverberg.l1_even,
+    `VizingProjections.dom_cross,
+    `VizingProjections.average_bound,
+    `VizingProjections.vizing_of_two_thirds,
+    `ReedSubstitution.colorable_subst_iff,
+    `ReedSubstitution.two_mul_chromatic_le,
+    `ReedSubstitution.maxDegree_subst,
+    `ReedSubstitution.cliqueNum_subst,
+    `ReedSubstitution.reed_subst,
+    `ReedSubstitution.reed_subst_of_connected,
+    `HadamardCuts.one_extra_cut,
+    `HadamardCuts.ones_expansion,
+    `HadamardCuts.exact_completion,
+    `HadamardCuts.certificate_of_completion,
+    `HadamardCuts.short_expansion,
+    `HadamardCuts.turn_spec,
+    `TuzaSpine.packing_cover,
+    `TuzaSpine.no_triangle_component,
+    `TuzaSpine.tuza_single_spine,
+    `TuzaSpine.packing_cover_spines,
+    `TuzaSpine.tuza_single_spine_slack,
+    `CubicCoverWeight.through_eq,
+    `CubicCoverWeight.turn_eq,
+    `CubicCoverWeight.weight_bound,
+    `CubicCoverWeight.euler_bound,
+    `TuzaInterfaces.Gluing.nu_glue,
+    `TuzaInterfaces.Gluing.tau_le,
+    `TuzaInterfaces.Gluing.certificate,
+    `TuzaInterfaces.Gluing.g_le_q,
+    `TuzaInterfaces.Gluing.tuza_of_exact,
+    `TuzaInterfaces.Gluing.tuza_of_card_le_two,
+    `TuzaInterfaces.Gluing.tuza_of_triangle,
+    `TuzaInterfaces.Gluing.tau_le_succ,
+    `TuzaInterfaces.Gluing.obstruction,
+    `TuzaInterfaces.Gluing.tuza_hereditary,
+    `TuzaInterfaces.not_submodular,
+    `DihedralDisplacement.radius_eq,
+    `DihedralDisplacement.cyclicRadius_le,
+    `DihedralDisplacement.dihedralRadius_le_cyclicRadius,
+    `EndpointLifts.SpanningPath.hamiltonian_path,
+    `EndpointLifts.SpanningPath.hamiltonian_cycle,
+    `EndpointLifts.extend,
+    `EndpointLifts.seed,
+    `EndpointLifts.involution_seed,
+    `EndpointLifts.common_steps,
+    `EndpointLifts.one_involution,
+    `EndpointLifts.index_two,
+    `EndpointLifts.two_generators,
+    `EndpointLifts.abelian_cycle,
+    `EndpointLifts.elementary_cycle,
+    `EndpointLifts.directed_path,
+    `EndpointLifts.matching,
+    `EndpointLifts.cyclic_criterion,
+    `ThreeFlowRoutings.augment,
+    `ThreeFlowRoutings.orientation_iff,
+    `ThreeFlowRoutings.euler_orientation,
+    `ThreeFlowRoutings.threeFlow_of_modThree,
+    `ThreeFlowRoutings.common_pairing,
+    `ThreeFlowRoutings.aligned_iff,
+    `ThreeFlowRoutings.girth_bound,
+    `ThreeFlowRoutings.forest_load_two,
+    `TotalColouringMatching.total_colouring,
+    `TotalColouringMatching.of_bipartite,
+    `TotalColouringMatching.konig,
+    `TotalColouringMatching.combine,
+    `TotalColouringMatching.two_regular,
     `PartialOvoidStrictness.ovoidNumber_le,
     `PartialOvoidStrictness.exists_trisecant,
     `PartialOvoidStrictness.line_bound,
@@ -21257,16 +21471,19 @@ run_cmd do
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
   let prefixes := #["RevisedTanZhou.", "NuttallCumulants.", "NemethSeberryShu.", "Conjectures.BursteinDescentTop.", "BenfieldLippardParity.", "CardonZeroSector.", "CurgusMascioniQuadratic.", "Conjectures.FMPCylindric.", "CsordasVishnyakova.", "MaTangCoreBalance.", "MaTangCoreIndexed.", "MaTangCoreMatrix.", "MaTangCoreOccupancy.", "MaTangCoreSubspace.", "MaTangCoreRank.", "MaTangCoreGenerator.", "MaTangCoreDecay.", "MaTangCoreQuotient.", "MaTangCoreLinear.", "MaTangCoreEncoding.", "MaTangCoreFactor.", "MaTangCoreMultiplicity.", "MaTangCoreCoupling.", "MaTangCoreLowerBound.", "MaTangCoreBirthday.", "MaTangCoreUpperDyadic.", "MaTangCoreUpperDistinct.", "MaTangCoreUpperPrefixes.", "MaTangCoreUpperShift.", "MaTangCoreUpperMoment.", "MaTangCoreUpperCollision.", "MaTangCoreTranspose.", "MaTangCoreDistinct.", "MaTangCoreSetCoverage.", "MaTangCoreUniformSubset.", "MaTangCoreUpperUniform.", "MaTangCoreThreshold.", "MaTangCoreLeast.", "MaTangCoreAllDimensions.", "MaTangCoreMixedThreshold.", "MaTangLimsup.", "GravgaardLeeDiameter.", "UlasDisjointSquareBlocks.", "HartkeMatchingExcess.", "GravgaardLeeUpperLower.", "FanTringali.", "ChenKhareSahi.", "SolitaireCounterexample.", "SolitaireGeneral.", "War.", "Denominator.", "DenominatorDynamics.", "Egyptian.", "CutFamily.", "BinaryAutomata.", "CutPeriod.", "FiniteCertificate.", "PackingFourPoint.", "CutGeneral.", "Loneliness.", "NonmixedGap.", "SymmetricFourPoint.", "Haralambis.", "ThreeDistanceGraph.", "RectangleFinite.", "RectanglePartitions.", "RectangleEuler.", "LineSize.", "BabaiPathSpectrum.", "CircularIndex.", "BernardiMorales.", "OravcovaSotak."]
   let env ← getEnv
+  let projectModules := env.header.modules.map fun mod =>
+    let moduleName := mod.module.toString
+    moduleName == "Solitaire" || moduleName.startsWith "Solitaire." ||
+      moduleName == "Conjectures" || moduleName.startsWith "Conjectures."
+  let matchesPrefix := fun name =>
+    let userName := (privateToUserName name).toString
+    prefixes.any fun p => userName.startsWith p
   let mut theorems : Nat := 0
   let mut others : Nat := 0
-  for (name, info) in env.constants.toList do
-    let projectModule := match env.getModuleIdxFor? name |>.bind (env.header.modules[·]?) with
-      | some mod =>
-        let moduleName := mod.module.toString
-        moduleName == "Solitaire" || moduleName.startsWith "Solitaire." ||
-          moduleName == "Conjectures" || moduleName.startsWith "Conjectures."
-      | none => false
-    if projectModule || prefixes.any (fun p => (privateToUserName name).toString.startsWith p) then
+  -- Visit both parts of the environment map without materializing a second copy of every entry.
+  for (name, info) in env.constants do
+    let projectModule := (env.getModuleIdxFor? name).bind (projectModules[·]?) |>.getD false
+    if projectModule || matchesPrefix name then
       if let .axiomInfo _ := info then
         unless allowed.contains name do
           throwError "Unapproved project axiom {name}"
