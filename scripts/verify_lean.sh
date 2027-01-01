@@ -13071,6 +13071,25 @@ modules=(
   Conjectures.ConstantinescuSewing.Weld
   Conjectures.ConstantinescuSewing.Zigzag
   Conjectures.ConstantinescuSewing
+  Conjectures.KrillTreeErdosPosa.Defs
+  Conjectures.KrillTreeErdosPosa.Extend
+  Conjectures.KrillTreeErdosPosa.Forest
+  Conjectures.KrillTreeErdosPosa.Gadgets
+  Conjectures.KrillTreeErdosPosa.Game
+  Conjectures.KrillTreeErdosPosa.Glue
+  Conjectures.KrillTreeErdosPosa.GraphAntichain
+  Conjectures.KrillTreeErdosPosa.Partition
+  Conjectures.KrillTreeErdosPosa.RTree
+  Conjectures.KrillTreeErdosPosa.Rigid
+  Conjectures.KrillTreeErdosPosa.Shift
+  Conjectures.KrillTreeErdosPosa.Small
+  Conjectures.KrillTreeErdosPosa.Stationary
+  Conjectures.KrillTreeErdosPosa.Tame
+  Conjectures.KrillTreeErdosPosa.TheoremB
+  Conjectures.KrillTreeErdosPosa.TheoremD
+  Conjectures.KrillTreeErdosPosa.TreeTheorems
+  Conjectures.KrillTreeErdosPosa.Unroot
+  Conjectures.KrillTreeErdosPosa
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

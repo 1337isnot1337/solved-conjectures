@@ -1,5 +1,9 @@
 # History
 
+## 1 January 2027 — Lean proof on Krill’s problems for trees
+
+New Lean modules prove [the thresholds for trees and the failure of the equivalence in Problem 1.21](results/krill-tree-erdos-posa/FORMALIZATION.md), including the theorem of Shelah that the proof uses.
+
 ## 1 January 2027 — Lean proof on the stability of hyperbolic sewings
 
 New Lean modules give [a negative answer to Constantinescu’s question](results/constantinescu-sewing-stability/FORMALIZATION.md) for every sewing function.
