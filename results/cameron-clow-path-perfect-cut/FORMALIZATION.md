@@ -46,4 +46,4 @@ The contributor reported that all four modules built under the pinned toolchain,
 
 ## Credit
 
-The mathematics is from the Cinna Davis project, as recorded in the [source and self-audit](AUDIT.md). The question is due to Cameron and Clow. The successor and clique-segment argument follows Liu and Tian. [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed this formalization with Claude.
+The mathematics is from the Cinna Davis project, as recorded in the [source and self-audit](AUDIT.md). The question is due to Cameron and Clow. The successor and clique-segment argument follows Liu and Tian. [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean proofs of the cut criterion and the ten-color case](https://github.com/1337isnot1337/solved-conjectures/pull/3974) with Claude Sonnet 5.6.

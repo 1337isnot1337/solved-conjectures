@@ -1,6 +1,6 @@
 # Lean formalization
 
-[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the Lean formalization with Claude.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3964) with Claude Sonnet 5.6.
 
 [`PartialOvoidStrictness.lean`](../../lean/Conjectures/PartialOvoidStrictness.lean) proves the [strictness theorem](tallini-strict.md): for odd `q ≥ 5` a partial ovoid of `W(3,q)` has at most `q² - q` points. The status is partial, since the other results in this folder are not formalized.
 

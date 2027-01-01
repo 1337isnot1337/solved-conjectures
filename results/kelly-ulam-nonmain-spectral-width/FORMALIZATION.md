@@ -35,4 +35,4 @@ The pinned build checks the module with warnings treated as errors. The audit ch
 
 ## Credit
 
-The written proof above cites work by Tutte, Godsil and McKay, and Ryser. [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed this formalization with Claude.
+The written proof above cites work by Tutte, Godsil and McKay, and Ryser. [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [switching argument](https://github.com/1337isnot1337/solved-conjectures/pull/3969) with Claude Sonnet 5.6.

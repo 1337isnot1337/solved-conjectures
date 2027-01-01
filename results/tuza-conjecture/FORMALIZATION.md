@@ -1,6 +1,6 @@
 # Lean formalization
 
-[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3954) with Claude.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3954) with Claude Sonnet 5.6.
 
 **Status: partial.** [`TuzaInterfaces.lean`](../../lean/Conjectures/TuzaInterfaces.lean) checks the packing formula and several transfer criteria in the [written proof](PROOF.md). Tuza’s conjecture remains open.
 

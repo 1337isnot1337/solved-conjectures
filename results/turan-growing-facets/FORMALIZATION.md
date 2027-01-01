@@ -52,7 +52,7 @@ The three main theorems depend only on the axioms `propext`, `Classical.choice` 
 
 ## The corollary on prime multiples
 
-[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed this module with Claude.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [prime-multiple formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3966) with Claude Sonnet 5.6.
 
 [`TuranPrimeMultiples.lean`](../../lean/Conjectures/TuranPrimeMultiples.lean) proves the [corollary related to Erdős problem 538](PROOF.md#consequence-for-prime-multiples). With the density theorem this covers the whole of the written proof's two statements.
 

@@ -39,4 +39,4 @@ The targeted Lean check compiled the module, checked the declarations for unappr
 
 ## Credit
 
-The mathematics is by OpenAI Codex and Cinna Davis, following Vamshi Jandhyala's question and fan method. [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed this formalization with Claude.
+The mathematics is by OpenAI Codex and Cinna Davis, following Vamshi Jandhyala's question and fan method. [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [five-list formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3968) with Claude Sonnet 5.6.

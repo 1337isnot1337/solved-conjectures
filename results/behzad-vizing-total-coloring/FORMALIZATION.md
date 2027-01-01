@@ -1,6 +1,6 @@
 # Lean formalization
 
-[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the Lean formalization with Claude.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3963) with Claude Sonnet 5.6.
 
 [`TotalColouringMatching.lean`](../../lean/Conjectures/TotalColouringMatching.lean) checks the theorem of the [matching certificate proof](PROOF.md). The status is partial and the conjecture remains open. The other notes in this folder remain outside Lean. The original proof and audit describe their status at the time of writing. This module proves an ordinary total colouring result using a different argument.
 
@@ -38,7 +38,7 @@ The Lean proof colours the inner edges outside `T` with two extra colours, maxim
 
 ## Existing Lean search
 
-On 31 December 2026 we searched the shared `lean` package, `integrations/`, both permanent branches, Mathlib and upstream issues and pull requests. We found no Lean for this theorem.
+On 31 December 2026 we searched the shared `lean` package, `integrations/`, both permanent branches, Mathlib and upstream issues and pull requests. We found no earlier Lean formalization of this theorem.
 
 ## Checks
 
