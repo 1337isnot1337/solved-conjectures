@@ -1,5 +1,7 @@
 # Lean formalization of the common complement theorem
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the Lean proof in [#4014](https://github.com/1337isnot1337/solved-conjectures/pull/4014) with Claude Opus 5.6. OpenAI Codex and Cinna Davis wrote the [original argument](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fuglede-cyclic-density/proof.md).
+
 The [Lean source](../../lean/Conjectures/FugledeCyclicDensity.lean) proves both cases of the theorem in the [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fuglede-cyclic-density/proof.md), without assuming any published result. Uyar's reduction at odd primes, which the written proof cites, is proved in Lean as well.
 
 ## Definitions

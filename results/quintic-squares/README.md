@@ -12,4 +12,6 @@ This is a **partial result**. For odd polynomial discriminant the reduction is s
 
 [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/quintic-squares/PROOF.md) · [Review and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/quintic-squares/REVIEW.md) · [Sources and scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/quintic-squares/PRIOR-ART.md)
 
-**Lean status:** full. The [Lean formalization](FORMALIZATION.md) proves the theorem for every even discriminant. No published theorem is assumed. One independent internal reader checked the written proof.
+**Lean status:** full. The [Lean formalization](FORMALIZATION.md) proves the theorem for every quintic in the statement with even polynomial discriminant. No published theorem is assumed. One independent internal reader checked the written proof.
+
+If you use the Lean formalization, please credit [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) with Claude Opus 5.6 ([#4013](https://github.com/1337isnot1337/solved-conjectures/pull/4013)).

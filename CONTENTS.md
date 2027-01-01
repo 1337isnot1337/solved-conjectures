@@ -706,7 +706,7 @@ These entries have later solutions, pending claims or earlier work that affects 
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Erdős–Révész on discoveries in short planar windows](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-planar-short-windows/README.md) | For $`m\to\infty`$ with $`\log m=o(\log n)`$, the chance of a new site in the next $`m`$ steps is asymptotic to $`1-\exp(-(\log m)^2/\log n)`$. The count has sharp relative tails, moment estimates and a mixed normal limit in the longer windows. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-planar-short-windows/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-planar-short-windows/REVIEW.md) |
+| [Erdős–Révész on discoveries in short planar windows](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-planar-short-windows/README.md) | For $`m\to\infty`$ with $`\log m=o(\log n)`$, the chance of a new site in the next $`m`$ steps is asymptotic to $`1-\exp(-(\log m)^2/\log n)`$. The count has sharp relative tails, moment estimates and a mixed normal limit in the longer windows. | 🟡 Partial | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-planar-short-windows/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-planar-short-windows/REVIEW.md) · [Lean scope](results/erdos-revesz-planar-short-windows/FORMALIZATION.md) |
 
 ## Isosceles triangles in fixed dimension at least three
 

@@ -1,12 +1,16 @@
 # History
 
-## 1 January 2027 — Lean proof on Fuglede’s conjecture in cyclic groups
-
-New Lean modules prove [the common tiling complement theorem above density one thirtieth](results/fuglede-cyclic-density/FORMALIZATION.md), including Uyar’s reduction at odd primes. The conjecture on the real line remains open.
-
 ## 1 January 2027 — Radical test for quadratic 3-to-1 functions completed in Lean
 
 New Lean modules prove [the remaining implication of the radical test](results/quadratic-triplicate-functions/FORMALIZATION.md), from one good input to an order-three symmetry. They also prove the witness count and the density bound, which completes the partial formalization of 24 December. Both conjectures of Budaghyan, Ivkovic and Kaleyski remain open.
+
+## 1 January 2027 — Partial Lean proof on discoveries of a planar random walk
+
+New Lean modules prove [the laws for new sites in short planar windows](results/erdos-revesz-planar-short-windows/FORMALIZATION.md). The cover-time theorem of Dembo, Peres, Rosen and Zeitouni is a hypothesis of two of the three main theorems. The fluctuation theorem is unconditional.
+
+## 1 January 2027 — Lean proof on Fuglede’s conjecture in cyclic groups
+
+New Lean modules prove [the common tiling complement theorem above density one thirtieth](results/fuglede-cyclic-density/FORMALIZATION.md), including Uyar’s reduction at odd primes. The conjecture on the real line remains open.
 
 ## 1 January 2027 — Lean proof on squares of totally real quintics
 

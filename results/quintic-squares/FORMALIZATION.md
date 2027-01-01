@@ -1,5 +1,7 @@
 # Lean formalization: squares of totally real quintics of even discriminant
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the Lean proof in [#4013](https://github.com/1337isnot1337/solved-conjectures/pull/4013) with Claude Opus 5.6. OpenAI Codex and Cinna Davis wrote the [original argument](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/quintic-squares/PROOF.md).
+
 The main theorem is proved in Lean without any assumed theorem. The Lean source is [`Conjectures/QuinticSquares.lean`](../../lean/Conjectures/QuinticSquares.lean), with supporting modules in [`Conjectures/QuinticSquares/`](../../lean/Conjectures/QuinticSquares/). All names below are in the namespace `QuinticSquares`.
 
 ## Main theorem

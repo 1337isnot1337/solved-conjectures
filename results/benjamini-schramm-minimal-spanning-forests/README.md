@@ -41,6 +41,8 @@ Question 11.31 in the book asks, for Cayley graphs with $`p_u\lt1`$, whether the
 
 **Lean status:** full. The [Lean formalization](FORMALIZATION.md) proves the theorem and every lemma that its [written proof](PROOF.md) uses. No published theorem is assumed.
 
+If you use the Lean formalization, please credit [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) with Claude Opus 5.6 ([#4012](https://github.com/1337isnot1337/solved-conjectures/pull/4012)).
+
 Two independent readers of the written proof found no gap. The [review record](REVIEW.md) says who read it and what was checked. A [small program](check.py) checks the combinatorial facts about the Farey tessellation and the numerical inequalities on examples. The proof does not depend on it. It uses only the Python standard library. From this directory, run
 
 ```sh

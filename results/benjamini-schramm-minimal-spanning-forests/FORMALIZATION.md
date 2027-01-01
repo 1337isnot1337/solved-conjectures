@@ -1,5 +1,7 @@
 # Lean formalization
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the Lean proof in [#4012](https://github.com/1337isnot1337/solved-conjectures/pull/4012) with Claude Opus 5.6. Claude and Cinna Davis wrote the [original argument](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/benjamini-schramm-minimal-spanning-forests/PROOF.md).
+
 The theorem of the [written proof](PROOF.md) is proved in Lean, together with all lemmas that its proof uses. No theorem from the literature is assumed. The main file is [MinimalSpanningForests.lean](../../lean/Conjectures/MinimalSpanningForests.lean). It imports the files in the folder [MinimalSpanningForests](../../lean/Conjectures/MinimalSpanningForests).
 
 ## Main theorems

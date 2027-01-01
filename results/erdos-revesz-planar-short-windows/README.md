@@ -39,11 +39,14 @@ Kiwi S0194 established the fixed positive exponent laws and the collapse of the 
 
 Here $`L/H`$ tends to zero with $`n`$. The contribution concerns the size of the positive count, moving thresholds for its fraction of the range, and the joint fluctuation along every such sequence above the transition. The results are distributional and concern deterministic observation times.
 
-OpenAI Codex developed the count estimates and wrote the proof. Separate OpenAI Codex reviews checked the underlying arguments. This is a written proof without formal verification or external refereeing.
+OpenAI Codex developed the count estimates and wrote the proof. Separate OpenAI Codex reviews checked the underlying arguments. The written proof has no external refereeing.
 
 - Proof and full statements, including moments · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-planar-short-windows/PROOF.md>
 - Scope, mathematical checks and prior work · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-planar-short-windows/REVIEW.md>
-**Lean status:** none. The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-revesz-planar-short-window-counts) is a statement with a proof placeholder. The result has a written proof only.
+
+**Lean status:** partial. The [Lean formalization](FORMALIZATION.md) proves the theorems with one published theorem as a hypothesis, the cover-time theorem of Dembo, Peres, Rosen and Zeitouni. The joint fluctuation law and the proof that a discovery occurs with probability tending to one above the transition do not use that hypothesis.
+
+If you use the Lean formalization, please credit [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) with Claude Opus 5.6 ([#4015](https://github.com/1337isnot1337/solved-conjectures/pull/4015)).
 
 <details>
 <summary>Citation</summary>
