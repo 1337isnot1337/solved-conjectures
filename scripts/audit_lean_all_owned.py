@@ -30,6 +30,30 @@ def _names(body):
     return tokens
 
 
+def _required_names(audit):
+    """Parse each lookup in order, including the final array used for additive proofs."""
+    header = "open Lean Elab Command in\nrun_cmd do\n"
+    registry, marker, _ = audit.partition("  let allowed : Array Name")
+    blocks = registry.split(header)[1:]
+    if not marker or not blocks or audit.count("getConstInfo name") != len(blocks):
+        raise ValueError("Missing required declaration lookup")
+    names = []
+    for i, block in enumerate(blocks):
+        label = "required" if i == len(blocks) - 1 else "batch"
+        match = re.fullmatch(
+            rf"  let {label} : Array Name := #\[([^\]]*)\]\n"
+            rf"  for name in {label} do\n    let _ ← getConstInfo name\s*", block)
+        if not match:
+            raise ValueError("Unsupported required declaration group")
+        group = _names(match[1])
+        if not group or len(group) != len(match[1].split(",")):
+            raise ValueError("Expected a comma-separated list of required names")
+        names.extend(group)
+    if len(names) != len(set(names)):
+        raise ValueError("Duplicate required declaration across groups")
+    return names
+
+
 def accepted_spec(repo):
     script = (repo / "scripts/verify_lean.sh").read_text(encoding="utf-8")
     registries = re.findall(r"^modules=\(\n([\s\S]*?)^\)$", script, re.MULTILINE)
@@ -41,13 +65,11 @@ def accepted_spec(repo):
         raise ValueError("Unsupported or duplicate accepted module registry")
     graph, prefixes, _, _ = scope_plan(repo, modules)
     audit = (repo / "lean/ProofAudit.lean").read_text(encoding="utf-8")
-    requirements = re.findall(
-        r"let required : Array Name := #\[([\s\S]*?)\]\s+for name in required", audit)
     whitelists = re.findall(r"let allowed : Array Name := #\[([^\]]*)\]", audit)
     fallbacks = re.findall(r"let prefixes := #\[([^\]]*)\]", audit)
-    if len(requirements) != 1 or len(whitelists) != 1 or len(fallbacks) != 1:
+    if len(whitelists) != 1 or len(fallbacks) != 1:
         raise ValueError("Historical audit schema changed; review its exact obligations")
-    required = _names(requirements[0])
+    required = _required_names(audit)
     if tuple(_names(whitelists[0])) != ALLOWED:
         raise ValueError("Historical standard-axiom whitelist changed")
     legacy = json.loads("[" + fallbacks[0] + "]")

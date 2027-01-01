@@ -2,7 +2,7 @@
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3935) with Claude.
 
-**Status: partial.** Lean proves Theorems 1 and 2 of [COLUMNS.md](COLUMNS.md). The continuum hypothesis and the inequality $`\aleph_1\lt\mathrm{cov}(\mathcal M)`$ appear as explicit hypotheses. Lean does not formalize the Sacks model of [SACKS.md](SACKS.md) or any consistency statement. The only axioms used are `propext`, `Classical.choice` and `Quot.sound`.
+**Status: partial.** Lean proves the bounds in Theorem 1 of [COLUMNS.md](COLUMNS.md) without additional hypotheses. The construction in Theorem 2 assumes the continuum hypothesis (CH). The separate extension theorem for Problem 5.5 assumes $`\aleph_1\lt\mathrm{cov}(\mathcal M)`$. Lean does not formalize the Sacks model of [SACKS.md](SACKS.md) or any consistency statement. The only axioms used are `propext`, `Classical.choice` and `Quot.sound`.
 
 [Lean source](../../lean/Conjectures/MaximalTriangleFreeColourings.lean), with the parts in [lean/Conjectures/MaximalTriangleFreeColourings](../../lean/Conjectures/MaximalTriangleFreeColourings).
 
