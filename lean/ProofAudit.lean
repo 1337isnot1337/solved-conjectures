@@ -21522,7 +21522,9 @@ run_cmd do
     `HalfFlowFactors.Factor.compatible_iff_rule,
     `HalfFlowFactors.Factor.compatible_of_smoothing,
     `FranklStrips.exists_rare_label,
-    `FranklStrips.exists_rare_edge]
+    `FranklStrips.exists_rare_edge,
+    `NestedHiddenPolicy.greedy_optimal,
+    `NestedHiddenPolicy.play_le_value]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

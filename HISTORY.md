@@ -1,5 +1,9 @@
 # History
 
+## 1 January 2027 — Online matching with nested hidden sets (partial)
+
+[Lean checks the greedy policy](results/random-order-online-matching/FORMALIZATION.md) for a fixed sequence of proper requests under relabelling symmetry. The bounds on the competitive ratio use separate written arguments and integer certificates.
+
 ## 1 January 2027 — Frankl’s conjecture on repeated layers (partial)
 
 [Lean proves conditional rarity](results/frankl-conditional-path-occupancy/FORMALIZATION.md) for one label deep inside the strip. The label and margin work in every finite host. A sufficiently long strip has an adjacent pair of rare vertices.

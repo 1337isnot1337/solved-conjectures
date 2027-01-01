@@ -3290,7 +3290,7 @@ Run `python3 results/gyarfas-tree-ramsey/check_height.py` to check the reciproca
 
 ## Online bipartite matching in random vertex order
 
-The [finite policy comparison](../results/random-order-online-matching/policy.md) has a small exhaustive cross-check. The other three scripts certify inequalities for the [upper bound](../results/random-order-online-matching/), [advice extension](../results/random-order-online-matching/information.md) and [perfect-matching theorem](../results/random-order-online-matching/perfect.md). See the [audit](../results/random-order-online-matching/audit.md).
+The [finite policy comparison](../results/random-order-online-matching/policy.md) has a small exhaustive cross-check. The other three scripts certify inequalities for the [upper bound](../results/random-order-online-matching/), [advice extension](../results/random-order-online-matching/information.md) and [perfect-matching theorem](../results/random-order-online-matching/perfect.md). See the [audit](../results/random-order-online-matching/audit.md). The [Lean proof](../results/random-order-online-matching/FORMALIZATION.md) covers the nested policy comparison. The numerical bounds and extensions remain outside Lean.
 
 ```sh
 python3 -I -O -B results/random-order-online-matching/check_policy.py
