@@ -2,7 +2,7 @@
 
 27 December 2026 · <https://github.com/1337isnot1337/solved-conjectures/issues/3037>
 
-**Scope.** The assertion is about all partners of a fixed frequency set in a finite cyclic group. The density inequality is strict. The proof uses [Uyar, condition (5) and Proposition 7](https://doi.org/10.5281/zenodo.25109611). There is no Lean proof or computational hypothesis for the new parts.
+**Scope.** The assertion is about all partners of a fixed frequency set in a finite cyclic group. The density inequality is strict. The proof uses [Uyar, condition (5) and Proposition 7](https://doi.org/10.5281/zenodo.25109611). There is no computational hypothesis for the new parts. The [Lean formalization](FORMALIZATION.md) came later.
 
 ## Independent readings
 

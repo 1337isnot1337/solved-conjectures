@@ -6365,6 +6365,10 @@ The Lean module [`MinimalSpanningForests.lean`](../lean/Conjectures/MinimalSpann
 
 The Lean module [`QuinticSquares.lean`](../lean/Conjectures/QuinticSquares.lean) proves that the square of every monic irreducible totally real quintic of even discriminant is the characteristic polynomial of a symmetric integer matrix. No published theorem is assumed. The odd-discriminant case remains open. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/quintic-squares/FORMALIZATION.md).
 
+## Fuglede’s conjecture in cyclic groups above density one thirtieth
+
+The Lean module [`FugledeCyclicDensity.lean`](../lean/Conjectures/FugledeCyclicDensity.lean) proves that one set of shifts tiles with every partner of a fixed spectrum above density one thirtieth, and at the two families of indices. No published theorem is assumed. The real-line problem remains open. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/fuglede-cyclic-density/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

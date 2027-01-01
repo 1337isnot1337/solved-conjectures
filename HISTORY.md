@@ -1,5 +1,9 @@
 # History
 
+## 1 January 2027 — Lean proof on Fuglede’s conjecture in cyclic groups
+
+New Lean modules prove [the common tiling complement theorem above density one thirtieth](results/fuglede-cyclic-density/FORMALIZATION.md), including Uyar’s reduction at odd primes. The conjecture on the real line remains open.
+
 ## 1 January 2027 — Lean proof on squares of totally real quintics
 
 New Lean modules prove [the even-discriminant case of Elgamal’s Conjecture 21](results/quintic-squares/FORMALIZATION.md), including Elkies’ theorem on unimodular lattices in even rank. The odd-discriminant case remains open.

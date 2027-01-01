@@ -21723,7 +21723,16 @@ run_cmd do
     `QuinticSquares.exists_stable_orthonormal,
     `QuinticSquares.two_dvd_discr_iff,
     `QuinticSquares.cosPoly_roots_injOn,
-    `QuinticSquares.odd_discr_field_two]
+    `QuinticSquares.odd_discr_field_two,
+    `FugledeCyclicDensity.common_complement_of_density,
+    `FugledeCyclicDensity.common_complement_of_index,
+    `FugledeCyclicDensity.card_dvd_of_density,
+    `FugledeCyclicDensity.index_ne_360_div_13,
+    `FugledeCyclicDensity.small_prime_two,
+    `FugledeCyclicDensity.small_prime_three,
+    `FugledeCyclicDensity.odd_prime_reduction,
+    `FugledeCyclicDensity.tiles_of_density,
+    `FugledeCyclicDensity.tiles_of_index]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

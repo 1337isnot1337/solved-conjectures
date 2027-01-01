@@ -13284,6 +13284,19 @@ modules=(
   Conjectures.QuinticSquares.Switch
   Conjectures.QuinticSquares.Theta
   Conjectures.QuinticSquares
+  Conjectures.FugledeCyclicDensity.Basic
+  Conjectures.FugledeCyclicDensity.Branch
+  Conjectures.FugledeCyclicDensity.Cuts
+  Conjectures.FugledeCyclicDensity.FourPoints
+  Conjectures.FugledeCyclicDensity.Isolate
+  Conjectures.FugledeCyclicDensity.OddAux
+  Conjectures.FugledeCyclicDensity.OddPrime
+  Conjectures.FugledeCyclicDensity.OddStep
+  Conjectures.FugledeCyclicDensity.SmallPrime
+  Conjectures.FugledeCyclicDensity.Support
+  Conjectures.FugledeCyclicDensity.Transfer
+  Conjectures.FugledeCyclicDensity.Tree
+  Conjectures.FugledeCyclicDensity
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
