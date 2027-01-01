@@ -21460,7 +21460,12 @@ run_cmd do
     `TotalColouringMatching.of_bipartite,
     `TotalColouringMatching.konig,
     `TotalColouringMatching.combine,
-    `TotalColouringMatching.two_regular]
+    `TotalColouringMatching.two_regular,
+    `PartialOvoidStrictness.ovoidNumber_le,
+    `PartialOvoidStrictness.exists_trisecant,
+    `PartialOvoidStrictness.line_bound,
+    `PartialOvoidStrictness.plane_count,
+    `PartialOvoidStrictness.nucleus]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

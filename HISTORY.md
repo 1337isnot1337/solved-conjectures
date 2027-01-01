@@ -1,5 +1,9 @@
 # History
 
+## 31 December 2026 — Lean proof that Tallini’s partial ovoid bound is strict (partial)
+
+A new Lean module proves [that a partial ovoid of W(3,q) has at most q² − q points for odd q ≥ 5](results/tallini-partial-ovoids/FORMALIZATION.md).
+
 ## 31 December 2026 — Lean proof of a total colouring theorem (partial)
 
 A new Lean module proves [the matching certificate theorem for total colouring](results/behzad-vizing-total-coloring/FORMALIZATION.md).
