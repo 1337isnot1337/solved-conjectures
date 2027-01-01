@@ -18,4 +18,6 @@ Several of these tools come from a [preprint of Pezzullo](https://hexagonmath.or
 
 ## Verification
 
-This is a written proof, with no Lean formalization or external refereeing. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/inner-automorphisms-not-closed/AUDIT.md) records the independent internal readings and the search for earlier work.
+**Lean status:** full. The [Lean formalization](FORMALIZATION.md) proves the theorem and all numbered lemmas. No published theorem is assumed.
+
+The written proof has no external refereeing. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/inner-automorphisms-not-closed/AUDIT.md) records the independent internal readings and the search for earlier work.

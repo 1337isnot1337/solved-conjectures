@@ -21653,7 +21653,14 @@ run_cmd do
     `StickySubgroups.sticky_of_isOpen,
     `StickySubgroups.sticky_of_finite,
     `StickySubgroups.emb_injective_WW,
-    `StickySubgroups.AA_tdlc]
+    `StickySubgroups.AA_tdlc,
+    `InnerAutomorphismsNotClosed.theorem_one,
+    `InnerAutomorphismsNotClosed.exists_inner_not_closed,
+    `InnerAutomorphismsNotClosed.problem_5_4,
+    `InnerAutomorphismsNotClosed.remark_one,
+    `InnerAutomorphismsNotClosed.remark_two,
+    `InnerAutomorphismsNotClosed.hasBasis_nhds_one_braconnier,
+    `InnerAutomorphismsNotClosed.polishSpace_aut]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

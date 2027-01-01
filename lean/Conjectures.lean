@@ -2999,3 +2999,4 @@ import Conjectures.ConstantinescuSewing
 import Conjectures.KrillTreeErdosPosa
 import Conjectures.ErdosReddyRational
 import Conjectures.StickySubgroups
+import Conjectures.InnerAutomorphismsNotClosed
