@@ -384,11 +384,10 @@ These are a rectangle, the transpose of $`(6,2,2)`$ and six sporadic shapes in t
 [HookAudit.Seven.strict](HookSeven.lean) proves more for $`|\nu|=7`$. Normalize the major-index counts by subtracting the least attained index. Write $`f_k`$ for the resulting coefficients and $`D`$ for the degree. For every $`L\ge16`$ in either orientation,
 
 ```math
-\begin{aligned}
- &1=f_0\le f_1,\qquad f_1=f_0\ \Longleftrightarrow\ \nu\in\{(7),(1^7)\},\\
- &f_{k-1}\lt f_k\quad(2\le k\le\lfloor D/2\rfloor).
-\end{aligned}
+1=f_0\le f_1,\qquad f_{k-1}\lt f_k\quad(2\le k\le\lfloor D/2\rfloor).
 ```
+
+The first comparison ties exactly for the two tails $`(7)`$ and $`(1^7)`$.
 
 The threshold is best possible uniformly over the fifteen tails. For $`(15,7)`$ the degree is 98 and [HookAudit.Seven.sharp](HookSeven.lean) gives $`f_{48}=f_{49}=2721`$. In unshifted indices these are 55 and 56. For odd $`D`$ the two equal central coefficients are related by symmetry, outside the strict comparisons.
 
