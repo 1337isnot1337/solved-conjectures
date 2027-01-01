@@ -2976,3 +2976,4 @@ import Conjectures.PathPerfectThreeIsolates
 import Conjectures.PathPerfectTenColors
 import Conjectures.PathPerfectForest
 import Conjectures.PathPerfectTen
+import Conjectures.GatedEntropyInfluence

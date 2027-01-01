@@ -21489,7 +21489,16 @@ run_cmd do
     `PathPerfectThreeIsolates.exists_spanning_path,
     `PathPerfectThreeIsolates.Forest.strict_hall,
     `PathPerfectThreeIsolates.Bad.false_of_le_nine,
-    `PathPerfectThreeIsolates.exists_spanning_path_of_le_nine]
+    `PathPerfectThreeIsolates.exists_spanning_path_of_le_nine,
+    `GatedEntropy.natEntropy_gate_le,
+    `GatedEntropy.influence_gate_ge,
+    `GatedEntropy.gate_increments,
+    `GatedEntropy.Built.entropy_le,
+    `GatedEntropy.Built.conjunction,
+    `GatedEntropy.influence_ge,
+    `GatedEntropy.Monomials.entropy_le,
+    `GatedEntropy.gate_monomial,
+    `GatedEntropy.Monomials.built]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

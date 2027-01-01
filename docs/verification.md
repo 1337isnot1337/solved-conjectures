@@ -1169,7 +1169,9 @@ The Lean module [`HadamardCuts.lean`](../lean/Conjectures/HadamardCuts.lean) pro
 
 ## Friedgut–Kalai Fourier entropy–influence conjecture
 
-[Fourier entropy is bounded by a constant times influence](../results/fei-gated-phase-extensions/incidence/BICLIQUES.md) when each fixed-size set of variables occurs in boundedly many monomials. The constant depends on the set size and the bound. The [gated phase theorem](../results/fei-gated-phase-extensions/PROOF.md) covers bounded interfaces and selectors under an influence budget. The general conjecture remains open. [Author checks and a second AI worker’s review](../results/fei-gated-phase-extensions/incidence/AUDIT.md) cover the incidence argument. No Lean verification.
+[Fourier entropy is bounded by a constant times influence](../results/fei-gated-phase-extensions/incidence/BICLIQUES.md) when each fixed-size set of variables occurs in boundedly many monomials. The constant depends on the set size and the bound. The [gated phase theorem](../results/fei-gated-phase-extensions/PROOF.md) covers bounded interfaces and selectors under an influence budget. The general conjecture remains open. [Author checks and a second AI worker’s review](../results/fei-gated-phase-extensions/incidence/AUDIT.md) cover the incidence argument. The incidence theorem remains outside Lean.
+
+[Lean verifies](../results/fei-gated-phase-extensions/FORMALIZATION.md) the gated extension inequalities and closure from a constant sign with bounded selector rank and an influence budget. For an XOR of monomials, the bound allows at most R reused variables per step and requires more fresh variables than reused ones. The constant depends only on R.
 
 Run `python3 -I -B -O results/fei-gated-phase-extensions/incidence/check.py` for the exact Walsh, clique and conditional projection checks. These illustrate identities used in the written proof.
 

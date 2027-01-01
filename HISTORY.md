@@ -1,5 +1,9 @@
 # History
 
+## 1 January 2027 — Fourier entropy and influence (partial)
+
+Lean verifies the [gated extension bounds](results/fei-gated-phase-extensions/FORMALIZATION.md) and their iteration from a constant sign. For an XOR of monomials with bounded reuse and more fresh than reused variables per step, the entropy bound depends only on the reuse limit.
+
 ## 31 December 2026 — Cameron–Clow path-perfectness (partial)
 
 Lean proves the [cut criterion](results/cameron-clow-path-perfect-cut/FORMALIZATION.md) for vertex-critical graphs with no induced P₃ + 3P₁ and independence number at least five. The forced forest argument gives a spanning path for these graphs whenever the chromatic number is at most ten.
