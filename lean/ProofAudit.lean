@@ -21524,7 +21524,9 @@ run_cmd do
     `FranklStrips.exists_rare_label,
     `FranklStrips.exists_rare_edge,
     `NestedHiddenPolicy.greedy_optimal,
-    `NestedHiddenPolicy.play_le_value]
+    `NestedHiddenPolicy.play_le_value,
+    `IlluminationPlanar.planar_lower_odd,
+    `IlluminationPlanar.illumination_smooth_planar]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

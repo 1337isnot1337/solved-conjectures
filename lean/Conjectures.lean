@@ -2988,3 +2988,4 @@ import Conjectures.LinearArboricityBlowups
 import Conjectures.HalfFlowFactors
 import Conjectures.FranklStrips
 import Conjectures.NestedHiddenPolicy
+import Conjectures.IlluminationPlanar

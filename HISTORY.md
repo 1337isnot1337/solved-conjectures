@@ -1,5 +1,9 @@
 # History
 
+## 1 January 2027 — Illumination with a planar factor (partial)
+
+[Lean proves the lower bounds](results/illumination-smooth-planar-products/FORMALIZATION.md) for a product of a positive-dimensional convex body and a planar body. If both bodies are smooth, the proof also gives an illuminating set of the minimum size.
+
 ## 1 January 2027 — Online matching with nested hidden sets (partial)
 
 [Lean checks the greedy policy](results/random-order-online-matching/FORMALIZATION.md) for a fixed sequence of proper requests under relabelling symmetry. The bounds on the competitive ratio use separate written arguments and integer certificates.
