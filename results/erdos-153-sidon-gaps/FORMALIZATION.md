@@ -1,6 +1,6 @@
 # Lean formalization
 
-[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed this formalization with Claude.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed [this formalization](https://github.com/1337isnot1337/solved-conjectures/pull/4006) with Claude.
 
 **Status: partial.** [`SidonTransfer.lean`](../../lean/Conjectures/SidonTransfer.lean) checks the [triple-relation transfer theorem](TRANSFER.md), including the discrepancy bound, the passage to mean square gaps, and the corollary for images of large Sidon sets. The [gap distribution construction](GAP-TAIL.md) and the [structured subsets](EXPONENTIAL-PATTERNS.md) are not formalized, and the unrestricted question stays open.
 
