@@ -274,7 +274,7 @@ def six : List (Equiv.Perm (Fin 5)) :=
     Equiv.swap 3 4 * Equiv.swap 2 3]
 
 set_option synthInstance.maxSize 2000 in
-/-- The table meets every orbit of zero-sum port words. -/
+/-- The table meets every nonexceptional orbit of zero-sum port words. -/
 theorem covered : ∀ q r t : Arc, q.1 ≠ q.2 → r.1 ≠ r.2 → t.1 ≠ t.2 →
     (∀ k, vec (0, 1) k + vec q k + vec r k + vec t k = 0) →
     ¬(q = (1, 0) ∧ r = (1, 0) ∧ t = (0, 1)) →

@@ -276,7 +276,7 @@ end Glue
 theorem bit_zero (i : ℕ) : (0 : Word).getLsbD i = false := BitVec.getLsbD_zero
 
 /-- Exclusive or is addition in `(ℤ/2)⁵`: identities between such sums are checked bitwise. -/
-macro "bits" i:ident hi:ident : tactic =>
+local macro "bits" i:ident hi:ident : tactic =>
   `(tactic| (simp only [BitVec.eq_of_getLsbD_eq_iff, BitVec.getLsbD_xor, bit_zero]
              intro $i:ident $hi:ident
              simp only [BitVec.eq_of_getLsbD_eq_iff, BitVec.getLsbD_xor, bit_zero] at *))
