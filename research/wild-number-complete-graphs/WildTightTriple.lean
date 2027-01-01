@@ -18,7 +18,7 @@ def guards (F : Factorization V C) (a : C) (T : Finset V) :=
   ∃ U, U.card = 4 ∧ T ⊆ U ∧ ∀ x ∈ U, F.mate a x ∈ U
 
 omit [DecidableEq C] in
-private theorem internal (three : T.card = 3) (h : guards F a T) : 2 ≤ (F.ends T a).card := by
+theorem internal (three : T.card = 3) (h : guards F a T) : 2 ≤ (F.ends T a).card := by
   obtain ⟨U,four,sub,paired⟩ := h
   have incl : (T \ F.ends T a).image (F.mate a) ⊆ U \ T := by
     intro y hy

@@ -62,7 +62,7 @@ theorem send_fixed (nv : Fintype.card V = 34)
   have diag' := piece_diag ab ad bd p (invariant same) hx
   exact cd.ne (F.colour_mate_inj x (diag.trans diag'.symm))
 
-private theorem parity {A : Type*} [DecidableEq A] (f : A → A) (s : Finset A)
+theorem parity {A : Type*} [DecidableEq A] (f : A → A) (s : Finset A)
     (h : ∀ x ∈ s, f x ∈ s ∧ f (f x) = x ∧ f x ≠ x) : s.card % 2 = 0 := by
   induction s using Finset.strongInductionOn with
   | _ s ih =>

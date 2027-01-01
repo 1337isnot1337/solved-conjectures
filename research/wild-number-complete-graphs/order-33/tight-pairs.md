@@ -8,7 +8,7 @@ In a one-factorization on 34 points let $`S`$ count alternating squares summed o
 S\le 6\binom{33}{2}+363=3531.
 ```
 
-The estimate applies with any prescribed root. The proof uses no search. For the cycle type in the study of one-factorizations and the enumeration of four-cycles at smaller orders see [Kaski and Östergård, sections 4.4–4.5](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v12i1r2/pdf/#page=14). Here we count pairs independently of any partition into uniform classes. We use the [commuting involution observation](../many_commuting.md) on individual components.
+A [further analysis of tight neighbourhoods](dense-pairs.md) improves the two bounds to 358 and 3526. The estimates apply with any prescribed root. The proof uses no search. For the cycle type in the study of one-factorizations and the enumeration of four-cycles at smaller orders see [Kaski and Östergård, sections 4.4–4.5](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v12i1r2/pdf/#page=14). Here we count pairs independently of any partition into uniform classes. We use the [commuting involution observation](../many_commuting.md) on individual components.
 
 ## Three colours
 
