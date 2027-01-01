@@ -6,10 +6,10 @@
 
 The formalization proves the theorem of Section 1 with no assumed published result and no added axiom.
 
-An earlier module, [UlamDecompositions](../../lean/Conjectures/UlamDecompositions.lean), proves part of the theorem by a separate argument and is kept. [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed it in [this pull request](https://github.com/1337isnot1337/solved-conjectures/pull/3936). It gives explicit ranges that the new module does not:
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the earlier [UlamDecompositions](../../lean/Conjectures/UlamDecompositions.lean) proof with Claude Sonnet 5.6 in [#3936](https://github.com/1337isnot1337/solved-conjectures/pull/3936). This separate argument gives explicit ranges for the bounds.
 
-- the lower bounds, for $`n\ge20`$ for the whole family, for $`n\ge\max(20,k)`$ for $`k\ge3`$ graphs, and for $`n\ge4`$ for pairs;
-- for $`n\ge20`$, the upper bound for the whole family with at most $`n-3+j`$ edges, where $`j`$ is the number of Section 5.
+- The lower bounds hold for the whole family when $`n\ge20`$, for $`k\ge3`$ graphs when $`n\ge\max(20,k)`$, and for pairs when $`n\ge4`$.
+- For $`n\ge20`$, the upper bound for the whole family holds for each edge count up to $`n-3+j`$. Here $`j`$ is the largest possible number of components with an odd number of edges in a graph with $`n`$ vertices and $`n-1`$ edges.
 
 Its main theorems are `UlamDecompositions.familyValue_mem_kGraphMinima`, `UlamDecompositions.familyValue_mem_fullFamilyMinima`, `UlamDecompositions.minimum_le_familyValue` and `UlamDecompositions.exists_pair_minimum`. The new module does not import it.
 
