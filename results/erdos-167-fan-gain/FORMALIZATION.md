@@ -1,6 +1,6 @@
-# Lean formalization: five colors per list
+# Fan gain with five colors per list
 
-Module: [`lean/Conjectures/FanGainFiveLists.lean`](../../lean/Conjectures/FanGainFiveLists.lean). Namespace: `FanGainFiveLists`.
+The module [`lean/Conjectures/FanGainFiveLists.lean`](../../lean/Conjectures/FanGainFiveLists.lean) uses the namespace `FanGainFiveLists`.
 
 ## What is proved
 
@@ -11,11 +11,11 @@ Module: [`lean/Conjectures/FanGainFiveLists.lean`](../../lean/Conjectures/FanGai
 
 The degree condition counts only colored edges, so it is implied by the condition `d_{H₂}(x) ≤ 4` of the written theorem. The definitions of packings, fans, `D`, `d` and the conflict graph follow the [six-list mission statement](../../integrations/prove2me/Definitions/Def_Prove2MeJandhyalaFanGain.lean), with an arbitrary finite ordered vertex type and finite color type.
 
-The supporting theorems are:
+## Supporting theorems
 
 | Declaration | Statement |
 |---|---|
-| `fan_eq` | changing colors at one center alone leaves its fan unchanged |
+| `fan_eq` | changing colors only at one center while keeping the same colored edges leaves its fan unchanged |
 | `local_estimate` | the estimate for assignments of distinct representatives at one center |
 | `exists_gain` | the bound from a random order of the vertices |
 
@@ -35,7 +35,7 @@ On 31 December 2026 we searched every branch of this repository and its pull req
 
 ## Checks
 
-The module builds under the pinned toolchain. The targeted gate reports only `propext`, `Classical.choice` and `Quot.sound` and replays the module in the kernel. No independent review.
+The targeted Lean check compiled the module, checked the declarations for unapproved axioms and replayed the proof in the kernel.
 
 ## Credit
 

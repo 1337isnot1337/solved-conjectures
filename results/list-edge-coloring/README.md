@@ -2,7 +2,7 @@
 
 **Status:** Partial result on an open problem.
 
-**Lean status:** none.
+**Lean status:** partial. [Lean checks that a kernel-perfect orientation within the budget forces bipartiteness](FORMALIZATION.md). The other statements are not formalized.
 
 A simple regular graph has a kernel-perfect orientation of its line graph at the exact regular outdegree budget if and only if it is bipartite. The proof characterizes the irregular half-degree budget and quantifies slack. This is a limit of the kernel certificate, not a counterexample to list edge-colourability. A separate [absorbing-bands theorem](ABSORBING-BANDS.md) proves exact list edge-colourability under two-sided separation. [Prefix slack](PREFIX-SLACK.md) gives a quadratic lower bound on the total slack for complete graphs.
 
