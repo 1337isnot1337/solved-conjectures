@@ -1,5 +1,9 @@
 # History
 
+## 1 January 2027 — Lean proof on the uniqueness threshold and invariant spanning trees
+
+New Lean modules prove that [several infinite clusters at the uniqueness threshold do not exclude an invariant random spanning tree](results/uniqueness-threshold-invariant-spanning-trees/FORMALIZATION.md). With the companion example this settles both directions of Question 11.31 of Lyons and Peres.
+
 ## 1 January 2027 — Radical test for quadratic 3-to-1 functions completed in Lean
 
 New Lean modules prove [the remaining implication of the radical test](results/quadratic-triplicate-functions/FORMALIZATION.md), from one good input to an order-three symmetry. They also prove the witness count and the density bound, which completes the partial formalization of 24 December. Both conjectures of Budaghyan, Ivkovic and Kaleyski remain open.

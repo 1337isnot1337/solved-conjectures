@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 621 ranked results:** ✅ 466 verified · 🟡🟢 114 partial · ⬜ 41 none
+**Lean proofs of the 621 ranked results:** ✅ 467 verified · 🟡🟢 114 partial · ⬜ 40 none
 ## Results
 
 The table counts results. A single entry can address several questions or strengthen an earlier answer. The symbols describe Lean coverage of the listed result. See [proof credits](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/prior-art-audit-20261214/lean-credit.md), [third catalogue review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/third-catalogue-review-20261228.md) and [priority corrections](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/priority-20261228.md).
@@ -60,7 +60,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **64.** [Hindman–Strauss on matrix preimages of large sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hindman-strauss-largeness/README.md) | ✅ | **350.** [Pereira–Plosker's trumping conjecture at a boundary zero](results/pereira-plosker-trumping/) | 🟡 |
 | **65.** [Davies–Kang occupancy conjecture](results/davies-kang-occupancy/) | ✅ | **351.** [Johnson's conjecture](results/johnson-pfaffian/) | ✅ |
 | **66.** [Benjamini–Schramm on minimal spanning forests and uniqueness](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/benjamini-schramm-minimal-spanning-forests/README.md) | ✅ | **352.** [Roos–Seiringer's conjecture](results/roos-seiringer-kernel/) | 🟢 |
-| **67.** [Lyons–Peres on the uniqueness threshold and invariant spanning trees](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/uniqueness-threshold-invariant-spanning-trees/README.md) | ⬜ | **353.** [Jeffries’s hypertournament conjecture](results/jeffries-hypertournaments/) | ✅ |
+| **67.** [Lyons–Peres on the uniqueness threshold and invariant spanning trees](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/uniqueness-threshold-invariant-spanning-trees/README.md) | ✅ | **353.** [Jeffries’s hypertournament conjecture](results/jeffries-hypertournaments/) | ✅ |
 | **68.** [Partitions of polynomial J-sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polynomial-j-sets/README.md) | ✅ | **354.** [Plagne’s exact-order bound for additive bases](results/plagne-exact-order/) | 🟡 |
 | **69.** [Triangle-free correspondence packing conjecture](results/triangle-free-correspondence-packing/) | ✅ | **355.** [Martins’s sharp counting question for minimal covering systems](results/erdos-1188-covering-systems/) | ✅ |
 | **70.** [Nguyen on fractional chromatic number and polynomial χ-boundedness](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/fractional-chi-boundedness/README.md) | ✅ | **356.** [Ge–Lê’s polynomial essential-component problem](results/ge-le-essential-components/) | 🟡 |
