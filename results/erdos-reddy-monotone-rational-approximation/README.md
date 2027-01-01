@@ -52,12 +52,12 @@ Theorem 1 builds $`f`$ as a sum of increasing entire functions. Their rises have
 
 ## Proof and review
 
-OpenAI Codex developed the constructions and wrote the proof. Separate OpenAI Codex readings checked the arguments and the two original statements. This is a written proof. No formal verification or external referee report is claimed. We make no priority claim.
+OpenAI Codex developed the constructions and wrote the proof. Separate OpenAI Codex readings checked the arguments and the two original statements. The written proof has no external referee report. We make no priority claim.
 
 - Full argument · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-reddy-monotone-rational-approximation/PROOF.md>
 - Earlier results, deductions and checks · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-reddy-monotone-rational-approximation/REVIEW.md>
 
-**Lean status:** none. The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-reddy-monotone-rational-approximation) is a statement with a proof placeholder. The result has a written proof only.
+**Lean status:** full. The [Lean formalization](FORMALIZATION.md) proves both theorems, the negative answer to Problem 9 and the sharp rates. No published theorem is assumed.
 
 <details>
 <summary>Citation</summary>

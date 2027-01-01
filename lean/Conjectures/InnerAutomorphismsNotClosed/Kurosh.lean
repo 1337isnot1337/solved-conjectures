@@ -102,7 +102,7 @@ theorem isFreeGroup_of_coprodI
       rw [hΦof, hΦof]
       refine ⟨rfl, by simp [mul_assoc], ?_⟩
       change s (CoprodI.of h • x) * ((π (b i (CoprodI.of h • x) * ((b i x)⁻¹ * a)) : K) : _) = _
-      rw [map_mul, map_mul, map_inv, Subgroup.coe_mul, Subgroup.coe_mul, Subgroup.coe_inv,
+      rw [map_mul π, map_mul π, map_inv π (b i x), Subgroup.coe_mul, Subgroup.coe_mul, Subgroup.coe_inv,
         ← mul_assoc, hb, hy2, ← hb i x]
       group
     | mul g g' ih ih' =>

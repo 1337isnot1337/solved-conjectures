@@ -13071,6 +13071,59 @@ modules=(
   Conjectures.ConstantinescuSewing.Weld
   Conjectures.ConstantinescuSewing.Zigzag
   Conjectures.ConstantinescuSewing
+  Conjectures.KrillTreeErdosPosa.Defs
+  Conjectures.KrillTreeErdosPosa.Extend
+  Conjectures.KrillTreeErdosPosa.Forest
+  Conjectures.KrillTreeErdosPosa.Gadgets
+  Conjectures.KrillTreeErdosPosa.Game
+  Conjectures.KrillTreeErdosPosa.Glue
+  Conjectures.KrillTreeErdosPosa.GraphAntichain
+  Conjectures.KrillTreeErdosPosa.Partition
+  Conjectures.KrillTreeErdosPosa.RTree
+  Conjectures.KrillTreeErdosPosa.Rigid
+  Conjectures.KrillTreeErdosPosa.Shift
+  Conjectures.KrillTreeErdosPosa.Small
+  Conjectures.KrillTreeErdosPosa.Stationary
+  Conjectures.KrillTreeErdosPosa.Tame
+  Conjectures.KrillTreeErdosPosa.TheoremB
+  Conjectures.KrillTreeErdosPosa.TheoremD
+  Conjectures.KrillTreeErdosPosa.TreeTheorems
+  Conjectures.KrillTreeErdosPosa.Unroot
+  Conjectures.KrillTreeErdosPosa
+  Conjectures.ErdosReddyRational.Asymptotic
+  Conjectures.ErdosReddyRational.Basic
+  Conjectures.ErdosReddyRational.Bernstein
+  Conjectures.ErdosReddyRational.Construction
+  Conjectures.ErdosReddyRational.Cutoff
+  Conjectures.ErdosReddyRational.Differences
+  Conjectures.ErdosReddyRational.Examples
+  Conjectures.ErdosReddyRational.Factor
+  Conjectures.ErdosReddyRational.Growth
+  Conjectures.ErdosReddyRational.Lemma3
+  Conjectures.ErdosReddyRational.LocalApprox
+  Conjectures.ErdosReddyRational.MittagLeffler
+  Conjectures.ErdosReddyRational.Newman
+  Conjectures.ErdosReddyRational.Obstruction
+  Conjectures.ErdosReddyRational.Oscillator
+  Conjectures.ErdosReddyRational.RealDeriv
+  Conjectures.ErdosReddyRational.Tail
+  Conjectures.ErdosReddyRational.TheoremTwo
+  Conjectures.ErdosReddyRational.Upper
+  Conjectures.ErdosReddyRational
+  Conjectures.StickySubgroups.Affine
+  Conjectures.StickySubgroups.Generation
+  Conjectures.StickySubgroups.Inner
+  Conjectures.StickySubgroups.Laurent
+  Conjectures.StickySubgroups.LemmaSix
+  Conjectures.StickySubgroups.Local
+  Conjectures.StickySubgroups.Shift
+  Conjectures.StickySubgroups.Simplicity
+  Conjectures.StickySubgroups.Sticky
+  Conjectures.StickySubgroups.Structure
+  Conjectures.StickySubgroups.Thompson
+  Conjectures.StickySubgroups.Topology
+  Conjectures.StickySubgroups.Tree
+  Conjectures.StickySubgroups
   Conjectures.InnerAutomorphismsNotClosed.Amalgam
   Conjectures.InnerAutomorphismsNotClosed.AutPolish
   Conjectures.InnerAutomorphismsNotClosed.Completion
