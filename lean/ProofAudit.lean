@@ -21465,7 +21465,9 @@ run_cmd do
     `PartialOvoidStrictness.exists_trisecant,
     `PartialOvoidStrictness.line_bound,
     `PartialOvoidStrictness.plane_count,
-    `PartialOvoidStrictness.nucleus]
+    `PartialOvoidStrictness.nucleus,
+    `HallObstruction.radiusSq_le_distSq,
+    `HallObstruction.exists_small_permanent]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

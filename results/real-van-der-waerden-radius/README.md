@@ -1,6 +1,6 @@
 # The real van der Waerden radius under an entry bound
 
-**Lean status:** none
+**Lean status:** partial. [Lean checks the Hall obstruction](FORMALIZATION.md), the upper bound on the radius; the entry-bounded lower bound is not formalized.
 
 **Later comparison.** [Lluis Eriksson’s 19 December manuscript](https://airr.science/papers/ARR-2026-4DTK2N1YEA86B810/ARR-2026-4DTK2N1YEA86B810-v1.pdf#page=1) reports $`b(n)>21/50`$ in every dimension and a limiting radius of at least $`109/200`$ without an entry bound. The theorem below reaches radius one subject to an entry bound. The unrestricted limit of one would require more.
 

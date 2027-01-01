@@ -2965,3 +2965,4 @@ import Conjectures.EndpointLifts
 import Conjectures.ThreeFlowRoutings
 import Conjectures.TotalColouringMatching
 import Conjectures.PartialOvoidStrictness
+import Conjectures.HallObstruction
