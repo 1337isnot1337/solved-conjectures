@@ -1,6 +1,6 @@
 # Gyires's inequality under rank, moment or spectral bounds
 
-**Lean status:** none
+**Lean status:** partial. [Lean covers](FORMALIZATION.md) the rank-two inequality for orders at least 16, assuming the published cut estimate.
 
 **Three partial theorems for Minc's Conjecture 20.** Let $A$ be a real nonnegative doubly stochastic matrix of order $n$, $d_n=n!/n^n$ and $J$ the matrix with all entries $1/n$. Each of the following hypotheses suffices.
 

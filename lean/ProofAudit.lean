@@ -21355,7 +21355,15 @@ run_cmd do
     `RecoloringFibers.Merges.normalize,
     `RecoloringFibers.Merges.bound,
     `RecoloringFibers.Merges.unit_cost,
-    `RecoloringFibers.Merges.bound_le]
+    `RecoloringFibers.Merges.bound_le,
+    `GyiresRankTwo.hI_bound,
+    `GyiresRankTwo.agree_le,
+    `GyiresRankTwo.gram_bound,
+    `GyiresRankTwo.central,
+    `GyiresRankTwo.peak,
+    `GyiresRankTwo.param_bound,
+    `GyiresRankTwo.gyires_rank_two,
+    `GyiresRankTwo.gyires_rank_two_transpose]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
