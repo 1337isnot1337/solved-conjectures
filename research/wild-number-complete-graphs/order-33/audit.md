@@ -2,6 +2,8 @@
 
 The [statement](README.md) concerns minimum proper colourings at the two orders, with a specified singleton except where explicitly chosen. This is a computer-assisted partial result. It leaves open the possibility that an unrestricted colouring has no winning partition. No independent human review or priority claim is implied.
 
+The [rooted hexagon supplement](root-hexagons.md#reproduction-and-sources) has a separate kernel replay and independent cycle checks of both examples. It does not change the inputs to the 310-triple result.
+
 ## Earlier work
 
 The target is [Dawkins, Nappo, Tong and Zimbizi, v1, Conjecture 6.1](https://arxiv.org/html/2610.22142v1#S6), listed as #155 in the [coordination note](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7655134056). Starting points were [@aadrianvv on large orders](https://github.com/1337isnot1337/solved-conjectures/pull/245), the [subdivision method](../subdivision/subdivision.md) and [Cinna Davis’s order-39 result](https://github.com/1337isnot1337/solved-conjectures/commit/a3d9a7d34a3ed34090223c9eeb43b651f25488ae). The checker adapts [the order-39 calculation](../order-39/audit.md), including its changes of basis and weighted sums of constraints.
