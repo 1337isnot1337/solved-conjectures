@@ -1,6 +1,6 @@
 # Erdős–Gyárfás: mixed triangle blow-ups and fractional cycle double covers
 
-**Status.** Restricted structural theorem. No unrestricted resolution, independent mathematical review, formal verification, or priority claim. The planar claw-free case is already known.
+**Status.** Restricted structural theorem. The original written self-audit predates the [partial Lean formalization](FORMALIZATION.md) of the counting argument. No unrestricted resolution, independent mathematical review or priority claim. The planar claw-free case is already known.
 
 Let $`H`$ be a finite connected simple cubic graph equipped with a fractional cycle double cover, nonnegative weights on simple cycles with total weight two through each edge. Let $`F`$ be the total cycle weight, $`n=|V(H)|`$, and $`\chi=F-n/2`$. For every edge of $`H`$, independently choose either to join its two corresponding triangle ports by an edge or to identify those ports to one vertex. Each vertex of $`H`$ has one triangle, with one separate port for each incident edge. Call the two choices linked and fused. If the resulting graph has no cycle of length 4, 8, or 16, then
 ```math

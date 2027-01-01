@@ -40,7 +40,7 @@ lemma balanced_union {T C : Finset (V × V)} (h : Disjoint T C) (hT : Balanced T
   rw [filter_union, filter_union, card_union_of_disjoint (disjoint_filter_filter h),
     card_union_of_disjoint (disjoint_filter_filter h), hT v, hC v]
 
-/-- A map without fixed set would give a cycle; on a nonempty closed set it permutes. -/
+/-- A map preserving a nonempty finite set permutes some nonempty subset of that set. -/
 lemma exists_cycle (σ : V → V) (U : Finset V) (hU : U.Nonempty) (hσ : ∀ v ∈ U, σ v ∈ U) :
     ∃ P ⊆ U, P.Nonempty ∧ Balanced (P.image fun v => (v, σ v)) := by
   classical

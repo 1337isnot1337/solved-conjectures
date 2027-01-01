@@ -1,10 +1,12 @@
-# Lean formalization: tree chromatic Ramsey numbers
+# Weak coloring for tree chromatic Ramsey numbers
 
-Module: [`lean/Conjectures/TreeChromaticRamsey.lean`](../../lean/Conjectures/TreeChromaticRamsey.lean). Namespace: `TreeChromaticRamsey`.
+The module [`lean/Conjectures/TreeChromaticRamsey.lean`](../../lean/Conjectures/TreeChromaticRamsey.lean) uses the namespace `TreeChromaticRamsey`.
 
 ## What is proved
 
 `exists_weak_coloring` proves the theorem of the [written proof](PROOF.md). Let `T` be a hypertree with `k ≥ 2` edges of size `r ≥ 2`, each with at most `b ≥ 1` vertices shared with other edges. Let a finite `r`-uniform hypergraph carry `t` edge labels and contain no copy of `T` in one label. Then it has a vertex coloring with `1 + 32 * t * b ^ 2 * k ^ 3` colors in which no edge has all its vertices the same color.
+
+The Lean hypothesis `lab : Finset V → Fin t` assigns a label to every finite subset of vertices, including the empty set. This requires `t ≥ 1`. For positive `t`, any labeling of the edges extends to such a function. With no labels the host must be edgeless, and one color suffices. That case is separate from the Lean theorem.
 
 ## How the hypertree is stated
 
@@ -12,7 +14,7 @@ Module: [`lean/Conjectures/TreeChromaticRamsey.lean`](../../lean/Conjectures/Tre
 
 A copy of `T` is an injective vertex map sending every edge of `T` to an edge of the host, all with the same label.
 
-## Not formalized
+## What remains outside Lean
 
 - The notation `χ(T,t) ≤ 2 + 32 t b² k³` as a statement about the Ramsey number.
 - The corollary `2 + 32 t k⁵`, which uses `b ≤ k - 1`.
@@ -28,11 +30,11 @@ A copy of `T` is an injective vertex map sending every edge of `T` to an edge of
 
 ## Existing Lean search
 
-On 31 December 2026 we searched every branch of this repository. We found no Lean for this result. `GyarfasOneIntersection.lean` concerns a different question of the same paper.
+On 31 December 2026 the contributor reported finding no earlier Lean proof of this result on the repository branches. `GyarfasOneIntersection.lean` concerns a different question of the same paper.
 
 ## Checks
 
-The module builds under the pinned toolchain. The targeted gate reports only `propext`, `Classical.choice` and `Quot.sound` and replays the module in the kernel. No independent review.
+The pinned toolchain checks the module with warnings treated as errors. The audit checks all owned declarations against the allowed axioms and the Lean kernel replays the proof. The contributor reported no independent review at submission.
 
 ## Credit
 
