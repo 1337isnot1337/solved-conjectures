@@ -26,4 +26,4 @@ Its derivative modulo two is $`(X+1)^4`$ and $`g(1)`$ is odd. Thus the field and
 
 In the square-free case the distinct simple summands are pairwise orthogonal by self-adjointness and Bézout’s identity. Each is nondegenerate because their direct sum is. Every invariant subspace is a sum of some of these summands, so no nonzero one is totally isotropic. This identifies the precise limitation of the argument. It is no obstruction to the existence of a realizing matrix by other means.
 
-The proof and these checks require no computational certificate. There is no Lean formalization.
+The proof and these checks require no computational certificate. The [Lean formalization](FORMALIZATION.md) came later.

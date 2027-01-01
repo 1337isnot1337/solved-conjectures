@@ -13179,6 +13179,27 @@ modules=(
   Conjectures.ExcursionCoverage.ZeroOne
   Conjectures.ExcursionCoverage
   Conjectures.SidonTransfer
+  Conjectures.QuinticSquares.Characters
+  Conjectures.QuinticSquares.Cone
+  Conjectures.QuinticSquares.Construct
+  Conjectures.QuinticSquares.Elkies
+  Conjectures.QuinticSquares.EulerBound
+  Conjectures.QuinticSquares.Examples
+  Conjectures.QuinticSquares.Gaussian
+  Conjectures.QuinticSquares.GoodPrimes
+  Conjectures.QuinticSquares.Hecke
+  Conjectures.QuinticSquares.IdealSeries
+  Conjectures.QuinticSquares.Kernel
+  Conjectures.QuinticSquares.LevelOne
+  Conjectures.QuinticSquares.ModTwo
+  Conjectures.QuinticSquares.Narrow
+  Conjectures.QuinticSquares.NormForm
+  Conjectures.QuinticSquares.Poisson
+  Conjectures.QuinticSquares.RealPlaces
+  Conjectures.QuinticSquares.Riemann
+  Conjectures.QuinticSquares.Switch
+  Conjectures.QuinticSquares.Theta
+  Conjectures.QuinticSquares
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

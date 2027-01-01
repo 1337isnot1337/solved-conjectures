@@ -1,5 +1,9 @@
 # History
 
+## 1 January 2027 — Lean proof on squares of totally real quintics
+
+New Lean modules prove [the even-discriminant case of Elgamal’s Conjecture 21](results/quintic-squares/FORMALIZATION.md), including Elkies’ theorem on unimodular lattices in even rank. The odd-discriminant case remains open.
+
 ## 1 January 2027 — Lean proof on rational approximation at a finite limit
 
 New Lean modules give [a negative answer to Problem 9 of Erdős and Reddy and the matching approximation rates](results/erdos-reddy-monotone-rational-approximation/FORMALIZATION.md).
