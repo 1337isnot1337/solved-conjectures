@@ -6,7 +6,7 @@
 39524ce7a02caabdfa8df89f71f915d7eda458636886f04c8c2dde83ee38fbde
 ```
 
-The claim is $`O_\epsilon(n^{12/7+\epsilon})`$ unordered triples in one Euclidean similarity class on an arbitrary round two-sphere. The implicit constant is independent of the shape. The supporting mathematical reviews examined earlier derivations of the main lemmas, including the count at exponent $`12/7+\epsilon`$. Three independent readings of the assembled manuscript covered the completion maps and the differential test, the stabilizer and incidence arguments, and the final count and lower bound. None reported a blocking mathematical error. We corrected the historical credit for the grid in §9 after review. This is a written proof without formal verification.
+The claim is $`O_\epsilon(n^{12/7+\epsilon})`$ unordered triples in one Euclidean similarity class on an arbitrary round two-sphere. The implicit constant is independent of the shape. The supporting mathematical reviews examined earlier derivations of the main lemmas, including the count at exponent $`12/7+\epsilon`$. Three independent readings of the assembled manuscript covered the completion maps and the differential test, the stabilizer and incidence arguments, and the final count and lower bound. None reported a blocking mathematical error. We corrected the historical credit for the grid in §9 after review. These reviews concern the written proof. A partial [Lean formalization](FORMALIZATION.md) came later.
 
 ## What the sources establish
 

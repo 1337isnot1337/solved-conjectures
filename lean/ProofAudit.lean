@@ -21832,7 +21832,22 @@ run_cmd do
     `PartialCubeProfiles.Hpb_not_flat,
     `PartialCubeProfiles.origin_stable,
     `PartialCubeProfiles.region_lim,
-    `PartialCubeProfiles.moving_cube_limits]
+    `PartialCubeProfiles.moving_cube_limits,
+    `ErdosPurdySphericalTriangles.main_of_pieces,
+    `ErdosPurdySphericalTriangles.main_of_inputs,
+    `ErdosPurdySphericalTriangles.goodIncidence_of_pieces,
+    `ErdosPurdySphericalTriangles.fixedDotBound_of_zarankiewicz,
+    `ErdosPurdySphericalTriangles.quadratic_bound,
+    `ErdosPurdySphericalTriangles.lower_bound,
+    `ErdosPurdySphericalTriangles.grid_card,
+    `ErdosPurdySphericalTriangles.grid_count,
+    `ErdosPurdySphericalTriangles.planar_quadratic,
+    `ErdosPurdySphericalTriangles.tri_iff_formula,
+    `ErdosPurdySphericalTriangles.diffMatrix_det,
+    `ErdosPurdySphericalTriangles.kernel_iff,
+    `ErdosPurdySphericalTriangles.recursion_bound,
+    `ErdosPurdySphericalTriangles.latitude_cost,
+    `ErdosPurdySphericalTriangles.Strict.wvec_eq_wmap]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

@@ -13527,6 +13527,24 @@ modules=(
   Conjectures.PartialCubeProfiles.Win
   Conjectures.PartialCubeProfiles.Wit
   Conjectures.PartialCubeProfiles
+  Conjectures.ErdosPurdySphericalTriangles.Completion
+  Conjectures.ErdosPurdySphericalTriangles.Count
+  Conjectures.ErdosPurdySphericalTriangles.Curves
+  Conjectures.ErdosPurdySphericalTriangles.Defs
+  Conjectures.ErdosPurdySphericalTriangles.DetConst
+  Conjectures.ErdosPurdySphericalTriangles.Differential
+  Conjectures.ErdosPurdySphericalTriangles.FixedDot
+  Conjectures.ErdosPurdySphericalTriangles.Good
+  Conjectures.ErdosPurdySphericalTriangles.Inputs
+  Conjectures.ErdosPurdySphericalTriangles.Labels
+  Conjectures.ErdosPurdySphericalTriangles.Latitudes
+  Conjectures.ErdosPurdySphericalTriangles.ListBound
+  Conjectures.ErdosPurdySphericalTriangles.Lower
+  Conjectures.ErdosPurdySphericalTriangles.Pairs
+  Conjectures.ErdosPurdySphericalTriangles.Recursion
+  Conjectures.ErdosPurdySphericalTriangles.Removal
+  Conjectures.ErdosPurdySphericalTriangles.ScalarTest
+  Conjectures.ErdosPurdySphericalTriangles
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
