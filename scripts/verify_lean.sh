@@ -13195,6 +13195,37 @@ modules=(
   Conjectures.ChaudharyKhmiriMazhouda.Twist
   Conjectures.ChaudharyKhmiriMazhouda.ZeroSums
   Conjectures.ChaudharyKhmiriMazhouda
+  Conjectures.BerndtssonZeros.Block
+  Conjectures.BerndtssonZeros.Coord
+  Conjectures.BerndtssonZeros.Core
+  Conjectures.BerndtssonZeros.Defs
+  Conjectures.BerndtssonZeros.Gauss
+  Conjectures.BerndtssonZeros.Grid
+  Conjectures.BerndtssonZeros.Growth
+  Conjectures.BerndtssonZeros.Hardy
+  Conjectures.BerndtssonZeros.Jensen
+  Conjectures.BerndtssonZeros.Lelong
+  Conjectures.BerndtssonZeros.Local
+  Conjectures.BerndtssonZeros.Mass
+  Conjectures.BerndtssonZeros.Mollify
+  Conjectures.BerndtssonZeros.Muntz
+  Conjectures.BerndtssonZeros.OneVar
+  Conjectures.BerndtssonZeros.Param
+  Conjectures.BerndtssonZeros.Power
+  Conjectures.BerndtssonZeros.Psh
+  Conjectures.BerndtssonZeros.Riesz
+  Conjectures.BerndtssonZeros.Segment
+  Conjectures.BerndtssonZeros.Semiconvex
+  Conjectures.BerndtssonZeros.Seq
+  Conjectures.BerndtssonZeros.Series
+  Conjectures.BerndtssonZeros.Sharp
+  Conjectures.BerndtssonZeros.Square
+  Conjectures.BerndtssonZeros.Square2
+  Conjectures.BerndtssonZeros.Uniform
+  Conjectures.BerndtssonZeros.Vanish
+  Conjectures.BerndtssonZeros.Volume
+  Conjectures.BerndtssonZeros.Zeros
+  Conjectures.BerndtssonZeros
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

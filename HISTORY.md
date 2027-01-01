@@ -1,5 +1,9 @@
 # History
 
+## 1 January 2027 — Lean proof on zeros close to the reals
+
+New Lean modules prove [the counterexample to Berndtsson’s conjecture and the sharp replacement](results/berndtsson-zeros-near-reals/FORMALIZATION.md) for zeros of bounded analytic functions of several variables.
+
 ## 1 January 2027 — Lean disproof of the monotonicity of automorphic Li coefficients
 
 New Lean modules prove [the counterexample to the Chaudhary–Khmiri–Mazhouda conjecture](results/chaudhary-khmiri-mazhouda/FORMALIZATION.md), with the interval computation checked by the kernel.

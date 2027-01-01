@@ -3003,3 +3003,4 @@ import Conjectures.InnerAutomorphismsNotClosed
 import Conjectures.ExcursionCoverage
 import Conjectures.SidonTransfer
 import Conjectures.ChaudharyKhmiriMazhouda
+import Conjectures.BerndtssonZeros
