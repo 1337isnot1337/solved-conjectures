@@ -21677,7 +21677,18 @@ run_cmd do
     `SidonTransfer.discrepancy,
     `SidonTransfer.le_meanSq,
     `SidonTransfer.sidon_char_bound,
-    `SidonTransfer.sidon_image]
+    `SidonTransfer.sidon_image,
+    `ChaudharyKhmiriMazhouda.twist_decrease,
+    `ChaudharyKhmiriMazhouda.conjecture_false,
+    `ChaudharyKhmiriMazhouda.hecke_monotonicity_false,
+    `ChaudharyKhmiriMazhouda.exists_hecke_decrease,
+    `ChaudharyKhmiriMazhouda.sflat_monotonicity_false,
+    `ChaudharyKhmiriMazhouda.xi_isCompletedL,
+    `ChaudharyKhmiriMazhouda.twist_mem_SFlat,
+    `ChaudharyKhmiriMazhouda.Dvalue_bounds,
+    `ChaudharyKhmiriMazhouda.riemann_hypothesis_iff,
+    `ChaudharyKhmiriMazhouda.xi_functional_conj,
+    `ChaudharyKhmiriMazhouda.HeckeCharacter.IsCompletedL.unique]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

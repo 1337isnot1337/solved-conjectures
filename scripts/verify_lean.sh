@@ -13179,6 +13179,22 @@ modules=(
   Conjectures.ExcursionCoverage.ZeroOne
   Conjectures.ExcursionCoverage
   Conjectures.SidonTransfer
+  Conjectures.ChaudharyKhmiriMazhouda.Ball
+  Conjectures.ChaudharyKhmiriMazhouda.Certificate
+  Conjectures.ChaudharyKhmiriMazhouda.Character
+  Conjectures.ChaudharyKhmiriMazhouda.Completed
+  Conjectures.ChaudharyKhmiriMazhouda.DigammaSeries
+  Conjectures.ChaudharyKhmiriMazhouda.EulerMaclaurin
+  Conjectures.ChaudharyKhmiriMazhouda.Hecke
+  Conjectures.ChaudharyKhmiriMazhouda.HeckeL
+  Conjectures.ChaudharyKhmiriMazhouda.Ideles
+  Conjectures.ChaudharyKhmiriMazhouda.Jets
+  Conjectures.ChaudharyKhmiriMazhouda.LiExistence
+  Conjectures.ChaudharyKhmiriMazhouda.LocalCharacters
+  Conjectures.ChaudharyKhmiriMazhouda.PartialFractions
+  Conjectures.ChaudharyKhmiriMazhouda.Twist
+  Conjectures.ChaudharyKhmiriMazhouda.ZeroSums
+  Conjectures.ChaudharyKhmiriMazhouda
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
