@@ -63,7 +63,7 @@ theorem packing (n : ℕ) : ∃ c > 0, ∀ (F : (Fin n → ℂ) → ℂ) (Ω D :
     (μ : Measure (Fin n → ℂ)) (S : Finset (Fin n → ℂ)) (ρ : ℝ), IsOpen Ω → IsPreconnected Ω →
     DifferentiableOn ℂ F Ω → (∃ z ∈ Ω, F z ≠ 0) → IsRieszMeasure (logAbs F) Ω μ → 0 < ρ →
     (∀ a ∈ S, F a = 0) → (∀ a ∈ S, eball a (2 * ρ) ⊆ D) → (∀ a ∈ S, eball a (2 * ρ) ⊆ Ω) →
-    (∀ a ∈ S, ∀ b ∈ S, a ≠ b → (4 * ρ) ^ 2 < sq (a - b)) → 
+    (∀ a ∈ S, ∀ b ∈ S, a ≠ b → (4 * ρ) ^ 2 < sq (a - b)) →
       ENNReal.ofReal (S.card * (c * ρ ^ (2 * n) / ρ ^ 2)) ≤ μ D := by
   classical
   obtain ⟨c, hc, h⟩ := lelong n
