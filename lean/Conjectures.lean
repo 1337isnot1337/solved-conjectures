@@ -3002,3 +3002,4 @@ import Conjectures.StickySubgroups
 import Conjectures.InnerAutomorphismsNotClosed
 import Conjectures.ExcursionCoverage
 import Conjectures.SidonTransfer
+import Conjectures.PlanarShortWindows

@@ -1,5 +1,9 @@
 # History
 
+## 1 January 2027 — Partial Lean proof on discoveries of a planar random walk
+
+New Lean modules prove [the laws for new sites in short planar windows](results/erdos-revesz-planar-short-windows/FORMALIZATION.md). The cover-time theorem of Dembo, Peres, Rosen and Zeitouni is a hypothesis of two of the three main theorems. The fluctuation theorem is unconditional.
+
 ## 1 January 2027 — Lean proof on rational approximation at a finite limit
 
 New Lean modules give [a negative answer to Problem 9 of Erdős and Reddy and the matching approximation rates](results/erdos-reddy-monotone-rational-approximation/FORMALIZATION.md).
