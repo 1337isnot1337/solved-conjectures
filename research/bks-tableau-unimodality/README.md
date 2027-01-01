@@ -28,6 +28,8 @@ The uniform theorem asserts strict log-concavity after removing an **absolute** 
 
 **[Sharp initial interval](HOOK-EQUALITY.md).** For every nonrectangle of size $`n\ge7`$, the coefficients increase weakly for at least $`n-4`$ steps from the minimum when $`n`$ is even and $`n-3`$ steps when it is odd. At each size only one shape up to transposition drops in the next step, by one. [Lean classifies all decreases](DROPS.md) through degree $`n-2`$ above the minimum.
 
+**[A fixed fraction of the way to the middle](QUADRATIC.md).** For every nonrectangle of size $`n\ge7`$ with $`m`$ cells outside a longest row or column, the coefficients increase weakly through $`\lfloor mn/1000\rfloor`$ steps from the minimum. The [Lean proof](HookUniform.lean) uses [two copies of small gap sets](TWO-COPIES.md) and a [convolution bound for long lines](LONG-PREFIX.md). This interval grows quadratically with the size whenever $`m`$ grows proportionally to $`n`$.
+
 ## Argument for the uniform theorem
 
 1. [The proof and consequences](PROOF.md) give the absolute bound by contradiction and reduce the conjectures to finitely many unknown sizes.
