@@ -2,7 +2,7 @@
 
 **Status:** Partial result on an open problem.
 
-**Lean status:** partial. [Lean checks the pentagon criterion, the boundary criterion, the hexagon rule and even-cycle smoothing](FORMALIZATION.md). The other statements are not formalized, and there is no independent review or priority claim.
+**Lean status:** partial. [Lean checks the pentagon and hexagon rules, the boundary criterion and a sufficient smoothing condition for pentagons and even cycles](FORMALIZATION.md). The other statements are not formalized, and there is no independent review or priority claim.
 
 For the stronger half-flow-pair formulation, a prescribed pentagon factor works exactly when its quotient is bipartite. An explicit boundary criterion treats hexagons, and smoothing consecutive ports gives a sufficient condition for factors with even cycles of arbitrary lengths. A Hall slot test also certifies reset patterns on arbitrary factor-cycle lengths. Requiring the pair’s usual circular combination to be already integral would force a nowhere-zero 4-flow. The additional proofs give the sharp 2/3 threshold on a fixed pentagon quotient and a cut criterion for simultaneous odd-cycle correction. The unrestricted named conjecture remains open.
 

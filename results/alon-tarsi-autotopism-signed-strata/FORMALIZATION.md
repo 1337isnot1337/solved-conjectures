@@ -1,6 +1,6 @@
 # Lean formalization
 
-[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3944) with Claude.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3944) with Claude Sonnet 5.6.
 
 **Status: partial.** [`AutotopismStrata.lean`](../../lean/Conjectures/AutotopismStrata.lean) checks the results listed below from Sections 1 to 3 of the [written proof](PROOF.md). They leave open whether the contributions of the remaining squares cancel the computed sum.
 

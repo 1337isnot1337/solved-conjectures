@@ -1,6 +1,6 @@
 # Lean formalization
 
-[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3940) with Claude.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3940) with Claude Sonnet 5.6.
 
 **Status: partial.** [`NestedLabelPacking.lean`](../../lean/Conjectures/NestedLabelPacking.lean) checks the recognition theorem of the [written proof](PROOF.md) and two of its consequences. The test concerns the supplied nested labels. The unrestricted Gyárfás–Lehel conjecture remains open.
 

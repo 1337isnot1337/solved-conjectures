@@ -1,5 +1,105 @@
 # History
 
+## 1 January 2027 — Half-flow pairs on prescribed factors (partial)
+
+Lean checks when boundary values extend around each cycle. It also proves the pentagon and hexagon rules and gives a sufficient colouring condition for smoothing even cycles in a finite factor of pentagons and even cycles. See the [formalization and remaining gaps](results/tutte-five-flow-short-cycle-factors/FORMALIZATION.md).
+
+## 1 January 2027 — Linear arboricity (partial)
+
+[Lean verifies](results/linear-arboricity-anchored-blowups/FORMALIZATION.md) the upper bound for odd fibre sizes under the anchor degree and cycle repair conditions. The construction partitions the edges of the blow-up into at most `k m + 1` linear forests.
+
+## 1 January 2027 — Gyires’s inequality (partial)
+
+[Lean verifies](results/gyires-rank-two/FORMALIZATION.md) both strict inequalities for non-flat doubly stochastic matrices of rank at most two and order at least 16, assuming the cut estimate. The Gram and probability bounds are independent of that estimate.
+
+## 1 January 2027 — Hajós cycle decompositions (partial)
+
+[Lean verifies](results/hajos-cycle-decomposition/FORMALIZATION.md) the splice criterion given the two bounded cycle decompositions, routes for unmarked pairs, disjointness and the weight inequality. It also proves the weight inequality in the one-omission case with at most one excess endpoint on the first shore. The existence of routes and the general conjecture remain outside this proof.
+
+## 1 January 2027 — Fourier entropy and influence (partial)
+
+Lean verifies the [gated extension bounds](results/fei-gated-phase-extensions/FORMALIZATION.md) and their iteration from a constant sign. For an XOR of monomials with bounded reuse and more fresh than reused variables per step, the entropy bound depends only on the reuse limit.
+
+## 31 December 2026 — Cameron–Clow path-perfectness (partial)
+
+Lean proves the [cut criterion](results/cameron-clow-path-perfect-cut/FORMALIZATION.md) for vertex-critical graphs with no induced P₃ + 3P₁ and independence number at least five. The forced forest argument gives a spanning path for these graphs whenever the chromatic number is at most ten.
+
+## 31 December 2026 — Tree chromatic Ramsey numbers (partial)
+
+Lean proves the [weak coloring bound](results/gyarfas-tree-ramsey/FORMALIZATION.md) for an ordered hypertree whose edges each contain at most a specified number of shared vertices. The incidence graph equivalence and the bounded-depth result remain written arguments.
+
+## 31 December 2026 — Resolvent inequality under diagonal dominance (partial)
+
+Lean proves the [entrywise inequality for a positive shift](results/gdn-powers/FORMALIZATION.md) when a positive diagonal similarity makes a nonnegative matrix row diagonally dominant. The extension to limits and the sharp power threshold remain written arguments.
+
+## 31 December 2026 — Lean proof of the switching step for narrow non-main spectrum (partial)
+
+A new Lean module proves that [graphs on at least three vertices with identical walk vectors and both non-main spectra in one common narrow interval are isomorphic](results/kelly-ulam-nonmain-spectral-width/FORMALIZATION.md).
+
+## 31 December 2026 — Lean proof of the fan gain with five colors per list (partial)
+
+A new Lean module proves that [five colors per list suffice for the fan-gain criterion after recoloring](results/erdos-167-fan-gain/FORMALIZATION.md).
+
+## 31 December 2026 — Lean proof of symmetry bounds for plateaued APN maps (partial)
+
+A new Lean module proves [lower bounds on exclude multiplicities under symmetry](results/plateaued-apn-exclude-multiplicities/FORMALIZATION.md).
+
+## 31 December 2026 — Lean proof of the prime-multiple corollary
+
+A new Lean module proves the [reciprocal-mass asymptotic related to Erdős problem 538](results/turan-growing-facets/FORMALIZATION.md#the-corollary-on-prime-multiples). The Turán density result on one more vertex than the uniformity is now fully verified in Lean.
+
+## 31 December 2026 — Lean proof of a joint cut profile theorem for Stanley’s tree conjecture (partial)
+
+A new Lean module proves [that the joint weight and order profile of a tree’s core is determined under arithmetic separation](results/stanley-joint-core-reconstruction/FORMALIZATION.md).
+
+## 31 December 2026 — Lean proof that Tallini’s partial ovoid bound is strict (partial)
+
+A new Lean module proves [that a partial ovoid of W(3,q) has at most q² − q points for odd q ≥ 5](results/tallini-partial-ovoids/FORMALIZATION.md).
+
+## 31 December 2026 — Lean proof of a total colouring theorem (partial)
+
+A new Lean module proves [the matching certificate theorem for total colouring](results/behzad-vizing-total-coloring/FORMALIZATION.md).
+
+## 31 December 2026 — Lean proof of the 3-flow routing theorems (partial)
+
+A new Lean module proves [the common-pairing and residual cut theorems](results/tutte-three-flow/FORMALIZATION.md).
+
+## 31 December 2026 — Lean proof of the alternating endpoint lifts (partial)
+
+A new Lean module proves [the transfer theorems and the cyclic obstruction](results/lovasz-alternating-endpoint-lifts/FORMALIZATION.md).
+
+## 31 December 2026 — Lean proof of the displacement construction (partial)
+
+A new Lean module proves [the matching construction for rotation and reversal](results/erdos-linial-moran-dihedral-displacement/FORMALIZATION.md).
+
+## 31 December 2026 — Lean proof of Tuza interface gluing theorems (partial)
+
+Lean now checks [packing and conditional cover bounds across shared edges](results/tuza-conjecture/FORMALIZATION.md). Transfer uses local cover bounds. The step from submodularity to the packing equality remains a written argument.
+
+## 31 December 2026 — Lean proof of the fractional cycle double cover weight bound (partial)
+
+A new Lean module proves [the weight bound 27n/65 from the short-cycle structure](results/erdos-gyarfas-mixed-cycle-double-covers/FORMALIZATION.md).
+
+## 31 December 2026 — Conditional Lean proof for Tuza’s conjecture with one spine per triangle (partial)
+
+A new Lean module proves [the packing and cover argument, assuming the weighted lemma](results/tuza-single-spine-triangles/FORMALIZATION.md).
+
+## 31 December 2026 — Lean proof of Hadamard completion from sparse cut certificates (partial)
+
+A new Lean module proves [the completion and one-extra-cut theorems](results/hadamard-sparse-cut-certificates/FORMALIZATION.md).
+
+## 31 December 2026 — Lean proof of uniform substitution for Reed’s bound (partial)
+
+A new Lean module proves [the colour reduction and the uniform replacement theorem](results/reed-chromatic-substitution-surplus/FORMALIZATION.md).
+
+## 31 December 2026 — Lean proof of representative-cross projections for domination (partial)
+
+A new Lean module proves [the representative-cross lemma and its averaging bound](results/vizing-representative-projections/FORMALIZATION.md).
+
+## 31 December 2026 — Lean proofs of no-dimensional Tverberg constants (partial)
+
+A new Lean module proves [the supremum-norm value, the universal ceiling and the even value in finite-dimensional ℓ₁](results/polyanskii-banach-tverberg/FORMALIZATION.md).
+
 ## 31 December 2026 — Lean proof of the pentagon half-flow criterion (partial)
 
 A new Lean module proves that [a pentagon factor carries a compatible half-flow pair exactly when its quotient is bipartite](results/tutte-five-flow-short-cycle-factors/FORMALIZATION.md).
