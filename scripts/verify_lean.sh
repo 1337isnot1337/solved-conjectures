@@ -12936,6 +12936,10 @@ modules=(
   Conjectures.CellularCoarseStructures.Step
   Conjectures.CellularCoarseStructures.Finitary
   Conjectures.CellularCoarseStructures
+  Conjectures.MaximalTriangleFreeColourings.Basic
+  Conjectures.MaximalTriangleFreeColourings.Columns
+  Conjectures.MaximalTriangleFreeColourings.CH
+  Conjectures.MaximalTriangleFreeColourings
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
