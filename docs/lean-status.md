@@ -676,6 +676,8 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 | Coffey–Smith conjecture | Complete | [Scope](../results/coffey-smith/FORMALIZATION.md) |
 | Erdős on cap discrepancy under a distance product bound | Complete | [Scope](../results/erdos-spherical-cap-discrepancy/FORMALIZATION.md) |
 | Chung–Erdős–Graham on common graph decompositions | Complete | [Scope](../results/chung-erdos-graham-ulam-decompositions/FORMALIZATION.md) |
+| Constantinescu’s question on the stability of hyperbolic sewings | Complete | [Scope](../results/constantinescu-sewing-stability/FORMALIZATION.md) |
+| Krill’s problems on trees and the κ-Erdős–Pósa property | Complete | [Scope](../results/krill-tree-erdos-posa/FORMALIZATION.md) |
 | Erdős–Reddy on rational approximation at a finite limit | Complete | [Scope](../results/erdos-reddy-monotone-rational-approximation/FORMALIZATION.md) |
 
 The full verification receipts are collected in [Lean verification checkpoints, part 1](lean-checkpoints-1.md), [Lean verification checkpoints, part 2](lean-checkpoints-2.md).
