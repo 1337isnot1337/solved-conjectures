@@ -34,7 +34,7 @@ The copies of $`A`$ are not points, and a small part of their vertices lies outs
 
 ## Verification
 
-The [proof](PROOF.md) is written and is not Lean verified. The [review record](REVIEW.md) says who read it and what was checked. A [small program](check.py) checks the facts about the two free products, the planar duality on finite trees, and the constants. The proof does not depend on it. It uses only the Python standard library. From this directory, run
+**Lean status:** full. The [Lean formalization](FORMALIZATION.md) proves the theorem and every lemma that its [written proof](PROOF.md) uses. No published theorem is assumed. The [review record](REVIEW.md) says who read it and what was checked. A [small program](check.py) checks the facts about the two free products, the planar duality on finite trees, and the constants. The proof does not depend on it. It uses only the Python standard library. From this directory, run
 
 ```sh
 python3 -I -B check.py
