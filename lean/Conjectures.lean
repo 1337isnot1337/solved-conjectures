@@ -2961,3 +2961,4 @@ import Conjectures.TuzaSpine
 import Conjectures.CubicCoverWeight
 import Conjectures.TuzaInterfaces
 import Conjectures.DihedralDisplacement
+import Conjectures.EndpointLifts

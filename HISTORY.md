@@ -1,5 +1,9 @@
 # History
 
+## 31 December 2026 — Lean proof of the alternating endpoint lifts (partial)
+
+A new Lean module proves [the transfer theorems and the cyclic obstruction](results/lovasz-alternating-endpoint-lifts/FORMALIZATION.md).
+
 ## 31 December 2026 — Lean proof of the displacement construction (partial)
 
 A new Lean module proves [the matching construction for rotation and reversal](results/erdos-linial-moran-dihedral-displacement/FORMALIZATION.md).

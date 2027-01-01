@@ -21433,7 +21433,21 @@ run_cmd do
     `TuzaInterfaces.not_submodular,
     `DihedralDisplacement.radius_eq,
     `DihedralDisplacement.cyclicRadius_le,
-    `DihedralDisplacement.dihedralRadius_le_cyclicRadius]
+    `DihedralDisplacement.dihedralRadius_le_cyclicRadius,
+    `EndpointLifts.SpanningPath.hamiltonian_path,
+    `EndpointLifts.SpanningPath.hamiltonian_cycle,
+    `EndpointLifts.extend,
+    `EndpointLifts.seed,
+    `EndpointLifts.involution_seed,
+    `EndpointLifts.common_steps,
+    `EndpointLifts.one_involution,
+    `EndpointLifts.index_two,
+    `EndpointLifts.two_generators,
+    `EndpointLifts.abelian_cycle,
+    `EndpointLifts.elementary_cycle,
+    `EndpointLifts.directed_path,
+    `EndpointLifts.matching,
+    `EndpointLifts.cyclic_criterion]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
