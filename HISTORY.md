@@ -1,5 +1,9 @@
 # History
 
+## 1 January 2027 — Lean proof on the stability of hyperbolic sewings
+
+New Lean modules give [a negative answer to Constantinescu’s question](results/constantinescu-sewing-stability/FORMALIZATION.md) for every sewing function.
+
 ## 1 January 2027 — Lean proof on groups of inner automorphisms
 
 New Lean modules prove [the written answer to Problem 5.4 of Caprace and Monod](results/inner-automorphisms-not-closed/FORMALIZATION.md): the inner automorphisms of such a simple group need not form a closed subgroup.
