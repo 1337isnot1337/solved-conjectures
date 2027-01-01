@@ -1,5 +1,7 @@
 # Lean formalization of the planar short-window counts
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the partial Lean formalization in [#4015](https://github.com/1337isnot1337/solved-conjectures/pull/4015) with Claude Opus 5.6. OpenAI Codex and Cinna Davis wrote the [original argument](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-planar-short-windows/PROOF.md).
+
 The Lean development proves the theorems of the written proof, their endpoint variants and the limits stated in the result's README, assuming one published theorem as an explicit hypothesis: the cover-time theorem of Dembo, Peres, Rosen and Zeitouni. Theorem 3, equation (2), the exponential limit of the local time and the range law do not use it. The results that do use it are conditional in Lean, so the verification is partial.
 
 [Main Lean file](../../lean/Conjectures/PlanarShortWindows.lean)

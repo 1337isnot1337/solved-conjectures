@@ -1,5 +1,7 @@
 # Lean formalization of the Li-coefficient disproof
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the Lean proof in [#4010](https://github.com/1337isnot1337/solved-conjectures/pull/4010) with Claude Opus 5.6. The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/chaudhary-khmiri-mazhouda/PROOF.md) includes a separate [Python certificate](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/chaudhary-khmiri-mazhouda/verify.py).
+
 The target is the conjecture on printed page 116 of [Chaudhary, Khmiri and Mazhouda, *A note on the behavior of the Li coefficients for automorphic L-functions*](https://files.ele-math.com/articles/jca-28-07.pdf). It says that the real parts of the Li coefficients $`\lambda_\pi(n)`$ are positive and increasing in $`n`$. The Lean proof follows [PROOF.md](PROOF.md) and assumes no unproved theorem. All names below are in the namespace `ChaudharyKhmiriMazhouda`.
 
 ## Main statements
