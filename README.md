@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 621 ranked results:** ✅ 467 verified · 🟡🟢 115 partial · ⬜ 39 none
+**Lean proofs of the 621 ranked results:** ✅ 468 verified · 🟡🟢 115 partial · ⬜ 38 none
 ## Results
 
 The table counts results. A single entry can address several questions or strengthen an earlier answer. The symbols describe Lean coverage of the listed result. See [proof credits](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/prior-art-audit-20261214/lean-credit.md), [third catalogue review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/third-catalogue-review-20261228.md) and [priority corrections](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/priority-20261228.md).
@@ -110,7 +110,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **114.** [Fox–Sudakov’s eight-cycle exponent question](results/fox-sudakov-eight-cycles/) | ✅ | **400.** [Banakh–Protasov on cellular coarse structures](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cellular-coarse-structures/README.md) | 🟡 |
 | **115.** [Bukh’s conjecture on quadratic growth for matrices with few distinct entries](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-primitive-relations/README.md) | ✅ | **401.** [Erdős–Galvin–Hajnal’s Shelah-graph avoidance problem](results/erdos-galvin-hajnal-shelah-graph-avoidance/) | 🟡 |
 | **116.** [Erdős–Hajnal–Szemerédi independence-ratio problem](results/erdos-hajnal-szemeredi-independence/) | 🟡 | **402.** [Erdős–Galvin–Hajnal’s strong-valency problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-galvin-hajnal-strong-valency/README.md) | 🟡 |
-| **117.** [Erdős–Révész on partial coverage and escape in transient dimensions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-partial-cube-profiles/README.md) | ⬜ | **403.** [Erdős–Galvin–Hajnal’s link-path partition problem](results/erdos-galvin-hajnal-link-path-partition/) | 🟡 |
+| **117.** [Erdős–Révész on partial coverage and escape in transient dimensions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-partial-cube-profiles/README.md) | ✅ | **403.** [Erdős–Galvin–Hajnal’s link-path partition problem](results/erdos-galvin-hajnal-link-path-partition/) | 🟡 |
 | **118.** [Ulam decompositions of triple systems](results/ulam-triple-decompositions/) | ✅ | **404.** [Erdős–Galvin–Hajnal’s repeated-pair partition problem](results/erdos-galvin-hajnal-repeated-pair-partition/) | 🟡 |
 | **119.** [Ulam decompositions of two odd-uniform hypergraphs](results/ulam-odd-decompositions/) | ✅ | **405.** [Erdős–Galvin–Hajnal’s four-configuration avoidance problem](results/erdos-galvin-hajnal-four-configuration-avoidance/) | 🟡 |
 | **120.** [Chung–Erdős–Graham on common graph decompositions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/chung-erdos-graham-ulam-decompositions/README.md) | ✅ | **406.** [Erdős–Galvin–Hajnal’s rainbow-star girth problem](results/erdos-galvin-hajnal-rainbow-star-girth/) | ✅ |

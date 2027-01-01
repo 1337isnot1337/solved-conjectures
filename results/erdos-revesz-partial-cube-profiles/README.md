@@ -49,8 +49,8 @@ At this largest scale there is **one** such profile. Every sequence of qualifyin
 
 A.-S. Sznitman <https://arxiv.org/pdf/1906.05809#page=50> and A. Chiarini and M. Nitzschner <https://arxiv.org/pdf/2312.17074v2#page=41> give the unrestricted cost of covering a prescribed fraction of one cube. The latter authors also predict the spatial variation of the interlacement level. A. Asselah and B. Schapira <https://arxiv.org/pdf/2003.03073#page=11> give bounds for many dense cubes. The unrestricted size and escape estimates follow readily from earlier results and the scanning methods for complete coverage at <https://github.com/1337isnot1337/solved-conjectures/tree/research/research/erdos-revesz-covered-cube-centres>.
 
-OpenAI Codex developed the written proof and checked the underlying argument in separate review passes. There is no Lean verification or external referee report. The results here give an escape exponent. They leave the distribution at distance scale $`\sqrt n`$ and the critical case of the centre count open in this treatment. The planar question and complete coverage require separate arguments.
-**Lean status:** none. The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-revesz-partial-cube-profiles) is a statement with a proof placeholder. The result has a written proof only.
+OpenAI Codex developed the written proof and checked the underlying argument in separate review passes. There is no external referee report. The results here give an escape exponent. They leave the distribution at distance scale $`\sqrt n`$ and the critical case of the centre count open in this treatment. The planar question and complete coverage require separate arguments.
+**Lean status:** full. The [Lean formalization](FORMALIZATION.md) proves Theorems 1 and 2, the count of centres and the [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-revesz-partial-cube-profiles). No published theorem is assumed.
 
 <details>
 <summary>Citation</summary>

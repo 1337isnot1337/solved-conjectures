@@ -3013,3 +3013,4 @@ import Conjectures.UniquenessThresholdSpanningTrees
 import Conjectures.SymmetricPowersFixedDegree
 import Conjectures.PythagoreanAverages
 import Conjectures.GeodesicIntersectionEntropy
+import Conjectures.PartialCubeProfiles

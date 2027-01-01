@@ -6389,6 +6389,10 @@ The Lean module [`PythagoreanAverages.lean`](../lean/Conjectures/PythagoreanAver
 
 The Lean module [`GeodesicIntersectionEntropy.lean`](../lean/Conjectures/GeodesicIntersectionEntropy.lean) proves that the rates are at most one, and the exact rate on closed surfaces for large budgets, with the theorems of Huber and Lalley as explicit hypotheses. The sharp upper bound for small budgets and the result on invariant measures are not proved in Lean. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/geodesic-intersection-entropy/FORMALIZATION.md).
 
+## Erdős–Révész on partial coverage and escape in transient dimensions
+
+The Lean module [`PartialCubeProfiles.lean`](../lean/Conjectures/PartialCubeProfiles.lean) proves the joint limits of the visit statistics, the leading size, location and unique profile of the largest partially covered cubes, and the count of their centres at smaller radii. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-revesz-partial-cube-profiles/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

@@ -21817,7 +21817,22 @@ run_cmd do
     `GeodesicIntersectionEntropy.long_excursions_le,
     `GeodesicIntersectionEntropy.lower_of_covers,
     `GeodesicIntersectionEntropy.components_le,
-    `GeodesicIntersectionEntropy.sameType_set_eq_iff]
+    `GeodesicIntersectionEntropy.sameType_set_eq_iff,
+    `PartialCubeProfiles.limit_set,
+    `PartialCubeProfiles.largest_cubes,
+    `PartialCubeProfiles.centres,
+    `PartialCubeProfiles.fixed_cube,
+    `PartialCubeProfiles.fixed_cube_profile,
+    `PartialCubeProfiles.fixed_cube_profile_top,
+    `PartialCubeProfiles.fixed_upper_top,
+    `PartialCubeProfiles.fixed_lower_top,
+    `PartialCubeProfiles.largest_patterns,
+    `PartialCubeProfiles.largest_own_scale,
+    `PartialCubeProfiles.rho_top_iff,
+    `PartialCubeProfiles.Hpb_not_flat,
+    `PartialCubeProfiles.origin_stable,
+    `PartialCubeProfiles.region_lim,
+    `PartialCubeProfiles.moving_cube_limits]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

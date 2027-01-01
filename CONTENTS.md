@@ -760,7 +760,7 @@ These entries have later solutions, pending claims or earlier work that affects 
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Erdős–Révész on partial coverage and escape in transient dimensions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-partial-cube-profiles/README.md) | In transient dimensions a variational formula gives the largest partially covered cube and the visit profile at every near-maximizing center. A finite time budget attains the unrestricted limit exactly when $`d\ge5`$. | Not formalized | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-partial-cube-profiles/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-partial-cube-profiles/REVIEW.md) |
+| [Erdős–Révész on partial coverage and escape in transient dimensions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-partial-cube-profiles/README.md) | In transient dimensions a variational formula gives the largest partially covered cube and the visit profile at every near-maximizing center. A finite time budget attains the unrestricted limit exactly when $`d\ge5`$. | ✅ Complete | [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-partial-cube-profiles/PROOF.md) · [Sources and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-partial-cube-profiles/REVIEW.md) · [Lean scope](results/erdos-revesz-partial-cube-profiles/FORMALIZATION.md) |
 
 ## How many edges can disjoint complete bipartite graphs retain?
 
