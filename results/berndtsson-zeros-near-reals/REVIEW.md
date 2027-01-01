@@ -28,7 +28,7 @@ The third reader compared (1) with Sections 2 and 3 of Berndtsson’s paper: the
 
 The author session also checked the formulas for harmonic measure and a version of the example with two shells numerically. This is not part of the proof.
 
-These are internal mathematical reviews by AI systems. The proof has not been refereed or formalized.
+These are internal mathematical reviews by AI systems. The proof has not been refereed. The [Lean formalization](FORMALIZATION.md) came later.
 
 ## Earlier work
 
