@@ -13339,6 +13339,20 @@ modules=(
   Conjectures.PlanarShortWindows.Walk
   Conjectures.PlanarShortWindows.Windows
   Conjectures.PlanarShortWindows
+  Conjectures.QuadraticTriplicateRadicalTest.Lin
+  Conjectures.QuadraticTriplicateRadicalTest.Stab
+  Conjectures.QuadraticTriplicateRadicalTest.Stab2
+  Conjectures.QuadraticTriplicateRadicalTest.Stab3
+  Conjectures.QuadraticTriplicateRadicalTest.Ext
+  Conjectures.QuadraticTriplicateRadicalTest.Fail
+  Conjectures.QuadraticTriplicateRadicalTest.Apply
+  Conjectures.QuadraticTriplicateRadicalTest.Walsh
+  Conjectures.QuadraticTriplicateRadicalTest.Elim
+  Conjectures.QuadraticTriplicateRadicalTest.FourTwo
+  Conjectures.QuadraticTriplicateRadicalTest.Witness
+  Conjectures.QuadraticTriplicateRadicalTest.Density
+  Conjectures.QuadraticTriplicateRadicalTest.GF64
+  Conjectures.QuadraticTriplicateRadicalTest
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

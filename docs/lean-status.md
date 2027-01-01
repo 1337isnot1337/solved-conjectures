@@ -687,6 +687,7 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 | Benjamini–Schramm on minimal spanning forests and uniqueness | Complete | [Scope](../results/benjamini-schramm-minimal-spanning-forests/FORMALIZATION.md) |
 | Squares of totally real quintics of even discriminant | Complete | [Scope](../results/quintic-squares/FORMALIZATION.md) |
 | Fuglede’s conjecture in cyclic groups above density one thirtieth | Complete | [Scope](../results/fuglede-cyclic-density/FORMALIZATION.md) |
+| Order-three symmetry in quadratic 3-to-1 functions | Complete | [Scope](../results/quadratic-triplicate-functions/FORMALIZATION.md) |
 
 The full verification receipts are collected in [Lean verification checkpoints, part 1](lean-checkpoints-1.md), [Lean verification checkpoints, part 2](lean-checkpoints-2.md).
 

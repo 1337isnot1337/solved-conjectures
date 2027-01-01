@@ -21749,7 +21749,21 @@ run_cmd do
     `PlanarShortWindows.many_critical,
     `PlanarShortWindows.exponent_law,
     `PlanarShortWindows.exponent_cdf,
-    `PlanarShortWindows.fluctuations_incl]
+    `PlanarShortWindows.fluctuations_incl,
+    `QuadraticTriplicateRadicalTest.stability,
+    `QuadraticTriplicateRadicalTest.RadTest.cond4_imp_cond2,
+    `QuadraticTriplicateRadicalTest.RadTest.radical_test_tfae,
+    `QuadraticTriplicateRadicalTest.RadTest.quarter_of_not_cond2,
+    `QuadraticTriplicateRadicalTest.RadTest.card_Wit,
+    `QuadraticTriplicateRadicalTest.RadTest.specSum_eq,
+    `QuadraticTriplicateRadicalTest.RadTest.specSum_zero_or,
+    `QuadraticTriplicateRadicalTest.RadTest.compatPairs_le,
+    `QuadraticTriplicateRadicalTest.RadTest.pair_density,
+    `QuadraticTriplicateRadicalTest.RadTest.def6_iff_fibresCompat,
+    `QuadraticTriplicateRadicalTest.RadTest.specSum_eq_sum_erase,
+    `QuadraticTriplicateRadicalTest.cube64_triplicate,
+    `QuadraticTriplicateRadicalTest.cube64_cond4,
+    `QuadraticTriplicateRadicalTest.cube64_many_nbrs]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
