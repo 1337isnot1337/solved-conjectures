@@ -21430,7 +21430,9 @@ run_cmd do
     `TuzaInterfaces.Gluing.tau_le_succ,
     `TuzaInterfaces.Gluing.obstruction,
     `TuzaInterfaces.Gluing.tuza_hereditary,
-    `TuzaInterfaces.not_submodular]
+    `TuzaInterfaces.not_submodular,
+    `NestedHiddenPolicy.greedy_optimal,
+    `NestedHiddenPolicy.play_le_value]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
