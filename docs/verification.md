@@ -6377,6 +6377,10 @@ The Lean module [`PlanarShortWindows.lean`](../lean/Conjectures/PlanarShortWindo
 
 The Lean module [`UniquenessThresholdSpanningTrees.lean`](../lean/Conjectures/UniquenessThresholdSpanningTrees.lean) proves that neither property in Question 11.31 of Lyons and Peres implies the other. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/uniqueness-threshold-invariant-spanning-trees/FORMALIZATION.md).
 
+## Bukh’s matrix realization problem in every fixed degree
+
+The Lean module [`SymmetricPowersFixedDegree.lean`](../lean/Conjectures/SymmetricPowersFixedDegree.lean) proves the exponent bound in degrees one and two, and that an exponent bound in any fixed degree gives a finite search. The theorem in degree three and above is not proved in Lean. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/symmetric-powers-fixed-degree/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

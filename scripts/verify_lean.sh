@@ -13386,6 +13386,16 @@ modules=(
   Conjectures.UniquenessThresholdSpanningTrees.Upper
   Conjectures.UniquenessThresholdSpanningTrees.Words
   Conjectures.UniquenessThresholdSpanningTrees
+  Conjectures.SymmetricPowersFixedDegree.Algebra
+  Conjectures.SymmetricPowersFixedDegree.Basic
+  Conjectures.SymmetricPowersFixedDegree.Hyperbolic
+  Conjectures.SymmetricPowersFixedDegree.LowDegree
+  Conjectures.SymmetricPowersFixedDegree.MinPoly
+  Conjectures.SymmetricPowersFixedDegree.Nilpotent
+  Conjectures.SymmetricPowersFixedDegree.Search
+  Conjectures.SymmetricPowersFixedDegree.Spectral
+  Conjectures.SymmetricPowersFixedDegree.TraceForm
+  Conjectures.SymmetricPowersFixedDegree
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

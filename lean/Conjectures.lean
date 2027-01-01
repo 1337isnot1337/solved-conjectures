@@ -3010,3 +3010,4 @@ import Conjectures.FugledeCyclicDensity
 import Conjectures.PlanarShortWindows
 import Conjectures.QuadraticTriplicateRadicalTest
 import Conjectures.UniquenessThresholdSpanningTrees
+import Conjectures.SymmetricPowersFixedDegree
