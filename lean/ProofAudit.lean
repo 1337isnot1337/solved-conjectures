@@ -21246,7 +21246,16 @@ run_cmd do
     `LyonGammaMedian.median_strictConvexOn,
     `LyonGammaMedian.stirling_remainder,
     `LyonGammaMedian.stirling_remainder_pos,
-    `LyonGammaMedian.gammaMeasure_med]
+    `LyonGammaMedian.gammaMeasure_med,
+    `GatedEntropy.natEntropy_gate_le,
+    `GatedEntropy.influence_gate_ge,
+    `GatedEntropy.gate_increments,
+    `GatedEntropy.Built.entropy_le,
+    `GatedEntropy.Built.conjunction,
+    `GatedEntropy.influence_ge,
+    `GatedEntropy.Monomials.entropy_le,
+    `GatedEntropy.gate_monomial,
+    `GatedEntropy.Monomials.built]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

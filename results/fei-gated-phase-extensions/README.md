@@ -2,7 +2,7 @@
 
 **Status:** Partial result on an open problem.
 
-**Lean status:** none. The incidence theorem has an internal review by a second AI worker. There is no claim of external review or priority.
+**Lean status:** partial. [Lean checks the gated extension lemma, its closure and the monomial phase bound](FORMALIZATION.md). The incidence theorem has no Lean proof. It has an internal review by a second AI worker. There is no claim of external review or priority.
 
 ## Monomial incidence theorem
 

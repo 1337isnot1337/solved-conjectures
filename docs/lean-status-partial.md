@@ -196,3 +196,4 @@ These results have a Lean proof of part of the stated claim, or a proof that ass
 | Erdős–Purdy–Straus triangle area ratio | Partial | [Scope](../results/erdos-purdy-straus-areas/FORMALIZATION.md) |
 | Johansen–Helleseth–Kholosha exponential-sum conjectures | Partial | [Scope](../results/johansen-helleseth-kholosha/FORMALIZATION.md) |
 | Minimal bases of orders four and five | Partial | [Scope](../results/erdos-nathanson-simultaneous-orders/FORMALIZATION.md) |
+| Friedgut–Kalai Fourier entropy–influence conjecture (partial) | Partial | Lean proves the gated extension lemma, its closure under an influence budget and the bound for monomials with more fresh than reused variables. The [incidence theorem](../results/fei-gated-phase-extensions/incidence/BICLIQUES.md), the linear hypergraph case and the unrestricted conjecture remain outside it. [Lean proof](../results/fei-gated-phase-extensions/FORMALIZATION.md). |
