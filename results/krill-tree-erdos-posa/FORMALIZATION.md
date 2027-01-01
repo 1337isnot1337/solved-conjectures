@@ -1,5 +1,7 @@
 # Lean formalization
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed this Lean formalization with Claude Opus 5.6 in [#4001](https://github.com/1337isnot1337/solved-conjectures/pull/4001). See [Krill’s questions on trees](https://arxiv.org/pdf/2411.02561v1#page=3).
+
 The Lean development proves Theorems A, B, C and D of [PROOF.md](PROOF.md), and with them the answers to Problems 1.13, 1.16, 1.17, 1.18 and 1.21. No published theorem is assumed. The theorem of Shelah on rooted trees (Lemma 2.3), the facts from Krill's paper that the written proof uses, and the strong inaccessibility of $`\kappa(\omega)`$ are proved in Lean.
 
 All names are in the namespace `KrillTreeErdosPosa`.
@@ -34,7 +36,7 @@ theorem theoremA {κ : Cardinal.{u}} (hκ : ℵ₀ ≤ κ) :
 - For each infinite $`\kappa`$, `exists_kappaEPP_not_EPP` gives a graph of size $`\kappa`$ with the $`\kappa`$-EPP that fails the finite EPP. It uses `problem_1_21_finite` at $`\aleph_0`$ and the first witness of `problem_1_21` with $`\mu=\aleph_0`$ above it. The same graph rules out the three-way equivalence even when $`\mu=\kappa`$.
 - `tree_separation_iff` says that, for infinite $`\mu\lt\kappa`$, a tree of size $`\kappa`$ with the $`\kappa`$-EPP but neither the $`\mu`$-EPP nor the EPP exists exactly if $`\mu\lt\kappa(\omega)`$.
 
-OpenAI Codex and Cinna Davis added these two corollaries during integration of [Farzan Ahmed Hossain’s Lean submission with Claude Opus 5.6](https://github.com/1337isnot1337/solved-conjectures/pull/4001).
+OpenAI Codex and Cinna Davis added the two corollaries `exists_kappaEPP_not_EPP` and `problem_1_21_not_equivalent_le` during integration.
 
 ## Definitions
 

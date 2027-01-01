@@ -1,5 +1,7 @@
 # Lean formalization
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed this Lean formalization with Claude Opus 5.6 in [#4003](https://github.com/1337isnot1337/solved-conjectures/pull/4003). See [Question 3 of Barnea, Ershov and Weigel](https://arxiv.org/pdf/0810.2060#page=16) and [Problems 5.3 and 5.4 of Caprace and Monod](https://arxiv.org/pdf/1801.05187#page=3).
+
 All numbered statements of the [written proof](PROOF.md) are proved in Lean, with the explicit group over $`\mathbb F_p((t))`$ and without unproved hypotheses. The main file is [StickySubgroups.lean](../../lean/Conjectures/StickySubgroups.lean).
 
 **Lean excerpt**
