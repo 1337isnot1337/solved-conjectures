@@ -160,7 +160,6 @@ These results have no checked Lean proof of the stated claim or of a step in its
 | Tree chromatic Ramsey numbers | Not formalized | [A linear estimate for a restricted family of rooted trees](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gyarfas-tree-ramsey/README.md). |
 | Hajós’ cycle decomposition conjecture | Not formalized | [Reductions across even cuts with few repeated endpoints](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hajos-cycle-decomposition/README.md). |
 | Illumination of products and bodies with nearly cubical projections | Not formalized | [Product bodies and the criterion using a nearly cubical projection](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/illumination-smooth-planar-products/README.md). |
-| Kelly–Ulam reconstruction conjecture: non-main spectral width | Not formalized | [Reconstruction under a restriction on the non-main spectrum](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kelly-ulam-nonmain-spectral-width/README.md). |
 | Linear arboricity conjecture: anchored independent blow-ups | Not formalized | [Independent blow-ups with specified cycle anchors](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/linear-arboricity-anchored-blowups/README.md). |
 | Mubayi’s non-jump interval question | Not formalized | [Initial intervals of non-jumps for uniformities five through nine, extending the known range from ten onward](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mubayi-initial-interval/README.md). |
 | Rota’s basis conjecture: common-reference exchange distance | Not formalized | [Sufficient conditions based on exchange distances to a common reference basis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rota-basis-common-reference-distance/README.md). |
@@ -271,10 +270,6 @@ The [approximate character theorem](../results/ryser-latin-square/) is a written
 ### Alon–Tarsi conjecture: subclass counts and cuts
 
 [Section 4](../results/alon-tarsi-autotopism-signed-strata/PROOF.md) counts a particular subclass for even quotient sizes. The parametrization of equivariant squares and the [two-edge-cut rules](../results/alon-tarsi-autotopism-signed-strata/TWO-EDGE-CUTS.md) also remain outside Lean. No independent review.
-
-### Kelly–Ulam reconstruction conjecture: non-main spectral width
-
-[Proof and audit](../results/kelly-ulam-nonmain-spectral-width/PROOF.md). Spectral-width and walk-profile constraints turn balanced changes into isomorphic switches. Restricted without independent review or formalization.
 
 ### Linear arboricity conjecture: anchored independent blow-ups
 

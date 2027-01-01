@@ -2969,3 +2969,4 @@ import Conjectures.StanleyCoreProfile
 import Conjectures.TuranPrimeMultiples
 import Conjectures.PlateauedAPNSymmetry
 import Conjectures.FanGainFiveLists
+import Conjectures.NonMainSpectralWidth

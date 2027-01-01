@@ -1,5 +1,9 @@
 # History
 
+## 31 December 2026 — Lean proof of the switching step for narrow non-main spectrum (partial)
+
+A new Lean module proves that [graphs on at least three vertices with identical walk vectors and both non-main spectra in one common narrow interval are isomorphic](results/kelly-ulam-nonmain-spectral-width/FORMALIZATION.md).
+
 ## 31 December 2026 — Lean proof of the fan gain with five colors per list (partial)
 
 A new Lean module proves that [five colors per list suffice for the fan-gain criterion after recoloring](results/erdos-167-fan-gain/FORMALIZATION.md).

@@ -1,6 +1,6 @@
 # Kelly–Ulam reconstruction conjecture: spectral-width and balanced-change certificates
 
-**Structural partial theorem.** A finite simple graph on at least three vertices is reconstructible if the spectrum on the orthogonal complement of its all-ones walk space has diameter less than $`2\sqrt{n/(n-1)}`$, where $`n`$ is its order. There is no bound on the dimension of this complement and no simple-spectrum hypothesis. More general leverage and equal-sum criteria are given below. This is not the unrestricted conjecture. Direct written audit only; no independent review, formal verification, or priority claim.
+**Structural partial theorem.** A finite simple graph on at least three vertices is reconstructible if the spectrum on the orthogonal complement of its all-ones walk space has diameter less than $`2\sqrt{n/(n-1)}`$, where $`n`$ is its order. There is no bound on the dimension of this complement and no simple-spectrum hypothesis. More general leverage and equal-sum criteria are given below. This is not the unrestricted conjecture. The [partial Lean proof](FORMALIZATION.md) checks the switching step. The full reconstruction argument has a direct written audit only. No independent review or priority claim.
 
 ## 1. Deck alignment and the known walk space
 

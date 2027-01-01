@@ -1355,7 +1355,7 @@ The Lean module [`AutotopismStrata.lean`](../lean/Conjectures/AutotopismStrata.l
 
 ## Kelly–Ulam reconstruction conjecture: non-main spectral width
 
-[Proof and audit](../results/kelly-ulam-nonmain-spectral-width/PROOF.md). Spectral-width and walk-profile constraints turn balanced changes into isomorphic switches. Restricted without independent review or formalization.
+[Proof and audit](../results/kelly-ulam-nonmain-spectral-width/PROOF.md). The [Lean module](../lean/Conjectures/NonMainSpectralWidth.lean) proves the switching step for graphs on at least three vertices with identical walk vectors and both non-main spectra in one common narrow interval. The [formalization guide](../results/kelly-ulam-nonmain-spectral-width/FORMALIZATION.md) states the precise operator bounds. Reconstructing these inputs from the deck remains a written argument.
 
 ## Linear arboricity conjecture: anchored independent blow-ups
 
