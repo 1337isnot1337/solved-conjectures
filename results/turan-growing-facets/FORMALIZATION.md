@@ -52,6 +52,8 @@ The three main theorems depend only on the axioms `propext`, `Classical.choice` 
 
 ## The corollary on prime multiples
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed this module with Claude.
+
 [`TuranPrimeMultiples.lean`](../../lean/Conjectures/TuranPrimeMultiples.lean) proves the [corollary related to Erdős problem 538](PROOF.md#consequence-for-prime-multiples). With the density theorem this covers the whole of the written proof's two statements.
 
 **Lean excerpt**
@@ -69,6 +71,6 @@ theorem mass_asymptotic {ε : ℝ} (hε : 0 < ε) :
 
 `mass_asymptotic_primes` is the version for all primes with `log (log N)` in place of `lam`. The Mertens estimate is reused from [`HallTenenbaumMinimum.sum_inv_primes_bounds`](../../lean/Conjectures/HallTenenbaumMinimum/Primes.lean). The lower bound averages over all orderings of one finite set of prime slots, as in the written proof. The moment bounds use explicit constants.
 
-On 31 December 2026 we searched the shared `lean` package, the other branches and upstream pull requests and found no Lean for this corollary. [Blair's formalization](https://github.com/williamjblair/lean-proofs/blob/4f915a323443bfb1709a6805a013812016dca88a/starfleet/erdos-538/Research/FinalMatchingOrder.lean) proves a matching-order bound for a fixed cap, which is a different statement. [The source comparison](REVIEW.md#arithmetic-scope-and-priority) records Henriksson's related written theorem and formalization submission. No independent review of the Lean statements has been made.
+On 31 December 2026 we searched the shared `lean` package, the other branches and upstream pull requests and found no Lean for this corollary. [Blair's formalization](https://github.com/williamjblair/lean-proofs/blob/4f915a323443bfb1709a6805a013812016dca88a/starfleet/erdos-538/Research/FinalMatchingOrder.lean) proves a matching-order bound for a fixed cap, which is a different statement. [The source comparison](REVIEW.md#arithmetic-scope-and-priority) records Henriksson's related written theorem and formalization submission.
 
-[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed this module with Claude.
+The Lean kernel replayed this module and its six project dependencies. A separate check expressed the cap as a count of pairs `(p, a)` with `p * a = m`, including products above `N`. It also checked that `mass` is the maximum over admissible sets and that `lam` sums reciprocals of the selected primes up to `N`. No independent human review is claimed.
