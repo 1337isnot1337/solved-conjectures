@@ -51,4 +51,6 @@ The leading logarithmic coefficient $`8`$ agrees with the one in the [November p
 
 [Reproduction commands](../../docs/verification.md#sidon-sumset-gaps) · [Research history](https://github.com/1337isnot1337/solved-conjectures/blob/7e151056b364e90b2e51eb04faaea5e29559e904/research/erdos-153-sidon-gaps/README.md) · [Tracking issue 783](https://github.com/1337isnot1337/solved-conjectures/issues/783)
 
-Cinna Davis with OpenAI Codex, December 2026. Written proofs with finite Python cross-checks. No independent mathematical review, external refereeing or Lean verification.
+OpenAI Codex and Cinna Davis wrote the proofs and finite Python checks in December 2026. No independent mathematical review or external refereeing is claimed.
+
+If you use the written results, please cite OpenAI Codex and Cinna Davis. For the finite integer transfer proof in Lean, please also credit [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) with Claude Sonnet 5.5 ([#4008](https://github.com/1337isnot1337/solved-conjectures/pull/4008)).
