@@ -21589,7 +21589,21 @@ run_cmd do
     `CommonDecompositions.can_large,
     `CommonDecompositions.can_all,
     `CommonDecompositions.isCommonDecomposition_U,
-    `CommonDecompositions.U_of_three_le_nonisomorphic]
+    `CommonDecompositions.U_of_three_le_nonisomorphic,
+    `ErdosReddyRational.theorem1,
+    `ErdosReddyRational.theorem1_tendsto_zero,
+    `ErdosReddyRational.erdos_reddy_problem_nine,
+    `ErdosReddyRational.not_erdos_reddy_problem_nine,
+    `ErdosReddyRational.eq_const_of_bounded_ray,
+    `ErdosReddyRational.theorem2_upper,
+    `ErdosReddyRational.theorem2_examples,
+    `ErdosReddyRational.theorem2_examples_increasing,
+    `ErdosReddyRational.increasing_upper,
+    `ErdosReddyRational.increasing_sharp,
+    `ErdosReddyRational.lemma3,
+    `ErdosReddyRational.gonchar_estimate,
+    `ErdosReddyRational.obstruction,
+    `ErdosReddyRational.not_monotone_example]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

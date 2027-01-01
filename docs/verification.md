@@ -6313,6 +6313,10 @@ The Lean module [`SimmonsWeissHausdorff.lean`](../lean/Conjectures/SimmonsWeissH
 
 The Lean module [`SphericalCapDiscrepancy.lean`](../lean/Conjectures/SphericalCapDiscrepancy.lean) proves the sharp cap discrepancy estimate, its asymptotic form and the stated consequences. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-spherical-cap-discrepancy/FORMALIZATION.md).
 
+## Erdős–Reddy on rational approximation at a finite limit
+
+The Lean module [`ErdosReddyRational.lean`](../lean/Conjectures/ErdosReddyRational.lean) proves that the errors can tend to zero arbitrarily slowly, and the matching rates under power decay and derivative signs. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-reddy-monotone-rational-approximation/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite
