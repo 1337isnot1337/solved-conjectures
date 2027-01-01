@@ -2956,3 +2956,4 @@ import Conjectures.PentagonHalfFlows
 import Conjectures.BanachTverberg
 import Conjectures.VizingProjections
 import Conjectures.ReedSubstitution
+import Conjectures.HadamardCuts

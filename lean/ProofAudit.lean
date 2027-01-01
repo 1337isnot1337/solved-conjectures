@@ -21404,7 +21404,13 @@ run_cmd do
     `ReedSubstitution.maxDegree_subst,
     `ReedSubstitution.cliqueNum_subst,
     `ReedSubstitution.reed_subst,
-    `ReedSubstitution.reed_subst_of_connected]
+    `ReedSubstitution.reed_subst_of_connected,
+    `HadamardCuts.one_extra_cut,
+    `HadamardCuts.ones_expansion,
+    `HadamardCuts.exact_completion,
+    `HadamardCuts.certificate_of_completion,
+    `HadamardCuts.short_expansion,
+    `HadamardCuts.turn_spec]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

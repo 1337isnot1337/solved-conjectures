@@ -2,7 +2,7 @@
 
 **Status:** Partial result on an open problem.
 
-**Lean status:** none. Direct self-audit only; no independent review or priority claim.
+**Lean status:** partial. [Lean checks the completion and one-extra-cut theorems](FORMALIZATION.md), not the results on residual column types. No independent review or priority claim.
 
 A residual distance described by as many weighted cuts as missing rows gives exact completion. One extra cut at the stated total weight gives one-row replacement, with a repair under a four-row support condition. At the minimum number of distinct residual columns, completion reduces exactly to a smaller Hadamard order whenever classes repeat. Uniform classes with up to two additional types also reduce to their own Hadamard order when it is divisible by four. No unrestricted order claim is made.
 

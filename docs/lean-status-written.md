@@ -163,7 +163,6 @@ These results have no checked Lean proof of the stated claim or of a step in its
 | Turán numbers of generalized stars | Not formalized | [Constant-factor estimates for degree lists and stabilization under padding](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/generalized-stars/README.md). |
 | Gilbreath’s conjecture: interior prime windows | Not formalized | [Sieve estimates for windows of consecutive primes](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gilbreath-prime-window-sieve/README.md). |
 | Tree chromatic Ramsey numbers | Not formalized | [A linear estimate for a restricted family of rooted trees](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gyarfas-tree-ramsey/README.md). |
-| Hadamard conjecture: sparse cut certificates | Not formalized | [Completion from a certificate for the residual cut distances](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hadamard-sparse-cut-certificates/README.md). |
 | Hajós’ cycle decomposition conjecture | Not formalized | [Reductions across even cuts with few repeated endpoints](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hajos-cycle-decomposition/README.md). |
 | Illumination of products and bodies with nearly cubical projections | Not formalized | [Product bodies and the criterion using a nearly cubical projection](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/illumination-smooth-planar-products/README.md). |
 | Kelly–Ulam reconstruction conjecture: non-main spectral width | Not formalized | [Reconstruction under a restriction on the non-main spectrum](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kelly-ulam-nonmain-spectral-width/README.md). |
@@ -189,7 +188,7 @@ The [written partial theorem](../results/bsc-reliability/) has finite checks and
 
 ### Hadamard conjecture: sparse cut certificates and compression
 
-[Proof and audit](../results/hadamard-sparse-cut-certificates/PROOF.md). Rank-size weighted cut certificates give exact completion; a one-extra-cut certificate gives a row replacement under its total-weight hypothesis. Minimum residual type count gives compression to a divisor. The unrestricted conjecture remains open. Direct written self-audit only; no independent mathematical review or Lean verification.
+The [compression results for residual column types](../results/hadamard-sparse-cut-certificates/PROOF.md) and the [padding obstruction](../results/hadamard-sparse-cut-certificates/PADDING-OBSTRUCTION.md) remain outside Lean. The unrestricted conjecture remains open.
 
 ### Gilbreath’s conjecture: sieve bounds and lacunary prime windows
 

@@ -1,5 +1,9 @@
 # History
 
+## 31 December 2026 — Lean proof of Hadamard completion from sparse cut certificates (partial)
+
+A new Lean module proves [the completion and one-extra-cut theorems](results/hadamard-sparse-cut-certificates/FORMALIZATION.md).
+
 ## 31 December 2026 — Lean proof of uniform substitution for Reed’s bound (partial)
 
 A new Lean module proves [the colour reduction and the uniform replacement theorem](results/reed-chromatic-substitution-surplus/FORMALIZATION.md).
