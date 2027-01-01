@@ -177,6 +177,8 @@ The Lean module [`HausdorffMeasuresPlaneLine.lean`](../lean/Conjectures/Hausdorf
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cellular-coarse-structures/PROOF.md) is written. It quotes Blass on interval partitions, Miller on rapid ultrafilters in Laver’s model and a lower bound of Banakh. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cellular-coarse-structures/REVIEW.md) gives the reviewed version, the points checked, the comparison with these sources and the search for earlier work.
 
+The Lean module [`CellularCoarseStructures.lean`](../lean/Conjectures/CellularCoarseStructures.lean) proves the answers to Problems 2.7 and 2.10, and that a large cellular locally finite structure gives a rapid ultrafilter, without assuming published theorems. The consistency statements are not formalized. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/cellular-coarse-structures/FORMALIZATION.md).
+
 ## Banakh–Protasov on thin partitions for permutation groups
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/thin-partitions-on-omega/PROOF.md) is written. It quotes Theorem 6.3 of the source for the models in which an example exists. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/thin-partitions-on-omega/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
@@ -1211,7 +1213,9 @@ The [author audit](../results/relay-initial-slope/AUDIT.md) checks the support c
 
 ## Five-cycle double cover conjectures: exact cubic boundary replacements
 
-[Ordinary boundary proof](../results/five-cycle-double-cover-universal-boundary/PROOF.md) and [orientable boundary proof](../results/five-cycle-double-cover-universal-boundary/ORIENTABLE-BOUNDARY.md). Exact cubic replacements preserve every prescribed exterior cover. The signed topology works for every palette of at least five members. Both unrestricted conjectures remain open. Direct written audit only; no independent review or formal verification.
+[Ordinary boundary proof](../results/five-cycle-double-cover-universal-boundary/PROOF.md) and [orientable boundary proof](../results/five-cycle-double-cover-universal-boundary/ORIENTABLE-BOUNDARY.md). Exact cubic replacements preserve every prescribed exterior cover. The signed topology works for every palette of at least five members. Both unrestricted conjectures remain open. The original written audits include local finite checks. No independent review.
+
+[`FiveCoverBoundary.lean`](../lean/Conjectures/FiveCoverBoundary.lean) checks the ordinary network for at least three ports. [`FiveCoverSigned.lean`](../lean/Conjectures/FiveCoverSigned.lean) checks four signed ports and five colours. Both networks have a zero-sum criterion. The planar embeddings, general signed case and global substitution remain outside Lean. See the [formalization scope](../results/five-cycle-double-cover-universal-boundary/FORMALIZATION.md).
 
 ## Stanley’s pure O-sequence conjecture
 
@@ -1333,7 +1337,7 @@ python3 -I -B -O results/erdos-matching-matroid-bases/check_nested.py
 
 [Proof and audit](../results/alon-tarsi-autotopism-signed-strata/PROOF.md). Structural parity and exact quotient counts for labeled symmetry strata only. No independent review.
 
-The Lean module [`AutotopismStrata.lean`](../lean/Conjectures/AutotopismStrata.lean) proves the sign criterion and the lift counts and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/alon-tarsi-autotopism-signed-strata/FORMALIZATION.md).
+The Lean module [`AutotopismStrata.lean`](../lean/Conjectures/AutotopismStrata.lean) checks the even-cycle sign criterion, divisibility and the exact lift count for involutions and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/alon-tarsi-autotopism-signed-strata/FORMALIZATION.md).
 
 ## Kelly–Ulam reconstruction conjecture: non-main spectral width
 
@@ -1359,9 +1363,11 @@ The Lean module [`AutotopismStrata.lean`](../lean/Conjectures/AutotopismStrata.l
 
 [Proofs and audit](../results/loebl-komlos-sos-high-degree-cores/README.md). Multiple rounds of leaf absorption, exact high-core boundary via Erdős–Sós rigidity, and a long-arm nonedge relay. Partial only; no independent mathematical review, Lean formalization, or priority claim.
 
+The Lean module [`HighDegreeCores.lean`](../lean/Conjectures/HighDegreeCores.lean) proves the elementary embedding arguments and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/loebl-komlos-sos-high-degree-cores/FORMALIZATION.md).
+
 ## Gallai’s path decomposition conjecture: uniform independent blow-ups
 
-[Proof and audit](../results/gallai-uniform-independent-blowups/PROOF.md). Check the lifted path seams, clean matching preservation, and distinct Hamilton-cycle cuts. Direct written self-audit only.
+[Proof and audit](../results/gallai-uniform-independent-blowups/PROOF.md). Check the lifted path seams, clean matching preservation, and distinct Hamilton-cycle cuts. The Lean module [`GallaiBlowups.lean`](../lean/Conjectures/GallaiBlowups.lean) proves path lifting and the cycle lower bound for positive fibre size. The construction attaining that bound requires even cycle length or odd fibre size. `scripts/verify_lean.sh` checks the module. See the [formalization scope](../results/gallai-uniform-independent-blowups/FORMALIZATION.md). The original written proof has a self-audit. No independent review.
 
 ## Erdős–Turán additive basis conjecture
 
@@ -1399,7 +1405,9 @@ The finite examples support the written proof. They give no asymptotic cutoff.
 
 ## Gyárfás–Lehel tree packing conjecture: nested-label recognition
 
-[Proof and audit](../results/gyarfas-lehel-nested-label-packing/PROOF.md). Check rank insertion across edge differences, the parity condition on triples, and both spine directions in the obstruction. Direct written self-audit only.
+[Proof and audit](../results/gyarfas-lehel-nested-label-packing/PROOF.md). Check rank insertion across edge differences, the parity condition on triples, and both spine directions in the obstruction. The original written proof has a self-audit. No independent review.
+
+The Lean module [`NestedLabelPacking.lean`](../lean/Conjectures/NestedLabelPacking.lean) checks the packing criterion for supplied profiles. It also checks the obstruction on rows 4 and 5. The correspondence with caterpillars and the example using both spine directions remain outside Lean. See the [formalization scope](../results/gyarfas-lehel-nested-label-packing/FORMALIZATION.md).
 
 [Double brooms, spiders, and rooted switches](../results/gyarfas-lehel-nested-label-packing/LARGEST-DOUBLE-BROOMS-AND-SPIDERS.md). Check donor-interval endpoints, simultaneous two-edge swaps, root-label parity, and distinct pivots. Direct written self-audit only.
 
@@ -1409,7 +1417,9 @@ The finite examples support the written proof. They give no asymptotic cutoff.
 
 ## Cereceda’s conjecture: weighted recoloring fibers
 
-[Proof and audit](../results/cereceda-weighted-recoloring-fibers/PROOF.md). Check price marginals, consistency across bags, legal synchronization, and the cyclic precedence obstruction. Direct written self-audit only; no independent review.
+[Proof and audit](../results/cereceda-weighted-recoloring-fibers/PROOF.md). Check price marginals, consistency across bags, legal synchronization, and the cyclic precedence obstruction. The original written proof has a self-audit. No independent review.
+
+The Lean module [`RecoloringFibers.lean`](../lean/Conjectures/RecoloringFibers.lean) proves distance transfer under balance and the bounds for domination and merging. For the unit-cost move bound, verify that representatives dominate their fibres and every template edge is realized. The merging argument allows a different cost for each pair. See the [formalization scope](../results/cereceda-weighted-recoloring-fibers/FORMALIZATION.md).
 
 [Chordal substitution theorem](../results/cereceda-weighted-recoloring-fibers/CHORDAL-SUBSTITUTION.md). Check separate endpoint compressions, fixed token counts, global spare reconciliation, and strict chromatic decrease. Direct written self-audit only.
 
@@ -3529,6 +3539,8 @@ Run `python3 -I -B results/random-cayley-independence/check_thinning.py`, `pytho
 
 Compare [Problems 5.3–5.5](https://arxiv.org/pdf/2002.02480v2#page=15) and [Winter School Question 4](https://www.winterschool.eu/files/1311-Problem_Session.pdf#page=2) with the [two proofs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/maximal-triangle-free-colourings/README.md). In the [CH construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/maximal-triangle-free-colourings/COLUMNS.md), check that each processed colour requiring a witness has one even when an exceptional vertex uses that colour first. In the [Sacks construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/maximal-triangle-free-colourings/SACKS.md), check the shared factors, the finite avoidances in the countable model and the joint test on pairs in (10). The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/maximal-triangle-free-colourings/REVIEW.md) gives both proof digests and the independent written checks. No computation or Lean formalisation is involved.
 
+The Lean module [`MaximalTriangleFreeColourings.lean`](../lean/Conjectures/MaximalTriangleFreeColourings.lean) proves the bounds in Theorem 1 without extra hypotheses and the construction in Theorem 2 under CH. For Problem 5.5 it proves that every triangle-free colouring on at most ℵ₁ vertices extends if the covering number of the meagre ideal exceeds ℵ₁. The Sacks model is not formalized. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/maximal-triangle-free-colourings/FORMALIZATION.md).
+
 ## Lambie-Hanson–Uhrik’s regressive Hajnal–Máté problem
 
 Compare [Question 6.3](https://arxiv.org/pdf/2312.01828v1#page=15) with the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/regressive-hajnal-mate/SEPARATION.md). At a successor stage, check the two equality cases separately from the finite exceptional neighborhoods. At a limit stage, check that the two finite supports intersect only in the bounded root. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/regressive-hajnal-mate/REVIEW.md) gives the proof digest, the three written reviews and the final coloring check. The argument uses no computation or Lean formalization.
@@ -5186,8 +5198,10 @@ requires that every module was replayed exactly once. Each group uploads only it
 build directory. The final job requires all eight groups from the same run and
 stops if any file would overwrite another. It builds the aggregate roots, runs
 the complete audit and checks that the groups contain every accepted module.
-Each stage must pass before the full check can succeed. The aggregate build and audit use a
-12 GiB limit without changing the checked-in Lake configuration.
+Each stage must pass before the full check can succeed. The temporary Lake
+configuration gives the Conjectures build a 12 GiB limit. Both the build of
+`ProofAudit` and its separate run with warnings treated as errors have a
+14 GiB limit. The checked-in Lake configuration stays unchanged.
 
 `scripts/replay_lean.py` checks that the replay list exactly matches the project
 source-import closure. It stages those compiled objects, including their server
@@ -6602,3 +6616,11 @@ Read the [proof and review](../docs/research-results/skew-schur-width-interlacin
 python3 -B docs/research-results/skew-schur-width-interlacing/verify_width_interlacing_obstruction.py
 python3 -B docs/research-results/skew-schur-width-interlacing/verify_width_interlacing_roots.py
 ```
+
+## Common graph decompositions
+
+The Lean module [`UlamDecompositions.lean`](../lean/Conjectures/UlamDecompositions.lean) proves the lower bounds and, for n ≥ 20, the upper bound for the whole family through n − 3 + j edges. Among graphs with n vertices and n − 1 edges, j is the largest number of components with an odd number of edges. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/chung-erdos-graham-ulam-decompositions/FORMALIZATION.md).
+
+## Balanced single-sink interfaces
+
+The Lean module [`WoodallSinkInterfaces.lean`](../lean/Conjectures/WoodallSinkInterfaces.lean) proves that each directed cut of a capped piece lifts with the same arcs and that disjoint local packings glue in a weakly connected digraph. `scripts/verify_lean.sh` checks this module. Planarity and the example family remain outside Lean. See the [formalization scope](../results/woodall-balanced-sink-interfaces/FORMALIZATION.md).

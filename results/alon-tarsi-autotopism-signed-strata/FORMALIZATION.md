@@ -1,6 +1,8 @@
 # Lean formalization
 
-[`AutotopismStrata.lean`](../../lean/Conjectures/AutotopismStrata.lean) checks Sections 1 to 3 of the [written proof](PROOF.md). It is partial, and it says nothing about the unsigned remainder or the conjecture itself.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3944) with Claude.
+
+**Status: partial.** [`AutotopismStrata.lean`](../../lean/Conjectures/AutotopismStrata.lean) checks the results listed below from Sections 1 to 3 of the [written proof](PROOF.md). They leave open whether the contributions of the remaining squares cancel the computed sum.
 
 ## Definitions
 
@@ -8,15 +10,18 @@
 
 ## Checked statements
 
+For the sign formula, `ρ i` and `κ j` are permutations on an `n`-element set. They must satisfy `ρ (α i) (β j) = γ (ρ i j)` and `κ (β j) (α i) = γ (κ j i)`. An autotopism of a Latin square gives these identities. The row and column indices may move.
+
 | Theorem | Statement |
 | --- | --- |
-| `AutotopismStrata.sign_of_even_cycles` | If an autotopism `(α, β, γ)` fixes the rows and columns and all cycles of `α` and `β` are even, the sign is `(sgn α · sgn β)^(n/2)`. |
-| `AutotopismStrata.latin_iff` | The square built from `K` and `z` is Latin exactly when the lift is legal. |
-| `AutotopismStrata.pow_components_dvd` | The number of legal lifts is divisible by `d^components`. |
-| `AutotopismStrata.labelSum_eq_zero` | A skeleton with a legal lift has label sum zero modulo `d` on every component, not only on every colour. |
-| `AutotopismStrata.card_lifts_two` | For `d = 2` and two slots of each colour in every orbit, there are `2^components` lifts if every component has even label sum, and none otherwise. |
+| `AutotopismStrata.sign_of_even_cycles` | If the row and column permutations satisfy the two equivariance identities and every cycle of `α` and `β` is even, the sign is `(sgn α · sgn β)^(n/2)`. |
+| `AutotopismStrata.exists_alternating` | If every cycle of `α` is even, there is a subset whose membership alternates under `α`. |
+| `AutotopismStrata.latin_iff` | For `d ≠ 0`, the square built from `K` and `z` is Latin exactly when the lift is legal. |
+| `AutotopismStrata.pow_components_dvd` | For `d ≠ 0`, the number of legal lifts is divisible by `d^components`. |
+| `AutotopismStrata.labelSum_eq_zero` | For `d ≠ 0`, a legal lift forces label sum zero modulo `d` on each component of every colour. |
+| `AutotopismStrata.card_lifts_two` | For `d = 2` and two slots of each colour in every row orbit and every column orbit, there are `2^components` lifts if every component has even label sum, and none otherwise. |
 
-The proof of `card_lifts_two` solves the constraints by duality over `𝔽₂` instead of walking around the cycles.
+The proof of `card_lifts_two` solves the constraints by duality over `𝔽₂`.
 
 ## Not formalized
 
@@ -31,5 +36,3 @@ On 31 December 2026 we searched the shared `lean` package and `integrations/` on
 ## Checks
 
 The module builds with warnings as errors, and `scripts/verify_lean_target.py` passes on the theorems above: only `propext`, `Classical.choice` and `Quot.sound`, with stock-kernel replay. No independent review of the statements has been made.
-
-[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3944) with Claude.
