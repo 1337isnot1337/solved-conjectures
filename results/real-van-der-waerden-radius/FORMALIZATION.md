@@ -1,6 +1,6 @@
 # Lean formalization
 
-[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed [this formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3990) with Claude.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed [this formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3990) with Claude Sonnet 5.6.
 
 **Status: partial.** [`HallObstruction.lean`](../../lean/Conjectures/HallObstruction.lean) checks the [Hall obstruction](hall-bound.md): the sharp distance to matrices without a perfect matching, and the resulting strict upper bound on the radius. The [entry theorem](limit/entries.md), which gives the lower bound, is not formalized.
 
