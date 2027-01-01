@@ -1,5 +1,9 @@
 # History
 
+## 31 December 2026 — Lean proof on path decompositions of blow-ups (partial)
+
+[Lean proves path lifting and the cycle lower bound](results/gallai-uniform-independent-blowups/FORMALIZATION.md) for every positive fibre size. The matching upper bound holds in Lean for even cycle length or odd fibre size.
+
 ## 31 December 2026 — Lean proof on balanced single-sink interfaces (partial)
 
 A new Lean module proves [the capping and gluing theorem for disjoint dijoins](results/woodall-balanced-sink-interfaces/FORMALIZATION.md).

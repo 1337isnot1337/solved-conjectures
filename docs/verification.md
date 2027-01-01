@@ -1361,7 +1361,7 @@ python3 -I -B -O results/erdos-matching-matroid-bases/check_nested.py
 
 ## Gallai’s path decomposition conjecture: uniform independent blow-ups
 
-[Proof and audit](../results/gallai-uniform-independent-blowups/PROOF.md). Check the lifted path seams, clean matching preservation, and distinct Hamilton-cycle cuts. Direct written self-audit only.
+[Proof and audit](../results/gallai-uniform-independent-blowups/PROOF.md). Check the lifted path seams, clean matching preservation, and distinct Hamilton-cycle cuts. The Lean module [`GallaiBlowups.lean`](../lean/Conjectures/GallaiBlowups.lean) proves path lifting and the cycle lower bound for positive fibre size. The construction attaining that bound requires even cycle length or odd fibre size. `scripts/verify_lean.sh` checks the module. See the [formalization scope](../results/gallai-uniform-independent-blowups/FORMALIZATION.md). The original written proof has a self-audit. No independent review.
 
 ## Erdős–Turán additive basis conjecture
 

@@ -21343,7 +21343,11 @@ run_cmd do
     `UlamDecompositions.minimum_le_familyValue,
     `UlamDecompositions.exists_pair_minimum,
     `WoodallSinkInterfaces.Interface.piece_cut_card,
-    `WoodallSinkInterfaces.Interface.exists_disjoint_dijoins]
+    `WoodallSinkInterfaces.Interface.exists_disjoint_dijoins,
+    `GallaiBlowups.hasPaths_blowup,
+    `GallaiBlowups.hasPaths_cycle,
+    `GallaiBlowups.lt_of_hasPaths_cycle,
+    `GallaiBlowups.hasPaths_of_paths_and_cycles]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

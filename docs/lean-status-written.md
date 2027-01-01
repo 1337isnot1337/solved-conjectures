@@ -164,7 +164,6 @@ These results have no checked Lean proof of the stated claim or of a step in its
 | Erdős–Gyárfás conjecture: mixed triangle blow-ups and fractional cycle double covers | Not formalized | [Fractional cycle double cover bound for cubic skeletons whose mixed triangle blow-up has no cycle of length 4, 8 or 16](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-gyarfas-mixed-cycle-double-covers/README.md). |
 | Five-cycle double cover conjectures: universal cubic replacements | Not formalized | [Boundary replacements for cubic graphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/five-cycle-double-cover-universal-boundary/README.md). |
 | Frankl’s conjecture: conditional occupancy along induced paths | Not formalized | [Occupancy of adjacent vertices on induced paths under conditioning](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/frankl-conditional-path-occupancy/README.md). |
-| Gallai’s path decomposition conjecture: uniform independent blow-ups | Not formalized | [Path partitions of uniform independent blow-ups and the exact value for cycles](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gallai-uniform-independent-blowups/README.md). |
 | Turán numbers of generalized stars | Not formalized | [Constant-factor estimates for degree lists and stabilization under padding](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/generalized-stars/README.md). |
 | Gilbreath’s conjecture: interior prime windows | Not formalized | [Sieve estimates for windows of consecutive primes](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gilbreath-prime-window-sieve/README.md). |
 | Gyárfás–Lehel tree packing conjecture: nested labels | Not formalized | [Packing criteria with nested labels](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gyarfas-lehel-nested-label-packing/README.md). |
@@ -321,10 +320,6 @@ The [approximate character theorem](../results/ryser-latin-square/) is a written
 ### Loebl–Komlós–Sós conjecture: high-degree cores
 
 [Proofs and audit](../results/loebl-komlos-sos-high-degree-cores/README.md). Multiple rounds of leaf absorption, exact high-core boundary via Erdős–Sós rigidity, and a long-arm nonedge relay. Partial only; no independent mathematical review, Lean formalization, or priority claim.
-
-### Gallai’s path decomposition conjecture: uniform independent blow-ups
-
-[Proof and audit](../results/gallai-uniform-independent-blowups/PROOF.md). No Lean formalization or independent review. Restricted result only.
 
 ### Online bipartite matching in random vertex order
 
