@@ -279,11 +279,12 @@ theorem uneven_bound {α β Δ : Real.Angle} (ha : Angs α β Δ) {F : Fin 3 →
   have hcfm : cf b * m = -2 * m := by rw [hcf', z5]
   refine ⟨z2, z3, z4, L, rfl, ?_, hD.four, hD.eight, ?_, by linarith, fun hge => ?_⟩
   · rwa [z1, add_sub_cancel_right] at s4
-  · have h5 : b 0 ≤ 1 := by omega
+  · have h5 : b 0 ≤ 1 := z1.trans_le s2
     omega
-  · have y1 : b 1 = t := by omega
-    have w1 := finite_win J (mem_Icc.2 ⟨z3, z4⟩) (b 0) (mem_Icc.2 ⟨by omega, by omega⟩) (b 1)
-      (mem_Icc.2 ⟨by omega, by omega⟩) z2 (by rwa [hb2]) (by rw [← hb', hcf', z5]) (by
+  · have y1 : b 1 = t := sub_eq_zero.mp (hst.symm.trans (sub_eq_zero.mpr z1))
+    have w1 := finite_win J (mem_Icc.2 ⟨z3, z4⟩) (b 0)
+      (by rw [z1]; exact mem_Icc.2 ⟨s1, s2⟩) (b 1)
+      (by rw [y1]; exact mem_Icc.2 ⟨t1, t2⟩) z2 (by rwa [hb2]) (by rw [← hb', hcf', z5]) (by
         rw [← hb']; linarith)
     exact winData_of hβ hu0 hu1 w1 d0 d1 hdis hcol (by linarith)
 
