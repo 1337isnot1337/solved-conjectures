@@ -3,9 +3,10 @@ import HookPathLong
 /-!
 # Two copies of a small gap set
 
-Every gap set with largest element at most min(m,n/7) is covered
-twice by the hooks of the partition, with a possible loss of the
-single degree debt t for partitions on two lines.
+Let t be a nonrectangular partition of n ≥ 501 with m cells off a
+longest line. If every element of a gap set G is at most min(m,n/7),
+at least 2|G| cells have hook length in G, with a possible loss of
+one cell when debt t belongs to G. This counts cells in total.
 -/
 
 namespace HookAudit.Gaps

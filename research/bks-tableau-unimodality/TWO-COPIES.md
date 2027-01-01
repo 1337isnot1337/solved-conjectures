@@ -8,9 +8,9 @@ This note supplies the hook count for [the quadratic initial interval](QUADRATIC
  H\ge2g,
 ```
 
-except when the shape or its transpose has just two rows $`(L,m)`$. In that case the exact count is $`2g-[L-m+1\in G]`$.
+except when the shape or its transpose has just two rows $`(L,m)`$. In that case Lean gives the lower bound $`H\ge 2g-[L-m+1\in G]`$.
 
-The two-row formula follows from the hook lists $`[1,m]`$ and $`[1,L+1]\setminus\{L-m+1\}`$. Exclude these cases. We have $`1\in G`$. The case $`p=1`$ follows from two corners. For $`u\le p`$ the count of gaps through $`u`$ is at least $`u/2`$. Indeed at the first gap $`v\ge u`$ the pairs $`i,v-i`$ cannot both be nongaps, so there are at most $`(v-1)/2`$ positive nongaps through $`v`$. If $`u\lt v`$, subtract the $`v-u-1`$ nongaps strictly between them.
+For two rows, equality follows directly from the hook lists $`[1,m]`$ and $`[1,L+1]\setminus\{L-m+1\}`$. Exclude these cases. We have $`1\in G`$. The case $`p=1`$ follows from two corners. For $`u\le p`$ the count of gaps through $`u`$ is at least $`u/2`$. Indeed at the first gap $`v\ge u`$ the pairs $`i,v-i`$ cannot both be nongaps, so there are at most $`(v-1)/2`$ positive nongaps through $`v`$. If $`u\lt v`$, subtract the $`v-u-1`$ nongaps strictly between them.
 
 ## Two cuts
 

@@ -3,7 +3,7 @@ import HookTwoCopies
 import HookEarly
 
 /-!
-# A quadratic interval for all partitions with over 500 cells off a longest line
+# A quadratic interval for nonrectangular partitions with over 500 cells off a longest line
 
 Take p to be the smaller of the number of such cells and floor(n/7).
 The two-copy hook bound and weighted convolution give the first
