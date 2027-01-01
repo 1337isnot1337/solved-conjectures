@@ -12995,6 +12995,22 @@ modules=(
   Conjectures.IlluminationPlanar
   Conjectures.IlluminationSeveral
   Conjectures.HallObstruction
+  Conjectures.SphericalCapDiscrepancy.Area
+  Conjectures.SphericalCapDiscrepancy.Basic
+  Conjectures.SphericalCapDiscrepancy.Cap
+  Conjectures.SphericalCapDiscrepancy.Compare
+  Conjectures.SphericalCapDiscrepancy.Construction
+  Conjectures.SphericalCapDiscrepancy.ConstructionBounds
+  Conjectures.SphericalCapDiscrepancy.Estimate
+  Conjectures.SphericalCapDiscrepancy.Fourier
+  Conjectures.SphericalCapDiscrepancy.Identities
+  Conjectures.SphericalCapDiscrepancy.Local
+  Conjectures.SphericalCapDiscrepancy.Master
+  Conjectures.SphericalCapDiscrepancy.Monomials
+  Conjectures.SphericalCapDiscrepancy.Multiplier
+  Conjectures.SphericalCapDiscrepancy.Phases
+  Conjectures.SphericalCapDiscrepancy.Zeros
+  Conjectures.SphericalCapDiscrepancy
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

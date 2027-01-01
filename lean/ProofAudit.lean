@@ -21530,7 +21530,25 @@ run_cmd do
     `IlluminationPlanar.several_lower_odd,
     `IlluminationPlanar.illumination_smooth_several,
     `HallObstruction.radiusSq_le_distSq,
-    `HallObstruction.exists_small_permanent]
+    `HallObstruction.exists_small_permanent,
+    `SphericalCapDiscrepancy.spherical_cap_discrepancy,
+    `SphericalCapDiscrepancy.spherical_cap_discrepancy_injective,
+    `SphericalCapDiscrepancy.spherical_cap_discrepancy_asymptotic,
+    `SphericalCapDiscrepancy.excess_upper,
+    `SphericalCapDiscrepancy.excess_lower,
+    `SphericalCapDiscrepancy.disc_upper,
+    `SphericalCapDiscrepancy.excess_estimates,
+    `SphericalCapDiscrepancy.fixed_ratio,
+    `SphericalCapDiscrepancy.disc_minimizer,
+    `SphericalCapDiscrepancy.minimizer_isLittleO,
+    `SphericalCapDiscrepancy.iInf_Pmax_injective,
+    `SphericalCapDiscrepancy.disc_cube_le,
+    `SphericalCapDiscrepancy.construction,
+    `SphericalCapDiscrepancy.master,
+    `SphericalCapDiscrepancy.local_comparison,
+    `SphericalCapDiscrepancy.toSphere_cap,
+    `SphericalCapDiscrepancy.Dsup_isLittleO,
+    `SphericalCapDiscrepancy.Prove2Me.sharp_uniform_discrepancy]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
