@@ -21361,7 +21361,10 @@ run_cmd do
     `NestedLabelPacking.Profile.packs_reflect_iff,
     `NestedLabelPacking.Profile.paths_iff,
     `NestedLabelPacking.Profile.obstruction,
-    `NestedLabelPacking.Packs.covers]
+    `NestedLabelPacking.Packs.covers,
+    `LinearArboricityBlowups.acyclic_of_cyclic_numbering,
+    `LinearArboricityBlowups.Template.forestPartition,
+    `LinearArboricityBlowups.hasForests_blowup]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
