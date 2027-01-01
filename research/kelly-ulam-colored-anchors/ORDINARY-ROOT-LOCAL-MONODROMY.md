@@ -2,6 +2,8 @@
 
 1 January 2027. Follow-up for [Kelly–Ulam #1643](https://github.com/1337isnot1337/solved-conjectures/issues/1643). This removes the multiple-cycle-component separation and full-lap-decoration cost restrictions of [ORDINARY-UNIFORM-FIBER-QUOTIENTS.md](ORDINARY-UNIFORM-FIBER-QUOTIENTS.md) in an important setting. In particular a deck-recognizable equitable full-walk-class quotient of the stated structure is reconstructed for arbitrary class sizes and arbitrarily many unicyclic mixed components. This is still a structural partial theorem, not general Kelly–Ulam. Self-audit only; no independent review or formal verification.
 
+**Later clarification (same day):** [ORDINARY-OMISSION-TAGGED-MONODROMY.md](ORDINARY-OMISSION-TAGGED-MONODROMY.md) observes that for any class whose label is actually known at each omission, the classical ratio of deleted to parent characteristic polynomial supplies its individual diagonal resolvent and all local trace sums for free. The weighted-count method below is still useful for classes known only as aggregate profiles, but no marker budget is needed for omission-tagged full walk classes. The follow-up also recovers the ancestor monodromy orbit length at every actual omitted vertex, including unequal attached fibers.
+
 ## 1. A single marked trace, not a fully marked lap
 
 Let $G$ have order $n$, adjacency $A$ and full walk vector $x=(zI-A)^{-1}\mathbf1$. Assume the ordinary deck determines a named equitable partition and quotient $B$, as in the preceding note. For a given class $C$, suppose its exact indicator admits a deck-known rooted profile expression of cost $\gamma_C$ with positive root exponent in every term. For example if $C$ is one of the $r$ distinct full walk classes, of value $\xi_C$, its indicator is
