@@ -21589,7 +21589,17 @@ run_cmd do
     `CommonDecompositions.can_large,
     `CommonDecompositions.can_all,
     `CommonDecompositions.isCommonDecomposition_U,
-    `CommonDecompositions.U_of_three_le_nonisomorphic]
+    `CommonDecompositions.U_of_three_le_nonisomorphic,
+    `ConstantinescuSewing.dense_sewing,
+    `ConstantinescuSewing.dense_endModel,
+    `ConstantinescuSewing.dense_parabolic,
+    `ConstantinescuSewing.dense_hyperbolic,
+    `ConstantinescuSewing.not_hyperbolic_stable,
+    `ConstantinescuSewing.not_parabolic_stable,
+    `ConstantinescuSewing.exists_hyperbolic,
+    `ConstantinescuSewing.exists_parabolic,
+    `ConstantinescuSewing.ConformalStructure.ConformalMap.t2_secondCountable,
+    `ConstantinescuSewing.not_hyperbolic_and_parabolic]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
