@@ -2991,4 +2991,6 @@ import Conjectures.NestedHiddenPolicy
 import Conjectures.IlluminationPlanar
 import Conjectures.IlluminationSeveral
 import Conjectures.HallObstruction
+import Conjectures.CoffeySmith
+import Conjectures.SimmonsWeissHausdorff
 import Conjectures.SphericalCapDiscrepancy
