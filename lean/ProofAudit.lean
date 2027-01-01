@@ -21398,7 +21398,13 @@ run_cmd do
     `BanachTverberg.l1_even,
     `VizingProjections.dom_cross,
     `VizingProjections.average_bound,
-    `VizingProjections.vizing_of_two_thirds]
+    `VizingProjections.vizing_of_two_thirds,
+    `ReedSubstitution.colorable_subst_iff,
+    `ReedSubstitution.two_mul_chromatic_le,
+    `ReedSubstitution.maxDegree_subst,
+    `ReedSubstitution.cliqueNum_subst,
+    `ReedSubstitution.reed_subst,
+    `ReedSubstitution.reed_subst_of_connected]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

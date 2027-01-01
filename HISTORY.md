@@ -1,5 +1,9 @@
 # History
 
+## 31 December 2026 — Lean proof of uniform substitution for Reed’s bound (partial)
+
+A new Lean module proves [the colour reduction and the uniform replacement theorem](results/reed-chromatic-substitution-surplus/FORMALIZATION.md).
+
 ## 31 December 2026 — Lean proof of representative-cross projections for domination (partial)
 
 A new Lean module proves [the representative-cross lemma and its averaging bound](results/vizing-representative-projections/FORMALIZATION.md).
