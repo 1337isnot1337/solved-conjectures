@@ -2,13 +2,13 @@
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3937) with Claude.
 
-**Status: partial.** Lean proves Sections 1 to 3 of the [written proof](PROOF.md): capped pieces keep the directed-cut size, and disjoint dijoins of all pieces glue to disjoint dijoins of the whole digraph. The planarity statement and the example family are not formalized. The only axioms used are `propext`, `Classical.choice` and `Quot.sound`.
+**Status: partial.** Lean proves the cut and gluing results in Sections 1 to 3 of the [written proof](PROOF.md). Every directed cut of a capped piece lifts to a cut of the original digraph with the same arcs. If each piece has a packing of k disjoint dijoins, the whole weakly connected digraph has one too. These proofs use only `propext`, `Classical.choice` and `Quot.sound`.
 
 [Lean source](../../lean/Conjectures/WoodallSinkInterfaces.lean).
 
 ## Main statements
 
-All names are in the namespace `WoodallSinkInterfaces`.
+The two main theorems and `sink_colour` are in `WoodallSinkInterfaces.Interface`. The two colouring theorems are in `WoodallSinkInterfaces`.
 
 **Lean excerpt**
 
@@ -25,7 +25,11 @@ theorem exists_disjoint_dijoins [Fintype I]
       ∀ j S, D.Shore S → ∃ a, J' j a ∧ Leaves D.tail D.head (fun _ => True) S a
 ```
 
-`D : Interface V A I k` is a digraph with a finite arc type `A`, so parallel arcs are allowed, with blocks indexed by `I` and the hypotheses of the written statement. `D.Shore S` says that `S` is a nonempty proper set of vertices with no entering arc. The capped piece of block `i` has the arcs whose tail lies in the block, with a crossing arc redirected to the sink. `D.PiecePacking i J` says that `J` is a family of `k` disjoint dijoins of that piece.
+The interface `D : Interface V A I k` uses a finite type `A` of arc identities, so two arcs can have the same endpoints. Each block has a sink of indegree k. Every crossing arc enters the sink of its destination block. Each block sends as many crossing arcs as it receives, and that number is less than k.
+
+The capped piece of block `i` keeps the arcs whose tails lie in that block. It redirects each outgoing crossing arc to the block’s own sink. `D.Shore S` means that `S` is a nonempty proper vertex set with no entering arc. A dijoin meets every directed cut. `D.PiecePacking i J` says that the k dijoins in `J` lie in piece `i` and are pairwise disjoint.
+
+The gluing theorem assumes a finite set of blocks and weak connectivity of the original graph. It needs no lower bound on the size of the original cuts.
 
 The first theorem says that each directed cut of a piece is, arc for arc, a directed cut of the whole digraph. So a lower bound on the size of directed cuts passes to the pieces.
 
