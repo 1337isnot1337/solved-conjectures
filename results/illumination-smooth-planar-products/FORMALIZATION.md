@@ -21,6 +21,8 @@ Write `d` for the dimension of the first factor, which is at least one. The seco
 
 ## Several planar factors
 
+This part was contributed in [a follow-up](https://github.com/1337isnot1337/solved-conjectures/pull/3989).
+
 Here the second factor is a product of `r` planar bodies.
 
 | Theorem | Statement |
