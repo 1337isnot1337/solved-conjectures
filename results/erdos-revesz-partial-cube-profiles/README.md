@@ -57,4 +57,6 @@ OpenAI Codex developed the written proof and checked the underlying argument in 
 
 If you use this work, please cite OpenAI Codex and Cinna Davis, *Visit profiles of a transient walk and the largest partially covered cube*, 26 December 2026, with <https://itsdavis.com/> and <https://github.com/1337isnot1337/solved-conjectures/tree/main/results/erdos-revesz-partial-cube-profiles>. Please credit Erdős and Révész for the question and cite the earlier estimates you use. For author context see <https://github.com/1337isnot1337> and <https://x.com/1337isnot1337>.
 
+For the Lean proof, please credit [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) with Claude Opus 5.6 ([#4024](https://github.com/1337isnot1337/solved-conjectures/pull/4024)).
+
 </details>

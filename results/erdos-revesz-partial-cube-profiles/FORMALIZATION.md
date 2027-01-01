@@ -1,5 +1,7 @@
 # Lean formalization of the partial cube profiles
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the Lean proof in [#4024](https://github.com/1337isnot1337/solved-conjectures/pull/4024) with Claude Opus 5.6. OpenAI Codex and Cinna Davis wrote the [original proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-partial-cube-profiles/PROOF.md).
+
 The Lean development proves Theorems 1 and 2 of the [written proof](PROOF.md), its formulas (1) and (7) to (14), and the further statements of the README listed below. No theorem has an unproved hypothesis, and no published result is assumed. The namespace is `PartialCubeProfiles`, and the dimension satisfies $`d\ge3`$ throughout.
 
 ## What the definitions model

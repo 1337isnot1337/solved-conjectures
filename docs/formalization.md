@@ -8,6 +8,8 @@ Farzan Ahmed Hossain used Claude Sonnet 5.6 for [36 Lean formalizations](https:/
 
 With Claude Opus 5.6, Hossain proved [both counterexamples for Lyons and Peres](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/lean-formalizations-4019-4022.md) in Lean. The same page describes his partial proofs for symmetric matrices, Pythagorean averages and geodesic counts, and links to his earlier formalizations.
 
+Hossain also formalized the [partial coverage of cubes by a transient walk](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-partial-cube-profiles/FORMALIZATION.md) with Claude Opus 5.6. The count of centres excludes the critical case.
+
 Hossain used Claude Opus 5.6 to formalize the [Gerbner–Tompkins–Zhou conjecture](https://github.com/1337isnot1337/solved-conjectures/pull/3927) on graph expansions with bounded matching number. Lean proves the asymptotic formula in Conjecture 4.4 and the more general upper and lower bounds.
 
 With Claude Sonnet 5.6, Hossain formalized the construction of [minimal bases at consecutive orders](https://github.com/1337isnot1337/solved-conjectures/pull/3928). For every $`h\ge5`$, Lean proves that a single set can be minimal at both orders $`h`$ and $`h+1`$ and have least order $`h+2`$ after any nonempty finite deletion. The case $`h=4`$ still assumes Pilatte’s Lemma 5.2.
