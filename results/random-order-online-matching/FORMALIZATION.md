@@ -1,6 +1,6 @@
 # Lean formalization
 
-[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed this formalization with Claude.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed [this formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3986) with Claude.
 
 **Status: partial.** [`NestedHiddenPolicy.lean`](../../lean/Conjectures/NestedHiddenPolicy.lean) checks the [optimal policy for nested hidden sets](policy.md). The [0.8169 bound](README.md) is not formalized.
 
