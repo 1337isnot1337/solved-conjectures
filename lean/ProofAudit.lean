@@ -21337,7 +21337,11 @@ run_cmd do
     `TriangleFreeColourings.exists_goodColumn,
     `TriangleFreeColourings.exists_isMaximal_without_labels,
     `TriangleFreeColourings.exists_isMaximal_columnBound_two,
-    `TriangleFreeColourings.not_isMaximal_of_columnBound_one]
+    `TriangleFreeColourings.not_isMaximal_of_columnBound_one,
+    `UlamDecompositions.familyValue_mem_kGraphMinima,
+    `UlamDecompositions.familyValue_mem_fullFamilyMinima,
+    `UlamDecompositions.minimum_le_familyValue,
+    `UlamDecompositions.exists_pair_minimum]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

@@ -1,5 +1,9 @@
 # History
 
+## 31 December 2026 — Lean proof on common graph decompositions (partial)
+
+New Lean modules prove [the lower bounds and the upper bound up to n − 3 + j edges](results/chung-erdos-graham-ulam-decompositions/FORMALIZATION.md) for the maxima of Chung, Erdős and Graham.
+
 ## 31 December 2026 — Lean proof on maximal triangle-free colourings (partial)
 
 New Lean modules prove [the category bounds and the CH constructions](results/maximal-triangle-free-colourings/FORMALIZATION.md) for the questions of Lambie-Hanson and Soukup.

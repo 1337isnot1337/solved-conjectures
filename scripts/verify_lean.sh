@@ -12940,6 +12940,13 @@ modules=(
   Conjectures.MaximalTriangleFreeColourings.Columns
   Conjectures.MaximalTriangleFreeColourings.CH
   Conjectures.MaximalTriangleFreeColourings
+  Conjectures.UlamDecompositions.Defs
+  Conjectures.UlamDecompositions.Shapes
+  Conjectures.UlamDecompositions.Packing
+  Conjectures.UlamDecompositions.Lower
+  Conjectures.UlamDecompositions.Triple
+  Conjectures.UlamDecompositions.Upper
+  Conjectures.UlamDecompositions
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

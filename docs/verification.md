@@ -6606,3 +6606,7 @@ Read the [proof and review](../docs/research-results/skew-schur-width-interlacin
 python3 -B docs/research-results/skew-schur-width-interlacing/verify_width_interlacing_obstruction.py
 python3 -B docs/research-results/skew-schur-width-interlacing/verify_width_interlacing_roots.py
 ```
+
+## Common graph decompositions
+
+The Lean module [`UlamDecompositions.lean`](../lean/Conjectures/UlamDecompositions.lean) proves the lower bounds and, for n ≥ 20, the upper bound for the whole family through n − 3 + j edges. Among graphs with n vertices and n − 1 edges, j is the largest number of components with an odd number of edges. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/chung-erdos-graham-ulam-decompositions/FORMALIZATION.md).
