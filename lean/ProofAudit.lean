@@ -21384,7 +21384,11 @@ run_cmd do
     `AutotopismStrata.labelSum_eq_zero,
     `AutotopismStrata.card_lifts_two,
     `KernelBarrier.bipartite_of_half_budget,
-    `KernelBarrier.bipartite_of_regular]
+    `KernelBarrier.bipartite_of_regular,
+    `PentagonHalfFlows.halfFlow_iff,
+    `PentagonHalfFlows.circular_five_flow,
+    `PentagonHalfFlows.bipartite_of_halfFlow,
+    `PentagonHalfFlows.halfFlow_of_bipartite]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

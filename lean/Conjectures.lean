@@ -2952,3 +2952,4 @@ import Conjectures.FiveCoverSigned
 import Conjectures.HighDegreeCores
 import Conjectures.AutotopismStrata
 import Conjectures.KernelBarrier
+import Conjectures.PentagonHalfFlows

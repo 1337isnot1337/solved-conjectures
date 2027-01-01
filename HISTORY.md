@@ -1,5 +1,9 @@
 # History
 
+## 31 December 2026 — Lean proof of the pentagon half-flow criterion (partial)
+
+A new Lean module proves that [a pentagon factor carries a compatible half-flow pair exactly when its quotient is bipartite](results/tutte-five-flow-short-cycle-factors/FORMALIZATION.md).
+
 ## 31 December 2026 — Lean proof on the kernel-method barrier for list edge-colouring (partial)
 
 A new Lean module proves that [a kernel-perfect line orientation at the exact budget forces bipartiteness](results/list-edge-coloring/FORMALIZATION.md).
