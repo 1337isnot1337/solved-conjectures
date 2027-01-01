@@ -21388,7 +21388,11 @@ run_cmd do
     `PentagonHalfFlows.halfFlow_iff,
     `PentagonHalfFlows.circular_five_flow,
     `PentagonHalfFlows.bipartite_of_halfFlow,
-    `PentagonHalfFlows.halfFlow_of_bipartite]
+    `PentagonHalfFlows.halfFlow_of_bipartite,
+    `HalfFlowFactors.exists_cycle_flow,
+    `HalfFlowFactors.Factor.compatible_iff,
+    `HalfFlowFactors.Factor.compatible_iff_rule,
+    `HalfFlowFactors.Factor.compatible_of_smoothing]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

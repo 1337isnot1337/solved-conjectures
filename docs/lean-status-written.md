@@ -248,7 +248,7 @@ The [partial theorem](../results/gnrs-edge-sums/) has a written proof and [finit
 
 ### Tutte’s 5-flow conjecture and short factors
 
-The [hexagon criterion, smoothing and Hall slot tests](../results/tutte-five-flow-short-cycle-factors/PROOF.md), [pair thresholds](../results/tutte-five-flow-short-cycle-factors/PENTAGON-PAIR-THRESHOLD.md) and [odd-cycle routing](../results/tutte-five-flow-short-cycle-factors/ODD-FACTOR-ROUTING.md) remain outside Lean. The general conjecture remains open.
+The [Hall slot tests](../results/tutte-five-flow-short-cycle-factors/PROOF.md), [pair thresholds](../results/tutte-five-flow-short-cycle-factors/PENTAGON-PAIR-THRESHOLD.md) and [odd-cycle routing](../results/tutte-five-flow-short-cycle-factors/ODD-FACTOR-ROUTING.md) remain outside Lean. The general conjecture remains open.
 
 ### Erdős–Gyárfás conjecture: mixed triangle blow-ups and fractional cycle double covers
 

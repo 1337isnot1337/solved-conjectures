@@ -2953,3 +2953,4 @@ import Conjectures.HighDegreeCores
 import Conjectures.AutotopismStrata
 import Conjectures.KernelBarrier
 import Conjectures.PentagonHalfFlows
+import Conjectures.HalfFlowFactors
