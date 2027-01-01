@@ -13353,6 +13353,49 @@ modules=(
   Conjectures.QuadraticTriplicateRadicalTest.Density
   Conjectures.QuadraticTriplicateRadicalTest.GF64
   Conjectures.QuadraticTriplicateRadicalTest
+  Conjectures.UniquenessThresholdSpanningTrees.AutTree
+  Conjectures.UniquenessThresholdSpanningTrees.Average
+  Conjectures.UniquenessThresholdSpanningTrees.Barrier
+  Conjectures.UniquenessThresholdSpanningTrees.Cells
+  Conjectures.UniquenessThresholdSpanningTrees.Clusters
+  Conjectures.UniquenessThresholdSpanningTrees.Const
+  Conjectures.UniquenessThresholdSpanningTrees.Critical
+  Conjectures.UniquenessThresholdSpanningTrees.Cross
+  Conjectures.UniquenessThresholdSpanningTrees.CrossLaw
+  Conjectures.UniquenessThresholdSpanningTrees.Cut
+  Conjectures.UniquenessThresholdSpanningTrees.CutLaw
+  Conjectures.UniquenessThresholdSpanningTrees.Extinct
+  Conjectures.UniquenessThresholdSpanningTrees.FaceUnique
+  Conjectures.UniquenessThresholdSpanningTrees.FreeForest
+  Conjectures.UniquenessThresholdSpanningTrees.Gam
+  Conjectures.UniquenessThresholdSpanningTrees.Glue
+  Conjectures.UniquenessThresholdSpanningTrees.Graph
+  Conjectures.UniquenessThresholdSpanningTrees.Jump
+  Conjectures.UniquenessThresholdSpanningTrees.Lam
+  Conjectures.UniquenessThresholdSpanningTrees.Lemmas
+  Conjectures.UniquenessThresholdSpanningTrees.LowerBound
+  Conjectures.UniquenessThresholdSpanningTrees.NodeLaw
+  Conjectures.UniquenessThresholdSpanningTrees.Nodes
+  Conjectures.UniquenessThresholdSpanningTrees.OneEnd
+  Conjectures.UniquenessThresholdSpanningTrees.PathSum
+  Conjectures.UniquenessThresholdSpanningTrees.Perc
+  Conjectures.UniquenessThresholdSpanningTrees.SpanTree
+  Conjectures.UniquenessThresholdSpanningTrees.Stable
+  Conjectures.UniquenessThresholdSpanningTrees.Tree
+  Conjectures.UniquenessThresholdSpanningTrees.TwoSets
+  Conjectures.UniquenessThresholdSpanningTrees.Upper
+  Conjectures.UniquenessThresholdSpanningTrees.Words
+  Conjectures.UniquenessThresholdSpanningTrees
+  Conjectures.SymmetricPowersFixedDegree.Algebra
+  Conjectures.SymmetricPowersFixedDegree.Basic
+  Conjectures.SymmetricPowersFixedDegree.Hyperbolic
+  Conjectures.SymmetricPowersFixedDegree.LowDegree
+  Conjectures.SymmetricPowersFixedDegree.MinPoly
+  Conjectures.SymmetricPowersFixedDegree.Nilpotent
+  Conjectures.SymmetricPowersFixedDegree.Search
+  Conjectures.SymmetricPowersFixedDegree.Spectral
+  Conjectures.SymmetricPowersFixedDegree.TraceForm
+  Conjectures.SymmetricPowersFixedDegree
   Conjectures.PythagoreanAverages.Action
   Conjectures.PythagoreanAverages.Aperiodic
   Conjectures.PythagoreanAverages.Atom

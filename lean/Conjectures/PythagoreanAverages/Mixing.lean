@@ -309,7 +309,7 @@ theorem hs_average_le {U : Rep H} {f : H} {ν : Measure Phase} (hν : IsSpec U f
       intro z; simp only [φ, map_mul, Complex.conj_conj]; ring
     simp only [e]
     rw [integral_prod_mul (fun ξ : Phase => conj (conj (ξ g : ℂ) * (ξ k : ℂ)))
-      fun ξ : Phase => conj (ξ g : ℂ) * (ξ k : ℂ), 
+      fun ξ : Phase => conj (ξ g : ℂ) * (ξ k : ℂ),
       integral_conj (f := fun ξ : Phase => conj (ξ g : ℂ) * (ξ k : ℂ)), ← hν.inner_eq,
       Complex.ofReal_pow, Complex.conj_mul']
   have hreal : ∀ y : S → Fin 3, ∑ x : S → Fin 2, ∑ x' : S → Fin 2,

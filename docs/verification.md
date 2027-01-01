@@ -6373,6 +6373,14 @@ The Lean module [`FugledeCyclicDensity.lean`](../lean/Conjectures/FugledeCyclicD
 
 The Lean module [`PlanarShortWindows.lean`](../lean/Conjectures/PlanarShortWindows.lean) proves the count, tail, moment and fluctuation laws for new sites of a planar walk. The cover-time theorem of Dembo, Peres, Rosen and Zeitouni is an explicit hypothesis of the first two main theorems. The fluctuation theorem is unconditional. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-revesz-planar-short-windows/FORMALIZATION.md).
 
+## Lyons–Peres on the uniqueness threshold and invariant spanning trees
+
+The Lean module [`UniquenessThresholdSpanningTrees.lean`](../lean/Conjectures/UniquenessThresholdSpanningTrees.lean) proves that neither property in Question 11.31 of Lyons and Peres implies the other. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/uniqueness-threshold-invariant-spanning-trees/FORMALIZATION.md).
+
+## Bukh’s matrix realization problem in every fixed degree
+
+The Lean module [`SymmetricPowersFixedDegree.lean`](../lean/Conjectures/SymmetricPowersFixedDegree.lean) proves the exponent bound in degrees one and two, and that an exponent bound in any fixed degree gives a finite search. The theorem in degree three and above is not proved in Lean. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/symmetric-powers-fixed-degree/FORMALIZATION.md).
+
 ## Pythagorean recurrence in multiplicative actions
 
 The Lean module [`PythagoreanAverages.lean`](../lean/Conjectures/PythagoreanAverages.lean) proves the vanishing, convergence and recurrence results. Theorem 3.1 of Frantzikinakis, Klurman and Moreira and Theorem 4.1 of Frantzikinakis and Mountakis are explicit hypotheses. The lemma on prime counts is unconditional. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/pythagorean-averages/FORMALIZATION.md).
