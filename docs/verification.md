@@ -739,6 +739,8 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 
 ## Banach-space no-dimensional Tverberg constants
 
+The Lean module [`BanachTverberg.lean`](../lean/Conjectures/BanachTverberg.lean) proves the supremum-norm value, the universal ceiling and the even value in finite-dimensional ℓ₁, and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/polyanskii-banach-tverberg/FORMALIZATION.md).
+
 Run `python3 -I -B results/polyanskii-banach-tverberg/verify_polyanskii_banach_tverberg.py` with Python 3 and its standard library. The [checker](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polyanskii-banach-tverberg/verify_polyanskii_banach_tverberg.py) uses `fractions.Fraction` to spot-check finite examples from Sections 3–5, including three sorted lists per median parameter, eight inter-color configurations, the block inequality in Lemma 5.1 and explicit primal and dual witnesses. The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polyanskii-banach-tverberg/PROOF.md) establishes the general bounds, spanning and limits without computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polyanskii-banach-tverberg/REVIEW.md) identifies the reviewed versions and the scope of each check. There is no Lean formalization.
 
 ## De Bernardi and coauthors on Banach spaces with packing and covering constant 2

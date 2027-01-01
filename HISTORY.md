@@ -1,5 +1,9 @@
 # History
 
+## 31 December 2026 — Lean proofs of no-dimensional Tverberg constants (partial)
+
+A new Lean module proves [the supremum-norm value, the universal ceiling and the even value in finite-dimensional ℓ₁](results/polyanskii-banach-tverberg/FORMALIZATION.md).
+
 ## 31 December 2026 — Lean proof of the pentagon half-flow criterion (partial)
 
 A new Lean module proves that [a pentagon factor carries a compatible half-flow pair exactly when its quotient is bipartite](results/tutte-five-flow-short-cycle-factors/FORMALIZATION.md).
