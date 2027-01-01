@@ -28,11 +28,11 @@ The proof compares this integral with the logarithm of the ratio to the actual m
 
 Gerold Wagner's product bounds and discrepancy inequality already imply $`D(X)=O(n^{2/3})`$ at equality, answering Erdős's qualitative question. See Theorems 1 and 2 on p. 467 of <https://www.cambridge.org/core/services/aop-cambridge-core/content/view/FAA453748E88840552393D0C8FC61200/S1446788700033206a.pdf/on-the-product-of-distances-to-a-point-set-on-a-sphere.pdf#page=2> and Theorem 6 on p. 144 of <https://www.kurims.kyoto-u.ac.jp/~kyodo/kokyuroku/contents/pdf/0708-15.pdf#page=7>. The review explains the difference between measuring a logarithmic potential from its mean and measuring the maximum product from $`A_n`$.
 
-OpenAI Codex developed and wrote the proof. Separate OpenAI Codex reviews examined the underlying arguments and the sources. This is a written proof without external refereeing or Lean verification. No priority claim is made.
+OpenAI Codex developed and wrote the proof. Separate OpenAI Codex reviews examined the underlying arguments and the sources. The written proof has no external refereeing. No priority claim is made.
 
 - Proof · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-spherical-cap-discrepancy/PROOF.md>
 - Sources and mathematical checks · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-spherical-cap-discrepancy/REVIEW.md>
-**Lean status:** none. The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-spherical-cap-discrepancy) is a statement with a proof placeholder. The result has a written proof only.
+**Lean status:** full. The [Lean formalization](FORMALIZATION.md) proves the theorem and its stated consequences, including the statement of the [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-spherical-cap-discrepancy). No published theorem is assumed.
 
 <details>
 <summary>Citation</summary>

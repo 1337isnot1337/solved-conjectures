@@ -2,7 +2,19 @@
 
 ## 1 January 2027 — Lean proof on common graph decompositions completed
 
-New Lean modules prove [both maxima of Chung, Erdős and Graham](results/chung-erdos-graham-ulam-decompositions/FORMALIZATION.md) for all large n and every edge count. They complete the partial formalization of 31 December.
+New Lean modules prove [both maxima of Chung, Erdős and Graham](results/chung-erdos-graham-ulam-decompositions/FORMALIZATION.md) over the possible edge counts for all sufficiently large n. Both maxima occur at n − 1 edges. The new proofs complete the partial formalization of 31 December.
+
+## 1 January 2027 — Lean proof on spherical cap discrepancy
+
+New Lean modules prove [the sharp cap discrepancy under a distance product bound](results/erdos-spherical-cap-discrepancy/FORMALIZATION.md), answering two questions of Erdős.
+
+## 1 January 2027 — Lean proof on a question of Simmons and Weiss (partial)
+
+New Lean modules prove [the theorem on irrational translates of bounded-digit Cantor sets](results/simmons-weiss-hausdorff/FORMALIZATION.md) under one published theorem of Benoist and Quint.
+
+## 1 January 2027 — Lean disproof of the Coffey–Smith conjecture
+
+New Lean modules [refute Smith’s named conjunction](results/coffey-smith/FORMALIZATION.md) without assuming the Riemann hypothesis or its negation.
 
 ## 1 January 2027 — The Hall obstruction (partial)
 

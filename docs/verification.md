@@ -6301,6 +6301,18 @@ The [Lean proof](../lean/Conjectures/ErdosRogersStarNumber.lean) gives counterex
 
 The [Lean proof](../lean/Conjectures/ErdosPurdyStrausAreas.lean) constructs a set of $`n`$ points with area ratio $`\lfloor(n-1)/2\rfloor`$ for every $`n\ge3`$. For six points, Lean proves that the minimum is 2 and classifies the sets attaining it. For $`n\ge6`$, it proves the lower bound and classifies equality when at least $`\lfloor(n-1)/2\rfloor+1`$ points lie on one line. The general lower bound and equality classification still depend on [`OddGeneralPosition`](../results/erdos-purdy-straus-areas/FORMALIZATION.md), an unproved statement about sets of odd cardinality. Run `scripts/verify_lean.sh` to check and replay all 11 modules.
 
+## Coffey–Smith conjecture
+
+The Lean module [`CoffeySmith.lean`](../lean/Conjectures/CoffeySmith.lean) refutes the named conjunction with no hypothesis. All zeta-function input is proved. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/coffey-smith/FORMALIZATION.md).
+
+## Simmons–Weiss’s Hausdorff-measure question
+
+The Lean module [`SimmonsWeissHausdorff.lean`](../lean/Conjectures/SimmonsWeissHausdorff.lean) proves the theorem under one explicit hypothesis, Corollary 1.2(b) of Benoist and Quint (2011). It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/simmons-weiss-hausdorff/FORMALIZATION.md).
+
+## Erdős on cap discrepancy under a distance product bound
+
+The Lean module [`SphericalCapDiscrepancy.lean`](../lean/Conjectures/SphericalCapDiscrepancy.lean) proves the sharp cap discrepancy estimate, its asymptotic form and the stated consequences. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-spherical-cap-discrepancy/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite
@@ -6663,7 +6675,7 @@ python3 -B docs/research-results/skew-schur-width-interlacing/verify_width_inter
 
 ## Common graph decompositions
 
-The Lean module [`CommonDecompositions.lean`](../lean/Conjectures/CommonDecompositions.lean) proves both maxima for all large n and every edge count. It is part of the `scripts/verify_lean.sh` package gate. The Lean module [`UlamDecompositions.lean`](../lean/Conjectures/UlamDecompositions.lean) proves the lower bounds and, for n ≥ 20, the upper bound for the whole family through n − 3 + j edges. Among graphs with n vertices and n − 1 edges, j is the largest number of components with an odd number of edges. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/chung-erdos-graham-ulam-decompositions/FORMALIZATION.md).
+The Lean module [`CommonDecompositions.lean`](../lean/Conjectures/CommonDecompositions.lean) proves the two maxima over the edge counts for all sufficiently large n. The upper bounds hold for every edge count, and n − 1 edges attain both maxima. It is part of the `scripts/verify_lean.sh` package gate. The Lean module [`UlamDecompositions.lean`](../lean/Conjectures/UlamDecompositions.lean) proves the lower bounds and, for n ≥ 20, the upper bound for the whole family through n − 3 + j edges. Among graphs with n vertices and n − 1 edges, j is the largest number of components with an odd number of edges. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/chung-erdos-graham-ulam-decompositions/FORMALIZATION.md).
 
 ## Balanced single-sink interfaces
 

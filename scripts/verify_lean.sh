@@ -12995,6 +12995,35 @@ modules=(
   Conjectures.IlluminationPlanar
   Conjectures.IlluminationSeveral
   Conjectures.HallObstruction
+  Conjectures.CoffeySmith.Integral
+  Conjectures.CoffeySmith.Local
+  Conjectures.CoffeySmith.Zeta
+  Conjectures.CoffeySmith
+  Conjectures.SimmonsWeissHausdorff.Arithmetic
+  Conjectures.SimmonsWeissHausdorff.Basic
+  Conjectures.SimmonsWeissHausdorff.Covolume
+  Conjectures.SimmonsWeissHausdorff.Dim
+  Conjectures.SimmonsWeissHausdorff.Lattice
+  Conjectures.SimmonsWeissHausdorff.Regular
+  Conjectures.SimmonsWeissHausdorff.Trials
+  Conjectures.SimmonsWeissHausdorff.Walk
+  Conjectures.SimmonsWeissHausdorff
+  Conjectures.SphericalCapDiscrepancy.Area
+  Conjectures.SphericalCapDiscrepancy.Basic
+  Conjectures.SphericalCapDiscrepancy.Cap
+  Conjectures.SphericalCapDiscrepancy.Compare
+  Conjectures.SphericalCapDiscrepancy.Construction
+  Conjectures.SphericalCapDiscrepancy.ConstructionBounds
+  Conjectures.SphericalCapDiscrepancy.Estimate
+  Conjectures.SphericalCapDiscrepancy.Fourier
+  Conjectures.SphericalCapDiscrepancy.Identities
+  Conjectures.SphericalCapDiscrepancy.Local
+  Conjectures.SphericalCapDiscrepancy.Master
+  Conjectures.SphericalCapDiscrepancy.Monomials
+  Conjectures.SphericalCapDiscrepancy.Multiplier
+  Conjectures.SphericalCapDiscrepancy.Phases
+  Conjectures.SphericalCapDiscrepancy.Zeros
+  Conjectures.SphericalCapDiscrepancy
   Conjectures.CommonDecompositions.Batches
   Conjectures.CommonDecompositions.Blocks
   Conjectures.CommonDecompositions.Comparison
