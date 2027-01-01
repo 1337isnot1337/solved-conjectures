@@ -21763,7 +21763,21 @@ run_cmd do
     `QuadraticTriplicateRadicalTest.RadTest.specSum_eq_sum_erase,
     `QuadraticTriplicateRadicalTest.cube64_triplicate,
     `QuadraticTriplicateRadicalTest.cube64_cond4,
-    `QuadraticTriplicateRadicalTest.cube64_many_nbrs]
+    `QuadraticTriplicateRadicalTest.cube64_many_nbrs,
+    `PythagoreanAverages.first_row_vanishing,
+    `PythagoreanAverages.second_row_vanishing,
+    `PythagoreanAverages.norm_vanishing,
+    `PythagoreanAverages.norm_convergence,
+    `PythagoreanAverages.recurrence_limit,
+    `PythagoreanAverages.recurrence_limsup,
+    `PythagoreanAverages.exists_pythagorean_triple,
+    `PythagoreanAverages.prime_count_bound,
+    `PythagoreanAverages.moving_box_decay,
+    `PythagoreanAverages.conditionC_bernoulli,
+    `PythagoreanAverages.not_totallyBounded_bernoulli,
+    `PythagoreanAverages.MultAction.isAperiodic_iff,
+    `PythagoreanAverages.MultAction.conditionC_loglog,
+    `PythagoreanAverages.MultAction.conditionC_iff_integer_centers]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

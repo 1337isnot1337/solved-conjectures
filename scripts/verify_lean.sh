@@ -13353,6 +13353,50 @@ modules=(
   Conjectures.QuadraticTriplicateRadicalTest.Density
   Conjectures.QuadraticTriplicateRadicalTest.GF64
   Conjectures.QuadraticTriplicateRadicalTest
+  Conjectures.PythagoreanAverages.Action
+  Conjectures.PythagoreanAverages.Aperiodic
+  Conjectures.PythagoreanAverages.Atom
+  Conjectures.PythagoreanAverages.Averages
+  Conjectures.PythagoreanAverages.Bernoulli
+  Conjectures.PythagoreanAverages.Centers
+  Conjectures.PythagoreanAverages.CharModel
+  Conjectures.PythagoreanAverages.Concentration
+  Conjectures.PythagoreanAverages.Converge
+  Conjectures.PythagoreanAverages.Counting
+  Conjectures.PythagoreanAverages.Divisibility
+  Conjectures.PythagoreanAverages.Equivalent
+  Conjectures.PythagoreanAverages.Factor
+  Conjectures.PythagoreanAverages.FiniteTranslates
+  Conjectures.PythagoreanAverages.FiniteValues
+  Conjectures.PythagoreanAverages.FinitelyGenerated
+  Conjectures.PythagoreanAverages.Hypothesis
+  Conjectures.PythagoreanAverages.Inequivalent
+  Conjectures.PythagoreanAverages.Labels
+  Conjectures.PythagoreanAverages.LocalBound
+  Conjectures.PythagoreanAverages.LocalPhase
+  Conjectures.PythagoreanAverages.Mixing
+  Conjectures.PythagoreanAverages.Model
+  Conjectures.PythagoreanAverages.MovingBox
+  Conjectures.PythagoreanAverages.NearConst
+  Conjectures.PythagoreanAverages.Periodic
+  Conjectures.PythagoreanAverages.Phases
+  Conjectures.PythagoreanAverages.PretAction
+  Conjectures.PythagoreanAverages.PretProgression
+  Conjectures.PythagoreanAverages.PretSpace
+  Conjectures.PythagoreanAverages.PrimeCount
+  Conjectures.PythagoreanAverages.Progression
+  Conjectures.PythagoreanAverages.Ratios
+  Conjectures.PythagoreanAverages.Recurrence
+  Conjectures.PythagoreanAverages.Residues
+  Conjectures.PythagoreanAverages.Results
+  Conjectures.PythagoreanAverages.SameClass
+  Conjectures.PythagoreanAverages.Scalar
+  Conjectures.PythagoreanAverages.Scales
+  Conjectures.PythagoreanAverages.Sieve
+  Conjectures.PythagoreanAverages.SingleClass
+  Conjectures.PythagoreanAverages.Spectral
+  Conjectures.PythagoreanAverages.Vanishing
+  Conjectures.PythagoreanAverages
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

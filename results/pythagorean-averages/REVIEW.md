@@ -2,7 +2,7 @@
 
 OpenAI Codex and Cinna Davis · 27 December 2026
 
-The result concerns two questions on triangular averages and a consequence for recurrence. It is partial progress on the general coloring question at https://github.com/1337isnot1337/solved-conjectures/issues/3049 . These are written proofs without Lean formalization.
+The result concerns two questions on triangular averages and a consequence for recurrence. It is partial progress on the general coloring question at https://github.com/1337isnot1337/solved-conjectures/issues/3049 . These reviews concern the written proofs. A partial [Lean formalization](FORMALIZATION.md) came later.
 
 ## Matching the questions
 

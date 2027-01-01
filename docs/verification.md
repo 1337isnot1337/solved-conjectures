@@ -901,7 +901,7 @@ The [written proofs](https://github.com/1337isnot1337/solved-conjectures/blob/ma
 
 ## Pythagorean averages in multiplicative actions
 
-For [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pythagorean-averages/README.md), the [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pythagorean-averages/REVIEW.md) identifies the exact versions checked, the arithmetic inputs and the scope of each proof. No Lean proof is claimed.
+For [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pythagorean-averages/README.md), the [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pythagorean-averages/REVIEW.md) identifies the exact versions checked, the arithmetic inputs and the scope of each proof. The Lean proof is partial.
 
 ## Noncommuting sets in unitriangular groups
 
@@ -6372,6 +6372,10 @@ The Lean module [`FugledeCyclicDensity.lean`](../lean/Conjectures/FugledeCyclicD
 ## Erdős–Révész on discoveries in short planar windows
 
 The Lean module [`PlanarShortWindows.lean`](../lean/Conjectures/PlanarShortWindows.lean) proves the count, tail, moment and fluctuation laws for new sites of a planar walk. The cover-time theorem of Dembo, Peres, Rosen and Zeitouni is an explicit hypothesis of the first two main theorems. The fluctuation theorem is unconditional. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-revesz-planar-short-windows/FORMALIZATION.md).
+
+## Pythagorean recurrence in multiplicative actions
+
+The Lean module [`PythagoreanAverages.lean`](../lean/Conjectures/PythagoreanAverages.lean) proves the vanishing, convergence and recurrence results. Theorem 3.1 of Frantzikinakis, Klurman and Moreira and Theorem 4.1 of Frantzikinakis and Mountakis are explicit hypotheses. The lemma on prime counts is unconditional. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/pythagorean-averages/FORMALIZATION.md).
 
 ## The separable derangement limit
 

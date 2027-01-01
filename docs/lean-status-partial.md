@@ -234,3 +234,4 @@ These results have a Lean proof of part of the stated claim, or a proof that ass
 | Simmons–Weiss’s Hausdorff-measure question | Partial | [Scope](../results/simmons-weiss-hausdorff/FORMALIZATION.md) |
 | Erdős–Sárközy–Sós on gaps in Sidon sumsets | Partial | [Scope](../results/erdos-153-sidon-gaps/FORMALIZATION.md). Lean checks [finite transfer bounds](../results/erdos-153-sidon-gaps/TRANSFER.md) for integer labels with errors and exceptions, a character bound and an explicit inequality for exact Sidon images. The limits, modular targets, gap construction and structured subsets remain written. No independent review. |
 | Erdős–Révész on discoveries in short planar windows | Partial | [Scope](../results/erdos-revesz-planar-short-windows/FORMALIZATION.md) |
+| Pythagorean recurrence in multiplicative actions | Partial | [Scope](../results/pythagorean-averages/FORMALIZATION.md) |
