@@ -1290,7 +1290,7 @@ Run `python3 -I -B results/gnrs-edge-sums/check.py` for the [finite arithmetic t
 
 [Proof and audit](../results/tutte-five-flow-short-cycle-factors/PROOF.md). Exact local matching-flow criterion, the pentagon-quotient equivalence, and strand and Hall-slot constructions, sharp pentagon thresholds, and odd-cycle routing. The original audit covers the written arguments. There has been no independent review.
 
-The Lean module [`PentagonHalfFlows.lean`](../lean/Conjectures/PentagonHalfFlows.lean) proves the pentagon-quotient equivalence and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/tutte-five-flow-short-cycle-factors/FORMALIZATION.md).
+The Lean module [`PentagonHalfFlows.lean`](../lean/Conjectures/PentagonHalfFlows.lean) proves the pentagon-quotient equivalence and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/tutte-five-flow-short-cycle-factors/FORMALIZATION.md). [HalfFlowFactors.lean](../lean/Conjectures/HalfFlowFactors.lean) extends this proof. Lean checks when boundary values extend around each cycle. It also proves the pentagon and hexagon rules and gives a sufficient colouring condition for smoothing even cycles in a finite factor of pentagons and even cycles.
 
 ## Erdős–Gyárfás conjecture: mixed triangle blow-ups and fractional cycle double covers
 

@@ -1,5 +1,9 @@
 # History
 
+## 1 January 2027 — Half-flow pairs on prescribed factors (partial)
+
+Lean checks when boundary values extend around each cycle. It also proves the pentagon and hexagon rules and gives a sufficient colouring condition for smoothing even cycles in a finite factor of pentagons and even cycles. See the [formalization and remaining gaps](results/tutte-five-flow-short-cycle-factors/FORMALIZATION.md).
+
 ## 1 January 2027 — Linear arboricity (partial)
 
 [Lean verifies](results/linear-arboricity-anchored-blowups/FORMALIZATION.md) the upper bound for odd fibre sizes under the anchor degree and cycle repair conditions. The construction partitions the edges of the blow-up into at most `k m + 1` linear forests.

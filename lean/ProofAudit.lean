@@ -21516,7 +21516,11 @@ run_cmd do
     `GyiresRankTwo.gyires_rank_two_transpose,
     `LinearArboricityBlowups.acyclic_of_cyclic_numbering,
     `LinearArboricityBlowups.Template.forestPartition,
-    `LinearArboricityBlowups.hasForests_blowup]
+    `LinearArboricityBlowups.hasForests_blowup,
+    `HalfFlowFactors.exists_cycle_flow,
+    `HalfFlowFactors.Factor.compatible_iff,
+    `HalfFlowFactors.Factor.compatible_iff_rule,
+    `HalfFlowFactors.Factor.compatible_of_smoothing]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
