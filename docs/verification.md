@@ -6313,6 +6313,10 @@ The Lean module [`SimmonsWeissHausdorff.lean`](../lean/Conjectures/SimmonsWeissH
 
 The Lean module [`SphericalCapDiscrepancy.lean`](../lean/Conjectures/SphericalCapDiscrepancy.lean) proves the sharp cap discrepancy estimate, its asymptotic form and the stated consequences. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-spherical-cap-discrepancy/FORMALIZATION.md).
 
+## Barnea, Ershov and Weigel on infinite sticky subgroups
+
+The Lean module [`StickySubgroups.lean`](../lean/Conjectures/StickySubgroups.lean) constructs an infinite sticky subgroup that is not open, and examples for two problems of Caprace and Monod. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/sticky-subgroups-not-open/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

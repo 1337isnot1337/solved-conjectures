@@ -13042,6 +13042,20 @@ modules=(
   Conjectures.CommonDecompositions.Stars
   Conjectures.CommonDecompositions.Steinitz
   Conjectures.CommonDecompositions
+  Conjectures.StickySubgroups.Affine
+  Conjectures.StickySubgroups.Generation
+  Conjectures.StickySubgroups.Inner
+  Conjectures.StickySubgroups.Laurent
+  Conjectures.StickySubgroups.LemmaSix
+  Conjectures.StickySubgroups.Local
+  Conjectures.StickySubgroups.Shift
+  Conjectures.StickySubgroups.Simplicity
+  Conjectures.StickySubgroups.Sticky
+  Conjectures.StickySubgroups.Structure
+  Conjectures.StickySubgroups.Thompson
+  Conjectures.StickySubgroups.Topology
+  Conjectures.StickySubgroups.Tree
+  Conjectures.StickySubgroups
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

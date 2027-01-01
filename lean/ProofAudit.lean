@@ -21589,7 +21589,20 @@ run_cmd do
     `CommonDecompositions.can_large,
     `CommonDecompositions.can_all,
     `CommonDecompositions.isCommonDecomposition_U,
-    `CommonDecompositions.U_of_three_le_nonisomorphic]
+    `CommonDecompositions.U_of_three_le_nonisomorphic,
+    `StickySubgroups.theorem1,
+    `StickySubgroups.theorem1_explicit,
+    `StickySubgroups.not_question3,
+    `StickySubgroups.theorem2_1,
+    `StickySubgroups.theorem2_2,
+    `StickySubgroups.theorem2_2_sequence,
+    `StickySubgroups.problem5_3,
+    `StickySubgroups.problem5_4,
+    `StickySubgroups.sticky_Tor,
+    `StickySubgroups.sticky_of_isOpen,
+    `StickySubgroups.sticky_of_finite,
+    `StickySubgroups.emb_injective_WW,
+    `StickySubgroups.AA_tdlc]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
