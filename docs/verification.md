@@ -6320,6 +6320,8 @@ Direct audit: two-sided floor surplus and small-cut estimates; concentrated defi
 
 [Written proof and direct scope audit](../results/behzad-vizing-total-coloring/AUDIT.md). Direct written self-audit only; no independent mathematical review, Lean verification, or priority claim.
 
+The Lean module [`TotalColouringMatching.lean`](../lean/Conjectures/TotalColouringMatching.lean) proves the matching certificate theorem, and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/behzad-vizing-total-coloring/FORMALIZATION.md).
+
 ### Behzad–Vizing reserved edge palettes
 
 [Direct audit](../results/behzad-vizing-total-coloring/AUDIT.md#reserved-edge-palettes). An independent side and a bipartite induced remainder admit ordinary total colouring with Delta+2 colours under the stated reserved-edge flow and matching conditions. Includes the automatic regular-remainder family of arbitrary internal degree. Unrestricted TCC remains open.

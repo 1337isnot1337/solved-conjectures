@@ -21455,7 +21455,12 @@ run_cmd do
     `ThreeFlowRoutings.common_pairing,
     `ThreeFlowRoutings.aligned_iff,
     `ThreeFlowRoutings.girth_bound,
-    `ThreeFlowRoutings.forest_load_two]
+    `ThreeFlowRoutings.forest_load_two,
+    `TotalColouringMatching.total_colouring,
+    `TotalColouringMatching.of_bipartite,
+    `TotalColouringMatching.konig,
+    `TotalColouringMatching.combine,
+    `TotalColouringMatching.two_regular]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
