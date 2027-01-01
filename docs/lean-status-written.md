@@ -173,7 +173,6 @@ These results have no checked Lean proof of the stated claim or of a step in its
 | Gyárfás–Lehel tree packing conjecture: nested labels | Not formalized | [Packing criteria with nested labels](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gyarfas-lehel-nested-label-packing/README.md). |
 | Tree chromatic Ramsey numbers | Not formalized | [A linear estimate for a restricted family of rooted trees](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gyarfas-tree-ramsey/README.md). |
 | Hadamard conjecture: sparse cut certificates | Not formalized | [Completion from a certificate for the residual cut distances](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hadamard-sparse-cut-certificates/README.md). |
-| Hajós’ cycle decomposition conjecture | Not formalized | [Reductions across even cuts with few repeated endpoints](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hajos-cycle-decomposition/README.md). |
 | Illumination of products and bodies with nearly cubical projections | Not formalized | [Product bodies and the criterion using a nearly cubical projection](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/illumination-smooth-planar-products/README.md). |
 | Kelly–Ulam reconstruction conjecture: non-main spectral width | Not formalized | [Reconstruction under a restriction on the non-main spectrum](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kelly-ulam-nonmain-spectral-width/README.md). |
 | Linear arboricity conjecture: anchored independent blow-ups | Not formalized | [Independent blow-ups with specified cycle anchors](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/linear-arboricity-anchored-blowups/README.md). |
@@ -374,7 +373,7 @@ The [finite box bounds](../results/square-lattice-saw/) and [locality comparison
 
 ### Hajós cycle decomposition (partial theorem)
 
-[Written proof and audit](../results/hajos-cycle-decomposition/PROOF.md); no Lean formalization. The full conjecture remains open.
+[Written proof and audit](../results/hajos-cycle-decomposition/PROOF.md). The [splice criterion has a Lean proof](../results/hajos-cycle-decomposition/FORMALIZATION.md). The full conjecture remains open.
 
 ### Tuza's shared-edge interface criterion (partial theorem)
 

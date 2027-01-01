@@ -196,3 +196,4 @@ These results have a Lean proof of part of the stated claim, or a proof that ass
 | Erdős–Purdy–Straus triangle area ratio | Partial | [Scope](../results/erdos-purdy-straus-areas/FORMALIZATION.md) |
 | Johansen–Helleseth–Kholosha exponential-sum conjectures | Partial | [Scope](../results/johansen-helleseth-kholosha/FORMALIZATION.md) |
 | Minimal bases of orders four and five | Partial | [Scope](../results/erdos-nathanson-simultaneous-orders/FORMALIZATION.md) |
+| Hajós’ cycle decomposition conjecture | Partial | Lean proves the splice criterion across an even cut, given the two smaller decompositions and the routes. The induction, the flow certificates, the two-block analysis and the full conjecture remain outside it. [Lean proof](../results/hajos-cycle-decomposition/FORMALIZATION.md). |
