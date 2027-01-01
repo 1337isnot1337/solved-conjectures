@@ -1,5 +1,9 @@
 # History
 
+## 1 January 2027 — Radical test for quadratic 3-to-1 functions completed in Lean
+
+New Lean modules prove [the remaining implication of the radical test](results/quadratic-triplicate-functions/FORMALIZATION.md), from one good input to an order-three symmetry. They also prove the witness count and the density bound, which completes the partial formalization of 24 December. Both conjectures of Budaghyan, Ivkovic and Kaleyski remain open.
+
 ## 1 January 2027 — Lean proof on squares of totally real quintics
 
 New Lean modules prove [the even-discriminant case of Elgamal’s Conjecture 21](results/quintic-squares/FORMALIZATION.md), including Elkies’ theorem on unimodular lattices in even rank. The odd-discriminant case remains open.

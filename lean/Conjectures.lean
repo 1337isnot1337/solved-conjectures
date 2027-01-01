@@ -3006,3 +3006,4 @@ import Conjectures.ChaudharyKhmiriMazhouda
 import Conjectures.BerndtssonZeros
 import Conjectures.MinimalSpanningForests
 import Conjectures.QuinticSquares
+import Conjectures.QuadraticTriplicateRadicalTest

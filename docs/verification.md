@@ -2948,7 +2948,7 @@ python3 -I -B results/quadratic-triplicate-functions/check.py
 python3 -I -B results/quadratic-triplicate-functions/check_radicals.py
 ```
 
-The first script checks the local factorizations in the [projection proof](../results/quadratic-triplicate-functions/PROOF.md) and enumerates all candidate actions on two cube examples. The second solves the dimension-five constraints in the [stability lemma](../results/quadratic-triplicate-functions/RADICALS.md) and compares radical counts with the pair test. Both are cross-checks of written partial results. The universal conjectures stay open.
+The Lean module [`QuadraticTriplicateRadicalTest.lean`](../lean/Conjectures/QuadraticTriplicateRadicalTest.lean) completes the radical test and proves the density bound. It is part of the `scripts/verify_lean.sh` package gate. The first script checks the local factorizations in the [projection proof](../results/quadratic-triplicate-functions/PROOF.md) and enumerates all candidate actions on two cube examples. The second solves the dimension-five constraints in the [stability lemma](../results/quadratic-triplicate-functions/RADICALS.md) and compares radical counts with the pair test. Both are cross-checks of written partial results. The universal conjectures stay open.
 
 ## Erdős’s Sidon subset problem
 
