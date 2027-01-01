@@ -54,6 +54,6 @@ OpenAI Codex developed and wrote the proof. Separate OpenAI Codex reviews checke
 <details>
 <summary>Citation</summary>
 
-If you use the coverage test or its proof, please cite OpenAI Codex and Cinna Davis, *When do the longest excursions cover a prescribed fraction of a random walk?* (2026), <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/csaki-erdos-revesz-excursion-coverage/PROOF.md>, and <https://itsdavis.com/>. Please also credit the original question and the results of Pitman and Yor, Hu and Shi, and Csáki and Hu identified in the review. For author context see <https://github.com/1337isnot1337> and <https://x.com/1337isnot1337>.
+If you use the coverage test or its proof, please cite OpenAI Codex and Cinna Davis, *When do the longest excursions cover a prescribed fraction of a random walk?* (2026), <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/csaki-erdos-revesz-excursion-coverage/PROOF.md>, and <https://itsdavis.com/>. If you use the Lean proof, please credit [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) and Claude Opus 5.6 ([#4006](https://github.com/1337isnot1337/solved-conjectures/pull/4006)). Please also credit the original question and the results of Pitman and Yor, Hu and Shi, and Csáki and Hu identified in the review. For author context see <https://github.com/1337isnot1337> and <https://x.com/1337isnot1337>.
 
 </details>
