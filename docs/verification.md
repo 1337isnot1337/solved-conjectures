@@ -1417,7 +1417,7 @@ The finite examples support the written proof. They give no asymptotic cutoff.
 
 ## Illumination conjecture: mixed smooth products
 
-[Proof and audit](../results/illumination-smooth-planar-products/PROOF.md). Check the support slices, cyclic determinant parity, cyclic-window spacing, and strict-margin extension. [Lean covers the lower bounds and the smooth case for one planar factor](../results/illumination-smooth-planar-products/FORMALIZATION.md). The extension to several planar factors remains a written proof.
+[Proof and audit](../results/illumination-smooth-planar-products/PROOF.md). Check the support slices, cyclic determinant parity, cyclic-window spacing, and strict-margin extension. [Lean checks the product bounds](../results/illumination-smooth-planar-products/FORMALIZATION.md) for any number of planar factors. The smooth case has an exact formula in even base dimension or with one planar factor.
 
 [Fractional product rates and angle-scheme limits](../results/illumination-smooth-planar-products/FRACTIONAL-PRODUCT-RATES.md). Check fractional slicing and rounding, Hausdorff stability, and the odd-dimensional fixed-angle obstruction. Direct written self-audit only.
 

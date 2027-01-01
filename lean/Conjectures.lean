@@ -2989,3 +2989,4 @@ import Conjectures.HalfFlowFactors
 import Conjectures.FranklStrips
 import Conjectures.NestedHiddenPolicy
 import Conjectures.IlluminationPlanar
+import Conjectures.IlluminationSeveral

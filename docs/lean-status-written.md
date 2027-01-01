@@ -291,7 +291,7 @@ The [upper bound](../results/random-order-online-matching/) and [perfect-matchin
 
 ### Illumination conjecture: mixed smooth products
 
-[Proof and audit](../results/illumination-smooth-planar-products/PROOF.md). [Lean covers the lower bounds and the smooth case for one planar factor](../results/illumination-smooth-planar-products/FORMALIZATION.md). The extension to several planar factors remains a written proof. No independent review. Restricted product result only.
+[Proof and audit](../results/illumination-smooth-planar-products/PROOF.md). [Lean checks the product bounds](../results/illumination-smooth-planar-products/FORMALIZATION.md) for any number of planar factors. The smooth case has an exact formula in even base dimension or with one planar factor. No independent review. Restricted product result only.
 
 [Fractional product rates and angle-scheme limits](../results/illumination-smooth-planar-products/FRACTIONAL-PRODUCT-RATES.md). No Lean formalization or independent review.
 

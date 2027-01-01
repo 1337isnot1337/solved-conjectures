@@ -1,5 +1,9 @@
 # History
 
+## 1 January 2027 — Several planar factors (partial)
+
+[Lean checks the illumination bounds](results/illumination-smooth-planar-products/FORMALIZATION.md) for products with any number of planar factors. For a positive even-dimensional smooth body times smooth planar bodies, the bounds agree.
+
 ## 1 January 2027 — Illumination with a planar factor (partial)
 
 [Lean proves the lower bounds](results/illumination-smooth-planar-products/FORMALIZATION.md) for a product of a positive-dimensional convex body and a planar body. If both bodies are smooth, the proof also gives an illuminating set of the minimum size.
