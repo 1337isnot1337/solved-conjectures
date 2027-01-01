@@ -17,6 +17,7 @@ The written proof bounds the Fourier rank of the selector $`v`$ by the dimension
 ## Not covered
 
 - The several shared private gates under one selector.
+- Closure started from a nonconstant function with a known entropy–influence bound. The theorems here start from a constant sign.
 - The result for linear monomial hypergraphs, which uses independence at a shared variable.
 - The [incidence theorem](incidence/BICLIQUES.md) and the pair case.
 
