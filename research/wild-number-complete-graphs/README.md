@@ -131,6 +131,12 @@ The [three-colour count](three-colours.md) removes the previous limit of 366 dis
 
 These are written partial results with finite checks for the [crossing bound](repair.md#replaying-the-checks) and the [cost-one refinement](cost-one.md#replay). The unrestricted cases at orders 33 and 34 remain open.
 
+### Few distinct forbidden triples
+
+The [order-33 calculation](order-33/README.md) gives the sharp wild number **22** on both graphs whenever the 528 rooted labels give **at most 309 distinct triples**. It guarantees at least **3,752,753,589,226,061 wins** and **8,528,985,430,060 distinct starts** requiring two exchanges. This applies at a prescribed root and includes every Steiner triple-system colouring and all redraws of up to eight colours. Under the stated incidence conditions, [counting alternating squares](order-33/steiner-redraws.md) gives the same wild number with smaller guaranteed counts for redraws of nine or ten colours, including any ten of an anti-Pasch system.
+
+If the root is free at order 34, at least **2,610 alternating squares** suffice. At the chosen root at least **2,193,791,643,440 distinct starts** require two exchanges. [Lean proves the square bounds](WildTightFinish.lean) and [transfers the estimates](WildSupportApply.lean) to the graph results. The probability estimates have a [computer-assisted proof outside Lean](order-33/audit.md).
+
 ### When two exchanges win
 
 Here are sufficient conditions for the sharp wild number **22**, on both graphs at a prescribed root. For the first two, a new perfect matching may take any edges from the union of two old ones. Different new colours can use different pairs.
