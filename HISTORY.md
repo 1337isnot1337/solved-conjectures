@@ -1,5 +1,9 @@
 # History
 
+## 1 January 2027 — Lean proof on Fuglede’s conjecture in cyclic groups
+
+New Lean modules prove [the common tiling complement theorem above density one thirtieth](results/fuglede-cyclic-density/FORMALIZATION.md), including Uyar’s reduction at odd primes. The conjecture on the real line remains open.
+
 ## 1 January 2027 — Lean proof on rational approximation at a finite limit
 
 New Lean modules give [a negative answer to Problem 9 of Erdős and Reddy and the matching approximation rates](results/erdos-reddy-monotone-rational-approximation/FORMALIZATION.md).

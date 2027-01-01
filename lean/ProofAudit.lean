@@ -21677,7 +21677,16 @@ run_cmd do
     `SidonTransfer.discrepancy,
     `SidonTransfer.le_meanSq,
     `SidonTransfer.sidon_char_bound,
-    `SidonTransfer.sidon_image]
+    `SidonTransfer.sidon_image,
+    `FugledeCyclicDensity.common_complement_of_density,
+    `FugledeCyclicDensity.common_complement_of_index,
+    `FugledeCyclicDensity.card_dvd_of_density,
+    `FugledeCyclicDensity.index_ne_360_div_13,
+    `FugledeCyclicDensity.small_prime_two,
+    `FugledeCyclicDensity.small_prime_three,
+    `FugledeCyclicDensity.odd_prime_reduction,
+    `FugledeCyclicDensity.tiles_of_density,
+    `FugledeCyclicDensity.tiles_of_index]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
