@@ -1,6 +1,8 @@
 # Lean formalization of the irrational-translate theorem
 
-This formalizes the [written proof](PROOF.md) with **one published theorem assumed as a hypothesis**: Benoist–Quint, Annals of Mathematics 174 (2011), [Corollary 1.2(b)](https://annals.math.princeton.edu/2011/174-2/p08). It is therefore a partial formalization: the main conclusions are conditional on that theorem. There is no added axiom.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed this Lean formalization with Claude Opus 5.6 in [#3995](https://github.com/1337isnot1337/solved-conjectures/pull/3995).
+
+This formalizes the [written proof](PROOF.md) with **one published theorem assumed as a hypothesis**: Benoist–Quint, Annals of Mathematics 174 (2011), [Corollary 1.2(b)](https://annals.math.princeton.edu/wp-content/uploads/annals-v174-n2-p08-p.pdf#page=2). It is therefore a partial formalization: the main conclusions are conditional on that theorem. There is no added axiom.
 
 ## The assumed theorem
 

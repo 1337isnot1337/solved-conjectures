@@ -4,4 +4,6 @@ The precise open scope is the natural Hausdorff measure left out in [Simmons–W
 
 The audit verified the inverse-block semigroup, adapted trial probability bound, compact orbit accumulation and the nilpotent stable direction, explicit Möbius transfer, and the Hausdorff conditional-mass comparison. It found no earlier result for the stated natural measure and every irrational translate.
 
-No Lean verification, external review or absolute priority claim is made.
+This audit concerned the written proof. It makes no claim of external review or absolute priority.
+
+The later [Lean formalization](FORMALIZATION.md) in [#3995](https://github.com/1337isnot1337/solved-conjectures/pull/3995) assumes the orbit theorem of Benoist and Quint.
