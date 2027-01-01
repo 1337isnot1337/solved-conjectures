@@ -13527,6 +13527,24 @@ modules=(
   Conjectures.PartialCubeProfiles.Win
   Conjectures.PartialCubeProfiles.Wit
   Conjectures.PartialCubeProfiles
+  Conjectures.ErdosPurdySphericalTriangles.Completion
+  Conjectures.ErdosPurdySphericalTriangles.Count
+  Conjectures.ErdosPurdySphericalTriangles.Curves
+  Conjectures.ErdosPurdySphericalTriangles.Defs
+  Conjectures.ErdosPurdySphericalTriangles.DetConst
+  Conjectures.ErdosPurdySphericalTriangles.Differential
+  Conjectures.ErdosPurdySphericalTriangles.FixedDot
+  Conjectures.ErdosPurdySphericalTriangles.Good
+  Conjectures.ErdosPurdySphericalTriangles.Inputs
+  Conjectures.ErdosPurdySphericalTriangles.Labels
+  Conjectures.ErdosPurdySphericalTriangles.Latitudes
+  Conjectures.ErdosPurdySphericalTriangles.ListBound
+  Conjectures.ErdosPurdySphericalTriangles.Lower
+  Conjectures.ErdosPurdySphericalTriangles.Pairs
+  Conjectures.ErdosPurdySphericalTriangles.Recursion
+  Conjectures.ErdosPurdySphericalTriangles.Removal
+  Conjectures.ErdosPurdySphericalTriangles.ScalarTest
+  Conjectures.ErdosPurdySphericalTriangles
   Conjectures.GyarfasNearlyBipartite.Balance
   Conjectures.GyarfasNearlyBipartite.Basic
   Conjectures.GyarfasNearlyBipartite.Convention

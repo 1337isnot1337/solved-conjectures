@@ -1,5 +1,9 @@
 # History
 
+## 1 January 2027 — Partial Lean proof on similar triangles on a sphere
+
+New Lean modules prove [a quadratic upper bound and the lower bound for similar triangles on a sphere](results/erdos-purdy-spherical-triangles/FORMALIZATION.md). The stronger upper bound of the written proof is derived from six explicit hypotheses and is not fully proved in Lean.
+
 ## 1 January 2027 — Partial Lean proof on nearly bipartite graphs
 
 New Lean modules prove [parts of Gyárfás’s nearly bipartite graph conjecture](results/gyarfas-nearly-bipartite/FORMALIZATION.md): the sharpness of five deletions, the bound for subdivided Möbius grids and the finite calculations of the written proof. The bound for all graphs is not proved in Lean.
