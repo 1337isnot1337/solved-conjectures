@@ -2,25 +2,27 @@
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed [this formalization](https://github.com/1337isnot1337/solved-conjectures/pull/4008) with Claude.
 
-**Status: partial.** [`SidonTransfer.lean`](../../lean/Conjectures/SidonTransfer.lean) checks the [triple-relation transfer theorem](TRANSFER.md), including the discrepancy bound, the passage to mean square gaps, and the corollary for images of large Sidon sets. The [gap distribution construction](GAP-TAIL.md) and the [structured subsets](EXPONENTIAL-PATTERNS.md) are not formalized, and the unrestricted question stays open.
+**Status: partial.** [`SidonTransfer.lean`](../../lean/Conjectures/SidonTransfer.lean) checks the finite [triple-relation transfer bounds](TRANSFER.md) for integer labels, including the case of approximate preservation with exceptions. For exact preservation on a subset of a Sidon set, it gives an explicit lower bound. The [gap distribution construction](GAP-TAIL.md) and the [structured subsets](EXPONENTIAL-PATTERNS.md) are not formalized, and the unrestricted question stays open.
 
 ## Model
 
-`IsSidon` is the usual uniqueness of sums, up to order. `sumset A` holds all unordered sums including doubles, and `meanSq A` is the sum of squared consecutive gaps divided by the number of sums. `Host` collects the hypotheses on the labels `a`, the majorant `ν` and its Fourier decay.
+`IsSidon` is the usual uniqueness of sums, up to order. `sumset A` holds all unordered sums including doubles, and `meanSq A` is the sum of squared consecutive gaps divided by the number of sums. For a nonempty set `X` of `n` points in a finite abelian group of order `M`, `Host` requires injective integer labels with additive energy at most `Jn²`. A nonnegative majorant `ν` has mass at most `Kn`, falls below one on at most `ρn` points of `X` and has nontrivial character sums of magnitude at most `ηn`, with `η ≥ 0`.
+
+For any integer tolerance `Δ ≥ 0`, `B` counts ordered sextuples with equal triple sums in the group whose integer totals differ by more than `Δ`. Repetitions count. Write `β = MB/n⁶` and `Λ = ME/n⁴`, where `E` counts ordered additive quadruples in `X`. The lower bound uses `U = 1/n + ρ + 4KJΔ/n² + 2ηΛ + √β`.
 
 ## Checked statements
 
 | Theorem | Statement |
 | --- | --- |
-| `SidonTransfer.discrepancy` | Inequality (1): the proportion of labels in an interval of length `h` is at most `ρ + 4KJ(h+Δ)/n² + 2ηΛ + √β`. |
-| `SidonTransfer.le_meanSq` | Inequality (2): the mean square gap is at least `log₂(1/(32U)) / (82 (KJ)²)`. |
-| `SidonTransfer.sidon_char_bound` | A Sidon set of nearly maximal size in a finite abelian group has small nontrivial character sums. |
-| `SidonTransfer.sidon_image` | The corollary for a subset of a Sidon set mapped to an integer Sidon set with exact preservation of three-term relations. |
+| `SidonTransfer.discrepancy` | In (1), the proportion of labels in the closed integer interval `[c,c+h]` of diameter `h ≥ 1` is at most `ρ + 4KJ(h+Δ)/n² + 2ηΛ + √β`. |
+| `SidonTransfer.le_meanSq` | For `n ≥ 2`, `K ≥ 1` and a Sidon image, (2) gives a mean square gap of at least `max(0, log₂(1/(32U))) / (82 (KJ)²)`. |
+| `SidonTransfer.sidon_char_bound` | For a nonempty Sidon set `C` of size `k`, the squared magnitude of each nontrivial character sum on `C` is at most `M − 1 − k(k − 1) + (k − 1)`. |
+| `SidonTransfer.sidon_image` | A finite lower bound for `n ≥ 2` when `X ⊆ C`, `C` is Sidon and an injection onto an integer Sidon set preserves equal triple sums exactly. |
 
 ## Not formalized
 
-- The asymptotic corollary statements (`n → ∞`, `o(k²)` errors, `Q(A) ≫ log n`). Lean gives the explicit finite inequality from which they follow.
-- The approximate and modular-target variants.
+- The asymptotic deductions for exact or approximate preservation, including divergence and the logarithmic rate under the stronger hypothesis on missing differences.
+- The variant that tests the label relations modulo a period.
 - The gap-tail construction and the exponential patterns.
 
 ## Existing Lean search

@@ -21676,6 +21676,7 @@ run_cmd do
     `ExcursionCoverage.isFairWalk_W,
     `SidonTransfer.discrepancy,
     `SidonTransfer.le_meanSq,
+    `SidonTransfer.sidon_char_bound,
     `SidonTransfer.sidon_image]
   for name in required do
     let _ ← getConstInfo name
