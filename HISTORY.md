@@ -1,5 +1,9 @@
 # History
 
+## 31 December 2026 — Lean proof of the prime-multiple corollary
+
+A new Lean module proves the [reciprocal-mass asymptotic related to Erdős problem 538](results/turan-growing-facets/FORMALIZATION.md#the-corollary-on-prime-multiples). The Turán density result on one more vertex than the uniformity is now fully verified in Lean.
+
 ## 31 December 2026 — Lean proof of a joint cut profile theorem for Stanley’s tree conjecture (partial)
 
 A new Lean module proves [that the joint weight and order profile of a tree’s core is determined under arithmetic separation](results/stanley-joint-core-reconstruction/FORMALIZATION.md).

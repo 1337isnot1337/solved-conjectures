@@ -21468,7 +21468,9 @@ run_cmd do
     `PartialOvoidStrictness.nucleus,
     `StanleyCoreProfile.joint_profile,
     `StanleyCoreProfile.weights_eq,
-    `StanleyCoreProfile.subsetTypes_corona]
+    `StanleyCoreProfile.subsetTypes_corona,
+    `TuranPrimeMultiples.mass_asymptotic,
+    `TuranPrimeMultiples.mass_asymptotic_primes]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

@@ -2966,3 +2966,4 @@ import Conjectures.ThreeFlowRoutings
 import Conjectures.TotalColouringMatching
 import Conjectures.PartialOvoidStrictness
 import Conjectures.StanleyCoreProfile
+import Conjectures.TuranPrimeMultiples
