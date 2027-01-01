@@ -1399,7 +1399,9 @@ The finite examples support the written proof. They give no asymptotic cutoff.
 
 ## Gyárfás–Lehel tree packing conjecture: nested-label recognition
 
-[Proof and audit](../results/gyarfas-lehel-nested-label-packing/PROOF.md). Check rank insertion across edge differences, the parity condition on triples, and both spine directions in the obstruction. Direct written self-audit only.
+[Proof and audit](../results/gyarfas-lehel-nested-label-packing/PROOF.md). Check rank insertion across edge differences, the parity condition on triples, and both spine directions in the obstruction. The original written proof has a self-audit. No independent review.
+
+The Lean module [`NestedLabelPacking.lean`](../lean/Conjectures/NestedLabelPacking.lean) checks the packing criterion for supplied profiles. It also checks the obstruction on rows 4 and 5. The correspondence with caterpillars and the example using both spine directions remain outside Lean. See the [formalization scope](../results/gyarfas-lehel-nested-label-packing/FORMALIZATION.md).
 
 [Double brooms, spiders, and rooted switches](../results/gyarfas-lehel-nested-label-packing/LARGEST-DOUBLE-BROOMS-AND-SPIDERS.md). Check donor-interval endpoints, simultaneous two-edge swaps, root-label parity, and distinct pivots. Direct written self-audit only.
 

@@ -165,7 +165,6 @@ These results have no checked Lean proof of the stated claim or of a step in its
 | Frankl’s conjecture: conditional occupancy along induced paths | Not formalized | [Occupancy of adjacent vertices on induced paths under conditioning](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/frankl-conditional-path-occupancy/README.md). |
 | Turán numbers of generalized stars | Not formalized | [Constant-factor estimates for degree lists and stabilization under padding](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/generalized-stars/README.md). |
 | Gilbreath’s conjecture: interior prime windows | Not formalized | [Sieve estimates for windows of consecutive primes](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gilbreath-prime-window-sieve/README.md). |
-| Gyárfás–Lehel tree packing conjecture: nested labels | Not formalized | [Packing criteria with nested labels](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gyarfas-lehel-nested-label-packing/README.md). |
 | Tree chromatic Ramsey numbers | Not formalized | [A linear estimate for a restricted family of rooted trees](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gyarfas-tree-ramsey/README.md). |
 | Hadamard conjecture: sparse cut certificates | Not formalized | [Completion from a certificate for the residual cut distances](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hadamard-sparse-cut-certificates/README.md). |
 | Hajós’ cycle decomposition conjecture | Not formalized | [Reductions across even cuts with few repeated endpoints](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hajos-cycle-decomposition/README.md). |
@@ -334,9 +333,7 @@ The [upper bound](../results/random-order-online-matching/) and [perfect-matchin
 
 [Fractional product rates and angle-scheme limits](../results/illumination-smooth-planar-products/FRACTIONAL-PRODUCT-RATES.md). No Lean formalization or independent review.
 
-### Gyárfás–Lehel tree packing conjecture: nested-label recognition
-
-[Proof and audit](../results/gyarfas-lehel-nested-label-packing/PROOF.md). No Lean formalization or independent review. Structural result only.
+### Gyárfás–Lehel tree packing conjecture: double brooms, spiders and rooted switches
 
 [Double brooms, spiders, and rooted switches](../results/gyarfas-lehel-nested-label-packing/LARGEST-DOUBLE-BROOMS-AND-SPIDERS.md). No Lean formalization or independent review.
 

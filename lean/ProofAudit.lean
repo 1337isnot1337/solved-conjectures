@@ -21355,7 +21355,13 @@ run_cmd do
     `RecoloringFibers.Merges.normalize,
     `RecoloringFibers.Merges.bound,
     `RecoloringFibers.Merges.unit_cost,
-    `RecoloringFibers.Merges.bound_le]
+    `RecoloringFibers.Merges.bound_le,
+    `NestedLabelPacking.Profile.isTree,
+    `NestedLabelPacking.Profile.packs_iff,
+    `NestedLabelPacking.Profile.packs_reflect_iff,
+    `NestedLabelPacking.Profile.paths_iff,
+    `NestedLabelPacking.Profile.obstruction,
+    `NestedLabelPacking.Packs.covers]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

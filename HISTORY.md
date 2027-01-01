@@ -1,5 +1,9 @@
 # History
 
+## 31 December 2026 — Lean proof on tree packing with nested labels (partial)
+
+[Lean checks when supplied nested labellings pack by reflections and translations](results/gyarfas-lehel-nested-label-packing/FORMALIZATION.md).
+
 ## 31 December 2026 — Lean proof on recolouring through fibres (partial)
 
 [Lean checks exact distances under balance and the bounds for domination and merging](results/cereceda-weighted-recoloring-fibers/FORMALIZATION.md). The merging result allows different quotient path costs up to a common bound.
