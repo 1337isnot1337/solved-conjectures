@@ -1,6 +1,6 @@
 # Reed’s conjecture: substitution via module surplus
 
-14 December 2026. Reed's ω, Δ, χ conjecture is the exact rounded chromatic bound for finite simple graphs, not Reed’s disproved domination conjecture. This is a structural theorem, not a resolution. Direct written self-audit; no independent review, formal certification, or priority claim.
+14 December 2026. Reed's ω, Δ, χ conjecture is the exact rounded chromatic bound for finite simple graphs, not Reed’s disproved domination conjecture. This is a structural theorem, not a resolution. The original written self-audit predates the [partial Lean formalization](FORMALIZATION.md) of colour reduction and uniform replacement. No independent review of the formalization or priority claim.
 
 Let Q be a finite simple quotient graph and replace each vertex i by a nonempty graph H_i. Across a quotient edge put all edges between its two modules; off quotient edges put none. Call the resulting graph G. Write n_i, k_i, w_i for order, chromatic number and clique number of H_i, and d_i for its maximum degree. Let J be the clique replacement of Q with clique sizes k_i.
 
