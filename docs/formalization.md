@@ -6,6 +6,8 @@ On 29 December we compared the archived proofs with six unranked claims. They co
 
 Farzan Ahmed Hossain used Claude Sonnet 5.6 for [36 Lean formalizations](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/lean-formalizations-3934-3982.md) in set theory, combinatorics, geometry, number theory, linear algebra and Fourier analysis. The prime-multiple corollary completes the growing-facets entry. The other 35 results cover part of each entry. These include the bounds for cellular coarse structures and maximal triangle-free colourings, and three results on triangle packings and covers.
 
+Hossain added [six partial Lean proofs](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/lean-formalizations-3984-3990.md) with Claude Sonnet 5.6 on flows, repeated layers, online matching, illumination and permanents.
+
 Hossain used Claude Opus 5.6 to formalize the [Gerbner–Tompkins–Zhou conjecture](https://github.com/1337isnot1337/solved-conjectures/pull/3927) on graph expansions with bounded matching number. Lean proves the asymptotic formula in Conjecture 4.4 and the more general upper and lower bounds.
 
 With Claude Sonnet 5.6, Hossain formalized the construction of [minimal bases at consecutive orders](https://github.com/1337isnot1337/solved-conjectures/pull/3928). For every $`h\ge5`$, Lean proves that a single set can be minimal at both orders $`h`$ and $`h+1`$ and have least order $`h+2`$ after any nonempty finite deletion. The case $`h=4`$ still assumes Pilatte’s Lemma 5.2.
