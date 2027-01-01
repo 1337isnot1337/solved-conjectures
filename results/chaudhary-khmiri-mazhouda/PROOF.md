@@ -341,4 +341,4 @@ The complete argument passed two independent internal reviews:
 
 Both reviews passed the displayed strict decrease. The current prior-art search found no earlier refutation of the exact universal statement; exclusive priority remains unclaimed.
 
-Internal review is not external peer review or Lean verification.
+Internal review is not external peer review. The [Lean formalization](FORMALIZATION.md) came later.

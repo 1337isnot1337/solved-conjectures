@@ -2,7 +2,9 @@
 
 Computer-assisted disproof of the universal automorphic Li-coefficient monotonicity claim. The admissible GL1 imaginary norm twist L(s+8i,χ₋₃) has Re(λ(2)−λ(1))<−3/2, certified by rational interval bounds. No GRH assumption.
 
-**Review.** The proof passed internal review. There is no Lean formalization or claim of exclusive priority.
+**Review.** The proof passed internal review. There is no claim of exclusive priority.
+
+**Lean status:** full. The [Lean formalization](FORMALIZATION.md) proves the counterexample for unitary Hecke characters of the rationals, including the interval bounds. No published theorem is assumed.
 
 - [Full proof and original independent reviews](PROOF.md)
 - [Publication audit and provenance](AUDIT.md)

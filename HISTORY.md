@@ -1,5 +1,9 @@
 # History
 
+## 1 January 2027 — Lean disproof of the monotonicity of automorphic Li coefficients
+
+New Lean modules prove [the counterexample to the Chaudhary–Khmiri–Mazhouda conjecture](results/chaudhary-khmiri-mazhouda/FORMALIZATION.md), with the interval computation checked by the kernel.
+
 ## 1 January 2027 — Partial Lean proof on discoveries of a planar random walk
 
 New Lean modules prove [the laws for new sites in short planar windows](results/erdos-revesz-planar-short-windows/FORMALIZATION.md). The cover-time theorem of Dembo, Peres, Rosen and Zeitouni is a hypothesis of two of the three main theorems. The fluctuation theorem is unconditional.

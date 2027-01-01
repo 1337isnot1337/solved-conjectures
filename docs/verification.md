@@ -6349,6 +6349,10 @@ The Lean module [`InnerAutomorphismsNotClosed.lean`](../lean/Conjectures/InnerAu
 
 The Lean module [`ExcursionCoverage.lean`](../lean/Conjectures/ExcursionCoverage.lean) proves the sharp coverage test for arbitrary deterministic counts, the threshold at 3/2 and the answer to Question 2. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/csaki-erdos-revesz-excursion-coverage/FORMALIZATION.md).
 
+## Chaudhary–Khmiri–Mazhouda conjecture
+
+The Lean module [`ChaudharyKhmiriMazhouda.lean`](../lean/Conjectures/ChaudharyKhmiriMazhouda.lean) proves that the real parts of the Li coefficients of an explicit Hecke character decrease from the first to the second. The kernel checks the interval computation, and no published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/chaudhary-khmiri-mazhouda/FORMALIZATION.md).
+
 ## Erdős–Révész on discoveries in short planar windows
 
 The Lean module [`PlanarShortWindows.lean`](../lean/Conjectures/PlanarShortWindows.lean) proves the count, tail, moment and fluctuation laws for new sites of a planar walk. The cover-time theorem of Dembo, Peres, Rosen and Zeitouni is an explicit hypothesis of the first two main theorems. The fluctuation theorem is unconditional. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-revesz-planar-short-windows/FORMALIZATION.md).
