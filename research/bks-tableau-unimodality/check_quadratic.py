@@ -34,7 +34,11 @@ def examples():
             loss = len(shape) == 2 and shape[0] - shape[1] + 1 in g
             assert sum(h[j] for j in g) >= 2 * len(g) - loss
         k = m * n // 1000
-        assert min(differences(h, k)) >= 0
+        # differences removes one numerator factor at every degree through k.
+        # The hook formula stops at n, so cancel any extra factors above n.
+        adjusted = h.copy()
+        adjusted.update(range(n + 1, k + 1))
+        assert min(differences(adjusted, k)) >= 0
         comparisons += k
     print("shape and gap set pairs", len(shapes) * len(gaps))
     print("tableau differences", comparisons)
