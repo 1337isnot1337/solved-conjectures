@@ -3009,3 +3009,4 @@ import Conjectures.QuinticSquares
 import Conjectures.FugledeCyclicDensity
 import Conjectures.PlanarShortWindows
 import Conjectures.QuadraticTriplicateRadicalTest
+import Conjectures.GeodesicIntersectionEntropy

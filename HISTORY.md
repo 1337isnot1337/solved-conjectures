@@ -1,5 +1,9 @@
 # History
 
+## 1 January 2027 — Partial Lean proof on curves with bounded self-intersection
+
+New Lean modules prove [parts of the entropy theorem for curves with few self-intersections](results/geodesic-intersection-entropy/FORMALIZATION.md). On closed surfaces they give the exact rate for large budgets, assuming the theorems of Huber and Lalley. The main theorem is not proved in Lean.
+
 ## 1 January 2027 — Radical test for quadratic 3-to-1 functions completed in Lean
 
 New Lean modules prove [the remaining implication of the radical test](results/quadratic-triplicate-functions/FORMALIZATION.md), from one good input to an order-three symmetry. They also prove the witness count and the density bound, which completes the partial formalization of 24 December. Both conjectures of Budaghyan, Ivkovic and Kaleyski remain open.
