@@ -133,7 +133,7 @@ These are written partial results with finite checks for the [crossing bound](re
 
 ### Few distinct forbidden triples
 
-The [order-33 calculation](order-33/README.md) gives the sharp wild number **22** on both graphs whenever the 528 rooted labels give **at most 309 distinct triples**. It guarantees at least **3,752,753,589,226,061 wins** and **8,528,985,430,060 distinct starts** requiring two exchanges. This applies at a prescribed root and includes every Steiner triple-system colouring and all redraws of up to eight colours. [Counting alternating squares](order-33/steiner-redraws.md) also covers nine or ten redraws under incidence conditions, including any ten of an anti-Pasch system.
+The [order-33 calculation](order-33/README.md) gives the sharp wild number **22** on both graphs whenever the 528 rooted labels give **at most 309 distinct triples**. It guarantees at least **3,752,753,589,226,061 wins** and **8,528,985,430,060 distinct starts** requiring two exchanges. This applies at a prescribed root and includes every Steiner triple-system colouring and all redraws of up to eight colours. Under the stated incidence conditions, [counting alternating squares](order-33/steiner-redraws.md) gives the same wild number with smaller guaranteed counts for redraws of nine or ten colours, including any ten of an anti-Pasch system.
 
 If the root is free at order 34, at least **2,610 alternating squares** suffice. At the chosen root at least **2,193,791,643,440 distinct starts** require two exchanges. [Lean proves the square bounds](WildTightFinish.lean) and [transfers the estimates](WildSupportApply.lean) to the graph results. The probability estimates have a [computer-assisted proof outside Lean](order-33/audit.md).
 

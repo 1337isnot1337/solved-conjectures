@@ -2,7 +2,9 @@
 
 **Theorem.** Fix a one-factorization of $`K_{34}`$ and a root $`z`$. For each colour, record its root mate together with the two ends of each of its 16 other edges. If there are at most **309 distinct triples** among these 528 records, the wild number is **22** both before and after deleting the root. At least **3,752,753,589,226,061** partitions of the ordinary points into eleven triples win. At least **8,528,985,430,060** partitions require exactly two exchanges to win.
 
-This holds for any prescribed root satisfying the hypothesis. It covers every Steiner triple-system colouring, all redraws of at most eight of its colour classes, and [further redraws on nine or ten classes](steiner-redraws.md). A different sufficient condition at order 34, with the root chosen after seeing the colouring, is at least **2,610 alternating squares**. Both unrestricted cases of [Dawkins, Nappo, Tong and Zimbizi, Conjecture 6.1](https://arxiv.org/html/2610.22142v1#S6) remain open.
+These counts hold for any prescribed root satisfying the 309-triple bound. Every Steiner triple-system colouring meets the bound, even after redrawing up to eight colour classes.
+
+A separate argument gives the same wild number for [certain redraws on nine or ten classes](steiner-redraws.md), with smaller guaranteed counts of wins and starts as shown in the table below. The ten-colour example has 336 distinct triples. A different sufficient condition at order 34, with the root chosen after seeing the colouring, is at least **2,610 alternating squares**. Both unrestricted cases of [Dawkins, Nappo, Tong and Zimbizi, Conjecture 6.1](https://arxiv.org/html/2610.22142v1#S6) remain open.
 
 This is a computer-assisted proof. The [audit](audit.md) separates the written arguments, the exact numerical certificate and the Lean theorems. In particular, [the transfer in Lean](../WildSupportApply.lean) takes the two numerical estimates below as explicit hypotheses.
 
