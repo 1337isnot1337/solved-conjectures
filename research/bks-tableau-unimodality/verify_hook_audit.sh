@@ -11,7 +11,10 @@ modules=(HookAudit HookWords HookFamilies HookSporadic
          HookDeterminant HookRecurrence HookProduct HookSign
          HookSeries HookRays HookTails HookThin
          HookCubic HookEstimate HookFiveSign HookFive
-         HookQuartic HookBounds HookSixSign HookSix)
+         HookQuartic HookBounds HookSixSign HookSix
+         HookWave HookQuintic HookSevenTables HookPacked
+         HookSevenTerms HookSevenGrid HookIntervals HookSevenSign
+         HookSevenCases HookSeven)
 for module in "${modules[@]}"; do
     cp "$here/$module.lean" .
     lean -j1 -M5000 -DwarningAsError=true -o "$module.olean" "$module.lean"
@@ -26,7 +29,7 @@ import HookRows
 import HookCells
 import HookLimits
 import HookSign
-import HookSix
+import HookSeven
 open HookAudit Finset
 
 example {ns ds : List ℕ} {D : ℕ} {B : ℤ} {a b f : ℕ → ℤ}
@@ -142,6 +145,76 @@ example (L : ℕ) (lo : 1 ≤ L) (t : List ℕ) (small : t.sum ≤ 6) (pos : ∀
     (Unimodal (limit (L :: t)) (distribution (transposed (diagram (L :: t)))) ↔
       ¬isExceptional L t) :=
   Six.classification L lo t small pos shape
+
+def sevenExceptions (L : ℕ) (t : List ℕ) :=
+  isExceptional L t ∨
+  ((t = [7] ∧ L ∈ [7,9,11]) ∨ (t = [5,2] ∧ L = 5) ∨
+   (t = [5,1,1] ∧ L = 5) ∨ (t = [3,2,2] ∧ L ∈ [3,5]) ∨
+   (t = [3,1,1,1,1] ∧ L = 3))
+
+open HookAudit.Cells HookAudit.Sporadic in
+example (L : ℕ) (lo : 1 ≤ L) (t : List ℕ) (small : t.sum ≤ 7) (pos : ∀ i ∈ t, 0 < i)
+    (shape : (L::t).Pairwise (· ≥ ·)) :
+    (Unimodal (limit (L :: t)) (distribution (diagram (L :: t))) ↔ ¬sevenExceptions L t) ∧
+    (Unimodal (limit (L :: t)) (distribution (transposed (diagram (L :: t)))) ↔
+      ¬sevenExceptions L t) := by
+  simpa only [sevenExceptions,isExceptional,Seven.exceptional,Seven.listed,
+    Thin.listedTail,Five.listed,Six.listed,List.mem_singleton] using
+    Seven.classification L lo t small pos shape
+
+open HookAudit.Cells HookAudit.Sporadic HookAudit.Formula in
+example (L : ℕ) (long : 16 ≤ L) (t : List ℕ) (size : t.sum = 7)
+    (pos : ∀ i ∈ t, 0 < i) (shape : (L::t).Pairwise (· ≥ ·)) :
+    let a := L::t
+    let s := shift a
+    let D := degreeOf a
+    let f := fun i => distribution (diagram a) (i+s)
+    let g := fun i => distribution (transposed (diagram a)) (i+(limit a-(s+D)))
+    (f 1 = f 0 ↔ t = [7] ∨ t = [1,1,1,1,1,1,1]) ∧
+      (∀ k, 2 ≤ k → k ≤ D/2 → f (k-1) < f k) ∧
+      (∀ k, 2 ≤ k → k ≤ D/2 → g (k-1) < g k) := by
+  obtain ⟨a,b⟩ := Seven.strict L long t size pos shape
+  exact ⟨a.2.2.1,a.2.2.2.1,b.2.2.2.1⟩
+
+open HookAudit.Cells HookAudit.Formula in
+example : degreeOf [15,7] = 98 ∧
+    distribution (diagram [15,7]) 55 = 2721 ∧
+    distribution (diagram [15,7]) 56 = 2721 := by
+  have h := Seven.sharp
+  rwa [show shift [15,7] = 7 by decide +kernel] at h
+
+open HookAudit.Cells HookAudit.Sporadic HookAudit.Formula in
+example (L : ℕ) (t : List ℕ) (size : t.sum = 7) (pos : ∀ i ∈ t, 0 < i)
+    (shape : (L::t).Pairwise (· ≥ ·)) (k : ℕ) (hk : 1 ≤ k) (le : k ≤ degreeOf (L::t)/2) :
+    let a := L::t
+    let f := fun i => distribution (diagram a) (i+shift a)
+    let g := fun i => distribution (transposed (diagram a)) (i+(limit a-(shift a+degreeOf a)))
+    match Seven.fall L t k with
+    | none => f (k-1) < f k ∧ g (k-1) < g k
+    | some n => f (k-1) - f k = (n:ℤ) ∧ g (k-1) - g k = (n:ℤ) := by
+  intro a f g
+  have h : Seven.Step (Seven.fall L t k) (f k - f (k-1)) ∧
+      Seven.Step (Seven.fall L t k) (g k - g (k-1)) := Seven.steps L t size pos shape k hk le
+  cases e : Seven.fall L t k with
+  | none =>
+    rw [e] at h
+    exact ⟨sub_pos.mp h.1,sub_pos.mp h.2⟩
+  | some n =>
+    rw [e] at h
+    have hf : f k - f (k-1) = -(n:ℤ) := h.1
+    have hg : g k - g (k-1) = -(n:ℤ) := h.2
+    exact ⟨by omega,by omega⟩
+
+open HookAudit.Formula in
+example :
+    let sizes := (Seven.stalls.map Prod.snd).flatten.map Prod.snd
+    Seven.stalls.length = 27 ∧ (Seven.stalls.map Prod.fst).Nodup ∧
+    sizes.length = 49 ∧ sizes.count 0 = 38 ∧ sizes.count 1 = 8 ∧
+    sizes.count 2 = 2 ∧ sizes.count 3 = 1 ∧
+    ∀ w ∈ Seven.stalls, w.1.Pairwise (· ≥ ·) ∧ (∀ i ∈ w.1, 0 < i) ∧
+      w.1.tail.sum = 7 ∧ w.1.headD 0 < 16 ∧ w.2 ≠ [] ∧ (w.2.map Prod.fst).Nodup ∧
+      ∀ v ∈ w.2, 2 ≤ v.1 ∧ v.1 ≤ degreeOf w.1 / 2 := by
+  decide +kernel
 LEAN
 
 awk '/^theorem / {print "#print axioms HookAudit." $2}' HookAudit.lean HookWords.lean >> Audit.lean
@@ -155,8 +228,13 @@ awk '/^theorem / {print "#print axioms HookAudit.Formula." $2}' HookDeterminant.
 awk '/^theorem / {print "#print axioms HookAudit.Thin." $2}' HookSeries.lean HookRays.lean HookTails.lean HookThin.lean >> Audit.lean
 awk '/^theorem / {print "#print axioms HookAudit.Five." $2}' HookCubic.lean HookEstimate.lean HookFiveSign.lean HookFive.lean >> Audit.lean
 awk '/^theorem / {print "#print axioms HookAudit.Six." $2}' HookQuartic.lean HookBounds.lean HookSixSign.lean HookSix.lean >> Audit.lean
+awk '/^theorem / {print "#print axioms HookAudit.Seven." $2}' \
+    HookWave.lean HookQuintic.lean HookSevenTables.lean HookSevenTerms.lean \
+    HookIntervals.lean HookSevenSign.lean HookSevenCases.lean HookSeven.lean >> Audit.lean
+awk '/^theorem / {print "#print axioms HookAudit.Seven.Grid." $2}' HookSevenGrid.lean >> Audit.lean
+awk '/^theorem / {print "#print axioms HookAudit.Seven.Packed." $2}' HookPacked.lean >> Audit.lean
 n=$(grep -c '^#print axioms ' Audit.lean)
-test "$n" -ge 156
+test "$n" -ge 200
 lean -j1 -M5000 -DwarningAsError=true Audit.lean | tee audit.txt
 allowed='does not depend on any axioms$|depends on axioms: \[propext(, Classical\.choice)?(, Quot\.sound)?\]$'
 test "$(grep -Ec "$allowed" audit.txt)" -eq "$n"
