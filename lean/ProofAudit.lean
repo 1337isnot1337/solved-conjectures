@@ -21347,7 +21347,15 @@ run_cmd do
     `GallaiBlowups.hasPaths_blowup,
     `GallaiBlowups.hasPaths_cycle,
     `GallaiBlowups.lt_of_hasPaths_cycle,
-    `GallaiBlowups.hasPaths_of_paths_and_cycles]
+    `GallaiBlowups.hasPaths_of_paths_and_cycles,
+    `RecoloringFibers.Fibered.distance_eq,
+    `RecoloringFibers.Fibered.balanced_of_complete,
+    `RecoloringFibers.Fibered.dominated_path,
+    `RecoloringFibers.Fibered.dominated_bound,
+    `RecoloringFibers.Merges.normalize,
+    `RecoloringFibers.Merges.bound,
+    `RecoloringFibers.Merges.unit_cost,
+    `RecoloringFibers.Merges.bound_le]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

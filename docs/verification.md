@@ -1409,7 +1409,9 @@ The finite examples support the written proof. They give no asymptotic cutoff.
 
 ## Cereceda’s conjecture: weighted recoloring fibers
 
-[Proof and audit](../results/cereceda-weighted-recoloring-fibers/PROOF.md). Check price marginals, consistency across bags, legal synchronization, and the cyclic precedence obstruction. Direct written self-audit only; no independent review.
+[Proof and audit](../results/cereceda-weighted-recoloring-fibers/PROOF.md). Check price marginals, consistency across bags, legal synchronization, and the cyclic precedence obstruction. The original written proof has a self-audit. No independent review.
+
+The Lean module [`RecoloringFibers.lean`](../lean/Conjectures/RecoloringFibers.lean) proves distance transfer under balance and the bounds for domination and merging. For the unit-cost move bound, verify that representatives dominate their fibres and every template edge is realized. The merging argument allows a different cost for each pair. See the [formalization scope](../results/cereceda-weighted-recoloring-fibers/FORMALIZATION.md).
 
 [Chordal substitution theorem](../results/cereceda-weighted-recoloring-fibers/CHORDAL-SUBSTITUTION.md). Check separate endpoint compressions, fixed token counts, global spare reconciliation, and strict chromatic decrease. Direct written self-audit only.
 

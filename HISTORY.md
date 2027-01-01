@@ -1,5 +1,9 @@
 # History
 
+## 31 December 2026 — Lean proof on recolouring through fibres (partial)
+
+[Lean checks exact distances under balance and the bounds for domination and merging](results/cereceda-weighted-recoloring-fibers/FORMALIZATION.md). The merging result allows different quotient path costs up to a common bound.
+
 ## 31 December 2026 — Lean proof on path decompositions of blow-ups (partial)
 
 [Lean proves path lifting and the cycle lower bound](results/gallai-uniform-independent-blowups/FORMALIZATION.md) for every positive fibre size. The matching upper bound holds in Lean for even cycle length or odd fibre size.
