@@ -47,9 +47,9 @@ At rank $`k`$, the failure probability at a single large time is comparable to $
 
 Question 2 asks when the covered fraction tends to one. Let $`b_j`$ be the minimum count on $`j\le\log n<j+1`$. The answer is convergence of $`\sum_{j\ge0}e^{-c b_j}`$ for every $`c>0`$. This consequence also follows from earlier results of Hu and Shi and the approximation of Csáki and Hu, <https://www.emis.de/ft/41600#page=3>. The review gives that deduction.
 
-OpenAI Codex developed and wrote the proof. Separate OpenAI Codex reviews checked the underlying argument and the source comparisons. The written proof has no formal verification or external refereeing.
+OpenAI Codex developed and wrote the proof. Separate OpenAI Codex reviews checked the underlying argument and the source comparisons. The written proof has no external refereeing.
 
-**Lean status:** none. The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/csaki-erdos-revesz-excursion-coverage) is a statement with a proof placeholder. The result has a written proof only.
+**Lean status:** full. The [Lean formalization](FORMALIZATION.md) proves the test for every deterministic count, the threshold at $`3/2`$ and the answer to Question 2. No published theorem is assumed.
 
 <details>
 <summary>Citation</summary>

@@ -21599,7 +21599,20 @@ run_cmd do
     `ConstantinescuSewing.exists_hyperbolic,
     `ConstantinescuSewing.exists_parabolic,
     `ConstantinescuSewing.ConformalStructure.ConformalMap.t2_secondCountable,
-    `ConstantinescuSewing.not_hyperbolic_and_parabolic]
+    `ConstantinescuSewing.not_hyperbolic_and_parabolic,
+    `ExcursionCoverage.coverage_iff,
+    `ExcursionCoverage.eventually_covered,
+    `ExcursionCoverage.failures_infinitely_often,
+    `ExcursionCoverage.covered_of_one_le,
+    `ExcursionCoverage.monotone_test,
+    `ExcursionCoverage.threshold,
+    `ExcursionCoverage.fraction_tendsto_one_iff,
+    `ExcursionCoverage.one_time,
+    `ExcursionCoverage.rho_isLeast,
+    `ExcursionCoverage.rho_pos,
+    `ExcursionCoverage.exists_beta,
+    `ExcursionCoverage.existsUnique_B_eq_one,
+    `ExcursionCoverage.isFairWalk_W]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

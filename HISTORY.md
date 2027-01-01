@@ -1,5 +1,9 @@
 # History
 
+## 1 January 2027 — Lean proof on ranked excursions of random walk
+
+New Lean modules prove [the sharp coverage test for the longest excursions](results/csaki-erdos-revesz-excursion-coverage/FORMALIZATION.md), which answers two questions of Csáki, Erdős and Révész.
+
 ## 1 January 2027 — Lean proof on the stability of hyperbolic sewings
 
 New Lean modules give [a negative answer to Constantinescu’s question](results/constantinescu-sewing-stability/FORMALIZATION.md) for every sewing function.

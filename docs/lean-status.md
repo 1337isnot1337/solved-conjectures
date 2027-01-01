@@ -677,6 +677,7 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 | Erdős on cap discrepancy under a distance product bound | Complete | [Scope](../results/erdos-spherical-cap-discrepancy/FORMALIZATION.md) |
 | Chung–Erdős–Graham on common graph decompositions | Complete | [Scope](../results/chung-erdos-graham-ulam-decompositions/FORMALIZATION.md) |
 | Constantinescu’s question on the stability of hyperbolic sewings | Complete | [Scope](../results/constantinescu-sewing-stability/FORMALIZATION.md) |
+| Csáki–Erdős–Révész on ranked excursions | Complete | [Scope](../results/csaki-erdos-revesz-excursion-coverage/FORMALIZATION.md) |
 
 The full verification receipts are collected in [Lean verification checkpoints, part 1](lean-checkpoints-1.md), [Lean verification checkpoints, part 2](lean-checkpoints-2.md).
 

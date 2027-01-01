@@ -6317,6 +6317,10 @@ The Lean module [`SphericalCapDiscrepancy.lean`](../lean/Conjectures/SphericalCa
 
 The Lean module [`ConstantinescuSewing.lean`](../lean/Conjectures/ConstantinescuSewing.lean) proves that the sewing functions of each conformal type are uniformly dense, so hyperbolic sewings are never stable. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/constantinescu-sewing-stability/FORMALIZATION.md).
 
+## Csáki–Erdős–Révész on ranked excursions
+
+The Lean module [`ExcursionCoverage.lean`](../lean/Conjectures/ExcursionCoverage.lean) proves the sharp coverage test for arbitrary deterministic counts, the threshold at 3/2 and the answer to Question 2. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/csaki-erdos-revesz-excursion-coverage/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite
