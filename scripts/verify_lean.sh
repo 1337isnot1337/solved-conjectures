@@ -12995,6 +12995,10 @@ modules=(
   Conjectures.IlluminationPlanar
   Conjectures.IlluminationSeveral
   Conjectures.HallObstruction
+  Conjectures.CoffeySmith.Integral
+  Conjectures.CoffeySmith.Local
+  Conjectures.CoffeySmith.Zeta
+  Conjectures.CoffeySmith
   Conjectures.SimmonsWeissHausdorff.Arithmetic
   Conjectures.SimmonsWeissHausdorff.Basic
   Conjectures.SimmonsWeissHausdorff.Covolume
