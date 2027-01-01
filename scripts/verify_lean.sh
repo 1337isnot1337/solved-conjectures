@@ -13456,6 +13456,77 @@ modules=(
   Conjectures.GeodesicIntersectionEntropy.Rates
   Conjectures.GeodesicIntersectionEntropy.UpperOne
   Conjectures.GeodesicIntersectionEntropy
+  Conjectures.PartialCubeProfiles.Appr
+  Conjectures.PartialCubeProfiles.Approx
+  Conjectures.PartialCubeProfiles.Basic
+  Conjectures.PartialCubeProfiles.Block
+  Conjectures.PartialCubeProfiles.Blocks
+  Conjectures.PartialCubeProfiles.BoxCore
+  Conjectures.PartialCubeProfiles.BoxLaw
+  Conjectures.PartialCubeProfiles.BoxPath
+  Conjectures.PartialCubeProfiles.Cells
+  Conjectures.PartialCubeProfiles.Closure
+  Conjectures.PartialCubeProfiles.Cnt
+  Conjectures.PartialCubeProfiles.CntLow
+  Conjectures.PartialCubeProfiles.CntUp
+  Conjectures.PartialCubeProfiles.Comp
+  Conjectures.PartialCubeProfiles.Conv
+  Conjectures.PartialCubeProfiles.Core
+  Conjectures.PartialCubeProfiles.Cost
+  Conjectures.PartialCubeProfiles.Cov
+  Conjectures.PartialCubeProfiles.Crit
+  Conjectures.PartialCubeProfiles.Cut
+  Conjectures.PartialCubeProfiles.Dil
+  Conjectures.PartialCubeProfiles.Dual
+  Conjectures.PartialCubeProfiles.Energy
+  Conjectures.PartialCubeProfiles.Euler
+  Conjectures.PartialCubeProfiles.Exit
+  Conjectures.PartialCubeProfiles.Ext
+  Conjectures.PartialCubeProfiles.Family
+  Conjectures.PartialCubeProfiles.Fixed
+  Conjectures.PartialCubeProfiles.Flat
+  Conjectures.PartialCubeProfiles.Force
+  Conjectures.PartialCubeProfiles.Gap
+  Conjectures.PartialCubeProfiles.Goal
+  Conjectures.PartialCubeProfiles.Ground
+  Conjectures.PartialCubeProfiles.Growth
+  Conjectures.PartialCubeProfiles.Ident
+  Conjectures.PartialCubeProfiles.Limit
+  Conjectures.PartialCubeProfiles.Local
+  Conjectures.PartialCubeProfiles.Long
+  Conjectures.PartialCubeProfiles.Low
+  Conjectures.PartialCubeProfiles.Main
+  Conjectures.PartialCubeProfiles.Max
+  Conjectures.PartialCubeProfiles.Mission
+  Conjectures.PartialCubeProfiles.Mollify
+  Conjectures.PartialCubeProfiles.Mom
+  Conjectures.PartialCubeProfiles.Near
+  Conjectures.PartialCubeProfiles.Newt
+  Conjectures.PartialCubeProfiles.OccTest
+  Conjectures.PartialCubeProfiles.Opt
+  Conjectures.PartialCubeProfiles.Orig
+  Conjectures.PartialCubeProfiles.Patt
+  Conjectures.PartialCubeProfiles.Pattern
+  Conjectures.PartialCubeProfiles.Pois
+  Conjectures.PartialCubeProfiles.Pot
+  Conjectures.PartialCubeProfiles.Prob
+  Conjectures.PartialCubeProfiles.Rad
+  Conjectures.PartialCubeProfiles.Region
+  Conjectures.PartialCubeProfiles.Scan
+  Conjectures.PartialCubeProfiles.Sob
+  Conjectures.PartialCubeProfiles.Super
+  Conjectures.PartialCubeProfiles.Tail
+  Conjectures.PartialCubeProfiles.Test
+  Conjectures.PartialCubeProfiles.Thm
+  Conjectures.PartialCubeProfiles.Tilt
+  Conjectures.PartialCubeProfiles.Upper
+  Conjectures.PartialCubeProfiles.Vague
+  Conjectures.PartialCubeProfiles.Var
+  Conjectures.PartialCubeProfiles.Weight
+  Conjectures.PartialCubeProfiles.Whole
+  Conjectures.PartialCubeProfiles.Win
+  Conjectures.PartialCubeProfiles.Wit
+  Conjectures.PartialCubeProfiles
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

@@ -67,7 +67,7 @@ These observations restrict the claim of priority. We focus on the **joint** spa
 
 ## Mathematical review of the argument
 
-Separate OpenAI Codex reviews covered §§2–3, §§4–5 and §§6–8 of the underlying proof. They found no blocking error in that argument with the restriction of the path likelihood given in §4.2. The following checks explain the points most sensitive to the choice of model. These are written mathematical checks. There is no external referee report or Lean verification.
+Separate OpenAI Codex reviews covered §§2–3, §§4–5 and §§6–8 of the underlying proof. They found no blocking error in that argument with the restriction of the path likelihood given in §4.2. The following checks explain the points most sensitive to the choice of model. These are written mathematical checks. There is no external referee report. The [Lean formalization](FORMALIZATION.md) came later.
 
 **Occupation at infinity.** The martingale controls all prefixes without assuming uniform integrability at infinite time. The growth bound (2) excludes a constant background, which would pass the compact perturbation tests. In the separation proof the cutoff must act on the Newton tail of $`u-1`$. A generic potential error of order $`L^{-2}`$ on the annulus could survive integration against (2). The actual $`O(L^{-d})`$ gives $`O(L^{2-d}\log L)`$, tending to zero in every dimension considered.
 

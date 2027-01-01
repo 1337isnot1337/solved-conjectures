@@ -1,5 +1,9 @@
 # History
 
+## 1 January 2027 — Lean proof on partially covered cubes of a transient walk
+
+New Lean modules prove [the visit profiles of a transient walk and the size of its largest partially covered cubes](results/erdos-revesz-partial-cube-profiles/FORMALIZATION.md), which answers part of Question 18 of Erdős and Révész.
+
 ## 1 January 2027 — Partial Lean proof on curves with bounded self-intersection
 
 New Lean modules prove [parts of the entropy theorem for curves with few self-intersections](results/geodesic-intersection-entropy/FORMALIZATION.md). On closed surfaces they give the exact rate for large budgets, assuming the theorems of Huber and Lalley. The main theorem is not proved in Lean.
