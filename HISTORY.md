@@ -1,5 +1,9 @@
 # History
 
+## 1 January 2027 — Lean proof on the stability of hyperbolic sewings
+
+New Lean modules give [a negative answer to Constantinescu’s question](results/constantinescu-sewing-stability/FORMALIZATION.md) for every sewing function.
+
 ## 1 January 2027 — Lean proof on infinite sticky subgroups
 
 New Lean modules give [a negative answer to Question 3 of Barnea, Ershov and Weigel](results/sticky-subgroups-not-open/FORMALIZATION.md) and examples for two problems of Caprace and Monod.

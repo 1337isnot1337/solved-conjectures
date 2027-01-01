@@ -2995,4 +2995,5 @@ import Conjectures.CoffeySmith
 import Conjectures.SimmonsWeissHausdorff
 import Conjectures.SphericalCapDiscrepancy
 import Conjectures.CommonDecompositions
+import Conjectures.ConstantinescuSewing
 import Conjectures.StickySubgroups

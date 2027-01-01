@@ -15,4 +15,4 @@ Start with the wanted annulus and cut it along a zigzag curve that crosses a thi
 - [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/constantinescu-sewing-stability/PROOF.md).
 - [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/constantinescu-sewing-stability/REVIEW.md).
 
-**Lean status.** Not formalized. The proof uses no computation. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3391).
+**Lean status:** full. The [Lean formalization](FORMALIZATION.md) proves the theorem and the negative answer. No published theorem is assumed. The proof uses no computation. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3391).
