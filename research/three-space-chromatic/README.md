@@ -20,6 +20,10 @@ The supporting arguments are arranged in the following order.
 
 The [first step](four-space.md) excludes five measurable colours on the two-sphere of radius $`\sqrt3/2`$. Two reflections put a forbidden chord between points of the same forced colour. The [next step](fourteen.md) uses this result to adapt the three-dimensional argument to the unit three-sphere. It gives ten measurable colours there, and the spatial inequality of [Pokutta](https://lemmata.iol.berlin/three-space-color-bounds) gives fourteen colours in four-space.
 
+## Monochromatic forests
+
+With nine colours in three dimensions or thirteen in four, [robust finite tests](sparse/README.md) force monochromatic induced trees of prescribed size and degree even if some points are left blank. For measurable colour classes, [a single infinite tree](sparse/trees.md) contains every countable forest, and a measurable set of possible roots has positive lower Banach density. These are applications of the bounds above.
+
 ## Spheres of varying radius
 
 For unit chord length, a measurable colouring of a two-sphere of radius $`r>1/\sqrt3`$, $`r\ne1/\sqrt2`$, needs at least six colours. **Exactly six suffice for $`1/\sqrt3\lt r\le\sqrt3/2`$ with the same exception.** The lower bound permits a null set of uncovered points. At the excluded radius $`1/\sqrt2`$ four suffice. At $`1/\sqrt3`$ the [answer to Malen’s question](https://github.com/1337isnot1337/solved-conjectures/blob/a85ed7afbdaf976f3300a12fa4ff9cdced38221f/research/malen-five-sphere/proof.md) gives exactly five.
@@ -29,4 +33,4 @@ For unit chord length, a measurable colouring of a two-sphere of radius $`r>1/\s
 3. [Obtuse steps](obtuse.md) cover the smaller radii above the five-colour example. On a square of interfaces, two diagonal pairs cannot occur at nearly opposite longitudes. On a pentagon the two sides would have to alternate around an odd cycle.
 4. [Three-spheres](three-spheres.md) need at least ten measurable colours for every $`r>1/\sqrt2`$. A choice of side reduces the number of possible exceptions to eight. No cycle of triangles with all edges shorter than a quarter-circle can carry odd degree on so few vertices. Section 5 gives the higher-dimensional spherical corollary.
 
-**Verification.** The two-sphere results use measurability. No Lean formalization of the new arguments. The written proofs and finite checks have author review only, with no independent mathematical review or external refereeing.
+**Verification.** The two-sphere results use measurability. The geometric lower bounds are written proofs with finite checks. The forest applications include [Lean checks of graph arguments](sparse/audit.md). The written proofs have author review only, with no independent mathematical review or external refereeing.
