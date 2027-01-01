@@ -1,5 +1,9 @@
 # History
 
+## 31 December 2026 — Lean proof on tree embeddings around high-degree cores (partial)
+
+A new Lean module proves [leaf absorption, a non-edge relay and a deletion inequality](results/loebl-komlos-sos-high-degree-cores/FORMALIZATION.md).
+
 ## 31 December 2026 — Lean proof on boundary replacements for five-cycle double covers (partial)
 
 For `d ≥ 3`, [Lean checks the ordinary boundary criterion and a signed four-port construction](results/five-cycle-double-cover-universal-boundary/FORMALIZATION.md). The ordinary network has `19d − 36` vertices. The signed network uses sixteen vertices and five colours.

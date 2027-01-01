@@ -2949,3 +2949,4 @@ import Conjectures.RecoloringFibers
 import Conjectures.NestedLabelPacking
 import Conjectures.FiveCoverBoundary
 import Conjectures.FiveCoverSigned
+import Conjectures.HighDegreeCores

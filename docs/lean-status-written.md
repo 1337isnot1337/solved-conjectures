@@ -171,7 +171,6 @@ These results have no checked Lean proof of the stated claim or of a step in its
 | Kelly–Ulam reconstruction conjecture: non-main spectral width | Not formalized | [Reconstruction under a restriction on the non-main spectrum](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kelly-ulam-nonmain-spectral-width/README.md). |
 | Linear arboricity conjecture: anchored independent blow-ups | Not formalized | [Independent blow-ups with specified cycle anchors](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/linear-arboricity-anchored-blowups/README.md). |
 | List Edge-Coloring Conjecture | Not formalized | [When the line graph of a regular graph admits a kernel-perfect orientation at the exact outdegree budget](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/list-edge-coloring/README.md). |
-| Loebl–Komlós–Sós conjecture: high-degree cores | Not formalized | [Embedding trees under an extra density condition on vertices of high degree](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/loebl-komlos-sos-high-degree-cores/README.md). |
 | Lovász’s Hamiltonian path conjecture: alternating endpoint lifts | Not formalized | [Lifting a spanning path using terminal orbits](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/lovasz-alternating-endpoint-lifts/README.md). |
 | Mubayi’s non-jump interval question | Not formalized | [Initial intervals of non-jumps for uniformities five through nine, extending the known range from ten onward](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mubayi-initial-interval/README.md). |
 | Reed’s ω, Δ, χ conjecture: substitution surplus | Not formalized | [Sufficiently large substitutions on connected quotients with a bounded number of modules, each satisfying Reed’s bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/reed-chromatic-substitution-surplus/README.md). |
@@ -310,9 +309,9 @@ The [approximate character theorem](../results/ryser-latin-square/) is a written
 
 [Proof and audit](../results/gallai-uniform-independent-blowups/ENDPOINT-ABSORPTION.md). Exact signed slot allocation for fixed lifts and simultaneous Euler-tour sign balance. Restricted partial result only; no independent review or Lean work.
 
-### Loebl–Komlós–Sós conjecture: high-degree cores
+### Loebl–Komlós–Sós conjecture: the high-core density theorem
 
-[Proofs and audit](../results/loebl-komlos-sos-high-degree-cores/README.md). Multiple rounds of leaf absorption, exact high-core boundary via Erdős–Sós rigidity, and a long-arm nonedge relay. Partial only; no independent mathematical review, Lean formalization, or priority claim.
+[Proof and audit](../results/loebl-komlos-sos-high-degree-cores/HIGH-CORE-BOUNDARY.md). The median-degree condition and average degree at least k − 4 among the high vertices suffice for all k-edge trees. The density argument uses Erdős–Sós and its equality case. It remains outside Lean. No independent review.
 
 ### Online bipartite matching in random vertex order
 

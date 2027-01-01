@@ -21370,7 +21370,13 @@ run_cmd do
     `FiveCoverSigned.sum_ports,
     `FiveCoverSigned.signed_glue,
     `FiveCoverSigned.signed_eight,
-    `FiveCoverSigned.signed_sixteen]
+    `FiveCoverSigned.signed_sixteen,
+    `HighDegreeCores.absorb,
+    `HighDegreeCores.contained_of_core,
+    `HighDegreeCores.relay,
+    `HighDegreeCores.relay_three_leaves,
+    `HighDegreeCores.surplus,
+    `HighDegreeCores.many_tight_neighbours]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
