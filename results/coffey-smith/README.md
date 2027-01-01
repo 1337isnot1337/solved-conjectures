@@ -2,7 +2,9 @@
 
 Unconditional disproof of Smith’s named conjunction: if RH holds the dyadic coefficient square mass is O(N^(-1/2) log³ N), so both proposed positive-fraction sets have density zero for 0<ε<1/4; without RH the polynomial upper bound fails. The weaker Coffey upper-bound assertion alone is not refuted.
 
-**Review.** The proof passed internal review. There is no Lean formalization or claim of exclusive priority.
+**Review.** The proof passed internal review. There is no claim of exclusive priority.
+
+**Lean status:** full. The [Lean formalization](FORMALIZATION.md) disproves the named conjecture with no hypothesis.
 
 - [Full proof and original independent reviews](PROOF.md)
 - [Publication audit and provenance](AUDIT.md)
