@@ -1,6 +1,6 @@
 # Lean formalization
 
-[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3938) with Claude.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3938) with Claude Sonnet 5.6.
 
 **Status: partial.** [`GallaiBlowups.lean`](../../lean/Conjectures/GallaiBlowups.lean) checks parts of the [written proof](PROOF.md). Throughout, `m` is the positive fibre size. A cycle has length at least three. Every path partition of its blow-up needs at least `m + 1` paths. Lean proves that this many suffice when the cycle has even length or `m` is odd.
 

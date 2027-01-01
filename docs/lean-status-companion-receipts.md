@@ -6,7 +6,7 @@ These receipts were moved verbatim from [Lean verification status](lean-status.m
 
 **Tree chromatic Ramsey numbers (partial)**
 
-[Written proof](../results/gyarfas-tree-ramsey/PROOF.md) of a bound linear in the number of edge colors and polynomial in the tree size. A [second proof](../results/gyarfas-tree-ramsey/HEIGHT.md) gives linear dependence on both parameters at bounded edge depth and bounded numbers of shared vertices per edge. [Finite checks and author audit](../results/gyarfas-tree-ramsey/AUDIT.md). No independent review or Lean formalization.
+[Written proof](../results/gyarfas-tree-ramsey/PROOF.md) of a bound linear in the number of edge colors and polynomial in the tree size. A [second proof](../results/gyarfas-tree-ramsey/HEIGHT.md) gives linear dependence on both parameters at bounded edge depth and bounded numbers of shared vertices per edge. [Finite checks and author audit](../results/gyarfas-tree-ramsey/AUDIT.md). The [Lean formalization](../results/gyarfas-tree-ramsey/FORMALIZATION.md) covers the weak coloring theorem for the ordered definition of a hypertree and positive `t`. The bounded-depth result remains a written proof. No independent review was reported at submission.
 
 ## Receipt 2
 

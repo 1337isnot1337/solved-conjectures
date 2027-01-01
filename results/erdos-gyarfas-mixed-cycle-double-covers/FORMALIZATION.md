@@ -1,6 +1,6 @@
 # Lean formalization
 
-[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3953) with Claude.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3953) with Claude Sonnet 5.6.
 
 **Status: partial.** [`CubicCoverWeight.lean`](../../lean/Conjectures/CubicCoverWeight.lean) checks the counting argument in the [fractional cover proof](PROOF.md). It takes two conditions on the cover as hypotheses. The written proof derives them from the absence of cycles of lengths 4, 8 and 16 in the mixed blow-up. The Erdős–Gyárfás conjecture remains open.
 

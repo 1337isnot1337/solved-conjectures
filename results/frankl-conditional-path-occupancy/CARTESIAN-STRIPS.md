@@ -1,6 +1,6 @@
 # Frankl's conjecture: Cartesian strips with arbitrary bipartite cross-sections
 
-**Scope.** A structural sufficient condition in the graph formulation of Frankl's union-closed sets conjecture. Direct written audit only; no independent mathematical review, formal verification, or priority claim. The unrestricted conjecture remains open.
+**Scope.** A structural sufficient condition in the graph formulation of Frankl's union-closed sets conjecture. The [Lean theorem for repeated interfaces](FORMALIZATION.md) includes the Cartesian case by taking the diagonal relation. No independent mathematical review or priority claim. The unrestricted conjecture remains open.
 
 The [interface theorem](LAYER-INTERFACES.md) extends this result to non-Cartesian repeating interfaces and gives an effective margin.
 

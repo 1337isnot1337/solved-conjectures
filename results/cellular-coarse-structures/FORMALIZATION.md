@@ -1,6 +1,6 @@
 # Lean formalization of the answers on cellular coarse structures
 
-[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3934) with Claude.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3934) with Claude Sonnet 5.6.
 
 **Status: partial.** Lean proves parts 1 and 4 of Theorem 1 of [PROOF.md](PROOF.md) in full, which answer Problems 2.7 and 2.10, and the step of part 3 that is a theorem of ZFC. It does not formalize the consistency statements: part 2 (Problem 2.8) and the use of Laver's model in part 3 (Problem 2.9). The only axioms used are `propext`, `Classical.choice` and `Quot.sound`.
 
@@ -33,7 +33,11 @@ theorem exists_rapid_ultrafilter_of_large (𝓔 : CoarseStructure) (hc : Cellula
     (hl : LocallyFinite 𝓔) (hL : Large 𝓔) : ∃ U : Ultrafilter ℕ, IsRapid (U : Filter ℕ)
 ```
 
-The definitions are in [Defs.lean](../../lean/Conjectures/CellularCoarseStructures/Defs.lean): a `CoarseStructure` is a family of entourages on `ℕ` that covers all pairs, is closed under smaller entourages and satisfies the composition axiom. `weight` is the least size of a base, `bb` is the bounding number, and `IsRapid` asks for a filter below the cofinite filter whose sets can be enumerated above any given function.
+[Defs.lean](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/CellularCoarseStructures/Defs.lean) defines a `CoarseStructure` on `ℕ` as a family of entourages that covers all pairs, is closed under smaller entourages and satisfies the composition axiom. Its `weight` is the least cardinality of a base.
+
+[Bounding.lean](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/CellularCoarseStructures/Bounding.lean) defines the bounding number `bb` as the least size of a family of functions from `ℕ` to `ℕ` with no common eventual upper bound.
+
+In [Rapid.lean](https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/CellularCoarseStructures/Rapid.lean), `IsRapid` requires the filter to contain every cofinite set. For each function from `ℕ` to `ℕ`, the filter must contain an infinite set whose increasing enumeration dominates that function pointwise.
 
 No published theorem is assumed. The facts about $`\mathfrak b`$ and $`\mathfrak h`$ that the written proof quotes, the interval partition lemma, the lower bound of Banakh and a base tree construction are proved in Lean.
 
