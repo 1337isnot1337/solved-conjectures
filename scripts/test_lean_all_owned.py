@@ -34,6 +34,38 @@ def log(records):
     return "\n".join("info: " + audit.MARKER + json.dumps(row) for row in records)
 
 
+class RequiredNamesTests(unittest.TestCase):
+    @staticmethod
+    def registry(*groups):
+        return "\n".join(
+            "open Lean Elab Command in\nrun_cmd do\n"
+            f"  let {label} : Array Name := #[{body}]\n"
+            f"  for name in {label} do\n    let _ ← getConstInfo name\n"
+            for label, body in groups) + "  let allowed : Array Name := #[]\n"
+
+    def test_read_both_layouts_in_order(self):
+        tail = ("required", "`C.z'")
+        self.assertEqual(audit._required_names(self.registry(tail)), ["C.z'"])
+        source = self.registry(("batch", "`A.x,\n    `B.y"), tail)
+        self.assertEqual(audit._required_names(source), ["A.x", "B.y", "C.z'"])
+
+    def test_reject_broken_or_ambiguous_registration(self):
+        tail = ("required", "`A.x")
+        first = ("batch", "`B.y")
+        valid = self.registry(first, tail)
+        for source in (self.registry(), self.registry(first), self.registry(tail, tail),
+                       self.registry(("batch", ""), tail),
+                       self.registry(("batch", "`C.z `C.y"), tail),
+                       self.registry(("batch", "`C.z,, `C.y"), tail),
+                       self.registry(("batch", "`A.x"), tail),
+                       self.registry(("batch", "`C.z, unsupported"), tail),
+                       valid.replace("in batch do", "in required do"),
+                       valid.replace("getConstInfo name", "pure ()", 1),
+                       valid.replace("let batch", "let other", 1)):
+            with self.subTest(source=source), self.assertRaises(ValueError):
+                audit._required_names(source)
+
+
 class ProtocolTests(unittest.TestCase):
     def test_required_definition_and_unused_private_definition_are_kept(self):
         records, spec, modern = fixture()

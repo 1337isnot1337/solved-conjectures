@@ -1,6 +1,8 @@
 # Lean formalization
 
-[`EndpointLifts.lean`](../../lean/Conjectures/EndpointLifts.lean) checks the theorems of the [written proof](PROOF.md). The other notes in this folder are not formalized, so the status is partial. The conjecture itself remains open.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the Lean formalization with Claude.
+
+[`EndpointLifts.lean`](../../lean/Conjectures/EndpointLifts.lean) checks the transfer results and cyclic criterion in the [written proof](PROOF.md). The other notes in this folder are not formalized, so the status is partial. The conjecture itself remains open.
 
 ## Definitions
 
@@ -13,7 +15,7 @@
 
 | Theorem | Written statement |
 | --- | --- |
-| `SpanningPath.hamiltonian_path`, `SpanningPath.hamiltonian_cycle` | Endpoint transfer for paths and cycles. |
+| `SpanningPath.hamiltonian_path`, `SpanningPath.hamiltonian_cycle` | Given a path through the orbit representatives, an alternating list of all group elements without repetition gives a Hamiltonian path. An alternating cycle on the group gives a Hamiltonian cycle. |
 | `extend` | Colour-preserving subgroup extension. |
 | `seed`, `involution_seed` | The two seeds: index two, and two different involutions. |
 | `abelian_cycle`, `elementary_cycle` | The abelian and elementary abelian consequences. |
@@ -21,7 +23,8 @@
 | `one_involution` | One available involution. |
 | `index_two`, `two_generators` | Index-two path transfer and its two-generator case. |
 | `directed_path` | The directed Hamilton path in a finite abelian Cayley digraph (Holsztyński–Strube). |
-| `cyclic_criterion` | The cyclic obstruction, with `a` and `b` given as natural numbers coprime to `M`. |
+| `matching` | With the given parity map on a cyclic group of even order at least four, an involution taking unit steps of either sign uses one sign on the even class and the opposite sign on the odd class. |
+| `cyclic_criterion` | For even `M ≥ 4` and natural numbers `a` and `b` coprime to `M`, an alternating spanning cycle exists exactly when `gcd(M, a + b) = 2` or `gcd(M, dist(a, b)) = 2`. Here `dist` is the absolute difference. |
 
 The path theorems for the group produce lists, which `SpanningPath.hamiltonian_path` turns into a Hamilton path of the graph.
 
@@ -36,6 +39,4 @@ On 31 December 2026 we searched the shared `lean` package, `integrations/`, both
 
 ## Checks
 
-The module builds with warnings as errors, and `scripts/verify_lean_target.py` passes on the theorems above: only `propext`, `Classical.choice` and `Quot.sound`, with stock-kernel replay. No independent review of the statements has been made.
-
-[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the Lean formalization with Claude.
+The module builds with warnings as errors. The targeted check replays the module in the stock Lean kernel and permits only `propext`, `Classical.choice` and `Quot.sound`. A separate Lean check restated all 14 registered signatures and applied the submitted theorems to them. This checks the formal statements and leaves external refereeing of the written proof separate.

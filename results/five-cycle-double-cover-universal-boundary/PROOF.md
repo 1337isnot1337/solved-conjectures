@@ -1,6 +1,6 @@
 # Five-cycle double cover conjecture: universal cubic boundary replacements
 
-**Status: proved structural transfer, not a proof of the unrestricted conjecture.** Direct written audit and finite local witness checks only. No independent mathematical review, formal verification, or priority claim.
+**Status: structural transfer.** The unrestricted conjecture remains open. The original audit checked finite local witnesses. A later [partial Lean formalization](FORMALIZATION.md) proves the ordinary boundary criterion for a single network. Planarity, the global substitution and preservation of bridgelessness remain outside Lean. No independent mathematical review or priority claim.
 
 ## Scope and attribution
 
