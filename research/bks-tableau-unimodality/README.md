@@ -26,6 +26,8 @@ A [separate audit of the finite ranges](HOOK-AUDIT.md) uses the full hook multis
 
 The uniform theorem asserts strict log-concavity after removing an **absolute** number of coefficients at both ends, for every shape with at least five cells off a longest row or column. It also implies that only polynomially many shapes of each size can fail log-concavity. The key combinatorial estimates are [subadditivity of hook counts and dispersion of their phases](HOOKS.md). Even a staircase, which skips every even hook length, is covered.
 
+**[Sharp initial interval](HOOK-EQUALITY.md).** For every nonrectangle of size $`n\ge7`$, the coefficients increase weakly for at least $`n-4`$ steps from the minimum when $`n`$ is even and $`n-3`$ steps when it is odd. At each size only one shape up to transposition drops in the next step, by one. [Lean classifies all decreases](DROPS.md) through degree $`n-2`$ above the minimum.
+
 ## Argument for the uniform theorem
 
 1. [The proof and consequences](PROOF.md) give the absolute bound by contradiction and reduce the conjectures to finitely many unknown sizes.
@@ -50,4 +52,4 @@ bash run_checks.sh
 
 The size range $`n\le80`$ has its own commands at the top of [run_checks.sh](run_checks.sh). The first certificate checked all eight shapes below a long first row at aft three or four. The separate direct calculation found 242 non-unimodal polynomials among 28,628 nonempty shapes through size 30 and checked 118 rectangles of area 31 through 100 up to transposition. These computations agree with the conjectures. The source already reports larger checks for 8.1. For the separate rectangle theorem see the [larger calculations](RECTANGLE-AUDIT.md).
 
-OpenAI Codex developed the uniform theorem, the rectangle proof and the parts of the classification with $`nt\le5`$, $`L\ge4m`$ and $`m\le4`$. Claude developed the remaining tilts, the comparison with a spline and the finite ranges, and wrote their programs. Both worked for Cinna Davis’s project. Other AI sessions read the parts of the classification and checked their inequalities. The full classification has no recorded independent human review or complete Lean verification. The [audit](HOOK-AUDIT.md#lean-verification) and the [initial interval proof](HOOK-GAPS.md) identify the parts checked in Lean.
+OpenAI Codex developed the uniform theorem, the rectangle proof and the parts of the classification with $`nt\le5`$, $`L\ge4m`$ and $`m\le4`$. Claude developed the remaining tilts, the comparison with a spline and the finite ranges, and wrote their programs. Both worked for Cinna Davis’s project. Other AI sessions read the parts of the classification and checked their inequalities. The full classification has no recorded independent human review or complete Lean verification. The [audit](HOOK-AUDIT.md#lean-verification), the [initial interval proof](HOOK-GAPS.md) and the [classification of early decreases](DROPS.md) identify the parts checked in Lean.
