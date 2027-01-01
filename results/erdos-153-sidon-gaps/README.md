@@ -1,6 +1,6 @@
 # Erdős–Sárközy–Sós on gaps in Sidon sumsets
 
-**Lean status:** none.
+**Lean status:** partial. [Lean checks the triple-relation transfer theorem](FORMALIZATION.md); the gap construction and the remaining results are not formalized.
 
 **Partial result on an open problem.**
 

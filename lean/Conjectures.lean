@@ -3001,3 +3001,4 @@ import Conjectures.ErdosReddyRational
 import Conjectures.StickySubgroups
 import Conjectures.InnerAutomorphismsNotClosed
 import Conjectures.ExcursionCoverage
+import Conjectures.SidonTransfer
