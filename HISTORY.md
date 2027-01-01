@@ -1,5 +1,9 @@
 # History
 
+## 1 January 2027 — Partial Lean proof on Bukh’s matrix realization problem
+
+New Lean modules prove [the fixed-degree theorem in degrees one and two](results/symmetric-powers-fixed-degree/FORMALIZATION.md) with explicit bounds, and the reduction from an exponent bound to a finite search. The theorem in higher degrees is not proved in Lean.
+
 ## 1 January 2027 — Radical test for quadratic 3-to-1 functions completed in Lean
 
 New Lean modules prove [the remaining implication of the radical test](results/quadratic-triplicate-functions/FORMALIZATION.md), from one good input to an order-three symmetry. They also prove the witness count and the density bound, which completes the partial formalization of 24 December. Both conjectures of Budaghyan, Ivkovic and Kaleyski remain open.

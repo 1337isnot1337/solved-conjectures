@@ -21763,7 +21763,21 @@ run_cmd do
     `QuadraticTriplicateRadicalTest.RadTest.specSum_eq_sum_erase,
     `QuadraticTriplicateRadicalTest.cube64_triplicate,
     `QuadraticTriplicateRadicalTest.cube64_cond4,
-    `QuadraticTriplicateRadicalTest.cube64_many_nbrs]
+    `QuadraticTriplicateRadicalTest.cube64_many_nbrs,
+    `SymmetricPowersFixedDegree.hasExponentBound_one,
+    `SymmetricPowersFixedDegree.hasExponentBound_two,
+    `SymmetricPowersFixedDegree.realizable_quadratic_iff,
+    `SymmetricPowersFixedDegree.realizable_iff_factorial,
+    `SymmetricPowersFixedDegree.realizable_iff_search,
+    `SymmetricPowersFixedDegree.exists_search_of_fixedDegreeTheorem,
+    `SymmetricPowersFixedDegree.abs_entry_le,
+    `SymmetricPowersFixedDegree.realizable_roots_real,
+    `SymmetricPowersFixedDegree.realizable_iff_minpoly,
+    `SymmetricPowersFixedDegree.minpoly_eq_of_squarefree,
+    `SymmetricPowersFixedDegree.nilpotent_approximation,
+    `SymmetricPowersFixedDegree.exists_neg_one_form,
+    `SymmetricPowersFixedDegree.traceValued_spec,
+    `SymmetricPowersFixedDegree.finite_overorders]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

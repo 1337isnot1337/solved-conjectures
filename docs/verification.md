@@ -6373,6 +6373,10 @@ The Lean module [`FugledeCyclicDensity.lean`](../lean/Conjectures/FugledeCyclicD
 
 The Lean module [`PlanarShortWindows.lean`](../lean/Conjectures/PlanarShortWindows.lean) proves the count, tail, moment and fluctuation laws for new sites of a planar walk. The cover-time theorem of Dembo, Peres, Rosen and Zeitouni is an explicit hypothesis of the first two main theorems. The fluctuation theorem is unconditional. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-revesz-planar-short-windows/FORMALIZATION.md).
 
+## Bukh’s matrix realization problem in every fixed degree
+
+The Lean module [`SymmetricPowersFixedDegree.lean`](../lean/Conjectures/SymmetricPowersFixedDegree.lean) proves the exponent bound in degrees one and two, and that an exponent bound in any fixed degree gives a finite search. The theorem in degree three and above is not proved in Lean. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/symmetric-powers-fixed-degree/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite
