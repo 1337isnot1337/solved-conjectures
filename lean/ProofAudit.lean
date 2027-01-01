@@ -21677,7 +21677,19 @@ run_cmd do
     `SidonTransfer.discrepancy,
     `SidonTransfer.le_meanSq,
     `SidonTransfer.sidon_char_bound,
-    `SidonTransfer.sidon_image]
+    `SidonTransfer.sidon_image,
+    `BerndtssonZeros.berndtsson_conjecture_false,
+    `BerndtssonZeros.berndtsson_false_half_planes,
+    `BerndtssonZeros.shells_sq_summable,
+    `BerndtssonZeros.shells_lower_bound,
+    `BerndtssonZeros.exponent_two_sharp,
+    `BerndtssonZeros.zero_of_vanishing_on_separated,
+    `BerndtssonZeros.uniqueness_exponent_sharp,
+    `BerndtssonZeros.muntz_lattice,
+    `BerndtssonZeros.muntz_counterexample,
+    `BerndtssonZeros.riesz_measure_exists,
+    `BerndtssonZeros.classP_of_bounded,
+    `BerndtssonZeros.shells_sq_summable_one]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

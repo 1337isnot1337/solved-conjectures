@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 621 ranked results:** ✅ 463 verified · 🟡🟢 113 partial · ⬜ 45 none
+**Lean proofs of the 621 ranked results:** ✅ 464 verified · 🟡🟢 113 partial · ⬜ 44 none
 ## Results
 
 The table counts results. A single entry can address several questions or strengthen an earlier answer. The symbols describe Lean coverage of the listed result. See [proof credits](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/prior-art-audit-20261214/lean-credit.md), [third catalogue review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/third-catalogue-review-20261228.md) and [priority corrections](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/priority-20261228.md).
@@ -194,7 +194,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **198.** [Erdős–Saks–Sós on induced trees at fixed excess](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-saks-sos-induced-trees/README.md) | ✅ | **484.** [Vishnyakova's conjecture](results/vishnyakova-root-radius/) | ✅ |
 | **199.** [Han’s simultaneous spherical-harmonic saturation question](results/han-spherical-harmonic-saturation/) | ✅ | **485.** [Bardakov–Kozlovskaya’s even-order multivalued-group conjecture](results/bardakov-kozlovskaya-even-coefficients/) | ⬜ |
 | **200.** [Steinerberger’s small-average eigenfunction norm question](results/steinerberger-small-average-eigenfunction-norms/) | 🟡 | **486.** [Liu–Zhu packing and Natalchenko–Sagdeev covering](results/symmetric-four-point-density/) | ✅ |
-| **201.** [Berndtsson’s conjecture on zeros close to the reals](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/berndtsson-zeros-near-reals/README.md) | ⬜ | **487.** [Sonntag–Teichert conjecture](results/sonntag-teichert/) | ✅ |
+| **201.** [Berndtsson’s conjecture on zeros close to the reals](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/berndtsson-zeros-near-reals/README.md) | ✅ | **487.** [Sonntag–Teichert conjecture](results/sonntag-teichert/) | ✅ |
 | **202.** [Ciesielski–Jasinski on differentiable maps of a compact set onto its square](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/compact-perfect-set-square/README.md) | ✅ | **488.** [Erdős–Faudree–Gyárfás–Schelp girth-six question](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-girth-six/README.md) | 🟡 |
 | **203.** [Ortel–Schneider on radial limits of power series with bounded coefficients](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/radial-limits-small-coefficients/README.md) | ✅ | **489.** [Horňák–Woźniak conjecture](results/hornak-wozniak/) | ✅ |
 | **204.** [Erdős–Herzog–Piranian on exponents of univalent series](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-herzog-piranian-univalent-series/README.md) | ✅ | **490.** [Alavi and coauthors on path irregular hosts](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-irregular-path-hosts/README.md) | ✅ |

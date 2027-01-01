@@ -6349,6 +6349,10 @@ The Lean module [`InnerAutomorphismsNotClosed.lean`](../lean/Conjectures/InnerAu
 
 The Lean module [`ExcursionCoverage.lean`](../lean/Conjectures/ExcursionCoverage.lean) proves the sharp coverage test for arbitrary deterministic counts, the threshold at 3/2 and the answer to Question 2. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/csaki-erdos-revesz-excursion-coverage/FORMALIZATION.md).
 
+## Berndtsson’s conjecture on zeros close to the reals
+
+The Lean module [`BerndtssonZeros.lean`](../lean/Conjectures/BerndtssonZeros.lean) proves that the convergence condition fails in every dimension at least two, that the squares of the shell densities are summable, and that the exponent two is best possible. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/berndtsson-zeros-near-reals/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

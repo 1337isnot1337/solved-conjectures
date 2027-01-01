@@ -25,4 +25,4 @@ For the positive result we compare the function at the scales $`r`$ and $`\Lambd
 - [Written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/berndtsson-zeros-near-reals/PROOF.md).
 - [Review and sources](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/berndtsson-zeros-near-reals/REVIEW.md).
 
-**Lean status.** Not formalized. The proof uses no computation. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3462).
+**Lean status:** full. The [Lean formalization](FORMALIZATION.md) proves both theorems and all three corollaries. No published theorem is assumed. The proof uses no computation. See also the [tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/3462).
