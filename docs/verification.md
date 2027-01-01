@@ -6642,3 +6642,7 @@ The Lean module [`UlamDecompositions.lean`](../lean/Conjectures/UlamDecompositio
 ## Balanced single-sink interfaces
 
 The Lean module [`WoodallSinkInterfaces.lean`](../lean/Conjectures/WoodallSinkInterfaces.lean) proves that each directed cut of a capped piece lifts with the same arcs and that disjoint local packings glue in a weakly connected digraph. `scripts/verify_lean.sh` checks this module. Planarity and the example family remain outside Lean. See the [formalization scope](../results/woodall-balanced-sink-interfaces/FORMALIZATION.md).
+
+## Maximum displacement under rotation and reversal
+
+The Lean module [`DihedralDisplacement.lean`](../lean/Conjectures/DihedralDisplacement.lean) proves the matching construction, and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-linial-moran-dihedral-displacement/FORMALIZATION.md).

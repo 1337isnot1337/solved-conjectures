@@ -1,5 +1,9 @@
 # History
 
+## 31 December 2026 — Lean proof of the displacement construction (partial)
+
+A new Lean module proves [the matching construction for rotation and reversal](results/erdos-linial-moran-dihedral-displacement/FORMALIZATION.md).
+
 ## 31 December 2026 — Lean proof of Tuza interface gluing theorems (partial)
 
 Lean now checks [packing and conditional cover bounds across shared edges](results/tuza-conjecture/FORMALIZATION.md). Transfer uses local cover bounds. The step from submodularity to the packing equality remains a written argument.
