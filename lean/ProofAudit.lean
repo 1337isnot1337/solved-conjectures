@@ -21484,7 +21484,12 @@ run_cmd do
     `NonMainSpectralWidth.switch,
     `NonMainSpectralWidth.isomorphic_of_narrow_nonmain,
     `DiagonallyDominantPowers.dominant_power_resolvent_nonneg,
-    `TreeChromaticRamsey.exists_weak_coloring]
+    `TreeChromaticRamsey.exists_weak_coloring,
+    `PathPerfectThreeIsolates.spanning_path_tfae,
+    `PathPerfectThreeIsolates.exists_spanning_path,
+    `PathPerfectThreeIsolates.Forest.strict_hall,
+    `PathPerfectThreeIsolates.Bad.false_of_le_nine,
+    `PathPerfectThreeIsolates.exists_spanning_path_of_le_nine]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

@@ -3685,6 +3685,8 @@ Run `python3 results/planar-subtraction-games/check_planar_game.py` to verify th
 
 Read the [cut criterion](../results/cameron-clow-path-perfect-cut/TRACEABILITY-CUT.md), [forced forest](../results/cameron-clow-path-perfect-cut/OMISSION-FOREST.md) and [ten-color theorem](../results/cameron-clow-path-perfect-cut/TEN-COLORS.md). The [finite checks](../results/cameron-clow-path-perfect-cut/AUDIT.md#reproduction) test the crossing detours and the two final partition counts. They leave the unrestricted classification open.
 
+The [Lean module](../lean/Conjectures/PathPerfectThreeIsolates.lean) proves the [cut criterion](../results/cameron-clow-path-perfect-cut/FORMALIZATION.md) for finite vertex-critical graphs with no induced P₃ + 3P₁ and independence number at least five. For any maximum independent set `I`, a spanning path exists exactly when at least `|I| - 1` vertices outside `I` each have at least two neighbors in `I`. The forced forest argument shows that this condition holds when the chromatic number is at most ten. The cases of independence number at most four and the deduction of path-perfectness for all induced subgraphs remain outside Lean.
+
 ```sh
 python3 -I -O -B results/cameron-clow-path-perfect-cut/verify.py
 ```

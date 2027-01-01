@@ -2972,3 +2972,7 @@ import Conjectures.FanGainFiveLists
 import Conjectures.NonMainSpectralWidth
 import Conjectures.DiagonallyDominantPowers
 import Conjectures.TreeChromaticRamsey
+import Conjectures.PathPerfectThreeIsolates
+import Conjectures.PathPerfectTenColors
+import Conjectures.PathPerfectForest
+import Conjectures.PathPerfectTen

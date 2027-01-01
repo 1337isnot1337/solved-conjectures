@@ -1,5 +1,9 @@
 # History
 
+## 31 December 2026 — Cameron–Clow path-perfectness (partial)
+
+Lean proves the [cut criterion](results/cameron-clow-path-perfect-cut/FORMALIZATION.md) for vertex-critical graphs with no induced P₃ + 3P₁ and independence number at least five. The forced forest argument gives a spanning path for these graphs whenever the chromatic number is at most ten.
+
 ## 31 December 2026 — Tree chromatic Ramsey numbers (partial)
 
 Lean proves the [weak coloring bound](results/gyarfas-tree-ramsey/FORMALIZATION.md) for an ordered hypertree whose edges each contain at most a specified number of shared vertices. The incidence graph equivalence and the bounded-depth result remain written arguments.
