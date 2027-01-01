@@ -3434,7 +3434,7 @@ Compare [Problem 1.20](https://arxiv.org/pdf/2411.02561v1#page=5) with the [proo
 
 ## Krill’s problems on trees and the κ-Erdős–Pósa property
 
-Compare [Problems 1.13 to 1.21](https://arxiv.org/pdf/2411.02561v1#page=3) with the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/krill-tree-erdos-posa/PROOF.md). In Lemma 2.2, check that the greedy choice of children also works at limit stages. In Theorem 5.2, check the case of singular size, where the closures are taken for different cardinals. In Section 7, check that the least moved ordinal is regular and has the stated property. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/krill-tree-erdos-posa/REVIEW.md) gives the digests that were read. The proof uses no computation or Lean formalization.
+Compare [Problems 1.13 to 1.21](https://arxiv.org/pdf/2411.02561v1#page=3) with the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/krill-tree-erdos-posa/PROOF.md). In Lemma 2.2, check that the greedy choice of children also works at limit stages. In Theorem 5.2, check the case of singular size, where the closures are taken for different cardinals. In Section 7, check that the least moved ordinal is regular and has the stated property. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/krill-tree-erdos-posa/REVIEW.md) gives the digests that were read. The written proof uses no computation.
 
 ## Soukup’s problem on girth and homomorphisms
 
@@ -6316,6 +6316,14 @@ The Lean module [`SphericalCapDiscrepancy.lean`](../lean/Conjectures/SphericalCa
 ## Constantinescu’s question on the stability of hyperbolic sewings
 
 The Lean module [`ConstantinescuSewing.lean`](../lean/Conjectures/ConstantinescuSewing.lean) proves that the sewing functions of each conformal type are uniformly dense, so hyperbolic sewings are never stable. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/constantinescu-sewing-stability/FORMALIZATION.md).
+
+## Krill’s problems on trees and the κ-Erdős–Pósa property
+
+The Lean module [`KrillTreeErdosPosa.lean`](../lean/Conjectures/KrillTreeErdosPosa.lean) proves the thresholds for trees and the failure of the equivalence in Problem 1.21. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/krill-tree-erdos-posa/FORMALIZATION.md).
+
+## Erdős–Reddy on rational approximation at a finite limit
+
+The Lean module [`ErdosReddyRational.lean`](../lean/Conjectures/ErdosReddyRational.lean) proves that the errors can tend to zero arbitrarily slowly, and the matching rates under power decay and derivative signs. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-reddy-monotone-rational-approximation/FORMALIZATION.md).
 
 ## Barnea, Ershov and Weigel on infinite sticky subgroups
 

@@ -1,5 +1,13 @@
 # History
 
+## 1 January 2027 — Lean proof on rational approximation at a finite limit
+
+New Lean modules give [a negative answer to Problem 9 of Erdős and Reddy and the matching approximation rates](results/erdos-reddy-monotone-rational-approximation/FORMALIZATION.md).
+
+## 1 January 2027 — Lean proof on Krill’s problems for trees
+
+New Lean modules prove [the thresholds for trees and the failure of the equivalence in Problem 1.21](results/krill-tree-erdos-posa/FORMALIZATION.md), including the theorem of Shelah that the proof uses.
+
 ## 1 January 2027 — Lean proof on the stability of hyperbolic sewings
 
 New Lean modules give [a negative answer to Constantinescu’s question](results/constantinescu-sewing-stability/FORMALIZATION.md) for every sewing function.
