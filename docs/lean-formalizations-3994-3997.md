@@ -1,0 +1,13 @@
+# Lean proofs on zeta coefficients, continued fractions, spherical caps and graph decompositions
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed these four proofs with Claude Opus 5.6. The [formalization guide](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/formalization.md) links the other submissions.
+
+## Three complete results
+
+- [Coffey–Smith conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/coffey-smith/FORMALIZATION.md) ([#3994](https://github.com/1337isnot1337/solved-conjectures/pull/3994)). For each ε strictly between 0 and 1/4, the proposed coefficient bound implies the Riemann hypothesis. Under that hypothesis both signed sets have density zero. This rules out Smith’s conjunction unconditionally. The argument does not decide whether the upper bound alone holds.
+- [Spherical cap discrepancy](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-spherical-cap-discrepancy/FORMALIZATION.md) ([#3996](https://github.com/1337isnot1337/solved-conjectures/pull/3996)). The sharp estimate holds uniformly for logarithmic budgets from 0 to any fixed positive bound. For distinct points it holds for strictly positive budgets. At budget zero the proof gives an upper bound of order √n for minimizers. The sharp order there remains open.
+- [Common graph decompositions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/chung-erdos-graham-ulam-decompositions/FORMALIZATION.md) ([#3997](https://github.com/1337isnot1337/solved-conjectures/pull/3997)). For sufficiently large n, the proof finds the maxima over all edge counts for pairs and for whole families. Each maximum occurs at n − 1 edges. For every fixed family size of at least three, the eventual maximum equals the whole-family maximum. The earlier proof in [#3936](https://github.com/1337isnot1337/solved-conjectures/pull/3936) gives explicit ranges for some bounds.
+
+## A conditional result
+
+[Irrational translates of bounded continued fractions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/simmons-weiss-hausdorff/FORMALIZATION.md) ([#3995](https://github.com/1337isnot1337/solved-conjectures/pull/3995)). For any digit bound N ≥ 2 and any irrational shift, the badly approximable points in the translate have Hausdorff measure zero in the dimension of the original set. The proof takes [Benoist and Quint’s Corollary 1.2(b)](https://annals.math.princeton.edu/wp-content/uploads/annals-v174-n2-p08-p.pdf#page=2) as a hypothesis. It uses the result for two-dimensional lattices. The proof of positive finite measure for the translate does not need that hypothesis.

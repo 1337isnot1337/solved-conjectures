@@ -1,5 +1,7 @@
 # Lean formalization of the Coffey–Smith disproof
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed this Lean formalization with Claude Opus 5.6 in [#3994](https://github.com/1337isnot1337/solved-conjectures/pull/3994).
+
 The module is `CoffeySmith`. The final statement is `CoffeySmith.coffey_smith_conjecture_false`, and it has no hypotheses. All zeta-function input is proved in the module or taken from Mathlib and the shared package; no published theorem is assumed.
 
 [Lean source](../../lean/Conjectures/CoffeySmith.lean), with [zeta estimates](../../lean/Conjectures/CoffeySmith/Zeta.lean), [zeros near a point](../../lean/Conjectures/CoffeySmith/Local.lean) and [the mean square on circles](../../lean/Conjectures/CoffeySmith/Integral.lean).

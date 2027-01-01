@@ -1,5 +1,7 @@
 # Lean formalization of the sharp cap discrepancy estimate
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed this Lean formalization with Claude Opus 5.6 in [#3996](https://github.com/1337isnot1337/solved-conjectures/pull/3996).
+
 The target is the theorem of the written proof on the two questions Erdős asks after (9) of *Problems and results on diophantine approximations* (1964). The Lean development proves (1), (2) and the stated consequences. It assumes no published theorem.
 
 [Lean source](../../lean/Conjectures/SphericalCapDiscrepancy.lean), with submodules in [lean/Conjectures/SphericalCapDiscrepancy](../../lean/Conjectures/SphericalCapDiscrepancy). All names below are in the namespace `SphericalCapDiscrepancy`.

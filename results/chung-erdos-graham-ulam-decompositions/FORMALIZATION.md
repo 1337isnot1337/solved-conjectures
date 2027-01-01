@@ -1,5 +1,7 @@
 # Lean formalization of the two decomposition maxima
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the proof in `CommonDecompositions` with Claude Opus 5.6 in [#3997](https://github.com/1337isnot1337/solved-conjectures/pull/3997).
+
 [Main Lean file](../../lean/Conjectures/CommonDecompositions.lean) and [its submodules](../../lean/Conjectures/CommonDecompositions). The namespace is `CommonDecompositions`. The written argument is [the proof](PROOF.md).
 
 The formalization proves the theorem of Section 1 with no assumed published result and no added axiom.
@@ -18,6 +20,7 @@ Graphs are Mathlib's `SimpleGraph (Fin n)`.
 - `IsCommonDecomposition F r` says that there are graphs $`H_1,\ldots,H_r`$, each with at least one edge, such that every member of $`F`$ is the supremum of pairwise disjoint graphs $`P_1,\ldots,P_r`$ with `P i ≃g H i`. All graphs have the same vertex set, so each part is spanning after adding isolated vertices.
 - `U F` is the least such $`r`$.
 - `graphs n m` is the set of graphs on $`n`$ labelled vertices with $`m`$ edges.
+- `isCommonDecomposition_U` proves that every family `F` contained in `graphs n m` admits a common decomposition with exactly `U F` pieces.
 - `valuesOfSize n k` is the set of values `U F` over sets `F` of $`k`$ graphs in one `graphs n m`. Its greatest element is $`U_k(n)`$.
 - `valuesOfAll n` is the set of values `U (graphs n m)` over the $`m`$ for which `graphs n m` is nonempty. Its greatest element is $`U(n)`$.
 - `T n` is $`\lfloor(2n-1)/3\rfloor`$ and `Q n` is $`\lfloor(3n-1-\sqrt{n-1})/4\rfloor`$.
