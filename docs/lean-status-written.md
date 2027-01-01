@@ -173,7 +173,6 @@ These results have no checked Lean proof of the stated claim or of a step in its
 | Stanley’s tree-isomorphism conjecture: joint core reconstruction | Not formalized | [Recovery of the joint cut profile of a proper core with separated divisible weights from the chromatic symmetric function](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/stanley-joint-core-reconstruction/README.md). |
 | Tutte’s 3-flow conjecture | Not formalized | [Two edge-disjoint routings of a common pairing of odd terminals](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tutte-three-flow/README.md). |
 | Tuza's conjecture | Not formalized | [Transfer across shared-edge interfaces](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tuza-conjecture/README.md). |
-| Tuza’s conjecture: single-spine triangles | Not formalized | [The conflict graph and page blocking for single-spine triangles](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tuza-single-spine-triangles/README.md). |
 | Simultaneous Ulam decompositions in higher uniformity | Not formalized | [Simultaneous bounds for several simple uniform hypergraphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ulam-multiple-decompositions/README.md). |
 
 ## Notes on individual results
@@ -208,7 +207,7 @@ The [rank-three reduction](../results/conforti-cornuejols-rank-three/) and the t
 
 ### Tuza’s conjecture: single-spine triangles
 
-[Proof and audit](../results/tuza-single-spine-triangles/PROOF.md). The factor-two bound holds when each triangle contains at most one edge of triangle multiplicity at least three, with no bound on book sizes or graph degree. Unrestricted conjecture open. Direct written audit only; no independent review or formal verification.
+The [weighted matching lemma, examples and comparison with other sufficient conditions](../results/tuza-single-spine-triangles/PROOF.md) remain outside Lean. The unrestricted conjecture remains open.
 
 ### Invariant subcontinua and the plane fixed-point problem
 

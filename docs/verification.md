@@ -1197,6 +1197,8 @@ The Lean module [`ConfortiCornuejolsRankThree.lean`](../lean/Conjectures/Confort
 
 ## Tuza’s conjecture: single-spine triangles
 
+The Lean module [`TuzaSpine.lean`](../lean/Conjectures/TuzaSpine.lean) proves the packing and cover argument assuming the weighted lemma, and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/tuza-single-spine-triangles/FORMALIZATION.md).
+
 [Proof and audit](../results/tuza-single-spine-triangles/PROOF.md). The factor-two bound holds when each triangle contains at most one edge of triangle multiplicity at least three, with no bound on book sizes or graph degree. Unrestricted conjecture open. Direct written audit only; no independent review or formal verification.
 
 ## Cutoff and mixing profiles on expanders

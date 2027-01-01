@@ -1,5 +1,9 @@
 # History
 
+## 31 December 2026 — Conditional Lean proof for Tuza’s conjecture with one spine per triangle (partial)
+
+A new Lean module proves [the packing and cover argument, assuming the weighted lemma](results/tuza-single-spine-triangles/FORMALIZATION.md).
+
 ## 31 December 2026 — Lean proof of Hadamard completion from sparse cut certificates (partial)
 
 A new Lean module proves [the completion and one-extra-cut theorems](results/hadamard-sparse-cut-certificates/FORMALIZATION.md).

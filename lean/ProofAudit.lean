@@ -21410,7 +21410,12 @@ run_cmd do
     `HadamardCuts.exact_completion,
     `HadamardCuts.certificate_of_completion,
     `HadamardCuts.short_expansion,
-    `HadamardCuts.turn_spec]
+    `HadamardCuts.turn_spec,
+    `TuzaSpine.packing_cover,
+    `TuzaSpine.no_triangle_component,
+    `TuzaSpine.tuza_single_spine,
+    `TuzaSpine.packing_cover_spines,
+    `TuzaSpine.tuza_single_spine_slack]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

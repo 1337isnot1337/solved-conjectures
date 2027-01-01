@@ -1,6 +1,6 @@
 # Tuza’s conjecture when no triangle has two high-multiplicity edges
 
-**Status:** Proved restricted theorem; the unrestricted conjecture remains open. Direct written audit only; no independent mathematical review, formal verification, or priority claim.
+**Status:** Proved restricted theorem; the unrestricted conjecture remains open. The original written self-audit predates the [partial Lean formalization](FORMALIZATION.md), which assumes the weighted matching lemma. No independent mathematical review or priority claim.
 
 Let G be a finite simple graph. As usual, let ν be the maximum number of pairwise edge-disjoint triangles and let τ be the minimum size of a set of edges meeting every triangle.
 
