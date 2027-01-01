@@ -2940,4 +2940,15 @@ import Conjectures.JohansenHellesethKholosha
 import Conjectures.GtzExpansionMatching
 import Conjectures.ErdosNathansonSimultaneousOrders
 import Conjectures.LyonGammaMedian
+import Conjectures.CellularCoarseStructures
+import Conjectures.MaximalTriangleFreeColourings
+import Conjectures.UlamDecompositions
+import Conjectures.WoodallSinkInterfaces
+import Conjectures.GallaiBlowups
+import Conjectures.RecoloringFibers
+import Conjectures.NestedLabelPacking
+import Conjectures.FiveCoverBoundary
+import Conjectures.FiveCoverSigned
+import Conjectures.HighDegreeCores
+import Conjectures.AutotopismStrata
 import Conjectures.KernelBarrier
