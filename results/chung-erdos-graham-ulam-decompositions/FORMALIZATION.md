@@ -2,7 +2,7 @@
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3936) with Claude.
 
-**Status: partial.** Lean proves the lower bounds of the [written theorem](PROOF.md) and the matching upper bound for every edge count up to $`n-3+j`$, where $`j`$ is the largest number of odd components at $`n-1`$ edges and is about $`n/2`$. The only axioms used are `propext`, `Classical.choice` and `Quot.sound`.
+**Status: partial.** Lean proves the lower bounds in the [written theorem](PROOF.md). For $`n\ge20`$ it also proves the upper bound for the whole family through $`n-3+j`$ edges. Here $`j`$ is the largest possible number of components with an odd number of edges in a graph on $`n`$ vertices with $`n-1`$ edges. The proofs use only `propext`, `Classical.choice` and `Quot.sound`.
 
 [Lean source](../../lean/Conjectures/UlamDecompositions.lean), with the parts in [lean/Conjectures/UlamDecompositions](../../lean/Conjectures/UlamDecompositions).
 
@@ -27,7 +27,9 @@ theorem exists_pair_minimum (hn : 4 ≤ n) :
     ∃ s ∈ kGraphMinima n 2, (2 * n - 1) / 3 ≤ s
 ```
 
-Here `familyValue n` is $`\lfloor(3n-1-\sqrt{n-1})/4\rfloor`$ and `oddMax n` is $`j`$. The thresholds are explicit.
+Here `familyValue n` is $`\lfloor(3n-1-\sqrt{n-1})/4\rfloor`$ and `oddMax n` is $`j`$. The two membership statements quantify over the edge count. Both proofs use $`n-1`$ edges. For fixed $`k`$ the proof requires $`3\le k`$ and $`n\ge\max(20,k)`$. The proof for the full family requires $`n\ge20`$. The lower bound for pairs starts at four vertices.
+
+Section 5 gives the formula for $`j`$. Lean uses that arithmetic expression in `oddMax` and bounds the edges left by a maximum packing of two-edge paths.
 
 ## The written proof, step by step
 

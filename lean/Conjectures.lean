@@ -2940,4 +2940,6 @@ import Conjectures.JohansenHellesethKholosha
 import Conjectures.GtzExpansionMatching
 import Conjectures.ErdosNathansonSimultaneousOrders
 import Conjectures.LyonGammaMedian
+import Conjectures.CellularCoarseStructures
+import Conjectures.MaximalTriangleFreeColourings
 import Conjectures.UlamDecompositions

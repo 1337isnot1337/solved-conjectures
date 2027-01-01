@@ -35,7 +35,7 @@ For each fixed $`k\ge3`$ the deficit from $`3n/4`$ grows as $`\sqrt n/4`$. This 
 For the whole family the same deficit agrees with the final bounds on p. 178 of the 1984 paper but differs from the bounded error announced on p. 172, <https://users.renyi.hu/~p_erdos/1984-08.pdf#page=2>. The pair formula differs from the strict lower estimate on p. 178. Section 10 of the proof checks both comparisons directly.
 
 OpenAI Codex developed and wrote the argument. Separate OpenAI Codex reviews checked the underlying mathematics and the sources. The written proof is formalized only in part and has no external refereeing. It leaves small orders and the separate question for a prescribed quadratic edge count untreated.
-**Lean status:** partial. [Lean proves](FORMALIZATION.md) the lower bounds and the upper bound for edge counts up to $`n-3+j`$, where $`j`$ is about $`n/2`$. It does not prove the upper bounds over all edge counts. The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/chung-erdos-graham-ulam-decompositions) states the full theorem.
+**Lean status:** partial. [Lean proves](FORMALIZATION.md) the lower bounds. For $`n\ge20`$ it also gives the upper bound for the whole family for edge counts up to $`n-3+j`$, where $`j`$ is about $`n/2`$. It does not prove the upper bounds over all edge counts. The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/chung-erdos-graham-ulam-decompositions) states the full theorem.
 
 <details>
 <summary>Citation</summary>

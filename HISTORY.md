@@ -4,6 +4,14 @@
 
 New Lean modules prove [the lower bounds and the upper bound up to n − 3 + j edges](results/chung-erdos-graham-ulam-decompositions/FORMALIZATION.md) for the maxima of Chung, Erdős and Graham.
 
+## 31 December 2026 — Lean proof on maximal triangle-free colourings (partial)
+
+New Lean modules prove [the category bounds and the CH constructions](results/maximal-triangle-free-colourings/FORMALIZATION.md) for the questions of Lambie-Hanson and Soukup.
+
+## 31 December 2026 — Lean proof on cellular coarse structures (partial)
+
+New Lean modules prove [the answers to Problems 2.7 and 2.10 of Banakh and Protasov](results/cellular-coarse-structures/FORMALIZATION.md), and the step of the answer to Problem 2.9 that is a theorem of ZFC.
+
 ## 30 December 2026 — Lean proof of Lyon's conjecture
 
 New Lean modules prove [that the transformed gamma median decreases strictly](results/lyon-gamma-median/FORMALIZATION.md) for every positive shape.

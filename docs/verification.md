@@ -177,6 +177,8 @@ The Lean module [`HausdorffMeasuresPlaneLine.lean`](../lean/Conjectures/Hausdorf
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cellular-coarse-structures/PROOF.md) is written. It quotes Blass on interval partitions, Miller on rapid ultrafilters in Laver’s model and a lower bound of Banakh. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cellular-coarse-structures/REVIEW.md) gives the reviewed version, the points checked, the comparison with these sources and the search for earlier work.
 
+The Lean module [`CellularCoarseStructures.lean`](../lean/Conjectures/CellularCoarseStructures.lean) proves the answers to Problems 2.7 and 2.10, and that a large cellular locally finite structure gives a rapid ultrafilter, without assuming published theorems. The consistency statements are not formalized. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/cellular-coarse-structures/FORMALIZATION.md).
+
 ## Banakh–Protasov on thin partitions for permutation groups
 
 The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/thin-partitions-on-omega/PROOF.md) is written. It quotes Theorem 6.3 of the source for the models in which an example exists. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/thin-partitions-on-omega/REVIEW.md) gives the reviewed version, the points checked and the search for earlier work.
@@ -3527,6 +3529,8 @@ Run `python3 -I -B results/random-cayley-independence/check_thinning.py`, `pytho
 
 Compare [Problems 5.3–5.5](https://arxiv.org/pdf/2002.02480v2#page=15) and [Winter School Question 4](https://www.winterschool.eu/files/1311-Problem_Session.pdf#page=2) with the [two proofs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/maximal-triangle-free-colourings/README.md). In the [CH construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/maximal-triangle-free-colourings/COLUMNS.md), check that each processed colour requiring a witness has one even when an exceptional vertex uses that colour first. In the [Sacks construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/maximal-triangle-free-colourings/SACKS.md), check the shared factors, the finite avoidances in the countable model and the joint test on pairs in (10). The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/maximal-triangle-free-colourings/REVIEW.md) gives both proof digests and the independent written checks. No computation or Lean formalisation is involved.
 
+The Lean module [`MaximalTriangleFreeColourings.lean`](../lean/Conjectures/MaximalTriangleFreeColourings.lean) proves the bounds in Theorem 1 without extra hypotheses and the construction in Theorem 2 under CH. For Problem 5.5 it proves that every triangle-free colouring on at most ℵ₁ vertices extends if the covering number of the meagre ideal exceeds ℵ₁. The Sacks model is not formalized. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/maximal-triangle-free-colourings/FORMALIZATION.md).
+
 ## Lambie-Hanson–Uhrik’s regressive Hajnal–Máté problem
 
 Compare [Question 6.3](https://arxiv.org/pdf/2312.01828v1#page=15) with the [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/regressive-hajnal-mate/SEPARATION.md). At a successor stage, check the two equality cases separately from the finite exceptional neighborhoods. At a limit stage, check that the two finite supports intersect only in the bounded root. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/regressive-hajnal-mate/REVIEW.md) gives the proof digest, the three written reviews and the final coloring check. The argument uses no computation or Lean formalization.
@@ -5184,8 +5188,10 @@ requires that every module was replayed exactly once. Each group uploads only it
 build directory. The final job requires all eight groups from the same run and
 stops if any file would overwrite another. It builds the aggregate roots, runs
 the complete audit and checks that the groups contain every accepted module.
-Each stage must pass before the full check can succeed. The aggregate build and audit use a
-12 GiB limit without changing the checked-in Lake configuration.
+Each stage must pass before the full check can succeed. The temporary Lake
+configuration gives the Conjectures build a 12 GiB limit. Both the build of
+`ProofAudit` and its separate run with warnings treated as errors have a
+14 GiB limit. The checked-in Lake configuration stays unchanged.
 
 `scripts/replay_lean.py` checks that the replay list exactly matches the project
 source-import closure. It stages those compiled objects, including their server
@@ -6603,4 +6609,4 @@ python3 -B docs/research-results/skew-schur-width-interlacing/verify_width_inter
 
 ## Common graph decompositions
 
-The Lean module [`UlamDecompositions.lean`](../lean/Conjectures/UlamDecompositions.lean) proves the lower bounds of the written theorem and the upper bound for edge counts up to n − 3 + j. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/chung-erdos-graham-ulam-decompositions/FORMALIZATION.md).
+The Lean module [`UlamDecompositions.lean`](../lean/Conjectures/UlamDecompositions.lean) proves the lower bounds and, for n ≥ 20, the upper bound for the whole family through n − 3 + j edges. Among graphs with n vertices and n − 1 edges, j is the largest number of components with an odd number of edges. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/chung-erdos-graham-ulam-decompositions/FORMALIZATION.md).
