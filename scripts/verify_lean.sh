@@ -12951,6 +12951,43 @@ modules=(
   Conjectures.GallaiBlowups
   Conjectures.RecoloringFibers
   Conjectures.NestedLabelPacking
+  Conjectures.FiveCoverBoundary
+  Conjectures.FiveCoverSigned
+  Conjectures.HighDegreeCores
+  Conjectures.AutotopismStrata
+  Conjectures.KernelBarrier
+  Conjectures.PentagonHalfFlows
+  Conjectures.BanachTverberg
+  Conjectures.VizingProjections
+  Conjectures.ReedSubstitution
+  Conjectures.HadamardCuts
+  Conjectures.TuzaSpine
+  Conjectures.CubicCoverWeight
+  Conjectures.TuzaInterfaces
+  Conjectures.DihedralDisplacement
+  Conjectures.EndpointLifts
+  Conjectures.ThreeFlowRoutings
+  Conjectures.TotalColouringMatching
+  Conjectures.PartialOvoidStrictness
+  Conjectures.StanleyCoreProfile
+  Conjectures.TuranPrimeMultiples
+  Conjectures.PlateauedAPNSymmetry
+  Conjectures.FanGainFiveLists
+  Conjectures.NonMainSpectralWidth
+  Conjectures.DiagonallyDominantPowers
+  Conjectures.TreeChromaticRamsey
+  Conjectures.PathPerfectThreeIsolates
+  Conjectures.PathPerfectTenColors
+  Conjectures.PathPerfectForest
+  Conjectures.PathPerfectTen
+  Conjectures.GatedEntropyInfluence
+  Conjectures.HajosSplicing
+  Conjectures.GyiresRankTwo.Analytic
+  Conjectures.GyiresRankTwo.Bernoulli
+  Conjectures.GyiresRankTwo.Gram
+  Conjectures.GyiresRankTwo.Counts
+  Conjectures.GyiresRankTwo.Peak
+  Conjectures.GyiresRankTwo.Main
   Conjectures.LinearArboricityBlowups
 )
 # Build proof modules one at a time so independent certificate reductions do

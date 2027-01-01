@@ -1,6 +1,6 @@
 # Loebl–Komlós–Sós conjecture: high-degree cores and leaf absorption
 
-**Status.** Restricted results for all tree sizes. The unrestricted median-degree conjecture is not resolved here. The proofs were checked directly in writing; no independent mathematical review or formal verification. No priority claim.
+**Status.** Restricted results for all tree sizes. The unrestricted median-degree conjecture remains open. The original written self-audit predates a [partial Lean formalization](FORMALIZATION.md) of leaf absorption and the deletion inequality. The density results remain outside Lean. No independent mathematical review or priority claim.
 
 Let $`G`$ be a nonempty finite simple graph and $`T`$ a tree with $`k\ge 1`$ edges. Set $`H=\{x:d_G(x)\ge k\}`$, $`L=V(G)\setminus H`$, and write $`h=|H|`$, $`l=|L|`$. Non-induced embeddings are meant throughout.
 

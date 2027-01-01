@@ -2,7 +2,7 @@
 
 **Status:** Partial result on an open problem.
 
-**Lean status:** partial. [Lean covers](FORMALIZATION.md) the bound for odd fibre size. No independent review or priority claim.
+**Lean status:** partial. [Lean covers](FORMALIZATION.md) the upper bound for odd fibre sizes under the anchor conditions. No independent review or priority claim.
 
 Suitable prescribed cycle anchors yield the exact linear-arboricity bound on independent uniform blow-ups. Odd multiplicity uses difference-transversal matchings, while even multiplicity uses paired defects and a cycle repair.
 
