@@ -1,5 +1,9 @@
 # History
 
+## 31 December 2026 — Lean proof of representative-cross projections for domination (partial)
+
+A new Lean module proves [the representative-cross lemma and its averaging bound](results/vizing-representative-projections/FORMALIZATION.md).
+
 ## 31 December 2026 — Lean proofs of no-dimensional Tverberg constants (partial)
 
 A new Lean module proves [the supremum-norm value, the universal ceiling and the even value in finite-dimensional ℓ₁](results/polyanskii-banach-tverberg/FORMALIZATION.md).

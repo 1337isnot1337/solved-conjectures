@@ -177,7 +177,6 @@ These results have no checked Lean proof of the stated claim or of a step in its
 | Tuza's conjecture | Not formalized | [Transfer across shared-edge interfaces](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tuza-conjecture/README.md). |
 | Tuza’s conjecture: single-spine triangles | Not formalized | [The conflict graph and page blocking for single-spine triangles](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/tuza-single-spine-triangles/README.md). |
 | Simultaneous Ulam decompositions in higher uniformity | Not formalized | [Simultaneous bounds for several simple uniform hypergraphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ulam-multiple-decompositions/README.md). |
-| Vizing’s domination conjecture: representative-cross projections | Not formalized | [Representative projections for domination-preserving quotients](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/vizing-representative-projections/README.md). |
 
 ## Notes on individual results
 
@@ -333,7 +332,7 @@ The [upper bound](../results/random-order-online-matching/) and [perfect-matchin
 
 ### Vizing’s domination conjecture: representative-cross projections
 
-[Written proof and audit](../results/vizing-representative-projections/PROOF.md). No Lean formalization or independent review. Exact restricted theorem, not an unrestricted resolution.
+The [one-sided saturation argument](../results/vizing-representative-projections/ONE-SIDED-SATURATION.md), [neighborhood blocks](../results/vizing-representative-projections/NEIGHBORHOOD-BLOCK-PACKING.md) and [multifactor and rook bounds](../results/vizing-representative-projections/MULTIFACTOR-AND-ROOK-BOUNDARY.md) remain outside the main Lean package.
 
 ### Self-avoiding walks on the square lattice
 
