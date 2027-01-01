@@ -3014,3 +3014,4 @@ import Conjectures.SymmetricPowersFixedDegree
 import Conjectures.PythagoreanAverages
 import Conjectures.GeodesicIntersectionEntropy
 import Conjectures.PartialCubeProfiles
+import Conjectures.ErdosPurdyTriangleShapes

@@ -21832,7 +21832,18 @@ run_cmd do
     `PartialCubeProfiles.Hpb_not_flat,
     `PartialCubeProfiles.origin_stable,
     `PartialCubeProfiles.region_lim,
-    `PartialCubeProfiles.moving_cube_limits]
+    `PartialCubeProfiles.moving_cube_limits,
+    `ErdosPurdyTriangleShapes.eventual_maxima_in_even_dimensions,
+    `ErdosPurdyTriangleShapes.balanced_entries,
+    `ErdosPurdyTriangleShapes.scores_eq,
+    `ErdosPurdyTriangleShapes.extremizers_on_circles,
+    `ErdosPurdyTriangleShapes.congruent_equilateral_equality,
+    `ErdosPurdyTriangleShapes.similar_equilateral_equality,
+    `ErdosPurdyTriangleShapes.exceptional_cases,
+    `ErdosPurdyTriangleShapes.exceptional_shapes_unbounded,
+    `ErdosPurdyTriangleShapes.minimizers_table,
+    `ErdosPurdyTriangleShapes.score_expansion,
+    `ErdosPurdyTriangleShapes.minimizers_ties]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
