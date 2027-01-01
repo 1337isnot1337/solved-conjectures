@@ -1,6 +1,6 @@
 # Lean verification of the rank-two case
 
-[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed this formalization with Claude. The sources are in [`lean/Conjectures/GyiresRankTwo`](../../lean/Conjectures/GyiresRankTwo/).
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed this formalization with Claude Sonnet 5.6 in [#3981](https://github.com/1337isnot1337/solved-conjectures/pull/3981). The sources are in [`lean/Conjectures/GyiresRankTwo`](../../lean/Conjectures/GyiresRankTwo/).
 
 ## Statement checked
 
@@ -21,9 +21,11 @@ theorem gyires_rank_two (cut : CutBound n) (n16 : 16 ≤ n) {A : Matrix (Fin n) 
 
 ## What Lean proves
 
+The analytic, Bernoulli, Gram, central and peak estimates use no cut estimate.
+
 - [`Analytic.lean`](../../lean/Conjectures/GyiresRankTwo/Analytic.lean): the Stirling remainder bounds used and `√(2πs) e^{-s} I₀(s) < 59/50`.
 - [`Bernoulli.lean`](../../lean/Conjectures/GyiresRankTwo/Bernoulli.lean): the Fourier estimate for two independent Bernoulli sums.
-- [`Gram.lean`](../../lean/Conjectures/GyiresRankTwo/Gram.lean): the [Gram bound](gram.md) for every centred vector (`gram_bound`).
+- [`Gram.lean`](../../lean/Conjectures/GyiresRankTwo/Gram.lean): the [Gram bound](gram.md) for centred vectors of squared norm equal to the order, in orders at least 16, with the Gram parameter in [0, 1) (`gram_bound`).
 - [`Counts.lean`](../../lean/Conjectures/GyiresRankTwo/Counts.lean) and [`Peak.lean`](../../lean/Conjectures/GyiresRankTwo/Peak.lean): the [central probability and binomial peak bounds](counts.md).
 - [`Main.lean`](../../lean/Conjectures/GyiresRankTwo/Main.lean): the coordinates, the reduction to vectors with equal interior entries, the entropy bound on such vectors from `CutBound`, the range comparisons and the theorem.
 

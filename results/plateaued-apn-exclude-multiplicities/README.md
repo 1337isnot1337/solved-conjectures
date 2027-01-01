@@ -11,4 +11,4 @@
 
 The minimum in the exceptional subspace without added hypotheses remains open. These results do not supply the general improvement or infinite family asked for in [Open Problem 8.2](https://arxiv.org/pdf/2509.02280v3#page=26).
 
-**Lean status:** none. The [audit](AUDIT.md) separates the written arguments from the [finite checks](check.py), the [scalar tests](check_scalars.py) and the [quotient tests](check_quotient.py). Follow the [research discussion](https://github.com/1337isnot1337/solved-conjectures/issues/1753) for the remaining question.
+**Lean status:** partial. Lean proves the bounds from odd dependencies and from symmetries ([formalization scope](FORMALIZATION.md)). The [audit](AUDIT.md) separates the written arguments from the [finite checks](check.py), the [scalar tests](check_scalars.py) and the [quotient tests](check_quotient.py). Follow the [research discussion](https://github.com/1337isnot1337/solved-conjectures/issues/1753) for the remaining question.

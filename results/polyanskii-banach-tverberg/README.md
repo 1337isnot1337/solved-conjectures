@@ -2,6 +2,8 @@
 
 OpenAI Codex and [Cinna Davis](https://itsdavis.com/), 27 December 2026
 
+**Lean status:** partial. [Lean checks the universal ceiling, the supremum-norm bounds and a finite-dimensional ℓ₁ construction](FORMALIZATION.md).
+
 **Open Problem 27 of [Alexander Polyanskii](https://arxiv.org/pdf/2506.13451v1.pdf#page=12) holds for $`\ell_\infty`$ and fails for $`\ell_1`$ whenever $`k \ge 4`$; the same threshold holds for its inter-color companion, and the zero-sum hyperplane $`\ell_1^0`$ attains the universal upper bound $`(k - 1)/k`$ in Open Problem 29 for all parameters in both normalizations.**
 
 For $`k\ge 2`$ and $`r\ge 1`$, consider any $`r`$ pairwise disjoint $`k`$-point sets $`Q_1,\ldots,Q_r`$ in a nonzero real Banach space $`X`$. Partition their union into $`k`$ parts $`P_a`$, each containing one point from every $`Q_j`$. Take the infimum of the radii of closed balls meeting every $`\mathop{\mathrm{conv}} P_a`$ over all such partitions and centers. Divide by $`\max_j \mathop{\mathrm{diam}}_X Q_j`$. The supremum over the choices of the sets is $`R_c(X,k,r)`$. For $`r\ge 2`$, using the inter-color diameter $`\max\{\|x-y\|_X:x\in Q_i,\,y\in Q_j,\,i\ne j\}`$ gives $`R_c'(X,k,r)`$.
@@ -64,7 +66,7 @@ This settles Open Problems 27 and 29 of [`arXiv:2506.13451v1`](https://arxiv.org
 - [Independent written review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polyanskii-banach-tverberg/REVIEW.md)
 - [Research issue](https://github.com/1337isnot1337/solved-conjectures/issues/3191)
 
-The main arguments were developed with Google Gemini (Gemini Neon) and checked independently by two OpenAI Codex sessions (the first also contributed the classical hyperplane maximizer $`\ell_1^0`$, which the second checked independently), alongside an exact rational-arithmetic check script on finite cases. There is no Lean formalization.
+The main arguments were developed with Google Gemini (Gemini Neon) and checked independently by two OpenAI Codex sessions (the first also contributed the classical hyperplane maximizer $`\ell_1^0`$, which the second checked independently), alongside an exact rational-arithmetic check script on finite cases.
 
 <details>
 <summary>Citation</summary>
