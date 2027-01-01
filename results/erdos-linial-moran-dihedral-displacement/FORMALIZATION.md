@@ -1,5 +1,7 @@
 # Lean formalization
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3958) with Claude.
+
 [`DihedralDisplacement.lean`](../../lean/Conjectures/DihedralDisplacement.lean) checks the matching construction of Section 8 of the [written proof](PROOF.md). It is partial. The upper bound on the last exceptional length and the exceptional count are not formalized.
 
 ## Definitions
@@ -11,7 +13,7 @@
 | Theorem | Statement |
 | --- | --- |
 | `radius_eq` | Let `t ≥ 2`, `M = t(t+1)/2 - 1 + 2t` and `k ≥ M²`. For `k(k-1) ≤ n ≤ k(k-1) + 2t - 2` both radii equal `n - k`. |
-| `cyclicRadius_le` | For `k ≥ 2` and `k(k-1) ≤ n` the cyclic radius is at most `n - k`. |
+| `cyclicRadius_le` | For `k ≥ 2` and `k(k-1) ≤ n`, the cyclic radius is at most `n - k`. |
 | `dihedralRadius_le_cyclicRadius` | Allowing reversal never increases the radius. |
 
 In the notation of the written theorem, `radius_eq` shows that the last exceptional length satisfies `N(k) ≥ k(k-1) + 2t - 2` for each admissible `t`. The written proof takes the largest such `t`, which is `√2 k^(1/4) + O(1)`. Lean does not check that asymptotic step.
@@ -30,6 +32,4 @@ On 31 December 2026 we searched the shared `lean` package, `integrations/`, `res
 
 ## Checks
 
-The module builds with warnings as errors, and `scripts/verify_lean_target.py` passes on the theorems above: only `propext`, `Classical.choice` and `Quot.sound`, with stock-kernel replay. No independent review of the statements has been made.
-
-[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3958) with Claude.
+The module builds with warnings as errors, and `scripts/verify_lean_target.py` passes on the theorems above: only `propext`, `Classical.choice` and `Quot.sound`, with stock-kernel replay. The displacement and radius definitions match the three mission definitions. The written result has had no external refereeing.

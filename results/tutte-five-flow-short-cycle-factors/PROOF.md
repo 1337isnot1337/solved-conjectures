@@ -1,6 +1,6 @@
 # Tutte's 5-flow conjecture: prescribed short-cycle half-flow pairs
 
-**Scope.** Restricted theorem and exact criterion for Rajník's stronger half-flow-pair approach to Tutte's 5-flow conjecture. These are not an unrestricted 5-flow result or a claim that this approach is necessary for a 5-flow. Direct written audit only; no independent mathematical review, formal verification, or priority claim.
+**Scope.** Restricted theorem and exact criterion for Rajník’s stronger half-flow-pair approach to Tutte’s 5-flow conjecture. The original written self-audit predates the [partial Lean formalization](FORMALIZATION.md) of the pentagon criterion. This approach gives a sufficient condition for a 5-flow. Necessity and the unrestricted conjecture do not follow. No independent mathematical review or priority claim.
 
 ## Definitions and results
 

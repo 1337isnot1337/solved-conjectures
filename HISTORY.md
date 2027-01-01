@@ -4,6 +4,82 @@
 
 A new Lean module proves [the matching construction for rotation and reversal](results/erdos-linial-moran-dihedral-displacement/FORMALIZATION.md).
 
+## 31 December 2026 — Lean proof of Tuza interface gluing theorems (partial)
+
+Lean now checks [packing and conditional cover bounds across shared edges](results/tuza-conjecture/FORMALIZATION.md). Transfer uses local cover bounds. The step from submodularity to the packing equality remains a written argument.
+
+## 31 December 2026 — Lean proof of the fractional cycle double cover weight bound (partial)
+
+A new Lean module proves [the weight bound 27n/65 from the short-cycle structure](results/erdos-gyarfas-mixed-cycle-double-covers/FORMALIZATION.md).
+
+## 31 December 2026 — Conditional Lean proof for Tuza’s conjecture with one spine per triangle (partial)
+
+A new Lean module proves [the packing and cover argument, assuming the weighted lemma](results/tuza-single-spine-triangles/FORMALIZATION.md).
+
+## 31 December 2026 — Lean proof of Hadamard completion from sparse cut certificates (partial)
+
+A new Lean module proves [the completion and one-extra-cut theorems](results/hadamard-sparse-cut-certificates/FORMALIZATION.md).
+
+## 31 December 2026 — Lean proof of uniform substitution for Reed’s bound (partial)
+
+A new Lean module proves [the colour reduction and the uniform replacement theorem](results/reed-chromatic-substitution-surplus/FORMALIZATION.md).
+
+## 31 December 2026 — Lean proof of representative-cross projections for domination (partial)
+
+A new Lean module proves [the representative-cross lemma and its averaging bound](results/vizing-representative-projections/FORMALIZATION.md).
+
+## 31 December 2026 — Lean proofs of no-dimensional Tverberg constants (partial)
+
+A new Lean module proves [the supremum-norm value, the universal ceiling and the even value in finite-dimensional ℓ₁](results/polyanskii-banach-tverberg/FORMALIZATION.md).
+
+## 31 December 2026 — Lean proof of the pentagon half-flow criterion (partial)
+
+A new Lean module proves that [a pentagon factor carries a compatible half-flow pair exactly when its quotient is bipartite](results/tutte-five-flow-short-cycle-factors/FORMALIZATION.md).
+
+## 31 December 2026 — Lean proof on the kernel-method barrier for list edge-colouring (partial)
+
+A new Lean module proves that [a kernel-perfect line orientation at the exact budget forces bipartiteness](results/list-edge-coloring/FORMALIZATION.md).
+
+## 31 December 2026 — Lean proof on autotopism strata of Latin squares (partial)
+
+A new Lean module proves [the sign criterion and the quotient lift counts](results/alon-tarsi-autotopism-signed-strata/FORMALIZATION.md).
+
+## 31 December 2026 — Lean proof on tree embeddings around high-degree cores (partial)
+
+A new Lean module proves [leaf absorption, a non-edge relay and a deletion inequality](results/loebl-komlos-sos-high-degree-cores/FORMALIZATION.md).
+
+## 31 December 2026 — Lean proof on boundary replacements for five-cycle double covers (partial)
+
+For `d ≥ 3`, [Lean checks the ordinary boundary criterion and a signed four-port construction](results/five-cycle-double-cover-universal-boundary/FORMALIZATION.md). The ordinary network has `19d − 36` vertices. The signed network uses sixteen vertices and five colours.
+
+## 31 December 2026 — Lean proof on tree packing with nested labels (partial)
+
+[Lean checks when supplied nested labellings pack by reflections and translations](results/gyarfas-lehel-nested-label-packing/FORMALIZATION.md).
+
+## 31 December 2026 — Lean proof on recolouring through fibres (partial)
+
+[Lean checks exact distances under balance and the bounds for domination and merging](results/cereceda-weighted-recoloring-fibers/FORMALIZATION.md). The merging result allows different quotient path costs up to a common bound.
+
+## 31 December 2026 — Lean proof on path decompositions of blow-ups (partial)
+
+[Lean proves path lifting and the cycle lower bound](results/gallai-uniform-independent-blowups/FORMALIZATION.md) for every positive fibre size. The matching upper bound holds in Lean for even cycle length or odd fibre size.
+
+## 31 December 2026 — Lean proof on balanced single-sink interfaces (partial)
+
+A new Lean module proves [the capping and gluing theorem for disjoint dijoins](results/woodall-balanced-sink-interfaces/FORMALIZATION.md).
+
+## 31 December 2026 — Lean proof on common graph decompositions (partial)
+
+New Lean modules prove [the lower bounds and the upper bound up to n − 3 + j edges](results/chung-erdos-graham-ulam-decompositions/FORMALIZATION.md) for the maxima of Chung, Erdős and Graham.
+
+## 31 December 2026 — Lean proof on maximal triangle-free colourings (partial)
+
+New Lean modules prove [the category bounds and the CH constructions](results/maximal-triangle-free-colourings/FORMALIZATION.md) for the questions of Lambie-Hanson and Soukup.
+
+## 31 December 2026 — Lean proof on cellular coarse structures (partial)
+
+New Lean modules prove [the answers to Problems 2.7 and 2.10 of Banakh and Protasov](results/cellular-coarse-structures/FORMALIZATION.md), and the step of the answer to Problem 2.9 that is a theorem of ZFC.
+
 ## 30 December 2026 — Lean proof of Lyon's conjecture
 
 New Lean modules prove [that the transformed gamma median decreases strictly](results/lyon-gamma-median/FORMALIZATION.md) for every positive shape.
