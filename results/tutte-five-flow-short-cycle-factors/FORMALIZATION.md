@@ -30,6 +30,8 @@ The involution is not assumed to have no fixed points. A fixed stub makes both s
 
 ## Boundary criterion, hexagons and smoothing
 
+These were added in [a second pull request](https://github.com/1337isnot1337/solved-conjectures/pull/3984).
+
 [`HalfFlowFactors.lean`](../../lean/Conjectures/HalfFlowFactors.lean) builds on the module above and adds further statements of the written proof. A `Factor ι` is a family of factor cycles of positive lengths `len p`, together with an involution `mate` without fixed points on their vertices. `G.Compatible` asks for matching values `b` of magnitude 2 or 3, opposite at the two ends of each matching edge, and factor values `y` of magnitude at most 3 that conserve flow. A family of values `Fits` a cycle when its total is zero and its prefix sums lie in a window of width six. `Reach` follows matching edges and the pairs of consecutive ports on even cycles.
 
 | Theorem | Statement |
