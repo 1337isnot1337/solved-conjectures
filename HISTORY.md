@@ -1,5 +1,9 @@
 # History
 
+## 1 January 2027 — Lean proof on the stability of hyperbolic sewings
+
+New Lean modules give [a negative answer to Constantinescu’s question](results/constantinescu-sewing-stability/FORMALIZATION.md) for every sewing function.
+
 ## 1 January 2027 — Lean proof on common graph decompositions completed
 
 New Lean modules prove [both maxima of Chung, Erdős and Graham](results/chung-erdos-graham-ulam-decompositions/FORMALIZATION.md) over the possible edge counts for all sufficiently large n. Both maxima occur at n − 1 edges. The new proofs complete the partial formalization of 31 December.

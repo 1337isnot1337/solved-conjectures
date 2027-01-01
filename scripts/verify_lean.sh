@@ -13042,6 +13042,35 @@ modules=(
   Conjectures.CommonDecompositions.Stars
   Conjectures.CommonDecompositions.Steinitz
   Conjectures.CommonDecompositions
+  Conjectures.ConstantinescuSewing.Basic
+  Conjectures.ConstantinescuSewing.BoundaryExtension
+  Conjectures.ConstantinescuSewing.BoundaryInjective
+  Conjectures.ConstantinescuSewing.BoundaryLocal
+  Conjectures.ConstantinescuSewing.Chart
+  Conjectures.ConstantinescuSewing.Choice
+  Conjectures.ConstantinescuSewing.Comb
+  Conjectures.ConstantinescuSewing.CombTopology
+  Conjectures.ConstantinescuSewing.Compare
+  Conjectures.ConstantinescuSewing.Construction
+  Conjectures.ConstantinescuSewing.Contract
+  Conjectures.ConstantinescuSewing.CutStrip
+  Conjectures.ConstantinescuSewing.Embedding
+  Conjectures.ConstantinescuSewing.EndType
+  Conjectures.ConstantinescuSewing.Grid
+  Conjectures.ConstantinescuSewing.HalfPlane
+  Conjectures.ConstantinescuSewing.HalfStrip
+  Conjectures.ConstantinescuSewing.Model
+  Conjectures.ConstantinescuSewing.Reflection
+  Conjectures.ConstantinescuSewing.Regular
+  Conjectures.ConstantinescuSewing.RiemannMap
+  Conjectures.ConstantinescuSewing.Sewing
+  Conjectures.ConstantinescuSewing.Structure
+  Conjectures.ConstantinescuSewing.Surface
+  Conjectures.ConstantinescuSewing.Tiling
+  Conjectures.ConstantinescuSewing.Uniform
+  Conjectures.ConstantinescuSewing.Weld
+  Conjectures.ConstantinescuSewing.Zigzag
+  Conjectures.ConstantinescuSewing
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
