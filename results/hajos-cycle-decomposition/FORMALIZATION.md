@@ -15,6 +15,10 @@ It proves the following.
 
 The two bounded decompositions are hypotheses. The written proof obtains them from the assumption that every even multigraph of smaller weight meets the bound. The Lean theorem also takes the routes as given paths, names the two cut edges of each apex cycle through functions `first` and `second`, and asks that the `Y` shore be nonempty and that neither shore have loops. The number of cut edges need not be written as `2k`, since the decomposition of the apex graph already forces it to be even.
 
+## Related Lean on the research branch
+
+[TwoOmissions.lean](https://github.com/1337isnot1337/solved-conjectures/blob/0972242df/research/hajos-cycle-decomposition/TwoOmissions.lean) on the `research` branch checks the choice of two disjoint paths, the boundary pairing and the cycle count for the two-omission argument. It does not build cycle decompositions of a graph, and the module here does not reuse it.
+
 ## Not covered
 
 - The induction itself: that the apex graph and the reduced side are even and have smaller weight.
