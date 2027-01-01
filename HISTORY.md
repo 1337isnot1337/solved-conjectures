@@ -1,5 +1,9 @@
 # History
 
+## 31 December 2026 — Lean proof of a joint cut profile theorem for Stanley’s tree conjecture (partial)
+
+A new Lean module proves [that the joint weight and order profile of a tree’s core is determined under arithmetic separation](results/stanley-joint-core-reconstruction/FORMALIZATION.md).
+
 ## 31 December 2026 — Lean proof that Tallini’s partial ovoid bound is strict (partial)
 
 A new Lean module proves [that a partial ovoid of W(3,q) has at most q² − q points for odd q ≥ 5](results/tallini-partial-ovoids/FORMALIZATION.md).

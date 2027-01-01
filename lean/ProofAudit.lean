@@ -21465,7 +21465,10 @@ run_cmd do
     `PartialOvoidStrictness.exists_trisecant,
     `PartialOvoidStrictness.line_bound,
     `PartialOvoidStrictness.plane_count,
-    `PartialOvoidStrictness.nucleus]
+    `PartialOvoidStrictness.nucleus,
+    `StanleyCoreProfile.joint_profile,
+    `StanleyCoreProfile.weights_eq,
+    `StanleyCoreProfile.subsetTypes_corona]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

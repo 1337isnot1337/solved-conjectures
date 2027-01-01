@@ -1320,7 +1320,9 @@ Run `python3 results/standard-simplex/check_tetrahedron.py` for the rational est
 
 ## Stanley’s tree-isomorphism conjecture: joint core reconstruction
 
-[Proof and audit](../results/stanley-joint-core-reconstruction/PROOF.md). Joint component weight/order recovery, colored degree and edge-sum recovery, and wedge tests for repeated internal weights. Direct audit, no independent review or formalization.
+The [written proof](../results/stanley-joint-core-reconstruction/PROOF.md) uses Stanley’s expansion for trees. Its later reconstruction tests use degree signatures, edge sums and wedges for repeated internal weights.
+
+The Lean module [`StanleyCoreProfile.lean`](../lean/Conjectures/StanleyCoreProfile.lean) proves the joint weight/order recovery and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/stanley-joint-core-reconstruction/FORMALIZATION.md).
 
 ## Ryser’s Latin square conjecture
 
