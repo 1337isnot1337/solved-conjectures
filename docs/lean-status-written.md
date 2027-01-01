@@ -162,7 +162,6 @@ These results have no checked Lean proof of the stated claim or of a step in its
 | Gilbreath’s conjecture: interior prime windows | Not formalized | [Sieve estimates for windows of consecutive primes](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gilbreath-prime-window-sieve/README.md). |
 | Tree chromatic Ramsey numbers | Not formalized | [A linear estimate for a restricted family of rooted trees](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gyarfas-tree-ramsey/README.md). |
 | Hajós’ cycle decomposition conjecture | Not formalized | [Reductions across even cuts with few repeated endpoints](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hajos-cycle-decomposition/README.md). |
-| Illumination of products and bodies with nearly cubical projections | Not formalized | [Product bodies and the criterion using a nearly cubical projection](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/illumination-smooth-planar-products/README.md). |
 | Kelly–Ulam reconstruction conjecture: non-main spectral width | Not formalized | [Reconstruction under a restriction on the non-main spectrum](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/kelly-ulam-nonmain-spectral-width/README.md). |
 | Linear arboricity conjecture: anchored independent blow-ups | Not formalized | [Independent blow-ups with specified cycle anchors](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/linear-arboricity-anchored-blowups/README.md). |
 | Lovász’s Hamiltonian path conjecture: alternating endpoint lifts | Not formalized | [Lifting a spanning path using terminal orbits](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/lovasz-alternating-endpoint-lifts/README.md). |
@@ -312,7 +311,7 @@ The [upper bound](../results/random-order-online-matching/) and [perfect-matchin
 
 ### Illumination conjecture: mixed smooth products
 
-[Proof and audit](../results/illumination-smooth-planar-products/PROOF.md). No Lean formalization or independent review. Restricted product result only.
+[Proof and audit](../results/illumination-smooth-planar-products/PROOF.md). The one-planar-factor theorem now has a [partial Lean formalization](lean-status-partial.md); several planar factors remain outside Lean. No independent review. Restricted product result only.
 
 [Fractional product rates and angle-scheme limits](../results/illumination-smooth-planar-products/FRACTIONAL-PRODUCT-RATES.md). No Lean formalization or independent review.
 

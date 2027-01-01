@@ -21433,7 +21433,9 @@ run_cmd do
     `TuzaInterfaces.not_submodular,
     `DihedralDisplacement.radius_eq,
     `DihedralDisplacement.cyclicRadius_le,
-    `DihedralDisplacement.dihedralRadius_le_cyclicRadius]
+    `DihedralDisplacement.dihedralRadius_le_cyclicRadius,
+    `IlluminationPlanar.planar_lower_odd,
+    `IlluminationPlanar.illumination_smooth_planar]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
