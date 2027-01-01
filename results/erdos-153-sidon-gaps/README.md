@@ -1,6 +1,6 @@
 # Erdős–Sárközy–Sós on gaps in Sidon sumsets
 
-**Lean status:** none.
+**Lean status:** partial. [Lean checks finite transfer bounds for integer labels](FORMALIZATION.md), allowing errors and exceptional triple relations. The asymptotic deductions, modular targets, gap construction and structured subsets remain in the written proofs.
 
 **Partial result on an open problem.**
 

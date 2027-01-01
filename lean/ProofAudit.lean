@@ -21673,7 +21673,11 @@ run_cmd do
     `ExcursionCoverage.rho_pos,
     `ExcursionCoverage.exists_beta,
     `ExcursionCoverage.existsUnique_B_eq_one,
-    `ExcursionCoverage.isFairWalk_W]
+    `ExcursionCoverage.isFairWalk_W,
+    `SidonTransfer.discrepancy,
+    `SidonTransfer.le_meanSq,
+    `SidonTransfer.sidon_char_bound,
+    `SidonTransfer.sidon_image]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
