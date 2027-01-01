@@ -1,5 +1,9 @@
 # History
 
+## 1 January 2027 — Partial Lean proof on Pythagorean averages
+
+New Lean modules prove [the vanishing and recurrence results for Pythagorean averages](results/pythagorean-averages/FORMALIZATION.md). A theorem of Frantzikinakis, Klurman and Moreira and one of Frantzikinakis and Mountakis are hypotheses. The lemma on prime counts is unconditional.
+
 ## 1 January 2027 — Partial Lean proof on Bukh’s matrix realization problem
 
 New Lean modules prove [the fixed-degree theorem in degrees one and two](results/symmetric-powers-fixed-degree/FORMALIZATION.md) with explicit bounds, and the reduction from an exponent bound to a finite search. The theorem in higher degrees is not proved in Lean.

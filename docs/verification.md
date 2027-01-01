@@ -901,7 +901,7 @@ The [written proofs](https://github.com/1337isnot1337/solved-conjectures/blob/ma
 
 ## Pythagorean averages in multiplicative actions
 
-For [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pythagorean-averages/README.md), the [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pythagorean-averages/REVIEW.md) identifies the exact versions checked, the arithmetic inputs and the scope of each proof. No Lean proof is claimed.
+For [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pythagorean-averages/README.md), the [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pythagorean-averages/REVIEW.md) identifies the exact versions checked, the arithmetic inputs and the scope of each proof. The Lean proof is partial.
 
 ## Noncommuting sets in unitriangular groups
 
@@ -6380,6 +6380,10 @@ The Lean module [`UniquenessThresholdSpanningTrees.lean`](../lean/Conjectures/Un
 ## Bukh’s matrix realization problem in every fixed degree
 
 The Lean module [`SymmetricPowersFixedDegree.lean`](../lean/Conjectures/SymmetricPowersFixedDegree.lean) proves the exponent bound in degrees one and two, and that an exponent bound in any fixed degree gives a finite search. The theorem in degree three and above is not proved in Lean. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/symmetric-powers-fixed-degree/FORMALIZATION.md).
+
+## Pythagorean recurrence in multiplicative actions
+
+The Lean module [`PythagoreanAverages.lean`](../lean/Conjectures/PythagoreanAverages.lean) proves the vanishing, convergence and recurrence results. Theorem 3.1 of Frantzikinakis, Klurman and Moreira and Theorem 4.1 of Frantzikinakis and Mountakis are explicit hypotheses. The lemma on prime counts is unconditional. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/pythagorean-averages/FORMALIZATION.md).
 
 ## The separable derangement limit
 

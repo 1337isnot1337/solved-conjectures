@@ -21790,7 +21790,21 @@ run_cmd do
     `SymmetricPowersFixedDegree.nilpotent_approximation,
     `SymmetricPowersFixedDegree.exists_neg_one_form,
     `SymmetricPowersFixedDegree.traceValued_spec,
-    `SymmetricPowersFixedDegree.finite_overorders]
+    `SymmetricPowersFixedDegree.finite_overorders,
+    `PythagoreanAverages.first_row_vanishing,
+    `PythagoreanAverages.second_row_vanishing,
+    `PythagoreanAverages.norm_vanishing,
+    `PythagoreanAverages.norm_convergence,
+    `PythagoreanAverages.recurrence_limit,
+    `PythagoreanAverages.recurrence_limsup,
+    `PythagoreanAverages.exists_pythagorean_triple,
+    `PythagoreanAverages.prime_count_bound,
+    `PythagoreanAverages.moving_box_decay,
+    `PythagoreanAverages.conditionC_bernoulli,
+    `PythagoreanAverages.not_totallyBounded_bernoulli,
+    `PythagoreanAverages.MultAction.isAperiodic_iff,
+    `PythagoreanAverages.MultAction.conditionC_loglog,
+    `PythagoreanAverages.MultAction.conditionC_iff_integer_centers]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
