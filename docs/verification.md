@@ -3277,6 +3277,8 @@ c++ -O3 -std=c++20 results/erdos-1011/deletions.cpp -o "$tmp/check"
 
 Run `python3 results/gyarfas-tree-ramsey/check_linear.py` with assertions enabled. It checks schedules of directed pair requests on up to four vertices and the exact conditioning bounds through tree size 14. See the [audit](../results/gyarfas-tree-ramsey/AUDIT.md#reproduction) for the counts and the [proof](../results/gyarfas-tree-ramsey/PROOF.md) for the general argument.
 
+The [Lean module](../lean/Conjectures/TreeChromaticRamsey.lean) proves the [weak coloring bound](../results/gyarfas-tree-ramsey/FORMALIZATION.md) with `1 + 32 t b² k³` colors. The forbidden hypertree has an edge ordering in which each later edge meets the preceding union in exactly one vertex. Each edge has at most `b` shared vertices. The result uses a positive number of edge labels. The equivalence with the incidence graph definition and the bounded-depth theorem remain outside Lean.
+
 Run `python3 results/gyarfas-tree-ramsey/check_height.py` to check the reciprocal margins, intersections and constants for the [bounded-depth estimate](../results/gyarfas-tree-ramsey/HEIGHT.md). The [supplementary audit](../results/gyarfas-tree-ramsey/AUDIT.md#bounded-depth-supplement) explains the tests.
 
 

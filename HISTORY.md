@@ -1,5 +1,9 @@
 # History
 
+## 31 December 2026 — Tree chromatic Ramsey numbers (partial)
+
+Lean proves the [weak coloring bound](results/gyarfas-tree-ramsey/FORMALIZATION.md) for an ordered hypertree whose edges each contain at most a specified number of shared vertices. The incidence graph equivalence and the bounded-depth result remain written arguments.
+
 ## 31 December 2026 — Resolvent inequality under diagonal dominance (partial)
 
 Lean proves the [entrywise inequality for a positive shift](results/gdn-powers/FORMALIZATION.md) when a positive diagonal similarity makes a nonnegative matrix row diagonally dominant. The extension to limits and the sharp power threshold remain written arguments.

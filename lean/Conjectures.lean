@@ -2971,3 +2971,4 @@ import Conjectures.PlateauedAPNSymmetry
 import Conjectures.FanGainFiveLists
 import Conjectures.NonMainSpectralWidth
 import Conjectures.DiagonallyDominantPowers
+import Conjectures.TreeChromaticRamsey
