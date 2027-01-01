@@ -13,3 +13,5 @@ This gives **decidability for each fixed degree**. For each candidate exponent, 
 [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/symmetric-powers-fixed-degree/PROOF.md) · [Local transfer lemma](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/symmetric-powers-fixed-degree/LOCAL.md) · [Prior work and scope](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/symmetric-powers-fixed-degree/PRIOR-ART.md) · [Review and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/symmetric-powers-fixed-degree/REVIEW.md)
 
 **Lean status:** partial. The [Lean formalization](FORMALIZATION.md) proves the theorem in degrees one and two, the reduction to a finite search, and separate steps of the argument. It does not prove the theorem in higher degrees. Two independent internal readers checked the local lemma and the global proof respectively.
+
+If you use the Lean formalization, please credit [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) with Claude Opus 5.6 ([#4020](https://github.com/1337isnot1337/solved-conjectures/pull/4020)).

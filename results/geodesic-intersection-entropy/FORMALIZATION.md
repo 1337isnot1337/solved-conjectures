@@ -1,5 +1,7 @@
 # Lean formalization of the intersection entropy result
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the partial Lean formalization in [#4022](https://github.com/1337isnot1337/solved-conjectures/pull/4022) with Claude Opus 5.6. OpenAI Codex and Cinna Davis wrote the [original proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/geodesic-intersection-entropy/ENTROPY.md).
+
 The formalization is **partial**. The main theorem of [ENTROPY.md](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/geodesic-intersection-entropy/ENTROPY.md) is not proved in Lean. The missing parts are the upper bound with the constant $`\pi\sqrt{2q\epsilon}`$ for an actual surface, the lower bound for topological types, the lower bound for surfaces with ends, and the theorem on invariant measures.
 
 What is proved covers the definitions, the unrestricted upper bound, the comparison and scaling of the three counts, one range of budgets on closed surfaces from two published theorems, and a number of separate steps of the written argument.

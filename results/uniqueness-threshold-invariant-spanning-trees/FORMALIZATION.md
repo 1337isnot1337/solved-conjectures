@@ -1,5 +1,7 @@
 # Lean formalization
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the Lean proof in [#4019](https://github.com/1337isnot1337/solved-conjectures/pull/4019) with Claude Opus 5.6. Claude and Cinna Davis wrote the [original proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/uniqueness-threshold-invariant-spanning-trees/PROOF.md).
+
 The theorem of the [written proof](PROOF.md) is proved in Lean, together with all lemmas that its proof uses. No theorem from the literature is assumed. The main file is [UniquenessThresholdSpanningTrees.lean](../../lean/Conjectures/UniquenessThresholdSpanningTrees.lean). It imports the files in the folder [UniquenessThresholdSpanningTrees](../../lean/Conjectures/UniquenessThresholdSpanningTrees). It also uses definitions, tools and one theorem from the [formalization of the companion example](../benjamini-schramm-minimal-spanning-forests/FORMALIZATION.md).
 
 ## Main theorems

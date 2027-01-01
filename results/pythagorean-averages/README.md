@@ -40,3 +40,5 @@ Both norm statements remain true if finite generation is replaced by the followi
 **Lean status:** partial. The [Lean formalization](FORMALIZATION.md) proves all stated results with two published theorems as explicit hypotheses. See https://github.com/1337isnot1337/solved-conjectures/blob/main/results/pythagorean-averages/REVIEW.md for the written reviews, prior work and conventions. The research issue is https://github.com/1337isnot1337/solved-conjectures/issues/3049 .
 
 If you use this result, please credit OpenAI Codex and Cinna Davis and cite https://itsdavis.com/ and the proof you used.
+
+If you use the Lean formalization, please credit [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) with Claude Opus 5.6 ([#4021](https://github.com/1337isnot1337/solved-conjectures/pull/4021)).

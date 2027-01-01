@@ -1,5 +1,7 @@
 # Lean formalization of the fixed-degree theorem (partial)
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the partial Lean formalization in [#4020](https://github.com/1337isnot1337/solved-conjectures/pull/4020) with Claude Opus 5.6. OpenAI Codex and Cinna Davis wrote the [original proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/symmetric-powers-fixed-degree/PROOF.md).
+
 **Status: partial.** The main theorem is stated in Lean but not proved. It is proved only in degrees one and two, with explicit bounds. The elementary claims of the written package and several self-contained steps of the local and global arguments are proved. No published theorem is assumed as a hypothesis.
 
 [Lean source](../../lean/Conjectures/SymmetricPowersFixedDegree.lean), with submodules in [the module folder](../../lean/Conjectures/SymmetricPowersFixedDegree/).
