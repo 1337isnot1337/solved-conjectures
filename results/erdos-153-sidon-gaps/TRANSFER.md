@@ -184,4 +184,4 @@ This rules out a class of constructions, leaving open whether arbitrary Sidon se
 
 The [source and prior-work record](transfer-review.md) compares this argument with results about cyclic lifts and the endpoint profile. The [finite check](check_transfer.py) tests the transfer inequalities for integer and cyclic targets, including inexact relations. The proof is the counting argument above.
 
-Cinna Davis with OpenAI Codex, 12 December 2026. Author checks only. No independent review, refereeing or Lean verification claimed.
+OpenAI Codex and Cinna Davis wrote this argument on 12 December 2026. [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) later formalized the finite bounds for integer labels with Claude Sonnet 5.5 ([#4008](https://github.com/1337isnot1337/solved-conjectures/pull/4008)). The asymptotic deductions and the modular target case remain written proofs. See the [Lean statements](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-153-sidon-gaps/FORMALIZATION.md). No independent review or refereeing is claimed.

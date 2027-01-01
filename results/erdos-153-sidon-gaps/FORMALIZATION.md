@@ -1,6 +1,6 @@
 # Lean formalization
 
-[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed [this formalization](https://github.com/1337isnot1337/solved-conjectures/pull/4008) with Claude.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Sonnet 5.5 to formalize the finite integer case in [#4008](https://github.com/1337isnot1337/solved-conjectures/pull/4008). The [written transfer argument](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-153-sidon-gaps/TRANSFER.md) by OpenAI Codex and Cinna Davis concerns [Problem 2 of Erdős, Sárközy and Sós](https://real.mtak.hu/110604/1/1-s2.0-S0022314X84710407-main.pdf#page=17).
 
 **Status: partial.** [`SidonTransfer.lean`](../../lean/Conjectures/SidonTransfer.lean) checks the finite [triple-relation transfer bounds](TRANSFER.md) for integer labels, including the case of approximate preservation with exceptions. For exact preservation on a subset of a Sidon set, it gives an explicit lower bound. The [gap distribution construction](GAP-TAIL.md) and the [structured subsets](EXPONENTIAL-PATTERNS.md) are not formalized, and the unrestricted question stays open.
 

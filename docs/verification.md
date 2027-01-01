@@ -2672,6 +2672,18 @@ python3 -I -B results/erdos-153-sidon-gaps/check_patterns.py
 
 The [distribution audit](../results/erdos-153-sidon-gaps/tail-review.md) covers quadratic tags, progressions, triangular weights and window counts. The [transfer](../results/erdos-153-sidon-gaps/transfer-review.md) and [subset](../results/erdos-153-sidon-gaps/pattern-review.md) checks cover exceptional triples, integer differences, deletions and cyclic cuts. The asymptotic arguments are written proofs.
 
+For the finite transfer inequalities with integer labels, the character estimate and the exact Sidon image bound, run the following command from the repository root. The [SidonTransfer guide](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-153-sidon-gaps/FORMALIZATION.md) gives the hypotheses and distinguishes the written extensions.
+
+```sh
+python3 scripts/verify_lean_target.py \
+  --root Conjectures.SidonTransfer \
+  --require SidonTransfer.discrepancy \
+  --require SidonTransfer.le_meanSq \
+  --require SidonTransfer.sidon_char_bound \
+  --require SidonTransfer.sidon_image \
+  --out "$(mktemp -d)"
+```
+
 ## Erdős–Harzheim distinct consecutive sums
 
 Run these standard-library checks from the repository root with assertions enabled.
