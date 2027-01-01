@@ -158,7 +158,6 @@ These results have no checked Lean proof of the stated claim or of a step in its
 | Erdős and Szekeres on the least binomial gcd | Not formalized | [Exceptional integers and a divisor argument in part (iii)](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-700-binomial-gcd/README.md). |
 | Erdős–Hajnal local triangles and global cliques | Not formalized | [Lower exponent 8/19 for a clique forced by the local triangle condition](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-813-local-triangle/README.md). |
 | Shapiro’s separated generators | Not formalized | [Separated products and the conditional number-field bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-951-shapiro/README.md). |
-| Erdős–Gyárfás conjecture: mixed triangle blow-ups and fractional cycle double covers | Not formalized | [Fractional cycle double cover bound for cubic skeletons whose mixed triangle blow-up has no cycle of length 4, 8 or 16](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-gyarfas-mixed-cycle-double-covers/README.md). |
 | Frankl’s conjecture: conditional occupancy along induced paths | Not formalized | [Occupancy of adjacent vertices on induced paths under conditioning](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/frankl-conditional-path-occupancy/README.md). |
 | Turán numbers of generalized stars | Not formalized | [Constant-factor estimates for degree lists and stabilization under padding](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/generalized-stars/README.md). |
 | Gilbreath’s conjecture: interior prime windows | Not formalized | [Sieve estimates for windows of consecutive primes](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gilbreath-prime-window-sieve/README.md). |
@@ -247,7 +246,7 @@ The [hexagon criterion, smoothing and Hall slot tests](../results/tutte-five-flo
 
 ### Erdős–Gyárfás conjecture: mixed triangle blow-ups and fractional cycle double covers
 
-[Proof and audit](../results/erdos-gyarfas-mixed-cycle-double-covers/PROOF.md). No fractional double cover of weight greater than 27n/65 is possible in a cubic skeleton whose mixed blow-up avoids lengths 4, 8 and 16. A claw-free surface theorem removes all facial and width conditions, and a separate turn-core criterion covers arbitrary mixed expansions. Direct audit only; no independent review or formal verification.
+The [mixed blow-up reduction](../results/erdos-gyarfas-mixed-cycle-double-covers/PROOF.md), [bounded blocks](../results/erdos-gyarfas-mixed-cycle-double-covers/BOUNDED-BLOCKS.md), [claw-free surfaces](../results/erdos-gyarfas-mixed-cycle-double-covers/CLAW-FREE-SURFACES.md), [interface orientation](../results/erdos-gyarfas-mixed-cycle-double-covers/INTERFACE-ORIENTATION.md) and [pentagon turn cores](../results/erdos-gyarfas-mixed-cycle-double-covers/PENTAGON-TURN-CORES.md) remain outside Lean. The unrestricted conjecture remains open.
 
 ### Square-lattice hard-core model
 

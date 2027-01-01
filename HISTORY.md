@@ -1,5 +1,9 @@
 # History
 
+## 31 December 2026 — Lean proof of the fractional cycle double cover weight bound (partial)
+
+A new Lean module proves [the weight bound 27n/65 from the short-cycle structure](results/erdos-gyarfas-mixed-cycle-double-covers/FORMALIZATION.md).
+
 ## 31 December 2026 — Conditional Lean proof for Tuza’s conjecture with one spine per triangle (partial)
 
 A new Lean module proves [the packing and cover argument, assuming the weighted lemma](results/tuza-single-spine-triangles/FORMALIZATION.md).

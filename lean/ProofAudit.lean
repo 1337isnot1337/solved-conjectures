@@ -21415,7 +21415,11 @@ run_cmd do
     `TuzaSpine.no_triangle_component,
     `TuzaSpine.tuza_single_spine,
     `TuzaSpine.packing_cover_spines,
-    `TuzaSpine.tuza_single_spine_slack]
+    `TuzaSpine.tuza_single_spine_slack,
+    `CubicCoverWeight.through_eq,
+    `CubicCoverWeight.turn_eq,
+    `CubicCoverWeight.weight_bound,
+    `CubicCoverWeight.euler_bound]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
