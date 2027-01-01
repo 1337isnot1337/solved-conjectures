@@ -1,6 +1,6 @@
 # Hadamard conjecture: sparse cut certificates and compression
 
-**Status:** Structural partial progress on the unrestricted real Hadamard conjecture. Direct written self-audit; no independent mathematical review, formal verification, or priority claim.
+**Status:** Structural partial progress on the unrestricted real Hadamard conjecture. The original written self-audit predates the [partial Lean formalization](FORMALIZATION.md) of Sections 1 and 2. No independent mathematical review or priority claim.
 
 Let $`n`$ be a positive multiple of four and let $`H`$ be an $`(n-d)\times n`$ sign matrix with orthogonal rows, where $`0\le d<n`$. Normalize one row to the all-ones vector by column sign changes. Write $`\mathbf 1`$ for the column of $`n`$ ones, $`J=\mathbf 1\mathbf 1^{\mathsf T}`$ and $`P=I-J/n`$. Define the residual matrix and the residual distance by
 
