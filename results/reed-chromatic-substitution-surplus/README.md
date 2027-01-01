@@ -2,7 +2,7 @@
 
 **Status:** Partial result on an open problem.
 
-**Lean status:** none.
+**Lean status:** partial. [Lean checks the colour reduction and the uniform replacement theorem](FORMALIZATION.md), not the theorem on sufficiently large substitutions.
 
 For a fixed bound on the number of modules, **all sufficiently large substitutions on connected quotients satisfy Reed’s bound whenever their individual modules do**. The modules can have unrelated sizes and chromatic numbers. The unrestricted conjecture remains open.
 

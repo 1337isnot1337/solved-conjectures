@@ -1,23 +1,27 @@
 # Lean formalization
 
-[`HadamardCuts.lean`](../../lean/Conjectures/HadamardCuts.lean) checks the completion theorem, the one-extra-cut theorem and the two main steps of the four-row repair in [Sections 1 and 2 of the written proof](PROOF.md). It is partial, and the Hadamard conjecture remains open.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3951) with Claude.
+
+**Status: partial.** [`HadamardCuts.lean`](../../lean/Conjectures/HadamardCuts.lean) checks exact completion, one-row replacement and two steps of the four-row repair in [Sections 1 and 2 of the written proof](PROOF.md). The Hadamard conjecture remains open.
 
 ## Definitions
 
-`A` is the partial Hadamard matrix with its normalized all-ones row removed. `residual A` is `nI - HᵀH`, and `Certificate A d w s` says that the cuts of the sign vectors `s`, with positive weights `w`, add up to the residual distance `(d - Q)/2`.
+The written proof starts with a partial Hadamard matrix `H` of order `n`, a positive multiple of four, with `d` rows missing. One row has been normalized to all ones. Removing it leaves `A`, whose rows are balanced, meaning that each row sums to zero. The number of rows of `A` plus `1 + d` equals `n`.
+
+In Lean, `residual A` is `Q = nI − HᵀH`. A `Certificate A d w s` represents the distance `(d − Q)/2` as a sum of cuts from sign vectors `s` with positive weights `w`. It allows a constant sign vector. The first four results below use a positive number of columns and do not require divisibility by four.
 
 ## Checked statements
 
 | Theorem | Statement |
 | --- | --- |
-| `HadamardCuts.exact_completion` | A certificate with at most `d` cuts has exactly `d` cuts, all balanced and of weight one, orthogonal to each other and to the rows of `A`. |
-| `HadamardCuts.certificate_of_completion` | A completion by `d` sign rows is a certificate with unit weights. |
-| `HadamardCuts.one_extra_cut` | A certificate with at most `d + 1` cuts and total weight `d + 1` has exactly `d + 1` cuts of weight one, which with the rows of `A` form a Hadamard matrix. |
-| `HadamardCuts.ones_expansion` | In that case the all-ones row is a combination of the new rows. |
-| `HadamardCuts.short_expansion` | If the all-ones row is a combination of four orthogonal sign rows, one coefficient has absolute value one and the rest vanish, or all four have absolute value one half. |
+| `HadamardCuts.exact_completion` | With the row count above and balanced rows of `A`, a certificate using at most `d` cuts has exactly `d`. Their weights are one, and the new rows are balanced, mutually orthogonal and orthogonal to `A`. |
+| `HadamardCuts.certificate_of_completion` | Conversely, completing the normalized matrix with `d` sign rows gives a certificate of unit weights. |
+| `HadamardCuts.one_extra_cut` | With the same row count, at most `d + 1` cuts and total weight `d + 1` force exactly `d + 1` unit weights. With the original sign rows of `A` the new rows form a Hadamard matrix. This can replace the all-ones row. |
+| `HadamardCuts.ones_expansion` | If the rows of `A` are balanced and the certificate has unit weights and total weight `d + 1`, the new rows span the all-ones row. Each coefficient is the mean of the corresponding row. |
+| `HadamardCuts.short_expansion` | For a nonempty finite set of columns, if the all-ones row is a combination of four orthogonal sign rows, one coefficient has absolute value one and the rest vanish, or all four have absolute value one half. |
 | `HadamardCuts.turn_spec` | Four sign rows with sum equal to twice the all-ones row are rotated to sign rows, one of them all-ones, with the same column Gram matrix. |
 
-The cuts are not assumed to be nontrivial. The exact completion is proved by a rank count and does not use the eigenvalues of `Q`.
+The rotation identity itself needs no finiteness or nonemptiness assumption on the columns. The exact completion argument uses rank and does not need the eigenvalues of the residual matrix.
 
 ## Not formalized
 
@@ -31,5 +35,3 @@ On 31 December 2026 we searched the shared `lean` package and `integrations/` on
 ## Checks
 
 The module builds with warnings as errors, and `scripts/verify_lean_target.py` passes on the six theorems above: only `propext`, `Classical.choice` and `Quot.sound`, with stock-kernel replay. No independent review of the statements has been made.
-
-[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3951) with Claude.

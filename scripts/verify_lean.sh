@@ -19,7 +19,7 @@ if source.count(audit) != 1:
     raise SystemExit("Unexpected ProofAudit configuration; review the full-audit override")
 source = source.replace(old, 'moreLeanArgs = ["-j1", "-M12288"]')
 source = source.replace(audit, audit +
-                        'moreLeanArgs = ["-j1", "-M12288", "-DmaxRecDepth=65536"]\n')
+                        'moreLeanArgs = ["-j1", "-M14336", "-DmaxRecDepth=65536"]\n')
 Path(sys.argv[1]).write_text(source)
 PY
 lake() { command lake -f "$verification_config" "$@"; }
@@ -12928,6 +12928,38 @@ modules=(
   Conjectures.LyonGammaMedian.Tails
   Conjectures.LyonGammaMedian.Xi
   Conjectures.LyonGammaMedian
+  Conjectures.CellularCoarseStructures.Defs
+  Conjectures.CellularCoarseStructures.Bounding
+  Conjectures.CellularCoarseStructures.Rapid
+  Conjectures.CellularCoarseStructures.Distributivity
+  Conjectures.CellularCoarseStructures.Tree
+  Conjectures.CellularCoarseStructures.Step
+  Conjectures.CellularCoarseStructures.Finitary
+  Conjectures.CellularCoarseStructures
+  Conjectures.MaximalTriangleFreeColourings.Basic
+  Conjectures.MaximalTriangleFreeColourings.Columns
+  Conjectures.MaximalTriangleFreeColourings.CH
+  Conjectures.MaximalTriangleFreeColourings
+  Conjectures.UlamDecompositions.Defs
+  Conjectures.UlamDecompositions.Shapes
+  Conjectures.UlamDecompositions.Packing
+  Conjectures.UlamDecompositions.Lower
+  Conjectures.UlamDecompositions.Triple
+  Conjectures.UlamDecompositions.Upper
+  Conjectures.UlamDecompositions
+  Conjectures.WoodallSinkInterfaces
+  Conjectures.GallaiBlowups
+  Conjectures.RecoloringFibers
+  Conjectures.NestedLabelPacking
+  Conjectures.FiveCoverBoundary
+  Conjectures.FiveCoverSigned
+  Conjectures.HighDegreeCores
+  Conjectures.AutotopismStrata
+  Conjectures.KernelBarrier
+  Conjectures.PentagonHalfFlows
+  Conjectures.BanachTverberg
+  Conjectures.VizingProjections
+  Conjectures.ReedSubstitution
   Conjectures.HadamardCuts
 )
 # Build proof modules one at a time so independent certificate reductions do
@@ -13001,7 +13033,7 @@ if [[ "$prebuild_only" == true ]]; then
   exit 0
 fi
 lake build
-lake env lean -j1 -M12288 -DmaxRecDepth=65536 -DwarningAsError=true ProofAudit.lean
+lake env lean -j1 -M14336 -DmaxRecDepth=65536 -DwarningAsError=true ProofAudit.lean
 # Stage exactly the accepted objects, then run the unchanged pinned checker on
 # each build group. Hosted groups have done this already; check that they cover
 # every accepted module.
