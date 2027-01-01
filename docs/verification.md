@@ -1363,7 +1363,7 @@ The Lean module [`AutotopismStrata.lean`](../lean/Conjectures/AutotopismStrata.l
 
 ## Linear arboricity conjecture: anchored independent blow-ups
 
-[Proof and audit](../results/linear-arboricity-anchored-blowups/PROOF.md). Odd and even fiber constructions with a shared spare forest; restricted anchored templates only, with direct audit and no independent review or formalization.
+The authors audited the [written proof](../results/linear-arboricity-anchored-blowups/PROOF.md) for odd and even fibre sizes. It has no independent review. [Lean verifies](../results/linear-arboricity-anchored-blowups/FORMALIZATION.md) the upper bound for odd fibre sizes under the anchor degree and cycle repair conditions. The even case and the lower bound for regular graphs remain outside Lean.
 
 ## Berge’s strong path-partition conjecture: directed cographs
 

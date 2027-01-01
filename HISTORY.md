@@ -1,5 +1,9 @@
 # History
 
+## 1 January 2027 — Linear arboricity (partial)
+
+[Lean verifies](results/linear-arboricity-anchored-blowups/FORMALIZATION.md) the upper bound for odd fibre sizes under the anchor degree and cycle repair conditions. The construction partitions the edges of the blow-up into at most `k m + 1` linear forests.
+
 ## 1 January 2027 — Gyires’s inequality (partial)
 
 [Lean verifies](results/gyires-rank-two/FORMALIZATION.md) both strict inequalities for non-flat doubly stochastic matrices of rank at most two and order at least 16, assuming the cut estimate. The Gram and probability bounds are independent of that estimate.

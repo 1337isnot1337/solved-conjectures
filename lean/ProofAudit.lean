@@ -21513,7 +21513,10 @@ run_cmd do
     `GyiresRankTwo.peak,
     `GyiresRankTwo.param_bound,
     `GyiresRankTwo.gyires_rank_two,
-    `GyiresRankTwo.gyires_rank_two_transpose]
+    `GyiresRankTwo.gyires_rank_two_transpose,
+    `LinearArboricityBlowups.acyclic_of_cyclic_numbering,
+    `LinearArboricityBlowups.Template.forestPartition,
+    `LinearArboricityBlowups.hasForests_blowup]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
