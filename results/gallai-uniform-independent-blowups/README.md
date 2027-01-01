@@ -2,7 +2,7 @@
 
 **Status:** Partial result on an open problem.
 
-**Lean status:** partial. [Lean checks the path lifting and most of the cycle blow-up count](FORMALIZATION.md). No independent review or priority claim.
+**Lean status:** partial. [Lean checks path lifting and the cycle lower bound](FORMALIZATION.md) for every positive fibre size. It proves the exact cycle count for even cycle length or odd fibre size. No independent review or priority claim.
 
 Simple path partitions lift under uniform independent blow-ups. A blown-up cycle has exact path number one more than the fiber size, giving Gallai’s bound on sufficiently large uniform blow-ups of arbitrary connected odd-order templates. The unrestricted conjecture remains open.
 

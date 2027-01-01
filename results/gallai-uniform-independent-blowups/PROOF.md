@@ -1,6 +1,6 @@
 # Gallai’s path decomposition conjecture: uniform independent blow-ups
 
-14 December 2026. Path-lifting closure and exact cycle blow-up counts. The unrestricted Gallai conjecture remains open. Direct written self-audit only; no independent review, formal verification, or priority claim.
+The written self-audit dates from 14 December 2026. The later [partial Lean formalization](FORMALIZATION.md) checks path lifting and the cycle lower bound for positive fibre size. The construction attaining the bound is formalized for even cycle length or odd fibre size. The unrestricted Gallai conjecture remains open. No independent review or priority claim.
 
 ## Statements
 

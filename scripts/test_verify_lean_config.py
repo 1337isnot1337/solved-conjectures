@@ -51,7 +51,7 @@ mock_lake() {
         self.assertEqual(result.returncode, 73, result.stderr)
         expected = source.replace('"-M4500"', '"-M12288"').replace(
             'name = "ProofAudit"\n', 'name = "ProofAudit"\n'
-            'moreLeanArgs = ["-j1", "-M12288", "-DmaxRecDepth=65536"]\n')
+            'moreLeanArgs = ["-j1", "-M14336", "-DmaxRecDepth=65536"]\n')
         self.assertEqual(captured, expected)
 
     def test_full_gate_keeps_root_audit_and_replay(self):
@@ -60,7 +60,7 @@ mock_lake() {
         self.assertEqual(result.returncode, 0, result.stderr)
         self.assertEqual(commands[-3], "build")
         self.assertEqual(commands[-2],
-                         "env lean -j1 -M12288 -DmaxRecDepth=65536 -DwarningAsError=true ProofAudit.lean")
+                         "env lean -j1 -M14336 -DmaxRecDepth=65536 -DwarningAsError=true ProofAudit.lean")
         self.assertTrue(commands[-1].startswith("env python3 ../scripts/replay_lean.py "))
 
     def test_shards_cover_all_prebuilds_in_order(self):
@@ -101,7 +101,7 @@ mock_lake() {
         self.assertEqual(len(commands), 3)
         self.assertEqual(commands[0], "build")
         self.assertEqual(commands[1],
-                         "env lean -j1 -M12288 -DmaxRecDepth=65536 -DwarningAsError=true ProofAudit.lean")
+                         "env lean -j1 -M14336 -DmaxRecDepth=65536 -DwarningAsError=true ProofAudit.lean")
         self.assertTrue(commands[2].startswith(
             "env python3 ../scripts/replay_lean.py --covered-by 8 "))
         self.assertEqual(commands[2].split()[5:], self.registered())
@@ -124,7 +124,7 @@ mock_lake() {
 
     def test_finalize_stops_on_failed_gate(self):
         source = (ROOT / "lean/lakefile.toml").read_text()
-        audit = "env lean -j1 -M12288 -DmaxRecDepth=65536 -DwarningAsError=true ProofAudit.lean"
+        audit = "env lean -j1 -M14336 -DmaxRecDepth=65536 -DwarningAsError=true ProofAudit.lean"
         for command, expected in (("build", ["build"]), (audit, ["build", audit])):
             with self.subTest(command=command):
                 result, _, commands = self.run_setup(
