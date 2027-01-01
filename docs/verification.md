@@ -2891,6 +2891,8 @@ The Lean module [`PlateauedAPNSymmetry.lean`](../lean/Conjectures/PlateauedAPNSy
 
 ## The real van der Waerden radius under an entry bound
 
+[Lean checks the Hall obstruction](../results/real-van-der-waerden-radius/FORMALIZATION.md) for matrices of order at least three. It gives the sharp distance to supports without a perfect matching and a strict upper bound on the permanent radius. The entry-bounded lower bound uses the written proof and the checks below.
+
 From the root, run these standard-library checks with assertions enabled.
 
 ```bash

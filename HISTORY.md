@@ -1,5 +1,9 @@
 # History
 
+## 1 January 2027 — The Hall obstruction (partial)
+
+For real matrices with unit row and column sums, [Lean checks the sharp distance to supports without a perfect matching](results/real-van-der-waerden-radius/FORMALIZATION.md) and a strict upper bound on the radius for orders at least three.
+
 ## 1 January 2027 — Several planar factors (partial)
 
 [Lean checks the illumination bounds](results/illumination-smooth-planar-products/FORMALIZATION.md) for products with any number of planar factors. For a positive even-dimensional smooth body times smooth planar bodies, the bounds agree.

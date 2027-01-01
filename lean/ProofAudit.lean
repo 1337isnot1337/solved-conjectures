@@ -21528,7 +21528,9 @@ run_cmd do
     `IlluminationPlanar.planar_lower_odd,
     `IlluminationPlanar.illumination_smooth_planar,
     `IlluminationPlanar.several_lower_odd,
-    `IlluminationPlanar.illumination_smooth_several]
+    `IlluminationPlanar.illumination_smooth_several,
+    `HallObstruction.radiusSq_le_distSq,
+    `HallObstruction.exists_small_permanent]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
