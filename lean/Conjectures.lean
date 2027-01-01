@@ -3004,3 +3004,4 @@ import Conjectures.ExcursionCoverage
 import Conjectures.SidonTransfer
 import Conjectures.ChaudharyKhmiriMazhouda
 import Conjectures.BerndtssonZeros
+import Conjectures.MinimalSpanningForests

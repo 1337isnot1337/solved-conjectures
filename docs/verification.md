@@ -6357,6 +6357,10 @@ The Lean module [`ChaudharyKhmiriMazhouda.lean`](../lean/Conjectures/ChaudharyKh
 
 The Lean module [`BerndtssonZeros.lean`](../lean/Conjectures/BerndtssonZeros.lean) proves that the convergence condition fails in every dimension at least two, that the squares of the shell densities are summable, and that the exponent two is best possible. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/berndtsson-zeros-near-reals/FORMALIZATION.md).
 
+## Benjamini–Schramm on minimal spanning forests and uniqueness
+
+The Lean module [`MinimalSpanningForests.lean`](../lean/Conjectures/MinimalSpanningForests.lean) proves the counterexample to the Benjamini–Schramm conjecture for every finite group of order at least 200. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/benjamini-schramm-minimal-spanning-forests/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

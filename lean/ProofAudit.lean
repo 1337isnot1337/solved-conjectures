@@ -21700,7 +21700,18 @@ run_cmd do
     `BerndtssonZeros.muntz_counterexample,
     `BerndtssonZeros.riesz_measure_exists,
     `BerndtssonZeros.classP_of_bounded,
-    `BerndtssonZeros.shells_sq_summable_one]
+    `BerndtssonZeros.shells_sq_summable_one,
+    `MinimalSpanningForests.exists_cayley_graph,
+    `MinimalSpanningForests.gr_counterexample,
+    `MinimalSpanningForests.not_benjaminiSchrammConjecture,
+    `MinimalSpanningForests.uic_iff,
+    `MinimalSpanningForests.exists_no_tree_and_unique,
+    `MinimalSpanningForests.gr_no_matching,
+    `MinimalSpanningForests.no_invariant_spanning_tree,
+    `MinimalSpanningForests.ofAmalgam_bijective,
+    `MinimalSpanningForests.uniqueAt_one,
+    `MinimalSpanningForests.pu_mem_Icc,
+    `MinimalSpanningForests.isLeast_pu]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

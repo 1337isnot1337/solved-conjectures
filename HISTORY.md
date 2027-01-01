@@ -1,5 +1,9 @@
 # History
 
+## 1 January 2027 — Lean counterexample on minimal spanning forests
+
+New Lean modules prove [the counterexample to the Benjamini–Schramm conjecture](results/benjamini-schramm-minimal-spanning-forests/FORMALIZATION.md) on free minimal spanning forests and the uniqueness threshold. An explicit size of the finite group suffices.
+
 ## 1 January 2027 — Lean proof on zeros close to the reals
 
 New Lean modules prove [the counterexample to Berndtsson’s conjecture and the sharp replacement](results/berndtsson-zeros-near-reals/FORMALIZATION.md) for zeros of bounded analytic functions of several variables.
