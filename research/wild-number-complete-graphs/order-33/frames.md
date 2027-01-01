@@ -72,7 +72,7 @@ Indeed the weighted degrees on points and pairs are 48 and three, so the first s
 
 We also retain the variation among multiplicity classes. Put $`D_A=\sum_{x\in A}v_x/3`$ and $`u_{xy}=(v_x+v_y)/2`$. Let $`a,b,c`$ be the sums of $`D_A`$ on triples of multiplicity one, two and three respectively, each divided by $`W`$. Counting with and without multiplicity gives $`a+2b+3c=s`$ and $`a+b+c=q`$. Thus $`a=(3q-s-b)/2`$ and $`c=(s-q-b)/2`$. Each entry lies between zero and the corresponding $`h_i`$.
 
-Write $`G(x,y,t)`$ for the symmetric matrix with top left block $`\operatorname{diag}(x)`$, last column $`(y,t)`$. Use the two positive semidefinite matrices
+Write $`G(x,y,t)`$ for the symmetric matrix with top left block $`\mathop{\mathrm{diag}}(x)`$, last column $`(y,t)`$. Use the two positive semidefinite matrices
 
 ```math
 \begin{aligned}
