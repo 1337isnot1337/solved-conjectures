@@ -1,10 +1,16 @@
 # Lean formalization
 
-[`RecoloringFibers.lean`](../../lean/Conjectures/RecoloringFibers.lean) checks the distance and normalization arguments of the [written proof](PROOF.md). It is partial, and it does not settle Cereceda's conjecture.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3939) with Claude. The subsequent integration preserved the exact-cost result and added `Merges.bound_le` for upper bounds.
+
+**Status: partial.** [`RecoloringFibers.lean`](../../lean/Conjectures/RecoloringFibers.lean) checks the distance and normalization arguments of the [written proof](PROOF.md). The unrestricted Cereceda conjecture remains open.
 
 ## Definitions
 
-`Path G price σ τ d` is a sequence of single-vertex recolourings from `σ` to `τ` through proper colourings whose prices add up to `d`. A move may assign the colour a vertex already has. It is still paid for, so with nonnegative prices such moves do not change which distances are reachable. `Fibered G Q π` says that `π` has nonempty fibres and that edges of `G` cross only along edges of `Q`, so the fibres are independent. A `Section` chooses one vertex in every fibre carrying every edge of `Q`, and `Balanced` is a distribution on sections with the marginals `c(x) / w_i`.
+A `Path G price σ τ d` is a sequence of single-vertex moves between proper colourings with **exact** total cost `d`. Assigning the current colour still incurs the vertex price. For nonnegative prices, deleting such moves preserves a cost upper bound but can change the exact cost. On one isolated vertex with price 2, every pair can be joined within cost 3, although no path costs exactly 3.
+
+A `Fibered G Q π` has a nonempty fibre over each template vertex. Every edge of `G` maps to an edge of `Q`, so the fibres are independent. A `Section` chooses one vertex per fibre and realizes every template edge. A `Balanced` distribution on sections satisfies `Pr[x is chosen] * w_i = c(x)` for each vertex `x` in fibre `i` with total price `w_i`. For positive prices this gives the marginal `c(x) / w_i`.
+
+A representative dominates its fibre if it is adjacent to every neighbour of every vertex in that fibre. Let `n` be the number of vertices of `G` and `m` the number of fibres, or the number of final blocks after merging. For a fixed sequence of dominated block identifications, `A` is the sum of the prices of the losing blocks at the time of each merge.
 
 ## Checked statements
 
@@ -12,15 +18,16 @@
 | --- | --- |
 | `RecoloringFibers.Fibered.distance_eq` | With a balanced distribution, the lifts of two colourings of `Q` are within cost `d` in `G` exactly when the colourings are within cost `d` in the weighted template. |
 | `RecoloringFibers.Fibered.balanced_of_complete` | Complete joins along the edges of `Q`, with positive prices, give a balanced distribution. |
-| `RecoloringFibers.Fibered.dominated_path` | With a dominated representative in each fibre, a template path between the representatives' colours gives a path of `G` at the extra cost of two normalization passes. |
-| `RecoloringFibers.Fibered.dominated_bound` | If every template colouring can be turned into any other while recolouring each vertex at most `L` times, then `G` has distances at most `n L + 2 (n − m)`. |
-| `RecoloringFibers.Merges.normalize` | After any sequence of dominated identifications, every proper colouring can be made constant on the blocks at cost at most the total price of the losing blocks. |
-| `RecoloringFibers.Merges.bound` | If the weighted quotient on the final blocks has diameter at most `d`, then `G` has distances at most `2 A + d`. |
+| `RecoloringFibers.Fibered.dominated_path` | If a representative dominates each fibre, a template path between the representative colourings lifts at the extra cost of two passes over the nonrepresentatives. |
+| `RecoloringFibers.Fibered.dominated_bound` | Assume a dominating representative in each fibre and an edge of `G` above every edge of `Q`. If every pair of proper template colourings can be joined using at most `L` moves per vertex, the unit-cost bound on `G` is `n L + 2 (n − m)`. |
+| `RecoloringFibers.Merges.normalize` | After a fixed sequence of dominated identifications, every proper colouring can be made constant on the final blocks at cost `A`, counting paid moves that preserve the current colour. |
+| `RecoloringFibers.Merges.bound` | Assume every pair of proper quotient colourings admits a path costing exactly `d`. Every pair of proper colourings of `G` then admits a path costing exactly `A + d + A`. |
 | `RecoloringFibers.Merges.unit_cost` | With unit prices, `2 A ≤ k (k + 1)` where `k = n − m`. |
+| `RecoloringFibers.Merges.bound_le` | Suppose addition respects the cost order. If every pair of proper quotient colourings can be joined within cost `d`, the bound on `G` is `A + d + A`. The quotient path cost may vary with the pair. |
 
 ## Not formalized
 
-- The individual move bound `L = 2m` for chordal and chordal bipartite templates, a published theorem of Bonamy, Johnson, Lignos, Patel and Paulusma. `dominated_bound` takes such a bound as a hypothesis, so the quadratic bounds for these classes are conditional on it.
+- For chordal and chordal bipartite templates with at least one more colour than the chromatic number, `L = 2m` follows from the individual move bound in the proof of Theorem 2.1 of Bonamy, Johnson, Lignos, Patel and Paulusma and their Sections 3.1 and 3.2. The written proof cites the paper. Lean takes the move bound as a hypothesis.
 - The forest and tree-decomposition criteria for balance and the NP-completeness of recognizing it.
 - The cyclic example showing that edge marginals are not enough.
 - The [chordal substitution theorem](CHORDAL-SUBSTITUTION.md).
@@ -31,6 +38,4 @@ On 31 December 2026 we searched the shared `lean` package and `integrations/` on
 
 ## Checks
 
-The module builds with warnings as errors, and `scripts/verify_lean_target.py` passes on the seven theorems above: only `propext`, `Classical.choice` and `Quot.sound`, with stock-kernel replay. No independent review of the statements has been made.
-
-[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3939) with Claude.
+`scripts/verify_lean_target.py` checks the module with warnings as errors, audits its declarations and replays the proof with the stock kernel. The permitted axioms are `propext`, `Classical.choice` and `Quot.sound`. No independent review of the statements has been made.

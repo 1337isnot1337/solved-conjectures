@@ -29,8 +29,8 @@ def Proper (G : SimpleGraph V) (σ : V → C) : Prop := ∀ x y, G.Adj x y → �
 set_option inductive.autoPromoteIndices false in
 /-- `Path G price σ τ d`: a sequence of single-vertex recolourings from `σ` to `τ` through
 proper colourings, in which the prices of the recoloured vertices add up to `d`. A move may
-assign the current colour; it is still paid for, so with nonnegative prices such moves do not
-change which distances are reachable. -/
+assign the current colour and still incurs its price. With nonnegative prices, deleting such
+moves preserves an upper bound on the cost but can change the exact cost. -/
 inductive Path [AddCommMonoid M] (G : SimpleGraph V) (price : V → M) :
     (V → C) → (V → C) → M → Prop
   | refl (σ : V → C) (h : Proper G σ) : Path G price σ σ 0
@@ -420,9 +420,10 @@ theorem Path.price_counts {α β : V → C} {k : V → ℕ} {H : SimpleGraph V}
     exact ih.step x a hp
 
 omit [DecidableEq C] in
-/-- The quadratic bound for dominated fibres over a template in which every colouring can be
-turned into any other while recolouring each vertex at most `L` times. For chordal and chordal
-bipartite templates such an `L` is a published theorem, which is not formalized here. -/
+/-- Each representative dominates its fibre, and every template edge is realized in `G`.
+Assume any two proper template colourings can be joined with at most `L` moves per vertex.
+The published bound for chordal and chordal bipartite templates with enough colours remains
+a hypothesis here. -/
 theorem Fibered.dominated_bound (F : Fibered G Q π) (r : W → V)
     (hr : ∀ i, π (r i) = i) (dom : ∀ x y, G.Adj x y → G.Adj (r (π x)) y)
     (hQ : ∀ i j, Q.Adj i j → ∃ x y, π x = i ∧ π y = j ∧ G.Adj x y) (L : ℕ)
@@ -523,13 +524,13 @@ def blockGraph (G : SimpleGraph V) (b : V → V) (h : ∀ x y, G.Adj x y → b x
   loopless := ⟨fun _ ⟨x, y, hx, hy, hxy⟩ => h x y hxy (hx.trans hy.symm)⟩
 
 omit [DecidableEq C] in
-/-- If the weighted quotient on the final blocks has diameter at most `d`, any two proper
-colourings of `G` are within cost `2 A + d`. -/
-theorem Merges.bound (h : Merges G price b A) [DecidablePred (· ∈ Set.range b)] {d : M}
-    (quotient : ∀ α β : Set.range b → C, Proper (blockGraph G b h.independent) α →
-      Proper (blockGraph G b h.independent) β →
-      Path (blockGraph G b h.independent) (weight (Set.rangeFactorization b) price) α β d)
-    {σ τ : V → C} (hσ : Proper G σ) (hτ : Proper G τ) : Path G price σ τ (A + d + A) := by
+/-- Normalize the two endpoints once. The quotient path between them may have any cost. -/
+private theorem Merges.endpoints (h : Merges G price b A) [DecidablePred (· ∈ Set.range b)]
+    {σ τ : V → C} (hσ : Proper G σ) (hτ : Proper G τ) :
+    ∃ α β : Set.range b → C, Proper (blockGraph G b h.independent) α ∧
+      Proper (blockGraph G b h.independent) β ∧
+      ∀ e : M, Path (blockGraph G b h.independent) (weight (Set.rangeFactorization b) price) α β e →
+        Path G price σ τ (A + e + A) := by
   have F : Fibered G (blockGraph G b h.independent) (Set.rangeFactorization b) :=
     ⟨fun ⟨_, x, hx⟩ => ⟨x, Subtype.ext hx⟩, fun x y hxy => ⟨x, y, rfl, rfl, hxy⟩⟩
   obtain ⟨γ, pσ⟩ := h.normalize hσ
@@ -539,8 +540,35 @@ theorem Merges.bound (h : Merges G price b A) [DecidablePred (· ∈ Set.range b
     rintro ε hε u v ⟨x, y, hx, hy, hxy⟩
     have := hε x y hxy
     simpa only [comp_apply, hx, hy] using this
-  have mid := F.lift (quotient _ _ (proper γ pσ.proper_right) (proper δ pτ.proper_right))
-  exact (pσ.trans mid).trans pτ.symm
+  refine ⟨γ ∘ Subtype.val, δ ∘ Subtype.val, proper γ pσ.proper_right,
+    proper δ pτ.proper_right, ?_⟩
+  intro e path
+  exact (pσ.trans (F.lift path)).trans pτ.symm
+
+omit [DecidableEq C] in
+/-- If every pair of proper quotient colourings admits a path of exact cost `d`, every pair
+of proper colourings of `G` admits a path of exact cost `A + d + A`. -/
+theorem Merges.bound (h : Merges G price b A) [DecidablePred (· ∈ Set.range b)] {d : M}
+    (quotient : ∀ α β : Set.range b → C, Proper (blockGraph G b h.independent) α →
+      Proper (blockGraph G b h.independent) β →
+      Path (blockGraph G b h.independent) (weight (Set.rangeFactorization b) price) α β d)
+    {σ τ : V → C} (hσ : Proper G σ) (hτ : Proper G τ) : Path G price σ τ (A + d + A) := by
+  obtain ⟨α, β, hα, hβ, lift⟩ := h.endpoints hσ hτ
+  exact lift d (quotient α β hα hβ)
+
+omit [DecidableEq C] in
+/-- A quotient path of cost at most `d` for every pair suffices for the diameter bound.
+Its actual cost can depend on the two normalized colourings. -/
+theorem Merges.bound_le [Preorder M] [IsOrderedAddMonoid M] (h : Merges G price b A)
+    [DecidablePred (· ∈ Set.range b)] {d : M}
+    (quotient : ∀ α β : Set.range b → C, Proper (blockGraph G b h.independent) α →
+      Proper (blockGraph G b h.independent) β →
+      ∃ e ≤ d, Path (blockGraph G b h.independent) (weight (Set.rangeFactorization b) price) α β e)
+    {σ τ : V → C} (hσ : Proper G σ) (hτ : Proper G τ) :
+    ∃ f ≤ A + d + A, Path G price σ τ f := by
+  obtain ⟨α, β, hα, hβ, lift⟩ := h.endpoints hσ hτ
+  obtain ⟨e, he, path⟩ := quotient α β hα hβ
+  exact ⟨A + e + A, add_le_add (add_le_add le_rfl he) le_rfl, lift e path⟩
 
 /-- For unit prices the total cost of merging is at most `k (k + 1) / 2`, where `k` is the
 number of vertices lost in passing to blocks. -/

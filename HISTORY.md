@@ -2,7 +2,27 @@
 
 ## 31 December 2026 — Lean proof on recolouring through fibres (partial)
 
-A new Lean module proves [the exact distance theorem and the domination and merging bounds](results/cereceda-weighted-recoloring-fibers/FORMALIZATION.md).
+[Lean checks exact distances under balance and the bounds for domination and merging](results/cereceda-weighted-recoloring-fibers/FORMALIZATION.md). The merging result allows different quotient path costs up to a common bound.
+
+## 31 December 2026 — Lean proof on path decompositions of blow-ups (partial)
+
+[Lean proves path lifting and the cycle lower bound](results/gallai-uniform-independent-blowups/FORMALIZATION.md) for every positive fibre size. The matching upper bound holds in Lean for even cycle length or odd fibre size.
+
+## 31 December 2026 — Lean proof on balanced single-sink interfaces (partial)
+
+A new Lean module proves [the capping and gluing theorem for disjoint dijoins](results/woodall-balanced-sink-interfaces/FORMALIZATION.md).
+
+## 31 December 2026 — Lean proof on common graph decompositions (partial)
+
+New Lean modules prove [the lower bounds and the upper bound up to n − 3 + j edges](results/chung-erdos-graham-ulam-decompositions/FORMALIZATION.md) for the maxima of Chung, Erdős and Graham.
+
+## 31 December 2026 — Lean proof on maximal triangle-free colourings (partial)
+
+New Lean modules prove [the category bounds and the CH constructions](results/maximal-triangle-free-colourings/FORMALIZATION.md) for the questions of Lambie-Hanson and Soukup.
+
+## 31 December 2026 — Lean proof on cellular coarse structures (partial)
+
+New Lean modules prove [the answers to Problems 2.7 and 2.10 of Banakh and Protasov](results/cellular-coarse-structures/FORMALIZATION.md), and the step of the answer to Problem 2.9 that is a theorem of ZFC.
 
 ## 30 December 2026 — Lean proof of Lyon's conjecture
 
