@@ -2879,6 +2879,8 @@ python3 -I -O -B results/plateaued-apn-exclude-multiplicities/check_quotient.py
 
 The checker enumerates cosets of alternating matrices for the [six-variable obstruction](../results/plateaued-apn-exclude-multiplicities/extremes.md) and tests the identities for the cube maps on four and six variables. The [concentration theorem](../results/plateaued-apn-exclude-multiplicities/concentration.md) is asymptotic and has a written proof. The second checker enumerates small Boolean functions and tests the [scalar and field-line bounds](../results/plateaued-apn-exclude-multiplicities/scalars.md). The third compares the [quotient and stability bounds](../results/plateaued-apn-exclude-multiplicities/QUOTIENT.md) with direct triple counts in dimensions four through ten.
 
+The Lean module [`PlateauedAPNSymmetry.lean`](../lean/Conjectures/PlateauedAPNSymmetry.lean) proves the symmetry bounds and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/plateaued-apn-exclude-multiplicities/FORMALIZATION.md).
+
 ## The real van der Waerden radius under an entry bound
 
 From the root, run these standard-library checks with assertions enabled.

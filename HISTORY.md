@@ -1,5 +1,9 @@
 # History
 
+## 31 December 2026 — Lean proof of symmetry bounds for plateaued APN maps (partial)
+
+A new Lean module proves [lower bounds on exclude multiplicities under symmetry](results/plateaued-apn-exclude-multiplicities/FORMALIZATION.md).
+
 ## 31 December 2026 — Lean proof of the prime-multiple corollary
 
 A new Lean module proves the [reciprocal-mass asymptotic related to Erdős problem 538](results/turan-growing-facets/FORMALIZATION.md#the-corollary-on-prime-multiples). The Turán density result on one more vertex than the uniformity is now fully verified in Lean.

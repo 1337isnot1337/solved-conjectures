@@ -21470,7 +21470,13 @@ run_cmd do
     `StanleyCoreProfile.weights_eq,
     `StanleyCoreProfile.subsetTypes_corona,
     `TuranPrimeMultiples.mass_asymptotic,
-    `TuranPrimeMultiples.mass_asymptotic_primes]
+    `TuranPrimeMultiples.mass_asymptotic_primes,
+    `PlateauedAPNSymmetry.mu_eq,
+    `PlateauedAPNSymmetry.odd_dependence,
+    `PlateauedAPNSymmetry.small_offsets,
+    `PlateauedAPNSymmetry.symmetry_bound,
+    `PlateauedAPNSymmetry.mu_of_equivalence,
+    `PlateauedAPNSymmetry.symmetry_bound_of_equivalence]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
