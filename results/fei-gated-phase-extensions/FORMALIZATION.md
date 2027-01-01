@@ -1,6 +1,6 @@
 # Lean proof of the gated phase extensions
 
-[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed this formalization with Claude. The mathematics is the [written proof](PROOF.md).
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed this formalization with Claude Sonnet 5.6 in [#3978](https://github.com/1337isnot1337/solved-conjectures/pull/3978). The mathematics is the [written proof](PROOF.md).
 
 The [module](../../lean/Conjectures/GatedEntropyInfluence.lean) defines the Walsh coefficients, the Fourier entropy in bits and the total influence on a finite cube. It proves the following for Boolean signs.
 

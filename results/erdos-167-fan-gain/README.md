@@ -37,7 +37,7 @@ OpenAI Codex developed the construction and the ratio estimate. An independent C
 * [Source interpretation, prior work and search limits](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-167-fan-gain/SOURCES.md)
 * [Small-case predictions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-167-fan-gain/CHECKS.md) and [Python verifier](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-167-fan-gain/check_fan.py)
 
-**Lean status:** partial. The mission statements are separate from their proofs. An [external Lean proof](#external-lean-proof-of-the-mission-goal) of the obstruction with at most 46 colors per list is recorded below. Its statement does not include the equality of the packing and cover numbers or the positive result for six colors.
+**Lean status:** partial. Lean proves the gain statement of the [five-list theorem](five.md) ([formalization scope](FORMALIZATION.md)). The mission statements are separate from their proofs. An [external Lean proof](#external-lean-proof-of-the-mission-goal) of the obstruction with at most 46 colors per list is recorded below. Its statement does not include the equality of the packing and cover numbers or the positive result for six colors.
 
 [jandhyala-bounded](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/jandhyala-bounded) · [jandhyala-six-lists](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/jandhyala-six-lists)
 

@@ -1,6 +1,6 @@
 # List Edge-Coloring Conjecture: balanced kernel-orientation barrier
 
-**Scope:** an obstruction and an exact certificate characterization for the kernel method. This does not refute the List Edge-Coloring Conjecture and does not decide list edge-colourability of the obstructed graphs. Direct written self-audit only; no independent mathematical review, formal verification, or priority claim.
+**Scope.** The original written self-audit concerns certificates for the kernel method. The [partial Lean formalization](FORMALIZATION.md) checks the necessary conditions for a kernel-perfect orientation within the stated outdegree budget. The absence of such an orientation does not decide list edge-colourability. No independent mathematical review or priority claim.
 
 ## Exact regular case
 

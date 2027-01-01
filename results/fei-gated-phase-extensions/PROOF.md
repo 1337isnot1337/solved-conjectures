@@ -1,6 +1,6 @@
 # Friedgut–Kalai Fourier entropy–influence conjecture: gated phase extensions
 
-**Status:** Restricted closure and bounded-interface theorems, not a proof of the general conjecture. Direct written audit only, no independent mathematical review or priority claim. [Lean checks part of this note](FORMALIZATION.md).
+**Status:** Restricted closure and bounded-interface theorems, not a proof of the general conjecture. The authors checked the written proof. They make no claim of independent mathematical review or priority. [Lean checks part of this note](FORMALIZATION.md).
 
 All coordinates are independent fair bits. For a sign-valued function f, write H(f) for the Shannon entropy in bits of its squared Walsh coefficients and I(f) for the sum of its flip influences. Coordinates are labeled by their variable sets in the Walsh expansion. The full Friedgut–Kalai conjecture asks for an absolute bound on H(f)/I(f). Here the constant depends on a fixed Fourier-rank or coordinate-interface bound and a fixed influence-budget margin, not on the number of steps, the total number of variables, or the degrees of the monomials. A bounded-rank selector may reuse arbitrarily many old coordinates.
 
