@@ -1,6 +1,6 @@
 # Lean formalization
 
-[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3950) with Claude.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3950) with Claude Sonnet 5.6.
 
 **Status: partial.** [`ReedSubstitution.lean`](../../lean/Conjectures/ReedSubstitution.lean) checks colour reduction and uniform replacement in the [earlier substitution argument](PROOF.md). Reed’s conjecture remains open. The theorem on sufficiently large substitutions in [the main result](modules.md) remains outside Lean.
 

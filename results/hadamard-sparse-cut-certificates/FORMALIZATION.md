@@ -1,6 +1,6 @@
 # Lean formalization
 
-[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3951) with Claude.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3951) with Claude Sonnet 5.6.
 
 **Status: partial.** [`HadamardCuts.lean`](../../lean/Conjectures/HadamardCuts.lean) checks exact completion, one-row replacement and two steps of the four-row repair in [Sections 1 and 2 of the written proof](PROOF.md). The Hadamard conjecture remains open.
 

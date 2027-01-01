@@ -1,6 +1,6 @@
 # Lean formalization
 
-[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3939) with Claude. The subsequent integration preserved the exact-cost result and added `Merges.bound_le` for upper bounds.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the original [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3939) with Claude Sonnet 5.6. During integration, OpenAI Codex and Cinna Davis retained the exact-cost theorem `Merges.bound` and added `Merges.bound_le`, which lets quotient path costs vary with the endpoints under a common upper bound.
 
 **Status: partial.** [`RecoloringFibers.lean`](../../lean/Conjectures/RecoloringFibers.lean) checks the distance and normalization arguments of the [written proof](PROOF.md). The unrestricted Cereceda conjecture remains open.
 

@@ -1,6 +1,6 @@
 # Lean formalization of the maximal triangle-free colouring results
 
-[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3935) with Claude.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3935) with Claude Sonnet 5.6.
 
 **Status: partial.** Lean proves the bounds in Theorem 1 of [COLUMNS.md](COLUMNS.md) without additional hypotheses. The construction in Theorem 2 assumes the continuum hypothesis (CH). The separate extension theorem for Problem 5.5 assumes $`\aleph_1\lt\mathrm{cov}(\mathcal M)`$. Lean does not formalize the Sacks model of [SACKS.md](SACKS.md) or any consistency statement. The only axioms used are `propext`, `Classical.choice` and `Quot.sound`.
 

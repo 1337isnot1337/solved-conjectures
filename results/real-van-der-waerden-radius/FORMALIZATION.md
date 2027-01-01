@@ -2,7 +2,7 @@
 
 [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed [this formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3990) with Claude.
 
-**Status: partial.** [`HallObstruction.lean`](../../lean/Conjectures/HallObstruction.lean) checks the [Hall obstruction](hall-bound.md): the sharp distance to matrices without a perfect matching, and the resulting upper bound on the radius. The [entry theorem](limit/entries.md), which gives the lower bound, is not formalized.
+**Status: partial.** [`HallObstruction.lean`](../../lean/Conjectures/HallObstruction.lean) checks the [Hall obstruction](hall-bound.md): the sharp distance to matrices without a perfect matching, and the resulting strict upper bound on the radius. The [entry theorem](limit/entries.md), which gives the lower bound, is not formalized.
 
 ## Model
 
@@ -33,4 +33,4 @@ On 1 January 2027 we searched the shared `lean` package on `main` and `research`
 
 ## Checks
 
-The module builds without warnings, and `scripts/verify_lean_target.py` passes on the theorems in the table: only `propext`, `Classical.choice` and `Quot.sound`, with stock-kernel replay. No independent review of the statements has been made.
+The module builds without warnings. The two registered theorems are `radiusSq_le_distSq` and `exists_small_permanent`. The six statements above passed stock-kernel replay with only `propext`, `Classical.choice` and `Quot.sound` allowed. No independent review of the statements has been made.

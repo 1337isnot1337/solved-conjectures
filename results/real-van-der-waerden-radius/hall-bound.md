@@ -7,6 +7,8 @@ matrix with row and column sums one has permanent at least $d_n$.
 The sharp radius remains unknown in general. See [the problem statement](https://yair-lavi.com/mincs-list/problem-13/index.html)
 and [the earlier lower bound](https://github.com/1337isnot1337/solved-conjectures/blob/d574b61d678ee87399ef10fd6bfb94bb1adb0aa1/research/minc/nov20-independent/inequalities/uniform_radial_permanent.md).
 
+[Lean checks the sharp obstruction distance and the strict upper bound](FORMALIZATION.md) for $n\ge 3$. The later estimates along the segment remain written.
+
 ## Distance to supports without a perfect matching
 
 In the affine space of real matrices with all line sums one, let $H_n$
