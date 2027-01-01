@@ -2,7 +2,7 @@
 
 **Status:** Partial result on an open problem.
 
-**Lean status:** none.
+**Lean status:** partial. [Lean checks the transfer theorems and the cyclic obstruction of the written proof](FORMALIZATION.md).
 
 A quotient spanning path and alternating controls in the two terminal orbits yield a spanning path or cycle upstairs. Group-theoretic criteria and an exact cyclic obstruction distinguish the path and cycle cases. The unrestricted conjecture is open.
 

@@ -16,8 +16,9 @@ makes row diagonally dominant. `dominant_power_resolvent_nonneg` proves that for
 every entry of `A ^ (2 * n - 3) * (A + u • 1)⁻¹` is nonnegative.
 
 The entry is expanded over walks. A walk is split into a simple path up to its greatest vertex,
-a simple path after it, and closed walks hung on the vertices of these paths. Walks whose path has
-exactly `2 n - 3` arrows add up to a product of positive resolvent entries. All other long walks
+a simple path after it, and closed walks hung on the vertices of these paths. For each fixed reduced walk with
+exactly `2 n - 3` arrows, the total contribution is its nonnegative weight times a product
+of positive closed-walk factors. All other long walks
 are dominated by the positive terms of the short walks.
 -/
 

@@ -1,6 +1,6 @@
 # Woodall’s conjecture: balanced single-sink interfaces
 
-14 December 2026. Exact reduction for a structural class, not a proof of unrestricted Woodall. Direct written self-audit only; no independent review, formal verification, or priority claim. [Tracking issue #329](https://github.com/1337isnot1337/solved-conjectures/issues/329).
+The written self-audit dates from 14 December 2026. A later [partial Lean formalization](FORMALIZATION.md) checks the cut and gluing results for balanced single-sink interfaces. The unrestricted conjecture remains open. No independent review or priority claim. [Tracking issue #329](https://github.com/1337isnot1337/solved-conjectures/issues/329).
 
 ## Statement
 

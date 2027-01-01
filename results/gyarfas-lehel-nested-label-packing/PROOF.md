@@ -1,6 +1,6 @@
 # Gyárfás–Lehel tree packing conjecture: nested-label placement certificates
 
-14 December 2026. A constructive structural theorem and an exact recognition result for a placement method. The unrestricted tree packing conjecture remains open. Direct written self-audit only; no independent review, formal certification, or priority claim.
+The written self-audit dates from 14 December 2026. A later [partial Lean formalization](FORMALIZATION.md) checks the placement criterion for supplied nested labels, the condition on the largest word and a specific obstruction. The unrestricted tree packing conjecture remains open. No independent review or priority claim.
 
 ## Setting
 
