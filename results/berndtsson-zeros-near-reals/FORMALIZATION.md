@@ -1,5 +1,7 @@
 # Lean formalization: zeros close to the reals
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the Lean proof in [#4011](https://github.com/1337isnot1337/solved-conjectures/pull/4011) with Claude Opus 5.6. Claude and Cinna Davis wrote the [original argument](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/berndtsson-zeros-near-reals/PROOF.md).
+
 The Lean development proves all theorems and corollaries of the [written proof](PROOF.md): Theorem 1 with its addition, Theorem 2, and Corollaries 1, 2 and 3. It also proves the example on a product of half-planes that is described in the [overview](README.md). No published theorem is assumed. The results of Berndtsson, Lelong and Ronkin that the written proof cites are replaced by direct arguments.
 
 [Main module](../../lean/Conjectures/BerndtssonZeros.lean), with its supporting files in [the folder of the same name](../../lean/Conjectures/BerndtssonZeros/Defs.lean). All names below are in the namespace `BerndtssonZeros`.

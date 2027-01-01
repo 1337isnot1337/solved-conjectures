@@ -44,7 +44,9 @@ OpenAI Codex developed the count estimates and wrote the proof. Separate OpenAI 
 - Proof and full statements, including moments · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-planar-short-windows/PROOF.md>
 - Scope, mathematical checks and prior work · <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-planar-short-windows/REVIEW.md>
 
-**Lean status:** partial. The [Lean formalization](FORMALIZATION.md) proves the theorems with one published theorem as a hypothesis, the cover-time theorem of Dembo, Peres, Rosen and Zeitouni. The fluctuation theorem and the results above the transition do not use that hypothesis.
+**Lean status:** partial. The [Lean formalization](FORMALIZATION.md) proves the theorems with one published theorem as a hypothesis, the cover-time theorem of Dembo, Peres, Rosen and Zeitouni. The joint fluctuation law and the proof that a discovery occurs with probability tending to one above the transition do not use that hypothesis.
+
+If you use the Lean formalization, please credit [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) with Claude Opus 5.6 ([#4015](https://github.com/1337isnot1337/solved-conjectures/pull/4015)).
 
 <details>
 <summary>Citation</summary>

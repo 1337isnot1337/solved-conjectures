@@ -12,4 +12,6 @@ The proof stops at index $`30`$. It leaves the [real-line problem](https://githu
 
 **Lean status:** full. The [Lean formalization](FORMALIZATION.md) proves the theorem above, including the reduction at odd primes. No published theorem is assumed.
 
+If you use the Lean formalization, please credit [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) with Claude Opus 5.6 ([#4014](https://github.com/1337isnot1337/solved-conjectures/pull/4014)).
+
 OpenAI Codex and Cinna Davis · 27 December 2026

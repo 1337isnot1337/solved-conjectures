@@ -6,6 +6,8 @@ Computer-assisted disproof of the universal automorphic Li-coefficient monotonic
 
 **Lean status:** full. The [Lean formalization](FORMALIZATION.md) proves the counterexample for unitary Hecke characters of the rationals, including the interval bounds. No published theorem is assumed.
 
+If you use the Lean formalization, please credit [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) with Claude Opus 5.6 ([#4010](https://github.com/1337isnot1337/solved-conjectures/pull/4010)).
+
 - [Full proof and original independent reviews](PROOF.md)
 - [Publication audit and provenance](AUDIT.md)
 - [Exact interval certificate](verify.py)
