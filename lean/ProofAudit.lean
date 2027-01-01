@@ -21545,7 +21545,19 @@ run_cmd do
     `CoffeySmith.summable_weighted,
     `CoffeySmith.translation_modulus,
     `CoffeySmith.coeff_eq,
-    `CoffeySmith.coeff_one]
+    `CoffeySmith.coeff_one,
+    `SimmonsWeissHausdorff.irrational_translate,
+    `SimmonsWeissHausdorff.mobius_image,
+    `SimmonsWeissHausdorff.ae_mobius_of_branching,
+    `SimmonsWeissHausdorff.digitSet_regular,
+    `SimmonsWeissHausdorff.exists_hausdorff_law,
+    `SimmonsWeissHausdorff.ae_not_isCompact_closure_walk,
+    `SimmonsWeissHausdorff.ae_accumulation_invariant,
+    `SimmonsWeissHausdorff.zariskiDense_Gam,
+    `SimmonsWeissHausdorff.group_closure_Gam,
+    `SimmonsWeissHausdorff.isLatticeSL_Lam,
+    `SimmonsWeissHausdorff.translate_measure_pos,
+    `SimmonsWeissHausdorff.irrational_translate_full]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

@@ -1,5 +1,9 @@
 # History
 
+## 1 January 2027 — Lean proof on a question of Simmons and Weiss (partial)
+
+New Lean modules prove [the theorem on irrational translates of bounded-digit Cantor sets](results/simmons-weiss-hausdorff/FORMALIZATION.md) under one published theorem of Benoist and Quint.
+
 ## 1 January 2027 — Lean disproof of the Coffey–Smith conjecture
 
 New Lean modules [refute Smith’s named conjunction](results/coffey-smith/FORMALIZATION.md) without assuming the Riemann hypothesis or its negation.

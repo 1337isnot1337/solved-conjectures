@@ -6305,6 +6305,10 @@ The [Lean proof](../lean/Conjectures/ErdosPurdyStrausAreas.lean) constructs a se
 
 The Lean module [`CoffeySmith.lean`](../lean/Conjectures/CoffeySmith.lean) refutes the named conjunction with no hypothesis. All zeta-function input is proved. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/coffey-smith/FORMALIZATION.md).
 
+## Simmons–Weiss’s Hausdorff-measure question
+
+The Lean module [`SimmonsWeissHausdorff.lean`](../lean/Conjectures/SimmonsWeissHausdorff.lean) proves the theorem under one explicit hypothesis, Corollary 1.2(b) of Benoist and Quint (2011). It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/simmons-weiss-hausdorff/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite
