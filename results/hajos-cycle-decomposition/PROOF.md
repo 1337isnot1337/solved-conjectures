@@ -1,6 +1,6 @@
 # Hajós’ cycle decomposition conjecture: routed splicing across even cuts
 
-**Scope:** a reduction across cuts of unbounded size in the weighted multigraph formulation. It lets one shore omit a prescribed boundary pair, and a more general criterion allows several omissions. This does not settle the full conjecture. Direct written self-audit only; no independent review or priority claim. [Lean checks the splice criterion](FORMALIZATION.md).
+**Scope:** a reduction across cuts of unbounded size in the weighted multigraph formulation. It lets one shore omit a prescribed boundary pair, and a more general criterion allows several omissions. This does not settle the full conjecture. The authors checked the written proof themselves. They make no claim of independent review or priority. [Lean checks the splice criterion](FORMALIZATION.md).
 
 For a loopless multigraph let w be its order plus the number of edges in excess of one per parallel class, and let f(t)=floor((t−1)/2). Subdividing every excess edge gives a simple graph of order w without changing the minimum cycle-partition count. In a multigraph a cycle may have length two using distinct parallel edges. Assume every nonempty even multigraph of weight smaller than w(G) has a decomposition into at most f of its weight cycles.
 

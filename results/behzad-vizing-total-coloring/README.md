@@ -2,9 +2,9 @@
 
 **Related work.** [Chen, Folz and Shan](https://arxiv.org/abs/2612.22204v2) report the $`\Delta+2`$ bound for sufficiently large maximum degree, even for loopless multigraphs of multiplicity at most two. This leaves the smaller degrees in the general conjecture. The structural criteria here have different hypotheses.
 
-**Lean status:** none.
+**Lean status:** partial. [Lean checks the matching certificate theorem](FORMALIZATION.md).
 
-For an independent side and a maximum-degree-two induced complement, a maximum-degree-saturating bipartite matching certificate reserves one odd-cycle edge per cycle. Under this certificate the total chromatic number is at most maximum degree plus two. Direct written self-audit only; no independent mathematical review, Lean verification, or priority claim.
+For an independent side and a maximum-degree-two induced complement, a maximum-degree-saturating bipartite matching certificate reserves one odd-cycle edge per cycle. Under this certificate the total chromatic number is at most maximum degree plus two. The theorem has a [Lean proof](FORMALIZATION.md). No independent mathematical review or priority claim.
 
 [Written structural proof](PROOF.md) · [Scope and audit](AUDIT.md).
 

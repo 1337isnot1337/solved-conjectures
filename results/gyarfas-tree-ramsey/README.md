@@ -24,7 +24,7 @@ As we assign vertex colors we can ignore an edge as soon as it has two different
 
 We use these descriptions to store copies of smaller branches. The [probability estimate](PROOF.md#4-selecting-child-branches) allows branches chosen from different lists to meet only at their prescribed vertices. The [coloring lemma](PROOF.md#2-inequalities-announced-while-coloring) lets us choose the vertex order while imposing new inequalities between pairs of uncolored vertices.
 
-**Lean status:** none. The [sources and self-audit](AUDIT.md) describe the previous bounds, limitations and [finite checks](check_linear.py). There has been no independent review or external refereeing. [Issue 1732](https://github.com/1337isnot1337/solved-conjectures/issues/1732) tracks the remaining question.
+**Lean status:** partial. Lean proves the weak coloring theorem with `1 + 32 t b² k³` colors for positive `t` and the ordered definition of a hypertree. The bounded-depth theorem remains a written proof. See the [formalization notes](FORMALIZATION.md). The [sources and self-audit](AUDIT.md) describe the previous bounds, limitations and [finite checks](check_linear.py). There has been no independent review or external refereeing. [Issue 1732](https://github.com/1337isnot1337/solved-conjectures/issues/1732) tracks the remaining question.
 
 ## Credit and citation
 
