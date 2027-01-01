@@ -21,9 +21,9 @@ The proof counts pairs of triangles with a common site. Keeping their two other 
 * The complete argument and the lower-bound example are in <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-spherical-triangles/PROOF.md>.
 * The source comparisons and the state of mathematical review are in <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-spherical-triangles/REVIEW.md>.
 
-This research note contains a written proof. It has no Lean formalization. It makes no claim about the exact maximum for unrestricted point sets in higher dimensions.
+This research note contains a written proof. It makes no claim about the exact maximum for unrestricted point sets in higher dimensions.
 
-**Lean status:** none. The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-purdy-spherical-triangles) is a statement with a proof placeholder. The result has a written proof only.
+**Lean status:** partial. The [Lean formalization](FORMALIZATION.md) derives the upper bound from six explicit hypotheses, one published theorem and five unformalized steps of the written proof. It proves a quadratic upper bound and the $`n^{4/3}`$ example without hypotheses. The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-purdy-spherical-triangles) is not proved.
 
 <details>
 <summary>How to cite this work</summary>

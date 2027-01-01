@@ -100,7 +100,7 @@ lemma SimilarSets.trans {S T U : Finset E} (h : SimilarSets S T) (h' : SimilarSe
   rw [image_image]; rfl
 
 lemma SimilarSets.refl (S : Finset E) : SimilarSets S S :=
-  
+
   ⟨DilationEquiv.refl E, by rw [show ⇑(DilationEquiv.refl E) = id from rfl, image_id]⟩
 
 /-- Similarity of finite point sets. -/

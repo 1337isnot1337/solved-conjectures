@@ -237,3 +237,4 @@ These results have a Lean proof of part of the stated claim, or a proof that ass
 | Bukh’s matrix realization problem in every fixed degree | Partial | [Scope](../results/symmetric-powers-fixed-degree/FORMALIZATION.md) |
 | Pythagorean recurrence in multiplicative actions | Partial | [Scope](../results/pythagorean-averages/FORMALIZATION.md) |
 | Parlier on the entropy of curves with bounded self-intersection | Partial | [Scope](../results/geodesic-intersection-entropy/FORMALIZATION.md) |
+| Erdős–Purdy on similar triangles on a sphere | Partial | [Scope](../results/erdos-purdy-spherical-triangles/FORMALIZATION.md) |

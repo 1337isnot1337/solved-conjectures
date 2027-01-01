@@ -6393,6 +6393,10 @@ The Lean module [`GeodesicIntersectionEntropy.lean`](../lean/Conjectures/Geodesi
 
 The Lean module [`PartialCubeProfiles.lean`](../lean/Conjectures/PartialCubeProfiles.lean) proves the joint limits of the visit statistics, the leading size, location and unique profile of the largest partially covered cubes, and the count of their centres at smaller radii. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-revesz-partial-cube-profiles/FORMALIZATION.md).
 
+## Erdős–Purdy on similar triangles on a sphere
+
+The Lean module [`ErdosPurdySphericalTriangles.lean`](../lean/Conjectures/ErdosPurdySphericalTriangles.lean) proves a quadratic upper bound and a lower bound of order n^(4/3). It derives the bound with exponent 12/7 + ε from six explicit hypotheses: one published theorem and five steps of the written proof that are not formalized. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-purdy-spherical-triangles/FORMALIZATION.md).
+
 ## Erdős–Purdy triangle maxima in even dimensions
 
 The Lean module [`ErdosPurdyTriangleShapes.lean`](../lean/Conjectures/ErdosPurdyTriangleShapes.lean) proves both eventual maxima in even dimensions at least six, the optimal point sets and the exceptional cases in dimension six. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-purdy-triangle-shapes/FORMALIZATION.md).

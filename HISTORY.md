@@ -4,6 +4,10 @@
 
 New Lean modules prove [the largest numbers of congruent and similar triangles in even dimensions at least six](results/erdos-purdy-triangle-shapes/FORMALIZATION.md) for all sufficiently large point sets, with the optimal shapes and point sets.
 
+## 1 January 2027 — Partial Lean proof on similar triangles on a sphere
+
+New Lean modules prove [a quadratic upper bound and the lower bound for similar triangles on a sphere](results/erdos-purdy-spherical-triangles/FORMALIZATION.md). The stronger upper bound of the written proof is derived from six explicit hypotheses and is not fully proved in Lean.
+
 ## 1 January 2027 — Lean proof on partially covered cubes of a transient walk
 
 New Lean modules prove [the visit profiles of a transient walk and the size of its largest partially covered cubes](results/erdos-revesz-partial-cube-profiles/FORMALIZATION.md), which answers part of Question 18 of Erdős and Révész.
