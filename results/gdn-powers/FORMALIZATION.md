@@ -33,4 +33,4 @@ The pinned toolchain checks the module with warnings treated as errors. The audi
 
 ## Credit
 
-The mathematics is by OpenAI Codex and Cinna Davis. [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed this formalization with Claude.
+The mathematics is by OpenAI Codex and Cinna Davis. [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [resolvent inequality](https://github.com/1337isnot1337/solved-conjectures/pull/3970) with Claude Sonnet 5.6.

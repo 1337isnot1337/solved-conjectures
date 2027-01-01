@@ -739,9 +739,9 @@ The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/result
 
 ## Banach-space no-dimensional Tverberg constants
 
-The Lean module [`BanachTverberg.lean`](../lean/Conjectures/BanachTverberg.lean) proves the supremum-norm value, the universal ceiling and the even value in finite-dimensional ℓ₁, and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/polyanskii-banach-tverberg/FORMALIZATION.md).
+The Lean module [`BanachTverberg.lean`](../lean/Conjectures/BanachTverberg.lean) proves the universal ceiling and the sharp value 1/2 for bounded continuous real functions on an infinite normal T₁ space with the supremum norm. For even `k ≥ 2`, a finite-dimensional ℓ₁ construction attains the ceiling using the within-class diameter. `scripts/verify_lean.sh` checks this module. See the [formalization scope](../results/polyanskii-banach-tverberg/FORMALIZATION.md).
 
-Run `python3 -I -B results/polyanskii-banach-tverberg/verify_polyanskii_banach_tverberg.py` with Python 3 and its standard library. The [checker](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polyanskii-banach-tverberg/verify_polyanskii_banach_tverberg.py) uses `fractions.Fraction` to spot-check finite examples from Sections 3–5, including three sorted lists per median parameter, eight inter-color configurations, the block inequality in Lemma 5.1 and explicit primal and dual witnesses. The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polyanskii-banach-tverberg/PROOF.md) establishes the general bounds, spanning and limits without computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polyanskii-banach-tverberg/REVIEW.md) identifies the reviewed versions and the scope of each check. There is no Lean formalization.
+Run `python3 -I -B results/polyanskii-banach-tverberg/verify_polyanskii_banach_tverberg.py` with Python 3 and its standard library. The [checker](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polyanskii-banach-tverberg/verify_polyanskii_banach_tverberg.py) uses `fractions.Fraction` to spot-check finite examples from Sections 3–5, including three sorted lists per median parameter, eight inter-color configurations, the block inequality in Lemma 5.1 and explicit primal and dual witnesses. The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polyanskii-banach-tverberg/PROOF.md) establishes the general bounds, spanning and limits without computation. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/polyanskii-banach-tverberg/REVIEW.md) identifies the reviewed versions and the scope of each check.
 
 ## De Bernardi and coauthors on Banach spaces with packing and covering constant 2
 
@@ -1165,7 +1165,7 @@ The Lean module [`TrifferenceFourthMoment.lean`](../lean/Conjectures/Trifference
 
 The Lean module [`HadamardCuts.lean`](../lean/Conjectures/HadamardCuts.lean) proves the completion and one-extra-cut theorems, and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/hadamard-sparse-cut-certificates/FORMALIZATION.md).
 
-[Proof and audit](../results/hadamard-sparse-cut-certificates/PROOF.md). Rank-size weighted cut certificates give exact completion; a one-extra-cut certificate gives a row replacement under its total-weight hypothesis. Minimum residual type count gives compression to a divisor. The unrestricted conjecture remains open. Direct written self-audit only; no independent mathematical review or Lean verification.
+[Proof and audit](../results/hadamard-sparse-cut-certificates/PROOF.md). Rank-size weighted cut certificates give exact completion; a one-extra-cut certificate gives a row replacement under its total-weight hypothesis. Minimum residual type count gives compression to a divisor. The unrestricted conjecture remains open. The written proof includes a self-audit. There has been no independent mathematical review.
 
 ## Friedgut–Kalai Fourier entropy–influence conjecture
 
@@ -1205,7 +1205,7 @@ The Lean module [`ConfortiCornuejolsRankThree.lean`](../lean/Conjectures/Confort
 
 The Lean module [`TuzaSpine.lean`](../lean/Conjectures/TuzaSpine.lean) proves the packing and cover argument assuming the weighted lemma, and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/tuza-single-spine-triangles/FORMALIZATION.md).
 
-[Proof and audit](../results/tuza-single-spine-triangles/PROOF.md). The factor-two bound holds when each triangle contains at most one edge of triangle multiplicity at least three, with no bound on book sizes or graph degree. Unrestricted conjecture open. Direct written audit only; no independent review or formal verification.
+[Proof and audit](../results/tuza-single-spine-triangles/PROOF.md). The factor-two bound holds when each triangle contains at most one edge of triangle multiplicity at least three, with no bound on book sizes or graph degree. Unrestricted conjecture open. The written proof includes a direct audit. There has been no independent review.
 
 ## Cutoff and mixing profiles on expanders
 
@@ -1288,7 +1288,7 @@ Run `python3 -I -B results/gnrs-edge-sums/check.py` for the [finite arithmetic t
 
 ## Tutte’s 5-flow conjecture: prescribed short-factor half-flow pairs
 
-[Proof and audit](../results/tutte-five-flow-short-cycle-factors/PROOF.md). Exact local matching-flow criterion, the pentagon-quotient equivalence, and strand and Hall-slot constructions, sharp pentagon thresholds, and odd-cycle routing. Direct written audit only; no independent review or formal verification.
+[Proof and audit](../results/tutte-five-flow-short-cycle-factors/PROOF.md). Exact local matching-flow criterion, the pentagon-quotient equivalence, and strand and Hall-slot constructions, sharp pentagon thresholds, and odd-cycle routing. The original audit covers the written arguments. There has been no independent review.
 
 The Lean module [`PentagonHalfFlows.lean`](../lean/Conjectures/PentagonHalfFlows.lean) proves the pentagon-quotient equivalence and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/tutte-five-flow-short-cycle-factors/FORMALIZATION.md).
 
@@ -1296,7 +1296,7 @@ The Lean module [`PentagonHalfFlows.lean`](../lean/Conjectures/PentagonHalfFlows
 
 The Lean module [`CubicCoverWeight.lean`](../lean/Conjectures/CubicCoverWeight.lean) proves the fractional cover weight bound from the short-cycle structure, and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-gyarfas-mixed-cycle-double-covers/FORMALIZATION.md).
 
-[Proof and audit](../results/erdos-gyarfas-mixed-cycle-double-covers/PROOF.md). No fractional double cover of weight greater than 27n/65 is possible in a cubic skeleton whose mixed blow-up avoids lengths 4, 8 and 16. A claw-free surface theorem removes all facial and width conditions, and a separate turn-core criterion covers arbitrary mixed expansions. Direct audit only; no independent review or formal verification.
+[Proof and audit](../results/erdos-gyarfas-mixed-cycle-double-covers/PROOF.md). No fractional double cover of weight greater than 27n/65 is possible in a cubic skeleton whose mixed blow-up avoids lengths 4, 8 and 16. A claw-free surface theorem removes all facial and width conditions, and a separate turn-core criterion covers arbitrary mixed expansions. The original audit covers the written proofs. There has been no independent review.
 
 ## Square-lattice hard-core model
 
@@ -1326,7 +1326,7 @@ Run `python3 results/standard-simplex/check_tetrahedron.py` for the rational est
 
 The [written proof](../results/stanley-joint-core-reconstruction/PROOF.md) uses Stanley’s expansion for trees. Its later reconstruction tests use degree signatures, edge sums and wedges for repeated internal weights.
 
-The Lean module [`StanleyCoreProfile.lean`](../lean/Conjectures/StanleyCoreProfile.lean) proves the joint weight/order recovery and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/stanley-joint-core-reconstruction/FORMALIZATION.md).
+The Lean module [`StanleyCoreProfile.lean`](../lean/Conjectures/StanleyCoreProfile.lean) proves joint profile recovery for two finite cores with vertex weights at least two. On one core, the weights must have a common divisor larger than its vertex count. For each edge subset of a corona, record the multiset of component sizes. If the two coronas give the same multiset of these multisets, the cores agree on the following profile. For each core edge subset, record the multiset of component pairs `(total weight, vertex count)`, then take the multiset of those records. The later reconstruction tests remain outside Lean. `scripts/verify_lean.sh` checks this module. See the [formalization scope](../results/stanley-joint-core-reconstruction/FORMALIZATION.md).
 
 ## Ryser’s Latin square conjecture
 
@@ -1355,7 +1355,7 @@ python3 -I -B -O results/erdos-matching-matroid-bases/check_nested.py
 
 [Proof and audit](../results/alon-tarsi-autotopism-signed-strata/PROOF.md). Structural parity and exact quotient counts for labeled symmetry strata only. No independent review.
 
-The Lean module [`AutotopismStrata.lean`](../lean/Conjectures/AutotopismStrata.lean) checks the even-cycle sign criterion, divisibility and the exact lift count for involutions and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/alon-tarsi-autotopism-signed-strata/FORMALIZATION.md).
+The Lean module [`AutotopismStrata.lean`](../lean/Conjectures/AutotopismStrata.lean) checks the even-cycle sign criterion and divisibility of the lift count. For `d = 2`, it gives the exact count when every row orbit and every column orbit has two slots of each colour. `scripts/verify_lean.sh` checks this module. See the [formalization scope](../results/alon-tarsi-autotopism-signed-strata/FORMALIZATION.md).
 
 ## Kelly–Ulam reconstruction conjecture: non-main spectral width
 
@@ -1379,7 +1379,7 @@ The authors audited the [written proof](../results/linear-arboricity-anchored-bl
 
 ## Loebl–Komlós–Sós conjecture: high-degree cores
 
-[Proofs and audit](../results/loebl-komlos-sos-high-degree-cores/README.md). Multiple rounds of leaf absorption, exact high-core boundary via Erdős–Sós rigidity, and a long-arm nonedge relay. Partial only; no independent mathematical review, Lean formalization, or priority claim.
+[Proofs and audit](../results/loebl-komlos-sos-high-degree-cores/README.md). Multiple rounds of leaf absorption, exact high-core boundary via Erdős–Sós rigidity, and a long-arm nonedge relay. These partial results have had no independent mathematical review. The authors make no priority claim.
 
 The Lean module [`HighDegreeCores.lean`](../lean/Conjectures/HighDegreeCores.lean) proves the elementary embedding arguments and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/loebl-komlos-sos-high-degree-cores/FORMALIZATION.md).
 
@@ -1533,7 +1533,7 @@ Run python3 with the [independent-cut replay](../results/chvatal-toughness/check
 [One-deletion final planar audit](../results/erdos-gyarfas-abelian-covers/SIX-SINGLETONS-SIX-SHORT-PLANAR-ONE-DELETION-FINAL.md) checks all four-interleaver virtual face words and the forced short extensions.
 ## List Edge-Coloring: balanced kernel-orientation barrier
 
-[Written proof and audit](../results/list-edge-coloring/PROOF.md). Check the centered local ranks, the directed odd-cycle obstruction, and the source-cut slack bound. [Absorbing bands](../results/list-edge-coloring/ABSORBING-BANDS.md): check the outdegree counts, the two-part kernel construction and the bipartite quotas. [Prefix slack](../results/list-edge-coloring/PREFIX-SLACK.md) uses the no-incoming-arc condition across every topological prefix. Direct self-audit only; no independent review or Lean formalization.
+[Written proof and audit](../results/list-edge-coloring/PROOF.md). Check the centered local ranks, the directed odd-cycle obstruction, and the source-cut slack bound. [Absorbing bands](../results/list-edge-coloring/ABSORBING-BANDS.md): check the outdegree counts, the two-part kernel construction and the bipartite quotas. [Prefix slack](../results/list-edge-coloring/PREFIX-SLACK.md) uses the no-incoming-arc condition across every topological prefix. The written arguments have a self-audit and no independent review.
 
 The Lean module [`KernelBarrier.lean`](../lean/Conjectures/KernelBarrier.lean) proves the obstruction and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/list-edge-coloring/FORMALIZATION.md).
 
@@ -1545,9 +1545,9 @@ The Lean module [`KernelBarrier.lean`](../lean/Conjectures/KernelBarrier.lean) p
 
 ## Tutte 3-flow terminal pairing and residual cuts
 
-[Written proof and audit](../results/tutte-three-flow/PROOF.md). Check the virtual Eulerian matching, the phase-cut max-flow equivalence, the low-support and acyclic-incidence algorithms, and the girth obstruction. Direct self-audit only; no independent review or Lean verification. The [hardness boundary](../results/tutte-three-flow/ALIGNED-COMPLETION-HARDNESS.md) applies only to the fixed-routing problem, even when a general 3-flow is given.
+[Written proof and audit](../results/tutte-three-flow/PROOF.md). Check the virtual Eulerian matching, the phase-cut max-flow equivalence, the low-support and acyclic-incidence algorithms, and the girth obstruction. The written proof includes a self-audit. There has been no independent review. The [hardness boundary](../results/tutte-three-flow/ALIGNED-COMPLETION-HARDNESS.md) applies only to the fixed-routing problem, even when a general 3-flow is given.
 
-The Lean module [`ThreeFlowRoutings.lean`](../lean/Conjectures/ThreeFlowRoutings.lean) proves the common-pairing and residual cut theorems, and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/tutte-three-flow/FORMALIZATION.md).
+The Lean module [`ThreeFlowRoutings.lean`](../lean/Conjectures/ThreeFlowRoutings.lean) proves the common-pairing theorem, the residual cut criterion for that pairing and the girth bound. The module is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/tutte-three-flow/FORMALIZATION.md).
 
 ## Berge–Fulkerson parity-switch forests
 
@@ -3575,9 +3575,9 @@ Run `python3 -I -B results/random-cayley-independence/check_thinning.py`, `pytho
 
 ## Lambie-Hanson and Soukup’s maximal triangle-free colourings
 
-Compare [Problems 5.3–5.5](https://arxiv.org/pdf/2002.02480v2#page=15) and [Winter School Question 4](https://www.winterschool.eu/files/1311-Problem_Session.pdf#page=2) with the [two proofs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/maximal-triangle-free-colourings/README.md). In the [CH construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/maximal-triangle-free-colourings/COLUMNS.md), check that each processed colour requiring a witness has one even when an exceptional vertex uses that colour first. In the [Sacks construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/maximal-triangle-free-colourings/SACKS.md), check the shared factors, the finite avoidances in the countable model and the joint test on pairs in (10). The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/maximal-triangle-free-colourings/REVIEW.md) gives both proof digests and the independent written checks. No computation or Lean formalisation is involved.
+Compare [Problems 5.3–5.5](https://arxiv.org/pdf/2002.02480v2#page=15) and [Winter School Question 4](https://www.winterschool.eu/files/1311-Problem_Session.pdf#page=2) with the [two proofs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/maximal-triangle-free-colourings/README.md). In the [CH construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/maximal-triangle-free-colourings/COLUMNS.md), check that each processed colour requiring a witness has one even when an exceptional vertex uses that colour first. In the [Sacks construction](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/maximal-triangle-free-colourings/SACKS.md), check the shared factors, the finite avoidances in the countable model and the joint test on pairs in (10). The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/maximal-triangle-free-colourings/REVIEW.md) gives both proof digests and the independent written checks. The written checks use no computation.
 
-The Lean module [`MaximalTriangleFreeColourings.lean`](../lean/Conjectures/MaximalTriangleFreeColourings.lean) proves the bounds in Theorem 1 without extra hypotheses and the construction in Theorem 2 under CH. For Problem 5.5 it proves that every triangle-free colouring on at most ℵ₁ vertices extends if the covering number of the meagre ideal exceeds ℵ₁. The Sacks model is not formalized. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/maximal-triangle-free-colourings/FORMALIZATION.md).
+The Lean module [`MaximalTriangleFreeColourings.lean`](../lean/Conjectures/MaximalTriangleFreeColourings.lean) proves the bounds in Theorem 1 without extra hypotheses and the construction in Theorem 2 under CH. For Problem 5.5, suppose the covering number of the meagre ideal exceeds ℵ₁. Take a complete graph on at most ℵ₁ vertices and colour its edges with colours in ℕ. If it has no monochromatic triangle, the colouring extends to one more vertex without creating one. The Sacks model is not formalized. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/maximal-triangle-free-colourings/FORMALIZATION.md).
 
 ## Lambie-Hanson–Uhrik’s regressive Hajnal–Máté problem
 
@@ -6336,9 +6336,9 @@ Direct audit: two-sided floor surplus and small-cut estimates; concentrated defi
 
 ### Behzad–Vizing total colouring (structural partial)
 
-[Written proof and direct scope audit](../results/behzad-vizing-total-coloring/AUDIT.md). Direct written self-audit only; no independent mathematical review, Lean verification, or priority claim.
+[Written proof and direct scope audit](../results/behzad-vizing-total-coloring/AUDIT.md). The written proof has a self-audit. There has been no independent mathematical review, and no priority is claimed.
 
-The Lean module [`TotalColouringMatching.lean`](../lean/Conjectures/TotalColouringMatching.lean) proves the matching certificate theorem, and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/behzad-vizing-total-coloring/FORMALIZATION.md).
+The Lean module [`TotalColouringMatching.lean`](../lean/Conjectures/TotalColouringMatching.lean) proves an ordinary total colouring bound for a finite simple graph of maximum degree at most `d`. Deleting an independent set `Y` must leave maximum degree at most two. Given the matching certificate, check Hall’s condition for the vertices of degree `d > 0` in `Y`, counting only neighbours outside the ends of the matching. These hypotheses give a total colouring with `d + 2` colours. `scripts/verify_lean.sh` checks this module. See the [formalization scope](../results/behzad-vizing-total-coloring/FORMALIZATION.md).
 
 ### Behzad–Vizing reserved edge palettes
 
@@ -6665,7 +6665,7 @@ The Lean module [`UlamDecompositions.lean`](../lean/Conjectures/UlamDecompositio
 
 ## Balanced single-sink interfaces
 
-The Lean module [`WoodallSinkInterfaces.lean`](../lean/Conjectures/WoodallSinkInterfaces.lean) proves that each directed cut of a capped piece lifts with the same arcs and that disjoint local packings glue in a weakly connected digraph. `scripts/verify_lean.sh` checks this module. Planarity and the example family remain outside Lean. See the [formalization scope](../results/woodall-balanced-sink-interfaces/FORMALIZATION.md).
+The Lean module [`WoodallSinkInterfaces.lean`](../lean/Conjectures/WoodallSinkInterfaces.lean) proves that each directed cut of a capped piece lifts to a cut of the original digraph with the same arcs. For the gluing theorem, the original digraph must be weakly connected and the set of blocks finite. If every capped piece has `k` pairwise disjoint dijoins, so does the original digraph. `scripts/verify_lean.sh` checks this module. Planarity and the example family remain outside Lean. See the [formalization scope](../results/woodall-balanced-sink-interfaces/FORMALIZATION.md).
 
 ## Maximum displacement under rotation and reversal
 
@@ -6673,4 +6673,4 @@ The Lean module [`DihedralDisplacement.lean`](../lean/Conjectures/DihedralDispla
 
 ## Fan gains with five colors per list
 
-The Lean module [`FanGainFiveLists.lean`](../lean/Conjectures/FanGainFiveLists.lean) proves the gain statement for five colors per list and is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-167-fan-gain/FORMALIZATION.md).
+The Lean module [`FanGainFiveLists.lean`](../lean/Conjectures/FanGainFiveLists.lean) proves the gain bound for a finite triangle-free base graph. Fix a maximum packing. At each vertex, either its list has at most five colors or at most four incident colored edges have endpoint lists sharing at least two colors. Under this condition, some maximum packing colors the same edges and satisfies the gain bound. `scripts/verify_lean.sh` checks this module. See the [formalization scope](../results/erdos-167-fan-gain/FORMALIZATION.md).

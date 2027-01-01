@@ -33,4 +33,4 @@ The full digests in the preceding sections are for the two proof files. In the r
 sha256sum COLUMNS.md SACKS.md
 ```
 
-These are internal written reviews, with no independent certification of priority or reconstruction of every cited theorem. There is no Lean verification, computer-assisted calculation or external referee report.
+These are internal written reviews, with no independent certification of priority or reconstruction of every cited theorem. At the time of these reviews there was no Lean verification, computer-assisted calculation or external referee report. The [later Lean formalization](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/maximal-triangle-free-colourings/FORMALIZATION.md) covers the cardinal bounds and the column constructions.

@@ -1,6 +1,6 @@
 # Lean formalization
 
-[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the Lean formalization with Claude.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3965) with Claude Sonnet 5.6.
 
 [`StanleyCoreProfile.lean`](../../lean/Conjectures/StanleyCoreProfile.lean) proves the recovery of the joint cut profile in [Section 1 of the proof](PROOF.md). The status is partial. The later reconstruction criteria remain outside Lean, and Stanley’s conjecture remains open.
 

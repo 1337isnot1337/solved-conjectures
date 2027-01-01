@@ -1,6 +1,6 @@
 # Lean formalization
 
-[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the Lean formalization with Claude.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3960) with Claude Sonnet 5.6.
 
 [`EndpointLifts.lean`](../../lean/Conjectures/EndpointLifts.lean) checks the transfer results and cyclic criterion in the [written proof](PROOF.md). The other notes in this folder are not formalized, so the status is partial. The conjecture itself remains open.
 
@@ -24,7 +24,7 @@
 | `index_two`, `two_generators` | Index-two path transfer and its two-generator case. |
 | `directed_path` | The directed Hamilton path in a finite abelian Cayley digraph (Holsztyński–Strube). |
 | `matching` | With the given parity map on a cyclic group of even order at least four, an involution taking unit steps of either sign uses one sign on the even class and the opposite sign on the odd class. |
-| `cyclic_criterion` | For even `M ≥ 4` and natural numbers `a` and `b` coprime to `M`, an alternating spanning cycle exists exactly when `gcd(M, a + b) = 2` or `gcd(M, dist(a, b)) = 2`. Here `dist` is the absolute difference. |
+| `cyclic_criterion` | Let `M ≥ 4` be even and let `a` and `b` be natural numbers each coprime to `M`. On `ℤ/Mℤ`, the allowed `L` steps are exactly `±a` and the allowed `R` steps are exactly `±b`. This controller has an alternating spanning cycle if and only if `gcd(M, a + b) = 2` or `gcd(M, dist(a, b)) = 2`, where `dist` is the absolute difference. Failure rules out this controller cycle but leaves open whether the original graph has a Hamilton cycle. |
 
 The path theorems for the group produce lists, which `SpanningPath.hamiltonian_path` turns into a Hamilton path of the graph.
 

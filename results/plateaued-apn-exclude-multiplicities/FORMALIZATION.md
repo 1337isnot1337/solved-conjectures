@@ -1,6 +1,6 @@
 # Lean formalization
 
-[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed this module with Claude.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [symmetry bounds](https://github.com/1337isnot1337/solved-conjectures/pull/3967) with Claude Sonnet 5.6.
 
 [`PlateauedAPNSymmetry.lean`](../../lean/Conjectures/PlateauedAPNSymmetry.lean) proves [Theorem 2 on symmetries and small levels](extremes.md#symmetries-and-the-size-of-a-small-level). The status is partial: the other results are not formalized, and Open Problem 8.2 remains open.
 

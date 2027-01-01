@@ -1,6 +1,6 @@
 # Lean formalization
 
-[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3947) with Claude.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3947) with Claude Sonnet 5.6.
 
 **Status: partial.** [`PentagonHalfFlows.lean`](../../lean/Conjectures/PentagonHalfFlows.lean) checks the pentagon criterion in the [written proof](PROOF.md). A compatible half-flow pair exists exactly when the quotient multigraph is bipartite. Tutte’s 5-flow conjecture remains open.
 
