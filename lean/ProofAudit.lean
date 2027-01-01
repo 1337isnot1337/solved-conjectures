@@ -21711,7 +21711,19 @@ run_cmd do
     `MinimalSpanningForests.ofAmalgam_bijective,
     `MinimalSpanningForests.uniqueAt_one,
     `MinimalSpanningForests.pu_mem_Icc,
-    `MinimalSpanningForests.isLeast_pu]
+    `MinimalSpanningForests.isLeast_pu,
+    `QuinticSquares.exists_symmetric_matrix,
+    `QuinticSquares.exists_symmetric_matrix_family,
+    `QuinticSquares.exists_symmetric_matrix_cosPolyTwo,
+    `QuinticSquares.exists_symmetric_matrix_pow,
+    `QuinticSquares.elkies,
+    `QuinticSquares.goodGroup_eq_top,
+    `QuinticSquares.exists_oddNorm,
+    `QuinticSquares.exists_simple_isotropic,
+    `QuinticSquares.exists_stable_orthonormal,
+    `QuinticSquares.two_dvd_discr_iff,
+    `QuinticSquares.cosPoly_roots_injOn,
+    `QuinticSquares.odd_discr_field_two]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

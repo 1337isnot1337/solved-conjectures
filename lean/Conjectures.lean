@@ -3005,3 +3005,4 @@ import Conjectures.SidonTransfer
 import Conjectures.ChaudharyKhmiriMazhouda
 import Conjectures.BerndtssonZeros
 import Conjectures.MinimalSpanningForests
+import Conjectures.QuinticSquares

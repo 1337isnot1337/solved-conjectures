@@ -1,5 +1,9 @@
 # History
 
+## 1 January 2027 — Lean proof on squares of totally real quintics
+
+New Lean modules prove [the even-discriminant case of Elgamal’s Conjecture 21](results/quintic-squares/FORMALIZATION.md), including Elkies’ theorem on unimodular lattices in even rank. The odd-discriminant case remains open.
+
 ## 1 January 2027 — Lean counterexample on minimal spanning forests
 
 New Lean modules prove [the counterexample to the Benjamini–Schramm conjecture](results/benjamini-schramm-minimal-spanning-forests/FORMALIZATION.md) on free minimal spanning forests and the uniqueness threshold. An explicit size of the finite group suffices.

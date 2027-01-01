@@ -6361,6 +6361,10 @@ The Lean module [`BerndtssonZeros.lean`](../lean/Conjectures/BerndtssonZeros.lea
 
 The Lean module [`MinimalSpanningForests.lean`](../lean/Conjectures/MinimalSpanningForests.lean) proves the counterexample to the Benjamini–Schramm conjecture for every finite group of order at least 200. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/benjamini-schramm-minimal-spanning-forests/FORMALIZATION.md).
 
+## Squares of totally real quintics of even discriminant
+
+The Lean module [`QuinticSquares.lean`](../lean/Conjectures/QuinticSquares.lean) proves that the square of every monic irreducible totally real quintic of even discriminant is the characteristic polynomial of a symmetric integer matrix. No published theorem is assumed. The odd-discriminant case remains open. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/quintic-squares/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite
