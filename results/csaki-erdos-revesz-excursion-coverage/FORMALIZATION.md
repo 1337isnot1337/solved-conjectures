@@ -1,5 +1,7 @@
 # Lean formalization of the excursion coverage test
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) used Claude Opus 5.6 to formalize the answers to [Questions 1 and 2 of Csáki, Erdős and Révész](https://users.renyi.hu/~p_erdos/1985-19.pdf#page=3) in [#4006](https://github.com/1337isnot1337/solved-conjectures/pull/4006). The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/csaki-erdos-revesz-excursion-coverage/PROOF.md) is by OpenAI Codex and Cinna Davis.
+
 The Lean development proves every result stated in Section 1 of the [written proof](PROOF.md): the coverage test for arbitrary deterministic counts, the strict failures when it fails, the test for nondecreasing counts, the threshold at 3/2, and the answer to Question 2. No published theorem is assumed.
 
 [Main Lean source](../../lean/Conjectures/ExcursionCoverage.lean) · [supporting modules](../../lean/Conjectures/ExcursionCoverage/)
