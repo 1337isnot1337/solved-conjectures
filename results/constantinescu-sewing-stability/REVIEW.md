@@ -18,7 +18,7 @@ The first Claude reader checked the following points.
 - Section 3: the two estimates for harmonic measure in Lemma 2, and that the boundary values of the conformal map depend continuously on three harmonic measures.
 - Section 4: the grid, the order of the choices, the tolerances, the sum of the errors over all later steps, and that the zigzag runs to both ends of the collar.
 
-These are internal mathematical reviews by AI systems. The proof has not been refereed or formalized.
+These are internal mathematical reviews by AI systems. The proof has not been refereed. The [Lean formalization](FORMALIZATION.md) came later.
 
 ## Earlier work
 

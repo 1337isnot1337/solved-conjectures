@@ -21590,6 +21590,16 @@ run_cmd do
     `CommonDecompositions.can_all,
     `CommonDecompositions.isCommonDecomposition_U,
     `CommonDecompositions.U_of_three_le_nonisomorphic,
+    `ConstantinescuSewing.dense_sewing,
+    `ConstantinescuSewing.dense_endModel,
+    `ConstantinescuSewing.dense_parabolic,
+    `ConstantinescuSewing.dense_hyperbolic,
+    `ConstantinescuSewing.not_hyperbolic_stable,
+    `ConstantinescuSewing.not_parabolic_stable,
+    `ConstantinescuSewing.exists_hyperbolic,
+    `ConstantinescuSewing.exists_parabolic,
+    `ConstantinescuSewing.ConformalStructure.ConformalMap.t2_secondCountable,
+    `ConstantinescuSewing.not_hyperbolic_and_parabolic,
     `KrillTreeErdosPosa.theoremA,
     `KrillTreeErdosPosa.kappaEPP_of_arrow,
     `KrillTreeErdosPosa.properSelf_of_erdos,
@@ -21614,7 +21624,9 @@ run_cmd do
     `KrillTreeErdosPosa.problem_1_21_finite,
     `KrillTreeErdosPosa.problem_1_21_not_equivalent,
     `KrillTreeErdosPosa.tree_separation_iff,
-    `KrillTreeErdosPosa.properSelf_of_isFirstRV]
+    `KrillTreeErdosPosa.properSelf_of_isFirstRV,
+    `KrillTreeErdosPosa.exists_kappaEPP_not_EPP,
+    `KrillTreeErdosPosa.problem_1_21_not_equivalent_le]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

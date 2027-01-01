@@ -6313,6 +6313,10 @@ The Lean module [`SimmonsWeissHausdorff.lean`](../lean/Conjectures/SimmonsWeissH
 
 The Lean module [`SphericalCapDiscrepancy.lean`](../lean/Conjectures/SphericalCapDiscrepancy.lean) proves the sharp cap discrepancy estimate, its asymptotic form and the stated consequences. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-spherical-cap-discrepancy/FORMALIZATION.md).
 
+## Constantinescu’s question on the stability of hyperbolic sewings
+
+The Lean module [`ConstantinescuSewing.lean`](../lean/Conjectures/ConstantinescuSewing.lean) proves that the sewing functions of each conformal type are uniformly dense, so hyperbolic sewings are never stable. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/constantinescu-sewing-stability/FORMALIZATION.md).
+
 ## Krill’s problems on trees and the κ-Erdős–Pósa property
 
 The Lean module [`KrillTreeErdosPosa.lean`](../lean/Conjectures/KrillTreeErdosPosa.lean) proves the thresholds for trees and the failure of the equivalence in Problem 1.21. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/krill-tree-erdos-posa/FORMALIZATION.md).

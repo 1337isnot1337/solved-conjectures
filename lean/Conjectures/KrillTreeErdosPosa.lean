@@ -157,7 +157,7 @@ theorem properSelf_of_isFirstRV {ρ : Cardinal.{u}} (hρ : IsFirstRV ρ) {V : Ty
     {G : SimpleGraph V} (hG : G.IsTree) (hr : Rayless G) (hV : ρ ≤ #V) : ProperSelf G :=
   properSelf_of_RV hρ.1.1 hρ.1.2.1 (rv_iff.1 hρ.1.2.2) hG hr hV
 
-/-- **Problem 1.21**, in the form of the question: for infinite `μ < κ` the three properties are not
+/-- **Problem 1.21** for infinite `μ < κ`: the three properties are not
 equivalent for all graphs of size at least `κ`. -/
 theorem problem_1_21_not_equivalent {μ κ : Cardinal.{u}} (hμ : ℵ₀ ≤ μ) (hμκ : μ < κ) :
     ¬ ∀ (V : Type u) (G : SimpleGraph V), κ ≤ #V →
@@ -165,5 +165,23 @@ theorem problem_1_21_not_equivalent {μ κ : Cardinal.{u}} (hμ : ℵ₀ ≤ μ)
   intro h
   obtain ⟨V, G, h1, h2, h3, -⟩ := (problem_1_21 hμ hμκ).1
   exact h3 ((h V G h1.ge).1.1 h2)
+
+/-- For every infinite `κ`, some graph of size `κ` has the `κ`-EPP but fails the finite EPP. -/
+theorem exists_kappaEPP_not_EPP {κ : Cardinal.{u}} (hκ : ℵ₀ ≤ κ) :
+    ∃ (V : Type u) (G : SimpleGraph V), #V = κ ∧ KappaEPP κ G ∧ ¬ EPP G := by
+  rcases hκ.eq_or_lt with h | h
+  · subst κ
+    exact problem_1_21_finite
+  obtain ⟨V, G, hV, hk, -, hn⟩ := (problem_1_21 le_rfl h).1
+  exact ⟨V, G, hV, hk, hn⟩
+
+/-- **Problem 1.21** for all infinite `μ ≤ κ`, including `μ = κ`. -/
+theorem problem_1_21_not_equivalent_le {μ κ : Cardinal.{u}} (hμ : ℵ₀ ≤ μ) (hμκ : μ ≤ κ) :
+    ¬ ∀ (V : Type u) (G : SimpleGraph V), κ ≤ #V →
+      (KappaEPP κ G ↔ KappaEPP μ G) ∧ (KappaEPP μ G ↔ EPP G) := by
+  intro h
+  obtain ⟨V, G, hV, hk, hn⟩ := exists_kappaEPP_not_EPP (hμ.trans hμκ)
+  obtain ⟨h₁, h₂⟩ := h V G hV.ge
+  exact hn (h₂.mp (h₁.mp hk))
 
 end KrillTreeErdosPosa

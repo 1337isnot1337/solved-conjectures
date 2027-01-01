@@ -30,8 +30,11 @@ theorem theoremA {κ : Cardinal.{u}} (hκ : ℵ₀ ≤ κ) :
 - `problem_1_13_iff`, `problem_1_16_iff` and `problem_1_17_iff` say that each problem has a positive answer for all uncountable cardinals if and only if there is no $`\omega`$-Erdős cardinal.
 - `problem_1_18_epp` and `problem_1_18_antichain` say that requiring rayless trees changes nothing in Problems 1.13 and 1.17. `problem_1_18_properSelf` is the difference for Problem 1.16: if $`\kappa(\omega)`$ exists, trees as in Problem 1.16 exist for all uncountable cardinals below it, but from some strongly inaccessible cardinal below it on there are no rayless ones.
 - `problem_1_21` says that for infinite $`\mu\lt\kappa`$ neither of the $`\kappa`$-EPP and the $`\mu`$-EPP implies the other, and neither of the $`\kappa`$-EPP and the EPP implies the other, for graphs of size $`\kappa`$. `problem_1_21_finite` is a countably infinite graph with the $`\aleph_0`$-EPP but not the EPP.
-- `problem_1_21_not_equivalent` is the negative answer in the form of the question: for infinite $`\mu\lt\kappa`$ the three properties are not equivalent for all graphs of size at least $`\kappa`$.
+- `problem_1_21_not_equivalent` covers the strict case $`\mu\lt\kappa`$. [Problem 1.21](https://arxiv.org/pdf/2411.02561v1#page=5) also allows equality. The integration corollary `problem_1_21_not_equivalent_le` covers all infinite $`\mu\le\kappa`$.
+- For each infinite $`\kappa`$, `exists_kappaEPP_not_EPP` gives a graph of size $`\kappa`$ with the $`\kappa`$-EPP that fails the finite EPP. It uses `problem_1_21_finite` at $`\aleph_0`$ and the first witness of `problem_1_21` with $`\mu=\aleph_0`$ above it. The same graph rules out the three-way equivalence even when $`\mu=\kappa`$.
 - `tree_separation_iff` says that, for infinite $`\mu\lt\kappa`$, a tree of size $`\kappa`$ with the $`\kappa`$-EPP but neither the $`\mu`$-EPP nor the EPP exists exactly if $`\mu\lt\kappa(\omega)`$.
+
+OpenAI Codex and Cinna Davis added these two corollaries during integration of [Farzan Ahmed Hossain’s Lean submission with Claude Opus 5.6](https://github.com/1337isnot1337/solved-conjectures/pull/4001).
 
 ## Definitions
 
