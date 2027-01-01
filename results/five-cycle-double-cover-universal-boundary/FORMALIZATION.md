@@ -1,6 +1,6 @@
 # Lean formalization
 
-[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3941) with Claude.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3941) with Claude Sonnet 5.6.
 
 **Status: partial.** [`FiveCoverBoundary.lean`](../../lean/Conjectures/FiveCoverBoundary.lean) checks the main theorem of the [ordinary boundary proof](PROOF.md). For every `d ≥ 3` there is a cubic network with `d` ports and `19d − 36` vertices. A port labelling extends exactly when each label is a pair and their sum is zero. Both unrestricted conjectures remain open.
 

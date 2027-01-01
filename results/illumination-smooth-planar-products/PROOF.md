@@ -1,6 +1,6 @@
 # Illumination conjecture: smooth products with planar factors
 
-14 December 2026. Exact ordinary illumination numbers for an even-dimensional smooth factor times any number of smooth planar factors, and a parity formula for one planar factor. The real unrestricted illumination conjecture remains open. Direct written self-audit only; no independent review, formal verification, or priority claim.
+14 December 2026. Exact ordinary illumination numbers for an even-dimensional smooth factor times any number of smooth planar factors, and a parity formula for one planar factor. The real unrestricted illumination conjecture remains open. [Lean checks the product bounds](FORMALIZATION.md) for any number of planar factors, including the lower bounds without smoothness. The extension to narrow normal cones has a written self-audit. No independent review or priority claim.
 
 ## Statement
 

@@ -1,6 +1,6 @@
 # Lean formalization
 
-[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3942) with Claude.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3942) with Claude Sonnet 5.6.
 
 **Status: partial.** [`HighDegreeCores.lean`](../../lean/Conjectures/HighDegreeCores.lean) checks [leaf absorption](PROOF.md), the [non-edge relay](NONEDGE-RELAY.md) and a deletion inequality for a minimal counterexample. The high-core density theorem relies on published results outside this formalization. The full conjecture remains open.
 

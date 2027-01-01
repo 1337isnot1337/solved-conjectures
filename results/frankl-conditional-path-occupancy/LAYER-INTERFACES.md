@@ -1,6 +1,6 @@
 # Frankl's conjecture: repeated bipartite layers with arbitrary within-color interfaces
 
-**Scope.** Restricted host theorem, with uniform conditional rarity. Direct written audit only; no independent mathematical review, formal verification, or priority claim. Frankl's conjecture remains open in general.
+**Scope.** Restricted host theorem, with uniform conditional rarity. [Lean checks](FORMALIZATION.md) the uniform conditional bound and rare edge. The explicit margin and deficit remain outside Lean. No independent mathematical review or priority claim. Frankl's conjecture remains open in general.
 
 ## Statement
 

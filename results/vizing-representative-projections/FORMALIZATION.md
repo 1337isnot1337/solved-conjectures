@@ -1,6 +1,6 @@
 # Lean formalization
 
-[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3949) with Claude.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3949) with Claude Sonnet 5.6.
 
 **Status: partial.** [`VizingProjections.lean`](../../lean/Conjectures/VizingProjections.lean) checks the representative-cross argument in the [written proof](PROOF.md). Vizing’s conjecture remains open.
 
@@ -12,7 +12,7 @@
 
 | Theorem | Statement |
 | --- | --- |
-| `VizingProjections.dom_cross` | For weak quotient maps and a dominating set `D` in `G′ □ H′`, every pair of representative functions gives a cross whose image dominates `G □ H`. |
+| `VizingProjections.dom_cross` | For weak quotient maps and a dominating set `D` in `G′ □ H′`, choose one representative in each fibre of each map. The image of the resulting cross dominates `G □ H`. It need not contain every vertex. |
 | `VizingProjections.average_bound` | For finite graphs, let `s` and `t` be positive lower bounds for the respective fibre sizes. Then `γ(G □ H) · s t ≤ (s + t − 1) · γ(G′ □ H′)`. |
 | `VizingProjections.vizing_of_two_thirds` | Assume `γ(G′) ≤ γ(G)`, `γ(H′) ≤ γ(H)`, fibre sizes at least 2 and 3 respectively, and `2 γ(G) γ(H) ≤ 3 γ(G □ H)`. Then `γ(G′) γ(H′) ≤ γ(G′ □ H′)`. |
 

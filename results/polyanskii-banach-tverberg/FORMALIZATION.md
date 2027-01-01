@@ -1,6 +1,6 @@
 # Lean formalization
 
-[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3948) with Claude.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3948) with Claude Sonnet 5.6.
 
 **Status: partial.** [`BanachTverberg.lean`](../../lean/Conjectures/BanachTverberg.lean) checks the universal ceiling, the supremum-norm value `1/2` and a finite-dimensional `ℓ₁` construction from the [written proof](PROOF.md). The construction attains the ceiling for even `k` under the within-class diameter convention.
 
@@ -19,7 +19,7 @@ In the within-class convention, `D` bounds distances between points of the same 
 | `BanachTverberg.ceiling`, `ceiling_inter` | In every real normed space the radius `(k − 1)/k · D` suffices, in both normalizations. |
 | `BanachTverberg.half_upper`, `half_upper_inter` | For bounded continuous real functions on any space the radius `D/2` suffices, in both normalizations. |
 | `BanachTverberg.half_lower` | For bounded continuous real functions on an infinite normal `T₁` space, there are distinct points at pairwise distance at most 2 for which every ball meeting all parts has radius at least 1. |
-| `BanachTverberg.l1_lower` | Let `m = ⌊k/2⌋`. In `ℓ₁` on `r · binom(k, m)` coordinates, some configuration with within-class distances at most `D > 0` requires radius at least `(k − 1) D / (2(k − m))`. |
+| `BanachTverberg.l1_lower` | For every `k ≥ 2`, including odd `k`, let `m = ⌊k/2⌋`. In `ℓ₁` on `r · binom(k, m)` coordinates, some configuration with within-class distances at most `D > 0` requires radius at least `(k − 1) D / (2(k − m))`. |
 | `BanachTverberg.l1_even` | For even `k`, the same space contains a configuration where the least radius for each partition is exactly `(k − 1) D / k`. |
 
 The supremum-norm theorems cover `ℓ∞`, as functions on a discrete `ℕ`, and `C([0,1])`. The lower bound places the sign vectors on points of the space by the Tietze extension theorem. The `ℓ₁` theorems use `PiLp 1` over a finite index.
@@ -27,7 +27,7 @@ The supremum-norm theorems cover `ℓ∞`, as functions on a discrete `ℕ`, and
 ## Not formalized
 
 - The space `c₀`, and the embedding of the finite `ℓ₁` configuration into `ℓ₁` and `L₁([0,1])`.
-- The `k`-point Jung constant for odd `k`, the bounds and limit for odd `k`, and the inter-colour lower bounds in `ℓ₁`.
+- The `k`-point Jung constant for odd `k`, the upper bound and limit in Theorem 3.5 for odd `k`, and the inter-colour lower bounds in `ℓ₁`.
 - The maximizing spaces `ℓ₁⁰`, `L₁⁰([0,1])` and `𝒰` of Open Problem 29.
 - The attainment remarks for general `L₁` spaces.
 

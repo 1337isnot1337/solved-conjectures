@@ -1,6 +1,6 @@
 # Lean formalization
 
-[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3952) with Claude.
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the original [Lean formalization](https://github.com/1337isnot1337/solved-conjectures/pull/3952) with Claude Sonnet 5.6. During integration, OpenAI Codex and Cinna Davis added `packing_cover_spines`, which identifies exactly the spines missed by the packing, and `tuza_single_spine_slack`, which transfers the quantitative bound to graph triangles. Both assume the weighted matching lemma.
 
 **Status: partial.** [`TuzaSpine.lean`](../../lean/Conjectures/TuzaSpine.lean) checks the packing and cover argument of the [written proof](PROOF.md) **assuming the weighted matching lemma**. The argument is conditional. Tuza’s conjecture remains open.
 
@@ -43,4 +43,4 @@ On 31 December 2026 we searched the shared `lean` package and `integrations/` on
 
 ## Checks
 
-The module builds with warnings as errors, and `scripts/verify_lean_target.py` passes on the three theorems above: only `propext`, `Classical.choice` and `Quot.sound`, with stock-kernel replay. No independent review of the statements has been made.
+The module builds with warnings as errors and passes stock-kernel replay. `lean/ProofAudit.lean` registers all five theorems above. The only axioms reported are `propext`, `Classical.choice` and `Quot.sound`. No independent review of the statements has been made.
