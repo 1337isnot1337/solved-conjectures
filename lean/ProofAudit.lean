@@ -22216,7 +22216,23 @@ run_cmd do
     `ChromaticTuranSecondLayer.single_bound,
     `ChromaticTuranSecondLayer.few_singles,
     `ChromaticTuranSecondLayer.exists_framed,
-    `ChromaticTuranSecondLayer.costL_add_degrees]
+    `ChromaticTuranSecondLayer.costL_add_degrees,
+    `BksRectangularTableaux.near_unimodal_small,
+    `BksRectangularTableaux.near_unimodal_of_claims,
+    `BksRectangularTableaux.not_unimodal,
+    `BksRectangularTableaux.qCatalan_eq,
+    `BksRectangularTableaux.qCatalan_of_claims,
+    `BksRectangularTableaux.qCatalan_small,
+    `BksRectangularTableaux.bks83_paper_of_claims,
+    `BksRectangularTableaux.bks83_paper_small,
+    `BksRectangularTableaux.cww41_of_claims,
+    `BksRectangularTableaux.check_sound,
+    `BksRectangularTableaux.coeff_A_mono,
+    `BksRectangularTableaux.count_mono_initial,
+    `BksRectangularTableaux.exists_tilt,
+    `BksRectangularTableaux.count_lt_of_tiltIntegral_pos,
+    `BksRectangularTableaux.shifted_mul_denProd,
+    `BksRectangularTableaux.count_symm]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

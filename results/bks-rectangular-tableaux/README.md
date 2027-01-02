@@ -10,4 +10,6 @@ For two rows this is the conjecture of [Chen, Wang and Wang](https://arxiv.org/p
 
 [Source, audit and reproduction commands](RECTANGLE-AUDIT.md) · [Original research](https://github.com/1337isnot1337/solved-conjectures/blob/a2aa348f625dd813c24f220f86513367881ae1e8/research/bks-tableau-unimodality/RECTANGLES.md) · [Issue #1709](https://github.com/1337isnot1337/solved-conjectures/issues/1709)
 
-The argument requires two exact computations and two interval certificates. Author checks only. No independent mathematical review or Lean verification. The full classification for general shapes in 8.1 remains separate.
+The argument requires two exact computations and two interval certificates. Author checks only. No independent mathematical review.
+
+**Lean status:** partial. The [Lean formalization](FORMALIZATION.md) proves the algebraic part, the initial comparisons, the reduction to the integral and the full statement for every rectangle of area 31 to 150. The remaining comparisons use five claims of the note as explicit hypotheses. The full classification for general shapes in 8.1 remains separate.
