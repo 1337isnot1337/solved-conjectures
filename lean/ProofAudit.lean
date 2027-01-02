@@ -22045,7 +22045,25 @@ run_cmd do
     `Erdos77RamseyLimit.deletion_needed,
     `Erdos77RamseyLimit.r_eq,
     `Erdos77RamseyLimit.q_eq,
-    `Erdos77RamseyLimit.R_three_three]
+    `Erdos77RamseyLimit.R_three_three,
+    `ErdosNesetrilStrongEdge.componentTheorem,
+    `ErdosNesetrilStrongEdge.even_componentTheorem,
+    `ErdosNesetrilStrongEdge.even_inducedMatching,
+    `ErdosNesetrilStrongEdge.odd_componentTheorem_noAdjacentMax,
+    `ErdosNesetrilStrongEdge.odd_componentTheorem_unrestricted,
+    `ErdosNesetrilStrongEdge.odd_palette_loss,
+    `ErdosNesetrilStrongEdge.extension_one_odd,
+    `ErdosNesetrilStrongEdge.extension_one_even,
+    `ErdosNesetrilStrongEdge.extension_two_even,
+    `ErdosNesetrilStrongEdge.extension_two_odd,
+    `ErdosNesetrilStrongEdge.extension_three,
+    `ErdosNesetrilStrongEdge.cliqueEstimate,
+    `ErdosNesetrilStrongEdge.clique_le_three,
+    `ErdosNesetrilStrongEdge.cliqueLemma,
+    `ErdosNesetrilStrongEdge.chiOn_le_of_partial_card,
+    `ErdosNesetrilStrongEdge.chiOn_le_of_peelOK,
+    `ErdosNesetrilStrongEdge.hasStrongEdgeColoring_of_peeled_pieces,
+    `ErdosNesetrilStrongEdge.extend_of_cross_keep]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

@@ -1,5 +1,9 @@
 # History
 
+## 2 January 2027 — Partial Lean proof for the Erdős–Nešetřil strong edge colouring results
+
+New Lean modules prove [the component bounds and extension theorems](results/erdos-nesetril/FORMALIZATION.md) for strong edge colourings, with the theorems of Peng–Wu, Brooks and Cranston–Rabern as explicit hypotheses. The degree-five enumeration is not formalized.
+
 ## 2 January 2027 — Lean proof of the Ramsey growth comparison and stability theorems
 
 New Lean modules prove [the comparison of diagonal Ramsey growth with balanced colourings and the deletion stability theorem](results/erdos-77-ramsey-limit/FORMALIZATION.md). The existence questions of Erdős 77 and 627 remain open.

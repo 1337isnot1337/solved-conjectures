@@ -85,7 +85,7 @@ where every center is isolated. The other 12,363 recover the handoff
 count. The recursive clique scan checks all 1,350,538 nonempty cliques
 encountered, including 694,273 with no later common neighbor.
 These finite instances illustrate the inequalities and are independent
-of the written proofs. No external refereeing or Lean verification.
+of the written proofs. No external refereeing. A later [partial Lean formalization](FORMALIZATION.md) covers the component and extension theorems.
 
 ## Degree five
 
