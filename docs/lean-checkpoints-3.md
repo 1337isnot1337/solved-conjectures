@@ -12,11 +12,11 @@ The [uniform bound and signed construction](../results/erdos-951-shapiro/) have 
 
 ## Erdős–Hajnal local triangles and global cliques (partial theorem)
 
-[Erdős 813](../results/erdos-813-local-triangle/) has a written partial proof with finite checks and no Lean verification.
+[Erdős 813](../results/erdos-813-local-triangle/) has a written partial proof with finite checks. The bound was [proved in Lean](../results/erdos-813-local-triangle/FORMALIZATION.md) on 2 January 2027.
 
 ## Mubayi’s non-jump interval question
 
-Written partial theorem with exact arithmetic checks. No Lean formalization, independent review or external refereeing. [Statement and proof](../results/mubayi-initial-interval/)
+Written partial theorem with exact arithmetic checks, [proved in Lean](../results/mubayi-initial-interval/FORMALIZATION.md) on 2 January 2027. No independent review or external refereeing. [Statement and proof](../results/mubayi-initial-interval/)
 
 ## Erdős’s arbitrary-cardinal bipartization conjecture
 

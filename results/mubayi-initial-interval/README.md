@@ -11,7 +11,7 @@ Mubayi asked whether **every** number from the threshold up to one is a non-jump
 - [Rational arithmetic and finite examples](interval_check.py)
 - [Research record](https://github.com/1337isnot1337/solved-conjectures/issues/1413)
 
-Written proof with finite arithmetic checks. There is no Lean formalization, independent mathematical review or external refereeing.
+**Lean status:** full for the initial interval theorem. Written proof with finite arithmetic checks. The [Lean formalization](FORMALIZATION.md) proves the theorem without assuming a published result. There is no independent mathematical review or external refereeing.
 
 ## Citation
 

@@ -230,7 +230,7 @@ theorem exists_good_sequence (ψ : ℕ → ℝ) (h : ∀ δ > 0, LogDensityZero 
       have h8 : 1 ≤ lg n / lg N := (one_le_div h6).2 h7
       have h9 : lg n / lg N ≤ 1 + ε / 2 := by rwa [div_le_iff₀ h6]
       simp only
-      rw [abs_of_nonneg (by linarith)]; linarith) 
+      rw [abs_of_nonneg (by linarith)]; linarith)
   have : ∀ N, Nonempty {n : ℕ // N < n} := fun N => ⟨⟨N + 1, by omega⟩⟩
   obtain ⟨n, hn0, hn⟩ : ∃ n : ℕ → ℕ, n 0 = 2 ∧ ∀ i, n (i + 1) = (b (n i)).1 :=
     ⟨fun i => Nat.rec 2 (fun _ m => (b m).1) i, rfl, fun i => rfl⟩

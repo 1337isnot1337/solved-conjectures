@@ -160,7 +160,7 @@ theorem R_row (k b j : ℕ) (hj : j ≤ k) :
   | zero => simpa using R_mono le_rfl hj
   | succ b ihb =>
     induction j with
-    | zero => 
+    | zero =>
       simp only [add_zero, Nat.choose_self, one_mul]
       exact (R_le (forced_one_right _)).trans (R_pos _ _)
     | succ j ihj =>
