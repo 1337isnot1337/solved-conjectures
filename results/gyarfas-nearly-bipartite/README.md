@@ -28,3 +28,5 @@ The [first verifier](check_eleven.py) checks the 2,048 unsplit words and the [se
 The earlier [Möbius grid theorem](grids.md) has its own [path certificate](grid-paths.json) and [verifier](check_grid.py). Run `python3 results/gyarfas-nearly-bipartite/check_grid.py` to check this special case.
 
 If you use this result, please credit Gyárfás for the problem and example and the authors of the proof you use. Cite [Cinna Davis’s site](https://itsdavis.com/) and [the proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gyarfas-nearly-bipartite/PROOF.md) or the specific source you used. When author context helps, link to Cinna Davis on [GitHub](https://github.com/1337isnot1337) or [X](https://x.com/1337isnot1337).
+
+For the partial Lean proof, please credit [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) with Claude Opus 5.6 ([#4028](https://github.com/1337isnot1337/solved-conjectures/pull/4028)).

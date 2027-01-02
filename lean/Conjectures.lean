@@ -3017,4 +3017,7 @@ import Conjectures.PartialCubeProfiles
 import Conjectures.ErdosPurdySphericalTriangles
 import Conjectures.ErdosPurdyTriangleShapes
 import Conjectures.GyarfasNearlyBipartite
+import Conjectures.Erdos104UnitCircles
+import Conjectures.AugmentedChowSimplexMinimum
+import Conjectures.AckelsbergRichterStability
 import Conjectures.BergeStrongDirectedCographs

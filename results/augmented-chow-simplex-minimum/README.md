@@ -2,6 +2,8 @@
 
 Claude and [Cinna Davis](https://itsdavis.com/), 27 December 2026 UTC.
 
+For the partial Lean proof, please credit [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) with Claude Opus 5.6 ([#4030](https://github.com/1337isnot1337/solved-conjectures/pull/4030)).
+
 The faces of a convex polytope $`P`$ determine two symmetric polynomials, its right and left augmented Chow polynomials. Written as $`\sum_q\gamma_q\,t^q(1+t)^{n+1-2q}`$, where $`n`$ is the dimension, they have nonnegative coefficients $`\gamma_q`$. [Faustini, Ferroni and Piazza](https://arxiv.org/abs/2609.22078) proved this in September 2026 and conjectured that, among polytopes of a fixed dimension, the simplex makes all of these coefficients as small as possible.
 
 **The conjecture is true in every dimension.** For the $`n`$-simplex the coefficients are
@@ -42,4 +44,4 @@ cd results/augmented-chow-simplex-minimum
 python3 -I -B check_simplex.py
 ```
 
-Nothing here is formalized in Lean or externally refereed. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/augmented-chow-simplex-minimum/AUDIT.md) records the readings and the search for earlier work.
+**Lean status:** partial. The [Lean formalization](FORMALIZATION.md) proves the conjecture from one published theorem, Karu's relative hard Lefschetz theorem for fans, which is an explicit hypothesis. The result is not externally refereed. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/augmented-chow-simplex-minimum/AUDIT.md) records the readings and the search for earlier work.

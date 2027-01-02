@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 621 ranked results:** ✅ 468 verified · 🟡🟢 116 partial · ⬜ 37 none
+**Lean proofs of the 621 ranked results:** ✅ 468 verified · 🟡🟢 118 partial · ⬜ 35 none
 ## Results
 
 The table counts results. A single entry can address several questions or strengthen an earlier answer. The symbols describe Lean coverage of the listed result. See [proof credits](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/prior-art-audit-20261214/lean-credit.md), [third catalogue review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/third-catalogue-review-20261228.md) and [priority corrections](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/priority-20261228.md).
@@ -45,7 +45,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | Problem | Lean verification status | Problem | Lean verification status |
 | :--- | :---: | :--- | :---: |
 | **51.** [Algom’s problem on the rate of equidistribution for self-similar measures](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/effective-self-similar-normality/README.md) | ✅ | **337.** [Akbari–Ghandehari–Hadian–Mohammadian’s commuting-graph conjecture](results/akbari-ghandehari-hadian-mohammadian-commuting-graphs/) | ✅ |
-| **52.** [Bugeaud’s unequal approximation exponents on the middle-third Cantor set](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cantor-mahler-koksma/README.md) | ✅ | **338.** [Faustini–Ferroni–Piazza’s simplex conjecture for augmented Chow polynomials](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/augmented-chow-simplex-minimum/README.md) | ⬜ |
+| **52.** [Bugeaud’s unequal approximation exponents on the middle-third Cantor set](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/cantor-mahler-koksma/README.md) | ✅ | **338.** [Faustini–Ferroni–Piazza’s simplex conjecture for augmented Chow polynomials](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/augmented-chow-simplex-minimum/README.md) | 🟡 |
 | **53.** [Bugeaud’s irrationality exponent problem for lacunary binary sums](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-lacunary-irrationality/README.md) | 🟡 | **339.** [Caiolo–Ferroni–Hoster conjecture](results/caiolo-ferroni-hoster/) | ✅ |
 | **54.** [Bugeaud’s self-normality question for Cantor parameters](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-cantor-self-normal/README.md) | 🟡 | **340.** [Chen–Khare–Sahi's conjecture](results/chen-khare-sahi-macdonald/) | ✅ |
 | **55.** [Bugeaud’s digit frequencies and the dimension of badly approximable sets](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bugeaud-digit-frequencies/README.md) | 🟡 | **341.** [Mauldin’s matrix-ring dimension problem](results/mauldin-matrix-subrings/) | 🟡 |
@@ -68,7 +68,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **72.** [Clique-free correspondence packing conjecture](results/clique-free-correspondence-packing/) | ✅ | **358.** [Hegarty’s conjecture on essential subsets in integer bases](results/hegarty-essential-subsets/) | 🟡 |
 | **73.** [Erdős’s jump conjecture for 4-graphs](results/erdos-1075-uniformity-four/) | ✅ | **359.** [Micheli–Papikian’s Drinfeld isogeny stabilization conjecture](results/micheli-papikian-drinfeld-isogeny-stabilization/) | ⬜ |
 | **74.** [Yan–Peng’s linear hypergraph conjecture](results/yan-peng-linear-perfection/) | ⬜ | **360.** [Kovalev’s linear Lipschitz clustering questions](results/kovalev-lipschitz-clustering/) | ✅ |
-| **75.** [Bukh’s conjecture on graph eigenvalue multiplicity](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-graph-multiplicity/README.md) | ✅ | **361.** [Ackelsberg–Richter’s density sumset stability problem](results/ackelsberg-richter-density-stability/) | ⬜ |
+| **75.** [Bukh’s conjecture on graph eigenvalue multiplicity](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bukh-graph-multiplicity/README.md) | ✅ | **361.** [Ackelsberg–Richter’s density sumset stability problem](results/ackelsberg-richter-density-stability/) | 🟡 |
 | **76.** [Erdős on stretched exponential frequencies](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-stretched-exponential-frequencies/README.md) | ✅ | **362.** [Chae–Lee’s vanishing exponent conjecture](results/chae-lee-large-order/) | ✅ |
 | **77.** [Pairs of Gorenstein Hilbert function entries over every field](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gorenstein-hilbert-minima/README.md) | ✅ | **363.** [Alon–Pham’s all-density question for random sumsets](results/random-sumset-progressions/) | 🟡 |
 | **78.** [Alon–Bucić–Sudakov’s fixed-power conjecture for locally Ramsey graphs](results/erdos-805-local-ramsey/) | ✅ | **364.** [Hajdu–Sárközy’s shifted-product total primitivity conjecture](results/hajdu-sarkozy-shifted-products/) | ✅ |
