@@ -14049,6 +14049,24 @@ modules=(
   Conjectures.SudakovDegenerateRamsey.TwoBounds
   Conjectures.SudakovDegenerateRamsey.Weights
   Conjectures.SudakovDegenerateRamsey
+  Conjectures.GilbreathPrimeWindowSieve.Consequences
+  Conjectures.GilbreathPrimeWindowSieve.Counting
+  Conjectures.GilbreathPrimeWindowSieve.Defs
+  Conjectures.GilbreathPrimeWindowSieve.Fraction
+  Conjectures.GilbreathPrimeWindowSieve.Lacunary
+  Conjectures.GilbreathPrimeWindowSieve.Sieve
+  Conjectures.GilbreathPrimeWindowSieve.Singular
+  Conjectures.GilbreathPrimeWindowSieve.Spans
+  Conjectures.GilbreathPrimeWindowSieve.Witness
+  Conjectures.GilbreathPrimeWindowSieve.WitnessCheck
+  Conjectures.GilbreathPrimeWindowSieve.WitnessData1
+  Conjectures.GilbreathPrimeWindowSieve.WitnessData2
+  Conjectures.GilbreathPrimeWindowSieve.WitnessData3
+  Conjectures.GilbreathPrimeWindowSieve.WitnessData4
+  Conjectures.GilbreathPrimeWindowSieve.WitnessData5
+  Conjectures.GilbreathPrimeWindowSieve.WitnessTriangle1
+  Conjectures.GilbreathPrimeWindowSieve.WitnessTriangle2
+  Conjectures.GilbreathPrimeWindowSieve
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

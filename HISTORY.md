@@ -1,5 +1,9 @@
 # History
 
+
+## 2 January 2027 — Partial Lean proof of the prime-window estimates for Gilbreath’s array
+
+New Lean modules prove [the sieve bound for fixed-depth blocks and the lacunary windows](results/gilbreath-prime-window-sieve/FORMALIZATION.md) from two published theorems, which are explicit hypotheses. The witness of 969 consecutive primes is checked without hypotheses. Gilbreath's conjecture remains open.
 ## 2 January 2027 — Lean proof on strong colorability at fixed partition width
 
 New Lean modules prove [the asymptotic value of the palette size for a given maximum degree and partition width](results/strong-colorability/FORMALIZATION.md), with the local sampling and packing theorems behind it. The exact strong colorability conjecture remains open.

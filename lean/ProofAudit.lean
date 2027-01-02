@@ -22113,7 +22113,20 @@ run_cmd do
     `SudakovDegenerateRamsey.two_pow_lt_ramsey_complete,
     `SudakovDegenerateRamsey.linear_exponent_necessary,
     `SudakovDegenerateRamsey.core_lemma,
-    `SudakovDegenerateRamsey.core_lemma_explicit]
+    `SudakovDegenerateRamsey.core_lemma_explicit,
+    `GilbreathPrimeWindowSieve.sieve_bound,
+    `GilbreathPrimeWindowSieve.block_fraction_bound,
+    `GilbreathPrimeWindowSieve.two_valued_fraction_bound,
+    `GilbreathPrimeWindowSieve.typical_entry_large,
+    `GilbreathPrimeWindowSieve.lacunary_windows,
+    `GilbreathPrimeWindowSieve.infinite_large_divisible_entries,
+    `GilbreathPrimeWindowSieve.readme_witness,
+    `GilbreathPrimeWindowSieve.card_long_span_le,
+    `GilbreathPrimeWindowSieve.template_count,
+    `GilbreathPrimeWindowSieve.singular_series_bound,
+    `GilbreathPrimeWindowSieve.rawDiff_eq_two_mul_arr,
+    `GilbreathPrimeWindowSieve.run_sound,
+    `GilbreathPrimeWindowSieve.scan_sound]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
