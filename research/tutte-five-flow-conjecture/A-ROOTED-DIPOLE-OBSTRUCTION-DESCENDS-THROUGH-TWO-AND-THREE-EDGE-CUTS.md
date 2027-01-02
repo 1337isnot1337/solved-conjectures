@@ -1,0 +1,78 @@
+# Counting ordinary flows through rooted responses on smaller cubic graphs
+
+In a connected loopless cubic graph $`K`$ with no cut vertex, subdivide an edge $`e`$ by $`c`$ and give $`c`$ one external port. For an original site $`s`$, ask for nonzero currents modulo five, conserving at every site other than $`s`$, with all three outward values at $`s`$ equal to one. Then the port value outward at $`c`$ is three. Call this the rooted requirement for $`(s,e)`$. The triple of parallel edges is included as a two-vertex graph with no cut vertex.
+
+**Reduction.** The four rooted tests around each deleted edge, taken over all edges, detect an ordinary five-flow on any simple connected nonbipartite cubic graph. A smallest counterexample forces all four tests to fail on each smaller flowable graph. If a five-flowable $`K`$ fails any rooted requirement, one of its five-flowable cubic factors without a nontrivial bond of width two or three fails a rooted requirement. Equivalently, all rooted requirements are preserved when joining two factors that satisfy them across either width. Every connected cubic bipartite graph satisfies every rooted requirement.
+
+This tests the proposed [interpolation along arbitrary paths](COHERENT-DIPOLES-OCCUPY-A-DENSE-SUBGRAPH-AT-EVERY-SINK.md#counting-sources-on-the-native-graph) on genuine graphs. Attach a second cubic end block by a bridge at $`c`$, choosing a sink known to work in that block. Bridge current is fixed by the total source charge, so a site in the first block is active precisely when it satisfies the rooted requirement. The bridge owner itself is inactive because its three equal currents would give a nonzero total in the rest of its ordinary end block. Every original endpoint of $`e`$ is active when $`K`$ is flowable, as proved below. If one further original site is inactive, two-connectivity gives a simple path between it and $`c`$ through an active original site, by the two-fan lemma. That path would disprove unrestricted interpolation on bridged graphs. The reduction narrows the search to a cyclically at least four-edge-connected factor. The next identity shows that any smallest counterexample supplies such a factor.
+
+## An exact reduction on a physical cubic graph
+
+For a simple connected cubic graph $`G`$, delete an edge $`e=uv`$ and suppress $`u,v`$. Denote the resulting graph by $`K_e`$ and the two new edges by $`h_u,h_v`$. If $`s`$ is an endpoint of $`h_u`$, let $`D_{K_e}(s,h_v)`$ be the number of rooted assignments with the source normalized to one. This definition still makes sense if $`K_e`$ has parallel edges. In an ordinary flow every outward star has the form $`(a,a,-2a)`$; call the first two incidences repeated and the last exceptional. Write $`m(f)`$ for the number of edges repeated at one end and exceptional at the other. Then
+
+```math
+4\sum_{(u,v):\,uv\in E(G)}\ \sum_{s\in N(u)\setminus\{v\}}
+                D_{K_{uv}}(s,h_v)=\sum_{f}m(f),
+```
+
+where the first sum uses both orientations of each edge and the second ranges over ordinary nowhere-zero five-flows of $`G`$.
+
+To prove the identity, allow the coherent value at $`s`$ to be any unit $`x`$. Restore $`u`$ as a through site on $`h_u`$ and carry the port current $`3x`$ from $`v`$ to $`u`$ on $`vu`$. On $`s\to u`$ change $`x`$ to $`-2x`$. The new outward triple at $`s`$ is $`(x,x,-2x)`$, and at $`u`$ it is $`(2x,x,-3x)`$ in the order towards $`s`$, its other old neighbor, and $`v`$. Thus $`us`$ is exceptional at $`s`$ and repeated at $`u`$, and $`uv`$ is the other repeated edge at $`u`$. Conversely every mixed-role edge of an ordinary flow determines exactly this $`s,u,v`$. The other two currents at $`s`$ determine $`x`$; reversing the two changes and suppressing $`u`$ gives exactly one rooted assignment. Scalar multiplication accounts for the factor four.
+
+The identity localizes to **any chosen odd circuit**, of arbitrary length. Restrict the left sum to triples with $`us`$ on that circuit; on the right count only its mixed-role edges. These edges form the cut between the two repeated-magnitude classes: changing roles at one end multiplies the magnitude of the repeated value by two, interchanging the classes. Hence the number on each circuit is even. If it were zero on an odd circuit, the repeated values would alternate between $`a`$ and $`-a`$ all the way round, since both repeated–repeated and exceptional–exceptional edges negate the repeated value. The circuit therefore contributes at least two for every full row. Consequently on a simple connected nonbipartite cubic graph the restricted collection of smaller rooted tests at **each specified odd circuit** detects ordinary five-flow existence exactly. For $`k`$ edge-disjoint odd circuits the full left sum is at least $`2k F_G(5)`$, and at most $`|V(G)|F_G(5)`$ since each mixed-role edge consumes one exceptional incidence.
+
+There is also a signed constraint. Direct a mixed-role edge from its exceptional end to its repeated end. Traversing an edge changes the discrete logarithm of the repeated value to base two by $`2`$ on equal-role edges, $`1`$ along a directed mixed-role edge and $`-1`$ against it, modulo four. On any oriented circuit $`C`$ the difference between the forward and backward mixed counts is therefore $`2|C|`$ modulo four, using evenness of the mixed count. In particular when an odd circuit has exactly two mixed edges they have the same direction along the circuit.
+
+In particular, in a smallest counterexample both endpoints of $`h_u`$ are inactive for the root $`h_v`$, and both endpoints of $`h_v`$ are inactive for $`h_u`$, for **every** deleted edge. Each $`K_e`$ is smaller, connected, cubic and bridgeless: the original is three-edge-connected, and suppression preserves bridgelessness. It therefore has an ordinary five-flow. If the original has girth $`g`$ and cyclic edge connectivity $`p`$, then $`K_e`$ has girth at least $`g-2`$ and cyclic edge connectivity at least $`p-1`$. To see the second assertion, lift a cyclic cut of $`K_e`$ by placing each suppressed vertex with its two wire ends whenever they lie together. This keeps both witnesses of cyclicity, and only $`uv`$ can add to the width. For the girth bound lift a circuit by its two possible subdivisions. The two marked edges are at distance at least $`g-3`$: a shortest path between their endpoint sets avoids both marked edges, and adding its two arms and $`uv`$ gives an original cycle. At the known minimum bounds $`p\ge6`$, $`g\ge11`$, this produces two remote adjacent inactive sites in a cyclically at least five-edge-connected flowable cubic block. [Korcsok, Theorem 2.10](https://dspace.cuni.cz/bitstream/handle/20.500.11956/62557/DPTX_2013_2_11320_0_392261_0_148932.pdf?isAllowed=y&sequence=1#page=20).
+
+For any such inactive site the ordinary star and the marked current in $`K_e`$ are independent, as the next section proves. A rooted obstruction in a general flowable block can also be passed down through its nontrivial two- and three-cuts. The reduction uses both lower-width boundary laws.
+
+## The exact inactive five-port response
+
+Open the three arms at $`s`$ and cut $`e`$. Retain any isolated wire when the two operations meet. Use labels $`1,2,3`$ for the arms and $`4,5`$ for the cut. On nonzero conserved boundary words the exterior count has the form
+
+```math
+                    a+\sum_{i\lt j} b_{ij}\mathbf{1}[x_i+x_j=0].
+```
+
+Indeed inclusion–exclusion over the internal edges gives integer coefficients for zero-sum partitions. The only surviving partition sizes are five and three plus two. Simultaneous negation permits either common boundary convention.
+
+The possible words in the rooted requirement are $`(1,1,1,1,1)`$, $`(1,1,1,3,4)`$ and $`(1,1,1,4,3)`$. Their vanishing gives $`a=0`$ and $`\sum_{i=1}^3 b_{i4}=\sum_{i=1}^3 b_{i5}=0`$. For a fixed label $`j`$ and distinct other labels $`i,k`$, put $`2`$ at $`j`$, $`-2`$ at $`i,k`$ and $`1`$ at the two remaining labels. This word has just the two opposite pairs $`ij,kj`$, so $`b_{ij}+b_{kj}\ge0`$. For $`j=4,5`$ the three pair sums on indices $`1,2,3`$ are nonnegative and sum to zero. All six cross coefficients vanish. Pairing any remaining coefficient with a zero one in the same row gives its nonnegativity. Conversely every such response kills all three rooted words. Thus the inactive face consists exactly of the nonnegative combinations of the four indicators for pairs $`12,13,23,45`$.
+
+Closing to $`K`$ forces $`45`$ opposite and the first triple ordinary. All $`12\cdot4=48`$ ordered possibilities have the same count $`b_{45}`$. Hence an inactive root in a flowable graph implies $`48\mid F_K(5)`$ and independence of the complete star at $`s`$ from the signed current on $`e`$ in a uniform full flow. This independence is impossible if $`e`$ is incident with $`s`$, since the corresponding star entry already determines that current.
+
+## Cuts of width two
+
+For a bond of width two form each cubic factor by closing its two sockets with one edge. For a bond of width three use a new cubic site in each factor. The connected shores and the absence of cut vertices keep the factors without a cut vertex: deleting an old site preserves connectivity after the opposite connected shore is shrunk to the new closure, and deleting a new site leaves the connected shore. At width two suppress the degree-two closing site; the two old socket owners are distinct since a nontrivial width-two shore through a single owner would give a cut vertex. These closures are loopless, with parallel edges permitted. Any ordinary flow of $`K`$ gives a flow of each factor by conservation across the cut.
+
+If $`s,e`$ lie on the same shore, replace the opposite part by its usual closure. Its nonzero two-port counts are constant on the through words, and its three-port counts are constant on all ordinary triples. This follows from the partition expansion, and the constant is positive by factor flowability. If $`e`$ is a cut edge, place its subdivision on the shore of $`s`$ and mark the corresponding closing edge. This covers both widths.
+
+It remains at width two to suppose $`s`$ lies on the left and $`e`$ strictly on the right. Let $`h_L,h_R`$ be the closing edges. A rooted assignment for $`(s,h_L)`$ gives two nonzero seam values with the required total. The right side, after opening $`h_R`$ and giving the subdivision of $`e`$ its port, is a three-port. To see that it accepts every conserved live triple, it suffices to exhibit one. Take a rooted assignment for $`(u,e)`$ in the right factor, where $`u`$ is an endpoint of $`h_R`$. Cut $`h_R`$ and change its outgoing value at $`u`$ from one to minus two while retaining its other end. This makes $`u`$ ordinary and gives the desired live three-port row. The left and right assignments can now be joined.
+
+## Cuts of width three
+
+Let $`w,z`$ be the new trivalent sites in the left and right factors, with $`s`$ left and $`e`$ strictly right. The right part with $`z`$ removed and the bridge port at $`e`$ is a four-port. Its value on conserved live words is
+
+```math
+                     a+b_1 I_1+b_2 I_2+b_3 I_3,
+```
+
+where $`I_i`$ pairs the bridge with seam wire $`i`$ and pairs the other two wires. The rooted requirement for $`(z,e)`$ makes $`a>0`$, since its three equal seam currents yield none of the pairings. Orient the three left values as outward from $`w`$ in the closed factor. They have common total $`d=-3`$ on any dipole with coherent source $`s`$. Pair $`i`$ is present precisely when the current on wire $`i`$ equals $`d`$.
+
+If a word with exactly one pairing $`I_i`$ is rejected, then $`b_i=-a`$. Positivity on words exhibiting exactly $`I_i,I_j`$ gives $`b_j\ge0`$ for the other two indices. Thus every word whose $`i`$th current differs from $`d`$ is accepted. Such a left word exists by the rooted requirement for $`(s,wi)`$, writing $`wi`$ for that physical seam edge at $`w`$. Collapse its subdivision into $`w`$ and retain the far half of the wire. This transfers its divergence to $`w`$ and leaves a live current on $`wi`$ different from $`d`$, since restoring the former near half would subtract $`d`$ and that half was nonzero.
+
+If all words with exactly one pairing are accepted, it suffices to find a left word with at most one pairing. There is some live word at all by the same subdivision argument. The four possible triple types at $`w`$ are those in the [two-site interpolation table](TWO-SITE-DIPOLE-COUNTS-RECOVER-THE-ORDINARY-FIVE-FLOW.md#exact-six-port-interpolation), after normalizing divergence and negating the sink triple as there. Types $`C,R`$ have no opposite pair, $`B`$ has one, and $`A`$ has two. Suppose neither generic type occurs with coherent source. In the notation of that table this means $`p_{CC}=p_{RC}=0`$, using $`p_{RC}=p_{CR}`$. The row $`j=C`$ first gives $`o_2=o_4`$. Its second identity and equation (3) then give
+
+```math
+              p_{AC}-2p_{BC}=3(o_1-o_4)=-3p_{RR}\le0 .
+```
+
+Use $`w`$ as the first site in the table. If there is any double-pair row then there is also a single-pair row. This supplies an accepted left word and proves the reduction. Both factors decrease in order at every nontrivial splitting; in a nontrivial cubic three-cut each shore has at least three sites.
+
+## Bipartite blocks and cofacial ports
+
+In a cubic bipartite $`K`$, orient edges from the part of $`s`$ to the other part and let $`b`$ be the opposite endpoint of $`e`$. Deleting $`s,b`$ leaves a perfect matching. Indeed a proper nonempty subset of either original part has strictly more neighbors than its own order, by regularity and connectedness, so Hall's condition survives. Put current three on the matching and one elsewhere. Every site has incident magnitudes summing to five except $`s,b`$, which see three ones. After subdividing $`e`$, change only the half at $`b`$ from one to three. This restores conservation there and allows the specified outward bridge current three at the subdivision. The construction includes $`e`$ incident to $`s`$.
+
+There is also a planar certificate for a particular pair. Suppose $`s,e`$ are cofacial in a plane embedding and nonincident. Open $`s`$ and extend the bridge port at the subdivision of $`e`$ into that same face. The four external ends now lie on one face of a connected four-port. Join them there to a vertex of degree four. The four cyclic dual vertices there are distinct, since deleting the new vertex leaves the four-port connected. The resulting primal is bridgeless: an old edge separating a terminal-free part would already be a bridge in $`K`$, and joining the terminals removes every bridge that separated them. Thus the dual is loopless. Add one diagonal in the corresponding quadrilateral and four-color the resulting planar dual, ignoring parallel copies of edges. At most the other pair of opposite corners still agree. Recolor one with the unused fifth color if required. The four boundary colors are now distinct, so permute the five colors to the four specified successive prefix potentials for $`(1,1,1,2)`$ in their cyclic order. Every proper partial sum of these four entries is nonzero, so those potentials really are distinct. Dual differences give the required physical currents. For incident $`s,e`$ the endpoint observation already applies to any flowable block.
+
+The [exact verifier](verify_rooted_dipole_reductions.py) checks 156 ordered deletion identities on four graphs, accounting for 2,400 mixed-role incidences in 372 ordinary flows. It also checks all 228 rooted requirements on the tetrahedron, a two-edge sum of two tetrahedra, their three-edge sum, and the utility graph.

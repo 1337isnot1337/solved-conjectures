@@ -1,0 +1,223 @@
+{
+  "schema_version": 1,
+  "checked_at_utc": "2026-11-30T01:46:36Z",
+  "target": "Every finite bridgeless graph admits a nowhere-zero 5-flow (the full Tutte 5-flow conjecture).",
+  "scope": "Focused refresh against the venue checklist on origin/main. This supplements existing campaign source audits; it is not an exhaustive bibliography or a new proof/novelty claim.",
+  "policy_source": "https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/prior-art-venues.md",
+  "conclusion": "No verified resolution of the exact target was established by this refresh. A newly located exact proof claim has a concrete gap in its decisive load-flow argument. The full conjecture and the campaign global nonvanishing step remain unresolved.",
+  "decisive_claim_review": {
+    "title": "Cyclic Matching Constraint Network D; Reduction Modulo 5 and Obstacle Edge Propagation Adjustment– A Proof of the Tutte 5-Flow Conjecture",
+    "authors": [
+      "Zhou Changzheng",
+      "Zhou Ziqing"
+    ],
+    "doi": "10.5281/zenodo.21386451",
+    "url": "https://doi.org/10.5281/zenodo.21386451",
+    "metadata_url": "https://zenodo.org/api/records/21386451",
+    "datacite_created": "2026-07-16T01:59:02Z",
+    "source_read": "Actual 46-page PDF; decisive proof, subsequent alternative argument, and relevant appendices inspected.",
+    "defects": [
+      {
+        "location": "Printed p12, Lemma 3 (called Lemma 4.3 in later references); pp13–14, Theorem 4",
+        "finding": "I(e) is defined by f(e)+Delta in {±1,±2,±3,±4}, but then replaced by the interval [min I(e),max I(e)]. That interval contains Delta=-f(e), so an integral Hoffman solution may give a zero edge. The asserted nowhere-zero conclusion does not follow."
+      },
+      {
+        "location": "Printed pp19–20, Sections 7.1–7.2; p36, Appendix B.2; p40, Appendix B.5",
+        "finding": "These later passages explicitly replace cycle corrections by the same interval/Hoffman argument. They do not remove the forbidden interior value."
+      },
+      {
+        "location": "Printed p28, Section 9.4, Theorem 7",
+        "finding": "The alternative surgery branch is triggered by failure of Hoffman cut conditions. When those conditions hold, it invokes the same Proposition 7.2 directly. Thus it does not repair the zero-value gap. Its external Paper A potential-decrease claim was not audited in full."
+      },
+      {
+        "location": "Printed pp8–10 and p45, Appendix F.1",
+        "finding": "The claim that deleting the obstacle matching preserves connectivity/bridgelessness is false even for the cube. With clockwise cycle values (3,-2,3,-2) and (-3,2,-3,2), and top-to-bottom spoke values (-5,5,-5,5), conservation holds, all values are nonzero and at most 5 in absolute value, and deleting the four obstacle spokes leaves two disjoint 4-cycles. The paper states its main cubic theorem for all bridgeless cubic graphs."
+      },
+      {
+        "location": "Printed pp10 and 13",
+        "finding": "A matching of obstacle edges does not imply disjoint sets of incident non-obstacle edges: an edge can join endpoints of two distinct matching edges."
+      }
+    ],
+    "independent_review": "Parent agent independently read pp8–12 and confirmed the interval-relaxation defect and the false matching-deletion/disjoint-neighbor claims. Later repair audit was communicated with exact page references.",
+    "status": "Not usable as a proof of the full conjecture on the inspected argument; this is a specific proof-gap finding, not a claim that the conjecture is false.",
+    "supplemental_local_files": [
+      "/private/tmp/fiveflow-network-D-20260716.pdf",
+      "/private/tmp/fiveflow-network-D-20260716.txt",
+      "/private/tmp/fiveflow-zenodo-21386451.json"
+    ]
+  },
+  "venues": [
+    {
+      "venue": "DataCite: Zenodo, figshare, ResearchGate, Valency",
+      "urls": [
+        "https://api.datacite.org/dois?query=Tutte%20AND%20flow&page%5Bsize%5D=50",
+        "https://api.datacite.org/dois?query=titles.title%3A%28%225-flow%22%20OR%20%22five-flow%22%29&page%5Bsize%5D=100"
+      ],
+      "coverage": "All 143 records in the Tutte AND flow query (three pages), and all 43 records in the title query were inspected. A broader quoted query returned 799 mostly irrelevant records; only its first 100 were inspected and it is not counted as complete coverage.",
+      "result": "Network D exact claim reviewed above. Companion Network C (10.5281/zenodo.21386043, created 2026-07-16) describes reduction to construction of modular 5-flows, not an independently verified construction. No separate exact-resolution figshare/ResearchGate/Valency hit identified.",
+      "limits": "Search indexing can miss records; a title/abstract screen is not full-text verification of every unrelated result."
+    },
+    {
+      "venue": "Additional Zenodo metadata hit",
+      "urls": [
+        "https://doi.org/10.5281/zenodo.24488955"
+      ],
+      "coverage": "Read the actual seven-page English PDF, created 2026-11-24T04:25:49Z, titled Unified Proofs of Ten Graph Theory Propositions Based on Songbin Wang’s Deterministic Chebyshev Theorem.",
+      "result": "Tutte 5-flow appears in appended metadata keywords, not in the ten propositions or PDF text. The PDF claims results inside its own rigidity axiomatic framework; no exact Tutte 5-flow theorem was found."
+    },
+    {
+      "venue": "Omega Institute",
+      "urls": [
+        "https://github.com/the-omega-institute/trureturing",
+        "https://trureturing.org/"
+      ],
+      "coverage": "Inspected all 36 cached Tutte issue/PR results and a separate five-flow/5-flow query (25 noisy results). Coordinated agent inspected all 2421 filenames in the dev Problems subtree; no Tutte/3/5-flow record.",
+      "result": "No exact full five-flow proof identified in inspected results.",
+      "limits": "The first recursive tree response was truncated; the separate Problems subtree resolved the filename coverage. The complete content of all Problems records was not scanned."
+    },
+    {
+      "venue": "Principia Math",
+      "urls": [
+        "https://github.com/PrincipiaMathOrg/math-solutions"
+      ],
+      "coverage": "Coordinated agent downloaded the full main archive and searched all 623 mathdb/site-backup Lean/TeX/Markdown files for general Tutte (plus three-flow forms); zero Tutte hits. Complete tree snapshot also inspected.",
+      "result": "No exact five-flow resolution identified.",
+      "limits": "A theorem avoiding both the conjecture name and flow terminology could evade this source search."
+    },
+    {
+      "venue": "Lee Marshall ai-math-results",
+      "urls": [
+        "https://github.com/LeeMarshall1113/ai-math-results",
+        "https://github.com/LeeMarshall1113/ai-math-results/releases"
+      ],
+      "coverage": "Coordinated agent inspected the complete 970-path tree, README, and all seven release records; this agent independently screened cached tree and releases for Tutte/five-flow.",
+      "result": "No matching exact proof found.",
+      "limits": "Did not read every unrelated result PDF."
+    },
+    {
+      "venue": "Formal-conjectures and Mathlib-facing statements",
+      "urls": [
+        "https://github.com/google-deepmind/formal-conjectures/pull/5444"
+      ],
+      "coverage": "Read the actual changed Lean files and docstrings.",
+      "result": "tutte5Flow is marked category research open and ends in sorry; the PR introduces flow definitions and conjecture statements. This is not a formal proof."
+    },
+    {
+      "venue": "Personal repositories",
+      "urls": [
+        "https://github.com/vibemathing/problem-um-graph-056-tutte-s-5-flow-conjecture-9619bead",
+        "https://github.com/gexahedron/unit-vector-flows"
+      ],
+      "coverage": "Repository search results, exact-target repository README and complete tree; primary unit-vector repository scope.",
+      "result": "The exact-target repository is a research harness, with no verified closure identified in inspected material. The unit-vector counterexample concerns Jain’s different S2-flow conjecture, not Tutte’s 5-flow conjecture.",
+      "limits": "No exhaustive audit of every personal repository or research record."
+    },
+    {
+      "venue": "Author sites and primary source versions",
+      "urls": [
+        "https://www.dwest.web.illinois.edu/openp/tut5flow.html",
+        "https://doi.org/10.1016/j.disc.2009.03.014",
+        "https://arxiv.org/abs/2512.17342"
+      ],
+      "coverage": "Reused existing primary-source audits and refreshed the author-maintained problem page; inspected the published highly cyclically connected/oddness theorem scope. The reconfiguration v4 source was already audited in the campaign.",
+      "result": "Restricted connectivity-versus-oddness bounds and reconfiguration theorems do not prove the full target.",
+      "limits": "No complete chronological audit of all authors’ personal archives."
+    },
+    {
+      "venue": "Forward citations and OpenAlex",
+      "urls": [
+        "https://api.openalex.org/works?filter=cites:W2003279860&per-page=100",
+        "https://api.openalex.org/works?search=Tutte%205-flow&per-page=50"
+      ],
+      "coverage": "All 14 indexed citations of Kochol’s girth paper were screened by title and available abstract; first 50 general search results screened. Network D appeared here as well.",
+      "result": "Indexed restricted oddness, surface, group-connectivity, flow-number and cycle-cover results do not furnish an exact resolution.",
+      "limits": "Several old citations have no indexed abstract; prior campaign scope checks reused where available. This is not exhaustive forward-citation coverage of every foundational paper."
+    },
+    {
+      "venue": "Hexagon",
+      "urls": [
+        "https://hexagonmath.org/api/v1/works?q=Tutte&per_page=100",
+        "https://hexagonmath.org/pdf/2611.01150v1"
+      ],
+      "coverage": "Six Tutte-query records screened; actual k=40 reconfiguration PDF inspected, Theorems 1.1–1.3.",
+      "result": "The positive reconfiguration result concerns multiples of 40, 48, 66 and specified large groups; it does not include F5. Its introduction still states the full five-flow target as open."
+    },
+    {
+      "venue": "Palomar",
+      "urls": [
+        "https://data.palomar-registry.org/api/v1/results?q=Tutte"
+      ],
+      "coverage": "All 15 returned records inspected, including PALOMAR-2026-11-29-000006 and classical 3/4/6-flow formalizations.",
+      "result": "No exact full five-flow formalization identified. The k=40 record has the restricted scope above."
+    },
+    {
+      "venue": "Justin Sun Prize",
+      "urls": [
+        "https://github.com/TheJustinSunPrize/awards/pull/453"
+      ],
+      "coverage": "Coordinated Tutte issue/PR search and returned submission.",
+      "result": "The returned entry is the Tutte–Zykov triangle-free chromatic theorem, not a flow theorem.",
+      "limits": "Search-index coverage only."
+    },
+    {
+      "venue": "Erdos problems and ulam.ai",
+      "urls": [
+        "https://www.erdosproblems.com/",
+        "https://www.ulam.ai/"
+      ],
+      "coverage": "Focused indexed Tutte/five-flow searches and formal-conjectures screening.",
+      "result": "No exact matching flow resolution identified.",
+      "limits": "erdosproblems direct access was blocked by robots; the full forum was not inspected. No specific Erdos problem number was established for this target."
+    },
+    {
+      "venue": "OpenAI manuscript collection",
+      "urls": [
+        "https://raw.githubusercontent.com/openai/math/main/CONTENTS.md"
+      ],
+      "coverage": "Read the current index and searched Tutte, 5-flow and five-flow; no hits.",
+      "result": "No exact target manuscript found in the inspected index."
+    },
+    {
+      "venue": "Left to Solve / open-math-agents",
+      "urls": [
+        "https://github.com/lefttosolve2/open-math-agents/pull/1003"
+      ],
+      "coverage": "Read API PR metadata and actual sole changed file statements/opg-5-flow-conjecture.lean.",
+      "result": "Created 2026-11-27T00:32:34Z, merged 2026-11-27T12:22:34Z. The main theorem ends by sorry. The merge records a formalized statement, not a proof."
+    },
+    {
+      "venue": "Other AI registries/catalogues",
+      "urls": [
+        "https://mathdiscoveries.org/",
+        "https://github.com/graph-theory-AI/graph-conjectures",
+        "https://github.com/graph-theory-AI/Graph-Theory-LLM-Proofs",
+        "https://github.com/10m-u/open-problems-catalog",
+        "https://github.com/suvrit/count-ex-machina"
+      ],
+      "coverage": "Focused web searches and available current catalogue/README snapshots; reused coordinated registry fetches.",
+      "result": "No exact full five-flow resolution established. Graph-conjectures distinguishes its cycle-double-cover claims from the still-open five-flow target.",
+      "limits": "Not all nested records or linked proof repositories were downloaded."
+    },
+    {
+      "venue": "Wikipedia solved-problem lists and social media",
+      "urls": [
+        "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics",
+        "https://x.com/"
+      ],
+      "coverage": "Focused indexed Tutte/5-flow searches, including solved-since-2015 and social claims.",
+      "result": "No concrete new exact-resolution source identified.",
+      "limits": "Search results are incomplete and are not mathematical evidence of openness."
+    }
+  ],
+  "access_limits": [
+    "gh search commands failed to connect to api.github.com; curl API fetches later worked for selected records.",
+    "No publisher bot protection was bypassed.",
+    "A negative search result is not evidence of novelty. Repository snapshots and indexes have the precise scope/limits stated above."
+  ],
+  "supplemental_cache_prefixes": [
+    "/private/tmp/fiveflow-",
+    "/private/tmp/threeflow-venue-refresh-20261130/"
+  ],
+  "mathematical_artifacts_changed": false,
+  "next_research_scope": "Continue the unresolved graph-realizability/conditional-diagonal tensor problem; no full five-flow theorem follows from this refresh."
+}
