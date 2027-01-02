@@ -14187,6 +14187,18 @@ modules=(
   Conjectures.ChromaticTuranSecondLayer.Witness
   Conjectures.ChromaticTuranSecondLayer.Written
   Conjectures.ChromaticTuranSecondLayer
+  Conjectures.BksRectangularTableaux.Check
+  Conjectures.BksRectangularTableaux.Finite
+  Conjectures.BksRectangularTableaux.Finite1
+  Conjectures.BksRectangularTableaux.Finite2
+  Conjectures.BksRectangularTableaux.Finite3
+  Conjectures.BksRectangularTableaux.Finite4
+  Conjectures.BksRectangularTableaux.Finite5
+  Conjectures.BksRectangularTableaux.Finite6
+  Conjectures.BksRectangularTableaux.Initial
+  Conjectures.BksRectangularTableaux.Integral
+  Conjectures.BksRectangularTableaux.Poly
+  Conjectures.BksRectangularTableaux
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

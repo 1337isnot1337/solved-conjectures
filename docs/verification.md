@@ -6477,6 +6477,10 @@ The Lean module [`ErdosRuzsaPrimeCovers.lean`](../lean/Conjectures/ErdosRuzsaPri
 
 The Lean module [`ChromaticTuranSecondLayer.lean`](../lean/Conjectures/ChromaticTuranSecondLayer.lean) proves the unique spectral maximizer and the exact edge maximum when 3r ≥ 4k, the equality range for the leading costs, and the structure theorem with finite lists of spectral maximizers for every fixed pair of parameters. No published theorem is assumed. The algorithm that computes the threshold and the lists is not formalized. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/chromatic-turan-second-layer/FORMALIZATION.md).
 
+## Billey–Konvalinka–Swanson on rectangular tableaux
+
+The Lean module [`BksRectangularTableaux.lean`](../lean/Conjectures/BksRectangularTableaux.lean) proves the canceled form of the $`q`$-hook formula, symmetry and degree, the initial comparisons, the reduction to the integral (R2) and the full statement for every rectangle of area 31 to 150 by kernel computation. The remaining comparisons use five claims of the note itself, two exact computations and three analytic estimates, as explicit named hypotheses. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/bks-rectangular-tableaux/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite
