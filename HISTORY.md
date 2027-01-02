@@ -1,5 +1,9 @@
 # History
 
+## 2 January 2027 — Lean proof of a subquadratic exponent for degenerate Ramsey numbers
+
+New Lean modules prove [the bound for the Ramsey numbers of degenerate graphs](results/sudakov-degenerate-ramsey/FORMALIZATION.md), the two further estimates by order and by maximum degree, and the core lemma. Sudakov's conjecture, with a linear exponent, remains open.
+
 ## 2 January 2027 — Lean proof of an initial interval of non-jumps from uniformity five
 
 New Lean modules prove [the initial interval theorem for Mubayi’s question](results/mubayi-initial-interval/FORMALIZATION.md) in every uniformity at least five, with one relative length for all of them. Mubayi’s question for larger densities remains open.

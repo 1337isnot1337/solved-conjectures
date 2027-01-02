@@ -2919,7 +2919,7 @@ The first script is needed for the [Gaussian product bound](../results/real-van-
 
 ## Sudakov’s conjecture on degenerate Ramsey numbers
 
-Run `python3 -I -B results/sudakov-degenerate-ramsey/verify.py` to check closure orders on small graphs, probabilities in an example with neutralized vertices, two computations of the [layer indices](../results/sudakov-degenerate-ramsey/LAYERS.md) and selected parameter inequalities. The [author audit](../results/sudakov-degenerate-ramsey/REVIEW.md) explains the tests. The [proof](../results/sudakov-degenerate-ramsey/) gives a subquadratic exponent. The conjecture remains open.
+Run `python3 -I -B results/sudakov-degenerate-ramsey/verify.py` to check closure orders on small graphs, probabilities in an example with neutralized vertices, two computations of the [layer indices](../results/sudakov-degenerate-ramsey/LAYERS.md) and selected parameter inequalities. The [author audit](../results/sudakov-degenerate-ramsey/REVIEW.md) explains the tests. The [proof](../results/sudakov-degenerate-ramsey/) gives a subquadratic exponent, which is also [proved in Lean](../results/sudakov-degenerate-ramsey/FORMALIZATION.md). The conjecture remains open.
 
 ## Orientations of high-chromatic graphs
 
@@ -6436,6 +6436,10 @@ The Lean module [`MatroidBasisMatching.lean`](../lean/Conjectures/MatroidBasisMa
 ## Mubayi’s non-jump interval question in Lean
 
 The Lean module [`MubayiInitialInterval.lean`](../lean/Conjectures/MubayiInitialInterval.lean) proves that every point of an initial interval is a Turán density and not a jump, for every uniformity at least five and with one relative length for all of them. No published theorem is assumed. Densities beyond the initial interval are outside its scope. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/mubayi-initial-interval/FORMALIZATION.md).
+
+## Sudakov’s conjecture on degenerate Ramsey numbers in Lean
+
+The Lean module [`SudakovDegenerateRamsey.lean`](../lean/Conjectures/SudakovDegenerateRamsey.lean) proves the subquadratic exponent for all degeneracies with an explicit constant, the two bounds that use the order or the maximum degree, their consequences and the core lemma. No published theorem is assumed. Sudakov’s conjecture with a linear exponent is outside its scope. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/sudakov-degenerate-ramsey/FORMALIZATION.md).
 
 ## The separable derangement limit
 

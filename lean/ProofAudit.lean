@@ -21983,7 +21983,24 @@ run_cmd do
     `MubayiInitialInterval.isTuranDensity_of_approx,
     `MubayiInitialInterval.not_isJump_of_approx,
     `MubayiInitialInterval.Pt.explicit,
-    `MubayiInitialInterval.Pt.localize]
+    `MubayiInitialInterval.Pt.localize,
+    `SudakovDegenerateRamsey.exists_subquadratic_bound,
+    `SudakovDegenerateRamsey.ramsey_le_subquadratic,
+    `SudakovDegenerateRamsey.ramsey_le_subquadratic_clog,
+    `SudakovDegenerateRamsey.ramsey_le_order,
+    `SudakovDegenerateRamsey.ramsey_le_maxDegree,
+    `SudakovDegenerateRamsey.logb_ramsey_order,
+    `SudakovDegenerateRamsey.ramsey_eq_rpow,
+    `SudakovDegenerateRamsey.ramsey_eq_rpow_of_log_cube,
+    `SudakovDegenerateRamsey.ramsey_eq_rpow_of_loglog,
+    `SudakovDegenerateRamsey.ramsey_spec,
+    `SudakovDegenerateRamsey.card_le_ramsey,
+    `SudakovDegenerateRamsey.two_pow_degeneracy_lt,
+    `SudakovDegenerateRamsey.degeneracy_add_logb_le,
+    `SudakovDegenerateRamsey.two_pow_lt_ramsey_complete,
+    `SudakovDegenerateRamsey.linear_exponent_necessary,
+    `SudakovDegenerateRamsey.core_lemma,
+    `SudakovDegenerateRamsey.core_lemma_explicit]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
