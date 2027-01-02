@@ -1,6 +1,10 @@
 # History
 
 
+## 2 January 2027 — Partial Lean proof for finite and countable edge colors
+
+New Lean modules prove [the clique, cone and triangle results for Erdős 596](results/erdos-596-edge-ramsey/FORMALIZATION.md), including the Erdős–Rado theorem for pairs. One direction of the triangle classification has the girth Ramsey theorem of Reiher and Rödl as an explicit hypothesis. The general classification remains open.
+
 ## 2 January 2027 — Lean proof of the bounds for the number of cycle sets
 
 New Lean modules prove [the power bound for Erdős 84](results/erdos-84-cycle-sets/FORMALIZATION.md), the lower bound, the sharp covering exponent for Hamiltonian graphs and the Katz–Tao projection theorem for rational slopes. Whether f(n)/2^(n/2) tends to infinity remains open.

@@ -875,7 +875,7 @@ The [graph proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/
 
 For the [eight-cycles in generalized quadrangle lifts](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/quadrangle-lift-eight-cycles/README.md) run `python3 results/quadrangle-lift-eight-cycles/parameters_check.py`. It repeats the only computer calculation the written proof relies on. The landing page lists five further scripts that test intermediate statements. The [review page](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/quadrangle-lift-eight-cycles/REVIEW.md) records who read which part. There is no Lean verification.
 
-The [Erdős 596 review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-596-edge-ramsey/ramsey-review.md) records independent checks of the last-edge transfer, free-group labels, star reduction and their scope. The [finite and countable edge-coloring results](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-596-edge-ramsey/README.md) are written partial results without Lean verification.
+The [Erdős 596 review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-596-edge-ramsey/ramsey-review.md) records independent checks of the last-edge transfer, free-group labels, star reduction and their scope. The [finite and countable edge-coloring results](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-596-edge-ramsey/README.md) are written partial results. A [Lean formalization](../results/erdos-596-edge-ramsey/FORMALIZATION.md) covers them, with one published theorem as a hypothesis in one direction of the triangle classification.
 
 The [composant proofs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/plane-fixed-point/checks.md) have independent internal mathematical reviews covering the winding argument, returns in finite trees, uniform growth and the order of an orbit. These are written proofs without Lean verification.
 
@@ -6464,6 +6464,10 @@ The Lean module [`GilbreathPrimeWindowSieve.lean`](../lean/Conjectures/Gilbreath
 ## Erdős–Faudree on the number of cycle sets (Erdős 84) in Lean
 
 The Lean module [`Erdos84CycleSets.lean`](../lean/Conjectures/Erdos84CycleSets.lean) proves the power bound for the number of cycle sets, the lower bound, the named lemmas and the sharp covering estimate for Hamiltonian graphs. The projection theorem of Katz and Tao is proved for rational slopes, so no published theorem is assumed. The question about the lower limit is outside its scope. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-84-cycle-sets/FORMALIZATION.md).
+
+## Finite and countable edge colors in Erdős 596 in Lean
+
+The Lean module [`Erdos596EdgeRamsey.lean`](../lean/Conjectures/Erdos596EdgeRamsey.lean) proves the last-edge theorem with its clique, cone and shift targets, the triangle hosts whose small subgraphs have three-colorable split graphs, and the star reduction. These results have no unproved hypothesis. One direction of the classification for triangle targets has the girth Ramsey theorem of Reiher and Rödl as an explicit hypothesis. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-596-edge-ramsey/FORMALIZATION.md).
 
 ## The separable derangement limit
 

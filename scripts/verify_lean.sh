@@ -14099,6 +14099,24 @@ modules=(
   Conjectures.Erdos84CycleSets.Weight
   Conjectures.Erdos84CycleSets.WeightSharp
   Conjectures.Erdos84CycleSets
+  Conjectures.Erdos596EdgeRamsey.BallWindows
+  Conjectures.Erdos596EdgeRamsey.Basic
+  Conjectures.Erdos596EdgeRamsey.Countable
+  Conjectures.Erdos596EdgeRamsey.Directions
+  Conjectures.Erdos596EdgeRamsey.Engine
+  Conjectures.Erdos596EdgeRamsey.ErdosRado
+  Conjectures.Erdos596EdgeRamsey.Finite
+  Conjectures.Erdos596EdgeRamsey.Girth
+  Conjectures.Erdos596EdgeRamsey.LastEdges
+  Conjectures.Erdos596EdgeRamsey.Lift
+  Conjectures.Erdos596EdgeRamsey.Selection
+  Conjectures.Erdos596EdgeRamsey.Shift
+  Conjectures.Erdos596EdgeRamsey.Split
+  Conjectures.Erdos596EdgeRamsey.StarHost
+  Conjectures.Erdos596EdgeRamsey.Stars
+  Conjectures.Erdos596EdgeRamsey.Targets
+  Conjectures.Erdos596EdgeRamsey.Triangle
+  Conjectures.Erdos596EdgeRamsey
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

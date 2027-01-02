@@ -243,3 +243,4 @@ These results have a Lean proof of part of the stated claim, or a proof that ass
 | Faustini–Ferroni–Piazza’s simplex conjecture for augmented Chow polynomials | Partial | [Scope](../results/augmented-chow-simplex-minimum/FORMALIZATION.md) |
 | Ackelsberg–Richter’s density sumset stability problem | Partial | [Scope](../results/ackelsberg-richter-density-stability/FORMALIZATION.md) |
 | Gilbreath’s conjecture: interior prime windows | Partial | [Scope](../results/gilbreath-prime-window-sieve/FORMALIZATION.md) |
+| Finite and countable edge colors in Erdős 596 | Partial | [Scope](../results/erdos-596-edge-ramsey/FORMALIZATION.md) |

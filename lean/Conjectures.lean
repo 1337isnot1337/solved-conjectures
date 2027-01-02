@@ -3032,3 +3032,4 @@ import Conjectures.StrongColorability
 import Conjectures.SudakovDegenerateRamsey
 import Conjectures.GilbreathPrimeWindowSieve
 import Conjectures.Erdos84CycleSets
+import Conjectures.Erdos596EdgeRamsey
