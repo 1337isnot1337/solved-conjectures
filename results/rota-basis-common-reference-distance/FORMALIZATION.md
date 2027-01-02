@@ -1,5 +1,7 @@
 # Lean formalization of the common-reference results
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed this Lean proof with Claude Opus 5.6 in [#4034](https://github.com/1337isnot1337/solved-conjectures/pull/4034).
+
 The Lean module `Conjectures.RotaCommonReferenceDistance` (namespace `RotaCommonReferenceDistance`) proves the theorem of the exchange-distance proof, the sparse-dependency theorem with its vector family, and the online last-row theorem. They hold for every Mathlib `Matroid` of finite rank $`n`$, on any ground set. No published theorem is assumed: the Latin square completion and the local lemma that the proofs need are proved in the module. It contains no `sorry`, custom axiom or `native_decide`, and every theorem below depends only on `propext`, `Classical.choice` and `Quot.sound`.
 
 [Lean source](../../lean/Conjectures/RotaCommonReferenceDistance.lean), with the proofs in [Latin](../../lean/Conjectures/RotaCommonReferenceDistance/Latin.lean), [PermLLL](../../lean/Conjectures/RotaCommonReferenceDistance/PermLLL.lean), [Shifts](../../lean/Conjectures/RotaCommonReferenceDistance/Shifts.lean), [Exchange](../../lean/Conjectures/RotaCommonReferenceDistance/Exchange.lean), [Reference](../../lean/Conjectures/RotaCommonReferenceDistance/Reference.lean), [Sparse](../../lean/Conjectures/RotaCommonReferenceDistance/Sparse.lean), [Online](../../lean/Conjectures/RotaCommonReferenceDistance/Online.lean) and [Example](../../lean/Conjectures/RotaCommonReferenceDistance/Example.lean).

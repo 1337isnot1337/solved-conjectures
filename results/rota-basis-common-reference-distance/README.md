@@ -18,6 +18,8 @@
 
 **Lean status:** full for the three theorems stated below. The [Lean formalization](FORMALIZATION.md) assumes no published theorem. The remark that there is a sole relevant Latin-square obstruction is not formalized, and the Lean proof does not need it. The written proofs have a direct audit only, with no independent review or priority claim.
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed this Lean proof with Claude Opus 5.6 in [#4034](https://github.com/1337isnot1337/solved-conjectures/pull/4034).
+
 For any rank-n matroid, n input bases at total exchange distance at most n from a common reference basis have a full transversal decomposition. The sole relevant Latin-square obstruction is repaired by contracting to rank two and swapping two entries in one row. A separate local-lemma theorem allows superlinear total defects when fundamental-circuit dependencies are sparse. A separate online theorem lets the last basis be chosen from any rank-preserving extension after the earlier rows are arranged, under sparse dependency and shift hypotheses. The unrestricted conjecture remains open.
 
 [Exchange-distance proof](PROOF.md) · [Sparse-dependency theorem](SPARSE-DEPENDENCIES.md) · [Universal last-row theorem](ONLINE-LAST-ROW.md) · [Research record](https://github.com/1337isnot1337/solved-conjectures/issues/298)
