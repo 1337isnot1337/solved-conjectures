@@ -66,6 +66,6 @@ If there is no totally odd subdivision, each of the twelve pseudolines therefore
 
 ## Scope and checks
 
-Run `python3 results/gyarfas-nearly-bipartite/check_eleven.py` from the repository root. The check is finite. The topological reductions and disk routing arguments are written proofs. This is an author check without external review or Lean verification.
+Run `python3 results/gyarfas-nearly-bipartite/check_eleven.py` from the repository root. The check is finite. The topological reductions and disk routing arguments are written proofs. This is an author check without external review. The finite check is also [proved in Lean](FORMALIZATION.md).
 
 In the [tree model of the finite reduction](finite.md#lift-before-shortening), one may absorb each attachment path into its inter-tree edge up to the first branch vertex. If all branch vertices in each tree have the same bit in a disk lift, the result applies. Indeed label each edge downstairs by the path between chosen representatives of its two trees. The six paths of a subdivision lift using the unique tree routes, with three contacts joined at their median at each branch. Moving a branch from its representative to that median costs zero by hypothesis. In general distinct medians in a single tree may have different bits. The argument above does not identify them.

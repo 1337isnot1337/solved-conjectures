@@ -13584,6 +13584,45 @@ modules=(
   Conjectures.ErdosPurdyTriangleShapes.Unique
   Conjectures.ErdosPurdyTriangleShapes.Upper
   Conjectures.ErdosPurdyTriangleShapes
+  Conjectures.GyarfasNearlyBipartite.Balance
+  Conjectures.GyarfasNearlyBipartite.Basic
+  Conjectures.GyarfasNearlyBipartite.Convention
+  Conjectures.GyarfasNearlyBipartite.Eleven
+  Conjectures.GyarfasNearlyBipartite.GateLinks
+  Conjectures.GyarfasNearlyBipartite.Gates
+  Conjectures.GyarfasNearlyBipartite.GridData
+  Conjectures.GyarfasNearlyBipartite.GridSearch
+  Conjectures.GyarfasNearlyBipartite.Linkage
+  Conjectures.GyarfasNearlyBipartite.LocalSplits
+  Conjectures.GyarfasNearlyBipartite.LocalSplitsA
+  Conjectures.GyarfasNearlyBipartite.LocalSplitsB
+  Conjectures.GyarfasNearlyBipartite.LocalSplitsC
+  Conjectures.GyarfasNearlyBipartite.LocalSplitsD
+  Conjectures.GyarfasNearlyBipartite.LocalSplitsE
+  Conjectures.GyarfasNearlyBipartite.LocalSplitsF
+  Conjectures.GyarfasNearlyBipartite.LocalSplitsG
+  Conjectures.GyarfasNearlyBipartite.LocalSplitsH
+  Conjectures.GyarfasNearlyBipartite.Medial
+  Conjectures.GyarfasNearlyBipartite.MobiusGrid
+  Conjectures.GyarfasNearlyBipartite.Noncrossing
+  Conjectures.GyarfasNearlyBipartite.PartitionCheck
+  Conjectures.GyarfasNearlyBipartite.PartitionCheckB
+  Conjectures.GyarfasNearlyBipartite.Pattern
+  Conjectures.GyarfasNearlyBipartite.Routing
+  Conjectures.GyarfasNearlyBipartite.Sharp
+  Conjectures.GyarfasNearlyBipartite.SplitClauses
+  Conjectures.GyarfasNearlyBipartite.SplitPairs
+  Conjectures.GyarfasNearlyBipartite.SplitSearch
+  Conjectures.GyarfasNearlyBipartite.SplitTables
+  Conjectures.GyarfasNearlyBipartite.SplitWalkA
+  Conjectures.GyarfasNearlyBipartite.SplitWalkB
+  Conjectures.GyarfasNearlyBipartite.SplitWalkC
+  Conjectures.GyarfasNearlyBipartite.SplitWalkD
+  Conjectures.GyarfasNearlyBipartite.SplitWalkE
+  Conjectures.GyarfasNearlyBipartite.SplitWitnesses
+  Conjectures.GyarfasNearlyBipartite.Splits
+  Conjectures.GyarfasNearlyBipartite.Transversal
+  Conjectures.GyarfasNearlyBipartite
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

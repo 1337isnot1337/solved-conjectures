@@ -1,6 +1,6 @@
 # Source and verification record for the five-vertex bound
 
-**12 December 2026.** The [written argument](PROOF.md) with two finite checks claims the full bound. This is the authors' own audit. It has not received independent mathematical review, refereeing or Lean verification. The [owner's review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) applies at the time of this record.
+**12 December 2026.** The [written argument](PROOF.md) with two finite checks claims the full bound. This is the authors' own audit. It has not received independent mathematical review or refereeing. A partial [Lean formalization](FORMALIZATION.md) came later. The [owner's review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264) applies at the time of this record.
 
 ## Target and credit
 

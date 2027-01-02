@@ -6401,6 +6401,10 @@ The Lean module [`ErdosPurdySphericalTriangles.lean`](../lean/Conjectures/ErdosP
 
 The Lean module [`ErdosPurdyTriangleShapes.lean`](../lean/Conjectures/ErdosPurdyTriangleShapes.lean) proves both eventual maxima in even dimensions at least six, the optimal point sets and the exceptional cases in dimension six. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-purdy-triangle-shapes/FORMALIZATION.md).
 
+## Gyárfás’s nearly bipartite graph conjecture
+
+The Lean module [`GyarfasNearlyBipartite.lean`](../lean/Conjectures/GyarfasNearlyBipartite.lean) proves that five deletions can be necessary, that five suffice for subdivided Möbius grids, and the finite calculations of the written proof. The bound for all nearly bipartite graphs is not proved in Lean. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/gyarfas-nearly-bipartite/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

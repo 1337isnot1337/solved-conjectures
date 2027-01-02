@@ -8,6 +8,10 @@ New Lean modules prove [the largest numbers of congruent and similar triangles i
 
 New Lean modules prove [a quadratic upper bound and the lower bound for similar triangles on a sphere](results/erdos-purdy-spherical-triangles/FORMALIZATION.md). The stronger upper bound of the written proof is derived from six explicit hypotheses and is not fully proved in Lean.
 
+## 1 January 2027 — Partial Lean proof on nearly bipartite graphs
+
+New Lean modules prove [parts of Gyárfás’s nearly bipartite graph conjecture](results/gyarfas-nearly-bipartite/FORMALIZATION.md): the sharpness of five deletions, the bound for subdivided Möbius grids and the finite calculations of the written proof. The bound for all graphs is not proved in Lean.
+
 ## 1 January 2027 — Lean proof on partially covered cubes of a transient walk
 
 New Lean modules prove [the visit profiles of a transient walk and the size of its largest partially covered cubes](results/erdos-revesz-partial-cube-profiles/FORMALIZATION.md), which answers part of Question 18 of Erdős and Révész.

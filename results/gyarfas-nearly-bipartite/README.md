@@ -4,7 +4,7 @@
 
 This gives the sharp bound asked for in [András Gyárfás’s *Fruit Salad*, Conjecture 1](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v4i1r8/pdf#page=2). A [modification of his five-by-five grid](PROOF.md#sharpness) requires all five deletions. It subdivides every ordinary grid edge once. The [source note](PROOF.md#why-the-subdivision-convention-matters) explains why subdividing just the horizontal edges fails.
 
-**Verification.** Written proof with an essential finite computation. The [source audit and reproduction record](AUDIT.md) gives the checks performed by the authors. No independent review or Lean verification. [Research discussion](https://github.com/1337isnot1337/solved-conjectures/issues/808) · [Research version](https://github.com/1337isnot1337/solved-conjectures/tree/9df603501e25c9f79cf5063070d4de9be6f3c723/research/gyarfas-nearly-bipartite).
+**Verification.** Written proof with an essential finite computation. The [source audit and reproduction record](AUDIT.md) gives the checks performed by the authors. No independent review. **Lean status:** partial. The [Lean formalization](FORMALIZATION.md) proves the sharpness example, the bound for subdivided Möbius grids and the finite calculations. It does not prove the five-vertex bound for all graphs. [Research discussion](https://github.com/1337isnot1337/solved-conjectures/issues/808) · [Research version](https://github.com/1337isnot1337/solved-conjectures/tree/9df603501e25c9f79cf5063070d4de9be6f3c723/research/gyarfas-nearly-bipartite).
 
 ## Reading the proof
 
