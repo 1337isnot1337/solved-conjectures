@@ -13744,6 +13744,22 @@ modules=(
   Conjectures.BergeStrongDirectedCographs.Nested
   Conjectures.BergeStrongDirectedCographs.Strong
   Conjectures.BergeStrongDirectedCographs
+  Conjectures.MatroidBasisMatching.Additive
+  Conjectures.MatroidBasisMatching.Basic
+  Conjectures.MatroidBasisMatching.Certificate
+  Conjectures.MatroidBasisMatching.Chains
+  Conjectures.MatroidBasisMatching.Covers
+  Conjectures.MatroidBasisMatching.Crossing
+  Conjectures.MatroidBasisMatching.Endpoints
+  Conjectures.MatroidBasisMatching.Examples
+  Conjectures.MatroidBasisMatching.Ordinary
+  Conjectures.MatroidBasisMatching.Rows
+  Conjectures.MatroidBasisMatching.Schubert
+  Conjectures.MatroidBasisMatching.Transfer
+  Conjectures.MatroidBasisMatching.Transition
+  Conjectures.MatroidBasisMatching.TwoCores
+  Conjectures.MatroidBasisMatching.Union
+  Conjectures.MatroidBasisMatching
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

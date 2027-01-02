@@ -1,5 +1,9 @@
 # History
 
+## 2 January 2027 — Lean proof of the Erdős matching bound for matroid bases and covers
+
+New Lean modules prove [the star-or-clique bound for matroid bases, covers, chains and two cores](results/erdos-matching-matroid-bases/FORMALIZATION.md), including the matroid union theorem that the written proof cites. The Erdős Matching Conjecture for arbitrary uniform families is outside their scope.
+
 ## 2 January 2027 — Lean proof of Berge’s strong path-partition statement for directed cographs
 
 New Lean modules prove [the strong path-partition statement for all directed cographs](results/berge-strong-directed-cographs/FORMALIZATION.md) at every parameter. The conjecture for all digraphs remains open.
