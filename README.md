@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 621 ranked results:** ✅ 469 verified · 🟡🟢 118 partial · ⬜ 34 none
+**Lean proofs of the 621 ranked results:** ✅ 470 verified · 🟡🟢 118 partial · ⬜ 33 none
 ## Results
 
 The table counts results. A single entry can address several questions or strengthen an earlier answer. The symbols describe Lean coverage of the listed result. See [proof credits](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/prior-art-audit-20261214/lean-credit.md), [third catalogue review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/third-catalogue-review-20261228.md) and [priority corrections](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/priority-20261228.md).
@@ -158,7 +158,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **162.** [The three-colour clique cover problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-three-colour-clique-covers/README.md) | ✅ | **448.** [Dukes’s step-two inversion conjecture](results/dukes-involution-inversions/) | ⬜ |
 | **163.** [Duke–Erdős–Rödl’s ten-cycle threshold](results/duke-erdos-rodl-ten-cycles/) | ✅ | **449.** [Billey–Konvalinka–Swanson’s tableau log-concavity conjecture](results/bks-tableau-log-concavity/) | ✅ |
 | **164.** [Shumyatsky’s conjugate prime-spectrum conjecture](results/shumyatsky-conjugate-prime-spectrum/) | 🟡 | **450.** [Kurşungöz’s generalized q-Bessel unimodality conjecture](results/kursungoz-generalized-q-bessel/) | ⬜ |
-| **165.** [Erdős–Fowler–Sós–Wilson on finite linear spaces](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-fowler-sos-wilson-lines/README.md) | ✅ | **451.** [Banerjee–Bringmann–Keith’s q-product positivity conjectures](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bbk-q-product-monotonicity/README.md) | ⬜ |
+| **165.** [Erdős–Fowler–Sós–Wilson on finite linear spaces](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-fowler-sos-wilson-lines/README.md) | ✅ | **451.** [Banerjee–Bringmann–Keith’s q-product positivity conjectures](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bbk-q-product-monotonicity/README.md) | ✅ |
 | **166.** [Malen’s five-colour sphere question](results/malen-five-sphere/) | ✅ | **452.** [Banerjee–Bringmann–Keith’s conjecture on nonnegative numerators](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bbk-nonnegative-numerators/README.md) | 🟡 |
 | **167.** [Gyárfás–Sumner for edge-stable graphs and shift subgraphs](results/gyarfas-sumner-set-defined/) | 🟡 | **453.** [Erdős’s reciprocal growth question for consecutive sums](results/erdos-consecutive-reciprocal-growth/) | ✅ |
 | **168.** [Huynh and coauthors on a least graph containing every planar graph](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/least-planar-universal/README.md) | ✅ | **454.** [Erdős–Weiss’s rearranged dot products](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-weiss-dot-product-rearrangements/README.md) | ✅ |
