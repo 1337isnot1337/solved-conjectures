@@ -6421,6 +6421,10 @@ The Lean module [`AckelsbergRichterStability.lean`](../lean/Conjectures/Ackelsbe
 
 The Lean module [`BergeStrongDirectedCographs.lean`](../lean/Conjectures/BergeStrongDirectedCographs.lean) proves the strong path-partition statement for every directed cograph, every parameter and every specified optimal partition. No published theorem is assumed. The conjecture for all digraphs is outside its scope. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/berge-strong-directed-cographs/FORMALIZATION.md).
 
+## Chen’s prescribed-parity exact-one-marker conjecture in Lean
+
+The Lean module [`ChenPrescribedParityMarker.lean`](../lean/Conjectures/ChenPrescribedParityMarker.lean) proves the packing and covering theorem for prescribed parities, its cycle and signed forms, the necessity of congestion two and the lower bound for the cover. No published theorem is assumed. The proof differs from the written one, and the routing lemmas and the annulus script are not covered. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/chen-prescribed-parity-exact-one-marker/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

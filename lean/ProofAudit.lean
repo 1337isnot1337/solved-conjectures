@@ -21924,7 +21924,21 @@ run_cmd do
     `BergeStrongDirectedCographs.lam_disj_le,
     `BergeStrongDirectedCographs.exists_lam_disj,
     `BergeStrongDirectedCographs.OrdJoin.lam_eq,
-    `BergeStrongDirectedCographs.BiJoin.lam_eq]
+    `BergeStrongDirectedCographs.BiJoin.lam_eq,
+    `ChenPrescribedParityMarker.parity_packing_or_cover,
+    `ChenPrescribedParityMarker.marker_packing_or_cover,
+    `ChenPrescribedParityMarker.parity_free_packing_or_cover,
+    `ChenPrescribedParityMarker.signed_packing_or_cover,
+    `ChenPrescribedParityMarker.Mission.parity_packing_or_cover,
+    `ChenPrescribedParityMarker.plain_grid,
+    `ChenPrescribedParityMarker.subdivided_grid,
+    `ChenPrescribedParityMarker.subdivided_grid_no_packing,
+    `ChenPrescribedParityMarker.congestion_one_fails,
+    `ChenPrescribedParityMarker.marker_congestion_one_fails,
+    `ChenPrescribedParityMarker.covers_iff_meets_odd_cycles,
+    `ChenPrescribedParityMarker.packing_bound,
+    `ChenPrescribedParityMarker.cover_lower_bound,
+    `ChenPrescribedParityMarker.bound_lower_bound]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
