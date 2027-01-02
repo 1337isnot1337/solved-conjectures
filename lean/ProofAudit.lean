@@ -22006,7 +22006,23 @@ run_cmd do
     `Erdos813LocalTriangle.Good.edges_among,
     `Erdos813LocalTriangle.Good.improve_TT,
     `Erdos813LocalTriangle.Good.improve_MM,
-    `Erdos813LocalTriangle.Good.scale_edges]
+    `Erdos813LocalTriangle.Good.scale_edges,
+    `AbelianPlanarDifferenceSets.countUpTo_noncyclic_le,
+    `AbelianPlanarDifferenceSets.countUpTo_three_le,
+    `AbelianPlanarDifferenceSets.odd_card_of_not_isCyclic_sylow,
+    `AbelianPlanarDifferenceSets.prime_factor_mod_three,
+    `AbelianPlanarDifferenceSets.order_ne_sq,
+    `AbelianPlanarDifferenceSets.card_multiplierGroup_dvd_of_least,
+    `AbelianPlanarDifferenceSets.cubeGroup_card_le,
+    `AbelianPlanarDifferenceSets.closure_eq_closure_pair,
+    `AbelianPlanarDifferenceSets.exists_subgroup_not_isPrimePow,
+    `AbelianPlanarDifferenceSets.isCyclic_sylow_of_least_counterexample,
+    `AbelianPlanarDifferenceSets.exists_three_axes,
+    `AbelianPlanarDifferenceSets.least_order_axes,
+    `AbelianPlanarDifferenceSets.two_coordinate_identity,
+    `AbelianPlanarDifferenceSets.least_order_axes_geometric,
+    `AbelianPlanarDifferenceSets.mem_ordersNoncyclic_of_universe,
+    `AbelianPlanarDifferenceSets.isCyclic_sylow_of_least_counterexample_universe]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
