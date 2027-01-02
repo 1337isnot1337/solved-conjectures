@@ -690,6 +690,7 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 | Order-three symmetry in quadratic 3-to-1 functions | Complete | [Scope](../results/quadratic-triplicate-functions/FORMALIZATION.md) |
 | Lyons–Peres on the uniqueness threshold and invariant spanning trees | Complete | [Scope](../results/uniqueness-threshold-invariant-spanning-trees/FORMALIZATION.md) |
 | Erdős–Révész on partial coverage and escape in transient dimensions | Complete | [Scope](../results/erdos-revesz-partial-cube-profiles/FORMALIZATION.md) |
+| Erdős–Purdy triangle maxima in even dimensions | Complete | [Scope](../results/erdos-purdy-triangle-shapes/FORMALIZATION.md) |
 
 The full verification receipts are collected in [Lean verification checkpoints, part 1](lean-checkpoints-1.md), [Lean verification checkpoints, part 2](lean-checkpoints-2.md).
 

@@ -13545,6 +13545,45 @@ modules=(
   Conjectures.ErdosPurdySphericalTriangles.Removal
   Conjectures.ErdosPurdySphericalTriangles.ScalarTest
   Conjectures.ErdosPurdySphericalTriangles
+  Conjectures.ErdosPurdyTriangleShapes.Angles
+  Conjectures.ErdosPurdyTriangleShapes.Blocks
+  Conjectures.ErdosPurdyTriangleShapes.Center
+  Conjectures.ErdosPurdyTriangleShapes.Columns
+  Conjectures.ErdosPurdyTriangleShapes.Config
+  Conjectures.ErdosPurdyTriangleShapes.Construct
+  Conjectures.ErdosPurdyTriangleShapes.Count
+  Conjectures.ErdosPurdyTriangleShapes.Defs
+  Conjectures.ErdosPurdyTriangleShapes.EquiEquality
+  Conjectures.ErdosPurdyTriangleShapes.Equilateral
+  Conjectures.ErdosPurdyTriangleShapes.Exception
+  Conjectures.ErdosPurdyTriangleShapes.FiniteSizes
+  Conjectures.ErdosPurdyTriangleShapes.Good
+  Conjectures.ErdosPurdyTriangleShapes.Independence
+  Conjectures.ErdosPurdyTriangleShapes.Inner
+  Conjectures.ErdosPurdyTriangleShapes.Levels
+  Conjectures.ErdosPurdyTriangleShapes.Match
+  Conjectures.ErdosPurdyTriangleShapes.Maxima
+  Conjectures.ErdosPurdyTriangleShapes.Orders
+  Conjectures.ErdosPurdyTriangleShapes.Parts
+  Conjectures.ErdosPurdyTriangleShapes.Planar
+  Conjectures.ErdosPurdyTriangleShapes.Points
+  Conjectures.ErdosPurdyTriangleShapes.Radii
+  Conjectures.ErdosPurdyTriangleShapes.Radii3
+  Conjectures.ErdosPurdyTriangleShapes.Scalene
+  Conjectures.ErdosPurdyTriangleShapes.Shapes
+  Conjectures.ErdosPurdyTriangleShapes.Similar
+  Conjectures.ErdosPurdyTriangleShapes.SixDim
+  Conjectures.ErdosPurdyTriangleShapes.SixSizes
+  Conjectures.ErdosPurdyTriangleShapes.SixTable
+  Conjectures.ErdosPurdyTriangleShapes.Sizes
+  Conjectures.ErdosPurdyTriangleShapes.Squares
+  Conjectures.ErdosPurdyTriangleShapes.Structure
+  Conjectures.ErdosPurdyTriangleShapes.Structure3
+  Conjectures.ErdosPurdyTriangleShapes.UnevenCount
+  Conjectures.ErdosPurdyTriangleShapes.UnevenLevels
+  Conjectures.ErdosPurdyTriangleShapes.Unique
+  Conjectures.ErdosPurdyTriangleShapes.Upper
+  Conjectures.ErdosPurdyTriangleShapes
   Conjectures.GyarfasNearlyBipartite.Balance
   Conjectures.GyarfasNearlyBipartite.Basic
   Conjectures.GyarfasNearlyBipartite.Convention

@@ -1,5 +1,9 @@
 # History
 
+## 1 January 2027 — Lean proof of the Erdős–Purdy triangle maxima in even dimensions
+
+New Lean modules prove [the largest numbers of congruent and similar triangles in even dimensions at least six](results/erdos-purdy-triangle-shapes/FORMALIZATION.md) for all sufficiently large point sets, with the optimal shapes and point sets.
+
 ## 1 January 2027 — Partial Lean proof on similar triangles on a sphere
 
 New Lean modules prove [a quadratic upper bound and the lower bound for similar triangles on a sphere](results/erdos-purdy-spherical-triangles/FORMALIZATION.md). The stronger upper bound of the written proof is derived from six explicit hypotheses and is not fully proved in Lean.
