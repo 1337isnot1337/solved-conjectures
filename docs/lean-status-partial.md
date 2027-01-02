@@ -245,4 +245,5 @@ These results have a Lean proof of part of the stated claim, or a proof that ass
 | Gilbreath’s conjecture: interior prime windows | Partial | [Scope](../results/gilbreath-prime-window-sieve/FORMALIZATION.md) |
 | Finite and countable edge colors in Erdős 596 | Partial | [Scope](../results/erdos-596-edge-ramsey/FORMALIZATION.md) |
 | Erdős–Ruzsa prime covers and sparse Jacobsthal gaps | Partial | [Scope](../results/erdos-ruzsa-prime-covers/FORMALIZATION.md) |
+| Zhu–Lin’s spectral Turán problem with two extra colors | Partial | [Scope](../results/chromatic-turan-second-layer/FORMALIZATION.md) |
 | Dukes’s step-two inversion conjecture | Partial | [Scope](../results/dukes-involution-inversions/FORMALIZATION.md) |

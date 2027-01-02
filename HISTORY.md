@@ -1,6 +1,10 @@
 # History
 
 
+## 2 January 2027 — Partial Lean proof of the chromatic Turán theorems
+
+New Lean modules prove [the unique spectral maximizer and the exact edge maximum](results/chromatic-turan-second-layer/FORMALIZATION.md) for graphs with bounded clique number and a prescribed number of extra colors, the sharp leading costs and the structure theorem. The lists of spectral maximizers exist in Lean; the algorithm that computes them is not formalized.
+
 ## 2 January 2027 — Partial Lean proof for Dukes’s step-two inversion conjecture
 
 New Lean modules prove [Dukes’s step-two inequalities](results/dukes-involution-inversions/FORMALIZATION.md) with their equality cases for sizes 4 to 131 and the two end ranges at larger sizes. The rest of the range uses two claims of the note as explicit hypotheses.
