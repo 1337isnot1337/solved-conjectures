@@ -875,7 +875,7 @@ The [graph proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/
 
 For the [eight-cycles in generalized quadrangle lifts](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/quadrangle-lift-eight-cycles/README.md) run `python3 results/quadrangle-lift-eight-cycles/parameters_check.py`. It repeats the only computer calculation the written proof relies on. The landing page lists five further scripts that test intermediate statements. The [review page](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/quadrangle-lift-eight-cycles/REVIEW.md) records who read which part. There is no Lean verification.
 
-The [Erdős 596 review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-596-edge-ramsey/ramsey-review.md) records independent checks of the last-edge transfer, free-group labels, star reduction and their scope. The [finite and countable edge-coloring results](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-596-edge-ramsey/README.md) are written partial results without Lean verification.
+The [Erdős 596 review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-596-edge-ramsey/ramsey-review.md) records independent checks of the last-edge transfer, free-group labels, star reduction and their scope. The [finite and countable edge-coloring results](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-596-edge-ramsey/README.md) are written partial results. A [Lean formalization](../results/erdos-596-edge-ramsey/FORMALIZATION.md) covers them, with one published theorem as a hypothesis in one direction of the triangle classification.
 
 The [composant proofs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/plane-fixed-point/checks.md) have independent internal mathematical reviews covering the winding argument, returns in finite trees, uniform growth and the order of an orbit. These are written proofs without Lean verification.
 
@@ -1141,7 +1141,7 @@ The first checks four determinants, six integrations and 256 ordered samples inc
 
 ## Cycle sets of graphs
 
-The [stronger upper bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-84-cycle-sets/POWER.md) uses [a count of vertices incident with extra edges](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-84-cycle-sets/ENDPOINTS.md), [edge deletion preserving certain isolated lengths](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-84-cycle-sets/THINNING.md) and the Katz–Tao projection theorem. Two independent project sessions reviewed each part. See the [source comparison and review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-84-cycle-sets/POWER-REVIEW.md) for proof versions and checks.
+The [stronger upper bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-84-cycle-sets/POWER.md) uses [a count of vertices incident with extra edges](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-84-cycle-sets/ENDPOINTS.md), [edge deletion preserving certain isolated lengths](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-84-cycle-sets/THINNING.md) and the Katz–Tao projection theorem. Two independent project sessions reviewed each part. See the [source comparison and review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-84-cycle-sets/POWER-REVIEW.md) for proof versions and checks. The [Lean formalization](../results/erdos-84-cycle-sets/FORMALIZATION.md) covers all of these theorems.
 
 Two other project sessions checked the [count for arbitrary graphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-84-cycle-sets/SQUARE-ROOT.md), the [cut lemma](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-84-cycle-sets/CUT.md) and the [sharp covering estimate](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-84-cycle-sets/WEIGHT.md). Two more checked the cut lemma. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-84-cycle-sets/SQUARE-ROOT-REVIEW.md) records the scope, source comparison and proof versions. The argument is entirely combinatorial.
 
@@ -1195,7 +1195,7 @@ Run `python3 -I -B results/koiran-real-tau/check.py` with Python 3.12. It uses o
 
 ## Gilbreath’s conjecture: sieve bounds and lacunary prime windows
 
-[Proof and audit](../results/gilbreath-prime-window-sieve/PROOF.md). A prime-tuple sieve bounds rare fixed-depth blocks at distinct endpoints; lacunary prime tuples give arbitrarily high local windows despite fixed modular constraints. The left-diagonal conjecture remains open. Direct written audit only; no independent review or formal verification.
+[Proof and audit](../results/gilbreath-prime-window-sieve/PROOF.md). A prime-tuple sieve bounds rare fixed-depth blocks at distinct endpoints; lacunary prime tuples give arbitrarily high local windows despite fixed modular constraints. The left-diagonal conjecture remains open. Direct written audit only, with no independent review. A partial [Lean proof](../results/gilbreath-prime-window-sieve/FORMALIZATION.md) assumes two published theorems.
 
 ## Conforti–Cornuéjols replication in rank three
 
@@ -1213,7 +1213,7 @@ The [radial comparison](../results/transitive-expander-cutoff/radial-profiles.md
 
 ## Ramsey growth, balanced colourings and stability
 
-Run `python3 -I -B results/erdos-77-ramsey-limit/check.py`. The [checker](../results/erdos-77-ramsey-limit/check.py) enumerates 1,099 labelled graphs through order five and tests the finite covering bounds, telescoping identity and both inverse sums with exact arithmetic. The [area estimate](../results/erdos-77-ramsey-limit/proof.md) and [stability argument](../results/erdos-77-ramsey-limit/stability.md) are analytic. The [audit](../results/erdos-77-ramsey-limit/audit.md) credits Henriksson’s product endpoint formulas and records the scope of the second reading.
+Run `python3 -I -B results/erdos-77-ramsey-limit/check.py`. The [checker](../results/erdos-77-ramsey-limit/check.py) enumerates 1,099 labelled graphs through order five and tests the finite covering bounds, telescoping identity and both inverse sums with exact arithmetic. The [area estimate](../results/erdos-77-ramsey-limit/proof.md) and [stability argument](../results/erdos-77-ramsey-limit/stability.md) are analytic, and both are [proved in Lean](../results/erdos-77-ramsey-limit/FORMALIZATION.md). The [audit](../results/erdos-77-ramsey-limit/audit.md) credits Henriksson’s product endpoint formulas and records the scope of the second reading.
 
 ## Shannon capacity and the limits of finite product tests
 
@@ -1627,7 +1627,7 @@ The [written argument](../results/erdos-ruzsa-prime-covers/missing-primes.md) gi
 python3 results/erdos-ruzsa-prime-covers/check_missing.py
 ```
 
-The [audit](../results/erdos-ruzsa-prime-covers/missing-primes-audit.md) separates the analytic argument from the finite examples.
+The [audit](../results/erdos-ruzsa-prime-covers/missing-primes-audit.md) separates the analytic argument from the finite examples. A partial [Lean proof](../results/erdos-ruzsa-prime-covers/FORMALIZATION.md) covers the main estimate and the bounded-cost theorem.
 
 ## Holroyd–Talbot and unanchored double partitions
 
@@ -1908,7 +1908,7 @@ Run `python3 -I -B results/triangle-free-independence-ratio/check.py` from the r
 
 ## Strong colorability at fixed partition width
 
-Run `python3 -I -B results/strong-colorability/check.py` for the simultaneous search and leaf incidence checks on three pairs. The [sampling](../results/strong-colorability/LOCAL.md), [batch argument](../results/strong-colorability/PACKING.md) and [palette estimate](../results/strong-colorability/AUDIT.md) are written proofs. The exact conjecture remains open.
+Run `python3 -I -B results/strong-colorability/check.py` for the simultaneous search and leaf incidence checks on three pairs. The [sampling](../results/strong-colorability/LOCAL.md), [batch argument](../results/strong-colorability/PACKING.md) and [palette estimate](../results/strong-colorability/AUDIT.md) are written proofs, and all three are [proved in Lean](../results/strong-colorability/FORMALIZATION.md). The exact conjecture remains open.
 
 ## Essential subsets in integer bases
 
@@ -2024,7 +2024,7 @@ The Lean module [`ChaeLeeThreefoldSumsets.lean`](../lean/Conjectures/ChaeLeeThre
 
 ## Zhu–Lin’s spectral Turán problem with two extra colors
 
-Run `python3 -I -B results/chromatic-turan-second-layer/verify.py` to check the eight exact polynomial comparisons, the three nonsingleton blocks and 1,479 sample joins. The [review](../results/chromatic-turan-second-layer/REVIEW.md) describes a second calculation by determinants. The [structure theorem](../results/chromatic-turan-second-layer/STRUCTURE.md) and the [optimization proofs](../results/chromatic-turan-second-layer/) apply above a parameter-dependent threshold. The [forest argument](../results/chromatic-turan-second-layer/PATHS.md) gives the equality range for the leading cost.
+Run `python3 -I -B results/chromatic-turan-second-layer/verify.py` to check the eight exact polynomial comparisons, the three nonsingleton blocks and 1,479 sample joins. The [review](../results/chromatic-turan-second-layer/REVIEW.md) describes a second calculation by determinants. The [structure theorem](../results/chromatic-turan-second-layer/STRUCTURE.md) and the [optimization proofs](../results/chromatic-turan-second-layer/) apply above a parameter-dependent threshold. The [forest argument](../results/chromatic-turan-second-layer/PATHS.md) gives the equality range for the leading cost. A partial [Lean proof](../results/chromatic-turan-second-layer/FORMALIZATION.md) covers these theorems but not the algorithm.
 
 ## Weetman’s finiteness conjecture
 
@@ -2106,7 +2106,7 @@ Run `python3 results/parashar-gln-regular-principal-series/verify.py` from the r
 
 ## Erdős’s barrier heights for prime factors and divisors
 
-Run `python3 -I -B results/erdos-barrier-heights/check.py` from the repository root with assertions enabled; the script refuses to run under `-O`. It uses only the standard library. It checks all 16 shared-prime residue patterns modulo 5005, six tests of the averaged product, 1,000 Bonferroni product cases and 2,401 weighted moving-threshold vectors, then prints the divisor exponents. These are finite identities and bounds, and neither proof depends on them. [Results](../results/erdos-barrier-heights/) · [Review](../results/erdos-barrier-heights/REVIEW.md)
+Run `python3 -I -B results/erdos-barrier-heights/check.py` from the repository root with assertions enabled; the script refuses to run under `-O`. It uses only the standard library. It checks all 16 shared-prime residue patterns modulo 5005, six tests of the averaged product, 1,000 Bonferroni product cases and 2,401 weighted moving-threshold vectors, then prints the divisor exponents. These are finite identities and bounds, and neither proof depends on them. [Results](../results/erdos-barrier-heights/) · [Review](../results/erdos-barrier-heights/REVIEW.md) · [Lean scope](../results/erdos-barrier-heights/FORMALIZATION.md)
 
 ## Friman–Nivasch’s Grundy-value-three gap question for i-Mark
 
@@ -2919,7 +2919,7 @@ The first script is needed for the [Gaussian product bound](../results/real-van-
 
 ## Sudakov’s conjecture on degenerate Ramsey numbers
 
-Run `python3 -I -B results/sudakov-degenerate-ramsey/verify.py` to check closure orders on small graphs, probabilities in an example with neutralized vertices, two computations of the [layer indices](../results/sudakov-degenerate-ramsey/LAYERS.md) and selected parameter inequalities. The [author audit](../results/sudakov-degenerate-ramsey/REVIEW.md) explains the tests. The [proof](../results/sudakov-degenerate-ramsey/) gives a subquadratic exponent. The conjecture remains open.
+Run `python3 -I -B results/sudakov-degenerate-ramsey/verify.py` to check closure orders on small graphs, probabilities in an example with neutralized vertices, two computations of the [layer indices](../results/sudakov-degenerate-ramsey/LAYERS.md) and selected parameter inequalities. The [author audit](../results/sudakov-degenerate-ramsey/REVIEW.md) explains the tests. The [proof](../results/sudakov-degenerate-ramsey/) gives a subquadratic exponent, which is also [proved in Lean](../results/sudakov-degenerate-ramsey/FORMALIZATION.md). The conjecture remains open.
 
 ## Orientations of high-chromatic graphs
 
@@ -3319,7 +3319,7 @@ Run `python3 -I -B results/modular-linear-hashing/check.py` and `python3 -I -B r
 
 ## Shapiro’s separated generators
 
-Read the [uniform theorem](../results/erdos-951-shapiro/UNIFORM.md) and [signed construction](../results/erdos-951-shapiro/SIGNED.md). Run `python3 results/erdos-951-shapiro/check_uniform.py` for the constant enclosures, finite sieve identities and exact golden-ratio arithmetic. The [audit](../results/erdos-951-shapiro/UNIFORM-AUDIT.md) separates these tests from the infinite arguments.
+Read the [uniform theorem](../results/erdos-951-shapiro/UNIFORM.md) and [signed construction](../results/erdos-951-shapiro/SIGNED.md). Run `python3 results/erdos-951-shapiro/check_uniform.py` for the constant enclosures, finite sieve identities and exact golden-ratio arithmetic. The [audit](../results/erdos-951-shapiro/UNIFORM-AUDIT.md) separates these tests from the infinite arguments. A partial [Lean formalization](../results/erdos-951-shapiro/FORMALIZATION.md) proves several steps and states which parts of the uniform theorem are hypotheses.
 
 ## Unit-distance colourings in three and four dimensions
 
@@ -6440,6 +6440,50 @@ The Lean module [`MubayiInitialInterval.lean`](../lean/Conjectures/MubayiInitial
 ## Erdős–Hajnal local triangles and global cliques in Lean
 
 The Lean module [`Erdos813LocalTriangle.lean`](../lean/Conjectures/Erdos813LocalTriangle.lean) proves that a graph with independence number A and neither a four-clique nor a Moser spindle has average degree at most a constant times A^(11/8), and the clique bound with exponent 8/19 that follows. No published theorem is assumed. The upper bounds of other authors are outside its scope. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-813-local-triangle/FORMALIZATION.md).
+
+## Ramsey growth, balanced colourings and stability in Lean
+
+The Lean module [`Erdos77RamseyLimit.lean`](../lean/Conjectures/Erdos77RamseyLimit.lean) proves the area identity, the three equivalent conditions for a subexponential gap, the weighted statistics, the deletion stability theorem and the characterization at the upper diagonal exponent. No published theorem is assumed. The existence of the limit in Erdős 77 is neither proved nor assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-77-ramsey-limit/FORMALIZATION.md).
+
+## Banerjee–Bringmann–Keith’s q-product positivity conjectures in Lean
+
+The Lean module [`BBKQProductMonotonicity.lean`](../lean/Conjectures/BBKQProductMonotonicity.lean) proves Conjectures 5.1 and 5.2 and the positivity theorem behind them. The coefficient computations run in the Lean kernel, and the saddle point estimate is proved with explicit constants. No published theorem is assumed. Some intermediate estimates differ from the written ones, and the five programs are not formalized as programs. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/bbk-q-product-monotonicity/FORMALIZATION.md).
+
+## Strong colorability at fixed partition width in Lean
+
+The Lean module [`StrongColorability.lean`](../lean/Conjectures/StrongColorability.lean) proves that the worst-case number of colors for maximum degree d and parts of at most k vertices is (1+o(1)) max(k, 2d), uniformly for k ≥ d ≥ 1, with the local sampling, packing and palette theorems. No published theorem is assumed. The exact conjecture with 2d colors is outside its scope. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/strong-colorability/FORMALIZATION.md).
+
+## Sudakov’s conjecture on degenerate Ramsey numbers in Lean
+
+The Lean module [`SudakovDegenerateRamsey.lean`](../lean/Conjectures/SudakovDegenerateRamsey.lean) proves the subquadratic exponent for all degeneracies with an explicit constant, the two bounds that use the order or the maximum degree, their consequences and the core lemma. No published theorem is assumed. Sudakov’s conjecture with a linear exponent is outside its scope. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/sudakov-degenerate-ramsey/FORMALIZATION.md).
+
+## Gilbreath’s conjecture: interior prime windows in Lean
+
+The Lean module [`GilbreathPrimeWindowSieve.lean`](../lean/Conjectures/GilbreathPrimeWindowSieve.lean) derives the sieve bound for fixed-depth blocks from the Selberg upper bound for prime tuples, and the lacunary windows from the theorem of Banks, Freiberg and Turnage-Butterbaugh. Both published theorems are explicit hypotheses. The singular-series estimate, the template count and the witness of 969 consecutive primes are proved without hypotheses. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/gilbreath-prime-window-sieve/FORMALIZATION.md).
+
+## Erdős–Faudree on the number of cycle sets (Erdős 84) in Lean
+
+The Lean module [`Erdos84CycleSets.lean`](../lean/Conjectures/Erdos84CycleSets.lean) proves the power bound for the number of cycle sets, the lower bound, the named lemmas and the sharp covering estimate for Hamiltonian graphs. The projection theorem of Katz and Tao is proved for rational slopes, so no published theorem is assumed. The question about the lower limit is outside its scope. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-84-cycle-sets/FORMALIZATION.md).
+
+## Finite and countable edge colors in Erdős 596 in Lean
+
+The Lean module [`Erdos596EdgeRamsey.lean`](../lean/Conjectures/Erdos596EdgeRamsey.lean) proves the last-edge theorem with its clique, cone and shift targets, the triangle hosts whose small subgraphs have three-colorable split graphs, and the star reduction. These results have no unproved hypothesis. One direction of the classification for triangle targets has the girth Ramsey theorem of Reiher and Rödl as an explicit hypothesis. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-596-edge-ramsey/FORMALIZATION.md).
+
+## Erdős–Ruzsa prime covers and sparse Jacobsthal gaps in Lean
+
+The Lean module [`ErdosRuzsaPrimeCovers.lean`](../lean/Conjectures/ErdosRuzsaPrimeCovers.lean) proves the lower sieve for arbitrary residue classes of primes and the positive proportion left uncovered at bounded reciprocal cost. Mertens’ product theorem and Iwaniec’s linear sieve at the cube root are explicit hypotheses. The bounds for Jacobsthal’s function are not formalized. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-ruzsa-prime-covers/FORMALIZATION.md).
+
+## Zhu–Lin’s spectral Turán problem with two extra colors in Lean
+
+The Lean module [`ChromaticTuranSecondLayer.lean`](../lean/Conjectures/ChromaticTuranSecondLayer.lean) proves the unique spectral maximizer and the exact edge maximum when 3r ≥ 4k, the equality range for the leading costs, and the structure theorem with finite lists of spectral maximizers for every fixed pair of parameters. No published theorem is assumed. The algorithm that computes the threshold and the lists is not formalized. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/chromatic-turan-second-layer/FORMALIZATION.md).
+
+## Erdős’s barrier heights in Lean
+
+The Lean module [`ErdosBarrierHeights.lean`](../lean/Conjectures/ErdosBarrierHeights.lean) and its second root [`PrimeFactors.lean`](../lean/Conjectures/ErdosBarrierHeights/PrimeFactors.lean) prove the joint limit law of the two prime-factor heights, their locations and the crossing count, the normalization in natural density, and the order in probability of the height for the divisor function and similar multiplicative functions. No published theorem is assumed. The questions listed as open on the result page are outside its scope. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-barrier-heights/FORMALIZATION.md).
+
+## Shapiro’s separated generators in Lean
+
+The Lean module [`Erdos951Shapiro.lean`](../lean/Conjectures/Erdos951Shapiro.lean) proves the separation of products in the signed construction, Schinzel’s inequality for units, the quadratic regulator bound, the algebra of the Selberg sieve and the numerical constants. The uniform theorem is not proved. It is derived from three claims of the written proof, which are explicit hypotheses and rest on prime number theorems for number fields. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-951-shapiro/FORMALIZATION.md).
 
 ## Erdős–Pach on rare distances in Lean
 

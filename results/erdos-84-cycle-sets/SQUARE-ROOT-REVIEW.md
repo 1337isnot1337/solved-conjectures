@@ -22,7 +22,7 @@ We searched by the paper, author, arXiv and DOI identifiers, logarithmic and squ
 
 ## Review
 
-OpenAI Codex developed the arguments for Cinna Davis's project. Two separate Codex sessions reviewed all three mathematical drafts. They checked the incidence exceptions, chord tours, greedy arrays, separation and list counts, disjoint interval replacements, median recursion, description costs, matching argument, choice of constants and the changed exponents for the weighted bound. Two further sessions checked the cut lemma in full. They reported no mathematical defect. This was independent written review within the project. There is no claim of formal verification or external refereeing.
+OpenAI Codex developed the arguments for Cinna Davis's project. Two separate Codex sessions reviewed all three mathematical drafts. They checked the incidence exceptions, chord tours, greedy arrays, separation and list counts, disjoint interval replacements, median recursion, description costs, matching argument, choice of constants and the changed exponents for the weighted bound. Two further sessions checked the cut lemma in full. They reported no mathematical defect. This was independent written review within the project. There is no claim of external refereeing. The theorems were later [proved in Lean](FORMALIZATION.md).
 
 The SHA-256 digests below identify the drafts those sessions read. Subsequent editing clarified why reflection is valid for paths of length two, excluded the closing rim edge explicitly in the definition of a chord, and limited the sharpness example to feasible edge counts. These changes leave the mathematical argument intact.
 

@@ -25,4 +25,4 @@ I searched by Shapiro, Erdős 951, multiplicative semigroups, spaced products, B
 
 Run `python3 results/erdos-951-shapiro/check_uniform.py` with assertions enabled. The [standard-library checker](check_uniform.py) encloses the constants by rational bounds and tests 30 finite instances of the Selberg square, including repeated norms and ideal powers. In the golden-ratio ring it uses exact signs of quadratic integers. At cutoff 3,000 it finds 317 strip primes and 24 dangerous differences. With a finite sample of omitted prime ideals it retains 175 generators, then checks all 4,845 products of length at most four on the first 16, including the empty product.
 
-These tests cover arithmetic steps and examples only. The written arguments are author-checked. They have no independent review, external refereeing or Lean verification.
+These tests cover arithmetic steps and examples only. The written arguments are author-checked. They have no independent review or external refereeing. A partial [Lean formalization](FORMALIZATION.md) covers several steps, but not the uniform theorem.
