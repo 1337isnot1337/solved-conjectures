@@ -1,5 +1,9 @@
 # History
 
+## 2 January 2027 — Lean proof of the Ramsey growth comparison and stability theorems
+
+New Lean modules prove [the comparison of diagonal Ramsey growth with balanced colourings and the deletion stability theorem](results/erdos-77-ramsey-limit/FORMALIZATION.md). The existence questions of Erdős 77 and 627 remain open.
+
 ## 2 January 2027 — Partial Lean proof for Erdős’s problem on Sidon subsets of cubes
 
 A new Lean module proves [the deterministic and algebraic steps](results/erdos-1206-sidon-cubes/FORMALIZATION.md) of the infinite construction for Erdős 1206 and derives the density bound from the note's Section 4 realization, taken as an explicit hypothesis.

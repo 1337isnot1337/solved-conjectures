@@ -20020,7 +20020,7 @@ run_cmd do
 
 open Lean Elab Command in
 run_cmd do
-  let required : Array Name := #[
+  let batch : Array Name := #[
     `PathwidthFourBlowups.exists_blowup,
     `PathwidthFourBlowups.lemma_one,
     `PathwidthFourBlowups.lemma_two,
@@ -22007,6 +22007,45 @@ run_cmd do
     `Erdos813LocalTriangle.Good.improve_TT,
     `Erdos813LocalTriangle.Good.improve_MM,
     `Erdos813LocalTriangle.Good.scale_edges,
+    `Erdos77RamseyLimit.common_estimate,
+    `Erdos77RamseyLimit.tail_estimate,
+    `Erdos77RamseyLimit.average_bound,
+    `Erdos77RamseyLimit.cochromatic_endpoints,
+    `Erdos77RamseyLimit.product_endpoints,
+    `Erdos77RamseyLimit.area_identity,
+    `Erdos77RamseyLimit.series_test,
+    `Erdos77RamseyLimit.comparison_tfae,
+    `Erdos77RamseyLimit.interval_obstruction,
+    `Erdos77RamseyLimit.existence_equivalence,
+    `Erdos77RamseyLimit.Mp_zero,
+    `Erdos77RamseyLimit.Mp_even,
+    `Erdos77RamseyLimit.log_Mp_convex,
+    `Erdos77RamseyLimit.growth_bound]
+  for name in batch do
+    let _ ← getConstInfo name
+
+open Lean Elab Command in
+run_cmd do
+  let required : Array Name := #[
+    `Erdos77RamseyLimit.logM_isGreatest,
+    `Erdos77RamseyLimit.limitSet_closed,
+    `Erdos77RamseyLimit.corner,
+    `Erdos77RamseyLimit.right_slope_ge,
+    `Erdos77RamseyLimit.not_differentiable,
+    `Erdos77RamseyLimit.limit_of_flat,
+    `Erdos77RamseyLimit.extraction,
+    `Erdos77RamseyLimit.extraction_log,
+    `Erdos77RamseyLimit.deletion_stability,
+    `Erdos77RamseyLimit.opposite_choices,
+    `Erdos77RamseyLimit.diagonal_tfae,
+    `Erdos77RamseyLimit.exists_extremal,
+    `Erdos77RamseyLimit.simultaneous,
+    `Erdos77RamseyLimit.imbalance_liminf,
+    `Erdos77RamseyLimit.exponents_agree_iff,
+    `Erdos77RamseyLimit.deletion_needed,
+    `Erdos77RamseyLimit.r_eq,
+    `Erdos77RamseyLimit.q_eq,
+    `Erdos77RamseyLimit.R_three_three,
     `Erdos1206SidonCubes.main_of_phaseThinningOutcome,
     `Erdos1206SidonCubes.provisional_collision_close,
     `Erdos1206SidonCubes.three_fractions,
