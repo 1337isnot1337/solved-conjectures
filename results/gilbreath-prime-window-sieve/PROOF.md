@@ -1,6 +1,6 @@
 # Gilbreath’s conjecture: sieve bounds and lacunary windows in the actual prime array
 
-**Status:** Partial results about the actual consecutive-prime array, not a resolution of the left-diagonal conjecture. Direct written audit only; no independent mathematical review, formal verification, or priority claim.
+**Status:** Partial results about the actual consecutive-prime array, not a resolution of the left-diagonal conjecture. Direct written audit only; no independent mathematical review or priority claim. A partial [Lean formalization](FORMALIZATION.md) assumes two published theorems.
 
 Let p_i be the i-th prime and use i≥2 throughout. Set a_i=(p_(i+1)−p_i)/2−1 and define a_i^(r) by r rounds of taking absolute differences. This is the normalized odd-prime-gap array. Gilbreath’s conjecture concerns a leading entry as the depth grows with the row number, not a moving start i at fixed depth. The two results below quantify different aspects of the latter.
 

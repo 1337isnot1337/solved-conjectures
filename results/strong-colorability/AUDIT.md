@@ -123,5 +123,5 @@ than $`\rho b/3`$ vertices.
 
 [Research proof of the local rule](https://github.com/1337isnot1337/solved-conjectures/commit/220460c3386a7d7877d9abd638b990983a753779)
 and [batch argument](https://github.com/1337isnot1337/solved-conjectures/commit/20e09e5e43be1ed5c4d295d33c038720e367e5e6).
-Written author audit only. No independent mathematical review or Lean
-verification.
+Written author audit only. No independent mathematical review. The theorems
+were later [proved in Lean](FORMALIZATION.md).

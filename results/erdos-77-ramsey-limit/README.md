@@ -4,6 +4,8 @@
 
 **Lean status:** full for the comparison and stability theorems below. The [Lean formalization](FORMALIZATION.md) assumes no published theorem, and the existence of the Ramsey limit stays open. Written arguments with an [internal review by a second Codex worker](https://github.com/1337isnot1337/solved-conjectures/issues/2460#issuecomment-7724171322) and [small finite checks](check.py). No external refereeing.
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed this Lean formalization with Claude Opus 5.6 in [#4040](https://github.com/1337isnot1337/solved-conjectures/pull/4040).
+
 **Partial result.** Erdős asks in [equation (4), printed p. 10](https://users.renyi.hu/~p_erdos/1981-32.pdf#page=2) whether $`R(k,k)^{1/k}`$ converges. This is the existence part of [Erdős 77](https://www.erdosproblems.com/77). The value is a separate question. Both this convergence and the chromatic limit in Erdős 627 remain open.
 
 Our [comparison theorem](proof.md) characterizes when allowing an unbalanced pair of clique and independence bounds buys at most a subexponential factor in graph order. It does so by the shape of nearly optimal colourings. The [stability theorem](stability.md) shows what remains after a small deletion from graphs attaining the upper exponent.
