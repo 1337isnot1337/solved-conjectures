@@ -6421,6 +6421,10 @@ The Lean module [`AckelsbergRichterStability.lean`](../lean/Conjectures/Ackelsbe
 
 The Lean module [`BergeStrongDirectedCographs.lean`](../lean/Conjectures/BergeStrongDirectedCographs.lean) proves the strong path-partition statement for every directed cograph, every parameter and every specified optimal partition. No published theorem is assumed. The conjecture for all digraphs is outside its scope. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/berge-strong-directed-cographs/FORMALIZATION.md).
 
+## Banerjee–Bringmann–Keith’s q-product positivity conjectures in Lean
+
+The Lean module [`BBKQProductMonotonicity.lean`](../lean/Conjectures/BBKQProductMonotonicity.lean) proves Conjectures 5.1 and 5.2 and the positivity theorem behind them. The coefficient computations run in the Lean kernel, and the saddle point estimate is proved with explicit constants. No published theorem is assumed. Some intermediate estimates differ from the written ones, and the five programs are not formalized as programs. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/bbk-q-product-monotonicity/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

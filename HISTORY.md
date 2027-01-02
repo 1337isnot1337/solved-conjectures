@@ -1,5 +1,9 @@
 # History
 
+## 2 January 2027 — Lean proof of two q-product positivity conjectures
+
+New Lean modules prove [Conjectures 5.1 and 5.2 of Banerjee, Bringmann and Keith](results/bbk-q-product-monotonicity/FORMALIZATION.md), with the finite computations and the saddle point estimate checked by the kernel.
+
 ## 2 January 2027 — Lean proof of Berge’s strong path-partition statement for directed cographs
 
 New Lean modules prove [the strong path-partition statement for all directed cographs](results/berge-strong-directed-cographs/FORMALIZATION.md) at every parameter. The conjecture for all digraphs remains open.

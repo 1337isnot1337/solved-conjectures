@@ -13744,6 +13744,48 @@ modules=(
   Conjectures.BergeStrongDirectedCographs.Nested
   Conjectures.BergeStrongDirectedCographs.Strong
   Conjectures.BergeStrongDirectedCographs
+  Conjectures.BBKQProductMonotonicity.Center
+  Conjectures.BBKQProductMonotonicity.Contour
+  Conjectures.BBKQProductMonotonicity.Damping
+  Conjectures.BBKQProductMonotonicity.Diagonal
+  Conjectures.BBKQProductMonotonicity.FactorSums
+  Conjectures.BBKQProductMonotonicity.Fourier
+  Conjectures.BBKQProductMonotonicity.Gauss
+  Conjectures.BBKQProductMonotonicity.Hyperbolic
+  Conjectures.BBKQProductMonotonicity.LocalDamping
+  Conjectures.BBKQProductMonotonicity.LogCoth
+  Conjectures.BBKQProductMonotonicity.LowDegree
+  Conjectures.BBKQProductMonotonicity.LowPrograms
+  Conjectures.BBKQProductMonotonicity.LowerHalf
+  Conjectures.BBKQProductMonotonicity.MainArc
+  Conjectures.BBKQProductMonotonicity.MainArcLarge
+  Conjectures.BBKQProductMonotonicity.OuterArc
+  Conjectures.BBKQProductMonotonicity.OuterCell
+  Conjectures.BBKQProductMonotonicity.OuterCombine
+  Conjectures.BBKQProductMonotonicity.OuterGrid
+  Conjectures.BBKQProductMonotonicity.OuterLeft
+  Conjectures.BBKQProductMonotonicity.OuterRight
+  Conjectures.BBKQProductMonotonicity.OuterSmall
+  Conjectures.BBKQProductMonotonicity.PackedSeries
+  Conjectures.BBKQProductMonotonicity.Periodic
+  Conjectures.BBKQProductMonotonicity.Phase
+  Conjectures.BBKQProductMonotonicity.PhaseSeries
+  Conjectures.BBKQProductMonotonicity.PhiBound
+  Conjectures.BBKQProductMonotonicity.PhiLarge1
+  Conjectures.BBKQProductMonotonicity.PhiLarge2
+  Conjectures.BBKQProductMonotonicity.PhiLarge3
+  Conjectures.BBKQProductMonotonicity.Programs
+  Conjectures.BBKQProductMonotonicity.Ranges
+  Conjectures.BBKQProductMonotonicity.Reduction
+  Conjectures.BBKQProductMonotonicity.ResidueBound
+  Conjectures.BBKQProductMonotonicity.RestIntegral
+  Conjectures.BBKQProductMonotonicity.Saddle
+  Conjectures.BBKQProductMonotonicity.SaddleBound
+  Conjectures.BBKQProductMonotonicity.SaddleLemmas
+  Conjectures.BBKQProductMonotonicity.Segment
+  Conjectures.BBKQProductMonotonicity.SineProduct
+  Conjectures.BBKQProductMonotonicity.SineSums
+  Conjectures.BBKQProductMonotonicity
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
