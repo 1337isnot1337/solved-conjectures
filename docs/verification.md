@@ -6473,6 +6473,10 @@ The Lean module [`Erdos596EdgeRamsey.lean`](../lean/Conjectures/Erdos596EdgeRams
 
 The Lean module [`ErdosRuzsaPrimeCovers.lean`](../lean/Conjectures/ErdosRuzsaPrimeCovers.lean) proves the lower sieve for arbitrary residue classes of primes and the positive proportion left uncovered at bounded reciprocal cost. Mertens’ product theorem and Iwaniec’s linear sieve at the cube root are explicit hypotheses. The bounds for Jacobsthal’s function are not formalized. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-ruzsa-prime-covers/FORMALIZATION.md).
 
+## Square-lattice connective constant (partial) in Lean
+
+The Lean module [`SquareLatticeSaw.lean`](../lean/Conjectures/SquareLatticeSaw.lean) proves the explicit bracket $`b_w\le\mu_{\mathrm{tube}}\le\mu\le b_w\,(4d^2w^{2d})^{1/w}`$ of Sections 1–3 in every dimension $`d\ge1`$ and width $`w\ge1`$, and the convergence $`b_w\to\mu`$. The entropy endpoint $`U_w`$ of Section 4, the rate of Section 5 and the locality theorem are not formalized. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/square-lattice-saw/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

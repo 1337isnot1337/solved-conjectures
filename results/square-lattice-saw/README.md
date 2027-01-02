@@ -8,7 +8,9 @@ Let $c_n$ count nearest-neighbor self-avoiding walks of length $n$ from zero in 
 
 The [locality theorem](LOCALITY.md) compares these rates with two further models. One allows a return when the intervening walk cannot fit in any translate of the test box. The other only requires that every large neighborhood of an infinite graph agree with the lattice. The same bounds work uniformly over all starting vertices.
 
-This is a written proof with small exact checks. No Lean formalization or external review.
+This is a written proof with small exact checks. No external review.
+
+**Lean status:** partial. The [Lean formalization](FORMALIZATION.md) proves the simpler explicit bracket of Sections 1–3 in every dimension and the convergence $`b_w\to\mu`$. The entropy endpoint of Section 4, the rate of Section 5 and the locality theorem are not formalized.
 
 ## Theorem
 
