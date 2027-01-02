@@ -1251,7 +1251,7 @@ The [series-length checks](https://github.com/1337isnot1337/solved-conjectures/b
 
 ## Rota’s basis conjecture: common-reference exchange distance
 
-[Proof and audit](../results/rota-basis-common-reference-distance/PROOF.md). Latin completion and a rank-two repair handle total exchange distance at most n; the local lemma extends to superlinear defects and gives universal last rows under explicit sparsity hypotheses. Direct written audit only; no independent review or formal verification.
+[Proof and audit](../results/rota-basis-common-reference-distance/PROOF.md). Latin completion and a rank-two repair handle total exchange distance at most n; the local lemma extends to superlinear defects and gives universal last rows under explicit sparsity hypotheses. The [Lean formalization](../results/rota-basis-common-reference-distance/FORMALIZATION.md) covers these theorems. The written proofs have no independent review.
 
 ## Erdős–Nešetřil conjecture
 
@@ -1343,7 +1343,7 @@ These check integer reserves, group block counts, phase averages, walk identitie
 
 ## Erdős Matching Conjecture: matroid basis families
 
-[Matroid bases and covers](../results/erdos-matching-matroid-bases/). The written proofs cover matroid bases, thresholds of bounded total cost, Schubert matroid nonbases and unions of two tests. A [second Codex worker](https://github.com/1337isnot1337/solved-conjectures/pull/2470#issuecomment-7718646157) reviewed the arguments. These local proofs have no external refereeing or Lean verification. Rasmus Hjulskov’s [Lean theorem](https://github.com/rasmushjulskov/erdos-matching-conjecture/blob/ea93ec7369cd69b7a527b2a4f7c30b320c037902/proof/Statements.lean#L11-L18) gives the extremal value for ordinary uniform families in the full parameter range. The [endpoint checker](../results/erdos-matching-matroid-bases/check_endpoints.py) compares the normalization with exact threshold counts. The [cover checker](../results/erdos-matching-matroid-bases/check_covers.py) optimizes the finite allocations of the total cost and checks both scope examples. The [chain checker](../results/erdos-matching-matroid-bases/check_nested.py) compares the transfer formulas to direct counts and tests disjointness for two arbitrary cores.
+[Matroid bases and covers](../results/erdos-matching-matroid-bases/). The written proofs cover matroid bases, thresholds of bounded total cost, Schubert matroid nonbases and unions of two tests. A [second Codex worker](https://github.com/1337isnot1337/solved-conjectures/pull/2470#issuecomment-7718646157) reviewed the arguments. The [Lean formalization](../results/erdos-matching-matroid-bases/FORMALIZATION.md) covers these theorems. The written proofs have no external refereeing. Rasmus Hjulskov’s [Lean theorem](https://github.com/rasmushjulskov/erdos-matching-conjecture/blob/ea93ec7369cd69b7a527b2a4f7c30b320c037902/proof/Statements.lean#L11-L18) gives the extremal value for ordinary uniform families in the full parameter range. The [endpoint checker](../results/erdos-matching-matroid-bases/check_endpoints.py) compares the normalization with exact threshold counts. The [cover checker](../results/erdos-matching-matroid-bases/check_covers.py) optimizes the finite allocations of the total cost and checks both scope examples. The [chain checker](../results/erdos-matching-matroid-bases/check_nested.py) compares the transfer formulas to direct counts and tests disjointness for two arbitrary cores.
 
 ```sh
 python3 -I -B -O results/erdos-matching-matroid-bases/check_endpoints.py
@@ -3348,7 +3348,7 @@ Read the [counting proof](../results/erdos-700-binomial-gcd/exceptional.md) and 
 
 ## Mubayi’s non-jump interval question
 
-Read the [proof](../results/mubayi-initial-interval/PROOF.md) and [source comparison](../results/mubayi-initial-interval/REVIEW.md). Run `python3 results/mubayi-initial-interval/interval_check.py` for the rational inequalities, the coefficient box and small examples with expanded edges. The asymptotic argument is a written proof.
+Read the [proof](../results/mubayi-initial-interval/PROOF.md) and [source comparison](../results/mubayi-initial-interval/REVIEW.md). Run `python3 results/mubayi-initial-interval/interval_check.py` for the rational inequalities, the coefficient box and small examples with expanded edges. The [Lean formalization](../results/mubayi-initial-interval/FORMALIZATION.md) covers the full theorem, including the asymptotic argument.
 
 
 ## Green 27 and sets without unique sums
@@ -6420,6 +6420,22 @@ The Lean module [`AckelsbergRichterStability.lean`](../lean/Conjectures/Ackelsbe
 ## Berge’s strong path-partition conjecture: directed cographs in Lean
 
 The Lean module [`BergeStrongDirectedCographs.lean`](../lean/Conjectures/BergeStrongDirectedCographs.lean) proves the strong path-partition statement for every directed cograph, every parameter and every specified optimal partition. No published theorem is assumed. The conjecture for all digraphs is outside its scope. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/berge-strong-directed-cographs/FORMALIZATION.md).
+
+## Chen’s prescribed-parity exact-one-marker conjecture in Lean
+
+The Lean module [`ChenPrescribedParityMarker.lean`](../lean/Conjectures/ChenPrescribedParityMarker.lean) proves the packing and covering theorem for prescribed parities, its cycle and signed forms, the necessity of congestion two and the lower bound for the cover. No published theorem is assumed. The proof differs from the written one, and the routing lemmas and the annulus script are not covered. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/chen-prescribed-parity-exact-one-marker/FORMALIZATION.md).
+
+## Rota’s basis conjecture: common-reference exchange distance in Lean
+
+The Lean module [`RotaCommonReferenceDistance.lean`](../lean/Conjectures/RotaCommonReferenceDistance.lean) proves the decomposition at total exchange distance at most the rank, the sparse-dependency theorem with its vector family, and the online last-row theorem. No published theorem is assumed. The unrestricted conjecture and the classification of Latin-square obstructions are outside its scope. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/rota-basis-common-reference-distance/FORMALIZATION.md).
+
+## Erdős Matching Conjecture for matroid bases and covers in Lean
+
+The Lean module [`MatroidBasisMatching.lean`](../lean/Conjectures/MatroidBasisMatching.lean) proves the star-or-clique bound for matroid basis families, its equal-rank rainbow form, families covered by thresholds of bounded total cost, and matching-free unions of tests on a chain or with two cores. No published theorem is assumed. Arbitrary uniform families are outside its scope. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-matching-matroid-bases/FORMALIZATION.md).
+
+## Mubayi’s non-jump interval question in Lean
+
+The Lean module [`MubayiInitialInterval.lean`](../lean/Conjectures/MubayiInitialInterval.lean) proves that every point of an initial interval is a Turán density and not a jump, for every uniformity at least five and with one relative length for all of them. No published theorem is assumed. Densities beyond the initial interval are outside its scope. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/mubayi-initial-interval/FORMALIZATION.md).
 
 ## Erdős–Hajnal local triangles and global cliques in Lean
 

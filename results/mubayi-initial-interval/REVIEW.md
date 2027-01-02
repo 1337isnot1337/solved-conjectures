@@ -4,7 +4,7 @@
 
 ## Status on 11 December 2026
 
-This partial result gives an initial interval in uniformities five through nine. It does not answer Mubayi's full question, decide whether jumps ever return at those uniformities, or resolve the three- and four-uniform problems. The interval length is existential. No finite forbidden family is asserted. The proof uses a preprint theorem as input. No independent mathematical review or Lean verification has taken place.
+This partial result gives an initial interval in uniformities five through nine. It does not answer Mubayi's full question, decide whether jumps ever return at those uniformities, or resolve the three- and four-uniform problems. The interval length is existential. No finite forbidden family is asserted. The proof uses a preprint theorem as input. No independent mathematical review has taken place. The theorem was later [proved in Lean](FORMALIZATION.md).
 
 ## Source comparison
 

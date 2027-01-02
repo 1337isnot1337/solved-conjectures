@@ -1,5 +1,7 @@
 # Lean formalization of the strong path-partition statement for directed cographs
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed this Lean proof with Claude Opus 5.6 in [#4032](https://github.com/1337isnot1337/solved-conjectures/pull/4032).
+
 The [written proof](PROOF.md) is formalized completely, without assuming any published theorem. The main theorem is `BergeStrongDirectedCographs.berge_strong_directed_cograph`.
 
 **Lean excerpt**

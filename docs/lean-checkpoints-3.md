@@ -16,7 +16,7 @@ The [uniform bound and signed construction](../results/erdos-951-shapiro/) have 
 
 ## Mubayi’s non-jump interval question
 
-Written partial theorem with exact arithmetic checks. No Lean formalization, independent review or external refereeing. [Statement and proof](../results/mubayi-initial-interval/)
+Written partial theorem with exact arithmetic checks, [proved in Lean](../results/mubayi-initial-interval/FORMALIZATION.md) on 2 January 2027. No independent review or external refereeing. [Statement and proof](../results/mubayi-initial-interval/)
 
 ## Erdős’s arbitrary-cardinal bipartization conjecture
 

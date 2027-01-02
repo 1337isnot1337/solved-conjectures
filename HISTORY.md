@@ -4,6 +4,18 @@
 
 New Lean modules prove [the lower bound with exponent 8/19](results/erdos-813-local-triangle/FORMALIZATION.md) for cliques in graphs where every seven vertices contain a triangle, and the degree theorem behind it. The optimal exponent in Erdős 813 remains open.
 
+## 2 January 2027 — Lean proof of an initial interval of non-jumps from uniformity five
+
+New Lean modules prove [the initial interval theorem for Mubayi’s question](results/mubayi-initial-interval/FORMALIZATION.md) in every uniformity at least five, with one relative length for all of them. Mubayi’s question for larger densities remains open.
+
+## 2 January 2027 — Lean proof of the Erdős matching bound for matroid bases and covers
+
+New Lean modules prove [the star-or-clique bound for matroid bases, covers, chains and two cores](results/erdos-matching-matroid-bases/FORMALIZATION.md), including the matroid union theorem that the written proof cites. The Erdős Matching Conjecture for arbitrary uniform families is outside their scope.
+
+## 2 January 2027 — Lean proof of Rota’s basis conjecture near a common reference basis
+
+New Lean modules prove [three sufficient conditions for a decomposition into transversal bases](results/rota-basis-common-reference-distance/FORMALIZATION.md): total exchange distance at most the rank, sparse dependencies, and the online choice of the last row. The unrestricted conjecture remains open.
+
 ## 2 January 2027 — Lean proof of Berge’s strong path-partition statement for directed cographs
 
 New Lean modules prove [the strong path-partition statement for all directed cographs](results/berge-strong-directed-cographs/FORMALIZATION.md) at every parameter. The conjecture for all digraphs remains open.
@@ -19,6 +31,10 @@ New Lean modules prove [the simplex conjecture for augmented Chow polynomials](r
 ## 2 January 2027 — Partial Lean proof on unit circles through three points
 
 New Lean modules prove [the unit-circle bounds on algebraic curves](results/erdos-104-unit-circles/FORMALIZATION.md) from three published incidence theorems, which are explicit hypotheses. They cover the bounds for three sites on curves, for two sites on curves and for many covering curves.
+
+## 2 January 2027 — Lean proof of Chen’s prescribed-parity exact-one-marker conjecture
+
+New Lean modules prove [the packing and covering theorem for paths of prescribed parity](results/chen-prescribed-parity-exact-one-marker/FORMALIZATION.md), its cycle and signed forms, the necessity of congestion two and a lower bound of order t log t for the cover. Part of the development is ported from Jaaaayden's Lean proof of the parity-free theorem.
 
 ## 1 January 2027 — Lean proof of the Erdős–Purdy triangle maxima in even dimensions
 
