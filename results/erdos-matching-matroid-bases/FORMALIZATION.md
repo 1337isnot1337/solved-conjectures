@@ -1,5 +1,7 @@
 # Lean formalization
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed this Lean formalization with Claude Opus 5.6 in [#4037](https://github.com/1337isnot1337/solved-conjectures/pull/4037).
+
 All numbered statements and examples of the four written proofs are formalized: [the matroid reduction](PROOF.md), [the endpoint comparison](ENDPOINTS.md), [the cover theorem](COVERS.md) and [the chain argument](NESTED.md). No published theorem is assumed. The packing form of Edmonds' matroid union theorem, which the written proof cites, is proved in Lean.
 
 The root module is [MatroidBasisMatching.lean](../../lean/Conjectures/MatroidBasisMatching.lean), and every declaration below is in the namespace `MatroidBasisMatching`. The proofs use only the axioms `propext`, `Classical.choice` and `Quot.sound`.

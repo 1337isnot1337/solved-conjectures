@@ -1,5 +1,7 @@
 # Lean formalization of the positivity theorem
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed this Lean formalization with Claude Opus 5.6 in [#4041](https://github.com/1337isnot1337/solved-conjectures/pull/4041).
+
 The targets are Conjectures 5.1 and 5.2 of K. Banerjee, K. Bringmann and W. J. Keith, *On a conjecture of Andrews and Bachraoui*, [arXiv:2601.04014v1](https://arxiv.org/abs/2601.04014v1), with the argument of the [written proof](PROOF.md). Theorems 1 and 2 of that proof and Conjecture 5.1 are proved in full, without hypotheses. The finite computations run in the Lean kernel.
 
 All statements are in the namespace `BBKQProductMonotonicity`, with formal power series over the integers.

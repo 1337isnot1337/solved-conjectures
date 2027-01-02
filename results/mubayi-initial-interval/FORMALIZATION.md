@@ -1,5 +1,7 @@
 # Lean formalization of the initial interval theorem
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed this Lean formalization with Claude Opus 5.6 in [#4038](https://github.com/1337isnot1337/solved-conjectures/pull/4038).
+
 The [main Lean file](../../lean/Conjectures/MubayiInitialInterval.lean) proves the theorem of the [written proof](PROOF.md) without hypotheses. The results it takes from Gu, Li and Liu, and Liu and Pikhurko are proved in the development to the extent needed. The only axioms used are `propext`, `Classical.choice` and `Quot.sound`.
 
 ## Statements
