@@ -474,7 +474,7 @@ digit intervals. See `conjecture_2_12`, `interval_subset_sum` and `interleaved_d
 
 ## Ackelsberg–Richter’s density sumset stability problem
 
-The [written solution](../results/ackelsberg-richter-density-stability/PROOF.md) uses Griesmer’s Theorem 1.15 and Ackelsberg and Richter’s Theorems 8.7 and 9.1. The [finite comparison](../results/ackelsberg-richter-density-stability/COMPARISON.md) also derives the local input directly using Fourier estimates and arithmetic removal. No part is registered as Lean verified. The [finite checks](../results/ackelsberg-richter-density-stability/check.py) cover illustrations of the gap and deficit arguments.
+The [written proof](../results/ackelsberg-richter-density-stability/PROOF.md) uses Griesmer’s Theorem 1.15 and Ackelsberg and Richter’s Theorems 8.7 and 9.1. The [Lean proof](../results/ackelsberg-richter-density-stability/FORMALIZATION.md) assumes Griesmer’s theorem and proves both stability bounds using the [finite comparison](../results/ackelsberg-richter-density-stability/COMPARISON.md). [Examples](../results/ackelsberg-richter-density-stability/check.py) illustrate the gap and deficit arguments.
 
 ## Hajdu–Sárközy’s shifted-power perturbation conjecture
 

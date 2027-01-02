@@ -1,5 +1,9 @@
 # History
 
+## 2 January 2027 — Partial Lean proof on stability for density sumsets
+
+New Lean modules prove [the answer to Ackelsberg and Richter’s Question 16.7](results/ackelsberg-richter-density-stability/FORMALIZATION.md) and its linear estimate from one published theorem, Griesmer's theorem on small sumsets in compact abelian groups, which is an explicit hypothesis. The finite comparison of local and cyclic sumsets is proved, with Green's arithmetic removal lemma.
+
 ## 2 January 2027 — Partial Lean proof on the simplex and augmented Chow polynomials
 
 New Lean modules prove [the simplex conjecture for augmented Chow polynomials](results/augmented-chow-simplex-minimum/FORMALIZATION.md) from one published theorem, Karu's relative hard Lefschetz theorem for fans, which is an explicit hypothesis. The other cited theorems are proved, among them Ehrenborg's lifting theorem.

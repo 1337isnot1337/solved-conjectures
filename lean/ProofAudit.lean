@@ -21901,7 +21901,15 @@ run_cmd do
     `AugmentedChowSimplexMinimum.simplex_table,
     `AugmentedChowSimplexMinimum.ehrenborg_lifting,
     `AugmentedChowSimplexMinimum.ehrenborg_lifting_shelling,
-    `AugmentedChowSimplexMinimum.abIndex_eq_cdx]
+    `AugmentedChowSimplexMinimum.abIndex_eq_cdx,
+    `AckelsbergRichterStability.stability,
+    `AckelsbergRichterStability.linear_stability,
+    `AckelsbergRichterStability.question_16_7,
+    `AckelsbergRichterStability.prefix_inequality,
+    `AckelsbergRichterStability.comparison,
+    `AckelsbergRichterStability.arith_removal,
+    `AckelsbergRichterStability.cyclic_input,
+    `AckelsbergRichterStability.dichotomy]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
