@@ -2,7 +2,7 @@
 
 **Partial result on Erdős 810.** In a uniformly random Latin square, how many cells can be kept if every fully selected rectangle must have four different symbols? The answer is determined up to absolute constant factors by a finite optimization on triples. Its growth exponent exists and lies between $`7/4`$ and $`9/5`$. All upper bounds allow the selection to depend on the entire square.
 
-**Lean status:** none. These are written proofs with finite cross-checks. They have had an author audit. No independent mathematical review is claimed.
+**Lean status:** partial. The [Lean formalization](FORMALIZATION.md) proves the range of the exponent and the deterministic lower bounds, and moves them to random squares under the Kwan–Sah–Sawhney intercalate count as an explicit hypothesis. The upper bounds are not formalized. These are written proofs with finite cross-checks. They have had an author audit. No independent mathematical review is claimed.
 
 ## What is proved
 

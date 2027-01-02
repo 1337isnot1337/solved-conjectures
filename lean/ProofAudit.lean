@@ -22006,7 +22006,25 @@ run_cmd do
     `Erdos813LocalTriangle.Good.edges_among,
     `Erdos813LocalTriangle.Good.improve_TT,
     `Erdos813LocalTriangle.Good.improve_MM,
-    `Erdos813LocalTriangle.Good.scale_edges]
+    `Erdos813LocalTriangle.Good.scale_edges,
+    `Erdos810TypicalLatin.erdos810_typical_latin,
+    `Erdos810TypicalLatin.sigma_mem,
+    `Erdos810TypicalLatin.beta_mem,
+    `Erdos810TypicalLatin.beta_eq_iff,
+    `Erdos810TypicalLatin.sigma_le_of_forall,
+    `Erdos810TypicalLatin.le_beta_of_template,
+    `Erdos810TypicalLatin.Pn_le,
+    `Erdos810TypicalLatin.rainbow_iff_B_eq_zero,
+    `Erdos810TypicalLatin.card_sub_B_le_R,
+    `Erdos810TypicalLatin.labels_lower_bound,
+    `Erdos810TypicalLatin.block_bound,
+    `Erdos810TypicalLatin.block_lower_bound,
+    `Erdos810TypicalLatin.exponent_lower_bound,
+    `Erdos810TypicalLatin.profile_lower_bound,
+    `Erdos810TypicalLatin.block_lower_whp,
+    `Erdos810TypicalLatin.exponent_lower_whp,
+    `Erdos810TypicalLatin.profile_lower_whp,
+    `Erdos810TypicalLatin.isLatin_L2]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
