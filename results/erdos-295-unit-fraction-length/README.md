@@ -28,4 +28,4 @@ The proof compares the sums left after removing denominators above $`N^2`$ at tw
 
 The work builds on earlier estimates by tienxion, Jacob Branch with OpenAI Codex, and Pengcheng Chen. The [audit](short-intervals-audit.md) distinguishes their contributions, including the stronger prior count for the first length alone.
 
-**Lean status:** None. Written proof with author checks under the [owner's temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264). No independent review or external refereeing is claimed.
+**Lean status:** partial. The [Lean formalization](FORMALIZATION.md) proves the basic bounds, displays (7), (9) and (10), Section 4 and the README corollary without hypotheses, and Theorem 1 from the note's Theorem 2 as an explicit hypothesis. Theorem 3 is stated but not proved. Written proof with author checks under the [owner's temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264). No independent review or external refereeing is claimed.

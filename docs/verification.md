@@ -6441,6 +6441,10 @@ The Lean module [`MubayiInitialInterval.lean`](../lean/Conjectures/MubayiInitial
 
 The Lean module [`Erdos813LocalTriangle.lean`](../lean/Conjectures/Erdos813LocalTriangle.lean) proves that a graph with independence number A and neither a four-clique nor a Moser spindle has average degree at most a constant times A^(11/8), and the clique bound with exponent 8/19 that follows. No published theorem is assumed. The upper bounds of other authors are outside its scope. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-813-local-triangle/FORMALIZATION.md).
 
+## Erdős’s minimum-length unit-fraction conjecture in Lean
+
+The Lean module [`Erdos295UnitFractionLength.lean`](../lean/Conjectures/Erdos295UnitFractionLength.lean) proves the basic bounds on $`h`$ and $`k`$, the exact identity (7), displays (9) and (10), Euler's continued-fraction bound for $`e`$, all of Section 4 and the README corollary. Theorem 1 is proved from the note's Theorem 2, taken as an explicit hypothesis because its sieve estimate needs van der Corput's bound, the Erdős–Turán inequality and Selberg weights. Theorem 3 is stated but not proved. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-295-unit-fraction-length/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite
