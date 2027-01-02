@@ -1,5 +1,9 @@
 # History
 
+## 2 January 2027 — Lean proof of the clique bound from local triangles
+
+New Lean modules prove [the lower bound with exponent 8/19](results/erdos-813-local-triangle/FORMALIZATION.md) for cliques in graphs where every seven vertices contain a triangle, and the degree theorem behind it. The optimal exponent in Erdős 813 remains open.
+
 ## 2 January 2027 — Lean proof of an initial interval of non-jumps from uniformity five
 
 New Lean modules prove [the initial interval theorem for Mubayi’s question](results/mubayi-initial-interval/FORMALIZATION.md) in every uniformity at least five, with one relative length for all of them. Mubayi’s question for larger densities remains open.
