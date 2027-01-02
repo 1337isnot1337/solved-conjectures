@@ -22006,7 +22006,28 @@ run_cmd do
     `Erdos813LocalTriangle.Good.edges_among,
     `Erdos813LocalTriangle.Good.improve_TT,
     `Erdos813LocalTriangle.Good.improve_MM,
-    `Erdos813LocalTriangle.Good.scale_edges]
+    `Erdos813LocalTriangle.Good.scale_edges,
+    `BscReliability.thm1_upper,
+    `BscReliability.thm2_upper,
+    `BscReliability.one_bit,
+    `BscReliability.chargedTie_le_avgErr,
+    `BscReliability.tieMass_ge,
+    `BscReliability.shell_triple,
+    `BscReliability.bhattacharyya,
+    `BscReliability.avgErr_le_half_energy,
+    `BscReliability.optErr_le_half_optEnergy,
+    `BscReliability.optEnergy_le_random,
+    `BscReliability.optEnergy_rate_le,
+    `BscReliability.avgErr_ML_le,
+    `BscReliability.tie_prob,
+    `BscReliability.Bratio_le_one,
+    `BscReliability.Bratio_eq_det,
+    `BscReliability.optErr_order_upper,
+    `BscReliability.optDet_eq,
+    `BscReliability.Ec_eq,
+    `BscReliability.exists_isML_optErr,
+    `BscReliability.optErr_le_avgErr_of_card_ge,
+    `BscReliability.optDet_exponent]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
