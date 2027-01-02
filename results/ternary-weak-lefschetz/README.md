@@ -21,4 +21,6 @@ For a compressed algebra with $`e=2d-1`$ the first criterion applies if the degr
 
 Thus the maximum $`h_m`$ in a counterexample must be at least $`4m-2`$ in odd degree or $`5m-8`$ in even degree. Our [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ternary-weak-lefschetz/MIDDLE-GROWTH.md) uses a projection of the matrix of relations. Maximal minors of the projected matrix control the base scheme of the equations through the middle. This permits a vector bundle argument in rank at most two, even when the generator degrees vary. The earlier proof follows the same plan.
 
-[Sources and independent checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ternary-weak-lefschetz/AUDIT.md) · Written proofs with no Lean formalization.
+[Sources and independent checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ternary-weak-lefschetz/AUDIT.md) · Written proofs.
+
+**Lean status:** partial. The [Lean formalization](FORMALIZATION.md) proves the algebraic consequences, with the separation theorem and the growth criteria of the note as explicit hypotheses.

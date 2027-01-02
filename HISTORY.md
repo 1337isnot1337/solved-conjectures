@@ -1,5 +1,9 @@
 # History
 
+## 2 January 2027 — Partial Lean proof for weak Lefschetz in three variables
+
+A new Lean module proves [the algebraic consequences of separation and middle growth](results/ternary-weak-lefschetz/FORMALIZATION.md) for ternary Gorenstein algebras. The two geometric theorems of the note are explicit hypotheses.
+
 ## 2 January 2027 — Lean proof of the clique bound from local triangles
 
 New Lean modules prove [the lower bound with exponent 8/19](results/erdos-813-local-triangle/FORMALIZATION.md) for cliques in graphs where every seven vertices contain a triangle, and the degree theorem behind it. The optimal exponent in Erdős 813 remains open.
