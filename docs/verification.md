@@ -1195,7 +1195,7 @@ Run `python3 -I -B results/koiran-real-tau/check.py` with Python 3.12. It uses o
 
 ## Gilbreath’s conjecture: sieve bounds and lacunary prime windows
 
-[Proof and audit](../results/gilbreath-prime-window-sieve/PROOF.md). A prime-tuple sieve bounds rare fixed-depth blocks at distinct endpoints; lacunary prime tuples give arbitrarily high local windows despite fixed modular constraints. The left-diagonal conjecture remains open. Direct written audit only; no independent review or formal verification.
+[Proof and audit](../results/gilbreath-prime-window-sieve/PROOF.md). A prime-tuple sieve bounds rare fixed-depth blocks at distinct endpoints; lacunary prime tuples give arbitrarily high local windows despite fixed modular constraints. The left-diagonal conjecture remains open. Direct written audit only, with no independent review. A partial [Lean proof](../results/gilbreath-prime-window-sieve/FORMALIZATION.md) assumes two published theorems.
 
 ## Conforti–Cornuéjols replication in rank three
 
@@ -6436,6 +6436,10 @@ The Lean module [`MatroidBasisMatching.lean`](../lean/Conjectures/MatroidBasisMa
 ## Mubayi’s non-jump interval question in Lean
 
 The Lean module [`MubayiInitialInterval.lean`](../lean/Conjectures/MubayiInitialInterval.lean) proves that every point of an initial interval is a Turán density and not a jump, for every uniformity at least five and with one relative length for all of them. No published theorem is assumed. Densities beyond the initial interval are outside its scope. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/mubayi-initial-interval/FORMALIZATION.md).
+
+## Gilbreath’s conjecture: interior prime windows in Lean
+
+The Lean module [`GilbreathPrimeWindowSieve.lean`](../lean/Conjectures/GilbreathPrimeWindowSieve.lean) derives the sieve bound for fixed-depth blocks from the Selberg upper bound for prime tuples, and the lacunary windows from the theorem of Banks, Freiberg and Turnage-Butterbaugh. Both published theorems are explicit hypotheses. The singular-series estimate, the template count and the witness of 969 consecutive primes are proved without hypotheses. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/gilbreath-prime-window-sieve/FORMALIZATION.md).
 
 ## The separable derangement limit
 

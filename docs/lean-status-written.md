@@ -119,7 +119,6 @@ These results have no checked Lean proof of the stated claim or of a step in its
 | Erdős–Hajnal local triangles and global cliques | Not formalized | [Lower exponent 8/19 for a clique forced by the local triangle condition](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-813-local-triangle/README.md). |
 | Shapiro’s separated generators | Not formalized | [Separated products and the conditional number-field bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-951-shapiro/README.md). |
 | Turán numbers of generalized stars | Not formalized | [Constant-factor estimates for degree lists and stabilization under padding](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/generalized-stars/README.md). |
-| Gilbreath’s conjecture: interior prime windows | Not formalized | [Sieve estimates for windows of consecutive primes](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gilbreath-prime-window-sieve/README.md). |
 | Simultaneous Ulam decompositions in higher uniformity | Not formalized | [Simultaneous bounds for several simple uniform hypergraphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ulam-multiple-decompositions/README.md). |
 
 ## Notes on individual results
@@ -138,7 +137,7 @@ The [compression results for residual column types](../results/hadamard-sparse-c
 
 ### Gilbreath’s conjecture: sieve bounds and lacunary prime windows
 
-[Proof and audit](../results/gilbreath-prime-window-sieve/PROOF.md). A prime-tuple sieve bounds rare fixed-depth blocks at distinct endpoints; lacunary prime tuples give arbitrarily high local windows despite fixed modular constraints. The left-diagonal conjecture remains open. Direct written audit only; no independent review or formal verification.
+[Proof and audit](../results/gilbreath-prime-window-sieve/PROOF.md). A prime-tuple sieve bounds rare fixed-depth blocks at distinct endpoints; lacunary prime tuples give arbitrarily high local windows despite fixed modular constraints. The left-diagonal conjecture remains open. Direct written audit only, with no independent review. A partial [Lean proof](../results/gilbreath-prime-window-sieve/FORMALIZATION.md) assumes two published theorems.
 
 ### Stanley’s pure O-sequence conjecture
 
