@@ -24,6 +24,10 @@ New Lean modules prove [the asymptotic value of the palette size for a given max
 
 New Lean modules prove [Conjectures 5.1 and 5.2 of Banerjee, Bringmann and Keith](results/bbk-q-product-monotonicity/FORMALIZATION.md), with the finite computations and the saddle point estimate checked by the kernel.
 
+## 2 January 2027 — Partial Lean proof for Erdős and Graham’s factorial excess
+
+New Lean modules prove [the exact arithmetic, the constants and the upper half of the two-factor law](results/erdos-400-factorial-excess/FORMALIZATION.md) for the factorial excess, and derive the stated consequences from the asymptotic theorems as named premises.
+
 ## 2 January 2027 — Lean proof of the Ramsey growth comparison and stability theorems
 
 New Lean modules prove [the comparison of diagonal Ramsey growth with balanced colourings and the deletion stability theorem](results/erdos-77-ramsey-limit/FORMALIZATION.md). The existence questions of Erdős 77 and 627 remain open.

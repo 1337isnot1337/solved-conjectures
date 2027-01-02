@@ -6473,6 +6473,10 @@ The Lean module [`Erdos596EdgeRamsey.lean`](../lean/Conjectures/Erdos596EdgeRams
 
 The Lean module [`ErdosRuzsaPrimeCovers.lean`](../lean/Conjectures/ErdosRuzsaPrimeCovers.lean) proves the lower sieve for arbitrary residue classes of primes and the positive proportion left uncovered at bounded reciprocal cost. Mertens’ product theorem and Iwaniec’s linear sieve at the cube root are explicit hypotheses. The bounds for Jacobsthal’s function are not formalized. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-ruzsa-prime-covers/FORMALIZATION.md).
 
+## Erdős and Graham’s factorial excess in Lean
+
+The Lean module [`Erdos400FactorialExcess.lean`](../lean/Conjectures/Erdos400FactorialExcess.lean) proves the characterization of the excess as a maximum, the exact carry and digit-budget arithmetic, the constants, the explicit bound $`g_2(n)\le\log_2 n+\log_2(2\log_2 n+4)+2`$ and the upper half of the two-factor law. The lower half of the two-factor law and the general Parts 1 and 2, whose proofs use interval-arithmetic certificates and probabilistic arguments, are named premises of proved implications only. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-400-factorial-excess/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite
