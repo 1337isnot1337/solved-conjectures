@@ -1627,7 +1627,7 @@ The [written argument](../results/erdos-ruzsa-prime-covers/missing-primes.md) gi
 python3 results/erdos-ruzsa-prime-covers/check_missing.py
 ```
 
-The [audit](../results/erdos-ruzsa-prime-covers/missing-primes-audit.md) separates the analytic argument from the finite examples.
+The [audit](../results/erdos-ruzsa-prime-covers/missing-primes-audit.md) separates the analytic argument from the finite examples. A partial [Lean proof](../results/erdos-ruzsa-prime-covers/FORMALIZATION.md) covers the main estimate and the bounded-cost theorem.
 
 ## Holroyd–Talbot and unanchored double partitions
 
@@ -6440,6 +6440,10 @@ The Lean module [`MubayiInitialInterval.lean`](../lean/Conjectures/MubayiInitial
 ## Erdős–Hajnal local triangles and global cliques in Lean
 
 The Lean module [`Erdos813LocalTriangle.lean`](../lean/Conjectures/Erdos813LocalTriangle.lean) proves that a graph with independence number A and neither a four-clique nor a Moser spindle has average degree at most a constant times A^(11/8), and the clique bound with exponent 8/19 that follows. No published theorem is assumed. The upper bounds of other authors are outside its scope. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-813-local-triangle/FORMALIZATION.md).
+
+## Erdős–Ruzsa prime covers and sparse Jacobsthal gaps in Lean
+
+The Lean module [`ErdosRuzsaPrimeCovers.lean`](../lean/Conjectures/ErdosRuzsaPrimeCovers.lean) proves the lower sieve for arbitrary residue classes of primes and the positive proportion left uncovered at bounded reciprocal cost. Mertens’ product theorem and Iwaniec’s linear sieve at the cube root are explicit hypotheses. The bounds for Jacobsthal’s function are not formalized. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-ruzsa-prime-covers/FORMALIZATION.md).
 
 ## The separable derangement limit
 

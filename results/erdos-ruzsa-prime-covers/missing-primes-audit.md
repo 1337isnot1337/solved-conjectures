@@ -23,7 +23,7 @@ I checked the source statements, the issue and earlier notes on both permanent b
 
 ## Audit
 
-Cinna Davis directed the research program. Codex developed this argument and performed the following self-checks on 12 December 2026. The proof has no independent mathematical review or Lean verification.
+Cinna Davis directed the research program. Codex developed this argument and performed the following self-checks on 12 December 2026. The proof has no independent mathematical review. A partial [Lean formalization](FORMALIZATION.md) assumes two published theorems.
 
 1. The full sieve is invoked with parameter $k=1$. The error at the cube root must be $`O(N/L^2)`$. An unspecified relative error tending to zero would lose uniformity for growing budgets.
 2. The Selberg form uses only the actual earlier primes. The extra classes contribute an exact factor independent of the position counted. Formula (6) keeps the total rounding error at the needed scale without an extra logarithm.

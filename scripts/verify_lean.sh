@@ -13818,6 +13818,31 @@ modules=(
   Conjectures.Erdos813LocalTriangle.Select
   Conjectures.Erdos813LocalTriangle.Weights
   Conjectures.Erdos813LocalTriangle
+  Conjectures.ErdosRuzsaPrimeCovers.Analytic
+  Conjectures.ErdosRuzsaPrimeCovers.Assemble
+  Conjectures.ErdosRuzsaPrimeCovers.Average
+  Conjectures.ErdosRuzsaPrimeCovers.Basic
+  Conjectures.ErdosRuzsaPrimeCovers.Corollary
+  Conjectures.ErdosRuzsaPrimeCovers.Crossing
+  Conjectures.ErdosRuzsaPrimeCovers.Cube
+  Conjectures.ErdosRuzsaPrimeCovers.Defs
+  Conjectures.ErdosRuzsaPrimeCovers.Harmonic
+  Conjectures.ErdosRuzsaPrimeCovers.Loss
+  Conjectures.ErdosRuzsaPrimeCovers.Main
+  Conjectures.ErdosRuzsaPrimeCovers.PerPrime
+  Conjectures.ErdosRuzsaPrimeCovers.Prob
+  Conjectures.ErdosRuzsaPrimeCovers.Products
+  Conjectures.ErdosRuzsaPrimeCovers.Progression
+  Conjectures.ErdosRuzsaPrimeCovers.Recip
+  Conjectures.ErdosRuzsaPrimeCovers.Selberg
+  Conjectures.ErdosRuzsaPrimeCovers.SelbergForm
+  Conjectures.ErdosRuzsaPrimeCovers.SelbergNorm
+  Conjectures.ErdosRuzsaPrimeCovers.Sparse
+  Conjectures.ErdosRuzsaPrimeCovers.Sums
+  Conjectures.ErdosRuzsaPrimeCovers.Telescope
+  Conjectures.ErdosRuzsaPrimeCovers.Window
+  Conjectures.ErdosRuzsaPrimeCovers.WindowMain
+  Conjectures.ErdosRuzsaPrimeCovers
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
