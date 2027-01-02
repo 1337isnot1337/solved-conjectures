@@ -6441,6 +6441,10 @@ The Lean module [`MubayiInitialInterval.lean`](../lean/Conjectures/MubayiInitial
 
 The Lean module [`Erdos813LocalTriangle.lean`](../lean/Conjectures/Erdos813LocalTriangle.lean) proves that a graph with independence number A and neither a four-clique nor a Moser spindle has average degree at most a constant times A^(11/8), and the clique bound with exponent 8/19 that follows. No published theorem is assumed. The upper bounds of other authors are outside its scope. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-813-local-triangle/FORMALIZATION.md).
 
+## Weak Lefschetz in three variables in Lean
+
+The Lean module [`TernaryWeakLefschetz.lean`](../lean/Conjectures/TernaryWeakLefschetz.lean) proves the compressed generator-count criterion, inequality (4), the Sperner-type bound (1) and the corollary of the separation theorem. The separation theorem and the growth criteria, which need geometry absent from Mathlib, are explicit hypotheses, as is the published Boij–Migliore–Miró-Roig–Nagel–Zanello reduction. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/ternary-weak-lefschetz/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite
