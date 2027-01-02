@@ -1,5 +1,7 @@
 # Erdős–Graham’s two-colour prime covering problem
 
+**Lean status:** partial. The [Lean formalization](FORMALIZATION.md) proves the construction and the combinatorial steps. The published smooth-number bound and two theorems of the note are explicit hypotheses.
+
 Pick one residue class for each prime up to $x$ and colour each prime red or blue. How long an interval can receive both a red and a blue hit at every point?
 
 Write $H(x)$ for the largest possible length and $U(t)=\log\log t/\log\log\log t$. The [smooth split](smooth-split.md) gives
@@ -46,7 +48,7 @@ This would contradict the prediction in [Erdős 1204](https://www.erdosproblems.
 
 [Sources and proof checks](audit.md) · [Research discussion](https://github.com/1337isnot1337/solved-conjectures/issues/1119)
 
-These are written proofs with author checks. There is no Lean formalization or independent mathematical review.
+These are written proofs with author checks. There is no independent mathematical review.
 
 <details>
 <summary>How to cite these bounds</summary>

@@ -1,5 +1,9 @@
 # History
 
+## 2 January 2027 — Partial Lean proof for two-colour prime covers
+
+New Lean modules prove [the smooth-split construction, the upper halves of the middle-prime theorem and the consequences for admissible tuples](results/erdos-467-two-prime-covers/FORMALIZATION.md) for Erdős 467. The smooth-number bound of de Bruijn and Rankin and two theorems of the note are explicit hypotheses.
+
 ## 2 January 2027 — Lean proof of the clique bound from local triangles
 
 New Lean modules prove [the lower bound with exponent 8/19](results/erdos-813-local-triangle/FORMALIZATION.md) for cliques in graphs where every seven vertices contain a triangle, and the degree theorem behind it. The optimal exponent in Erdős 813 remains open.

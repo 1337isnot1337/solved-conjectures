@@ -2620,7 +2620,7 @@ For the first explicit bound run `python3 -I -B results/erdos-616-local-transver
 
 ## Erdős–Graham’s two-colour prime covering problem
 
-Compare the [construction](../results/erdos-467-two-prime-covers/smooth-split.md) with the [restricted lower bound](../results/erdos-467-two-prime-covers/middle-interval.md). The [author checks](../results/erdos-467-two-prime-covers/audit.md) specify the ranges of the analytic inputs, the character estimates and how the factors of a missed point are recovered. The [admissible-tuple tradeoff](../results/erdos-467-two-prime-covers/balanced-partitions.md) permits arbitrary residues under a different assumption on the primes. The three proofs are written. The unrestricted problem remains open.
+Compare the [construction](../results/erdos-467-two-prime-covers/smooth-split.md) with the [restricted lower bound](../results/erdos-467-two-prime-covers/middle-interval.md). The [author checks](../results/erdos-467-two-prime-covers/audit.md) specify the ranges of the analytic inputs, the character estimates and how the factors of a missed point are recovered. The [admissible-tuple tradeoff](../results/erdos-467-two-prime-covers/balanced-partitions.md) permits arbitrary residues under a different assumption on the primes. The three proofs are written, and a [partial Lean formalization](../results/erdos-467-two-prime-covers/FORMALIZATION.md) covers them under explicit hypotheses. The unrestricted problem remains open.
 
 ## Fuglede’s conjecture in cyclic groups above density one thirtieth
 
@@ -6440,6 +6440,10 @@ The Lean module [`MubayiInitialInterval.lean`](../lean/Conjectures/MubayiInitial
 ## Erdős–Hajnal local triangles and global cliques in Lean
 
 The Lean module [`Erdos813LocalTriangle.lean`](../lean/Conjectures/Erdos813LocalTriangle.lean) proves that a graph with independence number A and neither a four-clique nor a Moser spindle has average degree at most a constant times A^(11/8), and the clique bound with exponent 8/19 that follows. No published theorem is assumed. The upper bounds of other authors are outside its scope. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-813-local-triangle/FORMALIZATION.md).
+
+## Erdős–Graham’s two-colour prime covering problem in Lean
+
+The Lean module [`Erdos467TwoPrimeCovers.lean`](../lean/Conjectures/Erdos467TwoPrimeCovers.lean) derives the smooth-split bound and the upper halves of the middle-prime theorem from the published smooth-number bound of de Bruijn and Rankin, which is an explicit hypothesis. The lower half of the middle-prime theorem and the tradeoff inequality (3) are theorems of the note that are also explicit hypotheses. The intersection bound and the diameter consequences are proved outright. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-467-two-prime-covers/FORMALIZATION.md).
 
 ## The separable derangement limit
 
