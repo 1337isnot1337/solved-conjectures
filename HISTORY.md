@@ -1,5 +1,9 @@
 # History
 
+## 2 January 2027 — Partial Lean proof on unit circles through three points
+
+New Lean modules prove [the unit-circle bounds on algebraic curves](results/erdos-104-unit-circles/FORMALIZATION.md) from three published incidence theorems, which are explicit hypotheses. They cover the bounds for three sites on curves, for two sites on curves and for many covering curves.
+
 ## 2 January 2027 — Lean proof of Chen’s prescribed-parity exact-one-marker conjecture
 
 New Lean modules prove [the packing and covering theorem for paths of prescribed parity](results/chen-prescribed-parity-exact-one-marker/FORMALIZATION.md), its cycle and signed forms, the necessity of congestion two and a lower bound of order t log t for the cover. Part of the development is ported from Jaaaayden's Lean proof of the parity-free theorem.
