@@ -14142,6 +14142,51 @@ modules=(
   Conjectures.ErdosRuzsaPrimeCovers.Window
   Conjectures.ErdosRuzsaPrimeCovers.WindowMain
   Conjectures.ErdosRuzsaPrimeCovers
+  Conjectures.ChromaticTuranSecondLayer.Arrange
+  Conjectures.ChromaticTuranSecondLayer.Basic
+  Conjectures.ChromaticTuranSecondLayer.BlockCoef
+  Conjectures.ChromaticTuranSecondLayer.Blocks
+  Conjectures.ChromaticTuranSecondLayer.Bounds
+  Conjectures.ChromaticTuranSecondLayer.Branch
+  Conjectures.ChromaticTuranSecondLayer.CellShape
+  Conjectures.ChromaticTuranSecondLayer.Classes
+  Conjectures.ChromaticTuranSecondLayer.Compare
+  Conjectures.ChromaticTuranSecondLayer.Cost
+  Conjectures.ChromaticTuranSecondLayer.CostTest
+  Conjectures.ChromaticTuranSecondLayer.Count
+  Conjectures.ChromaticTuranSecondLayer.Density
+  Conjectures.ChromaticTuranSecondLayer.Describe
+  Conjectures.ChromaticTuranSecondLayer.Edge
+  Conjectures.ChromaticTuranSecondLayer.Engine
+  Conjectures.ChromaticTuranSecondLayer.Exchange
+  Conjectures.ChromaticTuranSecondLayer.Extremal
+  Conjectures.ChromaticTuranSecondLayer.Forest
+  Conjectures.ChromaticTuranSecondLayer.Frame
+  Conjectures.ChromaticTuranSecondLayer.Global
+  Conjectures.ChromaticTuranSecondLayer.Ident
+  Conjectures.ChromaticTuranSecondLayer.JoinCount
+  Conjectures.ChromaticTuranSecondLayer.JoinShape
+  Conjectures.ChromaticTuranSecondLayer.Joins
+  Conjectures.ChromaticTuranSecondLayer.Moves
+  Conjectures.ChromaticTuranSecondLayer.Optimum
+  Conjectures.ChromaticTuranSecondLayer.Pairs
+  Conjectures.ChromaticTuranSecondLayer.Paths
+  Conjectures.ChromaticTuranSecondLayer.Realize
+  Conjectures.ChromaticTuranSecondLayer.Reduce
+  Conjectures.ChromaticTuranSecondLayer.Rigid
+  Conjectures.ChromaticTuranSecondLayer.Rule
+  Conjectures.ChromaticTuranSecondLayer.Shape
+  Conjectures.ChromaticTuranSecondLayer.SpecStructure
+  Conjectures.ChromaticTuranSecondLayer.Spectral
+  Conjectures.ChromaticTuranSecondLayer.Stability
+  Conjectures.ChromaticTuranSecondLayer.Straus
+  Conjectures.ChromaticTuranSecondLayer.Structure
+  Conjectures.ChromaticTuranSecondLayer.Swaps
+  Conjectures.ChromaticTuranSecondLayer.SwapsLong
+  Conjectures.ChromaticTuranSecondLayer.Ties
+  Conjectures.ChromaticTuranSecondLayer.Witness
+  Conjectures.ChromaticTuranSecondLayer.Written
+  Conjectures.ChromaticTuranSecondLayer
   Conjectures.SquareLatticeSaw.Basic
   Conjectures.SquareLatticeSaw.Bridge
   Conjectures.SquareLatticeSaw.Cell
