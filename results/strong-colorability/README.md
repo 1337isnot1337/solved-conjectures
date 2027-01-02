@@ -30,8 +30,11 @@ chromatic number problem remains open.
    finish with a small extra palette, including at the exact width
    $2d$. See the [finite checks](check.py) for the search operations.
 
-**Lean status:** none. Written proof without independent mathematical
-review. [Research thread](https://github.com/1337isnot1337/solved-conjectures/issues/1770)
+**Lean status:** full for the theorem above and the three notes. The
+[Lean formalization](FORMALIZATION.md) assumes no published theorem. The
+written proof has no independent mathematical review. [Research thread](https://github.com/1337isnot1337/solved-conjectures/issues/1770)
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed this Lean formalization with Claude Opus 5.6 in [#4042](https://github.com/1337isnot1337/solved-conjectures/pull/4042).
 
 If you use this work, please cite [the project](https://itsdavis.com/)
 and [the specific result](https://github.com/1337isnot1337/solved-conjectures/tree/main/results/strong-colorability)

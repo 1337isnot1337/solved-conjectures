@@ -15,7 +15,7 @@ He writes that it would not be very difficult to prove $`H_\nu(n)/\log\log n(\lo
 
 **Still open.** Whether $`H_d(n)\to\infty`$ along every sequence of integers, whether $`\nu`$ (or $`\Omega`$, or $`d`$) has infinitely many barriers ([Erdős #413](https://www.erdosproblems.com/413)), and conjectures (3) and (4) on the same page ([Erdős #679](https://www.erdosproblems.com/679)) are not addressed.
 
-**Lean status:** none. Second project-worker review; no independent human review. The package is published under the owner’s [temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264).
+**Lean status:** full. The [Lean formalization](FORMALIZATION.md) proves both theorems and assumes no published theorem. Second project-worker review; no independent human review. The package is published under the owner’s [temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264).
 
 [Prime-factor proof](PRIME-FACTORS.md) · [Divisor proof](DIVISORS.md) · [Source, prior work and review](REVIEW.md) · [Finite checks](check.py) · [Discovery issue #1503](https://github.com/1337isnot1337/solved-conjectures/issues/1503) · [Research PR #1526](https://github.com/1337isnot1337/solved-conjectures/pull/1526)
 

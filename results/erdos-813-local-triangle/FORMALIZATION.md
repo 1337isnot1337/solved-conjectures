@@ -1,5 +1,7 @@
 # Lean formalization of the local triangle bound
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed this Lean formalization with Claude Opus 5.6 in [#4039](https://github.com/1337isnot1337/solved-conjectures/pull/4039).
+
 The Lean development proves both degree theorems and both clique bounds of this result. It assumes no published theorem. The proof follows [the weighted argument](WEIGHTED.md), with the changes listed below.
 
 [Main Lean file](../../lean/Conjectures/Erdos813LocalTriangle.lean) · [Supporting modules](../../lean/Conjectures/Erdos813LocalTriangle)
