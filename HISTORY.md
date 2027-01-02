@@ -1,5 +1,9 @@
 # History
 
+## 2 January 2027 — Partial Lean proof on unit circles through three points
+
+New Lean modules prove [the unit-circle bounds on algebraic curves](results/erdos-104-unit-circles/FORMALIZATION.md) from three published incidence theorems, which are explicit hypotheses. They cover the bounds for three sites on curves, for two sites on curves and for many covering curves.
+
 ## 1 January 2027 — Partial Lean proof on similar triangles on a sphere
 
 New Lean modules prove [a quadratic upper bound and the lower bound for similar triangles on a sphere](results/erdos-purdy-spherical-triangles/FORMALIZATION.md). The stronger upper bound of the written proof is derived from six explicit hypotheses and is not fully proved in Lean.

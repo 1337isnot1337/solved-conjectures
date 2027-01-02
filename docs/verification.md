@@ -3253,7 +3253,7 @@ For the Vega theorem, read the [written proof](../results/erdos-23-vega/PROOF.md
 
 ## Erdős’s unit-circle problem
 
-Read the [proof for three supported sites](../results/erdos-104-unit-circles/ALGEBRAIC.md) for the monodromy and tangency argument. For [two supported sites](../results/erdos-104-unit-circles/TWO-SITES.md), check the geometric generic fiber and the poles at antipodal positions before applying the incidence bound. The [review record](../results/erdos-104-unit-circles/REVIEW.md) gives the exponent calculations and distinguishes independent review from an author check. These are written partial results with no computational dependency or Lean formalization.
+Read the [proof for three supported sites](../results/erdos-104-unit-circles/ALGEBRAIC.md) for the monodromy and tangency argument. For [two supported sites](../results/erdos-104-unit-circles/TWO-SITES.md), check the geometric generic fiber and the poles at antipodal positions before applying the incidence bound. The [review record](../results/erdos-104-unit-circles/REVIEW.md) gives the exponent calculations and distinguishes independent review from an author check. These partial results have no computational dependency. Their Lean formalization is partial.
 
 ## Erdős’s triangle threshold at six colors
 
@@ -6396,6 +6396,10 @@ The Lean module [`PartialCubeProfiles.lean`](../lean/Conjectures/PartialCubeProf
 ## Erdős–Purdy on similar triangles on a sphere
 
 The Lean module [`ErdosPurdySphericalTriangles.lean`](../lean/Conjectures/ErdosPurdySphericalTriangles.lean) proves a quadratic upper bound and a lower bound of order n^(4/3). It derives the bound with exponent 12/7 + ε from six explicit hypotheses: one published theorem and five steps of the written proof that are not formalized. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-purdy-spherical-triangles/FORMALIZATION.md).
+
+## Erdős’s unit-circle problem
+
+The Lean module [`Erdos104UnitCircles.lean`](../lean/Conjectures/Erdos104UnitCircles.lean) derives the unit-circle bounds for two or three sites on algebraic curves from three explicit hypotheses. These are the published theorems of Raz, Sharir and de Zeeuw, of Solymosi and Zahl, and of Sharir and Zahl. The unrestricted bound is outside its scope. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-104-unit-circles/FORMALIZATION.md).
 
 ## The separable derangement limit
 

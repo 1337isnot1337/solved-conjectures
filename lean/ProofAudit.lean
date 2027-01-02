@@ -21847,7 +21847,18 @@ run_cmd do
     `ErdosPurdySphericalTriangles.kernel_iff,
     `ErdosPurdySphericalTriangles.recursion_bound,
     `ErdosPurdySphericalTriangles.latitude_cost,
-    `ErdosPurdySphericalTriangles.Strict.wvec_eq_wmap]
+    `ErdosPurdySphericalTriangles.Strict.wvec_eq_wmap,
+    `Erdos104UnitCircles.card_unitCircles_le_degree,
+    `Erdos104UnitCircles.card_unitCircles_le_fixed,
+    `Erdos104UnitCircles.card_unitCircles_le_cover,
+    `Erdos104UnitCircles.card_unitCircles_le_cover_add,
+    `Erdos104UnitCircles.unitCircles_isLittleO,
+    `Erdos104UnitCircles.card_unitCirclesThrough_le,
+    `Erdos104UnitCircles.card_unitCircles_two_on_curve_le,
+    `Erdos104UnitCircles.card_triplePoints_le,
+    `Erdos104UnitCircles.exists_multiplicity,
+    `Erdos104UnitCircles.unitCircles_finite,
+    `Erdos104UnitCircles.unitCirclesThrough_finite]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
