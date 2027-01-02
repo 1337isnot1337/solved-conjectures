@@ -6445,6 +6445,10 @@ The Lean module [`Erdos813LocalTriangle.lean`](../lean/Conjectures/Erdos813Local
 
 The Lean module [`Erdos77RamseyLimit.lean`](../lean/Conjectures/Erdos77RamseyLimit.lean) proves the area identity, the three equivalent conditions for a subexponential gap, the weighted statistics, the deletion stability theorem and the characterization at the upper diagonal exponent. No published theorem is assumed. The existence of the limit in Erdős 77 is neither proved nor assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-77-ramsey-limit/FORMALIZATION.md).
 
+## Banerjee–Bringmann–Keith’s q-product positivity conjectures in Lean
+
+The Lean module [`BBKQProductMonotonicity.lean`](../lean/Conjectures/BBKQProductMonotonicity.lean) proves Conjectures 5.1 and 5.2 and the positivity theorem behind them. The coefficient computations run in the Lean kernel, and the saddle point estimate is proved with explicit constants. No published theorem is assumed. Some intermediate estimates differ from the written ones, and the five programs are not formalized as programs. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/bbk-q-product-monotonicity/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

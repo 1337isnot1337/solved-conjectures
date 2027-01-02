@@ -30,7 +30,7 @@ For $`k=n+1`$ the difference is zero. The [proof](https://github.com/1337isnot13
 
 ## Verification
 
-The proof is written and depends on the computations below. There is no Lean formalization. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bbk-q-product-monotonicity/REVIEW.md) names the parts that independent readers checked, the outputs of the programs and the search for earlier work.
+**Lean status:** full. The [Lean formalization](FORMALIZATION.md) proves both conjectures and Theorem 2 without assuming a published result, and the Lean kernel carries out its finite computations. The written proof depends on the computations below. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bbk-q-product-monotonicity/REVIEW.md) names the parts that independent readers checked, the outputs of the programs and the search for earlier work.
 
 ```sh
 cd results/bbk-q-product-monotonicity
