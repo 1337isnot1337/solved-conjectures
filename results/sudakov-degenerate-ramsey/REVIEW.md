@@ -2,8 +2,8 @@
 
 Cinna Davis directed this project. Codex developed the argument,
 wrote the verifier and performed the following author audit on
-11–12 December 2026. There has been no independent review, external
-refereeing or Lean verification. The [temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264)
+11–12 December 2026. There has been no independent review or external
+refereeing. The theorems were later [proved in Lean](FORMALIZATION.md). The [temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264)
 applies to this publication.
 
 ## Exact question

@@ -2919,7 +2919,7 @@ The first script is needed for the [Gaussian product bound](../results/real-van-
 
 ## Sudakov’s conjecture on degenerate Ramsey numbers
 
-Run `python3 -I -B results/sudakov-degenerate-ramsey/verify.py` to check closure orders on small graphs, probabilities in an example with neutralized vertices, two computations of the [layer indices](../results/sudakov-degenerate-ramsey/LAYERS.md) and selected parameter inequalities. The [author audit](../results/sudakov-degenerate-ramsey/REVIEW.md) explains the tests. The [proof](../results/sudakov-degenerate-ramsey/) gives a subquadratic exponent. The conjecture remains open.
+Run `python3 -I -B results/sudakov-degenerate-ramsey/verify.py` to check closure orders on small graphs, probabilities in an example with neutralized vertices, two computations of the [layer indices](../results/sudakov-degenerate-ramsey/LAYERS.md) and selected parameter inequalities. The [author audit](../results/sudakov-degenerate-ramsey/REVIEW.md) explains the tests. The [proof](../results/sudakov-degenerate-ramsey/) gives a subquadratic exponent, which is also [proved in Lean](../results/sudakov-degenerate-ramsey/FORMALIZATION.md). The conjecture remains open.
 
 ## Orientations of high-chromatic graphs
 
@@ -6452,6 +6452,10 @@ The Lean module [`BBKQProductMonotonicity.lean`](../lean/Conjectures/BBKQProduct
 ## Strong colorability at fixed partition width in Lean
 
 The Lean module [`StrongColorability.lean`](../lean/Conjectures/StrongColorability.lean) proves that the worst-case number of colors for maximum degree d and parts of at most k vertices is (1+o(1)) max(k, 2d), uniformly for k ≥ d ≥ 1, with the local sampling, packing and palette theorems. No published theorem is assumed. The exact conjecture with 2d colors is outside its scope. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/strong-colorability/FORMALIZATION.md).
+
+## Sudakov’s conjecture on degenerate Ramsey numbers in Lean
+
+The Lean module [`SudakovDegenerateRamsey.lean`](../lean/Conjectures/SudakovDegenerateRamsey.lean) proves the subquadratic exponent for all degeneracies with an explicit constant, the two bounds that use the order or the maximum degree, their consequences and the core lemma. No published theorem is assumed. Sudakov’s conjecture with a linear exponent is outside its scope. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/sudakov-degenerate-ramsey/FORMALIZATION.md).
 
 ## The separable derangement limit
 

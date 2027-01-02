@@ -14017,6 +14017,38 @@ modules=(
   Conjectures.StrongColorability.Value
   Conjectures.StrongColorability.Weights
   Conjectures.StrongColorability
+  Conjectures.SudakovDegenerateRamsey.Avg
+  Conjectures.SudakovDegenerateRamsey.CliqueHosts
+  Conjectures.SudakovDegenerateRamsey.Cliques
+  Conjectures.SudakovDegenerateRamsey.CoreCase
+  Conjectures.SudakovDegenerateRamsey.CoreDist
+  Conjectures.SudakovDegenerateRamsey.CoreLemma
+  Conjectures.SudakovDegenerateRamsey.CoreParams
+  Conjectures.SudakovDegenerateRamsey.CoreTail
+  Conjectures.SudakovDegenerateRamsey.Defs
+  Conjectures.SudakovDegenerateRamsey.Engine
+  Conjectures.SudakovDegenerateRamsey.Greedy
+  Conjectures.SudakovDegenerateRamsey.Groups
+  Conjectures.SudakovDegenerateRamsey.Host
+  Conjectures.SudakovDegenerateRamsey.LabelGreedy
+  Conjectures.SudakovDegenerateRamsey.Labels
+  Conjectures.SudakovDegenerateRamsey.Layers
+  Conjectures.SudakovDegenerateRamsey.Logarithm
+  Conjectures.SudakovDegenerateRamsey.LowerBound
+  Conjectures.SudakovDegenerateRamsey.MainTheorem
+  Conjectures.SudakovDegenerateRamsey.ManyGroups
+  Conjectures.SudakovDegenerateRamsey.Moments
+  Conjectures.SudakovDegenerateRamsey.OneGroup
+  Conjectures.SudakovDegenerateRamsey.Outer
+  Conjectures.SudakovDegenerateRamsey.OuterTools
+  Conjectures.SudakovDegenerateRamsey.Plan
+  Conjectures.SudakovDegenerateRamsey.Process
+  Conjectures.SudakovDegenerateRamsey.Restrict
+  Conjectures.SudakovDegenerateRamsey.Scores
+  Conjectures.SudakovDegenerateRamsey.SparseCut
+  Conjectures.SudakovDegenerateRamsey.TwoBounds
+  Conjectures.SudakovDegenerateRamsey.Weights
+  Conjectures.SudakovDegenerateRamsey
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
