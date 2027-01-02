@@ -1,5 +1,9 @@
 # History
 
+## 2 January 2027 — Lean proof of Berge’s strong path-partition statement for directed cographs
+
+New Lean modules prove [the strong path-partition statement for all directed cographs](results/berge-strong-directed-cographs/FORMALIZATION.md) at every parameter. The conjecture for all digraphs remains open.
+
 ## 2 January 2027 — Partial Lean proof on stability for density sumsets
 
 New Lean modules prove [the answer to Ackelsberg and Richter’s Question 16.7](results/ackelsberg-richter-density-stability/FORMALIZATION.md) and its linear estimate from one published theorem, Griesmer's theorem on small sumsets in compact abelian groups, which is an explicit hypothesis. The finite comparison of local and cyclic sumsets is proved, with Green's arithmetic removal lemma.

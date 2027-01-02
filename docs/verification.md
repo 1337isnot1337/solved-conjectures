@@ -1367,7 +1367,7 @@ The authors audited the [written proof](../results/linear-arboricity-anchored-bl
 
 ## Berge’s strong path-partition conjecture: directed cographs
 
-[Proof and audit](../results/berge-strong-directed-cographs/PROOF.md). An orthogonal coloring for each prescribed optimum on directed cographs. Direct written audit only; no independent review or formalization.
+[Proof and audit](../results/berge-strong-directed-cographs/PROOF.md). An orthogonal coloring for each prescribed optimum on directed cographs. The [Lean formalization](../results/berge-strong-directed-cographs/FORMALIZATION.md) covers the theorem. The written proof has no independent review.
 
 ## Linial’s path-partition conjecture: joins and substitutions
 
@@ -6416,6 +6416,10 @@ The Lean module [`AugmentedChowSimplexMinimum.lean`](../lean/Conjectures/Augment
 ## Ackelsberg–Richter’s density sumset stability problem in Lean
 
 The Lean module [`AckelsbergRichterStability.lean`](../lean/Conjectures/AckelsbergRichterStability.lean) derives the answer to Question 16.7 and its linear estimate from one explicit hypothesis, Griesmer’s theorem on small sumsets in compact abelian groups. The local comparison, the prefix inequality and Green’s arithmetic removal lemma are proved. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/ackelsberg-richter-density-stability/FORMALIZATION.md).
+
+## Berge’s strong path-partition conjecture: directed cographs in Lean
+
+The Lean module [`BergeStrongDirectedCographs.lean`](../lean/Conjectures/BergeStrongDirectedCographs.lean) proves the strong path-partition statement for every directed cograph, every parameter and every specified optimal partition. No published theorem is assumed. The conjecture for all digraphs is outside its scope. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/berge-strong-directed-cographs/FORMALIZATION.md).
 
 ## The separable derangement limit
 

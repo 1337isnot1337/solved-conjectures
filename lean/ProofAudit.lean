@@ -21909,7 +21909,22 @@ run_cmd do
     `AckelsbergRichterStability.comparison,
     `AckelsbergRichterStability.arith_removal,
     `AckelsbergRichterStability.cyclic_input,
-    `AckelsbergRichterStability.dichotomy]
+    `AckelsbergRichterStability.dichotomy,
+    `BergeStrongDirectedCographs.berge_strong_directed_cograph,
+    `BergeStrongDirectedCographs.berge_strong_of_all_short,
+    `BergeStrongDirectedCographs.exists_isOptimal,
+    `BergeStrongDirectedCographs.CographOn.nested,
+    `BergeStrongDirectedCographs.CographOn.concave,
+    `BergeStrongDirectedCographs.CographOn.piCost_ordJoin,
+    `BergeStrongDirectedCographs.OrdJoin.piCost_eq,
+    `BergeStrongDirectedCographs.DisjUnion.strong,
+    `BergeStrongDirectedCographs.OrdJoin.strong,
+    `BergeStrongDirectedCographs.BiJoin.strong,
+    `BergeStrongDirectedCographs.cost_transform,
+    `BergeStrongDirectedCographs.lam_disj_le,
+    `BergeStrongDirectedCographs.exists_lam_disj,
+    `BergeStrongDirectedCographs.OrdJoin.lam_eq,
+    `BergeStrongDirectedCographs.BiJoin.lam_eq]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

@@ -3020,3 +3020,4 @@ import Conjectures.GyarfasNearlyBipartite
 import Conjectures.Erdos104UnitCircles
 import Conjectures.AugmentedChowSimplexMinimum
 import Conjectures.AckelsbergRichterStability
+import Conjectures.BergeStrongDirectedCographs
