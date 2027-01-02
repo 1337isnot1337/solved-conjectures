@@ -875,7 +875,7 @@ The [graph proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/
 
 For the [eight-cycles in generalized quadrangle lifts](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/quadrangle-lift-eight-cycles/README.md) run `python3 results/quadrangle-lift-eight-cycles/parameters_check.py`. It repeats the only computer calculation the written proof relies on. The landing page lists five further scripts that test intermediate statements. The [review page](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/quadrangle-lift-eight-cycles/REVIEW.md) records who read which part. There is no Lean verification.
 
-The [Erdős 596 review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-596-edge-ramsey/ramsey-review.md) records independent checks of the last-edge transfer, free-group labels, star reduction and their scope. The [finite and countable edge-coloring results](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-596-edge-ramsey/README.md) are written partial results without Lean verification.
+The [Erdős 596 review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-596-edge-ramsey/ramsey-review.md) records independent checks of the last-edge transfer, free-group labels, star reduction and their scope. The [finite and countable edge-coloring results](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-596-edge-ramsey/README.md) are written partial results. A [Lean formalization](../results/erdos-596-edge-ramsey/FORMALIZATION.md) covers them, with one published theorem as a hypothesis in one direction of the triangle classification.
 
 The [composant proofs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/plane-fixed-point/checks.md) have independent internal mathematical reviews covering the winding argument, returns in finite trees, uniform growth and the order of an orbit. These are written proofs without Lean verification.
 
@@ -6440,6 +6440,10 @@ The Lean module [`MubayiInitialInterval.lean`](../lean/Conjectures/MubayiInitial
 ## Erdős–Hajnal local triangles and global cliques in Lean
 
 The Lean module [`Erdos813LocalTriangle.lean`](../lean/Conjectures/Erdos813LocalTriangle.lean) proves that a graph with independence number A and neither a four-clique nor a Moser spindle has average degree at most a constant times A^(11/8), and the clique bound with exponent 8/19 that follows. No published theorem is assumed. The upper bounds of other authors are outside its scope. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-813-local-triangle/FORMALIZATION.md).
+
+## Finite and countable edge colors in Erdős 596 in Lean
+
+The Lean module [`Erdos596EdgeRamsey.lean`](../lean/Conjectures/Erdos596EdgeRamsey.lean) proves the last-edge theorem with its clique, cone and shift targets, the triangle hosts whose small subgraphs have three-colorable split graphs, and the star reduction. These results have no unproved hypothesis. One direction of the classification for triangle targets has the girth Ramsey theorem of Reiher and Rödl as an explicit hypothesis. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-596-edge-ramsey/FORMALIZATION.md).
 
 ## The separable derangement limit
 
