@@ -1,6 +1,10 @@
 # History
 
 
+## 2 January 2027 — Lean proof of the bounds for the number of cycle sets
+
+New Lean modules prove [the power bound for Erdős 84](results/erdos-84-cycle-sets/FORMALIZATION.md), the lower bound, the sharp covering exponent for Hamiltonian graphs and the Katz–Tao projection theorem for rational slopes. Whether f(n)/2^(n/2) tends to infinity remains open.
+
 ## 2 January 2027 — Partial Lean proof of the prime-window estimates for Gilbreath’s array
 
 New Lean modules prove [the sieve bound for fixed-depth blocks and the lacunary windows](results/gilbreath-prime-window-sieve/FORMALIZATION.md) from two published theorems, which are explicit hypotheses. The witness of 969 consecutive primes is checked without hypotheses. Gilbreath's conjecture remains open.

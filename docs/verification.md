@@ -1141,7 +1141,7 @@ The first checks four determinants, six integrations and 256 ordered samples inc
 
 ## Cycle sets of graphs
 
-The [stronger upper bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-84-cycle-sets/POWER.md) uses [a count of vertices incident with extra edges](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-84-cycle-sets/ENDPOINTS.md), [edge deletion preserving certain isolated lengths](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-84-cycle-sets/THINNING.md) and the Katz–Tao projection theorem. Two independent project sessions reviewed each part. See the [source comparison and review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-84-cycle-sets/POWER-REVIEW.md) for proof versions and checks.
+The [stronger upper bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-84-cycle-sets/POWER.md) uses [a count of vertices incident with extra edges](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-84-cycle-sets/ENDPOINTS.md), [edge deletion preserving certain isolated lengths](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-84-cycle-sets/THINNING.md) and the Katz–Tao projection theorem. Two independent project sessions reviewed each part. See the [source comparison and review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-84-cycle-sets/POWER-REVIEW.md) for proof versions and checks. The [Lean formalization](../results/erdos-84-cycle-sets/FORMALIZATION.md) covers all of these theorems.
 
 Two other project sessions checked the [count for arbitrary graphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-84-cycle-sets/SQUARE-ROOT.md), the [cut lemma](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-84-cycle-sets/CUT.md) and the [sharp covering estimate](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-84-cycle-sets/WEIGHT.md). Two more checked the cut lemma. The [review](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-84-cycle-sets/SQUARE-ROOT-REVIEW.md) records the scope, source comparison and proof versions. The argument is entirely combinatorial.
 
@@ -6460,6 +6460,10 @@ The Lean module [`SudakovDegenerateRamsey.lean`](../lean/Conjectures/SudakovDege
 ## Gilbreath’s conjecture: interior prime windows in Lean
 
 The Lean module [`GilbreathPrimeWindowSieve.lean`](../lean/Conjectures/GilbreathPrimeWindowSieve.lean) derives the sieve bound for fixed-depth blocks from the Selberg upper bound for prime tuples, and the lacunary windows from the theorem of Banks, Freiberg and Turnage-Butterbaugh. Both published theorems are explicit hypotheses. The singular-series estimate, the template count and the witness of 969 consecutive primes are proved without hypotheses. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/gilbreath-prime-window-sieve/FORMALIZATION.md).
+
+## Erdős–Faudree on the number of cycle sets (Erdős 84) in Lean
+
+The Lean module [`Erdos84CycleSets.lean`](../lean/Conjectures/Erdos84CycleSets.lean) proves the power bound for the number of cycle sets, the lower bound, the named lemmas and the sharp covering estimate for Hamiltonian graphs. The projection theorem of Katz and Tao is proved for rational slopes, so no published theorem is assumed. The question about the lower limit is outside its scope. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-84-cycle-sets/FORMALIZATION.md).
 
 ## The separable derangement limit
 
