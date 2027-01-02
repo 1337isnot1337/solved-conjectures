@@ -1367,7 +1367,7 @@ The authors audited the [written proof](../results/linear-arboricity-anchored-bl
 
 ## Berge’s strong path-partition conjecture: directed cographs
 
-[Proof and audit](../results/berge-strong-directed-cographs/PROOF.md). An orthogonal coloring for each prescribed optimum on directed cographs. Direct written audit only; no independent review or formalization.
+[Proof and audit](../results/berge-strong-directed-cographs/PROOF.md). An orthogonal coloring for each prescribed optimum on directed cographs. The [Lean formalization](../results/berge-strong-directed-cographs/FORMALIZATION.md) covers the theorem. The written proof has no independent review.
 
 ## Linial’s path-partition conjecture: joins and substitutions
 
@@ -6408,6 +6408,22 @@ The Lean module [`GyarfasNearlyBipartite.lean`](../lean/Conjectures/GyarfasNearl
 ## Erdős’s unit-circle problem
 
 The Lean module [`Erdos104UnitCircles.lean`](../lean/Conjectures/Erdos104UnitCircles.lean) derives the unit-circle bounds for two or three sites on algebraic curves from three explicit hypotheses. These are the published theorems of Raz, Sharir and de Zeeuw, of Solymosi and Zahl, and of Sharir and Zahl. The unrestricted bound is outside its scope. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-104-unit-circles/FORMALIZATION.md).
+
+## Faustini–Ferroni–Piazza’s simplex conjecture for augmented Chow polynomials in Lean
+
+The Lean module [`AugmentedChowSimplexMinimum.lean`](../lean/Conjectures/AugmentedChowSimplexMinimum.lean) derives the simplex conjecture of Faustini, Ferroni and Piazza from one explicit hypothesis, Karu's relative hard Lefschetz theorem for fans. Ehrenborg's lifting theorem and the other cited results are proved. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/augmented-chow-simplex-minimum/FORMALIZATION.md).
+
+## Ackelsberg–Richter’s density sumset stability problem in Lean
+
+The Lean module [`AckelsbergRichterStability.lean`](../lean/Conjectures/AckelsbergRichterStability.lean) derives the answer to Question 16.7 and its linear estimate from one explicit hypothesis, Griesmer’s theorem on small sumsets in compact abelian groups. The local comparison, the prefix inequality and Green’s arithmetic removal lemma are proved. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/ackelsberg-richter-density-stability/FORMALIZATION.md).
+
+## Berge’s strong path-partition conjecture: directed cographs in Lean
+
+The Lean module [`BergeStrongDirectedCographs.lean`](../lean/Conjectures/BergeStrongDirectedCographs.lean) proves the strong path-partition statement for every directed cograph, every parameter and every specified optimal partition. No published theorem is assumed. The conjecture for all digraphs is outside its scope. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/berge-strong-directed-cographs/FORMALIZATION.md).
+
+## Chen’s prescribed-parity exact-one-marker conjecture in Lean
+
+The Lean module [`ChenPrescribedParityMarker.lean`](../lean/Conjectures/ChenPrescribedParityMarker.lean) proves the packing and covering theorem for prescribed parities, its cycle and signed forms, the necessity of congestion two and the lower bound for the cover. No published theorem is assumed. The proof differs from the written one, and the routing lemmas and the annulus script are not covered. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/chen-prescribed-parity-exact-one-marker/FORMALIZATION.md).
 
 ## Rota’s basis conjecture: common-reference exchange distance in Lean
 

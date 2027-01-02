@@ -1,5 +1,7 @@
 # Lean formalization of the spherical triangle count
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the partial Lean proof in [#4026](https://github.com/1337isnot1337/solved-conjectures/pull/4026) with Claude Opus 5.6. OpenAI Codex and Cinna Davis wrote the [original proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-spherical-triangles/PROOF.md).
+
 The Lean development proves the bound of the [written theorem](PROOF.md) from explicit hypotheses. One hypothesis is a published theorem. The others are steps of the written proof that have not been formalized. The upper bound $`O_\epsilon(n^{12/7+\epsilon})`$ is therefore only partially verified in Lean. The quadratic bound and both examples are proved without hypotheses.
 
 All names below are in the namespace `ErdosPurdySphericalTriangles`. The main file is [ErdosPurdySphericalTriangles.lean](../../lean/Conjectures/ErdosPurdySphericalTriangles.lean), and the other files are in the folder of the same name.

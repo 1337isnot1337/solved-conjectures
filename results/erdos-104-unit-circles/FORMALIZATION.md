@@ -1,5 +1,7 @@
 # Lean formalization of the unit-circle bounds on algebraic curves
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the partial Lean proof in [#4029](https://github.com/1337isnot1337/solved-conjectures/pull/4029) with Claude Opus 5.6. It covers the bounds for [three sites](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-104-unit-circles/ALGEBRAIC.md) and [two sites](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-104-unit-circles/TWO-SITES.md) on curves.
+
 Every theorem of the two written proofs, [all three sites on curves](ALGEBRAIC.md) and [two sites on curves](TWO-SITES.md), is proved in Lean from three published incidence theorems. These three theorems are explicit hypotheses, so the formalization is **partial**. The unrestricted subquadratic bound for Erdős problem 104 is not part of it.
 
 ## Statements

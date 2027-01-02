@@ -4,9 +4,25 @@
 
 New Lean modules prove [three sufficient conditions for a decomposition into transversal bases](results/rota-basis-common-reference-distance/FORMALIZATION.md): total exchange distance at most the rank, sparse dependencies, and the online choice of the last row. The unrestricted conjecture remains open.
 
+## 2 January 2027 — Lean proof of Berge’s strong path-partition statement for directed cographs
+
+New Lean modules prove [the strong path-partition statement for all directed cographs](results/berge-strong-directed-cographs/FORMALIZATION.md) at every parameter. The conjecture for all digraphs remains open.
+
+## 2 January 2027 — Partial Lean proof on stability for density sumsets
+
+New Lean modules prove [the answer to Ackelsberg and Richter’s Question 16.7](results/ackelsberg-richter-density-stability/FORMALIZATION.md) and its linear estimate from one published theorem, Griesmer's theorem on small sumsets in compact abelian groups, which is an explicit hypothesis. The finite comparison of local and cyclic sumsets is proved, with Green's arithmetic removal lemma.
+
+## 2 January 2027 — Partial Lean proof on the simplex and augmented Chow polynomials
+
+New Lean modules prove [the simplex conjecture for augmented Chow polynomials](results/augmented-chow-simplex-minimum/FORMALIZATION.md) from one published theorem, Karu's relative hard Lefschetz theorem for fans, which is an explicit hypothesis. The other cited theorems are proved, among them Ehrenborg's lifting theorem.
+
 ## 2 January 2027 — Partial Lean proof on unit circles through three points
 
 New Lean modules prove [the unit-circle bounds on algebraic curves](results/erdos-104-unit-circles/FORMALIZATION.md) from three published incidence theorems, which are explicit hypotheses. They cover the bounds for three sites on curves, for two sites on curves and for many covering curves.
+
+## 2 January 2027 — Lean proof of Chen’s prescribed-parity exact-one-marker conjecture
+
+New Lean modules prove [the packing and covering theorem for paths of prescribed parity](results/chen-prescribed-parity-exact-one-marker/FORMALIZATION.md), its cycle and signed forms, the necessity of congestion two and a lower bound of order t log t for the cover. Part of the development is ported from Jaaaayden's Lean proof of the parity-free theorem.
 
 ## 1 January 2027 — Lean proof of the Erdős–Purdy triangle maxima in even dimensions
 

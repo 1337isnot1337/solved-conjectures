@@ -6,6 +6,8 @@
 
 The following two bounds apply when the configuration has some algebraic structure. The curves may depend on the configuration, have singularities or consist of several components.
 
+For the partial Lean proof, please credit [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) with Claude Opus 5.6 ([#4029](https://github.com/1337isnot1337/solved-conjectures/pull/4029)).
+
 ## Two points on a curve
 
 Fix a curve of degree at most $`D`$ and allow $`P`$ to be arbitrary. The number of unit circles through at least three points of $`P`$ with **at least two** on the curve is
