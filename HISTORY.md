@@ -1,5 +1,9 @@
 # History
 
+## 2 January 2027 — Partial Lean proof on stability for density sumsets
+
+New Lean modules prove [the answer to Ackelsberg and Richter’s Question 16.7](results/ackelsberg-richter-density-stability/FORMALIZATION.md) and its linear estimate from one published theorem, Griesmer's theorem on small sumsets in compact abelian groups, which is an explicit hypothesis. The finite comparison of local and cyclic sumsets is proved, with Green's arithmetic removal lemma.
+
 ## 1 January 2027 — Lean proof of the Erdős–Purdy triangle maxima in even dimensions
 
 New Lean modules prove [the largest numbers of congruent and similar triangles in even dimensions at least six](results/erdos-purdy-triangle-shapes/FORMALIZATION.md) for all sufficiently large point sets, with the optimal shapes and point sets.

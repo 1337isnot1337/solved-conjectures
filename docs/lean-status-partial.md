@@ -239,3 +239,4 @@ These results have a Lean proof of part of the stated claim, or a proof that ass
 | Parlier on the entropy of curves with bounded self-intersection | Partial | [Scope](../results/geodesic-intersection-entropy/FORMALIZATION.md) |
 | Erdős–Purdy on similar triangles on a sphere | Partial | [Scope](../results/erdos-purdy-spherical-triangles/FORMALIZATION.md) |
 | Gyárfás’s nearly bipartite graph conjecture | Partial | [Scope](../results/gyarfas-nearly-bipartite/FORMALIZATION.md) |
+| Ackelsberg–Richter’s density sumset stability problem | Partial | [Scope](../results/ackelsberg-richter-density-stability/FORMALIZATION.md) |

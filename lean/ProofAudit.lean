@@ -21875,7 +21875,15 @@ run_cmd do
     `GyarfasNearlyBipartite.gatePairs_linked,
     `GyarfasNearlyBipartite.SplitConfiguration.mem_splitSolutions,
     `GyarfasNearlyBipartite.SplitConfiguration.outcome,
-    `GyarfasNearlyBipartite.splitConfiguration_of_mem]
+    `GyarfasNearlyBipartite.splitConfiguration_of_mem,
+    `AckelsbergRichterStability.stability,
+    `AckelsbergRichterStability.linear_stability,
+    `AckelsbergRichterStability.question_16_7,
+    `AckelsbergRichterStability.prefix_inequality,
+    `AckelsbergRichterStability.comparison,
+    `AckelsbergRichterStability.arith_removal,
+    `AckelsbergRichterStability.cyclic_input,
+    `AckelsbergRichterStability.dichotomy]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

@@ -13623,6 +13623,40 @@ modules=(
   Conjectures.GyarfasNearlyBipartite.Splits
   Conjectures.GyarfasNearlyBipartite.Transversal
   Conjectures.GyarfasNearlyBipartite
+  Conjectures.AckelsbergRichterStability.Arcs
+  Conjectures.AckelsbergRichterStability.Basic
+  Conjectures.AckelsbergRichterStability.Circle
+  Conjectures.AckelsbergRichterStability.Classes
+  Conjectures.AckelsbergRichterStability.Clusters
+  Conjectures.AckelsbergRichterStability.Comparison
+  Conjectures.AckelsbergRichterStability.Cyclic
+  Conjectures.AckelsbergRichterStability.Dichotomy
+  Conjectures.AckelsbergRichterStability.Energy
+  Conjectures.AckelsbergRichterStability.FinStep
+  Conjectures.AckelsbergRichterStability.Freeze
+  Conjectures.AckelsbergRichterStability.Gap
+  Conjectures.AckelsbergRichterStability.Grid
+  Conjectures.AckelsbergRichterStability.Griesmer
+  Conjectures.AckelsbergRichterStability.Hull
+  Conjectures.AckelsbergRichterStability.Kneser
+  Conjectures.AckelsbergRichterStability.Lengths
+  Conjectures.AckelsbergRichterStability.Limits
+  Conjectures.AckelsbergRichterStability.Parseval
+  Conjectures.AckelsbergRichterStability.Phase
+  Conjectures.AckelsbergRichterStability.PrefixInequality
+  Conjectures.AckelsbergRichterStability.Prefixes
+  Conjectures.AckelsbergRichterStability.Removal
+  Conjectures.AckelsbergRichterStability.Reverse
+  Conjectures.AckelsbergRichterStability.Rotation
+  Conjectures.AckelsbergRichterStability.RotationRepair
+  Conjectures.AckelsbergRichterStability.Rows
+  Conjectures.AckelsbergRichterStability.Scales
+  Conjectures.AckelsbergRichterStability.Shift
+  Conjectures.AckelsbergRichterStability.ShiftChoice
+  Conjectures.AckelsbergRichterStability.Sparse
+  Conjectures.AckelsbergRichterStability.SparseRepair
+  Conjectures.AckelsbergRichterStability.Strips
+  Conjectures.AckelsbergRichterStability
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

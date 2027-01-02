@@ -6405,6 +6405,10 @@ The Lean module [`ErdosPurdyTriangleShapes.lean`](../lean/Conjectures/ErdosPurdy
 
 The Lean module [`GyarfasNearlyBipartite.lean`](../lean/Conjectures/GyarfasNearlyBipartite.lean) proves that five deletions can be necessary, that five suffice for subdivided Möbius grids, and the finite calculations of the written proof. The bound for all nearly bipartite graphs is not proved in Lean. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/gyarfas-nearly-bipartite/FORMALIZATION.md).
 
+## Ackelsberg–Richter’s density sumset stability problem in Lean
+
+The Lean module [`AckelsbergRichterStability.lean`](../lean/Conjectures/AckelsbergRichterStability.lean) derives the answer to Question 16.7 and its linear estimate from one explicit hypothesis, Griesmer’s theorem on small sumsets in compact abelian groups. The local comparison, the prefix inequality and Green’s arithmetic removal lemma are proved. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/ackelsberg-richter-density-stability/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

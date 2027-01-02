@@ -1297,7 +1297,7 @@ These entries have later solutions, pending claims or earlier work that affects 
 
 | Result | Scope | Lean status | Evidence |
 | --- | --- | --- | --- |
-| [Ackelsberg–Richter’s density sumset stability problem](results/ackelsberg-richter-density-stability/) | Answers [Question 16.7](https://arxiv.org/pdf/2604.12864v1#page=113) for all allowed densities. Near equality along a sequence permits repair along a subsequence, preserving the two natural densities and attaining ordinary equality for the new sumset. For sufficiently small excess the repair cost is linear. | ⬜ Not formalized | [Proof](results/ackelsberg-richter-density-stability/PROOF.md) · [Linear bound](results/ackelsberg-richter-density-stability/LINEAR.md) · [Self-check and prior work](results/ackelsberg-richter-density-stability/REVIEW.md) · [Finite checks](results/ackelsberg-richter-density-stability/check.py) |
+| [Ackelsberg–Richter’s density sumset stability problem](results/ackelsberg-richter-density-stability/) | Answers [Question 16.7](https://arxiv.org/pdf/2604.12864v1#page=113) for all allowed densities. Near equality along a sequence permits repair along a subsequence, preserving the two natural densities and attaining ordinary equality for the new sumset. For sufficiently small excess the repair cost is linear. | Partial | [Proof](results/ackelsberg-richter-density-stability/PROOF.md) · [Linear bound](results/ackelsberg-richter-density-stability/LINEAR.md) · [Self-check and prior work](results/ackelsberg-richter-density-stability/REVIEW.md) · [Finite checks](results/ackelsberg-richter-density-stability/check.py) · [Lean scope](results/ackelsberg-richter-density-stability/FORMALIZATION.md) |
 
 ## Supersingular Drinfeld modules and isogeny spaces
 
