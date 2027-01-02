@@ -3026,4 +3026,12 @@ import Conjectures.RotaCommonReferenceDistance
 import Conjectures.MatroidBasisMatching
 import Conjectures.MubayiInitialInterval
 import Conjectures.Erdos813LocalTriangle
+import Conjectures.Erdos77RamseyLimit
+import Conjectures.BBKQProductMonotonicity
+import Conjectures.StrongColorability
+import Conjectures.SudakovDegenerateRamsey
+import Conjectures.GilbreathPrimeWindowSieve
+import Conjectures.Erdos84CycleSets
+import Conjectures.Erdos596EdgeRamsey
+import Conjectures.ErdosRuzsaPrimeCovers
 import Conjectures.ChromaticTuranSecondLayer
