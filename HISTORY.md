@@ -1,6 +1,10 @@
 # History
 
 
+## 2 January 2027 — Partial Lean proof of the power bound for rare distances
+
+New Lean modules prove [the lower bound for the number of rare distances](results/erdos-132-rare-distances/FORMALIZATION.md) in large planar sets and the theorems under incidence hypotheses. Two supplementary bounds have Brass's minimum-distance bound as an explicit hypothesis. Nearly linear growth remains open.
+
 ## 2 January 2027 — Partial Lean proof on Shapiro’s separated generators
 
 New Lean modules prove [several steps of the totally real bounds for Erdős 951](results/erdos-951-shapiro/FORMALIZATION.md): the separation of products in the signed construction, Schinzel's inequality for units, the bounds for quadratic fields and the constants. The uniform theorem is not proved in Lean. It is derived from three claims of the written proof that are explicit hypotheses.

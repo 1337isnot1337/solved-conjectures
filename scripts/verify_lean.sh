@@ -14223,6 +14223,38 @@ modules=(
   Conjectures.Erdos951Shapiro.Selberg
   Conjectures.Erdos951Shapiro.Signed
   Conjectures.Erdos951Shapiro
+  Conjectures.Erdos132RareDistances.Angular
+  Conjectures.Erdos132RareDistances.Basic
+  Conjectures.Erdos132RareDistances.Centres
+  Conjectures.Erdos132RareDistances.Chain
+  Conjectures.Erdos132RareDistances.ChainBound
+  Conjectures.Erdos132RareDistances.Circle
+  Conjectures.Erdos132RareDistances.ClosePair
+  Conjectures.Erdos132RareDistances.Conic
+  Conjectures.Erdos132RareDistances.Contacts
+  Conjectures.Erdos132RareDistances.ConvexOrder
+  Conjectures.Erdos132RareDistances.ConvexPairs
+  Conjectures.Erdos132RareDistances.CoreCount
+  Conjectures.Erdos132RareDistances.Diameter
+  Conjectures.Erdos132RareDistances.Examples
+  Conjectures.Erdos132RareDistances.Exceptional
+  Conjectures.Erdos132RareDistances.Excess
+  Conjectures.Erdos132RareDistances.Labels
+  Conjectures.Erdos132RareDistances.LongEdges
+  Conjectures.Erdos132RareDistances.Middle
+  Conjectures.Erdos132RareDistances.Pentagon
+  Conjectures.Erdos132RareDistances.Perimeter
+  Conjectures.Erdos132RareDistances.Plane
+  Conjectures.Erdos132RareDistances.Rate
+  Conjectures.Erdos132RareDistances.Rotation
+  Conjectures.Erdos132RareDistances.Separation
+  Conjectures.Erdos132RareDistances.Sharp
+  Conjectures.Erdos132RareDistances.ShortPair
+  Conjectures.Erdos132RareDistances.Squeeze
+  Conjectures.Erdos132RareDistances.Surplus
+  Conjectures.Erdos132RareDistances.Transfer
+  Conjectures.Erdos132RareDistances.Triples
+  Conjectures.Erdos132RareDistances
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

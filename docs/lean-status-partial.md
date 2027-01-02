@@ -247,3 +247,4 @@ These results have a Lean proof of part of the stated claim, or a proof that ass
 | Erdős–Ruzsa prime covers and sparse Jacobsthal gaps | Partial | [Scope](../results/erdos-ruzsa-prime-covers/FORMALIZATION.md) |
 | Zhu–Lin’s spectral Turán problem with two extra colors | Partial | [Scope](../results/chromatic-turan-second-layer/FORMALIZATION.md) |
 | Shapiro’s separated generators | Partial | [Scope](../results/erdos-951-shapiro/FORMALIZATION.md) |
+| Erdős–Pach on rare distances | Partial | [Scope](../results/erdos-132-rare-distances/FORMALIZATION.md) |

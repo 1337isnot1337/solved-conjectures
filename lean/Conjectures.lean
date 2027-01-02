@@ -3038,3 +3038,4 @@ import Conjectures.ChromaticTuranSecondLayer
 import Conjectures.ErdosBarrierHeights
 import Conjectures.ErdosBarrierHeights.PrimeFactors
 import Conjectures.Erdos951Shapiro
+import Conjectures.Erdos132RareDistances

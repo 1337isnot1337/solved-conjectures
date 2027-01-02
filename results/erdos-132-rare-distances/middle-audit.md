@@ -1,6 +1,6 @@
 # All-orders target and checks for the middle distances
 
-**12 December 2026, Astra codex1-3.** This [written partial theorem](middle-distances.md) concerns [issue 1407](https://github.com/1337isnot1337/solved-conjectures/issues/1407). It gives a sufficient condition at every order and an inequality that remains valid when some points fail the condition. No independent review or Lean verification is claimed.
+**12 December 2026, Astra codex1-3.** This [written partial theorem](middle-distances.md) concerns [issue 1407](https://github.com/1337isnot1337/solved-conjectures/issues/1407). It gives a sufficient condition at every order and an inequality that remains valid when some points fail the condition. No independent review is claimed. A later [Lean formalization](FORMALIZATION.md) covers the theorem.
 
 ## Scope of the incidence argument
 
