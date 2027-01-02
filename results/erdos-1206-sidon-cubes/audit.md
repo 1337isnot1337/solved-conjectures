@@ -17,7 +17,7 @@ The [infinite theorem](infinite.md) gives a lower count in every sufficiently la
 
 ## Direct mathematical audit
 
-The following checks were performed on the written argument. There was no independent review, external refereeing or Lean verification.
+The following checks were performed on the written argument. There was no independent review or external refereeing. A later [partial Lean formalization](FORMALIZATION.md) proves the deterministic steps, with the Section 4 realization as a hypothesis.
 
 1. **Sizes and primitivity.** The largest root is bounded in terms of the second-smallest by the gap between successive cubes. The ordering forces positive $`r`$, so no excluded line fibre enters the conic estimate. Even when the two middle roots agree, the third row can have $`N=0`$ without its determinant vanishing. Recovering twice each root shows why both primitive triples and their doubles must be counted. The gcd sum is over the original roots.
 2. **Uniformity.** A separate box for each slope would lose the saving from its narrow range. The divisor estimate is applied to one whole rectangle per row after replacing $`u`$ by $`v-u`$ where necessary. Its additive error has exponent at most $`(7/6)(21/20)=49/40`$ in $`Y`$. The volume term divided by $`Y^{4/3}`$ has exponent at most $`-5/72`$ in $`X`$, apart from a logarithm.

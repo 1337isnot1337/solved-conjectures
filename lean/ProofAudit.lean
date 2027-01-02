@@ -22006,7 +22006,20 @@ run_cmd do
     `Erdos813LocalTriangle.Good.edges_among,
     `Erdos813LocalTriangle.Good.improve_TT,
     `Erdos813LocalTriangle.Good.improve_MM,
-    `Erdos813LocalTriangle.Good.scale_edges]
+    `Erdos813LocalTriangle.Good.scale_edges,
+    `Erdos1206SidonCubes.main_of_phaseThinningOutcome,
+    `Erdos1206SidonCubes.provisional_collision_close,
+    `Erdos1206SidonCubes.three_fractions,
+    `Erdos1206SidonCubes.three_fractions_row_small,
+    `Erdos1206SidonCubes.three_rows_conic,
+    `Erdos1206SidonCubes.minors_dvd_nine,
+    `Erdos1206SidonCubes.sum_two_cubes_card_le,
+    `Erdos1206SidonCubes.diff_two_cubes_card_le,
+    `Erdos1206SidonCubes.deleteTops_cubeSidon,
+    `Erdos1206SidonCubes.weight_le,
+    `Erdos1206SidonCubes.top_lt_of_second_le,
+    `Erdos1206SidonCubes.collision_1729,
+    `Erdos1206SidonCubes.not_cubeSidon_1729]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

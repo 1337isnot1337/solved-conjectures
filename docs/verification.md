@@ -6441,6 +6441,10 @@ The Lean module [`MubayiInitialInterval.lean`](../lean/Conjectures/MubayiInitial
 
 The Lean module [`Erdos813LocalTriangle.lean`](../lean/Conjectures/Erdos813LocalTriangle.lean) proves that a graph with independence number A and neither a four-clique nor a Moser spindle has average degree at most a constant times A^(11/8), and the clique bound with exponent 8/19 that follows. No published theorem is assumed. The upper bounds of other authors are outside its scope. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-813-local-triangle/FORMALIZATION.md).
 
+## Erdős’s problem on Sidon subsets of cubes in Lean
+
+The Lean module [`Erdos1206SidonCubes.lean`](../lean/Conjectures/Erdos1206SidonCubes.lean) proves the deterministic phase analysis of Section 1, the three-fractions identities and row bounds, the divisor-count bounds for sums and differences of two cubes, the Section 4 deletion and the derivation of the density bound from the Section 4 realization. That realization, a claim of the note that needs the probabilistic and Fourier arguments, is the explicit hypothesis `PhaseThinningOutcome`. The two-small-roots proposition is stated but not proved. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-1206-sidon-cubes/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite
