@@ -3348,7 +3348,7 @@ Read the [counting proof](../results/erdos-700-binomial-gcd/exceptional.md) and 
 
 ## Mubayi’s non-jump interval question
 
-Read the [proof](../results/mubayi-initial-interval/PROOF.md) and [source comparison](../results/mubayi-initial-interval/REVIEW.md). Run `python3 results/mubayi-initial-interval/interval_check.py` for the rational inequalities, the coefficient box and small examples with expanded edges. The asymptotic argument is a written proof.
+Read the [proof](../results/mubayi-initial-interval/PROOF.md) and [source comparison](../results/mubayi-initial-interval/REVIEW.md). Run `python3 results/mubayi-initial-interval/interval_check.py` for the rational inequalities, the coefficient box and small examples with expanded edges. The [Lean formalization](../results/mubayi-initial-interval/FORMALIZATION.md) covers the full theorem, including the asymptotic argument.
 
 
 ## Green 27 and sets without unique sums
@@ -6432,6 +6432,10 @@ The Lean module [`RotaCommonReferenceDistance.lean`](../lean/Conjectures/RotaCom
 ## Erdős Matching Conjecture for matroid bases and covers in Lean
 
 The Lean module [`MatroidBasisMatching.lean`](../lean/Conjectures/MatroidBasisMatching.lean) proves the star-or-clique bound for matroid basis families, its equal-rank rainbow form, families covered by thresholds of bounded total cost, and matching-free unions of tests on a chain or with two cores. No published theorem is assumed. Arbitrary uniform families are outside its scope. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-matching-matroid-bases/FORMALIZATION.md).
+
+## Mubayi’s non-jump interval question in Lean
+
+The Lean module [`MubayiInitialInterval.lean`](../lean/Conjectures/MubayiInitialInterval.lean) proves that every point of an initial interval is a Turán density and not a jump, for every uniformity at least five and with one relative length for all of them. No published theorem is assumed. Densities beyond the initial interval are outside its scope. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/mubayi-initial-interval/FORMALIZATION.md).
 
 ## The separable derangement limit
 

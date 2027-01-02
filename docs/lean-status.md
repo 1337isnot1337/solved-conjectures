@@ -695,6 +695,7 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 | Chen’s prescribed-parity exact-one-marker conjecture | Complete | [Scope](../results/chen-prescribed-parity-exact-one-marker/FORMALIZATION.md) |
 | Rota’s basis conjecture: common-reference exchange distance | Complete | [Scope](../results/rota-basis-common-reference-distance/FORMALIZATION.md) |
 | Erdős Matching Conjecture for matroid bases and covers | Complete | [Scope](../results/erdos-matching-matroid-bases/FORMALIZATION.md) |
+| Mubayi’s non-jump interval question | Complete | [Scope](../results/mubayi-initial-interval/FORMALIZATION.md) |
 
 The full verification receipts are collected in [Lean verification checkpoints, part 1](lean-checkpoints-1.md), [Lean verification checkpoints, part 2](lean-checkpoints-2.md).
 

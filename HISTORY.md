@@ -1,5 +1,9 @@
 # History
 
+## 2 January 2027 — Lean proof of an initial interval of non-jumps from uniformity five
+
+New Lean modules prove [the initial interval theorem for Mubayi’s question](results/mubayi-initial-interval/FORMALIZATION.md) in every uniformity at least five, with one relative length for all of them. Mubayi’s question for larger densities remains open.
+
 ## 2 January 2027 — Lean proof of the Erdős matching bound for matroid bases and covers
 
 New Lean modules prove [the star-or-clique bound for matroid bases, covers, chains and two cores](results/erdos-matching-matroid-bases/FORMALIZATION.md), including the matroid union theorem that the written proof cites. The Erdős Matching Conjecture for arbitrary uniform families is outside their scope.
