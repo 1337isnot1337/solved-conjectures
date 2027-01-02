@@ -1,5 +1,7 @@
 # Lean formalization of the simplex minimum for augmented Chow polynomials
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the partial Lean proof in [#4030](https://github.com/1337isnot1337/solved-conjectures/pull/4030) with Claude Opus 5.6. Claude and Cinna Davis wrote the [original proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/augmented-chow-simplex-minimum/PROOF.md).
+
 The Lean proof covers Theorem A, Corollary B and Lemmas 1 to 7 of the [written proof](PROOF.md). It assumes one published theorem, [Karu's relative hard Lefschetz theorem](https://arxiv.org/abs/1710.06468), as the explicit hypothesis `KaruRHL`. So the formalization is partial. The other cited theorems are proved in Lean.
 
 [Main Lean file](../../lean/Conjectures/AugmentedChowSimplexMinimum.lean). All declarations are in the namespace `AugmentedChowSimplexMinimum`. The proofs use only the axioms `propext`, `Classical.choice` and `Quot.sound`.

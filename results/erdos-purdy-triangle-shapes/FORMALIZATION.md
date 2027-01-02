@@ -1,5 +1,7 @@
 # Lean formalization of the triangle counts in even dimensions
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the Lean proof in [#4027](https://github.com/1337isnot1337/solved-conjectures/pull/4027) with Claude Opus 5.6. OpenAI Codex and Cinna Davis wrote the [original proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-triangle-shapes/PROOF.md).
+
 Every statement of the theorem in §1 of the [proof](PROOF.md) is proved in Lean, together with the equality cases of §5, the table of §6 and the classification of §10. No published theorem is assumed. The equilateral formulas of Clemen, Dumitrescu and Liu are proved as well. The general statements hold for $`d=2r\ge6`$ and all sufficiently large $`n`$, where the threshold depends only on $`r`$. The exceptional cases and the table concern dimension six.
 
 ## Definitions
