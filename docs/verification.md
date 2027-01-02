@@ -6473,6 +6473,10 @@ The Lean module [`Erdos596EdgeRamsey.lean`](../lean/Conjectures/Erdos596EdgeRams
 
 The Lean module [`ErdosRuzsaPrimeCovers.lean`](../lean/Conjectures/ErdosRuzsaPrimeCovers.lean) proves the lower sieve for arbitrary residue classes of primes and the positive proportion left uncovered at bounded reciprocal cost. Mertens’ product theorem and Iwaniec’s linear sieve at the cube root are explicit hypotheses. The bounds for Jacobsthal’s function are not formalized. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-ruzsa-prime-covers/FORMALIZATION.md).
 
+## Erdős–Révész on exact visit counts
+
+The Lean module [`ErdosRevesOccupationCounts.lean`](../lean/Conjectures/ErdosRevesOccupationCounts.lean) models the walk under the fair-coin product measure and proves the deterministic local-time and crossing identities, the kernels (3) and (5), the confinement bound of PROOF §10 and the summable half of the block criterion. The divergent half and the limsup and liminf threshold formulas assume the note's variance estimate (1) as the explicit hypothesis `CriterionVarianceBound`. Theorems 1–3 and the results of BOUNDARY.md are recorded as statements only. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-revesz-occupation-counts/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite
