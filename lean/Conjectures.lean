@@ -3028,3 +3028,4 @@ import Conjectures.MubayiInitialInterval
 import Conjectures.Erdos813LocalTriangle
 import Conjectures.Erdos77RamseyLimit
 import Conjectures.BBKQProductMonotonicity
+import Conjectures.StrongColorability

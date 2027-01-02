@@ -13995,6 +13995,28 @@ modules=(
   Conjectures.BBKQProductMonotonicity.SineProduct
   Conjectures.BBKQProductMonotonicity.SineSums
   Conjectures.BBKQProductMonotonicity
+  Conjectures.StrongColorability.Arbitrary
+  Conjectures.StrongColorability.Batch
+  Conjectures.StrongColorability.Brouwer
+  Conjectures.StrongColorability.CellSampling
+  Conjectures.StrongColorability.Cells
+  Conjectures.StrongColorability.Color
+  Conjectures.StrongColorability.Coloring
+  Conjectures.StrongColorability.Comparable
+  Conjectures.StrongColorability.Fixed
+  Conjectures.StrongColorability.Hits
+  Conjectures.StrongColorability.Iterate
+  Conjectures.StrongColorability.Local
+  Conjectures.StrongColorability.Packing
+  Conjectures.StrongColorability.Prob
+  Conjectures.StrongColorability.RealRule
+  Conjectures.StrongColorability.Sample
+  Conjectures.StrongColorability.Sampling
+  Conjectures.StrongColorability.Search
+  Conjectures.StrongColorability.Stars
+  Conjectures.StrongColorability.Value
+  Conjectures.StrongColorability.Weights
+  Conjectures.StrongColorability
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

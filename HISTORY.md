@@ -1,5 +1,9 @@
 # History
 
+## 2 January 2027 — Lean proof on strong colorability at fixed partition width
+
+New Lean modules prove [the asymptotic value of the palette size for a given maximum degree and partition width](results/strong-colorability/FORMALIZATION.md), with the local sampling and packing theorems behind it. The exact strong colorability conjecture remains open.
+
 ## 2 January 2027 — Lean proof of two q-product positivity conjectures
 
 New Lean modules prove [Conjectures 5.1 and 5.2 of Banerjee, Bringmann and Keith](results/bbk-q-product-monotonicity/FORMALIZATION.md), with the finite computations and the saddle point estimate checked by the kernel.

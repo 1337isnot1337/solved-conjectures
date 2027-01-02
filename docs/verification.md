@@ -1908,7 +1908,7 @@ Run `python3 -I -B results/triangle-free-independence-ratio/check.py` from the r
 
 ## Strong colorability at fixed partition width
 
-Run `python3 -I -B results/strong-colorability/check.py` for the simultaneous search and leaf incidence checks on three pairs. The [sampling](../results/strong-colorability/LOCAL.md), [batch argument](../results/strong-colorability/PACKING.md) and [palette estimate](../results/strong-colorability/AUDIT.md) are written proofs. The exact conjecture remains open.
+Run `python3 -I -B results/strong-colorability/check.py` for the simultaneous search and leaf incidence checks on three pairs. The [sampling](../results/strong-colorability/LOCAL.md), [batch argument](../results/strong-colorability/PACKING.md) and [palette estimate](../results/strong-colorability/AUDIT.md) are written proofs, and all three are [proved in Lean](../results/strong-colorability/FORMALIZATION.md). The exact conjecture remains open.
 
 ## Essential subsets in integer bases
 
@@ -6448,6 +6448,10 @@ The Lean module [`Erdos77RamseyLimit.lean`](../lean/Conjectures/Erdos77RamseyLim
 ## Banerjee–Bringmann–Keith’s q-product positivity conjectures in Lean
 
 The Lean module [`BBKQProductMonotonicity.lean`](../lean/Conjectures/BBKQProductMonotonicity.lean) proves Conjectures 5.1 and 5.2 and the positivity theorem behind them. The coefficient computations run in the Lean kernel, and the saddle point estimate is proved with explicit constants. No published theorem is assumed. Some intermediate estimates differ from the written ones, and the five programs are not formalized as programs. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/bbk-q-product-monotonicity/FORMALIZATION.md).
+
+## Strong colorability at fixed partition width in Lean
+
+The Lean module [`StrongColorability.lean`](../lean/Conjectures/StrongColorability.lean) proves that the worst-case number of colors for maximum degree d and parts of at most k vertices is (1+o(1)) max(k, 2d), uniformly for k ≥ d ≥ 1, with the local sampling, packing and palette theorems. No published theorem is assumed. The exact conjecture with 2d colors is outside its scope. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/strong-colorability/FORMALIZATION.md).
 
 ## The separable derangement limit
 
