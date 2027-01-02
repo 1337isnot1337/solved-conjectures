@@ -1343,7 +1343,7 @@ These check integer reserves, group block counts, phase averages, walk identitie
 
 ## Erdős Matching Conjecture: matroid basis families
 
-[Matroid bases and covers](../results/erdos-matching-matroid-bases/). The written proofs cover matroid bases, thresholds of bounded total cost, Schubert matroid nonbases and unions of two tests. A [second Codex worker](https://github.com/1337isnot1337/solved-conjectures/pull/2470#issuecomment-7718646157) reviewed the arguments. These local proofs have no external refereeing or Lean verification. Rasmus Hjulskov’s [Lean theorem](https://github.com/rasmushjulskov/erdos-matching-conjecture/blob/ea93ec7369cd69b7a527b2a4f7c30b320c037902/proof/Statements.lean#L11-L18) gives the extremal value for ordinary uniform families in the full parameter range. The [endpoint checker](../results/erdos-matching-matroid-bases/check_endpoints.py) compares the normalization with exact threshold counts. The [cover checker](../results/erdos-matching-matroid-bases/check_covers.py) optimizes the finite allocations of the total cost and checks both scope examples. The [chain checker](../results/erdos-matching-matroid-bases/check_nested.py) compares the transfer formulas to direct counts and tests disjointness for two arbitrary cores.
+[Matroid bases and covers](../results/erdos-matching-matroid-bases/). The written proofs cover matroid bases, thresholds of bounded total cost, Schubert matroid nonbases and unions of two tests. A [second Codex worker](https://github.com/1337isnot1337/solved-conjectures/pull/2470#issuecomment-7718646157) reviewed the arguments. The [Lean formalization](../results/erdos-matching-matroid-bases/FORMALIZATION.md) covers these theorems. The written proofs have no external refereeing. Rasmus Hjulskov’s [Lean theorem](https://github.com/rasmushjulskov/erdos-matching-conjecture/blob/ea93ec7369cd69b7a527b2a4f7c30b320c037902/proof/Statements.lean#L11-L18) gives the extremal value for ordinary uniform families in the full parameter range. The [endpoint checker](../results/erdos-matching-matroid-bases/check_endpoints.py) compares the normalization with exact threshold counts. The [cover checker](../results/erdos-matching-matroid-bases/check_covers.py) optimizes the finite allocations of the total cost and checks both scope examples. The [chain checker](../results/erdos-matching-matroid-bases/check_nested.py) compares the transfer formulas to direct counts and tests disjointness for two arbitrary cores.
 
 ```sh
 python3 -I -B -O results/erdos-matching-matroid-bases/check_endpoints.py
@@ -6428,6 +6428,10 @@ The Lean module [`ChenPrescribedParityMarker.lean`](../lean/Conjectures/ChenPres
 ## Rota’s basis conjecture: common-reference exchange distance in Lean
 
 The Lean module [`RotaCommonReferenceDistance.lean`](../lean/Conjectures/RotaCommonReferenceDistance.lean) proves the decomposition at total exchange distance at most the rank, the sparse-dependency theorem with its vector family, and the online last-row theorem. No published theorem is assumed. The unrestricted conjecture and the classification of Latin-square obstructions are outside its scope. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/rota-basis-common-reference-distance/FORMALIZATION.md).
+
+## Erdős Matching Conjecture for matroid bases and covers in Lean
+
+The Lean module [`MatroidBasisMatching.lean`](../lean/Conjectures/MatroidBasisMatching.lean) proves the star-or-clique bound for matroid basis families, its equal-rank rainbow form, families covered by thresholds of bounded total cost, and matching-free unions of tests on a chain or with two cores. No published theorem is assumed. Arbitrary uniform families are outside its scope. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-matching-matroid-bases/FORMALIZATION.md).
 
 ## The separable derangement limit
 

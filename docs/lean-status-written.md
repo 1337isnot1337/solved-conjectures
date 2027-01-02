@@ -112,7 +112,6 @@ These results have no checked Lean proof of the stated claim or of a step in its
 | Erdős’s dissociated-subset problem | Not formalized | Written proofs cover [large sets](../results/erdos-963-dissociated-subsets/DENSE.md), the [uniform estimate](../results/erdos-963-dissociated-subsets/PROOF.md) and the [energy bound](../results/erdos-963-dissociated-subsets/ENERGY.md). The all-size floor bound remains open. Ozols’s external Lean proof covers divergence with stronger quantitative bounds. |
 | Consecutive governors and Erdős’s binomial divisibility problems | Not formalized | Written density theorems for two sites. Dai’s external Lean work on arbitrary lengths for 727 uses Elias’s proof of 396. The [proof audit and finite checks](../results/erdos-727-governor-pairs/pair-checks.md) distinguish the analytic input from local arithmetic computations. No independent review. |
 | Erdős’s problem on Sidon subsets of cubes | Not formalized | The [infinite construction](../results/erdos-1206-sidon-cubes/infinite.md) has a written proof. The [finite check](../results/erdos-1206-sidon-cubes/check.py) tests collision identities and height bounds. |
-| Erdős Matching Conjecture for matroid bases and covers | Not formalized | [Matroid basis families and covers by threshold conditions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-matching-matroid-bases/README.md). |
 | Linial’s path-partition conjecture: joins and substitutions | Not formalized | [Complete bidirected joins, module replacement and transfer through special quotients](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/linial-path-partition-join-closure/README.md). |
 | 1/3–2/3 conjecture | Not formalized | [Total variation for the law of a whole segment of a linear extension](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-third-two-thirds/README.md). |
 | Bollobás–Eldridge–Catlin conjecture | Not formalized | [Packing against matched clusters arranged in cycle factors](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bec-matched-triangle-factors/README.md). |
@@ -217,10 +216,6 @@ The [written proof](../results/stanley-joint-core-reconstruction/PROOF.md) relat
 ### Ryser’s Latin square conjecture
 
 The [approximate character theorem](../results/ryser-latin-square/) is a written partial result at odd orders. [Checks and limits](../results/ryser-latin-square/many-audit.md). A [second Codex worker](https://github.com/1337isnot1337/solved-conjectures/pull/2497#issuecomment-7718494722) reviewed the argument on 15 December 2026. No external refereeing or Lean verification.
-
-### Erdős Matching Conjecture: matroid basis families
-
-[Matroid bases and covers](../results/erdos-matching-matroid-bases/). The written proofs cover matroid bases, thresholds of bounded total cost, Schubert matroid nonbases and unions of two tests. A [second Codex worker](https://github.com/1337isnot1337/solved-conjectures/pull/2470#issuecomment-7718646157) reviewed the arguments. These local proofs have no external refereeing or Lean verification. Rasmus Hjulskov’s [Lean theorem](https://github.com/rasmushjulskov/erdos-matching-conjecture/blob/ea93ec7369cd69b7a527b2a4f7c30b320c037902/proof/Statements.lean#L11-L18) gives the extremal value for ordinary uniform families in the full parameter range.
 
 ### Alon–Tarsi conjecture: subclass counts and cuts
 

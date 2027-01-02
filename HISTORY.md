@@ -1,5 +1,9 @@
 # History
 
+## 2 January 2027 — Lean proof of the Erdős matching bound for matroid bases and covers
+
+New Lean modules prove [the star-or-clique bound for matroid bases, covers, chains and two cores](results/erdos-matching-matroid-bases/FORMALIZATION.md), including the matroid union theorem that the written proof cites. The Erdős Matching Conjecture for arbitrary uniform families is outside their scope.
+
 ## 2 January 2027 — Lean proof of Rota’s basis conjecture near a common reference basis
 
 New Lean modules prove [three sufficient conditions for a decomposition into transversal bases](results/rota-basis-common-reference-distance/FORMALIZATION.md): total exchange distance at most the rank, sparse dependencies, and the online choice of the last row. The unrestricted conjecture remains open.

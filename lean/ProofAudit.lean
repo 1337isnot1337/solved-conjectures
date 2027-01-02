@@ -21952,7 +21952,27 @@ run_cmd do
     `RotaCommonReferenceDistance.exists_latin_injOn,
     `RotaCommonReferenceDistance.not_exists_latin_injOn,
     `RotaCommonReferenceDistance.exists_bijection_avoiding,
-    `RotaCommonReferenceDistance.ncard_inter_avoid_mul_le]
+    `RotaCommonReferenceDistance.ncard_inter_avoid_mul_le,
+    `MatroidBasisMatching.exists_disjoint_bases_or_deficient,
+    `MatroidBasisMatching.rainbow_certificate,
+    `MatroidBasisMatching.feasible_realized,
+    `MatroidBasisMatching.monotone_objective_optimum,
+    `MatroidBasisMatching.ordinary_matroid_max,
+    `MatroidBasisMatching.rainbow_matroid_max,
+    `MatroidBasisMatching.ordinary_extremal,
+    `MatroidBasisMatching.capacity_bound,
+    `MatroidBasisMatching.additive_bound_of_two_le,
+    `MatroidBasisMatching.cover_bound,
+    `MatroidBasisMatching.cover_bound_attained,
+    `MatroidBasisMatching.matroid_union_bound,
+    `MatroidBasisMatching.chain_bound,
+    `MatroidBasisMatching.chain_bound_attained,
+    `MatroidBasisMatching.star_test,
+    `MatroidBasisMatching.clique_test,
+    `MatroidBasisMatching.two_core_bound,
+    `MatroidBasisMatching.chain_cover_two,
+    `MatroidBasisMatching.schubert_nonbases_bound,
+    `MatroidBasisMatching.tests_eq_schubert_nonbases]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
