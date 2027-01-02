@@ -22216,7 +22216,19 @@ run_cmd do
     `ChromaticTuranSecondLayer.single_bound,
     `ChromaticTuranSecondLayer.few_singles,
     `ChromaticTuranSecondLayer.exists_framed,
-    `ChromaticTuranSecondLayer.costL_add_degrees]
+    `ChromaticTuranSecondLayer.costL_add_degrees,
+    `SquareLatticeSaw.box_bracket,
+    `SquareLatticeSaw.tendsto_bw,
+    `SquareLatticeSaw.tendsto_mu,
+    `SquareLatticeSaw.one_le_bw_le_muTube_le_mu,
+    `SquareLatticeSaw.mu_le_bw_mul_rpow,
+    `SquareLatticeSaw.one_lt_bw_two_one,
+    `SquareLatticeSaw.submultiplicative_sawCount,
+    `SquareLatticeSaw.card_offsets_cut,
+    `SquareLatticeSaw.exists_offset,
+    `SquareLatticeSaw.short_exit_le,
+    `SquareLatticeSaw.W_cutSaws_le,
+    `SquareLatticeSaw.tendsto_muTube]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

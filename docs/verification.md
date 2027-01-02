@@ -6477,6 +6477,10 @@ The Lean module [`ErdosRuzsaPrimeCovers.lean`](../lean/Conjectures/ErdosRuzsaPri
 
 The Lean module [`ChromaticTuranSecondLayer.lean`](../lean/Conjectures/ChromaticTuranSecondLayer.lean) proves the unique spectral maximizer and the exact edge maximum when 3r ≥ 4k, the equality range for the leading costs, and the structure theorem with finite lists of spectral maximizers for every fixed pair of parameters. No published theorem is assumed. The algorithm that computes the threshold and the lists is not formalized. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/chromatic-turan-second-layer/FORMALIZATION.md).
 
+## Square-lattice connective constant (partial) in Lean
+
+The Lean module [`SquareLatticeSaw.lean`](../lean/Conjectures/SquareLatticeSaw.lean) proves the explicit bracket $`b_w\le\mu_{\mathrm{tube}}\le\mu\le b_w\,(4d^2w^{2d})^{1/w}`$ of Sections 1–3 in every dimension $`d\ge1`$ and width $`w\ge1`$, and the convergence $`b_w\to\mu`$. The entropy endpoint $`U_w`$ of Section 4, the rate of Section 5 and the locality theorem are not formalized. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/square-lattice-saw/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite
