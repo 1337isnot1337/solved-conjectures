@@ -1,5 +1,7 @@
 # Lean formalization for Gyárfás’s nearly bipartite graph conjecture
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed the partial Lean proof in [#4028](https://github.com/1337isnot1337/solved-conjectures/pull/4028) with Claude Opus 5.6. The [written proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gyarfas-nearly-bipartite/PROOF.md) treats the general case.
+
 **This is a partial formalization. The five-vertex bound for all finite graphs is not proved in Lean.** The [written proof](PROOF.md) of that bound uses published theorems of Slilaty, Randby and Lam and topological arguments in the projective plane, which are not formalized. The Lean theorems below have no extra hypotheses and do not assume any of these results.
 
 All names are in the namespace `GyarfasNearlyBipartite`. The [main module](../../lean/Conjectures/GyarfasNearlyBipartite.lean) imports the files linked below.

@@ -54,4 +54,6 @@ OpenAI Codex developed the proof and checked the geometric and arithmetic argume
 
 If you use this result, please credit OpenAI Codex and Cinna Davis, *The largest family of congruent or similar triangles in even dimensions* (2026). Cite <https://itsdavis.com/> and the proof at <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-triangle-shapes/PROOF.md>. Please cite Erdős and Purdy for the question, Clemen, Dumitrescu and Liu for the equilateral counts, and the original authors of other results you use. For author background, Cinna Davis's profiles are <https://github.com/1337isnot1337> and <https://x.com/1337isnot1337>.
 
+For the Lean proof, please credit [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) with Claude Opus 5.6 ([#4027](https://github.com/1337isnot1337/solved-conjectures/pull/4027)).
+
 </details>
