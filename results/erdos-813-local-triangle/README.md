@@ -4,6 +4,8 @@
 
 **Lean status:** full for the degree theorem and the clique bound below. The [Lean formalization](FORMALIZATION.md) assumes no published theorem.
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed this Lean formalization with Claude Opus 5.6 in [#4039](https://github.com/1337isnot1337/solved-conjectures/pull/4039).
+
 Let $`h(n)`$ be the minimum clique number over these graphs. On 19 December [Erdős Problem a Day](https://erdosproblemaday.com/day/813-seven-vertices-triangle-clique-number-polynomial-saving-lean-rebuilt) reported rebuilding Abhigita Kalaiyarasan’s Lean construction with $`h(n)\le n^{1/2-10^{-14}}`$ for all sufficiently large $`n`$. This gives the fixed power saving on the upper side. The lower bound here dates to 12 December. The optimal exponent remains undetermined.
 
 ## Why the exponent is 8/19

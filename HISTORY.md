@@ -1,12 +1,48 @@
 # History
 
+
 ## 2 January 2027 — Lean proof of the typical barrier heights
 
 New Lean modules prove [the joint limit law for the barrier heights of the numbers of prime factors, and the order of the divisor height in probability](results/erdos-barrier-heights/FORMALIZATION.md). Pointwise divergence, infinitely many barriers and conjectures (3) and (4) of Erdős's page remain open.
 
+## 2 January 2027 — Partial Lean proof of the chromatic Turán theorems
+
+New Lean modules prove [the unique spectral maximizer and the exact edge maximum](results/chromatic-turan-second-layer/FORMALIZATION.md) for graphs with bounded clique number and a prescribed number of extra colors, the sharp leading costs and the structure theorem. The lists of spectral maximizers exist in Lean; the algorithm that computes them is not formalized.
+
+## 2 January 2027 — Partial Lean proof for prime covers beyond the square root
+
+New Lean modules prove [the lower sieve for arbitrary residue classes of primes](results/erdos-ruzsa-prime-covers/FORMALIZATION.md) and the positive proportion left uncovered at bounded reciprocal cost. Mertens' product theorem and Iwaniec's linear sieve at the cube root are explicit hypotheses. The Jacobsthal bounds are not formalized.
+
+## 2 January 2027 — Partial Lean proof for finite and countable edge colors
+
+New Lean modules prove [the clique, cone and triangle results for Erdős 596](results/erdos-596-edge-ramsey/FORMALIZATION.md), including the Erdős–Rado theorem for pairs. One direction of the triangle classification has the girth Ramsey theorem of Reiher and Rödl as an explicit hypothesis. The general classification remains open.
+
+## 2 January 2027 — Lean proof of the bounds for the number of cycle sets
+
+New Lean modules prove [the power bound for Erdős 84](results/erdos-84-cycle-sets/FORMALIZATION.md), the lower bound, the sharp covering exponent for Hamiltonian graphs and the Katz–Tao projection theorem for rational slopes. Whether f(n)/2^(n/2) tends to infinity remains open.
+
+## 2 January 2027 — Partial Lean proof of the prime-window estimates for Gilbreath’s array
+
+New Lean modules prove [the sieve bound for fixed-depth blocks and the lacunary windows](results/gilbreath-prime-window-sieve/FORMALIZATION.md) from two published theorems, which are explicit hypotheses. The witness of 969 consecutive primes is checked without hypotheses. Gilbreath's conjecture remains open.
+## 2 January 2027 — Lean proof on strong colorability at fixed partition width
+
+New Lean modules prove [the asymptotic value of the palette size for a given maximum degree and partition width](results/strong-colorability/FORMALIZATION.md), with the local sampling and packing theorems behind it. The exact strong colorability conjecture remains open.
+
+## 2 January 2027 — Lean proof of two q-product positivity conjectures
+
+New Lean modules prove [Conjectures 5.1 and 5.2 of Banerjee, Bringmann and Keith](results/bbk-q-product-monotonicity/FORMALIZATION.md), with the finite computations and the saddle point estimate checked by the kernel.
+
+## 2 January 2027 — Lean proof of the Ramsey growth comparison and stability theorems
+
+New Lean modules prove [the comparison of diagonal Ramsey growth with balanced colourings and the deletion stability theorem](results/erdos-77-ramsey-limit/FORMALIZATION.md). The existence questions of Erdős 77 and 627 remain open.
+
 ## 2 January 2027 — Lean proof of the clique bound from local triangles
 
 New Lean modules prove [the lower bound with exponent 8/19](results/erdos-813-local-triangle/FORMALIZATION.md) for cliques in graphs where every seven vertices contain a triangle, and the degree theorem behind it. The optimal exponent in Erdős 813 remains open.
+
+## 2 January 2027 — Lean proof of a subquadratic exponent for degenerate Ramsey numbers
+
+New Lean modules prove [the bound for the Ramsey numbers of degenerate graphs](results/sudakov-degenerate-ramsey/FORMALIZATION.md), the two further estimates by order and by maximum degree, and the core lemma. Sudakov's conjecture, with a linear exponent, remains open.
 
 ## 2 January 2027 — Lean proof of an initial interval of non-jumps from uniformity five
 

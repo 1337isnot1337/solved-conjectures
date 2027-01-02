@@ -16,6 +16,6 @@ The [main estimate](missing-primes.md) measures the contribution of each prime m
 * [Exact finite checks](check_missing.py)
 * [Earlier shift and random-class results](../../docs/research-results/README.md#partial-results-on-open-erdős-problems) and [the common-shift estimate](../../docs/erdos-ruzsa-research.md)
 
-**Lean status:** none
+**Lean status:** partial. The [Lean formalization](FORMALIZATION.md) proves the main estimate and the statement above from two published theorems, which are explicit hypotheses. The Jacobsthal bounds are not formalized.
 
-Written proof with author self-audit and finite cross-checks. No independent review or Lean verification. [Issue 63](https://github.com/1337isnot1337/solved-conjectures/issues/63) tracks the general question.
+Written proof with author self-audit and finite cross-checks. No independent review. [Issue 63](https://github.com/1337isnot1337/solved-conjectures/issues/63) tracks the general question.

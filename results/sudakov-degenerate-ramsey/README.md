@@ -2,7 +2,8 @@
 
 **Partial result on [Sudakov's conjecture](https://github.com/1337isnot1337/solved-conjectures/issues/1610).**
 This is a written proof with [finite checks and an author audit](REVIEW.md).
-There is no Lean formalization. The proof has had no independent review.
+**Lean status:** full for the theorem below and the two further estimates. The
+[Lean formalization](FORMALIZATION.md) assumes no published theorem. The written proof has had no independent review.
 The [conjecture of Sudakov, §4](https://people.math.ethz.ch/~sudakovb/erdos-ramsey-problem.pdf#page=7)
 asks for a coefficient exponential in $`O(d)`$. It remains open.
 
