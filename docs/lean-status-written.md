@@ -126,7 +126,6 @@ These results have no checked Lean proof of the stated claim or of a step in its
 | Turán numbers of generalized stars | Not formalized | [Constant-factor estimates for degree lists and stabilization under padding](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/generalized-stars/README.md). |
 | Gilbreath’s conjecture: interior prime windows | Not formalized | [Sieve estimates for windows of consecutive primes](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gilbreath-prime-window-sieve/README.md). |
 | Mubayi’s non-jump interval question | Not formalized | [Initial intervals of non-jumps for uniformities five through nine, extending the known range from ten onward](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mubayi-initial-interval/README.md). |
-| Rota’s basis conjecture: common-reference exchange distance | Not formalized | [Sufficient conditions based on exchange distances to a common reference basis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rota-basis-common-reference-distance/README.md). |
 | Simultaneous Ulam decompositions in higher uniformity | Not formalized | [Simultaneous bounds for several simple uniform hypergraphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ulam-multiple-decompositions/README.md). |
 
 ## Notes on individual results
@@ -185,7 +184,7 @@ The [slope classification](../results/relay-initial-slope/) and [finite-length c
 
 ### Rota’s basis conjecture: common-reference exchange distance
 
-[Proof and audit](../results/rota-basis-common-reference-distance/PROOF.md). Latin completion and a rank-two repair handle total exchange distance at most n; the local lemma extends to superlinear defects and gives universal last rows under explicit sparsity hypotheses. Direct written audit only; no independent review or formal verification.
+[Proof and audit](../results/rota-basis-common-reference-distance/PROOF.md). Latin completion and a rank-two repair handle total exchange distance at most n; the local lemma extends to superlinear defects and gives universal last rows under explicit sparsity hypotheses. These theorems are now [proved in Lean](../results/rota-basis-common-reference-distance/FORMALIZATION.md).
 
 ### Erdős–Nešetřil conjecture
 

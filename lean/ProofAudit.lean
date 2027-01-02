@@ -21886,7 +21886,21 @@ run_cmd do
     `Erdos104UnitCircles.card_triplePoints_le,
     `Erdos104UnitCircles.exists_multiplicity,
     `Erdos104UnitCircles.unitCircles_finite,
-    `Erdos104UnitCircles.unitCirclesThrough_finite]
+    `Erdos104UnitCircles.unitCirclesThrough_finite,
+    `RotaCommonReferenceDistance.exists_isTransversalDecomposition_of_distance_le,
+    `RotaCommonReferenceDistance.exists_isExchangeLabelling,
+    `RotaCommonReferenceDistance.exists_isTransversalDecomposition_of_sparse,
+    `RotaCommonReferenceDistance.label_mem_closure_of_acyclic,
+    `RotaCommonReferenceDistance.exists_online_placement,
+    `RotaCommonReferenceDistance.online_completion,
+    `RotaCommonReferenceDistance.sparse_family_spec,
+    `RotaCommonReferenceDistance.sparse_family_fundCircuit,
+    `RotaCommonReferenceDistance.sparse_family_numbers,
+    `RotaCommonReferenceDistance.sparse_family_decomposes,
+    `RotaCommonReferenceDistance.exists_latin_injOn,
+    `RotaCommonReferenceDistance.not_exists_latin_injOn,
+    `RotaCommonReferenceDistance.exists_bijection_avoiding,
+    `RotaCommonReferenceDistance.ncard_inter_avoid_mul_le]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

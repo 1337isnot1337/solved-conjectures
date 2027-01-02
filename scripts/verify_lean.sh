@@ -13675,6 +13675,15 @@ modules=(
   Conjectures.Erdos104UnitCircles.TwoSites
   Conjectures.Erdos104UnitCircles.Witness
   Conjectures.Erdos104UnitCircles
+  Conjectures.RotaCommonReferenceDistance.Example
+  Conjectures.RotaCommonReferenceDistance.Exchange
+  Conjectures.RotaCommonReferenceDistance.Latin
+  Conjectures.RotaCommonReferenceDistance.Online
+  Conjectures.RotaCommonReferenceDistance.PermLLL
+  Conjectures.RotaCommonReferenceDistance.Reference
+  Conjectures.RotaCommonReferenceDistance.Shifts
+  Conjectures.RotaCommonReferenceDistance.Sparse
+  Conjectures.RotaCommonReferenceDistance
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

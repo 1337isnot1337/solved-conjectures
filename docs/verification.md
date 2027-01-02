@@ -1251,7 +1251,7 @@ The [series-length checks](https://github.com/1337isnot1337/solved-conjectures/b
 
 ## Rota’s basis conjecture: common-reference exchange distance
 
-[Proof and audit](../results/rota-basis-common-reference-distance/PROOF.md). Latin completion and a rank-two repair handle total exchange distance at most n; the local lemma extends to superlinear defects and gives universal last rows under explicit sparsity hypotheses. Direct written audit only; no independent review or formal verification.
+[Proof and audit](../results/rota-basis-common-reference-distance/PROOF.md). Latin completion and a rank-two repair handle total exchange distance at most n; the local lemma extends to superlinear defects and gives universal last rows under explicit sparsity hypotheses. The [Lean formalization](../results/rota-basis-common-reference-distance/FORMALIZATION.md) covers these theorems. The written proofs have no independent review.
 
 ## Erdős–Nešetřil conjecture
 
@@ -6408,6 +6408,10 @@ The Lean module [`GyarfasNearlyBipartite.lean`](../lean/Conjectures/GyarfasNearl
 ## Erdős’s unit-circle problem
 
 The Lean module [`Erdos104UnitCircles.lean`](../lean/Conjectures/Erdos104UnitCircles.lean) derives the unit-circle bounds for two or three sites on algebraic curves from three explicit hypotheses. These are the published theorems of Raz, Sharir and de Zeeuw, of Solymosi and Zahl, and of Sharir and Zahl. The unrestricted bound is outside its scope. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-104-unit-circles/FORMALIZATION.md).
+
+## Rota’s basis conjecture: common-reference exchange distance in Lean
+
+The Lean module [`RotaCommonReferenceDistance.lean`](../lean/Conjectures/RotaCommonReferenceDistance.lean) proves the decomposition at total exchange distance at most the rank, the sparse-dependency theorem with its vector family, and the online last-row theorem. No published theorem is assumed. The unrestricted conjecture and the classification of Latin-square obstructions are outside its scope. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/rota-basis-common-reference-distance/FORMALIZATION.md).
 
 ## The separable derangement limit
 

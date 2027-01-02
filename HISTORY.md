@@ -1,5 +1,9 @@
 # History
 
+## 2 January 2027 — Lean proof of Rota’s basis conjecture near a common reference basis
+
+New Lean modules prove [three sufficient conditions for a decomposition into transversal bases](results/rota-basis-common-reference-distance/FORMALIZATION.md): total exchange distance at most the rank, sparse dependencies, and the online choice of the last row. The unrestricted conjecture remains open.
+
 ## 2 January 2027 — Partial Lean proof on unit circles through three points
 
 New Lean modules prove [the unit-circle bounds on algebraic curves](results/erdos-104-unit-circles/FORMALIZATION.md) from three published incidence theorems, which are explicit hypotheses. They cover the bounds for three sites on curves, for two sites on curves and for many covering curves.
