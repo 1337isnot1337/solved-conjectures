@@ -6441,6 +6441,10 @@ The Lean module [`MubayiInitialInterval.lean`](../lean/Conjectures/MubayiInitial
 
 The Lean module [`Erdos813LocalTriangle.lean`](../lean/Conjectures/Erdos813LocalTriangle.lean) proves that a graph with independence number A and neither a four-clique nor a Moser spindle has average degree at most a constant times A^(11/8), and the clique bound with exponent 8/19 that follows. No published theorem is assumed. The upper bounds of other authors are outside its scope. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-813-local-triangle/FORMALIZATION.md).
 
+## Relay channels, initial slope and exponential converse in Lean
+
+The Lean module [`RelayInitialSlope.lean`](../lean/Conjectures/RelayInitialSlope.lean) proves the unit-slope criterion under stochastic degradation, the strict converse for a noisier binary relay, and the exponential converses at the one-auxiliary and two-auxiliary bounds for every finite relay channel. No published theorem is assumed. General relay capacity is outside its scope. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/relay-initial-slope/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

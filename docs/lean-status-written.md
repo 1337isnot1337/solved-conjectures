@@ -50,7 +50,6 @@ These results have no checked Lean proof of the stated claim or of a step in its
 | Cutoff and mixing profiles on expanders | Not formalized | [Gaussian mixtures and covers](../results/transitive-expander-cutoff/radial-profiles.md) and [construction for each delay law](../results/transitive-expander-cutoff/profile-realization.md). The examples use a prescribed start. The [orbit criterion](https://github.com/1337isnot1337/solved-conjectures/blob/821009333488f30d6d214a1e948ed5f1cbf6d62c/research/transitive-expander-cutoff/orbit-coupling.md) and the [class-count bound](https://github.com/1337isnot1337/solved-conjectures/blob/a34b85b4b48040f1cb7ecda1d74e927a6a728b43/research/transitive-expander-cutoff/reach.md) prove cutoff for some transitive families. |
 | Ramsey growth, balanced colourings and stability | Not formalized | [Integrated comparison](../results/erdos-77-ramsey-limit/proof.md) and [deletion theorem](../results/erdos-77-ramsey-limit/stability.md). The [finite check](../results/erdos-77-ramsey-limit/check.py) covers orders through five. |
 | Shannon capacity and the limits of finite product tests | Not formalized | [Gap reduction](../results/shannon-capacity/INITIAL-POWERS.md), [limits of bounded tests](../results/shannon-capacity/ALL-SPLITS.md) and [bounds for growing tests](../results/shannon-capacity/FINITE-CERTIFICATES.md). |
-| Relay channels, initial slope and exponential converse | Not formalized | [Written criterion](../results/relay-initial-slope/PROOF.md) for unit slope and strict linear converse under stochastic degradation and conditional independence. [Exponential converse](../results/relay-initial-slope/TWO-AUXILIARIES.md) for finite relay channels. |
 | Erdős–Tuza’s rainbow disjoint-triangles problem | Not formalized | [Computer-assisted proof](../results/erdos-tuza-rainbow-triangles/proof.md) for degree at least 104 per color. The [integer certificates](../results/erdos-tuza-rainbow-triangles/audit.md#verification-receipt) have standalone checks. |
 | Green 27 and sets without unique sums | Not formalized | [Written partial bound](../results/green-27-no-unique-sums/proof.md) with finite checks of sampling, forests, signed substitutions and determinants. No independent review. |
 | Square-lattice hard-core model (partial) | Not formalized | [Written criteria](../results/hard-core-square/) for a return to uniqueness, with finite checks of disagreement and insertion identities. |
@@ -173,7 +172,7 @@ The [reduction and finite test bounds](../results/shannon-capacity/) have writte
 
 ### Relay channels, initial slope and exponential converse
 
-The [slope classification](../results/relay-initial-slope/) and [finite-length converse](../results/relay-initial-slope/TWO-AUXILIARIES.md) have no Lean formalization. The [scope audit](../results/relay-initial-slope/AUDIT.md) distinguishes the slope criterion from the general relay capacity problem.
+The [slope classification](../results/relay-initial-slope/) and [finite-length converse](../results/relay-initial-slope/TWO-AUXILIARIES.md) have a [Lean formalization](../results/relay-initial-slope/FORMALIZATION.md). The [scope audit](../results/relay-initial-slope/AUDIT.md) distinguishes the slope criterion from the general relay capacity problem.
 
 ### Erdős–Nešetřil conjecture
 

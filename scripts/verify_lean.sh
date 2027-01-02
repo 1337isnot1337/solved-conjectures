@@ -13818,6 +13818,47 @@ modules=(
   Conjectures.Erdos813LocalTriangle.Select
   Conjectures.Erdos813LocalTriangle.Weights
   Conjectures.Erdos813LocalTriangle
+  Conjectures.RelayInitialSlope.Achieve
+  Conjectures.RelayInitialSlope.Bias
+  Conjectures.RelayInitialSlope.Binary
+  Conjectures.RelayInitialSlope.BlockConverse
+  Conjectures.RelayInitialSlope.BlockTest
+  Conjectures.RelayInitialSlope.Blockcode
+  Conjectures.RelayInitialSlope.Blocks
+  Conjectures.RelayInitialSlope.Clt
+  Conjectures.RelayInitialSlope.Compare
+  Conjectures.RelayInitialSlope.Component
+  Conjectures.RelayInitialSlope.Concave
+  Conjectures.RelayInitialSlope.Cone
+  Conjectures.RelayInitialSlope.Coupling
+  Conjectures.RelayInitialSlope.Deviation
+  Conjectures.RelayInitialSlope.Entropy
+  Conjectures.RelayInitialSlope.Examples
+  Conjectures.RelayInitialSlope.Exponent
+  Conjectures.RelayInitialSlope.ExponentMin
+  Conjectures.RelayInitialSlope.Extra
+  Conjectures.RelayInitialSlope.Linear
+  Conjectures.RelayInitialSlope.Main
+  Conjectures.RelayInitialSlope.Model
+  Conjectures.RelayInitialSlope.PiLaw
+  Conjectures.RelayInitialSlope.Primitive
+  Conjectures.RelayInitialSlope.Process
+  Conjectures.RelayInitialSlope.Rates
+  Conjectures.RelayInitialSlope.Reduction
+  Conjectures.RelayInitialSlope.Reference
+  Conjectures.RelayInitialSlope.Report
+  Conjectures.RelayInitialSlope.Slope
+  Conjectures.RelayInitialSlope.Spanning
+  Conjectures.RelayInitialSlope.Strict
+  Conjectures.RelayInitialSlope.Stronger
+  Conjectures.RelayInitialSlope.Test
+  Conjectures.RelayInitialSlope.TwoAux
+  Conjectures.RelayInitialSlope.TwoAuxConverse
+  Conjectures.RelayInitialSlope.TwoAuxEntropy
+  Conjectures.RelayInitialSlope.TwoAuxMax
+  Conjectures.RelayInitialSlope.TwoAuxRate
+  Conjectures.RelayInitialSlope.UnitSlope
+  Conjectures.RelayInitialSlope
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
