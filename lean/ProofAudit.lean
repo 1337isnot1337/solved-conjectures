@@ -22197,7 +22197,26 @@ run_cmd do
     `ErdosRuzsaPrimeCovers.sum_abs_lam_le,
     `ErdosRuzsaPrimeCovers.loss_uniform,
     `ErdosRuzsaPrimeCovers.crossing,
-    `ErdosRuzsaPrimeCovers.log_le_Gsum_all]
+    `ErdosRuzsaPrimeCovers.log_le_Gsum_all,
+    `ChromaticTuranSecondLayer.spectral_theorem,
+    `ChromaticTuranSecondLayer.simultaneous_maxima,
+    `ChromaticTuranSecondLayer.edge_theorem,
+    `ChromaticTuranSecondLayer.spec_structure,
+    `ChromaticTuranSecondLayer.edge_structure,
+    `ChromaticTuranSecondLayer.spectral_list,
+    `ChromaticTuranSecondLayer.edge_list,
+    `ChromaticTuranSecondLayer.cost_test,
+    `ChromaticTuranSecondLayer.isCostL_iff,
+    `ChromaticTuranSecondLayer.isCostW_iff,
+    `ChromaticTuranSecondLayer.forest_realized,
+    `ChromaticTuranSecondLayer.cost_lower,
+    `ChromaticTuranSecondLayer.minL_eq_iff,
+    `ChromaticTuranSecondLayer.minW_eq_iff,
+    `ChromaticTuranSecondLayer.list_bound,
+    `ChromaticTuranSecondLayer.single_bound,
+    `ChromaticTuranSecondLayer.few_singles,
+    `ChromaticTuranSecondLayer.exists_framed,
+    `ChromaticTuranSecondLayer.costL_add_degrees]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

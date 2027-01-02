@@ -1,6 +1,10 @@
 # History
 
 
+## 2 January 2027 — Partial Lean proof of the chromatic Turán theorems
+
+New Lean modules prove [the unique spectral maximizer and the exact edge maximum](results/chromatic-turan-second-layer/FORMALIZATION.md) for graphs with bounded clique number and a prescribed number of extra colors, the sharp leading costs and the structure theorem. The lists of spectral maximizers exist in Lean; the algorithm that computes them is not formalized.
+
 ## 2 January 2027 — Partial Lean proof for prime covers beyond the square root
 
 New Lean modules prove [the lower sieve for arbitrary residue classes of primes](results/erdos-ruzsa-prime-covers/FORMALIZATION.md) and the positive proportion left uncovered at bounded reciprocal cost. Mertens' product theorem and Iwaniec's linear sieve at the cube root are explicit hypotheses. The Jacobsthal bounds are not formalized.
