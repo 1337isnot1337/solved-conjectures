@@ -15,7 +15,9 @@ Start with the [theorem and proof map](INVERSION.md). The key is to weight the i
 - [Verification, authorship and earlier work](AUDIT.md)
 - [Tracking issue #1689](https://github.com/1337isnot1337/solved-conjectures/issues/1689)
 
-This computer-assisted written proof has author checks. There is no independent mathematical review or Lean verification. [Research commit](https://github.com/1337isnot1337/solved-conjectures/tree/ce703150d0bebe3e7908c0067f042cac239682ae/research/dukes-involution-inversions).
+This computer-assisted written proof has author checks. There is no independent mathematical review.
+
+**Lean status:** partial. The [Lean formalization](FORMALIZATION.md) proves the statement with its equality cases for $`4\le n\le131`$, the last 128 places for every $`n\ge132`$ and the first 60 places for every $`n\ge4096`$. The remaining range uses the note's finite certificate and analytic estimate as two explicit hypotheses. [Research commit](https://github.com/1337isnot1337/solved-conjectures/tree/ce703150d0bebe3e7908c0067f042cac239682ae/research/dukes-involution-inversions).
 
 ## Consequence for finite Coxeter groups
 

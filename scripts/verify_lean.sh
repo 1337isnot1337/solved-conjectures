@@ -14187,6 +14187,18 @@ modules=(
   Conjectures.ChromaticTuranSecondLayer.Witness
   Conjectures.ChromaticTuranSecondLayer.Written
   Conjectures.ChromaticTuranSecondLayer
+  Conjectures.DukesInvolutionInversions.Checker
+  Conjectures.DukesInvolutionInversions.Coefficients
+  Conjectures.DukesInvolutionInversions.LeftEnd
+  Conjectures.DukesInvolutionInversions.Ranks00To80
+  Conjectures.DukesInvolutionInversions.Ranks101To115
+  Conjectures.DukesInvolutionInversions.Ranks116To124
+  Conjectures.DukesInvolutionInversions.Ranks125To131
+  Conjectures.DukesInvolutionInversions.Ranks81To100
+  Conjectures.DukesInvolutionInversions.Recurrence
+  Conjectures.DukesInvolutionInversions.RightEnd
+  Conjectures.DukesInvolutionInversions.Statement
+  Conjectures.DukesInvolutionInversions
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

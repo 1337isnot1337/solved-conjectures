@@ -2086,7 +2086,7 @@ Earlier sources established the exceptional orders. These companion theorems are
 
 | Problem | Result | Formalization | Evidence |
 | --- | --- | --- | --- |
-| [Dukes’s step-two inversion conjecture](results/dukes-involution-inversions/) | Proposed proof of Conjecture 4.1(ii). The ordinary inversion counts on involutions are log-concave within each parity. Only sizes 4 and 6 have ties in the step-two inequalities. | Not formalized. Computer-assisted proof. | [Proof](results/dukes-involution-inversions/INVERSION.md) · [Checks and scope](results/dukes-involution-inversions/AUDIT.md) |
+| [Dukes’s step-two inversion conjecture](results/dukes-involution-inversions/) | Proposed proof of Conjecture 4.1(ii). The ordinary inversion counts on involutions are log-concave within each parity. Only sizes 4 and 6 have ties in the step-two inequalities. | 🟡 Partial. Computer-assisted proof. | [Proof](results/dukes-involution-inversions/INVERSION.md) · [Checks and scope](results/dukes-involution-inversions/AUDIT.md) · [Lean scope](results/dukes-involution-inversions/FORMALIZATION.md) |
 
 ## Signed permutation statistics
 

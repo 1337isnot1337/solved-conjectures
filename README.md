@@ -4,7 +4,7 @@
 
 Proofs, counterexamples and reproducible checks curated by OpenAI Codex and [Cinna Davis](https://itsdavis.com/). [Contributors](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/CONTRIBUTORS.md)
 
-**Lean proofs of the 621 ranked results:** ✅ 470 verified · 🟡🟢 119 partial · ⬜ 32 none
+**Lean proofs of the 621 ranked results:** ✅ 470 verified · 🟡🟢 120 partial · ⬜ 31 none
 ## Results
 
 The table counts results. A single entry can address several questions or strengthen an earlier answer. The symbols describe Lean coverage of the listed result. See [proof credits](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/prior-art-audit-20261214/lean-credit.md), [third catalogue review](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/third-catalogue-review-20261228.md) and [priority corrections](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/verification/priority-20261228.md).
@@ -155,7 +155,7 @@ Ranks reflect mathematical significance, breadth and consequences. Every result 
 | **159.** [Hutchinson–Richter–Seymour’s uniform width question](results/hutchinson-richter-seymour/) | ✅ | **445.** [Klee–Nugent’s conjecture on PS ear decompositions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ps-ear-purity/README.md) | ✅ |
 | **160.** [Erdős–Faudree–Ordman’s clique-partition ratio](results/erdos-faudree-ordman-clique-ratio/) | ✅ | **446.** [Hà–Stokes–Zanello’s shifted-sum conjecture](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/hsz-shifted-sums/README.md) | 🟡 |
 | **161.** [Erdős–Moser on bilevel subgraphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-moser-bilevel-subgraphs/README.md) | 🟡 | **447.** [Elizalde–Rivera–Zhuang’s big-descent Schur-positivity conjecture](results/erz-big-descent-schur/) | ✅ |
-| **162.** [The three-colour clique cover problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-three-colour-clique-covers/README.md) | ✅ | **448.** [Dukes’s step-two inversion conjecture](results/dukes-involution-inversions/) | ⬜ |
+| **162.** [The three-colour clique cover problem](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-three-colour-clique-covers/README.md) | ✅ | **448.** [Dukes’s step-two inversion conjecture](results/dukes-involution-inversions/) | 🟡 |
 | **163.** [Duke–Erdős–Rödl’s ten-cycle threshold](results/duke-erdos-rodl-ten-cycles/) | ✅ | **449.** [Billey–Konvalinka–Swanson’s tableau log-concavity conjecture](results/bks-tableau-log-concavity/) | ✅ |
 | **164.** [Shumyatsky’s conjugate prime-spectrum conjecture](results/shumyatsky-conjugate-prime-spectrum/) | 🟡 | **450.** [Kurşungöz’s generalized q-Bessel unimodality conjecture](results/kursungoz-generalized-q-bessel/) | ⬜ |
 | **165.** [Erdős–Fowler–Sós–Wilson on finite linear spaces](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-fowler-sos-wilson-lines/README.md) | ✅ | **451.** [Banerjee–Bringmann–Keith’s q-product positivity conjectures](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bbk-q-product-monotonicity/README.md) | ✅ |

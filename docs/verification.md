@@ -6477,6 +6477,10 @@ The Lean module [`ErdosRuzsaPrimeCovers.lean`](../lean/Conjectures/ErdosRuzsaPri
 
 The Lean module [`ChromaticTuranSecondLayer.lean`](../lean/Conjectures/ChromaticTuranSecondLayer.lean) proves the unique spectral maximizer and the exact edge maximum when 3r ≥ 4k, the equality range for the leading costs, and the structure theorem with finite lists of spectral maximizers for every fixed pair of parameters. No published theorem is assumed. The algorithm that computes the threshold and the lists is not formalized. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/chromatic-turan-second-layer/FORMALIZATION.md).
 
+## Dukes’s step-two inversion conjecture
+
+The Lean module [`DukesInvolutionInversions.lean`](../lean/Conjectures/DukesInvolutionInversions.lean) proves the step-two inequalities and their equality classification for $`4\le n\le131`$ by kernel computation, the strict inequality at the last 128 places for every $`n\ge132`$ and at the first 60 places for every $`n\ge4096`$, and the generating-function recurrence. The remaining range rests on two claims of the note itself, its C++ certificate for $`132\le n\le4095`$ and its analytic estimate for $`n\ge4096`$, which enter as the explicit hypotheses `CertificateClaim` and `AnalyticClaim`. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/dukes-involution-inversions/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite
