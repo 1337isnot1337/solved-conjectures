@@ -2568,7 +2568,7 @@ The Lean module [`Erdos404FactorialSums.lean`](../lean/Conjectures/Erdos404Facto
 
 ## Erdős–Graham on approximation by unit fractions
 
-Run `python3 -I -O -B results/erdos-312-unit-fractions/verify.py` to check the lifting of subsums through compression, the count by cofactors, and the mean and variance of the mixture on finite examples. The general bound and the prime reduction use the [written proofs](../results/erdos-312-unit-fractions/).
+Run `python3 -I -O -B results/erdos-312-unit-fractions/verify.py` to check the lifting of subsums through compression, the count by cofactors, and the mean and variance of the mixture on finite examples. The general bound and the prime reduction use the [written proofs](../results/erdos-312-unit-fractions/). A [partial Lean formalization](../results/erdos-312-unit-fractions/FORMALIZATION.md) proves the reductions and derives the bounds from the analytic estimates, which it assumes.
 
 Run the two additional checks with assertions enabled.
 
@@ -6440,6 +6440,10 @@ The Lean module [`MubayiInitialInterval.lean`](../lean/Conjectures/MubayiInitial
 ## Erdős–Hajnal local triangles and global cliques in Lean
 
 The Lean module [`Erdos813LocalTriangle.lean`](../lean/Conjectures/Erdos813LocalTriangle.lean) proves that a graph with independence number A and neither a four-clique nor a Moser spindle has average degree at most a constant times A^(11/8), and the clique bound with exponent 8/19 that follows. No published theorem is assumed. The upper bounds of other authors are outside its scope. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-813-local-triangle/FORMALIZATION.md).
+
+## Erdős–Graham on approximation by unit fractions in Lean
+
+The Lean module [`Erdos312UnitFractions.lean`](../lean/Conjectures/Erdos312UnitFractions.lean) proves the compression and cofactor reductions, the equivalence with the prime and source forms, and Kovač's example. **The headline bounds are derived from four analytic estimates of the written note, which are explicit hypotheses and are not proved.** It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-312-unit-fractions/FORMALIZATION.md).
 
 ## The separable derangement limit
 
