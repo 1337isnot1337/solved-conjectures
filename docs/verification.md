@@ -1213,7 +1213,7 @@ The [radial comparison](../results/transitive-expander-cutoff/radial-profiles.md
 
 ## Ramsey growth, balanced colourings and stability
 
-Run `python3 -I -B results/erdos-77-ramsey-limit/check.py`. The [checker](../results/erdos-77-ramsey-limit/check.py) enumerates 1,099 labelled graphs through order five and tests the finite covering bounds, telescoping identity and both inverse sums with exact arithmetic. The [area estimate](../results/erdos-77-ramsey-limit/proof.md) and [stability argument](../results/erdos-77-ramsey-limit/stability.md) are analytic. The [audit](../results/erdos-77-ramsey-limit/audit.md) credits Henriksson’s product endpoint formulas and records the scope of the second reading.
+Run `python3 -I -B results/erdos-77-ramsey-limit/check.py`. The [checker](../results/erdos-77-ramsey-limit/check.py) enumerates 1,099 labelled graphs through order five and tests the finite covering bounds, telescoping identity and both inverse sums with exact arithmetic. The [area estimate](../results/erdos-77-ramsey-limit/proof.md) and [stability argument](../results/erdos-77-ramsey-limit/stability.md) are analytic, and both are [proved in Lean](../results/erdos-77-ramsey-limit/FORMALIZATION.md). The [audit](../results/erdos-77-ramsey-limit/audit.md) credits Henriksson’s product endpoint formulas and records the scope of the second reading.
 
 ## Shannon capacity and the limits of finite product tests
 
@@ -6420,6 +6420,10 @@ The Lean module [`AckelsbergRichterStability.lean`](../lean/Conjectures/Ackelsbe
 ## Berge’s strong path-partition conjecture: directed cographs in Lean
 
 The Lean module [`BergeStrongDirectedCographs.lean`](../lean/Conjectures/BergeStrongDirectedCographs.lean) proves the strong path-partition statement for every directed cograph, every parameter and every specified optimal partition. No published theorem is assumed. The conjecture for all digraphs is outside its scope. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/berge-strong-directed-cographs/FORMALIZATION.md).
+
+## Ramsey growth, balanced colourings and stability in Lean
+
+The Lean module [`Erdos77RamseyLimit.lean`](../lean/Conjectures/Erdos77RamseyLimit.lean) proves the area identity, the three equivalent conditions for a subexponential gap, the weighted statistics, the deletion stability theorem and the characterization at the upper diagonal exponent. No published theorem is assumed. The existence of the limit in Erdős 77 is neither proved nor assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-77-ramsey-limit/FORMALIZATION.md).
 
 ## The separable derangement limit
 

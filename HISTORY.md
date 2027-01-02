@@ -1,5 +1,9 @@
 # History
 
+## 2 January 2027 — Lean proof of the Ramsey growth comparison and stability theorems
+
+New Lean modules prove [the comparison of diagonal Ramsey growth with balanced colourings and the deletion stability theorem](results/erdos-77-ramsey-limit/FORMALIZATION.md). The existence questions of Erdős 77 and 627 remain open.
+
 ## 2 January 2027 — Lean proof of Berge’s strong path-partition statement for directed cographs
 
 New Lean modules prove [the strong path-partition statement for all directed cographs](results/berge-strong-directed-cographs/FORMALIZATION.md) at every parameter. The conjecture for all digraphs remains open.
