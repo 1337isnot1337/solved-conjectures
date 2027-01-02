@@ -22006,7 +22006,14 @@ run_cmd do
     `Erdos813LocalTriangle.Good.edges_among,
     `Erdos813LocalTriangle.Good.improve_TT,
     `Erdos813LocalTriangle.Good.improve_MM,
-    `Erdos813LocalTriangle.Good.scale_edges]
+    `Erdos813LocalTriangle.Good.scale_edges,
+    `Erdos288HarmonicIntervals.disjointSolutions_finite,
+    `Erdos288HarmonicIntervals.eventually_scale,
+    `Erdos288HarmonicIntervals.total_one_finite,
+    `Erdos288HarmonicIntervals.overlapping_integral_iff,
+    `Erdos288HarmonicIntervals.small_solution,
+    `Erdos288HarmonicIntervals.eventually_bertrandPrimes_lower,
+    `Erdos288HarmonicIntervals.two_three_six_mem]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

@@ -6441,6 +6441,10 @@ The Lean module [`MubayiInitialInterval.lean`](../lean/Conjectures/MubayiInitial
 
 The Lean module [`Erdos813LocalTriangle.lean`](../lean/Conjectures/Erdos813LocalTriangle.lean) proves that a graph with independence number A and neither a four-clique nor a Moser spindle has average degree at most a constant times A^(11/8), and the clique bound with exponent 8/19 that follows. No published theorem is assumed. The upper bounds of other authors are outside its scope. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-813-local-triangle/FORMALIZATION.md).
 
+## Erdős–Graham on two harmonic intervals in Lean
+
+The Lean module [`Erdos288HarmonicIntervals.lean`](../lean/Conjectures/Erdos288HarmonicIntervals.lean) proves the deduction of the finiteness theorem for disjoint pairs with a slowly growing integer total, and the case of total one, from named hypotheses. The hypotheses are the note's separation theorem (not formalized), Sylvester's theorem, the Baker–Harman–Pintz theorem and a Sander-type bound in the range $`n\ge k^{3/2}`$ used by the README, which is stronger than Sander's theorem as the cited survey states it. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-288-harmonic-intervals/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite
