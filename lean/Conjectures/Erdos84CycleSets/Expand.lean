@@ -149,7 +149,7 @@ lemma exists_region (H : SimpleGraph V) {U : Finset V} {L D : ℕ} (hL : 1 ≤ L
     refine le_of_mul_le_mul_right (le_trans ?_ h1) h5
     rw [hp, Real.rpow_add h2, Real.rpow_one]
     have h3 : (#U : ℝ) ^ (1 / l) ≤ 2 := by
-      calc (#U : ℝ) ^ (1 / l) ≤ ((2 : ℝ) ^ L) ^ (1 / l) := 
+      calc (#U : ℝ) ^ (1 / l) ≤ ((2 : ℝ) ^ L) ^ (1 / l) :=
             Real.rpow_le_rpow (Nat.cast_nonneg _) (by exact_mod_cast hU) (by positivity)
         _ = 2 := by
             rw [← Real.rpow_natCast, ← Real.rpow_mul (by norm_num), ← hl, mul_one_div_cancel

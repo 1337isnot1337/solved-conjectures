@@ -2,7 +2,7 @@
 
 **Status:** Partial result on an open problem.
 
-**Lean status:** none. Direct written audit only; no independent review or priority claim.
+**Lean status:** partial. The [Lean formalization](FORMALIZATION.md) proves both theorems from two published theorems, which are explicit hypotheses, and checks the finite witness below without hypotheses. Direct written audit only; no independent review or priority claim.
 
 For the actual consecutive primes, a sieve gives a power of logarithmic rarity for small or two-valued row blocks at every fixed depth and window length. Lacunary consecutive-prime tuples give a contrasting family of arbitrarily large positive interior windows. Neither statement controls the growing-depth left diagonal.
 

@@ -13,6 +13,8 @@ Mubayi asked whether **every** number from the threshold up to one is a non-jump
 
 **Lean status:** full for the initial interval theorem. Written proof with finite arithmetic checks. The [Lean formalization](FORMALIZATION.md) proves the theorem without assuming a published result. There is no independent mathematical review or external refereeing.
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed this Lean formalization with Claude Opus 5.6 in [#4038](https://github.com/1337isnot1337/solved-conjectures/pull/4038).
+
 ## Citation
 
 If you use this result, please credit the authors of the cited constructions and cite [Cinna Davis](https://itsdavis.com/) and [the specific proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mubayi-initial-interval/PROOF.md). For author context, see [GitHub](https://github.com/1337isnot1337) and [X](https://x.com/1337isnot1337).

@@ -697,6 +697,10 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 | Erdős Matching Conjecture for matroid bases and covers | Complete | [Scope](../results/erdos-matching-matroid-bases/FORMALIZATION.md) |
 | Mubayi’s non-jump interval question | Complete | [Scope](../results/mubayi-initial-interval/FORMALIZATION.md) |
 | Erdős–Hajnal local triangles and global cliques | Complete | [Scope](../results/erdos-813-local-triangle/FORMALIZATION.md) |
+| Ramsey growth, balanced colourings and stability | Complete | [Scope](../results/erdos-77-ramsey-limit/FORMALIZATION.md) |
+| Banerjee–Bringmann–Keith’s q-product positivity conjectures | Complete | [Scope](../results/bbk-q-product-monotonicity/FORMALIZATION.md) |
+| Strong colorability at fixed partition width | Complete | [Scope](../results/strong-colorability/FORMALIZATION.md) |
+| Sudakov’s conjecture on degenerate Ramsey numbers | Complete | [Scope](../results/sudakov-degenerate-ramsey/FORMALIZATION.md) |
 | Erdős–Faudree on the number of cycle sets (Erdős 84) | Complete | [Scope](../results/erdos-84-cycle-sets/FORMALIZATION.md) |
 
 The full verification receipts are collected in [Lean verification checkpoints, part 1](lean-checkpoints-1.md), [Lean verification checkpoints, part 2](lean-checkpoints-2.md).
