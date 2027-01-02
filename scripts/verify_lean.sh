@@ -13833,6 +13833,7 @@ modules=(
   Conjectures.Erdos77RamseyLimit.Statistics
   Conjectures.Erdos77RamseyLimit.Weights
   Conjectures.Erdos77RamseyLimit
+  Conjectures.Erdos1206SidonCubes
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

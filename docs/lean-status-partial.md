@@ -242,3 +242,4 @@ These results have a Lean proof of part of the stated claim, or a proof that ass
 | Erdős’s unit-circle problem | Partial | [Scope](../results/erdos-104-unit-circles/FORMALIZATION.md) |
 | Faustini–Ferroni–Piazza’s simplex conjecture for augmented Chow polynomials | Partial | [Scope](../results/augmented-chow-simplex-minimum/FORMALIZATION.md) |
 | Ackelsberg–Richter’s density sumset stability problem | Partial | [Scope](../results/ackelsberg-richter-density-stability/FORMALIZATION.md) |
+| Erdős’s problem on Sidon subsets of cubes | Partial | [Scope](../results/erdos-1206-sidon-cubes/FORMALIZATION.md) |
