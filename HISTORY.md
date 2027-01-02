@@ -1,5 +1,9 @@
 # History
 
+## 2 January 2027 — Partial Lean proof on the simplex and augmented Chow polynomials
+
+New Lean modules prove [the simplex conjecture for augmented Chow polynomials](results/augmented-chow-simplex-minimum/FORMALIZATION.md) from one published theorem, Karu's relative hard Lefschetz theorem for fans, which is an explicit hypothesis. The other cited theorems are proved, among them Ehrenborg's lifting theorem.
+
 ## 1 January 2027 — Partial Lean proof on similar triangles on a sphere
 
 New Lean modules prove [a quadratic upper bound and the lower bound for similar triangles on a sphere](results/erdos-purdy-spherical-triangles/FORMALIZATION.md). The stronger upper bound of the written proof is derived from six explicit hypotheses and is not fully proved in Lean.

@@ -6397,6 +6397,10 @@ The Lean module [`PartialCubeProfiles.lean`](../lean/Conjectures/PartialCubeProf
 
 The Lean module [`ErdosPurdySphericalTriangles.lean`](../lean/Conjectures/ErdosPurdySphericalTriangles.lean) proves a quadratic upper bound and a lower bound of order n^(4/3). It derives the bound with exponent 12/7 + ε from six explicit hypotheses: one published theorem and five steps of the written proof that are not formalized. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-purdy-spherical-triangles/FORMALIZATION.md).
 
+## Faustini–Ferroni–Piazza’s simplex conjecture for augmented Chow polynomials in Lean
+
+The Lean module [`AugmentedChowSimplexMinimum.lean`](../lean/Conjectures/AugmentedChowSimplexMinimum.lean) derives the simplex conjecture of Faustini, Ferroni and Piazza from one explicit hypothesis, Karu's relative hard Lefschetz theorem for fans. Ehrenborg's lifting theorem and the other cited results are proved. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/augmented-chow-simplex-minimum/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

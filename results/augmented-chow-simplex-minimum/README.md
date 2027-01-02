@@ -42,4 +42,4 @@ cd results/augmented-chow-simplex-minimum
 python3 -I -B check_simplex.py
 ```
 
-Nothing here is formalized in Lean or externally refereed. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/augmented-chow-simplex-minimum/AUDIT.md) records the readings and the search for earlier work.
+**Lean status:** partial. The [Lean formalization](FORMALIZATION.md) proves the conjecture from one published theorem, Karu's relative hard Lefschetz theorem for fans, which is an explicit hypothesis. The result is not externally refereed. The [audit](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/augmented-chow-simplex-minimum/AUDIT.md) records the readings and the search for earlier work.
