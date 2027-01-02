@@ -22045,7 +22045,27 @@ run_cmd do
     `Erdos77RamseyLimit.deletion_needed,
     `Erdos77RamseyLimit.r_eq,
     `Erdos77RamseyLimit.q_eq,
-    `Erdos77RamseyLimit.R_three_three]
+    `Erdos77RamseyLimit.R_three_three,
+    `ErdosRevesOccupationCounts.sum_mul_f,
+    `ErdosRevesOccupationCounts.exists_small_level,
+    `ErdosRevesOccupationCounts.f_succ_eq_zero,
+    `ErdosRevesOccupationCounts.readme_example,
+    `ErdosRevesOccupationCounts.count_from_one,
+    `ErdosRevesOccupationCounts.two_L_eq,
+    `ErdosRevesOccupationCounts.up_sub_down,
+    `ErdosRevesOccupationCounts.B_eq_of_pos,
+    `ErdosRevesOccupationCounts.L_eq_middle,
+    `ErdosRevesOccupationCounts.hasSum_P,
+    `ErdosRevesOccupationCounts.hasSum_Q,
+    `ErdosRevesOccupationCounts.not_summable_Ppow_zero_zero,
+    `ErdosRevesOccupationCounts.confinement,
+    `ErdosRevesOccupationCounts.W_words,
+    `ErdosRevesOccupationCounts.frequently_iff_blocks,
+    `ErdosRevesOccupationCounts.block_test_summable,
+    `ErdosRevesOccupationCounts.block_frequency_summable,
+    `ErdosRevesOccupationCounts.block_frequency_theorem,
+    `ErdosRevesOccupationCounts.limsup_criterion,
+    `ErdosRevesOccupationCounts.liminf_criterion]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

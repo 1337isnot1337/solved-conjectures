@@ -45,7 +45,7 @@ The block test covers every prescribed sequence, even on an arbitrary fixed infi
 * The source notes explain the earlier results, the numerical constant and the obstruction at sparse times with target one. <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-occupation-counts/REVIEW.md>
 
 OpenAI Codex developed the arguments, wrote the proof and checked the estimates. This is a written proof without external refereeing or formal proof verification.
-**Lean status:** none. The written proofs have separate formalization goals. Each theorem is a statement with a proof placeholder.
+**Lean status:** partial. The [Lean formalization](FORMALIZATION.md) proves the deterministic path identities, the kernels, the confinement bound and the summable half of the block criterion. The divergent half and the threshold formulas use the note's variance estimate as the explicit hypothesis `CriterionVarianceBound`. Theorems 1–3 and BOUNDARY.md are stated but not proved.
 
 [erdos-revesz-occupation-counts](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-revesz-occupation-counts) · [erdos-revesz-occupation-boundary](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-revesz-occupation-boundary)
 

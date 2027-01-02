@@ -6445,6 +6445,10 @@ The Lean module [`Erdos813LocalTriangle.lean`](../lean/Conjectures/Erdos813Local
 
 The Lean module [`Erdos77RamseyLimit.lean`](../lean/Conjectures/Erdos77RamseyLimit.lean) proves the area identity, the three equivalent conditions for a subexponential gap, the weighted statistics, the deletion stability theorem and the characterization at the upper diagonal exponent. No published theorem is assumed. The existence of the limit in Erdős 77 is neither proved nor assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-77-ramsey-limit/FORMALIZATION.md).
 
+## Erdős–Révész on exact visit counts
+
+The Lean module [`ErdosRevesOccupationCounts.lean`](../lean/Conjectures/ErdosRevesOccupationCounts.lean) models the walk under the fair-coin product measure and proves the deterministic local-time and crossing identities, the kernels (3) and (5), the confinement bound of PROOF §10 and the summable half of the block criterion. The divergent half and the limsup and liminf threshold formulas assume the note's variance estimate (1) as the explicit hypothesis `CriterionVarianceBound`. Theorems 1–3 and the results of BOUNDARY.md are recorded as statements only. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-revesz-occupation-counts/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite
