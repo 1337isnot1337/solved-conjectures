@@ -21924,7 +21924,28 @@ run_cmd do
     `BergeStrongDirectedCographs.lam_disj_le,
     `BergeStrongDirectedCographs.exists_lam_disj,
     `BergeStrongDirectedCographs.OrdJoin.lam_eq,
-    `BergeStrongDirectedCographs.BiJoin.lam_eq]
+    `BergeStrongDirectedCographs.BiJoin.lam_eq,
+    `StrongColorability.F_asymptotic,
+    `StrongColorability.F_bounds,
+    `StrongColorability.F_le,
+    `StrongColorability.F_two_mul,
+    `StrongColorability.F_isGreatest,
+    `StrongColorability.F_le_iff,
+    `StrongColorability.lower_example,
+    `StrongColorability.local_sampling,
+    `StrongColorability.packing,
+    `StrongColorability.packing_extra,
+    `StrongColorability.extra_palette,
+    `StrongColorability.int_rule,
+    `StrongColorability.real_rule,
+    `StrongColorability.color_rule,
+    `StrongColorability.picked_expectation,
+    `StrongColorability.sampled_rule,
+    `StrongColorability.F_le_add,
+    `StrongColorability.F_zero,
+    `StrongColorability.F_one_one,
+    `StrongColorability.F_two_mul_eq_iff,
+    `StrongColorability.colorable_F]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

@@ -1,5 +1,9 @@
 # History
 
+## 2 January 2027 — Lean proof on strong colorability at fixed partition width
+
+New Lean modules prove [the asymptotic value of the palette size for a given maximum degree and partition width](results/strong-colorability/FORMALIZATION.md), with the local sampling and packing theorems behind it. The exact strong colorability conjecture remains open.
+
 ## 2 January 2027 — Lean proof of Berge’s strong path-partition statement for directed cographs
 
 New Lean modules prove [the strong path-partition statement for all directed cographs](results/berge-strong-directed-cographs/FORMALIZATION.md) at every parameter. The conjecture for all digraphs remains open.
