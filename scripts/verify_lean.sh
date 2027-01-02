@@ -13675,6 +13675,35 @@ modules=(
   Conjectures.Erdos104UnitCircles.TwoSites
   Conjectures.Erdos104UnitCircles.Witness
   Conjectures.Erdos104UnitCircles
+  Conjectures.AugmentedChowSimplexMinimum.ABIndex
+  Conjectures.AugmentedChowSimplexMinimum.Chow
+  Conjectures.AugmentedChowSimplexMinimum.Compare
+  Conjectures.AugmentedChowSimplexMinimum.Config
+  Conjectures.AugmentedChowSimplexMinimum.CorollaryB
+  Conjectures.AugmentedChowSimplexMinimum.Euler
+  Conjectures.AugmentedChowSimplexMinimum.Ext
+  Conjectures.AugmentedChowSimplexMinimum.Fan
+  Conjectures.AugmentedChowSimplexMinimum.Gamma
+  Conjectures.AugmentedChowSimplexMinimum.Identities
+  Conjectures.AugmentedChowSimplexMinimum.Lifting
+  Conjectures.AugmentedChowSimplexMinimum.Local
+  Conjectures.AugmentedChowSimplexMinimum.LocalVertex
+  Conjectures.AugmentedChowSimplexMinimum.Pairing
+  Conjectures.AugmentedChowSimplexMinimum.Polar
+  Conjectures.AugmentedChowSimplexMinimum.Polytope
+  Conjectures.AugmentedChowSimplexMinimum.Poset
+  Conjectures.AugmentedChowSimplexMinimum.PosetMaps
+  Conjectures.AugmentedChowSimplexMinimum.Pyramid
+  Conjectures.AugmentedChowSimplexMinimum.Section
+  Conjectures.AugmentedChowSimplexMinimum.SemiStep
+  Conjectures.AugmentedChowSimplexMinimum.Shelling
+  Conjectures.AugmentedChowSimplexMinimum.Star
+  Conjectures.AugmentedChowSimplexMinimum.Subfacet
+  Conjectures.AugmentedChowSimplexMinimum.Support
+  Conjectures.AugmentedChowSimplexMinimum.TheoremA
+  Conjectures.AugmentedChowSimplexMinimum.Vertex
+  Conjectures.AugmentedChowSimplexMinimum.Words
+  Conjectures.AugmentedChowSimplexMinimum
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

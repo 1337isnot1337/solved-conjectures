@@ -6409,6 +6409,10 @@ The Lean module [`GyarfasNearlyBipartite.lean`](../lean/Conjectures/GyarfasNearl
 
 The Lean module [`Erdos104UnitCircles.lean`](../lean/Conjectures/Erdos104UnitCircles.lean) derives the unit-circle bounds for two or three sites on algebraic curves from three explicit hypotheses. These are the published theorems of Raz, Sharir and de Zeeuw, of Solymosi and Zahl, and of Sharir and Zahl. The unrestricted bound is outside its scope. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-104-unit-circles/FORMALIZATION.md).
 
+## Faustini–Ferroni–Piazza’s simplex conjecture for augmented Chow polynomials in Lean
+
+The Lean module [`AugmentedChowSimplexMinimum.lean`](../lean/Conjectures/AugmentedChowSimplexMinimum.lean) derives the simplex conjecture of Faustini, Ferroni and Piazza from one explicit hypothesis, Karu's relative hard Lefschetz theorem for fans. Ehrenborg's lifting theorem and the other cited results are proved. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/augmented-chow-simplex-minimum/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

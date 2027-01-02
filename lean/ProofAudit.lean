@@ -21886,7 +21886,22 @@ run_cmd do
     `Erdos104UnitCircles.card_triplePoints_le,
     `Erdos104UnitCircles.exists_multiplicity,
     `Erdos104UnitCircles.unitCircles_finite,
-    `Erdos104UnitCircles.unitCirclesThrough_finite]
+    `Erdos104UnitCircles.unitCirclesThrough_finite,
+    `AugmentedChowSimplexMinimum.theoremA,
+    `AugmentedChowSimplexMinimum.theoremA_simplex,
+    `AugmentedChowSimplexMinimum.theoremA_polar,
+    `AugmentedChowSimplexMinimum.corollaryB_left,
+    `AugmentedChowSimplexMinimum.corollaryB_right,
+    `AugmentedChowSimplexMinimum.gamma_nonneg,
+    `AugmentedChowSimplexMinimum.left_ge_pyramid,
+    `AugmentedChowSimplexMinimum.right_ge_pyramid,
+    `AugmentedChowSimplexMinimum.cdIndex_simplex_le,
+    `AugmentedChowSimplexMinimum.toricG_nonneg,
+    `AugmentedChowSimplexMinimum.exists_vertexFigure_pyramid,
+    `AugmentedChowSimplexMinimum.simplex_table,
+    `AugmentedChowSimplexMinimum.ehrenborg_lifting,
+    `AugmentedChowSimplexMinimum.ehrenborg_lifting_shelling,
+    `AugmentedChowSimplexMinimum.abIndex_eq_cdx]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
