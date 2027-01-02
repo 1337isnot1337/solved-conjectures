@@ -13818,6 +13818,17 @@ modules=(
   Conjectures.Erdos813LocalTriangle.Select
   Conjectures.Erdos813LocalTriangle.Weights
   Conjectures.Erdos813LocalTriangle
+  Conjectures.Erdos295UnitFractionLength.Basic
+  Conjectures.Erdos295UnitFractionLength.Bound10
+  Conjectures.Erdos295UnitFractionLength.Bound9
+  Conjectures.Erdos295UnitFractionLength.Crossing
+  Conjectures.Erdos295UnitFractionLength.Diophantine
+  Conjectures.Erdos295UnitFractionLength.Exact
+  Conjectures.Erdos295UnitFractionLength.Height
+  Conjectures.Erdos295UnitFractionLength.Reduction
+  Conjectures.Erdos295UnitFractionLength.Section4
+  Conjectures.Erdos295UnitFractionLength.Statements
+  Conjectures.Erdos295UnitFractionLength
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
