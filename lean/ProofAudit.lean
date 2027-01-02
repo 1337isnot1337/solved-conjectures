@@ -22006,7 +22006,27 @@ run_cmd do
     `Erdos813LocalTriangle.Good.edges_among,
     `Erdos813LocalTriangle.Good.improve_TT,
     `Erdos813LocalTriangle.Good.improve_MM,
-    `Erdos813LocalTriangle.Good.scale_edges]
+    `Erdos813LocalTriangle.Good.scale_edges,
+    `Erdos312UnitFractions.mass_le_heavyPart,
+    `Erdos312UnitFractions.prime_spectrum_mass,
+    `Erdos312UnitFractions.prime_spectrum_bound,
+    `Erdos312UnitFractions.heavy_primes_mass,
+    `Erdos312UnitFractions.heavy_primes_bound,
+    `Erdos312UnitFractions.cube_threshold_mass,
+    `Erdos312UnitFractions.cube_threshold_bound,
+    `Erdos312UnitFractions.erdos312_iff_allK,
+    `Erdos312UnitFractions.erdos312_iff_primes,
+    `Erdos312UnitFractions.composite_rate,
+    `Erdos312UnitFractions.heavy_card_total,
+    `Erdos312UnitFractions.gap_le_half,
+    `Erdos312UnitFractions.kovac_gap,
+    `Erdos312UnitFractions.kovac_mass_unbounded,
+    `Erdos312UnitFractions.cofactor_constraints,
+    `Erdos312UnitFractions.erdos312_iff_source,
+    `Erdos312UnitFractions.heavy_log_sum,
+    `Erdos312UnitFractions.heavy_primes_sqrt,
+    `Erdos312UnitFractions.many_small_primes_sqrt,
+    `Erdos312UnitFractions.many_small_primes_cube]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

@@ -1,5 +1,7 @@
 # Erdős–Graham on approximation by unit fractions
 
+**Lean status:** partial. The [Lean formalization](FORMALIZATION.md) derives the bounds from four analytic estimates of the note, which it assumes.
+
 Take any finite multiset of positive integers whose reciprocals sum to more than $`K`$. How close to 1 can a sum of some of those reciprocals get without going over? Repetitions count, and each copy can be used at most once.
 
 **Partial result.** For all sufficiently large $`K`$, an absolute $`c>0`$ guarantees a submultiset $`S`$ with
@@ -21,6 +23,6 @@ The exponent gains a factor of order $`\sqrt{\log K}`$ over [Samuel Korsky's bou
 
 divide any of the given denominators. The restriction counts all prime divisors in that range, including factors of composite denominators. Multiplicities are arbitrary. The preceding argument required a cutoff of $`\exp(\sqrt K)`$, which is larger for sufficiently large $K$.
 
-**Verification.** The [review record](REVIEW.md) distinguishes the independent internal review of the first two arguments from the authors' checks of the two extensions. The finite checks cover [compression and frequencies](verify.py), [heavy-prime probability laws](check_heavy.py) and [interpolation and mixtures](check_curve_sieve.py). There is no Lean formalization or external refereeing. [Sources and scope](prior-art.md) · [Open question](https://github.com/1337isnot1337/solved-conjectures/issues/1343)
+**Verification.** The [review record](REVIEW.md) distinguishes the independent internal review of the first two arguments from the authors' checks of the two extensions. The finite checks cover [compression and frequencies](verify.py), [heavy-prime probability laws](check_heavy.py) and [interpolation and mixtures](check_curve_sieve.py). A [partial Lean formalization](FORMALIZATION.md) derives the bounds from four analytic estimates of the note, which it assumes. There is no external refereeing. [Sources and scope](prior-art.md) · [Open question](https://github.com/1337isnot1337/solved-conjectures/issues/1343)
 
 If you use this argument, please credit the authors of the work you rely on. Cite [Cinna Davis](https://itsdavis.com/) and the [specific proof](https://github.com/1337isnot1337/solved-conjectures/tree/main/results/erdos-312-unit-fractions), along with Erdős and Graham's question and Korsky's method. When author context helps, see [GitHub](https://github.com/1337isnot1337) and [X](https://x.com/1337isnot1337).

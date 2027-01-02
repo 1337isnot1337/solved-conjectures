@@ -1,5 +1,9 @@
 # History
 
+## 2 January 2027 — Partial Lean proof of the deductions for unit-fraction approximation
+
+New Lean modules prove [the reductions and the deductions of the bounds for Erdős 312](results/erdos-312-unit-fractions/FORMALIZATION.md) from four analytic estimates of the written note, which are explicit hypotheses. The general question remains open.
+
 ## 2 January 2027 — Lean proof of the clique bound from local triangles
 
 New Lean modules prove [the lower bound with exponent 8/19](results/erdos-813-local-triangle/FORMALIZATION.md) for cliques in graphs where every seven vertices contain a triangle, and the degree theorem behind it. The optimal exponent in Erdős 813 remains open.
