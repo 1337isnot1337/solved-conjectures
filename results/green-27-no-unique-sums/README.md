@@ -15,4 +15,4 @@ The proof expresses the elements of a set using a few named elements. A determin
 
 [Proof](proof.md) · [Sources and audit](audit.md) · [Forests and determinants](check.py) · [Repeated edges and substitutions](sampling_check.py) · [Tracking issue](https://github.com/1337isnot1337/solved-conjectures/issues/1593)
 
-**Lean status:** none. Written proof with author checks. No independent review or external refereeing of this improvement.
+**Lean status:** partial. The [Lean formalization](FORMALIZATION.md) proves the determinant test, rigidity, the rectangle fact, the sampling estimates and the bound $`p\le4^{m(p)}`$ without hypotheses. The main bound is proved conditionally on the coefficient construction of Sections 2–6, which is taken as an explicit hypothesis. Written proof with author checks. No independent review or external refereeing of this improvement.

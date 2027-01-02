@@ -6441,6 +6441,10 @@ The Lean module [`MubayiInitialInterval.lean`](../lean/Conjectures/MubayiInitial
 
 The Lean module [`Erdos813LocalTriangle.lean`](../lean/Conjectures/Erdos813LocalTriangle.lean) proves that a graph with independence number A and neither a four-clique nor a Moser spindle has average degree at most a constant times A^(11/8), and the clique bound with exponent 8/19 that follows. No published theorem is assumed. The upper bounds of other authors are outside its scope. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-813-local-triangle/FORMALIZATION.md).
 
+## Green 27 and sets without unique sums in Lean
+
+The Lean module [`Green27NoUniqueSums.lean`](../lean/Conjectures/Green27NoUniqueSums.lean) proves the determinant test, the rigidity and rectangle facts, the sampling estimates (3)–(5), the parameter identities and the unconditional bound $`p\le4^{m(p)}`$. The bound $`m(p)\gg(\log p)^2/(\log\log\log p)^8`$ is proved from the coefficient construction of Sections 2–6 of the written proof, a claim of the note taken as the explicit hypothesis `CoordinateConstruction`. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/green-27-no-unique-sums/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

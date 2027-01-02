@@ -1,5 +1,9 @@
 # History
 
+## 2 January 2027 — Partial Lean proof for Green 27
+
+New Lean modules prove [the determinant test, rigidity and the deduction of the main bound](results/green-27-no-unique-sums/FORMALIZATION.md) for sets without unique sums modulo a prime. The probabilistic coefficient construction is an explicit hypothesis.
+
 ## 2 January 2027 — Lean proof of the clique bound from local triangles
 
 New Lean modules prove [the lower bound with exponent 8/19](results/erdos-813-local-triangle/FORMALIZATION.md) for cliques in graphs where every seven vertices contain a triangle, and the degree theorem behind it. The optimal exponent in Erdős 813 remains open.
