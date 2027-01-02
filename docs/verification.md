@@ -2024,7 +2024,7 @@ The Lean module [`ChaeLeeThreefoldSumsets.lean`](../lean/Conjectures/ChaeLeeThre
 
 ## Zhu–Lin’s spectral Turán problem with two extra colors
 
-Run `python3 -I -B results/chromatic-turan-second-layer/verify.py` to check the eight exact polynomial comparisons, the three nonsingleton blocks and 1,479 sample joins. The [review](../results/chromatic-turan-second-layer/REVIEW.md) describes a second calculation by determinants. The [structure theorem](../results/chromatic-turan-second-layer/STRUCTURE.md) and the [optimization proofs](../results/chromatic-turan-second-layer/) apply above a parameter-dependent threshold. The [forest argument](../results/chromatic-turan-second-layer/PATHS.md) gives the equality range for the leading cost.
+Run `python3 -I -B results/chromatic-turan-second-layer/verify.py` to check the eight exact polynomial comparisons, the three nonsingleton blocks and 1,479 sample joins. The [review](../results/chromatic-turan-second-layer/REVIEW.md) describes a second calculation by determinants. The [structure theorem](../results/chromatic-turan-second-layer/STRUCTURE.md) and the [optimization proofs](../results/chromatic-turan-second-layer/) apply above a parameter-dependent threshold. The [forest argument](../results/chromatic-turan-second-layer/PATHS.md) gives the equality range for the leading cost. A partial [Lean proof](../results/chromatic-turan-second-layer/FORMALIZATION.md) covers these theorems but not the algorithm.
 
 ## Weetman’s finiteness conjecture
 
@@ -6440,6 +6440,10 @@ The Lean module [`MubayiInitialInterval.lean`](../lean/Conjectures/MubayiInitial
 ## Erdős–Hajnal local triangles and global cliques in Lean
 
 The Lean module [`Erdos813LocalTriangle.lean`](../lean/Conjectures/Erdos813LocalTriangle.lean) proves that a graph with independence number A and neither a four-clique nor a Moser spindle has average degree at most a constant times A^(11/8), and the clique bound with exponent 8/19 that follows. No published theorem is assumed. The upper bounds of other authors are outside its scope. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-813-local-triangle/FORMALIZATION.md).
+
+## Zhu–Lin’s spectral Turán problem with two extra colors in Lean
+
+The Lean module [`ChromaticTuranSecondLayer.lean`](../lean/Conjectures/ChromaticTuranSecondLayer.lean) proves the unique spectral maximizer and the exact edge maximum when 3r ≥ 4k, the equality range for the leading costs, and the structure theorem with finite lists of spectral maximizers for every fixed pair of parameters. No published theorem is assumed. The algorithm that computes the threshold and the lists is not formalized. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/chromatic-turan-second-layer/FORMALIZATION.md).
 
 ## The separable derangement limit
 
