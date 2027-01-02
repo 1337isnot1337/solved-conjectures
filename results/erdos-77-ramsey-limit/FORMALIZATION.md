@@ -1,5 +1,7 @@
 # Lean formalization of the comparison and stability theorems
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed this Lean formalization with Claude Opus 5.6 in [#4040](https://github.com/1337isnot1337/solved-conjectures/pull/4040).
+
 [Overview](README.md) · [Covering estimates](proof.md) · [Stability](stability.md) · [Lean root](../../lean/Conjectures/Erdos77RamseyLimit.lean)
 
 The module `Erdos77RamseyLimit` proves the theorems stated in the [overview](README.md), in [proof.md](proof.md) and in [stability.md](stability.md), for finite simple graphs. No theorem has an unproved published result as a hypothesis. The exponential bounds for Ramsey numbers and Henriksson's product endpoint identities are proved in the module. The existence of the limit of $`R(k,k)^{1/k}`$ is open. The module neither proves it nor assumes it.

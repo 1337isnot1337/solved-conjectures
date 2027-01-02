@@ -1,5 +1,7 @@
 # Lean formalization of strong colorability at fixed partition width
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed this Lean formalization with Claude Opus 5.6 in [#4042](https://github.com/1337isnot1337/solved-conjectures/pull/4042).
+
 The Lean module proves every theorem of the [main page](README.md), the [local sampling note](LOCAL.md), the [packing note](PACKING.md) and the [palette note](AUDIT.md), with no extra hypothesis. No published theorem is assumed. The strong colorability conjecture, which asks for exactly $2d$ colors at width $2d$, remains open and is not claimed.
 
 [Lean source](../../lean/Conjectures/StrongColorability.lean), with the submodules in the folder `lean/Conjectures/StrongColorability`. All names below are in the namespace `StrongColorability`.

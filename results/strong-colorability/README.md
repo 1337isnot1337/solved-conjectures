@@ -34,6 +34,8 @@ chromatic number problem remains open.
 [Lean formalization](FORMALIZATION.md) assumes no published theorem. The
 written proof has no independent mathematical review. [Research thread](https://github.com/1337isnot1337/solved-conjectures/issues/1770)
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed this Lean formalization with Claude Opus 5.6 in [#4042](https://github.com/1337isnot1337/solved-conjectures/pull/4042).
+
 If you use this work, please cite [the project](https://itsdavis.com/)
 and [the specific result](https://github.com/1337isnot1337/solved-conjectures/tree/main/results/strong-colorability)
 and credit the original authors for their contributions. For author

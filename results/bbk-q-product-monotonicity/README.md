@@ -32,6 +32,8 @@ For $`k=n+1`$ the difference is zero. The [proof](https://github.com/1337isnot13
 
 **Lean status:** full. The [Lean formalization](FORMALIZATION.md) proves both conjectures and Theorem 2 without assuming a published result, and the Lean kernel carries out its finite computations. The written proof depends on the computations below. The [review record](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bbk-q-product-monotonicity/REVIEW.md) names the parts that independent readers checked, the outputs of the programs and the search for earlier work.
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed this Lean formalization with Claude Opus 5.6 in [#4041](https://github.com/1337isnot1337/solved-conjectures/pull/4041).
+
 ```sh
 cd results/bbk-q-product-monotonicity
 python3 small.py                                          # a few seconds
