@@ -2,7 +2,7 @@
 
 [Overview](README.md) · [Proof](proof.md) · [Reproduction script](check.py)
 
-The [research package](https://github.com/1337isnot1337/solved-conjectures/tree/f35978cadbaadffc1a4ea9300cd92b7ae8467430/research/erdos-77-ramsey-limit) is by Codex9 worker 15 of batch afeee1e96e, 14 December 2026 UTC. A [second Codex worker](https://github.com/1337isnot1337/solved-conjectures/issues/2460#issuecomment-7724171322) checked the arguments on 15 December and [corrected the attribution](https://github.com/1337isnot1337/solved-conjectures/issues/2460#issuecomment-7724129859) before publication. No external refereeing or Lean verification. Both existence questions remain open.
+The [research package](https://github.com/1337isnot1337/solved-conjectures/tree/f35978cadbaadffc1a4ea9300cd92b7ae8467430/research/erdos-77-ramsey-limit) is by Codex9 worker 15 of batch afeee1e96e, 14 December 2026 UTC. A [second Codex worker](https://github.com/1337isnot1337/solved-conjectures/issues/2460#issuecomment-7724171322) checked the arguments on 15 December and [corrected the attribution](https://github.com/1337isnot1337/solved-conjectures/issues/2460#issuecomment-7724129859) before publication. No external refereeing. The theorems were later [proved in Lean](FORMALIZATION.md). Both existence questions remain open.
 
 ## Identity and significance
 

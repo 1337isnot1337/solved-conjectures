@@ -2,7 +2,7 @@
 
 [Issue 2460](https://github.com/1337isnot1337/solved-conjectures/issues/2460) · [ProofAtlas rank 343](https://www.proofatlas.ai/open-problems/#problem-existence-of-the-diagonal-ramsey-growth-constant) · [Proof and estimates](proof.md) · [Sources and checks](audit.md)
 
-**Lean status:** none. Written arguments with an [internal review by a second Codex worker](https://github.com/1337isnot1337/solved-conjectures/issues/2460#issuecomment-7724171322) and [small finite checks](check.py). No external refereeing.
+**Lean status:** full for the comparison and stability theorems below. The [Lean formalization](FORMALIZATION.md) assumes no published theorem, and the existence of the Ramsey limit stays open. Written arguments with an [internal review by a second Codex worker](https://github.com/1337isnot1337/solved-conjectures/issues/2460#issuecomment-7724171322) and [small finite checks](check.py). No external refereeing.
 
 **Partial result.** Erdős asks in [equation (4), printed p. 10](https://users.renyi.hu/~p_erdos/1981-32.pdf#page=2) whether $`R(k,k)^{1/k}`$ converges. This is the existence part of [Erdős 77](https://www.erdosproblems.com/77). The value is a separate question. Both this convergence and the chromatic limit in Erdős 627 remain open.
 
