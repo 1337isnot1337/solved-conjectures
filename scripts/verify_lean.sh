@@ -13818,6 +13818,38 @@ modules=(
   Conjectures.Erdos813LocalTriangle.Select
   Conjectures.Erdos813LocalTriangle.Weights
   Conjectures.Erdos813LocalTriangle
+  Conjectures.Erdos84CycleSets.Cert
+  Conjectures.Erdos84CycleSets.Count
+  Conjectures.Erdos84CycleSets.CutBound
+  Conjectures.Erdos84CycleSets.CutCount
+  Conjectures.Erdos84CycleSets.CutLemma
+  Conjectures.Erdos84CycleSets.DepthSum
+  Conjectures.Erdos84CycleSets.Encoding
+  Conjectures.Erdos84CycleSets.Entropy
+  Conjectures.Erdos84CycleSets.Expand
+  Conjectures.Erdos84CycleSets.FewCert
+  Conjectures.Erdos84CycleSets.FewRich
+  Conjectures.Erdos84CycleSets.Grouping
+  Conjectures.Erdos84CycleSets.Incidence
+  Conjectures.Erdos84CycleSets.KatzTao
+  Conjectures.Erdos84CycleSets.KatzTaoStep
+  Conjectures.Erdos84CycleSets.Links
+  Conjectures.Erdos84CycleSets.LowerBound
+  Conjectures.Erdos84CycleSets.Nested
+  Conjectures.Erdos84CycleSets.Nodes
+  Conjectures.Erdos84CycleSets.Paths
+  Conjectures.Erdos84CycleSets.Power
+  Conjectures.Erdos84CycleSets.Ranks
+  Conjectures.Erdos84CycleSets.Reps
+  Conjectures.Erdos84CycleSets.Robust
+  Conjectures.Erdos84CycleSets.Savings
+  Conjectures.Erdos84CycleSets.Scales
+  Conjectures.Erdos84CycleSets.Spread
+  Conjectures.Erdos84CycleSets.Support
+  Conjectures.Erdos84CycleSets.Thinning
+  Conjectures.Erdos84CycleSets.Weight
+  Conjectures.Erdos84CycleSets.WeightSharp
+  Conjectures.Erdos84CycleSets
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

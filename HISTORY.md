@@ -1,5 +1,9 @@
 # History
 
+## 2 January 2027 — Lean proof of the bounds for the number of cycle sets
+
+New Lean modules prove [the power bound for Erdős 84](results/erdos-84-cycle-sets/FORMALIZATION.md), the lower bound, the sharp covering exponent for Hamiltonian graphs and the Katz–Tao projection theorem for rational slopes. Whether f(n)/2^(n/2) tends to infinity remains open.
+
 ## 2 January 2027 — Lean proof of the clique bound from local triangles
 
 New Lean modules prove [the lower bound with exponent 8/19](results/erdos-813-local-triangle/FORMALIZATION.md) for cliques in graphs where every seven vertices contain a triangle, and the degree theorem behind it. The optimal exponent in Erdős 813 remains open.
