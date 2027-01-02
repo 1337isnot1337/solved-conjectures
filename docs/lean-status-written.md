@@ -92,7 +92,6 @@ These results have no checked Lean proof of the stated claim or of a step in its
 | Erdős–Purdy equal-volume simplices | Not formalized | [Written partial result](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-simplex-volumes/README.md) with [independent model reviews of the later arguments](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-simplex-volumes/REVIEW.md) and exact rational checks for simplex dimensions nine through eleven. |
 | Tyomkyn–Uzzell’s question on the number of vertices with twins | Not formalized | Written partial results with finite checks, including the exact triangle-free case. No independent review. [Proofs and checks](../results/tyomkyn-uzzell-tradeoff/). |
 | Ryser’s Latin square conjecture (partial) | Not formalized | [Written proof](../results/ryser-latin-square/many.md) of the many-character obstruction for odd orders. [Checks and scope](../results/ryser-latin-square/many-audit.md). The unrestricted conjecture remains open. |
-| Abelian planar difference sets (partial) | Not formalized | [Written bounds on multiplier groups](../results/abelian-planar-difference-sets/) and finite arithmetic checks. A [second Codex worker](https://github.com/1337isnot1337/solved-conjectures/pull/2495#issuecomment-7718495381) reviewed the argument on 15 December 2026. No external refereeing or Lean verification. The prime-power conjecture remains open. |
 | Erdős and Graham’s factorial excess | Not formalized | Computer-assisted two-factor asymptotics and written general lower bounds. The finite inequalities use Arb. [Scope and checks](../results/erdos-400-factorial-excess/REVIEW.md). |
 | Erdős’s Sidon subset problem | Not formalized | Written bound of 95/174. |
 | Erdős’s minimum-length unit-fraction conjecture | Not formalized | [Written partial results](../results/erdos-295-unit-fraction-length/short-intervals.md) for Erdős 295. The [finite checker](../results/erdos-295-unit-fraction-length/check_short_intervals.py) covers sieve weights and signed differences. [Scope and attribution](../results/erdos-295-unit-fraction-length/short-intervals-audit.md) |
@@ -133,7 +132,7 @@ The [series expansion theorem, bounded-type reduction and density theorems](../r
 
 ### Abelian planar difference sets
 
-The [partial theorems](../results/abelian-planar-difference-sets/) are written proofs without Lean verification. The [audit](../results/abelian-planar-difference-sets/AUDIT.md) describes the finite arithmetic checks and the remaining cyclic case.
+The [partial theorems](../results/abelian-planar-difference-sets/) are written proofs, later [proved in Lean](../results/abelian-planar-difference-sets/FORMALIZATION.md). The [audit](../results/abelian-planar-difference-sets/AUDIT.md) describes the finite arithmetic checks and the remaining cyclic case.
 
 ### Conforti–Cornuéjols replication in rank three
 

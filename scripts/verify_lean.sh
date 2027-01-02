@@ -14255,6 +14255,36 @@ modules=(
   Conjectures.Erdos132RareDistances.Transfer
   Conjectures.Erdos132RareDistances.Triples
   Conjectures.Erdos132RareDistances
+  Conjectures.AbelianPlanarDifferenceSets.Axes
+  Conjectures.AbelianPlanarDifferenceSets.Basic
+  Conjectures.AbelianPlanarDifferenceSets.Bridge
+  Conjectures.AbelianPlanarDifferenceSets.Cases
+  Conjectures.AbelianPlanarDifferenceSets.CountGeneral
+  Conjectures.AbelianPlanarDifferenceSets.CountOriented
+  Conjectures.AbelianPlanarDifferenceSets.CountThree
+  Conjectures.AbelianPlanarDifferenceSets.CubeGroup
+  Conjectures.AbelianPlanarDifferenceSets.Cubic
+  Conjectures.AbelianPlanarDifferenceSets.Descent
+  Conjectures.AbelianPlanarDifferenceSets.Eisenstein
+  Conjectures.AbelianPlanarDifferenceSets.Fibers
+  Conjectures.AbelianPlanarDifferenceSets.General
+  Conjectures.AbelianPlanarDifferenceSets.GeneralBound
+  Conjectures.AbelianPlanarDifferenceSets.Generators
+  Conjectures.AbelianPlanarDifferenceSets.Identity
+  Conjectures.AbelianPlanarDifferenceSets.LargeFibers
+  Conjectures.AbelianPlanarDifferenceSets.Lattice
+  Conjectures.AbelianPlanarDifferenceSets.LeastOrder
+  Conjectures.AbelianPlanarDifferenceSets.Multiplier
+  Conjectures.AbelianPlanarDifferenceSets.OddOrder
+  Conjectures.AbelianPlanarDifferenceSets.OffAxis
+  Conjectures.AbelianPlanarDifferenceSets.Pencil
+  Conjectures.AbelianPlanarDifferenceSets.Plane
+  Conjectures.AbelianPlanarDifferenceSets.Rank
+  Conjectures.AbelianPlanarDifferenceSets.Roots
+  Conjectures.AbelianPlanarDifferenceSets.Solutions
+  Conjectures.AbelianPlanarDifferenceSets.Subproducts
+  Conjectures.AbelianPlanarDifferenceSets.Three
+  Conjectures.AbelianPlanarDifferenceSets
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

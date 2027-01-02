@@ -6489,6 +6489,10 @@ The Lean module [`Erdos951Shapiro.lean`](../lean/Conjectures/Erdos951Shapiro.lea
 
 The Lean module [`Erdos132RareDistances.lean`](../lean/Conjectures/Erdos132RareDistances.lean) proves the power lower bound for the number of rare distances and the theorems for sets in which every point meets one of the two longest distances. These have no unproved hypothesis. Two bounds that allow arbitrary further points take Brass’s bound for the number of minimum-distance pairs as an explicit hypothesis. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-132-rare-distances/FORMALIZATION.md).
 
+## Abelian planar difference sets (partial) in Lean
+
+The Lean module [`AbelianPlanarDifferenceSets.lean`](../lean/Conjectures/AbelianPlanarDifferenceSets.lean) proves the bound on orders with a noncyclic numerical multiplier group, the count with a noncyclic Sylow 3-subgroup, the bound of nine on scalar multipliers of cube one, and the properties of a least counterexample. The multiplier theorem is proved. No published theorem is assumed. The prime-power conjecture is outside its scope. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/abelian-planar-difference-sets/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite
