@@ -27,7 +27,7 @@ The repository and registry checks covered the Omega tracker, Principia Math, Le
 
 ## Proof checks
 
-OpenAI Codex developed the new argument for Cinna Davis's project. These are author checks under the [owner's temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264). No independent mathematical review, refereeing or Lean verification is claimed.
+OpenAI Codex developed the new argument for Cinna Davis's project. These are author checks under the [owner's temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264). No independent mathematical review or refereeing is claimed. A later [partial Lean formalization](FORMALIZATION.md) covers part of the argument.
 
 1. The [smooth-number input, p. 415, (1.7)–(1.10)](https://jtnb.centre-mersenne.org/article/JTNB_1993__5_2_411_0.pdf) is used with $`u=3U`$. Then $`u\log u=(3+o(1))\log_2 X`$. The unused final primes suffice even when a point needs both hits, since the number of misses counts the two colours separately.
 2. In the product sieve, [Ford, Theorem 3.6](https://ford126.web.illinois.edu/sieve2023.pdf) gives a pointwise lower weight for the failed congruences with prime density at most $`2/p`$. Its difference from the indicator has a fixed sign. That sign bounds **every** Fourier coefficient of the difference by its mean. The prime-number estimate in Ford's Theorem 3.4 is applied only to the reference progressions. Bessel's inequality passes to the arbitrary coloured subsets at a bounded cost.

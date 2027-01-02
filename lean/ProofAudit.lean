@@ -22006,7 +22006,28 @@ run_cmd do
     `Erdos813LocalTriangle.Good.edges_among,
     `Erdos813LocalTriangle.Good.improve_TT,
     `Erdos813LocalTriangle.Good.improve_MM,
-    `Erdos813LocalTriangle.Good.scale_edges]
+    `Erdos813LocalTriangle.Good.scale_edges,
+    `Erdos467TwoPrimeCovers.smooth_split,
+    `Erdos467TwoPrimeCovers.smooth_split_explicit,
+    `Erdos467TwoPrimeCovers.smooth_split_H,
+    `Erdos467TwoPrimeCovers.le_H_iff,
+    `Erdos467TwoPrimeCovers.erdos467_iff_H,
+    `Erdos467TwoPrimeCovers.erdos467_of_zero,
+    `Erdos467TwoPrimeCovers.middle_upper,
+    `Erdos467TwoPrimeCovers.middle_cutoff_upper,
+    `Erdos467TwoPrimeCovers.middle_cutoff_lower,
+    `Erdos467TwoPrimeCovers.adiam_le_iff,
+    `Erdos467TwoPrimeCovers.intersection_bound,
+    `Erdos467TwoPrimeCovers.K_ge_of_covers,
+    `Erdos467TwoPrimeCovers.diam_of_K_ge,
+    `Erdos467TwoPrimeCovers.K_le_one_of_diam,
+    `Erdos467TwoPrimeCovers.misses_of_K_le_one,
+    `Erdos467TwoPrimeCovers.repair,
+    `Erdos467TwoPrimeCovers.exists_split,
+    `Erdos467TwoPrimeCovers.missIn_le_pred_add_two,
+    `Erdos467TwoPrimeCovers.card_hits_le_one,
+    `Erdos467TwoPrimeCovers.missIn_le_card_of_cover,
+    `Erdos467TwoPrimeCovers.one_subgroup_eq_top]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
