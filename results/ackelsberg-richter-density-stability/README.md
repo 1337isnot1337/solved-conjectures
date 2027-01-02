@@ -10,4 +10,6 @@ The key step uses a gap in a local model of the sumset. Each small element of th
 
 The proof uses the local comparison of Ackelsberg and Richter and the compact-group theorem of John T. Griesmer. A [shorter proof of the needed local comparison](COMPARISON.md) uses finite Fourier analysis and Green’s arithmetic removal lemma. It has had an author self-check. It has no independent review. **Lean status:** partial. The [Lean formalization](FORMALIZATION.md) proves both theorems from one published theorem, Griesmer’s theorem on small sumsets, which is an explicit hypothesis. The shorter local comparison is proved. [Scope, sources and checks](REVIEW.md) · [Finite illustrations](check.py) · [Research thread](https://github.com/1337isnot1337/solved-conjectures/issues/1463)
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed this partial Lean proof with Claude Opus 5.6 in [#4031](https://github.com/1337isnot1337/solved-conjectures/pull/4031).
+
 If you use this argument, please cite [Cinna Davis’s project](https://itsdavis.com/) and [the specific proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ackelsberg-richter-density-stability/PROOF.md). Credit Ackelsberg and Richter for the question and local comparison, and Griesmer for the finite input.

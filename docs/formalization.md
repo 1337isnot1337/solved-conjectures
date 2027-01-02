@@ -6,11 +6,9 @@ The 29 December review found full proofs for [the delay periods](https://github.
 
 Farzan Ahmed Hossain used Claude Sonnet 5.6 for [36 Lean formalizations](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/lean-formalizations-3934-3982.md) and [six partial Lean proofs](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/lean-formalizations-3984-3990.md). Only the growing-facets result is complete, by the prime-multiple corollary.
 
-With Claude Opus 5.6, Hossain proved [both counterexamples for Lyons and Peres](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/lean-formalizations-4019-4022.md) in Lean. The same page describes his partial proofs for symmetric matrices, Pythagorean averages and geodesic counts, and links to his earlier formalizations.
+With Claude Opus 5.6, Hossain proved [both Lyons–Peres counterexamples](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/lean-formalizations-4019-4022.md). That page also covers his partial proofs on symmetric matrices, Pythagorean averages and geodesic counts.
 
-Hossain also formalized the [partial coverage of cubes by a transient walk](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-partial-cube-profiles/FORMALIZATION.md) with Claude Opus 5.6. The count of centres excludes the critical case.
-
-Hossain and Claude Opus 5.6 [formalized results on triangles, graphs, circles and polytopes](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/lean-formalizations-4026-4030.md).
+His [transient walk proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-partial-cube-profiles/FORMALIZATION.md) counts centres of partially covered cubes outside the critical case. Their other Lean proofs cover [triangles, graphs, circles and polytopes](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/lean-formalizations-4026-4030.md) and [density sumsets, paths and bases](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/lean-formalizations-4031-4034.md).
 
 Hossain used Claude Opus 5.6 to formalize the [Gerbner–Tompkins–Zhou conjecture](https://github.com/1337isnot1337/solved-conjectures/pull/3927) on graph expansions with bounded matching number. Lean proves the asymptotic formula in Conjecture 4.4 and the more general upper and lower bounds.
 

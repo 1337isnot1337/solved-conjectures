@@ -1,5 +1,7 @@
 # Lean formalization of the prescribed-parity theorem
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed this Lean proof with Claude Opus 5.6 in [#4033](https://github.com/1337isnot1337/solved-conjectures/pull/4033). The formalization adapts [Jayden’s parity-free proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/live/chen-parity-free-exact-one-marker.lean).
+
 The [Lean module](../../lean/Conjectures/ChenPrescribedParityMarker.lean) and its submodules prove the theorem of the [written proof](PROOF.md), its cycle form, the [signed extension](SIGNED-EXTENSION.md), the [necessity of congestion two](WHY-CONGESTION-TWO.md) and the [lower bound for the cover](COVER-LOWER-BOUND.md). No published theorem is assumed.
 
 ## Definitions
