@@ -2,7 +2,7 @@
 
 [ProofAtlas 494](https://www.proofatlas.ai/open-problems/#problem-erdos-nesetril-strong-edge-coloring-conjecture) · [Erdős 149](https://www.erdosproblems.com/149) · [Issue 339](https://github.com/1337isnot1337/solved-conjectures/issues/339)
 
-**Lean status:** none. Written partial results. The unrestricted conjecture remains open.
+**Lean status:** partial. The [Lean formalization](FORMALIZATION.md) proves the extension theorems for one and two even degrees without hypotheses, and the component bounds and remaining extension theorems from the cited theorems of Peng–Wu, Brooks and Cranston–Rabern as explicit hypotheses. The degree-five enumeration is not formalized. Written partial results. The unrestricted conjecture remains open.
 
 **Other degrees.** [Liu, Wang and Shao](https://arxiv.org/abs/2612.33441) prove the sharp bound of 20 colors for maximum degree four. Their critical partitions are the starting point for our degree-five argument. [Runze Wang, Theorem 1.1](https://arxiv.org/pdf/2609.33945#page=2) gives 57 colors for maximum degree at most six. [Runze Wang, Theorem 1.2](https://arxiv.org/pdf/2612.02357#page=1) earlier obtained $`1.333168\Delta^2`$ for sufficiently large maximum degree. [Cheng and Wang](https://arxiv.org/abs/2612.29989) prove the parity-refined conjecture for maximum degree at least 1,275.
 

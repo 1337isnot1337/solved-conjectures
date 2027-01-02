@@ -6445,6 +6445,10 @@ The Lean module [`Erdos813LocalTriangle.lean`](../lean/Conjectures/Erdos813Local
 
 The Lean module [`Erdos77RamseyLimit.lean`](../lean/Conjectures/Erdos77RamseyLimit.lean) proves the area identity, the three equivalent conditions for a subexponential gap, the weighted statistics, the deletion stability theorem and the characterization at the upper diagonal exponent. No published theorem is assumed. The existence of the limit in Erdős 77 is neither proved nor assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-77-ramsey-limit/FORMALIZATION.md).
 
+## Erdős–Nešetřil conjecture (partial) in Lean
+
+The Lean module [`ErdosNesetrilStrongEdge.lean`](../lean/Conjectures/ErdosNesetrilStrongEdge.lean) proves the component size bounds, the clique estimate and the extension theorems after deleting centers. Three cited published theorems enter as explicit hypotheses: Theorem 4 of Peng and Wu, Brooks' theorem and the theorem of Cranston and Rabern. The extension theorems conclude that $`G`$ has a strong $`B(d)`$-coloring; keeping the given coloring of $`G[W]`$ is proved only for the assembly step. The computer-assisted degree-five bound is not formalized. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-nesetril/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite
