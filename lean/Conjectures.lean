@@ -3017,3 +3017,4 @@ import Conjectures.PartialCubeProfiles
 import Conjectures.ErdosPurdySphericalTriangles
 import Conjectures.ErdosPurdyTriangleShapes
 import Conjectures.GyarfasNearlyBipartite
+import Conjectures.ChenPrescribedParityMarker

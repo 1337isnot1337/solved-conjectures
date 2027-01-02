@@ -6405,6 +6405,10 @@ The Lean module [`ErdosPurdyTriangleShapes.lean`](../lean/Conjectures/ErdosPurdy
 
 The Lean module [`GyarfasNearlyBipartite.lean`](../lean/Conjectures/GyarfasNearlyBipartite.lean) proves that five deletions can be necessary, that five suffice for subdivided Möbius grids, and the finite calculations of the written proof. The bound for all nearly bipartite graphs is not proved in Lean. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/gyarfas-nearly-bipartite/FORMALIZATION.md).
 
+## Chen’s prescribed-parity exact-one-marker conjecture in Lean
+
+The Lean module [`ChenPrescribedParityMarker.lean`](../lean/Conjectures/ChenPrescribedParityMarker.lean) proves the packing and covering theorem for prescribed parities, its cycle and signed forms, the necessity of congestion two and the lower bound for the cover. No published theorem is assumed. The proof differs from the written one, and the routing lemmas and the annulus script are not covered. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/chen-prescribed-parity-exact-one-marker/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

@@ -1,5 +1,9 @@
 # History
 
+## 2 January 2027 — Lean proof of Chen’s prescribed-parity exact-one-marker conjecture
+
+New Lean modules prove [the packing and covering theorem for paths of prescribed parity](results/chen-prescribed-parity-exact-one-marker/FORMALIZATION.md), its cycle and signed forms, the necessity of congestion two and a lower bound of order t log t for the cover. Part of the development is ported from Jaaaayden's Lean proof of the parity-free theorem.
+
 ## 1 January 2027 — Lean proof of the Erdős–Purdy triangle maxima in even dimensions
 
 New Lean modules prove [the largest numbers of congruent and similar triangles in even dimensions at least six](results/erdos-purdy-triangle-shapes/FORMALIZATION.md) for all sufficiently large point sets, with the optimal shapes and point sets.
