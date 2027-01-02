@@ -3033,3 +3033,4 @@ import Conjectures.SudakovDegenerateRamsey
 import Conjectures.GilbreathPrimeWindowSieve
 import Conjectures.Erdos84CycleSets
 import Conjectures.Erdos596EdgeRamsey
+import Conjectures.ErdosRuzsaPrimeCovers

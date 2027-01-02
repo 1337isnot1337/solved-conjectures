@@ -1627,7 +1627,7 @@ The [written argument](../results/erdos-ruzsa-prime-covers/missing-primes.md) gi
 python3 results/erdos-ruzsa-prime-covers/check_missing.py
 ```
 
-The [audit](../results/erdos-ruzsa-prime-covers/missing-primes-audit.md) separates the analytic argument from the finite examples.
+The [audit](../results/erdos-ruzsa-prime-covers/missing-primes-audit.md) separates the analytic argument from the finite examples. A partial [Lean proof](../results/erdos-ruzsa-prime-covers/FORMALIZATION.md) covers the main estimate and the bounded-cost theorem.
 
 ## Holroyd–Talbot and unanchored double partitions
 
@@ -6468,6 +6468,10 @@ The Lean module [`Erdos84CycleSets.lean`](../lean/Conjectures/Erdos84CycleSets.l
 ## Finite and countable edge colors in Erdős 596 in Lean
 
 The Lean module [`Erdos596EdgeRamsey.lean`](../lean/Conjectures/Erdos596EdgeRamsey.lean) proves the last-edge theorem with its clique, cone and shift targets, the triangle hosts whose small subgraphs have three-colorable split graphs, and the star reduction. These results have no unproved hypothesis. One direction of the classification for triangle targets has the girth Ramsey theorem of Reiher and Rödl as an explicit hypothesis. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-596-edge-ramsey/FORMALIZATION.md).
+
+## Erdős–Ruzsa prime covers and sparse Jacobsthal gaps in Lean
+
+The Lean module [`ErdosRuzsaPrimeCovers.lean`](../lean/Conjectures/ErdosRuzsaPrimeCovers.lean) proves the lower sieve for arbitrary residue classes of primes and the positive proportion left uncovered at bounded reciprocal cost. Mertens’ product theorem and Iwaniec’s linear sieve at the cube root are explicit hypotheses. The bounds for Jacobsthal’s function are not formalized. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-ruzsa-prime-covers/FORMALIZATION.md).
 
 ## The separable derangement limit
 
