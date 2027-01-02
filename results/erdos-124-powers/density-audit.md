@@ -79,8 +79,8 @@ $`\max(x+\lceil t/2\rceil,2t)`$ through $x+t-1$, 16,794 choices gave
 107,918 crossing pairs with valid paths. These tests check only
 the path arithmetic. The proof uses no computational inference.
 
-Author checks only. No independent mathematical review, external
-refereeing or Lean verification is claimed.
+Author checks only. No independent mathematical review or external
+refereeing is claimed. A later [partial Lean formalization](FORMALIZATION.md) proves the prefix lemma and the densities.
 
 ## The two-part conclusion
 
