@@ -13675,6 +13675,75 @@ modules=(
   Conjectures.Erdos104UnitCircles.TwoSites
   Conjectures.Erdos104UnitCircles.Witness
   Conjectures.Erdos104UnitCircles
+  Conjectures.AugmentedChowSimplexMinimum.ABIndex
+  Conjectures.AugmentedChowSimplexMinimum.Chow
+  Conjectures.AugmentedChowSimplexMinimum.Compare
+  Conjectures.AugmentedChowSimplexMinimum.Config
+  Conjectures.AugmentedChowSimplexMinimum.CorollaryB
+  Conjectures.AugmentedChowSimplexMinimum.Euler
+  Conjectures.AugmentedChowSimplexMinimum.Ext
+  Conjectures.AugmentedChowSimplexMinimum.Fan
+  Conjectures.AugmentedChowSimplexMinimum.Gamma
+  Conjectures.AugmentedChowSimplexMinimum.Identities
+  Conjectures.AugmentedChowSimplexMinimum.Lifting
+  Conjectures.AugmentedChowSimplexMinimum.Local
+  Conjectures.AugmentedChowSimplexMinimum.LocalVertex
+  Conjectures.AugmentedChowSimplexMinimum.Pairing
+  Conjectures.AugmentedChowSimplexMinimum.Polar
+  Conjectures.AugmentedChowSimplexMinimum.Polytope
+  Conjectures.AugmentedChowSimplexMinimum.Poset
+  Conjectures.AugmentedChowSimplexMinimum.PosetMaps
+  Conjectures.AugmentedChowSimplexMinimum.Pyramid
+  Conjectures.AugmentedChowSimplexMinimum.Section
+  Conjectures.AugmentedChowSimplexMinimum.SemiStep
+  Conjectures.AugmentedChowSimplexMinimum.Shelling
+  Conjectures.AugmentedChowSimplexMinimum.Star
+  Conjectures.AugmentedChowSimplexMinimum.Subfacet
+  Conjectures.AugmentedChowSimplexMinimum.Support
+  Conjectures.AugmentedChowSimplexMinimum.TheoremA
+  Conjectures.AugmentedChowSimplexMinimum.Vertex
+  Conjectures.AugmentedChowSimplexMinimum.Words
+  Conjectures.AugmentedChowSimplexMinimum
+  Conjectures.AckelsbergRichterStability.Arcs
+  Conjectures.AckelsbergRichterStability.Basic
+  Conjectures.AckelsbergRichterStability.Circle
+  Conjectures.AckelsbergRichterStability.Classes
+  Conjectures.AckelsbergRichterStability.Clusters
+  Conjectures.AckelsbergRichterStability.Comparison
+  Conjectures.AckelsbergRichterStability.Cyclic
+  Conjectures.AckelsbergRichterStability.Dichotomy
+  Conjectures.AckelsbergRichterStability.Energy
+  Conjectures.AckelsbergRichterStability.FinStep
+  Conjectures.AckelsbergRichterStability.Freeze
+  Conjectures.AckelsbergRichterStability.Gap
+  Conjectures.AckelsbergRichterStability.Grid
+  Conjectures.AckelsbergRichterStability.Griesmer
+  Conjectures.AckelsbergRichterStability.Hull
+  Conjectures.AckelsbergRichterStability.Kneser
+  Conjectures.AckelsbergRichterStability.Lengths
+  Conjectures.AckelsbergRichterStability.Limits
+  Conjectures.AckelsbergRichterStability.Parseval
+  Conjectures.AckelsbergRichterStability.Phase
+  Conjectures.AckelsbergRichterStability.PrefixInequality
+  Conjectures.AckelsbergRichterStability.Prefixes
+  Conjectures.AckelsbergRichterStability.Removal
+  Conjectures.AckelsbergRichterStability.Reverse
+  Conjectures.AckelsbergRichterStability.Rotation
+  Conjectures.AckelsbergRichterStability.RotationRepair
+  Conjectures.AckelsbergRichterStability.Rows
+  Conjectures.AckelsbergRichterStability.Scales
+  Conjectures.AckelsbergRichterStability.Shift
+  Conjectures.AckelsbergRichterStability.ShiftChoice
+  Conjectures.AckelsbergRichterStability.Sparse
+  Conjectures.AckelsbergRichterStability.SparseRepair
+  Conjectures.AckelsbergRichterStability.Strips
+  Conjectures.AckelsbergRichterStability
+  Conjectures.BergeStrongDirectedCographs.Basic
+  Conjectures.BergeStrongDirectedCographs.Coloring
+  Conjectures.BergeStrongDirectedCographs.Joins
+  Conjectures.BergeStrongDirectedCographs.Nested
+  Conjectures.BergeStrongDirectedCographs.Strong
+  Conjectures.BergeStrongDirectedCographs
   Conjectures.ChenPrescribedParityMarker.Colour
   Conjectures.ChenPrescribedParityMarker.CongestionTwo
   Conjectures.ChenPrescribedParityMarker.Conn

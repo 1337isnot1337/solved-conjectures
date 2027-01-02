@@ -10,6 +10,8 @@ With Claude Opus 5.6, Hossain proved [both counterexamples for Lyons and Peres](
 
 Hossain also formalized the [partial coverage of cubes by a transient walk](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-revesz-partial-cube-profiles/FORMALIZATION.md) with Claude Opus 5.6. The count of centres excludes the critical case.
 
+Hossain and Claude Opus 5.6 [formalized results on triangles, graphs, circles and polytopes](https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/lean-formalizations-4026-4030.md).
+
 Hossain used Claude Opus 5.6 to formalize the [Gerbner–Tompkins–Zhou conjecture](https://github.com/1337isnot1337/solved-conjectures/pull/3927) on graph expansions with bounded matching number. Lean proves the asymptotic formula in Conjecture 4.4 and the more general upper and lower bounds.
 
 With Claude Sonnet 5.6, Hossain formalized the construction of [minimal bases at consecutive orders](https://github.com/1337isnot1337/solved-conjectures/pull/3928). For every $`h\ge5`$, Lean proves that a single set can be minimal at both orders $`h`$ and $`h+1`$ and have least order $`h+2`$ after any nonempty finite deletion. The case $`h=4`$ still assumes Pilatte’s Lemma 5.2.
@@ -472,7 +474,7 @@ digit intervals. See `conjecture_2_12`, `interval_subset_sum` and `interleaved_d
 
 ## Ackelsberg–Richter’s density sumset stability problem
 
-The [written solution](../results/ackelsberg-richter-density-stability/PROOF.md) uses Griesmer’s Theorem 1.15 and Ackelsberg and Richter’s Theorems 8.7 and 9.1. The [finite comparison](../results/ackelsberg-richter-density-stability/COMPARISON.md) also derives the local input directly using Fourier estimates and arithmetic removal. No part is registered as Lean verified. The [finite checks](../results/ackelsberg-richter-density-stability/check.py) cover illustrations of the gap and deficit arguments.
+The [written proof](../results/ackelsberg-richter-density-stability/PROOF.md) uses Griesmer’s Theorem 1.15 and Ackelsberg and Richter’s Theorems 8.7 and 9.1. The [Lean proof](../results/ackelsberg-richter-density-stability/FORMALIZATION.md) assumes Griesmer’s theorem and proves both stability bounds using the [finite comparison](../results/ackelsberg-richter-density-stability/COMPARISON.md). [Examples](../results/ackelsberg-richter-density-stability/check.py) illustrate the gap and deficit arguments.
 
 ## Hajdu–Sárközy’s shifted-power perturbation conjecture
 
