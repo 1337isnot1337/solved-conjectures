@@ -1,5 +1,9 @@
 # History
 
+## 2 January 2027 — Lean proof of Berge’s strong path-partition statement for directed cographs
+
+New Lean modules prove [the strong path-partition statement for all directed cographs](results/berge-strong-directed-cographs/FORMALIZATION.md) at every parameter. The conjecture for all digraphs remains open.
+
 ## 1 January 2027 — Lean proof of the Erdős–Purdy triangle maxima in even dimensions
 
 New Lean modules prove [the largest numbers of congruent and similar triangles in even dimensions at least six](results/erdos-purdy-triangle-shapes/FORMALIZATION.md) for all sufficiently large point sets, with the optimal shapes and point sets.

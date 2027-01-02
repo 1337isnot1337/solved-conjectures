@@ -13623,6 +13623,12 @@ modules=(
   Conjectures.GyarfasNearlyBipartite.Splits
   Conjectures.GyarfasNearlyBipartite.Transversal
   Conjectures.GyarfasNearlyBipartite
+  Conjectures.BergeStrongDirectedCographs.Basic
+  Conjectures.BergeStrongDirectedCographs.Coloring
+  Conjectures.BergeStrongDirectedCographs.Joins
+  Conjectures.BergeStrongDirectedCographs.Nested
+  Conjectures.BergeStrongDirectedCographs.Strong
+  Conjectures.BergeStrongDirectedCographs
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
