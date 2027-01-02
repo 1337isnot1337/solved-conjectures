@@ -3025,4 +3025,5 @@ import Conjectures.ChenPrescribedParityMarker
 import Conjectures.RotaCommonReferenceDistance
 import Conjectures.MatroidBasisMatching
 import Conjectures.MubayiInitialInterval
+import Conjectures.Erdos813LocalTriangle
 import Conjectures.GilbreathPrimeWindowSieve

@@ -13806,6 +13806,18 @@ modules=(
   Conjectures.MubayiInitialInterval.Tree
   Conjectures.MubayiInitialInterval.Value
   Conjectures.MubayiInitialInterval
+  Conjectures.Erdos813LocalTriangle.Basic
+  Conjectures.Erdos813LocalTriangle.Center
+  Conjectures.Erdos813LocalTriangle.Counts
+  Conjectures.Erdos813LocalTriangle.Degree
+  Conjectures.Erdos813LocalTriangle.Grid
+  Conjectures.Erdos813LocalTriangle.Improve
+  Conjectures.Erdos813LocalTriangle.LongRows
+  Conjectures.Erdos813LocalTriangle.Mixed
+  Conjectures.Erdos813LocalTriangle.Scale
+  Conjectures.Erdos813LocalTriangle.Select
+  Conjectures.Erdos813LocalTriangle.Weights
+  Conjectures.Erdos813LocalTriangle
   Conjectures.GilbreathPrimeWindowSieve.Consequences
   Conjectures.GilbreathPrimeWindowSieve.Counting
   Conjectures.GilbreathPrimeWindowSieve.Defs
