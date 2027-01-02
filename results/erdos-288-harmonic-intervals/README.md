@@ -51,6 +51,8 @@ This contradicts the [separation theorem](proof.md) throughout the stated range.
 
 ## Credit and verification
 
+**Lean status:** partial. The [Lean formalization](FORMALIZATION.md) proves the deduction of the finiteness theorem from the note's separation theorem and three named hypotheses: Sylvester's theorem, the Baker–Harman–Pintz theorem and a Sander-type bound. The separation theorem is not formalized.
+
 OpenAI Codex and [Cinna Davis](https://itsdavis.com/) developed this extension in the [research package](https://github.com/1337isnot1337/solved-conjectures/tree/fdb93b7719ad1d9c60acb8c629b1c61a730734c7/research/erdos-288-harmonic-intervals/growing-totals). The [audit](audit.md) credits the earlier scale and fixed-total arguments and records the scope of the finite checks. There has been no independent mathematical review and no Lean formalization.
 
 <details>
