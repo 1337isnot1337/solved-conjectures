@@ -47,7 +47,20 @@ Label the edge by a. Any actual realization of the deck in which the chosen card
 
 Proof: any graph realizing the same deck has a deletion isomorphic to C, and hence a corresponding matching and encoded neighborhood. In the first case this neighborhood is the same subset of C for every matching. In the second case an automorphism of C takes the neighborhoods to one another and extends to an isomorphism fixing the new vertex. Add one vertex with that neighborhood to reconstruct. The argument uses only a necessary test and does not assume every perfect matching corresponds to a realization.
 
-The bit-invariance version can be checked in polynomial time after computing p_G and p_complement(G); in fact these are polynomial-time deck functions by Hagos's reconstruction algorithm. To identify edges occurring in a perfect matching, take any perfect matching M, orient unmatched edges left-to-right and matched edges right-to-left. A matched edge is allowed; an unmatched edge is allowed precisely when its endpoints lie in the same strongly connected component. This follows from the decomposition of the symmetric difference of two perfect matchings into alternating cycles, and conversely flipping a directed alternating cycle. Alternatively force each edge and test for a matching on the remaining vertices. Testing all cards is polynomial in the deck input size; polynomial arithmetic is exact, with polynomial coefficient bit sizes from determinant bounds. One can omit any subset of the necessary filters, making a weaker but still sound certificate.
+The bit-invariance version can be checked in polynomial time after computing p_G and p_complement(G); these too are polynomial-time deck functions by the truncation argument below. To identify edges occurring in a perfect matching, take any perfect matching M, orient unmatched edges left-to-right and matched edges right-to-left. A matched edge is allowed; an unmatched edge is allowed precisely when its endpoints lie in the same strongly connected component. This follows from the decomposition of the symmetric difference of two perfect matchings into alternating cycles, and conversely flipping a directed alternating cycle. Alternatively force each edge and test for a matching on the remaining vertices. Testing all cards is polynomial in the deck input size; polynomial arithmetic is exact, with polynomial coefficient bit sizes from determinant bounds. One can omit any subset of the necessary filters, making a weaker but still sound certificate.
+
+### Audit of polynomial-time parent reconstruction
+
+Hagos's Theorem 3.1 is stated as uniqueness, not explicitly as a complexity theorem. Here is the effective version needed above, using his identities (1)–(3) and Lemma 2.3. Put f_H(t)=t^|H| p_H(1/t). Write W=1ᵀ(I−tA_G)⁻¹1; let W_D be the corresponding total walk series of a card. For each occurrence D=G−z write w_z=((I−tA_G)⁻¹1)_z. Then
+
+    w_z² = (f_D/f_G)(W−W_D),       w_z(0)=1,
+    W = N + t Σ_z d_G(z) w_z.
+
+The first equation is the deletion identity above in reciprocal variables; the second comes from (I−tA)⁻¹=I+t A(I−tA)⁻¹. By p'_G=Σ_D p_D, all coefficients of f_G through degree N−1 are known. Starting from W(0)=N, iteratively compute W through degree N: w_z through degree k−1 uses only W and f_G through degree k−1 and known card data. The square root has constant 1 so the coefficient recursion divides by 2. Thus the second equation gives the coefficient of degree k in W for 1≤k≤N. Finally
+
+    f_G = Σ_D (W−W_D) f_D / (W+t W').
+
+For completeness, Σ_z w_z²=W+tW' because the resolvent is symmetric and differentiating W gives 1ᵀ(I−tA)⁻²1=W+tW'. Multiply the first rooted identity by f_G and sum. The denominator has nonzero constant N; its coefficients and those of the numerator through degree N are now known. Division yields the missing coefficient of f_G. Apply the same method to the complementary deck. All walk counts up to length N are bounded by N^(N+1); the intermediate formal series operations have polynomial bit complexity. This supplies a constructive polynomial-time computation using ordinary cards.
 
 ## 3. An exact global spectral-extension test
 
