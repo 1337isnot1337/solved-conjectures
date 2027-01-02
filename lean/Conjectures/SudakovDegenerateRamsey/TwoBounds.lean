@@ -154,7 +154,8 @@ lemma exists_paramsB {d h n ℓ X t : ℕ} (hd : 1 ≤ d) (hh : 1 ≤ h) (hdh : 
     rw [pow_succ, pow_add 2 ℓ] at a4
     have a5 := Nat.mul_le_mul_right (2 ^ (200 * t * h)) hℓ'
     rw [mul_assoc 2 n] at a5
-    linarith
+    rw [Nat.mul_comm (2 ^ _) 2] at a4
+    exact Nat.le_of_mul_le_mul_left (a4.trans a5) (by decide)
 
 lemma clog_le_logb {n : ℕ} (hn : 1 ≤ n) : (Nat.clog 2 n : ℝ) ≤ Real.logb 2 (2 * n) := by
   have hn' : (0 : ℝ) < n := by exact_mod_cast hn

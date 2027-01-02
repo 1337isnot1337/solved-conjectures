@@ -1213,7 +1213,7 @@ The [radial comparison](../results/transitive-expander-cutoff/radial-profiles.md
 
 ## Ramsey growth, balanced colourings and stability
 
-Run `python3 -I -B results/erdos-77-ramsey-limit/check.py`. The [checker](../results/erdos-77-ramsey-limit/check.py) enumerates 1,099 labelled graphs through order five and tests the finite covering bounds, telescoping identity and both inverse sums with exact arithmetic. The [area estimate](../results/erdos-77-ramsey-limit/proof.md) and [stability argument](../results/erdos-77-ramsey-limit/stability.md) are analytic. The [audit](../results/erdos-77-ramsey-limit/audit.md) credits Henriksson’s product endpoint formulas and records the scope of the second reading.
+Run `python3 -I -B results/erdos-77-ramsey-limit/check.py`. The [checker](../results/erdos-77-ramsey-limit/check.py) enumerates 1,099 labelled graphs through order five and tests the finite covering bounds, telescoping identity and both inverse sums with exact arithmetic. The [area estimate](../results/erdos-77-ramsey-limit/proof.md) and [stability argument](../results/erdos-77-ramsey-limit/stability.md) are analytic, and both are [proved in Lean](../results/erdos-77-ramsey-limit/FORMALIZATION.md). The [audit](../results/erdos-77-ramsey-limit/audit.md) credits Henriksson’s product endpoint formulas and records the scope of the second reading.
 
 ## Shannon capacity and the limits of finite product tests
 
@@ -1908,7 +1908,7 @@ Run `python3 -I -B results/triangle-free-independence-ratio/check.py` from the r
 
 ## Strong colorability at fixed partition width
 
-Run `python3 -I -B results/strong-colorability/check.py` for the simultaneous search and leaf incidence checks on three pairs. The [sampling](../results/strong-colorability/LOCAL.md), [batch argument](../results/strong-colorability/PACKING.md) and [palette estimate](../results/strong-colorability/AUDIT.md) are written proofs. The exact conjecture remains open.
+Run `python3 -I -B results/strong-colorability/check.py` for the simultaneous search and leaf incidence checks on three pairs. The [sampling](../results/strong-colorability/LOCAL.md), [batch argument](../results/strong-colorability/PACKING.md) and [palette estimate](../results/strong-colorability/AUDIT.md) are written proofs, and all three are [proved in Lean](../results/strong-colorability/FORMALIZATION.md). The exact conjecture remains open.
 
 ## Essential subsets in integer bases
 
@@ -6440,6 +6440,18 @@ The Lean module [`MubayiInitialInterval.lean`](../lean/Conjectures/MubayiInitial
 ## Erdős–Hajnal local triangles and global cliques in Lean
 
 The Lean module [`Erdos813LocalTriangle.lean`](../lean/Conjectures/Erdos813LocalTriangle.lean) proves that a graph with independence number A and neither a four-clique nor a Moser spindle has average degree at most a constant times A^(11/8), and the clique bound with exponent 8/19 that follows. No published theorem is assumed. The upper bounds of other authors are outside its scope. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-813-local-triangle/FORMALIZATION.md).
+
+## Ramsey growth, balanced colourings and stability in Lean
+
+The Lean module [`Erdos77RamseyLimit.lean`](../lean/Conjectures/Erdos77RamseyLimit.lean) proves the area identity, the three equivalent conditions for a subexponential gap, the weighted statistics, the deletion stability theorem and the characterization at the upper diagonal exponent. No published theorem is assumed. The existence of the limit in Erdős 77 is neither proved nor assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-77-ramsey-limit/FORMALIZATION.md).
+
+## Banerjee–Bringmann–Keith’s q-product positivity conjectures in Lean
+
+The Lean module [`BBKQProductMonotonicity.lean`](../lean/Conjectures/BBKQProductMonotonicity.lean) proves Conjectures 5.1 and 5.2 and the positivity theorem behind them. The coefficient computations run in the Lean kernel, and the saddle point estimate is proved with explicit constants. No published theorem is assumed. Some intermediate estimates differ from the written ones, and the five programs are not formalized as programs. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/bbk-q-product-monotonicity/FORMALIZATION.md).
+
+## Strong colorability at fixed partition width in Lean
+
+The Lean module [`StrongColorability.lean`](../lean/Conjectures/StrongColorability.lean) proves that the worst-case number of colors for maximum degree d and parts of at most k vertices is (1+o(1)) max(k, 2d), uniformly for k ≥ d ≥ 1, with the local sampling, packing and palette theorems. No published theorem is assumed. The exact conjecture with 2d colors is outside its scope. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/strong-colorability/FORMALIZATION.md).
 
 ## Sudakov’s conjecture on degenerate Ramsey numbers in Lean
 

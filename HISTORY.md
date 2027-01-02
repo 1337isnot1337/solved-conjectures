@@ -1,5 +1,17 @@
 # History
 
+## 2 January 2027 — Lean proof on strong colorability at fixed partition width
+
+New Lean modules prove [the asymptotic value of the palette size for a given maximum degree and partition width](results/strong-colorability/FORMALIZATION.md), with the local sampling and packing theorems behind it. The exact strong colorability conjecture remains open.
+
+## 2 January 2027 — Lean proof of two q-product positivity conjectures
+
+New Lean modules prove [Conjectures 5.1 and 5.2 of Banerjee, Bringmann and Keith](results/bbk-q-product-monotonicity/FORMALIZATION.md), with the finite computations and the saddle point estimate checked by the kernel.
+
+## 2 January 2027 — Lean proof of the Ramsey growth comparison and stability theorems
+
+New Lean modules prove [the comparison of diagonal Ramsey growth with balanced colourings and the deletion stability theorem](results/erdos-77-ramsey-limit/FORMALIZATION.md). The existence questions of Erdős 77 and 627 remain open.
+
 ## 2 January 2027 — Lean proof of the clique bound from local triangles
 
 New Lean modules prove [the lower bound with exponent 8/19](results/erdos-813-local-triangle/FORMALIZATION.md) for cliques in graphs where every seven vertices contain a triangle, and the degree theorem behind it. The optimal exponent in Erdős 813 remains open.

@@ -57,7 +57,7 @@ The consequences of (A) are also proved.
 - `card_le_ramsey`: $`r(H,H)\ge n`$.
 - `two_pow_degeneracy_lt`: $`2^{d(H)}\lt4\,r(H,H)^2`$ if the degeneracy $`d(H)`$ is positive.
 - `degeneracy_add_logb_le`: $`d(H)+\log n\le5\log r(H,H)`$ if $`n\ge2`$.
-- `two_pow_lt_ramsey_complete`: $`2^d\lt4\,r(K_{d+1},K_{d+1})^2`$ for $`d\ge1`$. 
+- `two_pow_lt_ramsey_complete`: $`2^d\lt4\,r(K_{d+1},K_{d+1})^2`$ for $`d\ge1`$.
 - `linear_exponent_necessary`: if $`r(H,H)\le n\,2^x`$ for every $`d`$-degenerate graph $`H`$ on $`n=d+1`$ vertices, then $`x\gt d/2-1-\log(d+1)`$. An exponent linear in $`d`$ is therefore necessary.
 
 ## The core lemma
