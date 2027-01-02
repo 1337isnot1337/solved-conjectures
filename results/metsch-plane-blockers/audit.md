@@ -31,4 +31,4 @@ Afterwards one sign `<` in a displayed formula of Section 3.1 was written as `\l
 - The numerical inequalities in Sections 1, 3, 4 and 5 were evaluated for all 44 prime powers up to 128 in the stated ranges. Inequality (3) was checked for every partition into color totals when $`q=3,4,5`$.
 - For $`q=2`$ all solutions of the situation in Lemma 5 were enumerated. There are 128 and all have the stated structure. The proof does not use this.
 
-The written proof does not depend on these last two checks. The cases $`q=2`$ and $`q=3`$ depend on the SAT solver, and no proof certificates are stored. There is no Lean formalization.
+The written proof does not depend on these last two checks. The cases $`q=2`$ and $`q=3`$ depend on the SAT solver, and no proof certificates are stored. A later [partial Lean formalization](FORMALIZATION.md) covers the construction, Lemma 1 and Section 7, not the lower bound.

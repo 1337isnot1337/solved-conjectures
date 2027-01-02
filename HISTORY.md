@@ -1,5 +1,9 @@
 # History
 
+## 2 January 2027 — Partial Lean proof for Metsch’s conjecture on lines blocking planes
+
+New Lean modules prove [Metsch's construction, Lemma 1 and the Section 7 recursion](results/metsch-plane-blockers/FORMALIZATION.md) for lines blocking the planes of PG(5,q). The main lower bound is not formalized.
+
 ## 2 January 2027 — Lean proof of the Ramsey growth comparison and stability theorems
 
 New Lean modules prove [the comparison of diagonal Ramsey growth with balanced colourings and the deletion stability theorem](results/erdos-77-ramsey-limit/FORMALIZATION.md). The existence questions of Erdős 77 and 627 remain open.

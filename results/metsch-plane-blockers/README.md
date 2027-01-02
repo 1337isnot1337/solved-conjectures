@@ -14,7 +14,9 @@ Before this the exact minimum was known in $`\mathrm{PG}(3,q)`$ and, by a theore
 
 - [Proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/metsch-plane-blockers/proof.md). It is written out for $`q\ge4`$ and does not use the theorem for $`\mathrm{PG}(4,q)`$. For $`q=2`$ and $`q=3`$ some cases are left to a finite search.
 - [Finite search](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/metsch-plane-blockers/small_fields.py) for $`q=2`$ and $`q=3`$ with a SAT solver. The three parts take under a minute each.
-- [Sources, prior work, reviews and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/metsch-plane-blockers/audit.md). There is no Lean formalization.
+- [Sources, prior work, reviews and checks](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/metsch-plane-blockers/audit.md).
+
+**Lean status:** partial. The [Lean formalization](FORMALIZATION.md) proves Metsch's upper-bound construction, Lemma 1 and the Section 7 double count. The main lower bound is stated but not proved.
 
 The result also raises the lower bounds in the next dimension. For the planes of $`\mathrm{PG}(6,q)`$ the known recursion now gives at least 500 lines for $`q=2`$ and 8726 for $`q=3`$, where the source lists 468 and 8474.
 

@@ -22045,7 +22045,14 @@ run_cmd do
     `Erdos77RamseyLimit.deletion_needed,
     `Erdos77RamseyLimit.r_eq,
     `Erdos77RamseyLimit.q_eq,
-    `Erdos77RamseyLimit.R_three_three]
+    `Erdos77RamseyLimit.R_three_three,
+    `MetschPlaneBlockers.metsch_upper_bound,
+    `MetschPlaneBlockers.metschFamily_blocks,
+    `MetschPlaneBlockers.lemma1_pg5,
+    `MetschPlaneBlockers.pg6_bound_of_conjecture,
+    `MetschPlaneBlockers.pg6_values_of_conjecture,
+    `MetschPlaneBlockers.metsch_min_eq_of_conjecture,
+    `MetschPlaneBlockers.not_blocksPlanes_empty]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

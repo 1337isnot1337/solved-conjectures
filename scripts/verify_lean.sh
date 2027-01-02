@@ -13833,6 +13833,19 @@ modules=(
   Conjectures.Erdos77RamseyLimit.Statistics
   Conjectures.Erdos77RamseyLimit.Weights
   Conjectures.Erdos77RamseyLimit
+  Conjectures.MetschPlaneBlockers.Basic
+  Conjectures.MetschPlaneBlockers.Blocking
+  Conjectures.MetschPlaneBlockers.Construction
+  Conjectures.MetschPlaneBlockers.Count
+  Conjectures.MetschPlaneBlockers.Excess
+  Conjectures.MetschPlaneBlockers.Family
+  Conjectures.MetschPlaneBlockers.Incidence
+  Conjectures.MetschPlaneBlockers.Lemma1
+  Conjectures.MetschPlaneBlockers.Lemmas
+  Conjectures.MetschPlaneBlockers.Plane
+  Conjectures.MetschPlaneBlockers.Points
+  Conjectures.MetschPlaneBlockers.Recursion
+  Conjectures.MetschPlaneBlockers
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

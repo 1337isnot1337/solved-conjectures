@@ -6445,6 +6445,10 @@ The Lean module [`Erdos813LocalTriangle.lean`](../lean/Conjectures/Erdos813Local
 
 The Lean module [`Erdos77RamseyLimit.lean`](../lean/Conjectures/Erdos77RamseyLimit.lean) proves the area identity, the three equivalent conditions for a subexponential gap, the weighted statistics, the deletion stability theorem and the characterization at the upper diagonal exponent. No published theorem is assumed. The existence of the limit in Erdős 77 is neither proved nor assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-77-ramsey-limit/FORMALIZATION.md).
 
+## Metsch’s conjecture on lines blocking the planes of PG(5,q)
+
+The Lean module [`MetschPlaneBlockers.lean`](../lean/Conjectures/MetschPlaneBlockers.lean) proves Metsch's construction of a blocking family of $`q^6+2q^4+2q^3+2q^2+q`$ lines for every finite field, Lemma 1 of the proof and the Etzion–Vardy recursion instance of Section 7 by a double count over hyperplanes. The main lower bound is stated as `MetschConjecture` and not proved; it is a hypothesis only of the two Section 7 corollaries. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/metsch-plane-blockers/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite
