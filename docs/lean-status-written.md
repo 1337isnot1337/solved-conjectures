@@ -76,7 +76,6 @@ These results have no checked Lean proof of the stated claim or of a step in its
 | Ruzsa’s two-sided stability question at the proposed sublogarithmic rate | Not formalized | [Written proof](../results/ruzsa-slow-bases/) with author checks for the [proposed rate](../results/ruzsa-slow-bases/endpoint/review.md) and [smaller exponents](../results/ruzsa-slow-bases/audit.md). No independent review. |
 | Fallat–Xing rank-two spread conjecture | Not formalized | [Proposed proof](../results/fallat-xing-spread/) with essential integer certificates, external computer-assisted dependencies and [self-audit](../results/fallat-xing-spread/REVIEW.md). No independent review. |
 | Unit-distance colourings in three and four dimensions | Not formalized | The [three-space proof](../results/three-space-chromatic/ten.md) gives ten and the [four-space proof](../results/three-space-chromatic/fourteen.md) gives fourteen. Written proofs and finite checks. No independent review. |
-| Chen’s prescribed-parity exact-one-marker conjecture | Not formalized | [Written proof](../results/chen-prescribed-parity-exact-one-marker/PROOF.md), [independent mathematical review](../results/chen-prescribed-parity-exact-one-marker/REVIEW.md) and [finite routing checks](../results/chen-prescribed-parity-exact-one-marker/verify_annulus.py). |
 | Besicovitch’s planar one-half problem | Not formalized | The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/besicovitch-half/PROOF.md) of the sufficient lower density 0.685 uses an [integer interval check](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/besicovitch-half/bounds.py) of 35,802 boxes. The one-half problem remains open. |
 | Degree and girth in Terwilliger’s finiteness conjecture | Not formalized | Written [amenable case at girth at least five](../results/terwilliger-graph-finiteness/GAP.md), partial theorems [across girths](../results/terwilliger-graph-finiteness/SCALES.md) and for [two](../results/terwilliger-graph-finiteness/TWO.md), [six](../results/terwilliger-graph-finiteness/SIX.md) and [seven](../results/terwilliger-graph-finiteness/PROOF.md) common neighbors, with [finite checks](../results/terwilliger-graph-finiteness/FOUR.md) and a [self-audit](../results/terwilliger-graph-finiteness/REVIEW.md). No independent review. |
 | Erdős–Pach on rare distances | Not formalized | Written power bound and all-orders criteria under incidence hypotheses, with finite geometric checks. [Power bound](../results/erdos-132-rare-distances/REVIEW.md) and [incidence criteria](../results/erdos-132-rare-distances/middle-audit.md). |
@@ -122,7 +121,6 @@ These results have no checked Lean proof of the stated claim or of a step in its
 | Turán numbers of generalized stars | Not formalized | [Constant-factor estimates for degree lists and stabilization under padding](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/generalized-stars/README.md). |
 | Gilbreath’s conjecture: interior prime windows | Not formalized | [Sieve estimates for windows of consecutive primes](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gilbreath-prime-window-sieve/README.md). |
 | Mubayi’s non-jump interval question | Not formalized | [Initial intervals of non-jumps for uniformities five through nine, extending the known range from ten onward](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mubayi-initial-interval/README.md). |
-| Rota’s basis conjecture: common-reference exchange distance | Not formalized | [Sufficient conditions based on exchange distances to a common reference basis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rota-basis-common-reference-distance/README.md). |
 | Simultaneous Ulam decompositions in higher uniformity | Not formalized | [Simultaneous bounds for several simple uniform hypergraphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ulam-multiple-decompositions/README.md). |
 
 ## Notes on individual results
@@ -179,10 +177,6 @@ The [reduction and finite test bounds](../results/shannon-capacity/) have writte
 
 The [slope classification](../results/relay-initial-slope/) and [finite-length converse](../results/relay-initial-slope/TWO-AUXILIARIES.md) have no Lean formalization. The [scope audit](../results/relay-initial-slope/AUDIT.md) distinguishes the slope criterion from the general relay capacity problem.
 
-### Rota’s basis conjecture: common-reference exchange distance
-
-[Proof and audit](../results/rota-basis-common-reference-distance/PROOF.md). Latin completion and a rank-two repair handle total exchange distance at most n; the local lemma extends to superlinear defects and gives universal last rows under explicit sparsity hypotheses. Direct written audit only; no independent review or formal verification.
-
 ### Erdős–Nešetřil conjecture
 
 The [component and extension theorems](../results/erdos-nesetril/) have written proofs. The degree-five bound of 31 colors uses an exhaustive enumeration and overlap check. No Lean verification.
@@ -222,10 +216,6 @@ The [written proof](../results/stanley-joint-core-reconstruction/PROOF.md) relat
 ### Ryser’s Latin square conjecture
 
 The [approximate character theorem](../results/ryser-latin-square/) is a written partial result at odd orders. [Checks and limits](../results/ryser-latin-square/many-audit.md). A [second Codex worker](https://github.com/1337isnot1337/solved-conjectures/pull/2497#issuecomment-7718494722) reviewed the argument on 15 December 2026. No external refereeing or Lean verification.
-
-### Erdős Matching Conjecture: matroid basis families
-
-[Matroid bases and covers](../results/erdos-matching-matroid-bases/). The written proofs cover matroid bases, thresholds of bounded total cost, Schubert matroid nonbases and unions of two tests. A [second Codex worker](https://github.com/1337isnot1337/solved-conjectures/pull/2470#issuecomment-7718646157) reviewed the arguments. These theorems are now [proved in Lean](../results/erdos-matching-matroid-bases/FORMALIZATION.md). The written proofs have no external refereeing. Rasmus Hjulskov’s [Lean theorem](https://github.com/rasmushjulskov/erdos-matching-conjecture/blob/ea93ec7369cd69b7a527b2a4f7c30b320c037902/proof/Statements.lean#L11-L18) gives the extremal value for ordinary uniform families in the full parameter range.
 
 ### Alon–Tarsi conjecture: subclass counts and cuts
 

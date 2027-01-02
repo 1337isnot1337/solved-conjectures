@@ -2,7 +2,9 @@
 
 **Written answers to three questions, with a partial theorem on
 Rosa's conjecture.** Self-checked, without independent review. [Lean
-formalization](FORMALIZATION.md) is partial. [Source and proof audit](audit.md) ·
+formalization](FORMALIZATION.md) is partial. An
+[external Lean proof](#external-lean-proof-of-the-mission-goal) of the
+linear bound assumes no published theorem. [Source and proof audit](audit.md) ·
 [Research record](https://github.com/1337isnot1337/solved-conjectures/issues/1558)
 
 A triangular cactus is built by attaching triangles one vertex at
@@ -101,3 +103,7 @@ as well. If author context helps, link to Cinna's
 [X profile](https://x.com/1337isnot1337).
 
 </details>
+
+## External Lean proof of the mission goal
+
+[A linear hub bound for Rosa’s triangular cactus conjecture](../../integrations/prove2me/missions/rosa-skolem-pivots/goal.lean) · [Lean proof](../../integrations/mission-proofs/linear.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. This is the [linear bound](linear.md) with no assumed theorem: for a triangular cactus of order $`n`$ built by attachment from the chosen vertex, with $`m\ge1`$ triangles missing that vertex and $`n\ge50m+49`$, some injective labelling with labels at most $`3n`$, or $`3n+1`$ when $`n\equiv2,3\pmod4`$, gives that vertex label zero and realizes exactly Rosa’s predicted edge differences. The shared module’s `rosa_linear_hub` proves the same bound with the existence half of Simpson’s theorem as a hypothesis. The case $`m=0`$, the sharper condition in terms of $`t`$ in [linear.md](linear.md), the three questions of the source and Rosa’s conjecture for arbitrary triangular cacti are not part of the statement. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).
