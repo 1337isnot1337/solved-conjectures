@@ -3319,7 +3319,7 @@ Run `python3 -I -B results/modular-linear-hashing/check.py` and `python3 -I -B r
 
 ## Shapiro’s separated generators
 
-Read the [uniform theorem](../results/erdos-951-shapiro/UNIFORM.md) and [signed construction](../results/erdos-951-shapiro/SIGNED.md). Run `python3 results/erdos-951-shapiro/check_uniform.py` for the constant enclosures, finite sieve identities and exact golden-ratio arithmetic. The [audit](../results/erdos-951-shapiro/UNIFORM-AUDIT.md) separates these tests from the infinite arguments.
+Read the [uniform theorem](../results/erdos-951-shapiro/UNIFORM.md) and [signed construction](../results/erdos-951-shapiro/SIGNED.md). Run `python3 results/erdos-951-shapiro/check_uniform.py` for the constant enclosures, finite sieve identities and exact golden-ratio arithmetic. The [audit](../results/erdos-951-shapiro/UNIFORM-AUDIT.md) separates these tests from the infinite arguments. A partial [Lean formalization](../results/erdos-951-shapiro/FORMALIZATION.md) proves several steps and states which parts of the uniform theorem are hypotheses.
 
 ## Unit-distance colourings in three and four dimensions
 
@@ -6480,6 +6480,10 @@ The Lean module [`ChromaticTuranSecondLayer.lean`](../lean/Conjectures/Chromatic
 ## Erdős’s barrier heights in Lean
 
 The Lean module [`ErdosBarrierHeights.lean`](../lean/Conjectures/ErdosBarrierHeights.lean) and its second root [`PrimeFactors.lean`](../lean/Conjectures/ErdosBarrierHeights/PrimeFactors.lean) prove the joint limit law of the two prime-factor heights, their locations and the crossing count, the normalization in natural density, and the order in probability of the height for the divisor function and similar multiplicative functions. No published theorem is assumed. The questions listed as open on the result page are outside its scope. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-barrier-heights/FORMALIZATION.md).
+
+## Shapiro’s separated generators in Lean
+
+The Lean module [`Erdos951Shapiro.lean`](../lean/Conjectures/Erdos951Shapiro.lean) proves the separation of products in the signed construction, Schinzel’s inequality for units, the quadratic regulator bound, the algebra of the Selberg sieve and the numerical constants. The uniform theorem is not proved. It is derived from three claims of the written proof, which are explicit hypotheses and rest on prime number theorems for number fields. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-951-shapiro/FORMALIZATION.md).
 
 ## The separable derangement limit
 

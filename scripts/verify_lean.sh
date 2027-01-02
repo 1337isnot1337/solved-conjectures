@@ -14216,6 +14216,13 @@ modules=(
   Conjectures.ErdosBarrierHeights.Upper
   Conjectures.ErdosBarrierHeights.WeakTools
   Conjectures.ErdosBarrierHeights
+  Conjectures.Erdos951Shapiro.Box
+  Conjectures.Erdos951Shapiro.Constants
+  Conjectures.Erdos951Shapiro.FixedField
+  Conjectures.Erdos951Shapiro.Main
+  Conjectures.Erdos951Shapiro.Selberg
+  Conjectures.Erdos951Shapiro.Signed
+  Conjectures.Erdos951Shapiro
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

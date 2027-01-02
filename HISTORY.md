@@ -1,6 +1,10 @@
 # History
 
 
+## 2 January 2027 — Partial Lean proof on Shapiro’s separated generators
+
+New Lean modules prove [several steps of the totally real bounds for Erdős 951](results/erdos-951-shapiro/FORMALIZATION.md): the separation of products in the signed construction, Schinzel's inequality for units, the bounds for quadratic fields and the constants. The uniform theorem is not proved in Lean. It is derived from three claims of the written proof that are explicit hypotheses.
+
 ## 2 January 2027 — Lean proof of the typical barrier heights
 
 New Lean modules prove [the joint limit law for the barrier heights of the numbers of prime factors, and the order of the divisor height in probability](results/erdos-barrier-heights/FORMALIZATION.md). Pointwise divergence, infinitely many barriers and conjectures (3) and (4) of Erdős's page remain open.

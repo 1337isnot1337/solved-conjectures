@@ -22243,7 +22243,30 @@ run_cmd do
     `ErdosBarrierHeights.divisor_tail,
     `ErdosBarrierHeights.divisor_upper_rate,
     `ErdosBarrierHeights.sieve_sharp,
-    `ErdosBarrierHeights.success_moments]
+    `ErdosBarrierHeights.success_moments,
+    `Erdos951Shapiro.signed_products_separated,
+    `Erdos951Shapiro.schinzel_unit,
+    `Erdos951Shapiro.separated_mulIndependent,
+    `Erdos951Shapiro.pos_mulIndependent_separated,
+    `Erdos951Shapiro.box_degree_bound,
+    `Erdos951Shapiro.quadratic_unit_log_bound,
+    `Erdos951Shapiro.quadratic_regulator_bound,
+    `Erdos951Shapiro.quadratic_proportions,
+    `Erdos951Shapiro.quadratic_field_proportions,
+    `Erdos951Shapiro.higher_degree_proportions,
+    `Erdos951Shapiro.integralI_one,
+    `Erdos951Shapiro.integralI_le_chord,
+    `Erdos951Shapiro.selberg_quadratic_form,
+    `Erdos951Shapiro.selberg_upper_bound,
+    `Erdos951Shapiro.harmonic_le_bigG,
+    `Erdos951Shapiro.sharp_positive_coeff_bounds,
+    `Erdos951Shapiro.sharp_signed_coeff_bounds,
+    `Erdos951Shapiro.signed_separated_coeff_bounds,
+    `Erdos951Shapiro.IsShapiroSystem.finite_le,
+    `Erdos951Shapiro.IsGolden.unique,
+    `Erdos951Shapiro.uniform_extremum_of_ingredients,
+    `Erdos951Shapiro.small_of_large_degree,
+    `Erdos951Shapiro.small_of_large_discr]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
