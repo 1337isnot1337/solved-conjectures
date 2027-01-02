@@ -3348,7 +3348,7 @@ Read the [counting proof](../results/erdos-700-binomial-gcd/exceptional.md) and 
 
 ## Mubayi’s non-jump interval question
 
-Read the [proof](../results/mubayi-initial-interval/PROOF.md) and [source comparison](../results/mubayi-initial-interval/REVIEW.md). Run `python3 results/mubayi-initial-interval/interval_check.py` for the rational inequalities, the coefficient box and small examples with expanded edges. The asymptotic argument is a written proof.
+Read the [proof](../results/mubayi-initial-interval/PROOF.md) and [source comparison](../results/mubayi-initial-interval/REVIEW.md). Run `python3 results/mubayi-initial-interval/interval_check.py` for the rational inequalities, the coefficient box and small examples with expanded edges. The [Lean formalization](../results/mubayi-initial-interval/FORMALIZATION.md) covers the full theorem, including the asymptotic argument.
 
 
 ## Green 27 and sets without unique sums
@@ -6420,6 +6420,10 @@ The Lean module [`AckelsbergRichterStability.lean`](../lean/Conjectures/Ackelsbe
 ## Berge’s strong path-partition conjecture: directed cographs in Lean
 
 The Lean module [`BergeStrongDirectedCographs.lean`](../lean/Conjectures/BergeStrongDirectedCographs.lean) proves the strong path-partition statement for every directed cograph, every parameter and every specified optimal partition. No published theorem is assumed. The conjecture for all digraphs is outside its scope. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/berge-strong-directed-cographs/FORMALIZATION.md).
+
+## Mubayi’s non-jump interval question in Lean
+
+The Lean module [`MubayiInitialInterval.lean`](../lean/Conjectures/MubayiInitialInterval.lean) proves that every point of an initial interval is a Turán density and not a jump, for every uniformity at least five and with one relative length for all of them. No published theorem is assumed. Densities beyond the initial interval are outside its scope. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/mubayi-initial-interval/FORMALIZATION.md).
 
 ## The separable derangement limit
 

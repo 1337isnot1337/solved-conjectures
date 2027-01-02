@@ -13744,6 +13744,21 @@ modules=(
   Conjectures.BergeStrongDirectedCographs.Nested
   Conjectures.BergeStrongDirectedCographs.Strong
   Conjectures.BergeStrongDirectedCographs
+  Conjectures.MubayiInitialInterval.Comp
+  Conjectures.MubayiInitialInterval.Cycle
+  Conjectures.MubayiInitialInterval.Fill
+  Conjectures.MubayiInitialInterval.Graph
+  Conjectures.MubayiInitialInterval.List
+  Conjectures.MubayiInitialInterval.Localize
+  Conjectures.MubayiInitialInterval.Outer
+  Conjectures.MubayiInitialInterval.Reader
+  Conjectures.MubayiInitialInterval.Realize
+  Conjectures.MubayiInitialInterval.Scalar
+  Conjectures.MubayiInitialInterval.Threshold
+  Conjectures.MubayiInitialInterval.Transfer
+  Conjectures.MubayiInitialInterval.Tree
+  Conjectures.MubayiInitialInterval.Value
+  Conjectures.MubayiInitialInterval
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

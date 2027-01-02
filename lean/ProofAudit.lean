@@ -21924,7 +21924,18 @@ run_cmd do
     `BergeStrongDirectedCographs.lam_disj_le,
     `BergeStrongDirectedCographs.exists_lam_disj,
     `BergeStrongDirectedCographs.OrdJoin.lam_eq,
-    `BergeStrongDirectedCographs.BiJoin.lam_eq]
+    `BergeStrongDirectedCographs.BiJoin.lam_eq,
+    `MubayiInitialInterval.initial_interval,
+    `MubayiInitialInterval.alpha_isLeast,
+    `MubayiInitialInterval.five_dense,
+    `MubayiInitialInterval.initial_interval_accumulation,
+    `MubayiInitialInterval.alpha_not_isJump,
+    `MubayiInitialInterval.IsTuranDensity.mem_Icc,
+    `MubayiInitialInterval.interval_transfer,
+    `MubayiInitialInterval.isTuranDensity_of_approx,
+    `MubayiInitialInterval.not_isJump_of_approx,
+    `MubayiInitialInterval.Pt.explicit,
+    `MubayiInitialInterval.Pt.localize]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

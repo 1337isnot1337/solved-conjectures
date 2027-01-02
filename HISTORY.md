@@ -1,5 +1,9 @@
 # History
 
+## 2 January 2027 — Lean proof of an initial interval of non-jumps from uniformity five
+
+New Lean modules prove [the initial interval theorem for Mubayi’s question](results/mubayi-initial-interval/FORMALIZATION.md) in every uniformity at least five, with one relative length for all of them. Mubayi’s question for larger densities remains open.
+
 ## 2 January 2027 — Lean proof of Berge’s strong path-partition statement for directed cographs
 
 New Lean modules prove [the strong path-partition statement for all directed cographs](results/berge-strong-directed-cographs/FORMALIZATION.md) at every parameter. The conjecture for all digraphs remains open.
