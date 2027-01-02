@@ -1,5 +1,9 @@
 # History
 
+## 2 January 2027 — Lean proof of Rota’s basis conjecture near a common reference basis
+
+New Lean modules prove [three sufficient conditions for a decomposition into transversal bases](results/rota-basis-common-reference-distance/FORMALIZATION.md): total exchange distance at most the rank, sparse dependencies, and the online choice of the last row. The unrestricted conjecture remains open.
+
 ## 2 January 2027 — Lean proof of Berge’s strong path-partition statement for directed cographs
 
 New Lean modules prove [the strong path-partition statement for all directed cographs](results/berge-strong-directed-cographs/FORMALIZATION.md) at every parameter. The conjecture for all digraphs remains open.

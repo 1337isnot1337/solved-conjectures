@@ -1251,7 +1251,7 @@ The [series-length checks](https://github.com/1337isnot1337/solved-conjectures/b
 
 ## Rota’s basis conjecture: common-reference exchange distance
 
-[Proof and audit](../results/rota-basis-common-reference-distance/PROOF.md). Latin completion and a rank-two repair handle total exchange distance at most n; the local lemma extends to superlinear defects and gives universal last rows under explicit sparsity hypotheses. Direct written audit only; no independent review or formal verification.
+[Proof and audit](../results/rota-basis-common-reference-distance/PROOF.md). Latin completion and a rank-two repair handle total exchange distance at most n; the local lemma extends to superlinear defects and gives universal last rows under explicit sparsity hypotheses. The [Lean formalization](../results/rota-basis-common-reference-distance/FORMALIZATION.md) covers these theorems. The written proofs have no independent review.
 
 ## Erdős–Nešetřil conjecture
 
@@ -6424,6 +6424,10 @@ The Lean module [`BergeStrongDirectedCographs.lean`](../lean/Conjectures/BergeSt
 ## Chen’s prescribed-parity exact-one-marker conjecture in Lean
 
 The Lean module [`ChenPrescribedParityMarker.lean`](../lean/Conjectures/ChenPrescribedParityMarker.lean) proves the packing and covering theorem for prescribed parities, its cycle and signed forms, the necessity of congestion two and the lower bound for the cover. No published theorem is assumed. The proof differs from the written one, and the routing lemmas and the annulus script are not covered. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/chen-prescribed-parity-exact-one-marker/FORMALIZATION.md).
+
+## Rota’s basis conjecture: common-reference exchange distance in Lean
+
+The Lean module [`RotaCommonReferenceDistance.lean`](../lean/Conjectures/RotaCommonReferenceDistance.lean) proves the decomposition at total exchange distance at most the rank, the sparse-dependency theorem with its vector family, and the online last-row theorem. No published theorem is assumed. The unrestricted conjecture and the classification of Latin-square obstructions are outside its scope. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/rota-basis-common-reference-distance/FORMALIZATION.md).
 
 ## The separable derangement limit
 

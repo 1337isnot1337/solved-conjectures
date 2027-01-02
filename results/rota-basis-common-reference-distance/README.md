@@ -16,7 +16,7 @@
 
 **Special matroids.** For $`m\ge r`$ input bases of rank $`r`$, [Yan-Cheng Lin, Theorems 1.1 and 1.2](https://hexagonmath.org/pdf/2612.01857v1#page=1) obtains an exact decomposition for pairwise disjoint bases of a split matroid. With overlaps and repetitions allowed, Lin obtains the same conclusion if the simplification of the restriction to the union of the bases, or its dual, is paving. Both results include $`m=r`$.
 
-**Lean status:** none. Direct written audit only; no independent review or priority claim.
+**Lean status:** full for the three theorems stated below. The [Lean formalization](FORMALIZATION.md) assumes no published theorem. The remark that there is a sole relevant Latin-square obstruction is not formalized, and the Lean proof does not need it. The written proofs have a direct audit only, with no independent review or priority claim.
 
 For any rank-n matroid, n input bases at total exchange distance at most n from a common reference basis have a full transversal decomposition. The sole relevant Latin-square obstruction is repaired by contracting to rank two and swapping two entries in one row. A separate local-lemma theorem allows superlinear total defects when fundamental-circuit dependencies are sparse. A separate online theorem lets the last basis be chosen from any rank-preserving extension after the earlier rows are arranged, under sparse dependency and shift hypotheses. The unrestricted conjecture remains open.
 
