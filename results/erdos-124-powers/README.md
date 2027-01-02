@@ -75,5 +75,7 @@ gives the Fourier comparison used in both theorems.
 
 [Sources, earlier results and proof checks](density-audit.md) ·
 [Research issue](https://github.com/1337isnot1337/solved-conjectures/issues/1427).
-Written proofs with author checks. No Lean formalization, independent
-mathematical review or external refereeing.
+Written proofs with author checks. No independent mathematical review or
+external refereeing.
+
+**Lean status:** partial. The [Lean formalization](FORMALIZATION.md) proves the prefix lemma, the existence and positivity of the densities, bounded gaps and the window restriction without hypotheses. Uniform density one, the two-part count and the general-sequence criteria are stated but not proved.

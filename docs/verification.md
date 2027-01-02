@@ -6441,6 +6441,10 @@ The Lean module [`MubayiInitialInterval.lean`](../lean/Conjectures/MubayiInitial
 
 The Lean module [`Erdos813LocalTriangle.lean`](../lean/Conjectures/Erdos813LocalTriangle.lean) proves that a graph with independence number A and neither a four-clique nor a Moser spindle has average degree at most a constant times A^(11/8), and the clique bound with exponent 8/19 that follows. No published theorem is assumed. The upper bounds of other authors are outside its scope. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-813-local-triangle/FORMALIZATION.md).
 
+## Burr–Erdős–Graham–Li conjecture on powers in Lean
+
+The Lean module [`Erdos124Powers.lean`](../lean/Conjectures/Erdos124Powers.lean) proves the prefix lemma, the existence and positivity of the natural densities of the labelled subset sums, bounded gaps, cofiniteness with base two, the obstruction for a common divisor and the window restriction. No hypothesis is assumed. Uniform density one, the two-part count and the quadratic, product and window criteria are stated as propositions but not proved. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-124-powers/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite
