@@ -34,4 +34,4 @@ There is also a [covering consequence](ALGEBRAIC.md#covering-by-many-curves). If
 
 ## Evidence and scope
 
-These are written proofs with no Lean formalization. The three-supported-site proof received independent internal AI review. The two-supported-site proof has an author check. Neither has external refereeing. [Review and checks](REVIEW.md) · [Primary source and comparisons](SOURCES.md) · [Research record](https://github.com/1337isnot1337/solved-conjectures/issues/1355).
+**Lean status:** partial. The [Lean formalization](FORMALIZATION.md) proves every theorem of both written proofs from three published incidence theorems, which are explicit hypotheses. The three-supported-site proof received independent internal AI review. The two-supported-site proof has an author check. Neither has external refereeing. [Review and checks](REVIEW.md) · [Primary source and comparisons](SOURCES.md) · [Research record](https://github.com/1337isnot1337/solved-conjectures/issues/1355).

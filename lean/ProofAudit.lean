@@ -21875,7 +21875,18 @@ run_cmd do
     `GyarfasNearlyBipartite.gatePairs_linked,
     `GyarfasNearlyBipartite.SplitConfiguration.mem_splitSolutions,
     `GyarfasNearlyBipartite.SplitConfiguration.outcome,
-    `GyarfasNearlyBipartite.splitConfiguration_of_mem]
+    `GyarfasNearlyBipartite.splitConfiguration_of_mem,
+    `Erdos104UnitCircles.card_unitCircles_le_degree,
+    `Erdos104UnitCircles.card_unitCircles_le_fixed,
+    `Erdos104UnitCircles.card_unitCircles_le_cover,
+    `Erdos104UnitCircles.card_unitCircles_le_cover_add,
+    `Erdos104UnitCircles.unitCircles_isLittleO,
+    `Erdos104UnitCircles.card_unitCirclesThrough_le,
+    `Erdos104UnitCircles.card_unitCircles_two_on_curve_le,
+    `Erdos104UnitCircles.card_triplePoints_le,
+    `Erdos104UnitCircles.exists_multiplicity,
+    `Erdos104UnitCircles.unitCircles_finite,
+    `Erdos104UnitCircles.unitCirclesThrough_finite]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]

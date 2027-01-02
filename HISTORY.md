@@ -1,5 +1,9 @@
 # History
 
+## 2 January 2027 — Partial Lean proof on unit circles through three points
+
+New Lean modules prove [the unit-circle bounds on algebraic curves](results/erdos-104-unit-circles/FORMALIZATION.md) from three published incidence theorems, which are explicit hypotheses. They cover the bounds for three sites on curves, for two sites on curves and for many covering curves.
+
 ## 1 January 2027 — Lean proof of the Erdős–Purdy triangle maxima in even dimensions
 
 New Lean modules prove [the largest numbers of congruent and similar triangles in even dimensions at least six](results/erdos-purdy-triangle-shapes/FORMALIZATION.md) for all sufficiently large point sets, with the optimal shapes and point sets.

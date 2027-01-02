@@ -13623,6 +13623,58 @@ modules=(
   Conjectures.GyarfasNearlyBipartite.Splits
   Conjectures.GyarfasNearlyBipartite.Transversal
   Conjectures.GyarfasNearlyBipartite
+  Conjectures.Erdos104UnitCircles.Algebraic
+  Conjectures.Erdos104UnitCircles.Antipode
+  Conjectures.Erdos104UnitCircles.Arrange
+  Conjectures.Erdos104UnitCircles.Chain
+  Conjectures.Erdos104UnitCircles.Charts
+  Conjectures.Erdos104UnitCircles.Closure
+  Conjectures.Erdos104UnitCircles.Coupling
+  Conjectures.Erdos104UnitCircles.Cover
+  Conjectures.Erdos104UnitCircles.Derive
+  Conjectures.Erdos104UnitCircles.Descent
+  Conjectures.Erdos104UnitCircles.Determine
+  Conjectures.Erdos104UnitCircles.Elim
+  Conjectures.Erdos104UnitCircles.Exceptional
+  Conjectures.Erdos104UnitCircles.Extend
+  Conjectures.Erdos104UnitCircles.Family
+  Conjectures.Erdos104UnitCircles.Flat
+  Conjectures.Erdos104UnitCircles.Generic
+  Conjectures.Erdos104UnitCircles.Germs
+  Conjectures.Erdos104UnitCircles.Grid
+  Conjectures.Erdos104UnitCircles.Incidence
+  Conjectures.Erdos104UnitCircles.Key
+  Conjectures.Erdos104UnitCircles.Lifts
+  Conjectures.Erdos104UnitCircles.Moving
+  Conjectures.Erdos104UnitCircles.Multiplicity
+  Conjectures.Erdos104UnitCircles.Nonflat
+  Conjectures.Erdos104UnitCircles.Nonreal
+  Conjectures.Erdos104UnitCircles.Nonzero
+  Conjectures.Erdos104UnitCircles.Obstruction
+  Conjectures.Erdos104UnitCircles.Pairs
+  Conjectures.Erdos104UnitCircles.Place
+  Conjectures.Erdos104UnitCircles.Plane
+  Conjectures.Erdos104UnitCircles.RealTrace
+  Conjectures.Erdos104UnitCircles.Row
+  Conjectures.Erdos104UnitCircles.Series
+  Conjectures.Erdos104UnitCircles.Shared
+  Conjectures.Erdos104UnitCircles.SheetPoly
+  Conjectures.Erdos104UnitCircles.Sheets
+  Conjectures.Erdos104UnitCircles.Sides
+  Conjectures.Erdos104UnitCircles.SiteRelation
+  Conjectures.Erdos104UnitCircles.Sites
+  Conjectures.Erdos104UnitCircles.Support
+  Conjectures.Erdos104UnitCircles.Surface
+  Conjectures.Erdos104UnitCircles.Tangency
+  Conjectures.Erdos104UnitCircles.Trace
+  Conjectures.Erdos104UnitCircles.TracePoly
+  Conjectures.Erdos104UnitCircles.Traces
+  Conjectures.Erdos104UnitCircles.Triple
+  Conjectures.Erdos104UnitCircles.Triples
+  Conjectures.Erdos104UnitCircles.Two
+  Conjectures.Erdos104UnitCircles.TwoSites
+  Conjectures.Erdos104UnitCircles.Witness
+  Conjectures.Erdos104UnitCircles
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.
