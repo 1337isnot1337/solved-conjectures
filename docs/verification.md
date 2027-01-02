@@ -6473,6 +6473,10 @@ The Lean module [`Erdos596EdgeRamsey.lean`](../lean/Conjectures/Erdos596EdgeRams
 
 The Lean module [`ErdosRuzsaPrimeCovers.lean`](../lean/Conjectures/ErdosRuzsaPrimeCovers.lean) proves the lower sieve for arbitrary residue classes of primes and the positive proportion left uncovered at bounded reciprocal cost. Mertens’ product theorem and Iwaniec’s linear sieve at the cube root are explicit hypotheses. The bounds for Jacobsthal’s function are not formalized. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-ruzsa-prime-covers/FORMALIZATION.md).
 
+## Dukes’s step-two inversion conjecture
+
+The Lean module [`DukesInvolutionInversions.lean`](../lean/Conjectures/DukesInvolutionInversions.lean) proves the step-two inequalities and their equality classification for $`4\le n\le131`$ by kernel computation, the strict inequality at the last 128 places for every $`n\ge132`$ and at the first 60 places for every $`n\ge4096`$, and the generating-function recurrence. The remaining range rests on two claims of the note itself, its C++ certificate for $`132\le n\le4095`$ and its analytic estimate for $`n\ge4096`$, which enter as the explicit hypotheses `CertificateClaim` and `AnalyticClaim`. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/dukes-involution-inversions/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

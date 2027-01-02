@@ -1,6 +1,10 @@
 # History
 
 
+## 2 January 2027 — Partial Lean proof for Dukes’s step-two inversion conjecture
+
+New Lean modules prove [Dukes’s step-two inequalities](results/dukes-involution-inversions/FORMALIZATION.md) with their equality cases for sizes 4 to 131 and the two end ranges at larger sizes. The rest of the range uses two claims of the note as explicit hypotheses.
+
 ## 2 January 2027 — Partial Lean proof for prime covers beyond the square root
 
 New Lean modules prove [the lower sieve for arbitrary residue classes of primes](results/erdos-ruzsa-prime-covers/FORMALIZATION.md) and the positive proportion left uncovered at bounded reciprocal cost. Mertens' product theorem and Iwaniec's linear sieve at the cube root are explicit hypotheses. The Jacobsthal bounds are not formalized.

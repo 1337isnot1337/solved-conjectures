@@ -22197,7 +22197,17 @@ run_cmd do
     `ErdosRuzsaPrimeCovers.sum_abs_lam_le,
     `ErdosRuzsaPrimeCovers.loss_uniform,
     `ErdosRuzsaPrimeCovers.crossing,
-    `ErdosRuzsaPrimeCovers.log_le_Gsum_all]
+    `ErdosRuzsaPrimeCovers.log_le_Gsum_all,
+    `DukesInvolutionInversions.step_two_le_131,
+    `DukesInvolutionInversions.step_two,
+    `DukesInvolutionInversions.strict_left,
+    `DukesInvolutionInversions.strict_right,
+    `DukesInvolutionInversions.parity_unimodal_le_131,
+    `DukesInvolutionInversions.parity_unimodal,
+    `DukesInvolutionInversions.gf_rec,
+    `DukesInvolutionInversions.count_rec,
+    `DukesInvolutionInversions.count_top,
+    `DukesInvolutionInversions.count_top_sub_one]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
