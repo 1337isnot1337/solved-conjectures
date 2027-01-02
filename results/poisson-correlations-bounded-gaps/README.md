@@ -22,6 +22,10 @@ The bound three is attained as a limsup by the explicit example. The optimal val
 
 ## Evidence
 
-**Lean status:** partial. [`PoissonCorrelationsBoundedGaps.lean`](../../lean/Conjectures/PoissonCorrelationsBoundedGaps.lean) proves the main theorem, with the gap bounds and the pair and triple correlation limits, with no hypotheses and only the standard axioms. The finite-order bounds are not formalized. See the [formalization scope](FORMALIZATION.md).
+**Lean status:** partial. [`PoissonCorrelationsBoundedGaps.lean`](../../lean/Conjectures/PoissonCorrelationsBoundedGaps.lean) proves the main theorem, with the gap bounds and the pair and triple correlation limits, with no hypotheses and only the standard axioms. That module does not cover the finite-order bounds, which have an [external Lean proof](#external-lean-proof-of-the-mission-goal). See the [formalization scope](FORMALIZATION.md).
 
 Written proof with [author checks and prior-work review](REVIEW.md) and [exact finite tests](check.py). No independent review. [Tracking issue #1743](https://github.com/1337isnot1337/solved-conjectures/issues/1743).
+
+## External Lean proof of the mission goal
+
+[Optimal leading gap bound for finite-order Poisson correlations](../../integrations/prove2me/missions/poisson-correlations-bounded-gaps/goal.lean) · [Lean proof](../../integrations/mission-proofs/finite_order_gaps.lean) by [Jaaaayden](https://github.com/Jaaaayden) using Claude Opus 5.6. This gives both bounds of the [finite-order theorem](FINITE-ORDER.md) for every $`k\ge2`$, with one absolute constant $`C`$. For each $`k`$, some strictly increasing nonnegative sequence of mean spacing one with Poissonian correlations through order $`k`$ has all gaps from some index on at most $`k/2+C\sqrt{k\log k}`$, and every such sequence has gaps above $`\lceil k/2\rceil-\varepsilon`$ arbitrarily far out, for each $`\varepsilon\gt0`$. The correlations are tested on half-open intervals $`(a,b]`$. The value of $`C`$ and the bound three for pair and triple correlations are not part of the statement. [Source and checks](../../integrations/mission-proofs/README.md#reproduce-the-checks).

@@ -67,7 +67,7 @@ theorem rosa_linear_hub (hSimp : SimpsonExistence) (n : ℕ) (par : ℕ → ℕ)
 * Only necessity of the path and private-corner tests is formalized. Sufficiency after adding vanes, from [construction.md](construction.md), is not formalized.
 * The finite supplement to Question 2 for $`1\le m\le4`$ is not formalized.
 * The case $`m=0`$, the classical windmill construction, and the sharper per-type bound such as order 412 for eight pendants are not formalized.
-* Simpson's theorem is assumed, not proved.
+* Simpson's theorem is assumed, not proved. An [external Lean proof](README.md#external-lean-proof-of-the-mission-goal) of the linear bound does not assume it.
 
 ## Integration status
 

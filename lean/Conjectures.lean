@@ -3021,4 +3021,10 @@ import Conjectures.Erdos104UnitCircles
 import Conjectures.AugmentedChowSimplexMinimum
 import Conjectures.AckelsbergRichterStability
 import Conjectures.BergeStrongDirectedCographs
+import Conjectures.ChenPrescribedParityMarker
+import Conjectures.RotaCommonReferenceDistance
+import Conjectures.MatroidBasisMatching
+import Conjectures.MubayiInitialInterval
+import Conjectures.Erdos813LocalTriangle
+import Conjectures.Erdos77RamseyLimit
 import Conjectures.BBKQProductMonotonicity

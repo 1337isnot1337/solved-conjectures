@@ -2,7 +2,7 @@
 
 **Partial result on [Erdős problem 813](https://www.erdosproblems.com/813).** Suppose every seven vertices of an $`n`$-vertex graph contain a triangle. Then the graph has a clique of order at least $`c n^{8/19}`$ for an absolute constant $`c>0`$.
 
-**Lean status:** none.
+**Lean status:** full for the degree theorem and the clique bound below. The [Lean formalization](FORMALIZATION.md) assumes no published theorem.
 
 Let $`h(n)`$ be the minimum clique number over these graphs. On 19 December [Erdős Problem a Day](https://erdosproblemaday.com/day/813-seven-vertices-triangle-clique-number-polynomial-saving-lean-rebuilt) reported rebuilding Abhigita Kalaiyarasan’s Lean construction with $`h(n)\le n^{1/2-10^{-14}}`$ for all sufficiently large $`n`$. This gives the fixed power saving on the upper side. The lower bound here dates to 12 December. The optimal exponent remains undetermined.
 
@@ -22,7 +22,7 @@ The proof first selects expanding subsets of vertex neighborhoods. It weights ea
 
 1. Read Sections 1–3 of [the two-threshold argument](TWO-THRESHOLDS.md) for the selections and the counting estimates. Its Sections 4–5 give an earlier bound and can be skipped.
 2. Read [the weighted proof](WEIGHTED.md) for the degree theorem, then [the complement argument](TWO-THRESHOLDS.md#6-the-seven-vertex-condition) with the exponent above.
-3. See [sources and author checks](TWO-THRESHOLDS-AUDIT.md) and [the finite checks](check_two_thresholds.py). The written proof is self-contained apart from standard graph inequalities and Hall's theorem. No independent review or Lean formalization has been performed.
+3. See [sources and author checks](TWO-THRESHOLDS-AUDIT.md) and [the finite checks](check_two_thresholds.py). The written proof is self-contained apart from standard graph inequalities and Hall's theorem. No independent review has been performed.
 
 The argument builds on [Bucić and Sudakov](https://doi.org/10.1007/s00493-023-00023-w) and [Demin](https://doi.org/10.5281/zenodo.25079451). Their lower exponents are $`5/12`$ up to subpolynomial factors and $`23/55`$ up to logarithmic factors, respectively. The new estimate has an absolute constant and no logarithmic loss.
 

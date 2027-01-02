@@ -47,7 +47,6 @@ These results have no checked Lean proof of the stated claim or of a step in its
 | Local stability of the Gaussian tetrahedron | Not formalized | [Written local four-cell theorem](../results/standard-simplex/) and [local voting result](../results/standard-simplex/FOUR_VOTE.md) at every positive correlation below one. [Lu](https://arxiv.org/abs/2612.31389) reports counterexamples for sufficiently many labels. |
 | Invariant subcontinua and the plane fixed-point problem | Not formalized | Written proofs for [confluent maps](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/plane-fixed-point/uniform-growth.md), [minimal plane maps](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/plane-fixed-point/composants.md) and [atriodic continua](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/plane-fixed-point/atriodic.md). The fixed-point problem remains open. |
 | Cutoff and mixing profiles on expanders | Not formalized | [Gaussian mixtures and covers](../results/transitive-expander-cutoff/radial-profiles.md) and [construction for each delay law](../results/transitive-expander-cutoff/profile-realization.md). The examples use a prescribed start. The [orbit criterion](https://github.com/1337isnot1337/solved-conjectures/blob/821009333488f30d6d214a1e948ed5f1cbf6d62c/research/transitive-expander-cutoff/orbit-coupling.md) and the [class-count bound](https://github.com/1337isnot1337/solved-conjectures/blob/a34b85b4b48040f1cb7ecda1d74e927a6a728b43/research/transitive-expander-cutoff/reach.md) prove cutoff for some transitive families. |
-| Ramsey growth, balanced colourings and stability | Not formalized | [Integrated comparison](../results/erdos-77-ramsey-limit/proof.md) and [deletion theorem](../results/erdos-77-ramsey-limit/stability.md). The [finite check](../results/erdos-77-ramsey-limit/check.py) covers orders through five. |
 | Shannon capacity and the limits of finite product tests | Not formalized | [Gap reduction](../results/shannon-capacity/INITIAL-POWERS.md), [limits of bounded tests](../results/shannon-capacity/ALL-SPLITS.md) and [bounds for growing tests](../results/shannon-capacity/FINITE-CERTIFICATES.md). |
 | Relay channels, initial slope and exponential converse | Not formalized | [Written criterion](../results/relay-initial-slope/PROOF.md) for unit slope and strict linear converse under stochastic degradation and conditional independence. [Exponential converse](../results/relay-initial-slope/TWO-AUXILIARIES.md) for finite relay channels. |
 | Erdős–Tuza’s rainbow disjoint-triangles problem | Not formalized | [Computer-assisted proof](../results/erdos-tuza-rainbow-triangles/proof.md) for degree at least 104 per color. The [integer certificates](../results/erdos-tuza-rainbow-triangles/audit.md#verification-receipt) have standalone checks. |
@@ -75,7 +74,6 @@ These results have no checked Lean proof of the stated claim or of a step in its
 | Ruzsa’s two-sided stability question at the proposed sublogarithmic rate | Not formalized | [Written proof](../results/ruzsa-slow-bases/) with author checks for the [proposed rate](../results/ruzsa-slow-bases/endpoint/review.md) and [smaller exponents](../results/ruzsa-slow-bases/audit.md). No independent review. |
 | Fallat–Xing rank-two spread conjecture | Not formalized | [Proposed proof](../results/fallat-xing-spread/) with essential integer certificates, external computer-assisted dependencies and [self-audit](../results/fallat-xing-spread/REVIEW.md). No independent review. |
 | Unit-distance colourings in three and four dimensions | Not formalized | The [three-space proof](../results/three-space-chromatic/ten.md) gives ten and the [four-space proof](../results/three-space-chromatic/fourteen.md) gives fourteen. Written proofs and finite checks. No independent review. |
-| Chen’s prescribed-parity exact-one-marker conjecture | Not formalized | [Written proof](../results/chen-prescribed-parity-exact-one-marker/PROOF.md), [independent mathematical review](../results/chen-prescribed-parity-exact-one-marker/REVIEW.md) and [finite routing checks](../results/chen-prescribed-parity-exact-one-marker/verify_annulus.py). |
 | Besicovitch’s planar one-half problem | Not formalized | The [proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/besicovitch-half/PROOF.md) of the sufficient lower density 0.685 uses an [integer interval check](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/besicovitch-half/bounds.py) of 35,802 boxes. The one-half problem remains open. |
 | Degree and girth in Terwilliger’s finiteness conjecture | Not formalized | Written [amenable case at girth at least five](../results/terwilliger-graph-finiteness/GAP.md), partial theorems [across girths](../results/terwilliger-graph-finiteness/SCALES.md) and for [two](../results/terwilliger-graph-finiteness/TWO.md), [six](../results/terwilliger-graph-finiteness/SIX.md) and [seven](../results/terwilliger-graph-finiteness/PROOF.md) common neighbors, with [finite checks](../results/terwilliger-graph-finiteness/FOUR.md) and a [self-audit](../results/terwilliger-graph-finiteness/REVIEW.md). No independent review. |
 | Erdős–Pach on rare distances | Not formalized | Written power bound and all-orders criteria under incidence hypotheses, with finite geometric checks. [Power bound](../results/erdos-132-rare-distances/REVIEW.md) and [incidence criteria](../results/erdos-132-rare-distances/middle-audit.md). |
@@ -112,17 +110,13 @@ These results have no checked Lean proof of the stated claim or of a step in its
 | Erdős’s dissociated-subset problem | Not formalized | Written proofs cover [large sets](../results/erdos-963-dissociated-subsets/DENSE.md), the [uniform estimate](../results/erdos-963-dissociated-subsets/PROOF.md) and the [energy bound](../results/erdos-963-dissociated-subsets/ENERGY.md). The all-size floor bound remains open. Ozols’s external Lean proof covers divergence with stronger quantitative bounds. |
 | Consecutive governors and Erdős’s binomial divisibility problems | Not formalized | Written density theorems for two sites. Dai’s external Lean work on arbitrary lengths for 727 uses Elias’s proof of 396. The [proof audit and finite checks](../results/erdos-727-governor-pairs/pair-checks.md) distinguish the analytic input from local arithmetic computations. No independent review. |
 | Erdős’s problem on Sidon subsets of cubes | Not formalized | The [infinite construction](../results/erdos-1206-sidon-cubes/infinite.md) has a written proof. The [finite check](../results/erdos-1206-sidon-cubes/check.py) tests collision identities and height bounds. |
-| Erdős Matching Conjecture for matroid bases and covers | Not formalized | [Matroid basis families and covers by threshold conditions](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-matching-matroid-bases/README.md). |
 | Linial’s path-partition conjecture: joins and substitutions | Not formalized | [Complete bidirected joins, module replacement and transfer through special quotients](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/linial-path-partition-join-closure/README.md). |
 | 1/3–2/3 conjecture | Not formalized | [Total variation for the law of a whole segment of a linear extension](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/one-third-two-thirds/README.md). |
 | Bollobás–Eldridge–Catlin conjecture | Not formalized | [Packing against matched clusters arranged in cycle factors](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/bec-matched-triangle-factors/README.md). |
 | Erdős and Szekeres on the least binomial gcd | Not formalized | [Exceptional integers and a divisor argument in part (iii)](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-700-binomial-gcd/README.md). |
-| Erdős–Hajnal local triangles and global cliques | Not formalized | [Lower exponent 8/19 for a clique forced by the local triangle condition](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-813-local-triangle/README.md). |
 | Shapiro’s separated generators | Not formalized | [Separated products and the conditional number-field bound](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-951-shapiro/README.md). |
 | Turán numbers of generalized stars | Not formalized | [Constant-factor estimates for degree lists and stabilization under padding](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/generalized-stars/README.md). |
 | Gilbreath’s conjecture: interior prime windows | Not formalized | [Sieve estimates for windows of consecutive primes](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/gilbreath-prime-window-sieve/README.md). |
-| Mubayi’s non-jump interval question | Not formalized | [Initial intervals of non-jumps for uniformities five through nine, extending the known range from ten onward](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/mubayi-initial-interval/README.md). |
-| Rota’s basis conjecture: common-reference exchange distance | Not formalized | [Sufficient conditions based on exchange distances to a common reference basis](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/rota-basis-common-reference-distance/README.md). |
 | Simultaneous Ulam decompositions in higher uniformity | Not formalized | [Simultaneous bounds for several simple uniform hypergraphs](https://github.com/1337isnot1337/solved-conjectures/blob/main/results/ulam-multiple-decompositions/README.md). |
 
 ## Notes on individual results
@@ -169,7 +163,7 @@ The [orbit variance estimate](https://github.com/1337isnot1337/solved-conjecture
 
 ### Ramsey growth, balanced colourings and stability
 
-The [covering and stability theorems](../results/erdos-77-ramsey-limit/) have written proofs and an [internal review](../results/erdos-77-ramsey-limit/audit.md). There is no Lean formalization.
+The [covering and stability theorems](../results/erdos-77-ramsey-limit/) have written proofs and an [internal review](../results/erdos-77-ramsey-limit/audit.md). They are now [proved in Lean](../results/erdos-77-ramsey-limit/FORMALIZATION.md).
 
 ### Shannon capacity and the limits of finite product tests
 
@@ -178,10 +172,6 @@ The [reduction and finite test bounds](../results/shannon-capacity/) have writte
 ### Relay channels, initial slope and exponential converse
 
 The [slope classification](../results/relay-initial-slope/) and [finite-length converse](../results/relay-initial-slope/TWO-AUXILIARIES.md) have no Lean formalization. The [scope audit](../results/relay-initial-slope/AUDIT.md) distinguishes the slope criterion from the general relay capacity problem.
-
-### Rota’s basis conjecture: common-reference exchange distance
-
-[Proof and audit](../results/rota-basis-common-reference-distance/PROOF.md). Latin completion and a rank-two repair handle total exchange distance at most n; the local lemma extends to superlinear defects and gives universal last rows under explicit sparsity hypotheses. Direct written audit only; no independent review or formal verification.
 
 ### Erdős–Nešetřil conjecture
 
@@ -222,10 +212,6 @@ The [written proof](../results/stanley-joint-core-reconstruction/PROOF.md) relat
 ### Ryser’s Latin square conjecture
 
 The [approximate character theorem](../results/ryser-latin-square/) is a written partial result at odd orders. [Checks and limits](../results/ryser-latin-square/many-audit.md). A [second Codex worker](https://github.com/1337isnot1337/solved-conjectures/pull/2497#issuecomment-7718494722) reviewed the argument on 15 December 2026. No external refereeing or Lean verification.
-
-### Erdős Matching Conjecture: matroid basis families
-
-[Matroid bases and covers](../results/erdos-matching-matroid-bases/). The written proofs cover matroid bases, thresholds of bounded total cost, Schubert matroid nonbases and unions of two tests. A [second Codex worker](https://github.com/1337isnot1337/solved-conjectures/pull/2470#issuecomment-7718646157) reviewed the arguments. These local proofs have no external refereeing or Lean verification. Rasmus Hjulskov’s [Lean theorem](https://github.com/rasmushjulskov/erdos-matching-conjecture/blob/ea93ec7369cd69b7a527b2a4f7c30b320c037902/proof/Statements.lean#L11-L18) gives the extremal value for ordinary uniform families in the full parameter range.
 
 ### Alon–Tarsi conjecture: subclass counts and cuts
 
