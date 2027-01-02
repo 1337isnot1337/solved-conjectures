@@ -1,5 +1,9 @@
 # History
 
+## 2 January 2027 — Partial Lean proof for Erdős and Graham’s factorial excess
+
+New Lean modules prove [the exact arithmetic, the constants and the upper half of the two-factor law](results/erdos-400-factorial-excess/FORMALIZATION.md) for the factorial excess, and derive the stated consequences from the asymptotic theorems as named premises.
+
 ## 2 January 2027 — Lean proof of the Ramsey growth comparison and stability theorems
 
 New Lean modules prove [the comparison of diagonal Ramsey growth with balanced colourings and the deletion stability theorem](results/erdos-77-ramsey-limit/FORMALIZATION.md). The existence questions of Erdős 77 and 627 remain open.

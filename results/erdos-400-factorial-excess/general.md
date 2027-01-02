@@ -243,4 +243,4 @@ Thus one choice meets every prime demand. This proves the theorem.
 
 The gain comes from selecting the multiple separately in each block using the other base's **conditional** score. This selection is compatible with all later refinements. No joint independence of different prime expansions of the target is assumed. The argument on this page alone supplies neither a matching upper coefficient nor convergence of the normalized excess. A different argument gives both asymptotics [for two factors](two-factors/README.md).
 
-[Source and verification notes](SOURCES.md) give related work and the finite checks. The argument is a written proof without independent review or Lean verification.
+[Source and verification notes](SOURCES.md) give related work and the finite checks. The argument is a written proof without independent review. Its exact arithmetic and the deduction of its consequences are [partially Lean-checked](FORMALIZATION.md).

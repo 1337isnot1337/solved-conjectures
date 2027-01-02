@@ -6445,6 +6445,10 @@ The Lean module [`Erdos813LocalTriangle.lean`](../lean/Conjectures/Erdos813Local
 
 The Lean module [`Erdos77RamseyLimit.lean`](../lean/Conjectures/Erdos77RamseyLimit.lean) proves the area identity, the three equivalent conditions for a subexponential gap, the weighted statistics, the deletion stability theorem and the characterization at the upper diagonal exponent. No published theorem is assumed. The existence of the limit in Erdős 77 is neither proved nor assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-77-ramsey-limit/FORMALIZATION.md).
 
+## Erdős and Graham’s factorial excess in Lean
+
+The Lean module [`Erdos400FactorialExcess.lean`](../lean/Conjectures/Erdos400FactorialExcess.lean) proves the characterization of the excess as a maximum, the exact carry and digit-budget arithmetic, the constants, the explicit bound $`g_2(n)\le\log_2 n+\log_2(2\log_2 n+4)+2`$ and the upper half of the two-factor law. The lower half of the two-factor law and the general Parts 1 and 2, whose proofs use interval-arithmetic certificates and probabilistic arguments, are named premises of proved implications only. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-400-factorial-excess/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

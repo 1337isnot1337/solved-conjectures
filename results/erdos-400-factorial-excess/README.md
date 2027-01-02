@@ -28,7 +28,9 @@ Write $`C=3/\log 12+\delta`$ for an absolute $\delta>0$ and $h=k-1$. For each fi
 
 ## Verification and credit
 
-The two-factor proof is computer-assisted. The general bounds have a written proof. This work has no Lean formalization, independent mathematical review or peer review. [Self-review and verification](REVIEW.md) · [Earlier work and priority search](SOURCES.md) · [Research record](https://github.com/1337isnot1337/solved-conjectures/issues/1394)
+**Lean status:** partial. The [Lean formalization](FORMALIZATION.md) proves the exact arithmetic (Legendre and Kummer in carry form, the digit budget, the Section 5 prime demands), the constants, the upper half of the two-factor law with an explicit pointwise bound, and the deductions of the stated consequences. The two-factor lower half and the general Parts 1 and 2 enter only as named premises.
+
+The two-factor proof is computer-assisted. The general bounds have a written proof. This work has no independent mathematical review or peer review. [Self-review and verification](REVIEW.md) · [Earlier work and priority search](SOURCES.md) · [Research record](https://github.com/1337isnot1337/solved-conjectures/issues/1394)
 
 <details>
 <summary>How to cite this result</summary>

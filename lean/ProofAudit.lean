@@ -22045,7 +22045,23 @@ run_cmd do
     `Erdos77RamseyLimit.deletion_needed,
     `Erdos77RamseyLimit.r_eq,
     `Erdos77RamseyLimit.q_eq,
-    `Erdos77RamseyLimit.R_three_three]
+    `Erdos77RamseyLimit.R_three_three,
+    `Erdos400FactorialExcess.isGreatest_g,
+    `Erdos400FactorialExcess.pred_le_g,
+    `Erdos400FactorialExcess.g_two_le,
+    `Erdos400FactorialExcess.eventually_g_two_le,
+    `Erdos400FactorialExcess.averageLaw_of_typicalLaw,
+    `Erdos400FactorialExcess.typicalLaw_of_lowerHalf,
+    `Erdos400FactorialExcess.factorization_quotient,
+    `Erdos400FactorialExcess.factorization_choose_eq_card,
+    `Erdos400FactorialExcess.dvd_iff_digit_budget,
+    `Erdos400FactorialExcess.large_prime_demand,
+    `Erdos400FactorialExcess.demand_le,
+    `Erdos400FactorialExcess.extra_carries,
+    `Erdos400FactorialExcess.consequences_of_part1,
+    `Erdos400FactorialExcess.pointwise_of_part2,
+    `Erdos400FactorialExcess.balance,
+    `Erdos400FactorialExcess.score_spec]
   for name in required do
     let _ ← getConstInfo name
   let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
