@@ -1,6 +1,6 @@
 # Erdős–Pach on rare distances
 
-**Lean status:** none.
+**Lean status:** partial. The [Lean formalization](FORMALIZATION.md) proves the power lower bound and the theorems under incidence hypotheses without assumptions. Two bounds that allow arbitrary further points have Brass’s minimum-distance bound as an explicit hypothesis.
 
 Among $`n`$ distinct points in the plane, a positive distance is rare if it occurs between at most $`n`$ unordered pairs of points and at least one pair.
 
@@ -40,6 +40,6 @@ The [earlier angular argument](middle-distances.md) gives a tighter bound on tot
 
 ## Verification
 
-The power bound has a [self-review](REVIEW.md) and [finite exact checks](verify.py). The incidence arguments have [separate checks](check_middle.py). These are written results with author checks only. There is no independent review or Lean verification.
+The power bound has a [self-review](REVIEW.md) and [finite exact checks](verify.py). The incidence arguments have [separate checks](check_middle.py). These are written results with author checks only. There is no independent review.
 
 If you use the argument, please credit the authors of the work you rely on. Cite [Cinna Davis](https://itsdavis.com/) and the [specific proof](https://github.com/1337isnot1337/solved-conjectures/tree/main/results/erdos-132-rare-distances), along with the prior work used. When author context helps, see [GitHub](https://github.com/1337isnot1337) and [X](https://x.com/1337isnot1337).

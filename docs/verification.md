@@ -4092,7 +4092,7 @@ The Lean module [`Erdos158TwoRepresentations.lean`](../lean/Conjectures/Erdos158
 
 ## Erdős–Pach on rare distances
 
-Run `python3 -I -O -B results/erdos-132-rare-distances/verify.py` to check the determinant and collinear reconstruction calculations in finite examples. The general power lower bound uses the [written proof](../results/erdos-132-rare-distances/rate.md).
+Run `python3 -I -O -B results/erdos-132-rare-distances/verify.py` to check the determinant and collinear reconstruction calculations in finite examples. The general power lower bound uses the [written proof](../results/erdos-132-rare-distances/rate.md), which is also [proved in Lean](../results/erdos-132-rare-distances/FORMALIZATION.md).
 
 Run `python3 -I -B results/erdos-132-rare-distances/check_middle.py` for exact examples testing the [angular count](../results/erdos-132-rare-distances/middle-distances.md), [separation estimates](../results/erdos-132-rare-distances/middle-separation.md) and [shorter-pair theorem](../results/erdos-132-rare-distances/shorter-pair.md). The last check tries every farthest direction on 4,792 configurations and three additional examples below the earlier cutoff. Keep assertions enabled. See the [test scope](../results/erdos-132-rare-distances/middle-audit.md).
 
@@ -6440,6 +6440,10 @@ The Lean module [`MubayiInitialInterval.lean`](../lean/Conjectures/MubayiInitial
 ## Erdős–Hajnal local triangles and global cliques in Lean
 
 The Lean module [`Erdos813LocalTriangle.lean`](../lean/Conjectures/Erdos813LocalTriangle.lean) proves that a graph with independence number A and neither a four-clique nor a Moser spindle has average degree at most a constant times A^(11/8), and the clique bound with exponent 8/19 that follows. No published theorem is assumed. The upper bounds of other authors are outside its scope. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-813-local-triangle/FORMALIZATION.md).
+
+## Erdős–Pach on rare distances in Lean
+
+The Lean module [`Erdos132RareDistances.lean`](../lean/Conjectures/Erdos132RareDistances.lean) proves the power lower bound for the number of rare distances and the theorems for sets in which every point meets one of the two longest distances. These have no unproved hypothesis. Two bounds that allow arbitrary further points take Brass’s bound for the number of minimum-distance pairs as an explicit hypothesis. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-132-rare-distances/FORMALIZATION.md).
 
 ## The separable derangement limit
 

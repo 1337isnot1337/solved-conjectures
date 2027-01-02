@@ -1,5 +1,9 @@
 # History
 
+## 2 January 2027 — Partial Lean proof of the power bound for rare distances
+
+New Lean modules prove [the lower bound for the number of rare distances](results/erdos-132-rare-distances/FORMALIZATION.md) in large planar sets and the theorems under incidence hypotheses. Two supplementary bounds have Brass's minimum-distance bound as an explicit hypothesis. Nearly linear growth remains open.
+
 ## 2 January 2027 — Lean proof of the clique bound from local triangles
 
 New Lean modules prove [the lower bound with exponent 8/19](results/erdos-813-local-triangle/FORMALIZATION.md) for cliques in graphs where every seven vertices contain a triangle, and the degree theorem behind it. The optimal exponent in Erdős 813 remains open.
