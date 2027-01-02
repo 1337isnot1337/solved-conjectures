@@ -692,6 +692,7 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 | Erdős–Révész on partial coverage and escape in transient dimensions | Complete | [Scope](../results/erdos-revesz-partial-cube-profiles/FORMALIZATION.md) |
 | Erdős–Purdy triangle maxima in even dimensions | Complete | [Scope](../results/erdos-purdy-triangle-shapes/FORMALIZATION.md) |
 | Berge’s strong path-partition conjecture: directed cographs | Complete | [Scope](../results/berge-strong-directed-cographs/FORMALIZATION.md) |
+| Erdős–Hajnal local triangles and global cliques | Complete | [Scope](../results/erdos-813-local-triangle/FORMALIZATION.md) |
 
 The full verification receipts are collected in [Lean verification checkpoints, part 1](lean-checkpoints-1.md), [Lean verification checkpoints, part 2](lean-checkpoints-2.md).
 
