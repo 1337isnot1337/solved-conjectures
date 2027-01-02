@@ -10,4 +10,6 @@ Given an undirected graph and a matching of prescribed demand pairs, with one re
 * [Signed supply edges and shared terminals](SIGNED-EXTENSION.md).
 * [Research issue #1012](https://github.com/1337isnot1337/solved-conjectures/issues/1012).
 
-Cinna Davis’s written proof passed an independent AI mathematical review. It has no Lean formalization or external human refereeing. Chen’s moving-core question in Problem 6.6 remains open. [First question of Problem 6.5](../chen-parity-free-exact-one-marker/) · [Annular routing replay](verify_annulus.py)
+Cinna Davis’s written proof passed an independent AI mathematical review. There is no external human refereeing. **Lean status:** full. The [Lean formalization](FORMALIZATION.md) proves the theorem and its extensions by a different argument and assumes no published theorem. Chen’s moving-core question in Problem 6.6 remains open. [First question of Problem 6.5](../chen-parity-free-exact-one-marker/) · [Annular routing replay](verify_annulus.py)
+
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed this Lean proof with Claude Opus 5.6 in [#4033](https://github.com/1337isnot1337/solved-conjectures/pull/4033). The formalization adapts [Jayden’s parity-free proof](https://github.com/1337isnot1337/solved-conjectures/blob/main/integrations/mission-proofs/live/chen-parity-free-exact-one-marker.lean).

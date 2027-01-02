@@ -43,13 +43,13 @@ The Lean proof follows the source's argument except at the limit step for exact 
 
 The module covers the main theorem of [PROOF.md](PROOF.md) completely: the explicit sequence, mean spacing one, gaps below three with limsup three, and the pair and triple limits for all bounded intervals.
 
-The order-$`k`$ bounds of the [finite-order theorem](FINITE-ORDER.md) are not formalized:
+The order-$`k`$ bounds of the [finite-order theorem](FINITE-ORDER.md) are not in this module. They have an [external Lean proof](README.md#external-lean-proof-of-the-mission-goal):
 
 ```math
 \lceil k/2\rceil\le G_k\le k/2+O(\sqrt{k\log k})
 ```
 
-Neither is the [interpolation note](INTERPOLATION.md).
+The [interpolation note](INTERPOLATION.md) is not in this module either. The external proof uses a variant of its lemma as a helper (`interp`), with 200 in place of 8 and for every order $`K\ge2`$.
 
 ## Checks
 

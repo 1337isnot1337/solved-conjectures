@@ -13744,6 +13744,53 @@ modules=(
   Conjectures.BergeStrongDirectedCographs.Nested
   Conjectures.BergeStrongDirectedCographs.Strong
   Conjectures.BergeStrongDirectedCographs
+  Conjectures.ChenPrescribedParityMarker.Colour
+  Conjectures.ChenPrescribedParityMarker.CongestionTwo
+  Conjectures.ChenPrescribedParityMarker.Conn
+  Conjectures.ChenPrescribedParityMarker.CoverLowerBound
+  Conjectures.ChenPrescribedParityMarker.Cycles
+  Conjectures.ChenPrescribedParityMarker.Exchange
+  Conjectures.ChenPrescribedParityMarker.Free
+  Conjectures.ChenPrescribedParityMarker.FreeCase
+  Conjectures.ChenPrescribedParityMarker.Haven
+  Conjectures.ChenPrescribedParityMarker.Hitting
+  Conjectures.ChenPrescribedParityMarker.Linking
+  Conjectures.ChenPrescribedParityMarker.Mesh
+  Conjectures.ChenPrescribedParityMarker.Minor
+  Conjectures.ChenPrescribedParityMarker.Mission
+  Conjectures.ChenPrescribedParityMarker.OddCycles
+  Conjectures.ChenPrescribedParityMarker.OddPaths
+  Conjectures.ChenPrescribedParityMarker.Parity
+  Conjectures.ChenPrescribedParityMarker.Paths
+  Conjectures.ChenPrescribedParityMarker.Routing
+  Conjectures.ChenPrescribedParityMarker.Signed
+  Conjectures.ChenPrescribedParityMarker.Statement
+  Conjectures.ChenPrescribedParityMarker
+  Conjectures.RotaCommonReferenceDistance.Example
+  Conjectures.RotaCommonReferenceDistance.Exchange
+  Conjectures.RotaCommonReferenceDistance.Latin
+  Conjectures.RotaCommonReferenceDistance.Online
+  Conjectures.RotaCommonReferenceDistance.PermLLL
+  Conjectures.RotaCommonReferenceDistance.Reference
+  Conjectures.RotaCommonReferenceDistance.Shifts
+  Conjectures.RotaCommonReferenceDistance.Sparse
+  Conjectures.RotaCommonReferenceDistance
+  Conjectures.MatroidBasisMatching.Additive
+  Conjectures.MatroidBasisMatching.Basic
+  Conjectures.MatroidBasisMatching.Certificate
+  Conjectures.MatroidBasisMatching.Chains
+  Conjectures.MatroidBasisMatching.Covers
+  Conjectures.MatroidBasisMatching.Crossing
+  Conjectures.MatroidBasisMatching.Endpoints
+  Conjectures.MatroidBasisMatching.Examples
+  Conjectures.MatroidBasisMatching.Ordinary
+  Conjectures.MatroidBasisMatching.Rows
+  Conjectures.MatroidBasisMatching.Schubert
+  Conjectures.MatroidBasisMatching.Transfer
+  Conjectures.MatroidBasisMatching.Transition
+  Conjectures.MatroidBasisMatching.TwoCores
+  Conjectures.MatroidBasisMatching.Union
+  Conjectures.MatroidBasisMatching
   Conjectures.MubayiInitialInterval.Comp
   Conjectures.MubayiInitialInterval.Cycle
   Conjectures.MubayiInitialInterval.Fill

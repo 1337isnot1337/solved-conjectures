@@ -132,6 +132,8 @@ MISSIONS = [
     "pereira-plosker-trumping/goal",
     "novelli-thibon/goal",
     "jandhyala-bounded/goal",
+    "rosa-skolem-pivots/goal",
+    "poisson-correlations-bounded-gaps/goal",
 ]
 
 
