@@ -243,4 +243,3 @@ theorem color_rule (s D : ℕ) (hs : 0 < s) (hD : 2 * D ≤ s) {α : ℝ} (hα :
 
 end
 end StrongColorability
-

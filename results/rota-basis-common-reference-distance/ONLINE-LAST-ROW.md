@@ -1,6 +1,6 @@
 # An online last-row theorem for sparse reference-basis dependencies
 
-**Status.** Structural partial result on Rota's basis conjecture, allowing an arbitrary last basis after the other rows have been placed. No unrestricted resolution, independent review, formal verification, or priority claim.
+**Status.** Structural partial result on Rota's basis conjecture, allowing an arbitrary last basis after the other rows have been placed. A [Lean formalization](FORMALIZATION.md) covers the theorem. No unrestricted resolution, independent review, or priority claim.
 
 ## Statement
 

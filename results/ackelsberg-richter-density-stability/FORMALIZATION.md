@@ -1,5 +1,7 @@
 # Lean formalization of the density sumset stability theorem
 
+[Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) contributed this partial Lean proof with Claude Opus 5.6 in [#4031](https://github.com/1337isnot1337/solved-conjectures/pull/4031).
+
 The target is the written [stability theorem](PROOF.md), its [linear estimate](LINEAR.md) and the [finite comparison](COMPARISON.md). The Lean proof covers all three. It is **partial** in one respect: a published theorem of John T. Griesmer is an explicit hypothesis of the two stability theorems. Everything else is proved.
 
 [Main Lean source](../../lean/Conjectures/AckelsbergRichterStability.lean) · [supporting modules](../../lean/Conjectures/AckelsbergRichterStability)

@@ -441,7 +441,7 @@ lemma terminal {K : ℕ} (hK : ∀ a, w a ≤ K) :
     simp only [mem_filter, mem_univ, true_and]
   rw [e0, Fintype.sum_prod_type, card_filter, mul_sum, ← sum_add_distrib, mul_sum]
   refine sum_le_sum fun i _ => ?_
-  refine (sum_le_card_nsmul univ (fun a => w (i, a)) _ ?_).trans 
+  refine (sum_le_card_nsmul univ (fun a => w (i, a)) _ ?_).trans
     (by rw [card_univ, Fintype.card_fin, smul_eq_mul])
   intro a _
   rcases e : (S i).1 with _ | b
