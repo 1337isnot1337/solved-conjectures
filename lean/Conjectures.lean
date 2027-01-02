@@ -3026,3 +3026,5 @@ import Conjectures.RotaCommonReferenceDistance
 import Conjectures.MatroidBasisMatching
 import Conjectures.MubayiInitialInterval
 import Conjectures.Erdos813LocalTriangle
+import Conjectures.ErdosBarrierHeights
+import Conjectures.ErdosBarrierHeights.PrimeFactors

@@ -697,6 +697,7 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 | Erdős Matching Conjecture for matroid bases and covers | Complete | [Scope](../results/erdos-matching-matroid-bases/FORMALIZATION.md) |
 | Mubayi’s non-jump interval question | Complete | [Scope](../results/mubayi-initial-interval/FORMALIZATION.md) |
 | Erdős–Hajnal local triangles and global cliques | Complete | [Scope](../results/erdos-813-local-triangle/FORMALIZATION.md) |
+| Erdős’s barrier heights | Complete | [Scope](../results/erdos-barrier-heights/FORMALIZATION.md) |
 
 The full verification receipts are collected in [Lean verification checkpoints, part 1](lean-checkpoints-1.md), [Lean verification checkpoints, part 2](lean-checkpoints-2.md).
 

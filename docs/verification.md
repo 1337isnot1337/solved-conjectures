@@ -2106,7 +2106,7 @@ Run `python3 results/parashar-gln-regular-principal-series/verify.py` from the r
 
 ## Erdős’s barrier heights for prime factors and divisors
 
-Run `python3 -I -B results/erdos-barrier-heights/check.py` from the repository root with assertions enabled; the script refuses to run under `-O`. It uses only the standard library. It checks all 16 shared-prime residue patterns modulo 5005, six tests of the averaged product, 1,000 Bonferroni product cases and 2,401 weighted moving-threshold vectors, then prints the divisor exponents. These are finite identities and bounds, and neither proof depends on them. [Results](../results/erdos-barrier-heights/) · [Review](../results/erdos-barrier-heights/REVIEW.md)
+Run `python3 -I -B results/erdos-barrier-heights/check.py` from the repository root with assertions enabled; the script refuses to run under `-O`. It uses only the standard library. It checks all 16 shared-prime residue patterns modulo 5005, six tests of the averaged product, 1,000 Bonferroni product cases and 2,401 weighted moving-threshold vectors, then prints the divisor exponents. These are finite identities and bounds, and neither proof depends on them. [Results](../results/erdos-barrier-heights/) · [Review](../results/erdos-barrier-heights/REVIEW.md) · [Lean scope](../results/erdos-barrier-heights/FORMALIZATION.md)
 
 ## Friman–Nivasch’s Grundy-value-three gap question for i-Mark
 
@@ -6440,6 +6440,10 @@ The Lean module [`MubayiInitialInterval.lean`](../lean/Conjectures/MubayiInitial
 ## Erdős–Hajnal local triangles and global cliques in Lean
 
 The Lean module [`Erdos813LocalTriangle.lean`](../lean/Conjectures/Erdos813LocalTriangle.lean) proves that a graph with independence number A and neither a four-clique nor a Moser spindle has average degree at most a constant times A^(11/8), and the clique bound with exponent 8/19 that follows. No published theorem is assumed. The upper bounds of other authors are outside its scope. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-813-local-triangle/FORMALIZATION.md).
+
+## Erdős’s barrier heights in Lean
+
+The Lean module [`ErdosBarrierHeights.lean`](../lean/Conjectures/ErdosBarrierHeights.lean) and its second root [`PrimeFactors.lean`](../lean/Conjectures/ErdosBarrierHeights/PrimeFactors.lean) prove the joint limit law of the two prime-factor heights, their locations and the crossing count, the normalization in natural density, and the order in probability of the height for the divisor function and similar multiplicative functions. No published theorem is assumed. The questions listed as open on the result page are outside its scope. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-barrier-heights/FORMALIZATION.md).
 
 ## The separable derangement limit
 

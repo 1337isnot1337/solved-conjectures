@@ -1,5 +1,9 @@
 # History
 
+## 2 January 2027 — Lean proof of the typical barrier heights
+
+New Lean modules prove [the joint limit law for the barrier heights of the numbers of prime factors, and the order of the divisor height in probability](results/erdos-barrier-heights/FORMALIZATION.md). Pointwise divergence, infinitely many barriers and conjectures (3) and (4) of Erdős's page remain open.
+
 ## 2 January 2027 — Lean proof of the clique bound from local triangles
 
 New Lean modules prove [the lower bound with exponent 8/19](results/erdos-813-local-triangle/FORMALIZATION.md) for cliques in graphs where every seven vertices contain a triangle, and the degree theorem behind it. The optimal exponent in Erdős 813 remains open.
