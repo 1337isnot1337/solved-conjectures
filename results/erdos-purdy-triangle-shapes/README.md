@@ -47,7 +47,7 @@ OpenAI Codex developed the proof and checked the geometric and arithmetic argume
 
 * Proof and equality cases — <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-triangle-shapes/PROOF.md>
 * Source comparison and review — <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-triangle-shapes/REVIEW.md>
-**Lean status:** none. The [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-purdy-triangle-shapes) is a statement with a proof placeholder. The result has a written proof only.
+**Lean status:** full. The [Lean formalization](FORMALIZATION.md) proves both maxima, the optimal point sets, the exceptional cases in dimension six and the [formalization goal](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/prove2me/missions/erdos-purdy-triangle-shapes). No published theorem is assumed.
 
 <details>
 <summary>Citation</summary>

@@ -144,7 +144,7 @@ lemma MonicCurve.elim_eq_zero_iff {h : 𝕜[X][X]} {d : ℕ} (hh : MonicCurve h 
     let g₁ : MvPolynomial (Fin (n + 1)) 𝕜 →ₐ[𝕜] Ω := MvPolynomial.aeval (Fin.cons s v : Fin (n + 1) → Ω)
     let g₂ : MvPolynomial (Fin (n + 1)) 𝕜 →ₐ[𝕜] (MvPolynomial (Fin n) 𝕜)[X] :=
       MvPolynomial.finSuccEquiv 𝕜 n
-    have h3 : (eval₂RingHom φ s).comp 
+    have h3 : (eval₂RingHom φ s).comp
         (g₂ : MvPolynomial (Fin (n + 1)) 𝕜 →+* (MvPolynomial (Fin n) 𝕜)[X])
         = (g₁ : MvPolynomial (Fin (n + 1)) 𝕜 →+* Ω) := by
       refine MvPolynomial.ringHom_ext (fun r => ?_) (fun i => ?_)

@@ -6397,6 +6397,14 @@ The Lean module [`PartialCubeProfiles.lean`](../lean/Conjectures/PartialCubeProf
 
 The Lean module [`ErdosPurdySphericalTriangles.lean`](../lean/Conjectures/ErdosPurdySphericalTriangles.lean) proves a quadratic upper bound and a lower bound of order n^(4/3). It derives the bound with exponent 12/7 + ε from six explicit hypotheses: one published theorem and five steps of the written proof that are not formalized. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-purdy-spherical-triangles/FORMALIZATION.md).
 
+## Erdős–Purdy triangle maxima in even dimensions
+
+The Lean module [`ErdosPurdyTriangleShapes.lean`](../lean/Conjectures/ErdosPurdyTriangleShapes.lean) proves both eventual maxima in even dimensions at least six, the optimal point sets and the exceptional cases in dimension six. No published theorem is assumed. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-purdy-triangle-shapes/FORMALIZATION.md).
+
+## Gyárfás’s nearly bipartite graph conjecture
+
+The Lean module [`GyarfasNearlyBipartite.lean`](../lean/Conjectures/GyarfasNearlyBipartite.lean) proves that five deletions can be necessary, that five suffice for subdivided Möbius grids, and the finite calculations of the written proof. The bound for all nearly bipartite graphs is not proved in Lean. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/gyarfas-nearly-bipartite/FORMALIZATION.md).
+
 ## Erdős’s unit-circle problem
 
 The Lean module [`Erdos104UnitCircles.lean`](../lean/Conjectures/Erdos104UnitCircles.lean) derives the unit-circle bounds for two or three sites on algebraic curves from three explicit hypotheses. These are the published theorems of Raz, Sharir and de Zeeuw, of Solymosi and Zahl, and of Sharir and Zahl. The unrestricted bound is outside its scope. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-104-unit-circles/FORMALIZATION.md).
