@@ -702,6 +702,7 @@ The [Pythagorean averages](https://github.com/1337isnot1337/solved-conjectures/b
 | Strong colorability at fixed partition width | Complete | [Scope](../results/strong-colorability/FORMALIZATION.md) |
 | Sudakov’s conjecture on degenerate Ramsey numbers | Complete | [Scope](../results/sudakov-degenerate-ramsey/FORMALIZATION.md) |
 | Erdős–Faudree on the number of cycle sets (Erdős 84) | Complete | [Scope](../results/erdos-84-cycle-sets/FORMALIZATION.md) |
+| Erdős’s barrier heights | Complete | [Scope](../results/erdos-barrier-heights/FORMALIZATION.md) |
 
 The full verification receipts are collected in [Lean verification checkpoints, part 1](lean-checkpoints-1.md), [Lean verification checkpoints, part 2](lean-checkpoints-2.md).
 

@@ -14187,6 +14187,35 @@ modules=(
   Conjectures.ChromaticTuranSecondLayer.Witness
   Conjectures.ChromaticTuranSecondLayer.Written
   Conjectures.ChromaticTuranSecondLayer
+  Conjectures.ErdosBarrierHeights.Chances
+  Conjectures.ErdosBarrierHeights.Comparison
+  Conjectures.ErdosBarrierHeights.Defs
+  Conjectures.ErdosBarrierHeights.DensityTransfer
+  Conjectures.ErdosBarrierHeights.Esym
+  Conjectures.ErdosBarrierHeights.EulerMean
+  Conjectures.ErdosBarrierHeights.Exponents
+  Conjectures.ErdosBarrierHeights.GapModel
+  Conjectures.ErdosBarrierHeights.JointLimit
+  Conjectures.ErdosBarrierHeights.LimitLaw
+  Conjectures.ErdosBarrierHeights.Lower
+  Conjectures.ErdosBarrierHeights.MeanBound
+  Conjectures.ErdosBarrierHeights.ModelJoint
+  Conjectures.ErdosBarrierHeights.ModelLimit
+  Conjectures.ErdosBarrierHeights.Moments
+  Conjectures.ErdosBarrierHeights.Numerics
+  Conjectures.ErdosBarrierHeights.PoissonLocal
+  Conjectures.ErdosBarrierHeights.PoissonTail
+  Conjectures.ErdosBarrierHeights.PrimeFactors
+  Conjectures.ErdosBarrierHeights.PrimePowers
+  Conjectures.ErdosBarrierHeights.Root
+  Conjectures.ErdosBarrierHeights.SecondMoment
+  Conjectures.ErdosBarrierHeights.SharpSieve
+  Conjectures.ErdosBarrierHeights.Shifts
+  Conjectures.ErdosBarrierHeights.SuccessMoments
+  Conjectures.ErdosBarrierHeights.Tail
+  Conjectures.ErdosBarrierHeights.Upper
+  Conjectures.ErdosBarrierHeights.WeakTools
+  Conjectures.ErdosBarrierHeights
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

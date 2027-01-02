@@ -1,6 +1,10 @@
 # History
 
 
+## 2 January 2027 — Lean proof of the typical barrier heights
+
+New Lean modules prove [the joint limit law for the barrier heights of the numbers of prime factors, and the order of the divisor height in probability](results/erdos-barrier-heights/FORMALIZATION.md). Pointwise divergence, infinitely many barriers and conjectures (3) and (4) of Erdős's page remain open.
+
 ## 2 January 2027 — Partial Lean proof of the chromatic Turán theorems
 
 New Lean modules prove [the unique spectral maximizer and the exact edge maximum](results/chromatic-turan-second-layer/FORMALIZATION.md) for graphs with bounded clique number and a prescribed number of extra colors, the sharp leading costs and the structure theorem. The lists of spectral maximizers exist in Lean; the algorithm that computes them is not formalized.

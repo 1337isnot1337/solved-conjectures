@@ -3035,3 +3035,5 @@ import Conjectures.Erdos84CycleSets
 import Conjectures.Erdos596EdgeRamsey
 import Conjectures.ErdosRuzsaPrimeCovers
 import Conjectures.ChromaticTuranSecondLayer
+import Conjectures.ErdosBarrierHeights
+import Conjectures.ErdosBarrierHeights.PrimeFactors
