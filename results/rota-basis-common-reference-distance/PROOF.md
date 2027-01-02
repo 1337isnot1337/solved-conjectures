@@ -1,6 +1,6 @@
 # Rota's basis conjecture near a common reference basis
 
-**Status.** Restricted structural theorem on Rota's basis conjecture, for arbitrary matroids, not an unrestricted resolution. Direct written audit only; no independent review, formal verification, or priority claim.
+**Status.** Restricted structural theorem on Rota's basis conjecture, for arbitrary matroids, not an unrestricted resolution. A [Lean formalization](FORMALIZATION.md) covers the theorem. The written proof has a direct audit only, with no independent review or priority claim.
 
 ## Theorem
 

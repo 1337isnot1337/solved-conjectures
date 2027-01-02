@@ -249,6 +249,8 @@ Jaaaayden contributed six proofs in [PR #3800](https://github.com/1337isnot1337/
 
 Jaaaayden contributed eleven proofs in [PR #3845](https://github.com/1337isnot1337/solved-conjectures/pull/3845) under the [Apache 2.0 license](LICENSE). Claude Opus 5.6 wrote them in the same harness. All of them prove their missions' goals. They follow the same layout, with trailing whitespace removed. In `leading_advantage`, one reference to a helper definition now names its new namespace.
 
-Jaaaayden contributed two proofs in [PR #4036](https://github.com/1337isnot1337/solved-conjectures/pull/4036) under the [Apache 2.0 license](LICENSE). Claude Opus 5.6 wrote them in the same harness. Both prove their missions' goals and were also accepted on Prove2Me. They follow the same layout, with trailing whitespace removed.
+Jaaaayden contributed [two proofs](https://github.com/1337isnot1337/solved-conjectures/tree/6c49b4ac3b4d23ea6d897394cbd15da326fc1d30/integrations/mission-proofs) in [PR #4036](https://github.com/1337isnot1337/solved-conjectures/pull/4036) under the [Apache 2.0 license](LICENSE). Claude Opus 5.6 wrote them in an automated harness. Jaaaayden reports that Prove2Me accepted the [linear hub bound](https://prove2.me/submissions/a20000ff-a0e0-4d3a-b0cf-01ee7a46583d) and the [finite-order gap bounds](https://prove2.me/submissions/a25fd4df-d401-4d3a-b0f0-79fada1fbc38) on 30 December 2026. The submitted files omit trailing whitespace.
+
+On Lean 4.33.1, both proofs matched the original mission goals and used only `propext`, `Classical.choice` and `Quot.sound`. Both proof modules and their two definition modules imported together and passed kernel replay.
 
 If you use a proof, please cite [Cinna Davis's project](https://itsdavis.com/), the [specific mission and proof](https://github.com/1337isnot1337/solved-conjectures/tree/main/integrations/mission-proofs) and the original contributor linked above.

@@ -13744,6 +13744,37 @@ modules=(
   Conjectures.BergeStrongDirectedCographs.Nested
   Conjectures.BergeStrongDirectedCographs.Strong
   Conjectures.BergeStrongDirectedCographs
+  Conjectures.ChenPrescribedParityMarker.Colour
+  Conjectures.ChenPrescribedParityMarker.CongestionTwo
+  Conjectures.ChenPrescribedParityMarker.Conn
+  Conjectures.ChenPrescribedParityMarker.CoverLowerBound
+  Conjectures.ChenPrescribedParityMarker.Cycles
+  Conjectures.ChenPrescribedParityMarker.Exchange
+  Conjectures.ChenPrescribedParityMarker.Free
+  Conjectures.ChenPrescribedParityMarker.FreeCase
+  Conjectures.ChenPrescribedParityMarker.Haven
+  Conjectures.ChenPrescribedParityMarker.Hitting
+  Conjectures.ChenPrescribedParityMarker.Linking
+  Conjectures.ChenPrescribedParityMarker.Mesh
+  Conjectures.ChenPrescribedParityMarker.Minor
+  Conjectures.ChenPrescribedParityMarker.Mission
+  Conjectures.ChenPrescribedParityMarker.OddCycles
+  Conjectures.ChenPrescribedParityMarker.OddPaths
+  Conjectures.ChenPrescribedParityMarker.Parity
+  Conjectures.ChenPrescribedParityMarker.Paths
+  Conjectures.ChenPrescribedParityMarker.Routing
+  Conjectures.ChenPrescribedParityMarker.Signed
+  Conjectures.ChenPrescribedParityMarker.Statement
+  Conjectures.ChenPrescribedParityMarker
+  Conjectures.RotaCommonReferenceDistance.Example
+  Conjectures.RotaCommonReferenceDistance.Exchange
+  Conjectures.RotaCommonReferenceDistance.Latin
+  Conjectures.RotaCommonReferenceDistance.Online
+  Conjectures.RotaCommonReferenceDistance.PermLLL
+  Conjectures.RotaCommonReferenceDistance.Reference
+  Conjectures.RotaCommonReferenceDistance.Shifts
+  Conjectures.RotaCommonReferenceDistance.Sparse
+  Conjectures.RotaCommonReferenceDistance
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

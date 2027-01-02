@@ -1,6 +1,6 @@
 # Rota's basis conjecture with sparse fundamental-circuit dependencies
 
-**Status.** Structural subclass for arbitrary matroids, not an unrestricted solution. Direct written audit only; no independent mathematical review, formal verification, or priority claim.
+**Status.** Structural subclass for arbitrary matroids, not an unrestricted solution. A [Lean formalization](FORMALIZATION.md) covers the theorem. The written proof has a direct audit only, with no independent mathematical review or priority claim.
 
 ## Statement
 
