@@ -1,5 +1,9 @@
 # History
 
+## 2 January 2027 — Lean proof of the relay slope and converse theorems
+
+New Lean modules prove [the unit-slope criterion, the strict linear converse for a noisier binary relay and both exponential converses](results/relay-initial-slope/FORMALIZATION.md) for relay channels. General relay capacity remains open.
+
 ## 2 January 2027 — Lean proof of the clique bound from local triangles
 
 New Lean modules prove [the lower bound with exponent 8/19](results/erdos-813-local-triangle/FORMALIZATION.md) for cliques in graphs where every seven vertices contain a triangle, and the degree theorem behind it. The optimal exponent in Erdős 813 remains open.
