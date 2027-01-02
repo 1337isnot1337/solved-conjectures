@@ -1,0 +1,57 @@
+# The only possible two-edge cut in the seven-port remainder
+
+Consider the seven-port graph Z obtained by deleting the double port owners v,w and their common neighbor x from a least nonfull four-pole with a four-edge-connected cap. Then Z is either three-edge-connected or has exactly one ordinary cut of size two. In the latter case both cut edges **end at a single vertex of the smaller side**. The larger side contains exactly the two labels from one of v,w and one label from x. As a five-port shore of the original cap, it misses exactly that last label as a minority.
+
+Write $`a,b`$ for the ports from v, $`c,d`$ for those from w, and $`r,s,t`$ for those from x. All seven owners are distinct. Write M for the graph on these labels with edges $`ab,cd,rs,rt,st`$. Each is a forbidden minority pair of Z. Original proper ordinary subsets have boundary at least five. A five-shore having at least two ordinary vertices on each side and excluding the root contains at least half the ordinary order m and supports all but one minority position. Distinct such shores are disjoint. [Seven distinct owners and five forbidden pairs](SEVEN-DISTINCT-OWNERS-BEYOND-THE-COMMON-NEIGHBOR.md). [Original five-shore sizes and supports](FIVE-CUTS-IN-A-LEAST-NONFULL-FOUR-POLE.md#orders-defects-and-crossings-of-five-shores).
+
+## The small six-port side
+
+For an ordinary split with g crossing edges and k of the seven ports on one side, $`g+k,g+7-k\ge5`$. Thus $`g\ge2`$, and an ordinary two-cut must separate three old labels from four. Call the sides D,Y, their old label sets I,Q, respectively, and the joining links $`i,j`$. The side D is an original five-shore with three distinct port owners, so $`|D|\ge m/2`$ and $`y=|Y|\le m/2-3`$. A second two-edge cut would give another disjoint five-shore of order at least $`m/2`$ inside Z. Denote the unique forbidden D minority by h.
+
+Ordinary edge connectivity within Y is at least three. A split with at most two ordinary crossing edges must have two and place three of its six ports on each side by the original five-edge bound. Both sides would have original boundary five. At least one is nonsingleton since the four Q labels have distinct owners. This would be a nonsingleton five-shore of order less than $`m/2`$.
+
+Three facts constrain the six-port support of Y.
+
+1. Two missing balanced traces cannot differ only by swapping opposite signs on two differently owned labels. Wire the labels together. Their common exposed four-type would be missing. A deficient cut in its cap would lose two edges from an original five-cut and enclose both wired labels. The small order of Y forces a singleton, and the owners are distinct. This would therefore be a smaller nonfull four-pole with four-edge-connected cap.
+2. If a balanced trace is missing, the all-equal trace occurs. Otherwise attach its two sign triples to two new quintic vertices, each with two external ports. Opposite signs at each exposed pair require two constant triples, yielding a missing trace in either case. The resulting smaller four-pole has a four-edge-connected cap. A cut splitting Y crosses at least three ordinary edges; if the root and the two new vertices do not all stay together, at least two of the four exposed edges cross as well. If they stay together, the original five-edge bound applies. When Y stays intact the contracted four-cycle has side multiplicities three, three, two and two.
+3. If $`i,j`$ have a common owner in Y, all balanced traces with equal signs on these links extend. Replace the two links there by one port. Each proper ordinary cut loses at most one incidence from its original boundary of at least five. The resulting cap is four-edge-connected and $`2y<m`$, so every five-port minority extends by the two-copy bound. Expand one sign to two opposite-value copies of that sign, using $`1+1=-1`$ in the ternary field. [Five-port conversion](FIVE-CUTS-IN-A-LEAST-NONFULL-FOUR-POLE.md#two-conversions-from-five-ports-to-four).
+
+## The forbidden pairs locate the larger side
+
+Give negative signs to the two members of a pair in M and positive signs to the other five old labels. If both negative labels are in Q, all three old D ports are positive. Give its links opposite signs, choosing any allowed link minority on D. At least one choice works. The corresponding balanced Y trace must be missing or the two sides glue. Such a Q pair exists since an independent set of M contains at most one label from each of its three components, and Q has four labels. By fact 2 the all-equal trace occurs on Y.
+
+If both negative labels are in I, use the all-plus trace on Y. Both links at D are then negative, making the third member of I the sole positive D port. Failure to glue requires the third label to be h. Thus I contains at most one M-edge.
+
+If the pair crosses from $`p\in I`$ to $`q\in Q`$, give the links positive signs at D. Its only negative port is p. When $`p\ne h`$, the Y trace with both links negative and q the sole negative Q label is consequently absent. Two distinct such choices of q would give two missing traces differing only by swapping distinct Q labels, contrary to fact 1. Hence the vertices of $`I\setminus\{h\}`$ together have at most one neighbor in Q in the graph M.
+
+If I were independent, it would contain one vertex from each component of M. Removing any one of them would still leave neighbors in at least two different components of Q. Thus I contains one M-edge and h is its third member. As h is an old label, **either** link may now be the D minority for an M-edge lying in Q. Both resulting balanced Y traces must be missing. They differ only on $`i,j`$, so fact 1 forces the two links to share their Y owner. By fact 3, the equal-link trace required by any crossing pair with $`p\ne h`$ would extend. All crossing M-edges therefore start at h on the I side.
+
+The I-edge must be an entire two-vertex component of M. If it belonged to the triangle then the third triangle vertex would be in Q and adjacent to both ends, since I contains only one edge. If h lay in the other two-vertex component, the whole triangle would be in Q. Choose two of its edges that share an endpoint and use the same opposite link signs for both. The two corresponding Y traces are missing and differ by exchanging two distinct Q labels, contrary to fact 1 again.
+
+Consequently I consists of $`\{a,b\}`$ or $`\{c,d\}`$ together with one label h from $`\{r,s,t\}`$. Removing the common Y endpoint of the cut edges separates D from the rest of Y, since Y has four distinct old owners. Thus a two-vertex-connected ordinary Z is automatically three-edge-connected.
+
+The complete six-port response of Y is determined as well. Its all-equal type and the four balanced types with $`i,j`$ equal occur. With $`i,j`$ opposite, the four old signs have two of each. Swapping the two links at their common owner shows that each supported four-port partition on Q gives two projective six-traces. The partition formed by the old pair from v or w and the remaining two x labels is absent, as its two parts are M-edges in Q.
+
+At least two of the three four-port partitions occur. Otherwise take two copies of Y, expose $`i,j`$ on each copy, and join their Q labels by a bijection that makes their supported partitions disjoint. Such a bijection exists for families of size at most one. Opposite signs on both exposed pairs cannot extend. This is a smaller four-pole since $`2y<m`$. Its cap is four-edge-connected. Splitting both copies costs at least six ordinary edges. If only one splits and the root is opposite the intact copy, the two edges from the root to that copy supplement the three ordinary crossings. If the root and the intact copy stay together, use the original cut bound on the split copy. With neither copy split, the contracted triangle has multiplicities two, two and four. Minimality gives a contradiction. Thus **exactly nine of the eleven projective six-types occur on Y**, with just the two link-sign choices over the one specified Q partition missing.
+
+## Exactly fourteen seven-port types survive
+
+Relabel so that $`I=\{a,b,r\}`$, $`h=r`$, and $`Q=\{c,d,s,t\}`$. The missing minority pairs of the entire seven-pole are precisely
+```math
+ \{a,b\},\quad \{c,d\},\quad \{s,t\},
+ \quad \{r,c\},\quad \{r,d\},\quad \{r,s\},\quad \{r,t\}.
+```
+
+If both minorities lie in I, the remaining I label is the sole minority at D and Y needs its all-equal trace, because the old D triple has two negative signs. Thus only $`ab`$ fails. For one minority in each side, D must have both links positive and Y both negative; every compatible equal-link Y trace occurs. The D trace fails exactly when the I minority is r. Finally for two Q minorities the D triple is positive and the two links must be opposite. Both D minority positions on the links are allowed. The nine-type theorem on Y rules out exactly $`cd`$ and $`st`$ here. Each permitted choice glues actual traces with opposite signs on the two links. This proves the count $`21-7=14`$ and identifies the precise response left by this cut.
+
+## Removing its endpoint leaves two three-edge-connected pieces
+
+Let z be the common Y endpoint of the two links. Since Y has ordinary edge connectivity at least three and z has total degree five, z has no Q label and has three distinct ordinary neighbors in $`K=Y\setminus\{z\}`$. In the original cap the boundary of $`D\cup\{z\}`$ has size $`5+5-2\cdot2=6`$. The complementary piece K has seven ports: its four old Q labels and the three edges to z. Every vertex of K owns at most two of them, since the Q owners are distinct and the ordinary graph is simple.
+
+For a proper split of K crossing g ordinary edges with k of the seven incidences on one side, $`g+k,g+7-k\ge5`$. Equality $`g=2`$ would put exactly three ports on one side, with original boundary five. This side needs at least two vertices because no vertex of K owns three ports. Its order is below $`m/2`$, contradicting the five-shore theorem. Thus K is three-edge-connected. The ordinary graph of D is also three-edge-connected: with its five ports, $`g+k,g+5-k\ge5`$ gives $`2g\ge5`$.
+
+Both pieces have at least three vertices. A three-edge-connected graph of maximum degree five cannot have a cut vertex, since two components at such a vertex would each require at least three incident edges. The two graphs induced by $`D\cup\{z\}`$ and $`K\cup\{z\}`$ remain two-vertex-connected, as z attaches to at least two distinct neighbors in each. They meet only at z and exhaust Z. Hence **z is the only cut vertex**, and deleting it leaves exactly the two internally three-edge-connected pieces D and K. Conversely, a cut vertex in the two-edge-connected graph Z must have a component joined to it by just two edges: two components each require at least two and their sum is at most five. In particular the cut-free alternative is both two-vertex-connected and three-edge-connected.
+
+The five-port D misses a minority trace and the bridgeless six-port Y misses a balanced trace. The bipartite shore matching theorems therefore give an odd cycle in each of the disjoint graphs D and Y. Their proofs require degree five on the shore and the ambient cut bound of four, both available here. [Five-port bipartite extension](FOUR-VERTICES-NEEDED-TO-HIT-ODD-CYCLES.md#bipartite-shores-of-four--and-five-edge-cuts). [Six-port bipartite extension](BIPARTITE-SIX-PORT-SHORES-AND-ODD-CYCLE-PACKING.md).
+
+Excluding the remaining cut, or proving extension when Z is three-edge-connected, remains open.
