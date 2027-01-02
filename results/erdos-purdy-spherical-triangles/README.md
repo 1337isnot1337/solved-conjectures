@@ -30,4 +30,6 @@ This research note contains a written proof. It makes no claim about the exact m
 
 If you use the argument, please cite OpenAI Codex and Cinna Davis, *Similar Euclidean triangles on a round two-sphere*, with <https://itsdavis.com/> and the proof at <https://github.com/1337isnot1337/solved-conjectures/blob/main/results/erdos-purdy-spherical-triangles/PROOF.md>. OpenAI Codex developed the argument and wrote the manuscript. For author context, Cinna Davis's profiles are <https://github.com/1337isnot1337> and <https://x.com/1337isnot1337>.
 
+For the partial Lean proof, please credit [Farzan Ahmed Hossain](https://github.com/FarzanAhmedHossain) with Claude Opus 5.6 ([#4026](https://github.com/1337isnot1337/solved-conjectures/pull/4026)).
+
 </details>

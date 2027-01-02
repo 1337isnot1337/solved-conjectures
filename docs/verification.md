@@ -3253,7 +3253,7 @@ For the Vega theorem, read the [written proof](../results/erdos-23-vega/PROOF.md
 
 ## Erdős’s unit-circle problem
 
-Read the [proof for three supported sites](../results/erdos-104-unit-circles/ALGEBRAIC.md) for the monodromy and tangency argument. For [two supported sites](../results/erdos-104-unit-circles/TWO-SITES.md), check the geometric generic fiber and the poles at antipodal positions before applying the incidence bound. The [review record](../results/erdos-104-unit-circles/REVIEW.md) gives the exponent calculations and distinguishes independent review from an author check. These are written partial results with no computational dependency or Lean formalization.
+Read the [proof for three supported sites](../results/erdos-104-unit-circles/ALGEBRAIC.md) for the monodromy and tangency argument. For [two supported sites](../results/erdos-104-unit-circles/TWO-SITES.md), check the geometric generic fiber and the poles at antipodal positions before applying the incidence bound. The [review record](../results/erdos-104-unit-circles/REVIEW.md) gives the exponent calculations and distinguishes independent review from an author check. These partial results have no computational dependency. Their Lean formalization is partial.
 
 ## Erdős’s triangle threshold at six colors
 
@@ -6404,6 +6404,14 @@ The Lean module [`ErdosPurdyTriangleShapes.lean`](../lean/Conjectures/ErdosPurdy
 ## Gyárfás’s nearly bipartite graph conjecture
 
 The Lean module [`GyarfasNearlyBipartite.lean`](../lean/Conjectures/GyarfasNearlyBipartite.lean) proves that five deletions can be necessary, that five suffice for subdivided Möbius grids, and the finite calculations of the written proof. The bound for all nearly bipartite graphs is not proved in Lean. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/gyarfas-nearly-bipartite/FORMALIZATION.md).
+
+## Erdős’s unit-circle problem
+
+The Lean module [`Erdos104UnitCircles.lean`](../lean/Conjectures/Erdos104UnitCircles.lean) derives the unit-circle bounds for two or three sites on algebraic curves from three explicit hypotheses. These are the published theorems of Raz, Sharir and de Zeeuw, of Solymosi and Zahl, and of Sharir and Zahl. The unrestricted bound is outside its scope. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-104-unit-circles/FORMALIZATION.md).
+
+## Faustini–Ferroni–Piazza’s simplex conjecture for augmented Chow polynomials in Lean
+
+The Lean module [`AugmentedChowSimplexMinimum.lean`](../lean/Conjectures/AugmentedChowSimplexMinimum.lean) derives the simplex conjecture of Faustini, Ferroni and Piazza from one explicit hypothesis, Karu's relative hard Lefschetz theorem for fans. Ehrenborg's lifting theorem and the other cited results are proved. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/augmented-chow-simplex-minimum/FORMALIZATION.md).
 
 ## Ackelsberg–Richter’s density sumset stability problem in Lean
 

@@ -1,6 +1,6 @@
 # Review record for the unit-circle estimates
 
-Both results are partial theorems toward [Erdős 104](https://www.erdosproblems.com/104). No claim here settles the unrestricted question or its stronger version with exponent $`3/2`$. Neither proof depends on a computational search. Neither has been checked in Lean or externally refereed.
+Both results are partial theorems toward [Erdős 104](https://www.erdosproblems.com/104). No claim here settles the unrestricted question or its stronger version with exponent $`3/2`$. Neither proof depends on a computational search. Neither has been externally refereed. A partial [Lean formalization](FORMALIZATION.md) assumes three published incidence theorems.
 
 ## All three sites on the support
 
