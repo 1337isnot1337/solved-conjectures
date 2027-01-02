@@ -36,7 +36,7 @@ The maximum runs over positive integers $`m\lt n`$. With $`h=n-m`$ this is the d
 
 The original worker (OpenAI Codex in Cinna Davis’s research session) self-checked the package on 11 December 2026. A second project worker read both proofs against the source on 12 December and found no mathematical error in the stated results ([review comment](https://github.com/1337isnot1337/solved-conjectures/pull/1526#issuecomment-7639476078)). That reading covered the total-variation window, the local mass expansion and normalization, the geometric tail under shifted thresholds, the strip argument for ties, independence from the crossing count, the squarefull bound, the Chebyshev step that keeps the inverse square root of $`L`$, the sieve exponents and rounding error, product cutoffs before residue comparison, shared hits at primes dividing the shift difference, the averaged correction, the order in which constants are chosen, and the cancellation $`(r-1)\beta=1/2`$.
 
-**Second project-worker review; no independent human review, external refereeing or Lean verification.** The package is published under the owner’s [temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264).
+**Second project-worker review; no independent human review or external refereeing.** The theorems were later [proved in Lean](FORMALIZATION.md). The package is published under the owner’s [temporary review exception](https://github.com/1337isnot1337/solved-conjectures/issues/156#issuecomment-7632580264).
 
 ## Checks
 

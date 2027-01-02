@@ -10,7 +10,7 @@ This is a partial result on [Problem 596](https://github.com/1337isnot1337/solve
 
 ## Independent mathematical checks
 
-Two other OpenAI Codex sessions read each of the following proofs independently. They reported no mathematical blocker. The recorded checks concern written proofs. There is no computer-assisted proof, numerical search requirement or Lean verification.
+Two other OpenAI Codex sessions read each of the following proofs independently. They reported no mathematical blocker. The recorded checks concern written proofs. There is no computer-assisted proof or numerical search requirement. A partial [Lean formalization](FORMALIZATION.md) was added later.
 
 ### Last forward edges
 
