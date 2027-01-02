@@ -6441,6 +6441,10 @@ The Lean module [`MubayiInitialInterval.lean`](../lean/Conjectures/MubayiInitial
 
 The Lean module [`Erdos813LocalTriangle.lean`](../lean/Conjectures/Erdos813LocalTriangle.lean) proves that a graph with independence number A and neither a four-clique nor a Moser spindle has average degree at most a constant times A^(11/8), and the clique bound with exponent 8/19 that follows. No published theorem is assumed. The upper bounds of other authors are outside its scope. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/erdos-813-local-triangle/FORMALIZATION.md).
 
+## Binary symmetric channel reliability (partial) in Lean
+
+The Lean module [`BscReliability.lean`](../lean/Conjectures/BscReliability.lean) proves the upper halves of the three theorems, inequalities (1) and (2) and the exact identity between detection and decoding energies. No hypothesis is assumed. The lower halves, which use sequential revelation of the output and a stopped random walk, are not formalized. It is part of the `scripts/verify_lean.sh` package gate. See the [formalization scope](../results/bsc-reliability/FORMALIZATION.md).
+
 ## The separable derangement limit
 
 Partial. Lean verifies the displacement shift under arbitrary finite

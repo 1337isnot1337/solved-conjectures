@@ -1,5 +1,9 @@
 # History
 
+## 2 January 2027 — Partial Lean proof for binary symmetric channel reliability
+
+New Lean modules prove [the upper halves of the three theorems and the exact detection identity](results/bsc-reliability/FORMALIZATION.md) for the binary symmetric channel. The lower halves are not formalized.
+
 ## 2 January 2027 — Lean proof of the clique bound from local triangles
 
 New Lean modules prove [the lower bound with exponent 8/19](results/erdos-813-local-triangle/FORMALIZATION.md) for cliques in graphs where every seven vertices contain a triangle, and the degree theorem behind it. The optimal exponent in Erdős 813 remains open.

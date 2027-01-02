@@ -13818,6 +13818,15 @@ modules=(
   Conjectures.Erdos813LocalTriangle.Select
   Conjectures.Erdos813LocalTriangle.Weights
   Conjectures.Erdos813LocalTriangle
+  Conjectures.BscReliability.Basic
+  Conjectures.BscReliability.Binom
+  Conjectures.BscReliability.Consts
+  Conjectures.BscReliability.OneBit
+  Conjectures.BscReliability.Pair
+  Conjectures.BscReliability.Rates
+  Conjectures.BscReliability.Tie
+  Conjectures.BscReliability.Upper
+  Conjectures.BscReliability
 )
 # Build proof modules one at a time so independent certificate reductions do
 # not compete for memory. The final package build checks root imports too.

@@ -55,7 +55,6 @@ These results have no checked Lean proof of the stated claim or of a step in its
 | Green 27 and sets without unique sums | Not formalized | [Written partial bound](../results/green-27-no-unique-sums/proof.md) with finite checks of sampling, forests, signed substitutions and determinants. No independent review. |
 | Square-lattice hard-core model (partial) | Not formalized | [Written criteria](../results/hard-core-square/) for a return to uniqueness, with finite checks of disagreement and insertion identities. |
 | Periodic De Gregorio regularity | Not formalized | [Written concentration and arc estimates](../results/de-gregorio-circle/). For the later global claim see [Sun](https://hexagonmath.org/pdf/2612.05437v1#page=1). |
-| Binary symmetric channel reliability (partial) | Not formalized | [Decoding and detection](../results/bsc-reliability/) have matching corrected exponents through critical rate. The general low-rate value remains open. |
 | Fixed off-diagonal Ramsey numbers | Not formalized | [Written partial bound](../results/off-diagonal-ramsey-order/), [obstruction](../results/off-diagonal-ramsey-order/flag-obstruction.md) and [finite checks](../results/off-diagonal-ramsey-order/review.md). Matching the upper bound in order remains open. |
 | Sudakov’s conjecture on degenerate Ramsey numbers | Not formalized | [Written proof](../results/sudakov-degenerate-ramsey/) of a subquadratic exponent, with finite checks of the embedding procedure. |
 | Bourin’s crossed-Heinz partial theorems | Not formalized | The [bounded-input-rank decision theorem](../results/bourin-crossed-heinz/FIXED-INPUT-RANK.md) is exact at fixed rational exponents. The [fixed-Ky-Fan-rank computation](../results/bourin-crossed-heinz/EFFECTIVE-GAP.md) gives certified additive accuracy across all finite dimensions and exponents. Local validity at every positive definite centre is independently reviewed in every dimension and for all exponents. [Theorem](../results/bourin-crossed-heinz/ARBITRARY-CENTRES.md). Reviewed written proofs cover a common spectral interval of endpoint ratio at most √2 and give the leading deficit along every common-shift ray. The general conjecture remains open. [Proof](../results/bourin-crossed-heinz/COMMON-SHIFT.md). |
@@ -129,7 +128,7 @@ The [moment formula, Gaussian estimate and anchor theorem](../results/erdos-unit
 
 ### Binary symmetric channel reliability
 
-The [written partial theorem](../results/bsc-reliability/) has finite checks and no Lean formalization. Its [audit](../results/bsc-reliability/AUDIT.md) separates the three unconditional statements from an application using a proposed linear programming bound.
+The [written partial theorem](../results/bsc-reliability/) has finite checks and a [partial Lean formalization](../results/bsc-reliability/FORMALIZATION.md). Its [audit](../results/bsc-reliability/AUDIT.md) separates the three unconditional statements from an application using a proposed linear programming bound.
 
 ### Hadamard conjecture: sparse cut certificates and compression
 
