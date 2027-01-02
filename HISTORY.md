@@ -1,5 +1,9 @@
 # History
 
+## 2 January 2027 — Partial Lean proof on Shapiro’s separated generators
+
+New Lean modules prove [several steps of the totally real bounds for Erdős 951](results/erdos-951-shapiro/FORMALIZATION.md): the separation of products in the signed construction, Schinzel's inequality for units, the bounds for quadratic fields and the constants. The uniform theorem is not proved in Lean. It is derived from three claims of the written proof that are explicit hypotheses.
+
 ## 2 January 2027 — Lean proof of the clique bound from local triangles
 
 New Lean modules prove [the lower bound with exponent 8/19](results/erdos-813-local-triangle/FORMALIZATION.md) for cliques in graphs where every seven vertices contain a triangle, and the degree theorem behind it. The optimal exponent in Erdős 813 remains open.

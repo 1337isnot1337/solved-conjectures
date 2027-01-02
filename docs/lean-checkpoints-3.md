@@ -8,7 +8,7 @@ The exact exception list has an independently reviewed written proof and exact i
 
 ## Shapiro’s separated generators
 
-The [uniform bound and signed construction](../results/erdos-951-shapiro/) have written partial proofs and arithmetic checks. Neither has Lean verification.
+The [uniform bound and signed construction](../results/erdos-951-shapiro/) have written partial proofs and arithmetic checks. A partial [Lean formalization](../results/erdos-951-shapiro/FORMALIZATION.md) proves several steps of both. Neither main theorem is proved in Lean.
 
 ## Erdős–Hajnal local triangles and global cliques (partial theorem)
 
