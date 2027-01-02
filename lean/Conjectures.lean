@@ -3015,4 +3015,7 @@ import Conjectures.PythagoreanAverages
 import Conjectures.GeodesicIntersectionEntropy
 import Conjectures.PartialCubeProfiles
 import Conjectures.ErdosPurdySphericalTriangles
+import Conjectures.ErdosPurdyTriangleShapes
+import Conjectures.GyarfasNearlyBipartite
+import Conjectures.Erdos104UnitCircles
 import Conjectures.AugmentedChowSimplexMinimum
